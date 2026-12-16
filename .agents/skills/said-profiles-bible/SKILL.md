@@ -1,7 +1,9 @@
 ---
 name: said-profiles-bible
-description: Correct a franchise fact, translation decision or form of address in a Bible layer.
+description: Add or correct shared franchise Bible entries including localization_decision fields and evidence.
 ---
+
+For an individual project preference use the local project Bible instead. For a shared decision first confirm the exact edition, target locale and source evidence.
 
 Before editing, inspect git status --short and run the clean baseline once from the repository root. Stop on failure or conflicting edits.
 
