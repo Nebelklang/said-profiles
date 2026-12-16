@@ -1,0 +1,265 @@
+{
+  "assets": {
+    "cutscene_subtitles": {
+      "availability": "Three installed banks belong to the supported subtitle engine, not the untouched JP disc's original 38-bank inventory.",
+      "installed_total": {
+        "active_subtitles": 71,
+        "banks": 41,
+        "per_scene": {
+          "ST23": 31,
+          "ST24": 4,
+          "ST25": 36
+        },
+        "records": 1131
+      },
+      "layouts": [
+        {
+          "capacity_bytes": 2332,
+          "file": "/SLPS_021.09",
+          "script_bytes": 252,
+          "script_offset": "0x56C78",
+          "table_offset": "0x5635C"
+        },
+        {
+          "capacity_bytes": 260,
+          "file": "/SLPS_021.09",
+          "script_bytes": 36,
+          "script_offset": "0x56E78",
+          "table_offset": "0x56D74"
+        },
+        {
+          "capacity_bytes": 2556,
+          "file": "/DAT/ST25T.BIN",
+          "logical_offset": 117472,
+          "script_bytes": 292,
+          "script_offset": 120076,
+          "table_offset": 117520
+        }
+      ],
+      "newer_jp_install": {
+        "edited_first_caption_image_sha256": "ef280047240c070b8d1328caa2ffd8da9c492d3e8f7aad7b618617f468152e85",
+        "edited_scope": "Existing acceptance verifies one real Studio-edit/build first caption through fresh normal input. It does not transfer all-71 coverage to this edited image.",
+        "reported_native_baseline_image_sha256": "28fd9381d54d1974d7a006acd1c358d61ab77af331f05c5926ff6ed1c3445319",
+        "reported_native_events": 77,
+        "reported_native_records": 71,
+        "route_scope": "Early choices use normal input; later events use guarded mission assistance. Not a natural full playthrough.",
+        "specifics": "Source-bound engine foundation, stock mapping and SVW3. First ST25T child grows from 58 to 59 sectors while preserving 43 following resources. XA/CDDA positions stay fixed.",
+        "template_required": true
+      },
+      "terminal_offset": false,
+      "timing": "Bind event ID and local script frame, bank hash and record hash. Timers reset within a scene; do not treat them as global movie or measured speech time."
+    },
+    "font": {
+      "layout": "Two 2-bit planes in a 4-bit atlas; 400-cell first plane boundary; F800/F900/FA00 bases 220/400/620; separate ruby glyph region.",
+      "original_extension": "de-stock-v1 optional seven-slot extension after scanning all known records; dynamic-use coverage remains a separate gate.",
+      "original_jp_has_these_glyphs": false,
+      "preservation": "Stock VWF installation preserves JP mapping and is not itself a German charset.",
+      "resource": "/DAT/INIT.BIN"
+    },
+    "graphics_and_dat": {
+      "container": "DAT children with type/size/block reservation and optional type-3 compression; reference window 0x2000 bytes. This is a title format, not a general PS1 archive.",
+      "formats": "TIM, separate pixel/CLUT resources and compressed/uncompressed 4/8-bit pages, including shared GAME palettes and prepended mod palettes.",
+      "inventory_is_exhaustive": false,
+      "known_inventory_views": 260,
+      "multipart": "Logos and end screens consist of multiple pieces. Newer import has explicit assembly and palette editing; preview identity uses child ordinal, geometry and palette binding rather than offsets alone.",
+      "repair": {
+        "child_offset": "0x6800",
+        "file": "/DAT/ST09T.BIN",
+        "finding": "Legacy delta import left 97 reverted pixels untouched. Full selected-pixel replacement plus native-compatible compression repaired the sign without changing its palette.",
+        "historical_integrated_change": "Four compressed graphics sectors plus one EXE sector; do not transplant repair bytes into a different source.",
+        "kind": 3,
+        "marker_boundary": "Emit an intermediate window marker only after window_size > 8192, not >= 8192. A self-consistent decoder round-trip previously passed while native loading went black."
+      }
+    },
+    "text_banks": {
+      "dat_files": [
+        "ST07",
+        "ST20",
+        "ST2001",
+        "ST21",
+        "ST22",
+        "ST23",
+        "ST24",
+        "ST26",
+        "ST27T",
+        "ST28",
+        "ST29"
+      ],
+      "dat_rule": "0x30-byte child header; u16-relative record offsets with terminal offset; payload fits reserved 2048-byte blocks minus header unless the separate growth planner is qualified.",
+      "encoding": "Game glyph map, F8/F9/FA prefixes, FC newline, FF terminator and variable FB controls. Preserve raw noneditable segments and separate record headers.",
+      "exe": {
+        "historical_reserve_pitfall": "Five German bank sizes total 4010 aligned bytes. The 2405-byte interval 0x53F5A..0x548BF contains old JP parts data, not automatically usable reserve. Later pool code must prove safety for its own build.",
+        "logical_table_offsets": [
+          "0x52D30",
+          "0x52FB0",
+          "0x533E0",
+          "0x535D8",
+          "0x5372C"
+        ],
+        "path": "/SLPS_021.09",
+        "ram_mapping_base": "0x8000F800",
+        "rule": "Resolve actual runtime loads. Studio snapshot keeps individual reservations; newer import implements jointly packed two-byte-aligned EXE and SUBSCN pools with guarded consumers."
+      },
+      "hooks": {
+        "furigana_site_ram": "0x80012B28",
+        "known_roles": [
+          "VWF",
+          "furigana default",
+          "area-name kerning",
+          "BSS guard",
+          "subtitle dispatcher",
+          "bonus access"
+        ],
+        "native_set_text_ram": "0x8003D9EC"
+      },
+      "original": {
+        "banks": 38,
+        "dat_message_chunks": 11,
+        "exe_tables": 5,
+        "records": 1060,
+        "subscn00_tables": 22
+      }
+    },
+    "xa_and_cdda": {
+      "adpcm_bits": 4,
+      "channels": 2,
+      "files": [
+        "/XA/ST23_37.XA",
+        "/XA/ST24_37.XA",
+        "/XA/ST25_37.XA"
+      ],
+      "historical_payload_audit": "All ten imported XA payloads and CDDA match the JP source. This does not prove correct runtime seeking, audible replacement or lip sync.",
+      "interleave": 8,
+      "replacement": "Use only the selected channel's own allocated sectors, reject overlength, preserve other channels and stream control fields. No automatic 8-bit upgrade.",
+      "sample_rate": 37800,
+      "start_lba_table": {
+        "bindings": {
+          "93": "/XA/ST23_37.XA",
+          "94": "/XA/ST24_37.XA",
+          "95": "/XA/ST25_37.XA"
+        },
+        "entry_stride_bytes": 12,
+        "exe_offset": "0x50A4C",
+        "guarded_import_exe_sha256": "d12ed8ce397e203e0ae7cf38287a4ae062124efc829c4a9c9e27c2b2c06bafb9",
+        "repair": "Legacy repacker used slots 98/101 instead of 94/95.",
+        "repaired_exe_sha256": "25f4136ddeca0b1d4ea0220242c0e73d580324c370c09129e35afb07310b378f"
+      },
+      "streams": 10
+    }
+  },
+  "build_identity": {
+    "cdda_payload_bytes": 37396800,
+    "cdda_payload_sha256": "ce5509fad13f6210656c9d29fb536b47abe5f824467177652c91b5c500470c77",
+    "match_fields": [
+      "serial",
+      "track1_sha256"
+    ],
+    "platform": "psx",
+    "region": "JP",
+    "serial": "SLPS_021.09",
+    "track1_sha256": "4cb4344526c95aa6c1183ae286901af9d8f1e439cb03286c2fc39eb4bb39567b"
+  },
+  "evidence": {
+    "implementation_reference": {
+      "commit": "901ee19fb077ebdd4852978249df372c645fc3fc",
+      "url": "https://github.com/HilltopWorks/Mega-Man-Legends-2-Demo"
+    }
+  },
+  "inherits": [
+    "platform:psx"
+  ],
+  "kind": "title",
+  "native_test_entry_points": [
+    {
+      "guard": "Source/live instructions and s2 == 0x8008AAD8; change destination register before normal loader.",
+      "name": "room-selection",
+      "observed": "28 load states, 27 usable photos; 0F unresolved. Loading does not establish actors/cameras/dialogue reachability.",
+      "ram_site": "0x80010950",
+      "rooms_hex": "00..11 and 20..29"
+    },
+    {
+      "guard": "Source/live caller bound; first inventory actors and native interaction state.",
+      "name": "npc-dialogue",
+      "observed": "ST07 actor rows 0..6 and later inventories; selections/pages require real input. Check one status byte, not four.",
+      "ram_site": "0x800C9DA8"
+    },
+    {
+      "guard": "After ST20 load and idle/0x588 conditions, assisted flag 0x5A6.",
+      "monitor_ram": "0x800E02E0",
+      "name": "pigs-thanks",
+      "observed": "Original scene 18 opens records 15,16,17 with native two-window and cursor evidence."
+    },
+    {
+      "guard": "World X/Z rectangles, one-shot trainer state and idle guards; use native pad movement.",
+      "name": "training",
+      "observed": "ST27T multi-page dialogues; FB0C closes only the current window."
+    },
+    {
+      "guard": "Enter the mission normally to load ST2301 before a guarded completion event.",
+      "name": "cutscene-missions",
+      "observed": "A cold ST23 completion without prerequisites caused invalid animation access and is not evidence of mod corruption."
+    },
+    {
+      "guard": "Historical injected record probe only.",
+      "name": "debug-nine-options",
+      "observed": "FF fallthrough repaired and controlled effects observed; normal menu trigger remains unproved. Bonus room 7 is a distinct feature."
+    }
+  ],
+  "profile_id": "rockman-dash2-episode1-jp-demo",
+  "profile_version": "0.1.0",
+  "required_own_inputs": [
+    "Exact JP demo raw Track1 and full CUE/other tracks",
+    "Locally extracted font, palettes, archives, EXE and original audio",
+    "User-authored translations, artwork and replacement voice",
+    "User-configured emulator prerequisites for optional native checks"
+  ],
+  "roundtrip_status": {
+    "cdda": {
+      "decoder": "37396800-byte payload identity",
+      "native": "No separate audible CDDA acceptance found",
+      "open": "Audible transitions/track seeks and physical hardware"
+    },
+    "dat_text": {
+      "decoder": "38-bank JP parse and bounded repack",
+      "native": "Named record/scene fixtures",
+      "open": "All dialogue branches and dynamic controls"
+    },
+    "disc_layout_edc_ecc": {
+      "decoder": "Reported fixed-layout readback, EDC/ECC and CDDA checks",
+      "native": "Specific repaired/JP-prepared images booted in PCSX-Redux",
+      "open": "Fresh public original-disc-only recipe, other emulator engines and physical PS1"
+    },
+    "exe_and_overlay_text": {
+      "decoder": "Original five EXE/22 overlay tables; newer guarded shared pools",
+      "native": "Finite location/menu/debug and later UI-build samples",
+      "open": "All consumers for arbitrary growth, natural nine-option debug entry"
+    },
+    "font": {
+      "decoder": "Atlas and width readback",
+      "native": "All seven German letters reported on an optional stock-font test build",
+      "open": "All dynamic glyph consumers and source-only public VWF recipe"
+    },
+    "subtitles": {
+      "decoder": "No terminal pointer; tables and adjacent timing scripts bounded separately",
+      "native": "Working 71-record captures; newer JP-prepared 71-record/77-event baseline and separate single edited-caption acceptance",
+      "open": "Private-template-free installation, full edited-image playthrough, listening/lip sync"
+    },
+    "tim_palette_multipart": {
+      "decoder": "260 recognized views with source pairing; title-specific layouts",
+      "native": "Repaired restaurant sign; newer import reports exact end-page/resource comparisons",
+      "open": "All textures/material/blend states and unseen formats"
+    },
+    "xa_voice": {
+      "decoder": "Source payload identity, WAV/XA path and channel alignment",
+      "native": "Descriptor repair and specific CD source reads",
+      "open": "Actual German dub playback, listening, measured speech/lip sync, upgrade/growth"
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Rockman DASH 2 Episode 1",
+    "edition": "Japanese demo",
+    "game_id": "rockman-dash-2",
+    "platform": "psx"
+  }
+}

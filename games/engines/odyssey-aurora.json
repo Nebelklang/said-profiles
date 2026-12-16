@@ -1,0 +1,62 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": "Odyssey resource type LIP",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/Audio-and-Localization-Formats.md",
+          "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor/kotor.cpp",
+          "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor2/kotor2.cpp"
+        ]
+      },
+      "id": "odyssey-lip",
+      "summary": "LIP V1.0 stores timed viseme keyframes. Carry duration and expected resource names through dialogue, voice and lip changes."
+    },
+    {
+      "applies_to": "Odyssey Windows user mods",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/Installing-Mods-with-HoloPatcher",
+          "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/HoloPatcher.md"
+        ]
+      },
+      "id": "odyssey-mod-patching",
+      "summary": "Use a game-root HoloPatcher project for merge-aware TLK and DLG changes and intended resource folders for loose or capsule resources."
+    },
+    {
+      "applies_to": "Odyssey PC localization",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/GFF-Creature-and-Dialogue",
+          "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/Audio-and-Localization-Formats.md",
+          "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor/kotor.cpp",
+          "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor2/kotor2.cpp"
+        ]
+      },
+      "id": "odyssey-tlk-dlg",
+      "summary": "The root dialog.tlk is indexed by StrRef. GFF DLG conversation nodes can use a StrRef or an inline localized string and separately reference speech."
+    },
+    {
+      "applies_to": "Odyssey Windows voice",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/GFF-Creature-and-Dialogue",
+          "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/Audio-and-Localization-Formats.md"
+        ]
+      },
+      "id": "odyssey-voice",
+      "summary": "Resolve speech via conversation resource references. WAV-named PC assets can have nonstandard wrappers or different payloads."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "odyssey-aurora",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

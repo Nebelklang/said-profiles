@@ -1,0 +1,179 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "cyber-heist-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1802470",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-cyber-heist-steam-1802470",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "cyber-heist"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1802470/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-cyber-heist-steam-1802470",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cyber-heist-fact-sequence",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cyber-heist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1802470?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sequence",
+        "type": "term"
+      },
+      "text_en": "The expansion follows completion of the main campaign."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cyber-heist-fact-contract",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cyber-heist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1802470/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "contract",
+        "type": "term"
+      },
+      "text_en": "Kira offers the newly independent contractor another job."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cyber-heist-fact-company",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cyber-heist"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/cyber-heist/9n8llt05053f"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "company",
+        "type": "term"
+      },
+      "text_en": "The destination is a different arcology owned by the Malhorst-Gelb Group."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cyber-heist-fact-encounters",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cyber-heist"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/cyber-heist/9n8llt05053f"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "encounters",
+        "type": "term"
+      },
+      "text_en": "Ontario and Zell appear during the new missions."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "cyber-heist",
+    "level": "work",
+    "parents": [
+      "cyber-heist-setting",
+      "cyber-heist-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1802470/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "cyber-heist-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "cyber-heist-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1802470/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Ascent - Cyber Heist (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "the-ascent",
+    "franchises": [
+      "the-ascent"
+    ],
+    "id": "cyber-heist",
+    "lines": [
+      "cyber-heist-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1802470/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1802470/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The Ascent - Cyber Heist",
+    "work_type": "story_expansion",
+    "year": 2022
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "faction_and_voice_id",
+      "container": "unity-assetbundle",
+      "evidence": {
+        "source": "tarkov-depot"
+      },
+      "paths": [
+        "build/EscapeFromTarkov_Data/StreamingAssets/Windows/assets/content/audio/voice/**/*.bundle"
+      ]
+    },
+    "subtitles": {
+      "coverage": {
+        "exclude": [
+          "sk"
+        ],
+        "from": "locales.text"
+      },
+      "evidence": {
+        "source": "tarkov-store"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "tarkov-depot"
+    },
+    "required_relative_paths": [
+      "build/EscapeFromTarkov.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "3932890"
+      },
+      {
+        "depot_id": "3932891",
+        "source": "steam_depot_manifest",
+        "value": "226915206858999379"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "tarkov-depot",
+        "url": "https://steamdb.info/depot/3932891/"
+      },
+      {
+        "ref": "tarkov-langs",
+        "url": "https://www.pcgamingwiki.com/wiki/Escape_from_Tarkov"
+      },
+      {
+        "ref": "tarkov-launcher-depot",
+        "url": "https://steamdb.info/depot/3932892/"
+      },
+      {
+        "ref": "tarkov-store",
+        "url": "https://store.steampowered.com/app/3932890/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "tarkov-launcher-depot"
+      },
+      "id": "launcher-locales",
+      "summary": "launcher/locales/*.pak belongs to the bundled launcher."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "tarkov-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source": "tarkov-langs"
+      },
+      "text": "In-game options",
+      "voice": "Character voice selection"
+    },
+    "text": [
+      "cs",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ro",
+      "ru",
+      "sk",
+      "th",
+      "tr",
+      "vi",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en",
+      "ru"
+    ],
+    "voice_evidence": {
+      "confidence": "community_reported",
+      "source": "tarkov-langs"
+    }
+  },
+  "mod_injection": {
+    "anti_cheat": "battleye",
+    "evidence": {
+      "source": "tarkov-store"
+    },
+    "strategy": "not_recommended"
+  },
+  "profile_id": "escape-from-tarkov-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "scope": "offline_structure",
+  "source_references": [
+    {
+      "id": "tarkov-depot",
+      "url": "https://steamdb.info/depot/3932891/"
+    },
+    {
+      "id": "tarkov-langs",
+      "url": "https://www.pcgamingwiki.com/wiki/Escape_from_Tarkov"
+    },
+    {
+      "id": "tarkov-launcher-depot",
+      "url": "https://steamdb.info/depot/3932892/"
+    },
+    {
+      "id": "tarkov-store",
+      "url": "https://store.steampowered.com/app/3932890/"
+    }
+  ],
+  "title": {
+    "display_name": "Escape from Tarkov",
+    "game_id": "escape-from-tarkov",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

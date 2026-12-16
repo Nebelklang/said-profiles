@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "connections-kawaki-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2171329",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-connections-kawaki-steam-2171329",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "connections-kawaki"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2171329/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-connections-kawaki-steam-2171329",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "connections-kawaki-fact-costumes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "connections-kawaki"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2171329/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "costumes",
+        "type": "term"
+      },
+      "text_en": "The Kawaki pack pairs a Naruto ramen outfit with a Road to Sakura look for Hinata."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "connections-kawaki",
+    "level": "work",
+    "parents": [
+      "connections-kawaki-setting",
+      "connections-kawaki-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2171329/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "connections-kawaki-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "connections-kawaki-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2171329/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NBUNSC - DLC Pack 4 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "storm-connections",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "connections-kawaki",
+    "lines": [
+      "connections-kawaki-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2171329/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2171329/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NBUNSC - DLC Pack 4",
+    "year": 2024
+  }
+}

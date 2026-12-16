@@ -1,0 +1,151 @@
+{
+  "conflicts": [
+    {
+      "additional_sources": [
+        {
+          "ref": "ps-zh-rq",
+          "url": "https://www.playstation.com/zh-hans-hk/games/resident-evil-requiem/"
+        }
+      ],
+      "automatic_override": false,
+      "evidence": "source_backed",
+      "id": "conflict-l11:zh-CN:leon-game-screen",
+      "member_entry_ids": [
+        "loc-l11:zh-CN:game-l10n:re-requiem:leon-s-kennedy",
+        "loc-l11:zh-CN:screen-publicity:re-infinite-darkness:leon-s-kennedy",
+        "loc-l11:zh-CN:screen-publicity:re-infinite-darkness:leon-s-kennedy-geeked-week"
+      ],
+      "scope": {
+        "works": [
+          "re-requiem",
+          "re-infinite-darkness"
+        ]
+      },
+      "source": {
+        "ref": "netflix-cn-id-alt",
+        "url": "https://about.netflix.com/zh_cn/news/geeked-week-day-4-recap"
+      },
+      "status": "confirmed",
+      "subject_ids": [
+        "character:game:leon-s-kennedy"
+      ],
+      "type": "localization_variant_conflict"
+    }
+  ],
+  "entries": [
+    {
+      "application_policy": "suggest_only",
+      "evidence": "source_backed",
+      "id": "loc-l11:zh-CN:screen-publicity:re-infinite-darkness:re-infinite-darkness",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-publicity",
+      "observed_channel": "official_distributor_publicity",
+      "scope": {
+        "works": [
+          "re-infinite-darkness"
+        ]
+      },
+      "source": {
+        "ref": "netflix-cn-id",
+        "url": "https://about.netflix.com/zh_cn/news/netflix-returns-to-this-years-all-virtual-animejapan-celebrating-diverse"
+      },
+      "spoken_form_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "re-infinite-darkness",
+        "type": "work"
+      },
+      "target": "生化危机：无尽黑暗"
+    },
+    {
+      "application_policy": "suggest_only",
+      "evidence": "source_backed",
+      "id": "loc-l11:zh-CN:screen-publicity:re-infinite-darkness:claire-redfield",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-publicity",
+      "observed_channel": "official_distributor_publicity",
+      "scope": {
+        "works": [
+          "re-infinite-darkness"
+        ]
+      },
+      "source": {
+        "ref": "netflix-cn-id",
+        "url": "https://about.netflix.com/zh_cn/news/netflix-returns-to-this-years-all-virtual-animejapan-celebrating-diverse"
+      },
+      "spoken_form_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "character:game:claire-redfield",
+        "type": "character"
+      },
+      "target": "克莱尔"
+    },
+    {
+      "application_policy": "suggest_only",
+      "evidence": "source_backed",
+      "id": "loc-l11:zh-CN:screen-publicity:re-infinite-darkness:leon-s-kennedy",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-publicity",
+      "observed_channel": "official_distributor_publicity",
+      "scope": {
+        "works": [
+          "re-infinite-darkness"
+        ]
+      },
+      "source": {
+        "ref": "netflix-cn-id",
+        "url": "https://about.netflix.com/zh_cn/news/netflix-returns-to-this-years-all-virtual-animejapan-celebrating-diverse"
+      },
+      "spoken_form_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "character:game:leon-s-kennedy",
+        "type": "character"
+      },
+      "target": "里昂"
+    },
+    {
+      "application_policy": "suggest_only",
+      "evidence": "source_backed",
+      "id": "loc-l11:zh-CN:screen-publicity:re-infinite-darkness:leon-s-kennedy-geeked-week",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-publicity",
+      "observed_channel": "official_distributor_publicity",
+      "scope": {
+        "works": [
+          "re-infinite-darkness"
+        ]
+      },
+      "source": {
+        "ref": "netflix-cn-id-alt",
+        "url": "https://about.netflix.com/zh_cn/news/geeked-week-day-4-recap"
+      },
+      "spoken_form_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "character:game:leon-s-kennedy",
+        "type": "character"
+      },
+      "target": "雷昂"
+    }
+  ],
+  "layer": {
+    "id": "zh-CN:screen-publicity",
+    "level": "localization_line",
+    "parents": [
+      "franchise-resident-evil"
+    ],
+    "revision": 1
+  },
+  "localization_line": {
+    "channel": "screen-publicity",
+    "id": "zh-CN:screen-publicity",
+    "locale": "zh-CN"
+  },
+  "schema": "said.bible.layer.v1"
+}

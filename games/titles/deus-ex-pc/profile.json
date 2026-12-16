@@ -1,0 +1,408 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence_scope": "Steam archive names and Ion Storm SDK source codec",
+      "locales": {
+        "en": {
+          "paths": [
+            "System/DeusExConAudio*.u"
+          ]
+        }
+      },
+      "open_question": "D-F",
+      "package_partitions": [
+        "MissionNN",
+        "AIBarks",
+        "Intro",
+        "EndGame",
+        "HK_Shared"
+      ],
+      "sdk_lip_sync_test_parameters": {
+        "bitrate_kbps": 48,
+        "sample_rate_label": "44 kHz"
+      },
+      "source_channels": 1,
+      "source_codec": "MPEG Audio Layer III",
+      "source_path": "<package>/Audio/<audio-package>/<owner>/<conversation>/*.mp3",
+      "sources": [
+        "D02",
+        "D03",
+        "D04"
+      ]
+    },
+    "lip_face_data": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "mechanism": "runtime speech lip sync",
+      "open_question": "D-F",
+      "scope": "ConEdit speech events",
+      "sources": [
+        "D03",
+        "D04"
+      ],
+      "spatial_constraint": "speaker proximity"
+    },
+    "subtitles": {
+      "addressing": [
+        "conversation text export",
+        "ConEdit speech event"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "open_question": "D-F",
+      "paths": [
+        "System/DeusExConText.u",
+        "System/DeusExConversations.u"
+      ],
+      "source_format": ".con",
+      "sources": [
+        "D02",
+        "D03",
+        "D05"
+      ]
+    },
+    "text": [
+      {
+        "confidence": "documented_unverified",
+        "encoding_write_supported": "UTF-16LE with BOM",
+        "evidence": "source_backed",
+        "paths": [
+          "System/DeusEx.int"
+        ],
+        "role": "UI and system",
+        "sources": [
+          "D02",
+          "D05"
+        ]
+      },
+      {
+        "addressing": "export name",
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "paths": [
+          "System/DeusExText.u"
+        ],
+        "role": "readables",
+        "sources": [
+          "D02",
+          "D05"
+        ]
+      }
+    ],
+    "video_with_audio": {
+      "audio_paths": [
+        "System/DeusExConAudioIntro.u",
+        "System/DeusExConAudioEndGame.u"
+      ],
+      "evidence": "inference",
+      "format": "in-engine map cinematic",
+      "open_question": "D-F",
+      "paths": [
+        "Maps/00_Intro.dx",
+        "Maps/99_Endgame*.dx"
+      ],
+      "sources": [
+        "D02"
+      ]
+    }
+  },
+  "build_identity": {
+    "confidence": "documented_unverified",
+    "depot_manifests": {
+      "6911": "8456979172979270170"
+    },
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "System/DeusEx.exe",
+      "System/DeusExConText.u",
+      "System/DeusExConversations.u"
+    ],
+    "sources": [
+      "D02",
+      "D05"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_build_id",
+        "value": "251801"
+      },
+      {
+        "source": "game_version",
+        "value": "1.112fm"
+      }
+    ]
+  },
+  "community_tools": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "ConEdit and compcon",
+      "read": [
+        ".con projects",
+        "MP3 source clips"
+      ],
+      "sources": [
+        "D03"
+      ],
+      "status": "Ion Storm legacy SDK",
+      "url": "https://mirror.deusexnetwork.com/planetdeusex.com/dx1/help/editing/ion_conedit/index.html",
+      "write": [
+        ".con projects",
+        "compiled conversation packages"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "Deus Ex i18n Toolkit",
+      "read": [
+        "conversation and readable text exports"
+      ],
+      "sources": [
+        "D05"
+      ],
+      "status": "community GOTY 1.112fm toolkit",
+      "url": "https://github.com/fmwizard/deus-ex-i18n-toolkit",
+      "write": [
+        "DeusExConText.u",
+        "DeusExText.u",
+        "localization text"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "Deus Exe",
+      "read": [
+        "game INI",
+        "asset directory definitions"
+      ],
+      "sources": [
+        "D06"
+      ],
+      "status": "community launcher",
+      "url": "https://kentie.net/article/dxguide/files/Readme.htm",
+      "write": [
+        "launcher and data path configuration"
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "confidence": "documented_unverified",
+      "differences": {
+        "edition": "Game of the Year Edition",
+        "extra_path": "GOTY_1/Textures/Palettes.utx"
+      },
+      "evidence": "source_backed",
+      "id": "goty-steam",
+      "sources": [
+        "D01",
+        "D02"
+      ]
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "D01",
+        "url": "https://store.steampowered.com/app/6910/Deus_Ex_Game_of_the_Year_Edition/"
+      },
+      {
+        "ref": "D02",
+        "url": "https://steamdb.info/depot/6911/"
+      },
+      {
+        "ref": "D03",
+        "url": "https://mirror.deusexnetwork.com/planetdeusex.com/dx1/help/editing/ion_conedit/index.html"
+      },
+      {
+        "ref": "D04",
+        "url": "https://dev.dxgalaxy.org/guides/conversations/"
+      },
+      {
+        "ref": "D05",
+        "url": "https://github.com/fmwizard/deus-ex-i18n-toolkit"
+      },
+      {
+        "ref": "D06",
+        "url": "https://kentie.net/article/dxguide/files/Readme.htm"
+      },
+      {
+        "ref": "D07",
+        "url": "https://www.dxm.be/navigator.php?content=201&lang=en"
+      },
+      {
+        "ref": "dx-con",
+        "url": "https://dev.dxgalaxy.org/guides/conversations/"
+      },
+      {
+        "ref": "dx-depot",
+        "url": "https://steamdb.info/depot/6911/"
+      },
+      {
+        "ref": "dx-gog",
+        "url": "https://www.gog.com/en/game/deus_ex"
+      },
+      {
+        "ref": "dx-lip",
+        "url": "https://www.gamedeveloper.com/design/classic-tools-retrospective-the-tools-that-built-deus-ex-with-chris-norden"
+      },
+      {
+        "ref": "dx-steam",
+        "url": "https://store.steampowered.com/app/6910/?l=english"
+      },
+      {
+        "ref": "dx-tool",
+        "url": "https://github.com/fmwizard/deus-ex-i18n-toolkit"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-1"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "localized-export-order",
+      "sources": [
+        "D07"
+      ],
+      "summary": "Reported dialogue/audio mismatch across localized package sets."
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "conedit-speech-import",
+      "sources": [
+        "D03",
+        "D04"
+      ],
+      "summary": "ConEdit speech import expects mono MP3 and its generated filename structure."
+    }
+  ],
+  "locales": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "scope": "Steam GOTY 1.112fm",
+      "sources": [
+        "D01",
+        "D02",
+        "D03",
+        "D05",
+        "D07"
+      ],
+      "subtitles": [
+        "en"
+      ],
+      "switching": {
+        "config": "System/DeusEx.ini",
+        "conversation_text_voice_pair": "matching language packages"
+      },
+      "text": [
+        "en"
+      ],
+      "voice": [
+        "en"
+      ]
+    },
+    {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "open_question": "D-L",
+      "scope": "localized PC packages",
+      "sources": [
+        "D07",
+        "D06"
+      ],
+      "text": [
+        "de",
+        "fr"
+      ],
+      "voice": [
+        "en"
+      ]
+    }
+  ],
+  "mod_injection": [
+    {
+      "confidence": "documented_unverified",
+      "container_dir": "System/",
+      "evidence": "source_backed",
+      "precedence_dependency": "conversation and voice export pairing",
+      "sources": [
+        "D02",
+        "D05",
+        "D07"
+      ],
+      "strategy": "matching .u package replacement"
+    },
+    {
+      "arguments": [
+        "INI",
+        "USERINI",
+        "-localdata"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "open_question": "D-L",
+      "scope": "Kentie Deus Exe",
+      "sources": [
+        "D06"
+      ],
+      "strategy": "configurable data directories"
+    }
+  ],
+  "profile_id": "deus-ex-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dx-con",
+      "url": "https://dev.dxgalaxy.org/guides/conversations/"
+    },
+    {
+      "id": "dx-depot",
+      "url": "https://steamdb.info/depot/6911/"
+    },
+    {
+      "id": "dx-gog",
+      "url": "https://www.gog.com/en/game/deus_ex"
+    },
+    {
+      "id": "dx-lip",
+      "url": "https://www.gamedeveloper.com/design/classic-tools-retrospective-the-tools-that-built-deus-ex-with-chris-norden"
+    },
+    {
+      "id": "dx-steam",
+      "url": "https://store.steampowered.com/app/6910/?l=english"
+    },
+    {
+      "id": "dx-tool",
+      "url": "https://github.com/fmwizard/deus-ex-i18n-toolkit"
+    }
+  ],
+  "title": {
+    "confidence": "documented_unverified",
+    "display_name": "Deus Ex",
+    "evidence": "source_backed",
+    "game_id": "deus-ex",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2000,
+    "sources": [
+      "D01"
+    ],
+    "steam_app_id": 6910,
+    "stores": [
+      "steam"
+    ]
+  }
+}

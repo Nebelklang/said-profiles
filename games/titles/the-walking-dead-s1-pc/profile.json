@@ -1,0 +1,220 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-207611"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/default/3_WalkingDead101_english_pc_voice.ttarch",
+            "Pack/WalkingDead102/2_WalkingDead102_english_pc_voice.ttarch",
+            "Pack/WalkingDead103/3_WalkingDead103_english_pc_voice.ttarch",
+            "Pack/WalkingDead104/3_WalkingDead104_english_pc_voice.ttarch",
+            "Pack/WalkingDead105/3_WalkingDead105_english_pc_voice.ttarch"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-207611"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "Pack/default/1_WalkingDead101_english_pc_anichore.ttarch",
+        "Pack/WalkingDead102/6_WalkingDead102_english_pc_anichore.ttarch",
+        "Pack/WalkingDead103/1_WalkingDead103_english_pc_anichore.ttarch",
+        "Pack/WalkingDead104/1_WalkingDead104_english_pc_anichore.ttarch",
+        "Pack/WalkingDead105/1_WalkingDead105_english_pc_anichore.ttarch"
+      ]
+    },
+    "subtitles": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-207611"
+        ]
+      },
+      "format": "dlog",
+      "shared_with": "assets.text"
+    },
+    "text": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-207611"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "Pack/default/0_30_WalkingDead101_pc_dlogs.ttarch",
+        "Pack/WalkingDead102/0_30_WalkingDead102_pc_dlogs.ttarch",
+        "Pack/WalkingDead103/0_30_WalkingDead103_pc_dlogs.ttarch",
+        "Pack/WalkingDead104/0_30_WalkingDead104_pc_dlogs.ttarch",
+        "Pack/WalkingDead105/0_30_WalkingDead105_pc_dlogs.ttarch"
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "WalkingDead101.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steam-207610",
+        "source": "steam-app",
+        "value": "207610"
+      },
+      {
+        "evidence": "depot-207611",
+        "source": "steam-windows-depot",
+        "value": "207611"
+      },
+      {
+        "evidence": "depot-207611",
+        "source": "steam-build",
+        "value": "244978"
+      },
+      {
+        "depot_id": 207611,
+        "evidence": "depot-207611",
+        "source": "steam-depot-manifest",
+        "value": "5142651071651553335"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "build_evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depots-207610",
+          "steam-207620"
+        ]
+      },
+      "differences": {
+        "note": "Separate DLC. Its Steam table lists English only."
+      },
+      "id": "400-days",
+      "kind": "dlc",
+      "locales": {
+        "evidence": {
+          "classification": "source_supported",
+          "confidence": "documented_unverified",
+          "refs": [
+            "steam-207620"
+          ]
+        },
+        "german": "unavailable",
+        "subtitles": "same_as_text",
+        "switching": null,
+        "text": [
+          "en"
+        ],
+        "voice": [
+          "en"
+        ]
+      },
+      "version_markers": [
+        {
+          "evidence": "steam-207620",
+          "source": "steam-app",
+          "value": "207620"
+        }
+      ],
+      "year": 2013
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-207610",
+        "depot-207611"
+      ]
+    },
+    "middleware": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "depots-207610"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-207611",
+        "url": "https://steamdb.info/depot/207611/"
+      },
+      {
+        "ref": "depots-207610",
+        "url": "https://steamdb.info/app/207610/depots/"
+      },
+      {
+        "ref": "steam-207610",
+        "url": "https://store.steampowered.com/app/207610/?l=english"
+      },
+      {
+        "ref": "steam-207620",
+        "url": "https://store.steampowered.com/app/207620/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-207610",
+        "depot-207611"
+      ]
+    },
+    "german": "subtitles_only",
+    "subtitles": "same_as_text",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "the-walking-dead-s1-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "The Walking Dead",
+    "game_id": "the-walking-dead-s1",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2012,
+    "stores": [
+      "steam"
+    ]
+  }
+}

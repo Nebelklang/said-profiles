@@ -1,0 +1,370 @@
+{
+  "assets": {
+    "audio_voice": [
+      {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "open_question": "K-A",
+        "requested_asset": "WAVE",
+        "scope": "Quake II 2023 game DLL",
+        "sound_index_patterns": [
+          "soldier/*.wav"
+        ],
+        "sources": [
+          "K07"
+        ]
+      },
+      {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "K-A",
+        "sources": [
+          "B02",
+          "S13"
+        ]
+      }
+    ],
+    "lip_face_data": {
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "open_question": "K-A",
+      "sources": [
+        "B01",
+        "S13"
+      ]
+    },
+    "subtitles": {
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "open_question": "K-A",
+      "sources": [
+        "K01",
+        "B02",
+        "S13"
+      ]
+    },
+    "text": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "format": "KPF string resources",
+          "scope": "Quake 2021 before 30th Anniversary Update"
+        },
+        {
+          "format": "Quake PAK string resources",
+          "member_patterns": [
+            "localization/loc_(language)_mod.txt"
+          ],
+          "scope": "Quake 30th Anniversary Update"
+        },
+        {
+          "format": "KPF text resources",
+          "member_patterns": [
+            "localization/loc_*.txt"
+          ],
+          "paths": [
+            "rerelease/Q2Game.kpf"
+          ],
+          "scope": "Quake II 2023 rerelease"
+        }
+      ],
+      "evidence": "source_backed",
+      "sources": [
+        "K01",
+        "K04"
+      ]
+    },
+    "video_with_audio": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "audio_codec": "Vorbis",
+          "extensions": [
+            ".ogv"
+          ],
+          "format": "Ogg",
+          "scope": "Quake II 2023 HD cinematics",
+          "video_codec": "Theora"
+        },
+        {
+          "extensions": [
+            ".bik"
+          ],
+          "format": "Bink",
+          "scope": "Blade Runner Enhanced Edition"
+        }
+      ],
+      "evidence": "source_backed",
+      "sources": [
+        "K05",
+        "B04",
+        "K06"
+      ]
+    }
+  },
+  "community_tools": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "7-Zip",
+      "read": [
+        "ZIP member list",
+        "ZIP member extraction"
+      ],
+      "sources": [
+        "K03"
+      ],
+      "status": "maintained",
+      "url": "https://www.7-zip.org/",
+      "write": [
+        "ZIP create",
+        "ZIP update"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "RAD Video Tools",
+      "read": [
+        "Bink playback",
+        "Bink audio extraction"
+      ],
+      "sources": [
+        "K06"
+      ],
+      "status": "vendor-supported",
+      "url": "https://www.radgametools.com/binkhlp2.htm",
+      "write": [
+        "Bink encoding",
+        "Bink audio track replacement"
+      ]
+    }
+  ],
+  "engine": {
+    "confidence": "documented_unverified",
+    "developer": "Nightdive Studios",
+    "evidence": "source_backed",
+    "family": "kex",
+    "sources": [
+      "B15",
+      "S13"
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "B01",
+        "url": "https://nightdivestudios.com/blade-runner-enhanced-edition/"
+      },
+      {
+        "ref": "B02",
+        "url": "https://steamcommunity.com/app/1678420/allnews/"
+      },
+      {
+        "ref": "B04",
+        "url": "https://steamdb.info/depot/1678421/"
+      },
+      {
+        "ref": "B07",
+        "url": "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/bladerunner/bladerunner.cpp#L5427"
+      },
+      {
+        "ref": "B15",
+        "url": "https://www.gamespress.com/pt/Nightdive-Studios-and-Alcon-Entertainment-Digitally-Re-Release-Blade-R"
+      },
+      {
+        "ref": "K01",
+        "url": "https://slayersclub.bethesda.net/en-AU/news/quake-30th-anniversary-update"
+      },
+      {
+        "ref": "K02",
+        "url": "https://www.doom64.com/structures/kpf/index.html"
+      },
+      {
+        "ref": "K03",
+        "url": "https://www.7-zip.org/"
+      },
+      {
+        "ref": "K04",
+        "url": "https://github.com/yquake2/yquake2remaster/blob/master/README.md"
+      },
+      {
+        "ref": "K05",
+        "url": "https://github.com/mstewart248/Q2RTX-MOD"
+      },
+      {
+        "ref": "K06",
+        "url": "https://www.radgametools.com/binkhlp2.htm"
+      },
+      {
+        "ref": "K07",
+        "url": "https://raw.githubusercontent.com/id-Software/quake2-rerelease-dll/main/rerelease/m_soldier.cpp"
+      },
+      {
+        "ref": "S13",
+        "url": "https://steamcommunity.com/app/866570/allnews/"
+      },
+      {
+        "ref": "S16",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3509212111"
+      },
+      {
+        "url": "https://steamcommunity.com/app/1678420/allnews/"
+      },
+      {
+        "url": "https://steamdb.info/app/1678420/depots/"
+      }
+    ]
+  },
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "localization-container-version",
+      "sources": [
+        "K01"
+      ],
+      "summary": "Quake 30th Anniversary Update moved localization from KPF to PAK."
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "inference",
+      "id": "mount-scope",
+      "sources": [
+        "K01",
+        "K02",
+        "S13"
+      ],
+      "summary": "Archive compression and mount rules depend on game and patch."
+    }
+  ],
+  "language_switching": {
+    "confidence": "unknown",
+    "evidence": "unverified",
+    "open_question": "K-A",
+    "sources": [
+      "B02",
+      "S13",
+      "K04"
+    ]
+  },
+  "mod_injection": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "open_question": "K-L",
+    "sources": [
+      "K01",
+      "K02",
+      "S13"
+    ],
+    "variants": [
+      {
+        "paths": [
+          "Doom64.kpf",
+          "BNet.kpf"
+        ],
+        "scope": "Doom 64 2020",
+        "strategy": "existing_kpf_replacement"
+      },
+      {
+        "priority_high_to_low": [
+          "mod localization table",
+          "base localization table"
+        ],
+        "scope": "Quake 30th Anniversary Update",
+        "strategy": "mod_pak_localization_overlay"
+      }
+    ]
+  },
+  "packaging": {
+    "compression_methods": {
+      "Doom 64 2020": [
+        "deflate"
+      ],
+      "System Shock 2 Remaster PC mod example": [
+        "store"
+      ]
+    },
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "format": "zip-kpf",
+    "paths": [
+      "*.kpf"
+    ],
+    "sources": [
+      "K02",
+      "B07",
+      "S16"
+    ],
+    "variant_scopes": [
+      "Doom 64 2020",
+      "Blade Runner Enhanced Edition base archive",
+      "System Shock 2 Remaster PC mods"
+    ]
+  },
+  "profile_id": "kex",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "K-RT",
+        "sources": [
+          "K02",
+          "K03",
+          "K06"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "K-RT",
+        "sources": [
+          "K02",
+          "K03",
+          "K06"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "K-RT",
+        "sources": [
+          "K02",
+          "K03",
+          "K06"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "K-RT",
+        "sources": [
+          "K02",
+          "K03",
+          "K06"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "K-RT",
+        "sources": [
+          "K02",
+          "K03",
+          "K06"
+        ],
+        "status": "unverified"
+      },
+      "scope": "KEX native-title package and playback per exact build"
+    }
+  },
+  "schema": "said.game.profile.v1"
+}

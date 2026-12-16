@@ -1,0 +1,251 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "additional_sources": [
+          "sigh-store",
+          "sigh-depot"
+        ],
+        "evidence": "inference",
+        "source": "sigh-dev"
+      },
+      "note": "The developer confirms that selected scenes are voiced. English is the only listed text locale. Voice locale, provider and physical clip binding have no build-level confirmation."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "additional_sources": [
+          "nani-characters"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "sigh-depot"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "evidence": "source_backed",
+        "source": "sigh-store"
+      },
+      "note": "The store advertises English subtitles. Container and cue mapping remain unknown."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "unity-serialized-assets",
+          "note": "A structural candidate. The location and serialized type of the scenario payload are open.",
+          "paths": [
+            "Sigh of the Abyss_Data/resources.assets"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "nani-providers",
+          "nani-showcase"
+        ],
+        "evidence": "inference",
+        "source": "sigh-depot"
+      }
+    },
+    "video_with_audio": {
+      "containers": null,
+      "evidence": {
+        "additional_sources": [
+          "sigh-store"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "sigh-depot"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": "sigh-depot"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Sigh of the Abyss.exe",
+      "Sigh of the Abyss_Data/Managed/Elringus.Naninovel.Runtime.dll",
+      "Sigh of the Abyss_Data/resources.assets"
+    ],
+    "size_patterns": [
+      {
+        "approximate_display_size": "154.62 MiB",
+        "path": "Sigh of the Abyss_Data/resources.assets"
+      },
+      {
+        "approximate_display_size": "4.28 GiB",
+        "path": "Sigh of the Abyss_Data/resources.assets.resS"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "additional_sources": [
+        "sigh-depot",
+        "nani-showcase"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "sigh-store"
+    },
+    "runtime": "unity-windows-naninovel",
+    "variant": "naninovel"
+  },
+  "evidence": {
+    "additional_sources": [
+      "sigh-depot",
+      "nani-showcase"
+    ],
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "source": "sigh-store"
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "additional_sources": [
+          "nani-providers"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "sigh-depot"
+      },
+      "id": "middleware-is-not-config",
+      "severity": "high",
+      "summary": "A Naninovel assembly establishes middleware presence. It does not expose the title's loader settings."
+    },
+    {
+      "evidence": {
+        "additional_sources": [
+          "sigh-store",
+          "sigh-depot"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "sigh-dev"
+      },
+      "id": "partial-voicing",
+      "severity": "medium",
+      "summary": "The developer confirms voiced scenes while Steam's Full Audio column is blank."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "evidence": "source_backed",
+      "source": "sigh-store"
+    },
+    "mechanism": null,
+    "note": "The store lists English for interface and subtitles. Title locale and voice selector configuration remain unknown."
+  },
+  "mod_injection": {
+    "evidence": {
+      "additional_sources": [
+        "nani-providers"
+      ],
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "source": "sigh-depot"
+    },
+    "load_order": null,
+    "strategy": null
+  },
+  "profile_id": "sigh-of-the-abyss-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "additional_sources": [
+          "sigh-dev",
+          "nani-providers"
+        ],
+        "evidence": "unverified",
+        "note": "The title ships serialized assets, but no bound voice asset and no verified no-op reconstruction were inspected.",
+        "source": "sigh-depot",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "additional_sources": [
+          "sigh-dev",
+          "nani-providers"
+        ],
+        "evidence": "unverified",
+        "source": "sigh-depot",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "additional_sources": [
+          "sigh-dev",
+          "nani-providers"
+        ],
+        "evidence": "unverified",
+        "source": "sigh-depot",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "additional_sources": [
+          "sigh-dev",
+          "nani-providers"
+        ],
+        "evidence": "unverified",
+        "source": "sigh-depot",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "additional_sources": [
+          "sigh-dev",
+          "nani-providers"
+        ],
+        "evidence": "unverified",
+        "source": "sigh-depot",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "nani-characters",
+      "url": "https://naninovel.com/guide/characters"
+    },
+    {
+      "id": "nani-providers",
+      "url": "https://naninovel.com/guide/resource-providers"
+    },
+    {
+      "id": "nani-showcase",
+      "url": "https://naninovel.com/made-with/"
+    },
+    {
+      "id": "sigh-depot",
+      "url": "https://steamdb.info/depot/2025311/"
+    },
+    {
+      "id": "sigh-dev",
+      "url": "https://rascaldevworks.itch.io/sigh-of-the-abyss"
+    },
+    {
+      "id": "sigh-store",
+      "url": "https://store.steampowered.com/app/2025310/Sigh_of_the_Abyss/"
+    },
+    {
+      "id": "unverified",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    }
+  ],
+  "title": {
+    "display_name": "Sigh of the Abyss",
+    "distribution": "steam",
+    "edition": "Steam Windows release",
+    "game_id": "sigh-of-the-abyss",
+    "platform": "pc-windows"
+  }
+}

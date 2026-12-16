@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sparking-shallot-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3693250",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sparking-shallot-steam-3693250",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sparking-shallot"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3693250/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sparking-shallot-steam-3693250",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sparking-shallot-fact-origin",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sparking-shallot"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3693250/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "origin",
+        "type": "term"
+      },
+      "text_en": "Shallot crosses over as the protagonist of the mobile game Legends."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sparking-shallot",
+    "level": "work",
+    "parents": [
+      "sparking-shallot-setting",
+      "sparking-shallot-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3693250/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sparking-shallot-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sparking-shallot-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3693250/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "sparking-zero",
+    "franchises": [
+      "dragon-ball"
+    ],
+    "id": "sparking-shallot",
+    "lines": [
+      "sparking-shallot-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3693250/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3693250/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sparking! ZERO - Shallot (Legends)",
+    "year": 2025
+  }
+}

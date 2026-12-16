@@ -1,0 +1,267 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_scope": "localized world sound",
+      "install_root": "data_win64/worlds/san_francisco",
+      "locale_ids": {
+        "de": "german",
+        "en": "english",
+        "es-419": "mexican",
+        "es-ES": "spanish",
+        "fr": "french",
+        "it": "italian",
+        "ja": "japanese",
+        "pt-BR": "brazilian",
+        "ru": "russian"
+      },
+      "media_pattern": "soundbinary/{id}.wem",
+      "media_scope": "observed in English patch audio",
+      "path_pattern": "san_francisco_sound_{locale_id}.{fat,dat}"
+    },
+    "lip_face_data": {
+      "face_asset_members": [
+        "generated/databases/generic/facialposedefinition.lib"
+      ]
+    },
+    "text": {
+      "archive_member_pattern": "languages/{game_language}/oasisstrings.rml",
+      "archive_stem": "data_win64/common",
+      "format": "Oasis RML"
+    },
+    "video_with_audio": {
+      "archive_member_patterns": [
+        "graphics/bink/**/*.bik"
+      ],
+      "archive_stem": "data_win64/videos",
+      "format": "Bink"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bin/WatchDogs2.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "447040"
+      }
+    ]
+  },
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "wd2-steam",
+        "url": "https://store.steampowered.com/app/447040/?l=english&cc=us"
+      },
+      {
+        "ref": "wd2-bin",
+        "url": "https://steamdb.info/depot/447041/"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "wd2-settings",
+        "url": "https://steamcommunity.com/app/447040/discussions/1/2966146418289449971/"
+      },
+      {
+        "ref": "wd2-files",
+        "url": "https://github.com/gibbed/WatchDogs2-File-Lists"
+      },
+      {
+        "ref": "wd2-main",
+        "url": "https://steamdb.info/depot/447042/"
+      },
+      {
+        "ref": "wd2-en",
+        "url": "https://steamdb.info/depot/447044/"
+      },
+      {
+        "ref": "wd2-online",
+        "url": "https://store.ubisoft.com/eu/watch-dogs-2/574dc08e29e12341518b4567.html?lang=default"
+      },
+      {
+        "ref": "wd2-fr",
+        "url": "https://steamdb.info/depot/447045/history/"
+      },
+      {
+        "ref": "wd2-it",
+        "url": "https://steamdb.info/depot/447046/"
+      },
+      {
+        "ref": "wd2-de",
+        "url": "https://steamdb.info/depot/447047/subs/"
+      },
+      {
+        "ref": "wd2-es-419",
+        "url": "https://steamdb.info/depot/447048/"
+      },
+      {
+        "ref": "wd2-ja",
+        "url": "https://steamdb.info/depot/523271/apps/"
+      },
+      {
+        "ref": "wd2-pt-br",
+        "url": "https://steamdb.info/depot/523270/manifests/"
+      },
+      {
+        "ref": "wd2-ru",
+        "url": "https://steamdb.info/depot/447049/"
+      },
+      {
+        "ref": "disrupt-archives",
+        "url": "https://pkg.go.dev/github.com/wrenchcore/disrupt"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:disrupt",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "wd2-en",
+      "id": "empty-root-english-sound",
+      "summary": "English depot sound_english.dat is 0 bytes. The world sound pair is populated."
+    }
+  ],
+  "locales": {
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "nl",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "es-419"
+    ],
+    "switching": {
+      "independent_text_voice": true,
+      "menu": "Settings / Audio and Language",
+      "text": "Written Language",
+      "voice": "Spoken Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "cs",
+      "nl",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ru",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "reason": "easy_anti_cheat",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "watch-dogs-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "disrupt-archives",
+      "url": "https://pkg.go.dev/github.com/wrenchcore/disrupt"
+    },
+    {
+      "id": "wd2-bin",
+      "url": "https://steamdb.info/depot/447041/"
+    },
+    {
+      "id": "wd2-de",
+      "url": "https://steamdb.info/depot/447047/subs/"
+    },
+    {
+      "id": "wd2-en",
+      "url": "https://steamdb.info/depot/447044/"
+    },
+    {
+      "id": "wd2-es-419",
+      "url": "https://steamdb.info/depot/447048/"
+    },
+    {
+      "id": "wd2-files",
+      "url": "https://github.com/gibbed/WatchDogs2-File-Lists"
+    },
+    {
+      "id": "wd2-fr",
+      "url": "https://steamdb.info/depot/447045/history/"
+    },
+    {
+      "id": "wd2-it",
+      "url": "https://steamdb.info/depot/447046/"
+    },
+    {
+      "id": "wd2-ja",
+      "url": "https://steamdb.info/depot/523271/apps/"
+    },
+    {
+      "id": "wd2-main",
+      "url": "https://steamdb.info/depot/447042/"
+    },
+    {
+      "id": "wd2-online",
+      "url": "https://store.ubisoft.com/eu/watch-dogs-2/574dc08e29e12341518b4567.html?lang=default"
+    },
+    {
+      "id": "wd2-pt-br",
+      "url": "https://steamdb.info/depot/523270/manifests/"
+    },
+    {
+      "id": "wd2-ru",
+      "url": "https://steamdb.info/depot/447049/"
+    },
+    {
+      "id": "wd2-settings",
+      "url": "https://steamcommunity.com/app/447040/discussions/1/2966146418289449971/"
+    },
+    {
+      "id": "wd2-steam",
+      "url": "https://store.steampowered.com/app/447040/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Watch Dogs 2",
+    "game_id": "watch-dogs-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

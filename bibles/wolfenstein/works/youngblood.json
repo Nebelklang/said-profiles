@@ -1,0 +1,224 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "youngblood-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1057810",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-youngblood-steam-1057810",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "youngblood"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1057810/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-youngblood-steam-1057810",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "youngblood-fact-interval",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "youngblood"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/wolfenstein-youngblood/9PHFTS44F99K"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "interval",
+        "type": "term"
+      },
+      "text_en": "Nineteen years separate this story from The New Colossus."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "youngblood-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "youngblood"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/en-us/games/store/wolfenstein-youngblood/c421zx7rcg0w"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "Jess and Soph are twins trained by their father BJ."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "youngblood-fact-disappearance",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "youngblood"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/wolfenstein-youngblood/9PHFTS44F99K"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "disappearance",
+        "type": "term"
+      },
+      "text_en": "Blazkowicz vanishes after a mission in occupied Paris."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "youngblood-fact-base",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "youngblood"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/en-us/games/store/wolfenstein-youngblood/c421zx7rcg0w"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "base",
+        "type": "term"
+      },
+      "text_en": "The sisters operate from the Paris catacombs."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "youngblood-international-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1056960",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-youngblood-steam-1056960",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "youngblood"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1056960/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-youngblood-steam-1056960",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "youngblood",
+    "level": "work",
+    "parents": [
+      "youngblood-setting",
+      "youngblood-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1056960/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "youngblood-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "youngblood-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1057810/"
+        },
+        "status": "confirmed",
+        "title_en": "Wolfenstein: Youngblood (German Steam release)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "youngblood-international-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1056960/"
+        },
+        "status": "confirmed",
+        "title_en": "Wolfenstein: Youngblood (International Steam release)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "wolfenstein"
+    ],
+    "id": "youngblood",
+    "lines": [
+      "youngblood-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1056960/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1056960/"
+    },
+    "status": "confirmed",
+    "title_en": "Wolfenstein: Youngblood",
+    "year": 2019
+  }
+}

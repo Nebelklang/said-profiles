@@ -1,0 +1,167 @@
+{
+  "entries": [
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-jackson-sam",
+      "kind": "world_fact",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "film-fellowship-2001"
+      },
+      "source": {
+        "url": "https://www.mckellen.com/cinema/lotr/credits.htm"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:sam",
+        "type": "term"
+      },
+      "value": "character:sam"
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-jackson-merry",
+      "kind": "world_fact",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "film-fellowship-2001"
+      },
+      "source": {
+        "url": "https://www.mckellen.com/cinema/lotr/credits.htm"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:merry",
+        "type": "term"
+      },
+      "value": "character:merry"
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-jackson-pippin",
+      "kind": "world_fact",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "film-fellowship-2001"
+      },
+      "source": {
+        "url": "https://www.mckellen.com/cinema/lotr/credits.htm"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:pippin",
+        "type": "term"
+      },
+      "value": "character:pippin"
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-jackson-strider",
+      "kind": "world_fact",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "film-fellowship-2001"
+      },
+      "source": {
+        "url": "https://www.mckellen.com/cinema/lotr/credits.htm"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:strider",
+        "type": "term"
+      },
+      "value": "character:aragorn"
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "layer-film-fellowship-2001",
+    "level": "work",
+    "parents": [
+      "continuity-jackson-screen",
+      "line-jackson-films"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "film-fellowship-2001"
+      ]
+    },
+    "source": {
+      "url": "https://www.hbomax.com/de/de/movie/cc028130-b24d-48b1-97ad-78cc38011625"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "continuity-jackson-screen"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "film-fellowship-2001-theatrical",
+        "label_en": "Theatrical cut",
+        "source": {
+          "url": "https://shop.plaionpictures.com/der-herr-der-ringe-die-spielfilm-trilogie-4k-uhd"
+        },
+        "status": "confirmed"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "film-fellowship-2001-extended",
+        "label_en": "Extended Edition",
+        "source": {
+          "url": "https://play.google.com/store/movies/details/The_Lord_of_The_Rings_The_Fellowship_of_the_Ring_E?hl=en_IE&id=C7F5FuxJ0Dk.P"
+        },
+        "status": "confirmed",
+        "year": 2002
+      },
+      {
+        "cuts": {
+          "extended": "film-fellowship-2001-extended",
+          "theatrical": "film-fellowship-2001-theatrical"
+        },
+        "evidence": "source_backed",
+        "id": "film-fellowship-2001-uhd-2020",
+        "label_en": "4K remaster",
+        "release_date": "2020-12-01",
+        "release_region": "US",
+        "source": {
+          "url": "https://thedigitalbits.com/columns/bill-hunt/my-two-cents/item/2324-100720-0900"
+        },
+        "status": "candidate",
+        "year": 2020
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "middle-earth"
+    ],
+    "id": "film-fellowship-2001",
+    "lines": [
+      "line-jackson-films"
+    ],
+    "medium": "film",
+    "release_order": 1,
+    "release_order_evidence": "inference",
+    "release_order_scope": "line-jackson-films",
+    "source": {
+      "url": "https://www.hbomax.com/de/de/movie/cc028130-b24d-48b1-97ad-78cc38011625"
+    },
+    "status": "confirmed",
+    "title_en": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001
+  }
+}

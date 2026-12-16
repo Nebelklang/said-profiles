@@ -1,0 +1,670 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "containers": null,
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "corroboration": [
+          "HK-DEPOT"
+        ],
+        "source": "HK-STORE",
+        "source_refs": [
+          "hk_voice"
+        ]
+      },
+      "locales": {
+        "de": {
+          "evidence": "source_backed",
+          "locale_basis": "Storefront German full-audio flag",
+          "source": [
+            "HK-STORE"
+          ]
+        },
+        "en": {
+          "evidence": "source_backed",
+          "locale_basis": "Storefront English full-audio flag",
+          "source": [
+            "HK-STORE"
+          ]
+        }
+      },
+      "note": "English and German are examples of storefront full-audio flags. Neither entry identifies a per-locale speech bank, sample map, codec, rate or channels.",
+      "voice_kind": "nonlexical character vocalizations (reported)"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "classification": "unverified",
+        "confidence": "unknown",
+        "source": "HK-DEPOT",
+        "source_refs": []
+      },
+      "note": "No title-specific face-track format or mapping was established."
+    },
+    "subtitles": {
+      "container_ref": "assets.text",
+      "evidence": {
+        "assessment": "source_supported",
+        "classification": "source_backed",
+        "corroboration": [
+          "HK-HOOK"
+        ],
+        "source": "HK-STORE",
+        "source_refs": [
+          "hk_hook"
+        ]
+      },
+      "note": "The Steam store lists subtitles for English and German. Whether subtitle, dialogue panel and other text resolve through the same lookup in this build remains open."
+    },
+    "text": {
+      "addressing": "sheet and key",
+      "containers": [
+        {
+          "format": "Unity TextAsset sheets (.txt)",
+          "object_pattern": "EN_*.txt"
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "corroboration": [
+          "HK-HOOK"
+        ],
+        "source": "HK-DEPOT",
+        "source_refs": [
+          "hk_api",
+          "hk_hook"
+        ]
+      },
+      "locations": [
+        {
+          "evidence": "source_backed",
+          "kind": "localization runtime assembly",
+          "path": "hollow_knight_Data/Managed/TeamCherry.Localization.dll",
+          "source": [
+            "HK-DEPOT"
+          ]
+        },
+        {
+          "evidence": "source_backed",
+          "kind": "community lookup hook",
+          "name": "ModHooks.LanguageGetHook",
+          "note": "The API exposes key and sheet lookup. Exact support for this Windows build remains open.",
+          "source": [
+            "HK-HOOK",
+            "HK-API"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": null,
+      "evidence": {
+        "assessment": "unverified",
+        "classification": "unverified",
+        "confidence": "unknown",
+        "source": "HK-DEPOT",
+        "source_refs": []
+      },
+      "note": "The manifest lists a cinematics assembly. VideoClip objects, formats, track counts and cutscene audio bindings remain unknown."
+    }
+  },
+  "build_identity": {
+    "evidence": "source_backed",
+    "file_size_patterns": [
+      {
+        "display_size": "656.50 KiB",
+        "evidence": "source_backed",
+        "path": "hollow_knight.exe",
+        "source": [
+          "HK-DEPOT"
+        ]
+      },
+      {
+        "display_size": "22.00 KiB",
+        "evidence": "source_backed",
+        "path": "hollow_knight_Data/Managed/TeamCherry.Localization.dll",
+        "source": [
+          "HK-DEPOT"
+        ]
+      },
+      {
+        "display_size": "29.46 MiB",
+        "evidence": "source_backed",
+        "path": "hollow_knight_Data/resources.assets",
+        "source": [
+          "HK-DEPOT"
+        ]
+      }
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Path and rounded size patterns are public identification hints. No complete installation tree manifest or content fingerprint was computed.",
+    "related_release": {
+      "evidence": "source_backed",
+      "kind": "publisher_patch_version_context",
+      "note": "Publisher label for the immediately preceding build 22525154; the exact in-player version string for 22529139 remains unknown.",
+      "source": "HK-PATCH",
+      "value": "1.5.12620"
+    },
+    "required_relative_paths": [
+      "hollow_knight.exe",
+      "hollow_knight_Data/Managed/Assembly-CSharp.dll",
+      "hollow_knight_Data/Managed/TeamCherry.Localization.dll",
+      "hollow_knight_Data/resources.assets"
+    ],
+    "source": [
+      "HK-DEPOT",
+      "HK-BUILD"
+    ],
+    "version_markers": [
+      {
+        "evidence": "source_backed",
+        "kind": "steam_build_id",
+        "source": "HK-DEPOT",
+        "value": "22529139"
+      },
+      {
+        "evidence": "source_backed",
+        "kind": "steam_windows_depot_manifest",
+        "source": "HK-DEPOT",
+        "value": "257781644874438846"
+      }
+    ]
+  },
+  "containers": [
+    {
+      "evidence": "source_backed",
+      "format": "unity-serialized-file-and-sidecars",
+      "note": "Manifest entries establish container presence. Object types and localization or speech membership remain unknown.",
+      "paths": [
+        "hollow_knight_Data/resources.assets",
+        "hollow_knight_Data/resources.assets.resS",
+        "hollow_knight_Data/resources.resource",
+        "hollow_knight_Data/sharedassets0.assets"
+      ],
+      "source": [
+        "HK-DEPOT",
+        "U-BUILD"
+      ]
+    }
+  ],
+  "engine": {
+    "evidence": "inference",
+    "runtime": null,
+    "scripting_backend": "Mono",
+    "source": [
+      "HK-DEPOT",
+      "U-BACKEND"
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://hk-modding.github.io/api/api/Modding.ModHooks.html"
+      },
+      {
+        "url": "https://steamdb.info/depot/367521/"
+      },
+      {
+        "url": "https://radiance.synthagen.net/apidocs/Hooks.html"
+      },
+      {
+        "url": "https://steamcommunity.com/app/367520/discussions/0/2592234299527790022/"
+      },
+      {
+        "url": "https://hallowspeak.com/about/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/367520/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "mod-version",
+      "severity": "high",
+      "source": [
+        "HK-DEPOT",
+        "HK-API"
+      ],
+      "summary": "The inspected Modding API release targets another game version."
+    },
+    {
+      "evidence": "inference",
+      "id": "audio-locales",
+      "severity": "high",
+      "source": [
+        "HK-STORE",
+        "HK-DEPOT"
+      ],
+      "summary": "Storefront language-feature flags do not identify individual speech assets."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "classification": "unverified",
+      "confidence": "unknown",
+      "corroboration": [
+        "HK-HOOK"
+      ],
+      "source": "HK-STORE",
+      "source_refs": [
+        "hk_menu"
+      ]
+    },
+    "mechanism": "In-game language selection; exact menu path varies by report.",
+    "note": "Resolve the in-game setting, persistence and fallback in the exact build."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_367520"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_367520"
+        ]
+      },
+      "voice": {
+        "assessment": "inference",
+        "confidence": "community_reported",
+        "source_refs": [
+          "hk_voice",
+          "store_367520"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ko",
+      "zh-Hans",
+      "it",
+      "pt-BR",
+      "ru",
+      "ja",
+      "zh-Hant"
+    ],
+    "switching": "In-game language selection; exact menu path varies by report.",
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ko",
+      "zh-Hans",
+      "it",
+      "pt-BR",
+      "ru",
+      "ja",
+      "zh-Hant"
+    ],
+    "voice_note": "The same store classification appears for every text locale. Character vocalizations are reported as invented sounds; distinct per-language recordings remain unconfirmed."
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "classification": "source_backed",
+      "confidence": "community_reported",
+      "corroboration": [
+        "HK-API"
+      ],
+      "source": "HK-HOOK",
+      "source_refs": [
+        "hk_api",
+        "hk_hook"
+      ]
+    },
+    "non_destructive": true,
+    "note": "The inspected upstream v77 release targets 1.5.78.11833. Exact loader compatibility for Steam build 22529139 remains unknown.",
+    "requires_repack": false,
+    "strategy": "Hollow Knight Modding API language lookup hook, conditional on matching loader support"
+  },
+  "profile_id": "hollow-knight-steam-windows",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "HK-STORE",
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT",
+          "HK-HOOK"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT",
+          "HK-HOOK"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT",
+          "HK-HOOK"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT",
+          "HK-HOOK"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT",
+          "HK-HOOK"
+        ],
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "HK-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "HK-API",
+      "url": "https://github.com/hk-modding/api/releases"
+    },
+    {
+      "id": "HK-BUILD",
+      "url": "https://steamdb.info/patchnotes/22529139/"
+    },
+    {
+      "id": "HK-DEPOT",
+      "url": "https://steamdb.info/depot/367521/"
+    },
+    {
+      "id": "HK-HOOK",
+      "url": "https://hk-modding.github.io/api/api/Modding.ModHooks.html#Modding_ModHooks_LanguageGetHook"
+    },
+    {
+      "id": "HK-PATCH",
+      "url": "https://steamdb.info/patchnotes/22525154/"
+    },
+    {
+      "id": "HK-STORE",
+      "url": "https://store.steampowered.com/app/367520/Hollow_Knight/"
+    },
+    {
+      "id": "U-BACKEND",
+      "url": "https://docs.unity.cn/6000.0/Documentation/Manual/scripting-backends.html"
+    },
+    {
+      "id": "U-BUILD",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-content-output.html"
+    },
+    {
+      "id": "hk_api",
+      "url": "https://hk-modding.github.io/api/api/Modding.ModHooks.html"
+    },
+    {
+      "id": "hk_depot",
+      "url": "https://steamdb.info/depot/367521/"
+    },
+    {
+      "id": "hk_hook",
+      "url": "https://radiance.synthagen.net/apidocs/Hooks.html"
+    },
+    {
+      "id": "hk_menu",
+      "url": "https://steamcommunity.com/app/367520/discussions/0/2592234299527790022/"
+    },
+    {
+      "id": "hk_voice",
+      "url": "https://hallowspeak.com/about/"
+    },
+    {
+      "id": "store_367520",
+      "url": "https://store.steampowered.com/app/367520/?l=english"
+    }
+  ],
+  "sources": {
+    "HK-API": {
+      "publisher": "Hollow Knight Modding API contributors",
+      "title": "Hollow Knight Modding API release list",
+      "url": "https://github.com/hk-modding/api/releases"
+    },
+    "HK-BUILD": {
+      "publisher": "SteamDB",
+      "title": "Hollow Knight build 22529139, 27 March 2026",
+      "url": "https://steamdb.info/patchnotes/22529139/"
+    },
+    "HK-DEPOT": {
+      "publisher": "SteamDB",
+      "title": "Windows depot 367521, manifest 257781644874438846",
+      "url": "https://steamdb.info/depot/367521/"
+    },
+    "HK-HOOK": {
+      "publisher": "Hollow Knight Modding API contributors",
+      "title": "Hollow Knight Modding API, ModHooks",
+      "url": "https://hk-modding.github.io/api/api/Modding.ModHooks.html#Modding_ModHooks_LanguageGetHook"
+    },
+    "HK-PATCH": {
+      "publisher": "Team Cherry, mirrored by SteamDB",
+      "title": "Patch Version 1.5.12620 Now Live",
+      "url": "https://steamdb.info/patchnotes/22525154/"
+    },
+    "HK-STORE": {
+      "publisher": "Team Cherry / Valve",
+      "title": "Hollow Knight Steam store listing",
+      "url": "https://store.steampowered.com/app/367520/Hollow_Knight/"
+    },
+    "U-BACKEND": {
+      "publisher": "Unity",
+      "title": "Scripting backends",
+      "url": "https://docs.unity.cn/6000.0/Documentation/Manual/scripting-backends.html"
+    },
+    "U-BUILD": {
+      "publisher": "Unity",
+      "title": "Content output of a build",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-content-output.html"
+    }
+  },
+  "title": {
+    "display_name": "Hollow Knight",
+    "distribution": "steam",
+    "edition": "Public Steam retail build 22529139",
+    "evidence": "source_backed",
+    "game_id": "hollow-knight",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "source": [
+      "HK-STORE",
+      "HK-DEPOT",
+      "HK-BUILD"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

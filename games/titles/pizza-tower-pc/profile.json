@@ -1,0 +1,250 @@
+{
+  "assets": {
+    "audio_nonvoice": {
+      "containers": [
+        {
+          "evidence": {
+            "source": [
+              "p_depot"
+            ]
+          },
+          "format": "fmod_studio_bank",
+          "paths": [
+            "sound/Desktop/Master.bank",
+            "sound/Desktop/Master.strings.bank",
+            "sound/Desktop/music.bank",
+            "sound/Desktop/sfx.bank"
+          ]
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "definition_path_template": "lang/{stem}.def",
+          "evidence": {
+            "source": [
+              "p_depot",
+              "p_loader"
+            ]
+          },
+          "format": "pizza_tower_language_txt",
+          "locale_stems": {
+            "de": "gr",
+            "en": "english",
+            "es-419": "latam",
+            "es-ES": "spa",
+            "fr": "fr",
+            "it": "it",
+            "ja": "jp",
+            "ko": "kr",
+            "pt-BR": "br",
+            "ru": "ru",
+            "zh-Hans": "sc",
+            "zh-Hant": "tc"
+          },
+          "path_template": "lang/{stem}.txt"
+        }
+      ],
+      "graphics": {
+        "evidence": {
+          "source": [
+            "p_depot",
+            "p_update"
+          ]
+        },
+        "paths": [
+          "lang/graphics/*.json",
+          "lang/graphics/*.png",
+          "lang/fonts/*.ttf"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "p_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "PizzaTower.exe",
+      "data.win"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 2231451
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "6913777767294465277"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Nintendo Switch port."
+      },
+      "evidence": {
+        "source": [
+          "p_port"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "p_depot"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "p_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "p_audio",
+        "url": "https://www.pcgamingwiki.com/wiki/Pizza_tower"
+      },
+      {
+        "ref": "p_depot",
+        "url": "https://steamdb.info/depot/2231451/"
+      },
+      {
+        "ref": "p_loader",
+        "url": "https://github.com/TekkaGB/PizzaOven"
+      },
+      {
+        "ref": "p_menu",
+        "url": "https://pizzatower.fandom.com/wiki/The_Languages_Update"
+      },
+      {
+        "ref": "p_port",
+        "url": "https://www.nintendo.com/us/store/products/pizza-tower-switch/"
+      },
+      {
+        "ref": "p_store",
+        "url": "https://store.steampowered.com/app/2231450/Pizza_Tower/"
+      },
+      {
+        "ref": "p_update",
+        "url": "https://steamcommunity.com/app/2231450/announcements/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamemaker",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "source": [
+          "p_update"
+        ]
+      },
+      "id": "partial_graphics",
+      "summary": "Localized graphics cover a subset of text-bearing art."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "source": [
+        "p_store",
+        "p_audio"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "source": [
+          "p_menu"
+        ]
+      },
+      "mechanism": "settings_game_language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "delta_targets": [
+      "data.win",
+      "sound/Desktop/*.bank"
+    ],
+    "evidence": {
+      "source": [
+        "p_loader"
+      ]
+    },
+    "strategy": "pizza_oven_loose_text_or_xdelta",
+    "text_target": "lang/"
+  },
+  "profile_id": "pizza-tower-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "p_audio",
+      "url": "https://www.pcgamingwiki.com/wiki/Pizza_tower"
+    },
+    {
+      "id": "p_depot",
+      "url": "https://steamdb.info/depot/2231451/"
+    },
+    {
+      "id": "p_loader",
+      "url": "https://github.com/TekkaGB/PizzaOven"
+    },
+    {
+      "id": "p_menu",
+      "url": "https://pizzatower.fandom.com/wiki/The_Languages_Update"
+    },
+    {
+      "id": "p_port",
+      "url": "https://www.nintendo.com/us/store/products/pizza-tower-switch/"
+    },
+    {
+      "id": "p_store",
+      "url": "https://store.steampowered.com/app/2231450/Pizza_Tower/"
+    },
+    {
+      "id": "p_update",
+      "url": "https://steamcommunity.com/app/2231450/announcements/"
+    }
+  ],
+  "title": {
+    "display_name": "Pizza Tower",
+    "game_id": "pizza-tower",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

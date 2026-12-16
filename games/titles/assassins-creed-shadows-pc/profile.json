@@ -1,0 +1,214 @@
+{
+  "assets": {
+    "audio_voice": {
+      "base_archive_locales_observed": [
+        "en",
+        "ja",
+        "pt-BR"
+      ],
+      "base_archive_patterns": [
+        "DataPC_boot_sound_{locale_id}.forge",
+        "DataPC_Japan_sound_{locale_id}.forge"
+      ],
+      "format": "Forge sound archive",
+      "locale_ids": {
+        "de": "ger",
+        "en": "eng",
+        "es-ES": "spa",
+        "fr": "fre",
+        "it": "ita",
+        "ja": "jap",
+        "pt-BR": "bra"
+      },
+      "patch_archive_patterns": [
+        "DataPC_boot_sound_{locale_id}_patch_*.forge",
+        "DataPC_Japan_sound_{locale_id}_patch_*.forge"
+      ]
+    },
+    "subtitles": {
+      "shared_with": "text"
+    },
+    "text": {
+      "format": "LOC"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "WebM",
+          "paths": [
+            "videos/*.webm"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ACShadows.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "3159330"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate PS5 and Xbox Series builds."
+      },
+      "id": "consoles"
+    },
+    {
+      "differences": {
+        "note": "Separate Apple silicon build."
+      },
+      "id": "mac"
+    }
+  ],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "shadows-steam",
+        "url": "https://store.steampowered.com/app/3159330/?l=english&cc=us"
+      },
+      {
+        "ref": "shadows-main",
+        "url": "https://steamdb.info/depot/3159331/"
+      },
+      {
+        "ref": "shadows-settings",
+        "url": "https://www.ubisoft.com/en-ca/help/assassins-creed-shadows/gameplay/article/changing-language-options-in-assassins-creed-shadows/000111203?origin=middle"
+      },
+      {
+        "ref": "shadows-immersive",
+        "url": "https://news.ubisoft.com/pt-br/article/2I6Uf8rJ88RGBvlBunxYq3/assassins-creed-shadows-5-things-to-do-first"
+      },
+      {
+        "ref": "shadows-audio",
+        "url": "https://media.gdcvault.com/gdc2025/Slides/Angelot_Bender_Hoff_AssassinsCreed_Shadows_Music.pdf#page=36"
+      },
+      {
+        "ref": "shadows-pt",
+        "url": "https://steamdb.info/depot/3159337/"
+      },
+      {
+        "ref": "shadows-greek",
+        "url": "https://www.nexusmods.com/assassinscreedshadows/mods/266?tab=description"
+      },
+      {
+        "ref": "anvil-tool",
+        "url": "https://www.nexusmods.com/assassinscreedmirage/mods/103?tab=docs"
+      },
+      {
+        "ref": "shadows-store",
+        "url": "https://store.ubisoft.com/us/assassins-creed-shadows/660e5a03fbff4e2940488bcd.html?lang=en_U"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:anvil",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitles": "same_as_text",
+    "switching": {
+      "additional_voice_download": true,
+      "immersive_mode": {
+        "menu": "Audio / General / Immersive Mode",
+        "speech": "character language, mainly Japanese or Portuguese"
+      },
+      "independent_text_voice": true,
+      "subtitles": "Options / Audio / Subtitle Language",
+      "text": "Options / Interface / Interface Language",
+      "voice": "Options / Audio / Voice Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "pl"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "example": "DataPC_boot_patch_03.forge",
+    "requires_repack": true,
+    "scope": "documented UI/subtitle mod",
+    "strategy": "additional_patch_forge"
+  },
+  "profile_id": "assassins-creed-shadows-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "anvil-tool",
+      "url": "https://www.nexusmods.com/assassinscreedmirage/mods/103?tab=docs"
+    },
+    {
+      "id": "shadows-audio",
+      "url": "https://media.gdcvault.com/gdc2025/Slides/Angelot_Bender_Hoff_AssassinsCreed_Shadows_Music.pdf#page=36"
+    },
+    {
+      "id": "shadows-greek",
+      "url": "https://www.nexusmods.com/assassinscreedshadows/mods/266?tab=description"
+    },
+    {
+      "id": "shadows-immersive",
+      "url": "https://news.ubisoft.com/pt-br/article/2I6Uf8rJ88RGBvlBunxYq3/assassins-creed-shadows-5-things-to-do-first"
+    },
+    {
+      "id": "shadows-main",
+      "url": "https://steamdb.info/depot/3159331/"
+    },
+    {
+      "id": "shadows-pt",
+      "url": "https://steamdb.info/depot/3159337/"
+    },
+    {
+      "id": "shadows-settings",
+      "url": "https://www.ubisoft.com/en-ca/help/assassins-creed-shadows/gameplay/article/changing-language-options-in-assassins-creed-shadows/000111203?origin=middle"
+    },
+    {
+      "id": "shadows-steam",
+      "url": "https://store.steampowered.com/app/3159330/?l=english&cc=us"
+    },
+    {
+      "id": "shadows-store",
+      "url": "https://store.ubisoft.com/us/assassins-creed-shadows/660e5a03fbff4e2940488bcd.html?lang=en_U"
+    }
+  ],
+  "title": {
+    "display_name": "Assassin's Creed Shadows",
+    "game_id": "assassins-creed-shadows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

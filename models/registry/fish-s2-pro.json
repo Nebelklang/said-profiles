@@ -1,0 +1,112 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "natural_language_inline_tags",
+          "emotion",
+          "prosody",
+          "speaker_turn_tags",
+          "streaming"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/fishaudio/s2-pro"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors",
+            "pth"
+          ],
+          "output": "waveform",
+          "output_hz": 44100
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2603.08823"
+        },
+        {
+          "url": "https://huggingface.co/fishaudio/s2-pro/tree/main"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "same_codes_as": "drama-3",
+          "scope": "publisher_metadata"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/api/models/fishaudio/drama-3"
+        },
+        {
+          "url": "https://huggingface.co/api/models/fishaudio/s2-pro"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "Fish Speech"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/fishaudio/s2-pro"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "gpu": "H200",
+            "rtf": 0.195,
+            "ttfa_ms_approx": 100
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://huggingface.co/fishaudio/s2-pro"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "used_by_documented_path"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2603.08823"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "fish-s2-pro",
+  "schema": "said.model.registry.v1"
+}

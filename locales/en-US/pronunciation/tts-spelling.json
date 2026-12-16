@@ -1,0 +1,285 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "checkpoint",
+            "written": "checkpoint"
+          }
+        ],
+        "operation": "keep_written_form",
+        "when": "unchanged_english_word"
+      },
+      "id": "en-us-tts-spelling-unchanged-word",
+      "source": {
+        "url": "https://docs.nvidia.com/nemo-framework/user-guide/25.02/nemotoolkit/nlp/text_normalization/wfst/wfst_text_normalization.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "N P C",
+            "written": "NPC"
+          }
+        ],
+        "operation": "spaced_letter_names_from_acronym_entry",
+        "supporting_sources": [
+          {
+            "url": "https://learn.microsoft.com/style-guide/acronyms"
+          }
+        ],
+        "when": "known_initialism"
+      },
+      "id": "en-us-tts-spelling-initialism-spacing",
+      "source": {
+        "url": "https://isl.iar.kit.edu/downloads/DA_LucasCzech.pdf#page=92"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "aitch pee",
+            "written": "HP"
+          }
+        ],
+        "operation": "use_en_us_letter_name_alias",
+        "supporting_sources": [
+          {
+            "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+          }
+        ],
+        "when": "initialism_repeatedly_misread"
+      },
+      "id": "en-us-tts-spelling-initialism-respelling",
+      "source": {
+        "url": "https://isl.iar.kit.edu/downloads/DA_LucasCzech.pdf#page=92"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "P S five",
+            "written": "PS5"
+          }
+        ],
+        "operation": "space_letter_names_and_spell_number",
+        "supporting_sources": [
+          {
+            "url": "https://isl.iar.kit.edu/downloads/DA_LucasCzech.pdf#page=92"
+          }
+        ],
+        "when": "explicit_alphanumeric_brand"
+      },
+      "id": "en-us-tts-spelling-letter-number",
+      "source": {
+        "url": "https://www.playstation.com/en-us/playstation-history/2020-ps5-ps-vr2/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ping",
+            "written": "PNG"
+          }
+        ],
+        "operation": "use_spoken_alias_if_needed",
+        "supporting_sources": [
+          {
+            "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+          }
+        ],
+        "when": "known_word_acronym"
+      },
+      "id": "en-us-tts-spelling-word-acronym",
+      "source": {
+        "url": "https://learn.microsoft.com/style-guide/acronyms"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "sequel server",
+            "written": "SQL server"
+          }
+        ],
+        "operation": "match_context_before_substitution",
+        "supporting_sources": [
+          {
+            "url": "https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Abbreviations/faq0087.html"
+          }
+        ],
+        "when": "ambiguous_alias"
+      },
+      "id": "en-us-tts-spelling-context-scope",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "<|phoneme_start|>B EY1 S<|phoneme_end|>!",
+            "written": "bass!"
+          }
+        ],
+        "operation": "keep_punctuation_outside_phoneme_tag",
+        "when": "adjacent_punctuation"
+      },
+      "id": "en-us-tts-spelling-punctuation",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/english"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "one point zero point two",
+            "written": "1.0.2"
+          }
+        ],
+        "operation": "use_numbers_or_symbols_rule",
+        "when": "known_number_or_symbol_semantics"
+      },
+      "id": "en-us-tts-spelling-typed-numeric",
+      "source": {
+        "url": "https://docs.nvidia.com/nemo-framework/user-guide/25.02/nemotoolkit/nlp/text_normalization/wfst/wfst_text_normalization.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "written": "KI"
+          }
+        ],
+        "operation": "review",
+        "when": "no_matching_context"
+      },
+      "id": "en-us-tts-spelling-ambiguous-token",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "<|phoneme_start|>kjuː<|phoneme_end|>",
+            "written": "queue"
+          }
+        ],
+        "operation": "wrap_raw_ipa",
+        "supporting_sources": [
+          {
+            "url": "https://docs.fish.audio/features/text-to-speech/drama-3"
+          }
+        ],
+        "syntax": "<|phoneme_start|>{phonemes}<|phoneme_end|>",
+        "when": "drama-3_english_single_word_ipa"
+      },
+      "id": "en-us-tts-spelling-drama3-ipa",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/english"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "<|phoneme_start|>M AE1 NG G AH0<|phoneme_end|>",
+            "written": "manga"
+          }
+        ],
+        "operation": "wrap_space_separated_arpabet_with_stress",
+        "supporting_sources": [
+          {
+            "url": "https://docs.fish.audio/features/text-to-speech/drama-3"
+          }
+        ],
+        "syntax": "<|phoneme_start|>{phonemes}<|phoneme_end|>",
+        "when": "drama-3_english_single_word_cmu_arpabet"
+      },
+      "id": "en-us-tts-spelling-drama3-arpabet",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/english"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "<|phoneme_start|>D IH0 V AY1 S<|phoneme_end|>",
+            "written": "device"
+          }
+        ],
+        "operation": "vowel_stress_0_unstressed_1_primary_2_secondary",
+        "when": "english_arpabet"
+      },
+      "id": "en-us-tts-spelling-drama3-stress",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/english"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "local runtime"
+          }
+        ],
+        "operation": "review",
+        "supporting_sources": [
+          {
+            "url": "https://docs.fish.audio/features/text-to-speech/drama-3"
+          }
+        ],
+        "when": "local_build_version_and_voice"
+      },
+      "id": "en-us-tts-spelling-local-drama3-marker",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/english"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "three centimeters",
+            "written": "3 cm"
+          }
+        ],
+        "operation": "spoken_text_alias",
+        "when": "marker_runtime_unverified"
+      },
+      "id": "en-us-tts-spelling-phoneme-fallback",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "en-US",
+  "schema": "said.locale.pronunciation.v1"
+}

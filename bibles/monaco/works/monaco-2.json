@@ -1,0 +1,138 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "monaco-2-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1063030",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-monaco-2-steam-1063030",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "monaco-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1063030/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-monaco-2-steam-1063030",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "monaco-2-fact-return",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "monaco-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1063030/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "return",
+        "type": "term"
+      },
+      "text_en": "An international crew returns to Monaco."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "monaco-2-fact-selection",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "monaco-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1063030/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "selection",
+        "type": "term"
+      },
+      "text_en": "The group draws from eight playable characters and can change members mid-mission."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "monaco-2",
+    "level": "work",
+    "parents": [
+      "monaco-2-setting",
+      "monaco-2-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1063030/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "monaco-2-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "monaco-2-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1063030/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Monaco 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "monaco"
+    ],
+    "id": "monaco-2",
+    "lines": [
+      "monaco-2-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1063030/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1063030/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Monaco 2",
+    "year": 2025
+  }
+}

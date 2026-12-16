@@ -1,0 +1,840 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "scene_string_id_to_locVoiceoverMap_to_wem_path",
+      "container": "WEM in ARCHIVE",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-map",
+          "cp-sound"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-de",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_de_voice.archive"
+          ]
+        },
+        "en": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_en_voice.archive"
+          ]
+        },
+        "es-ES": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-es-ES",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_es-es_voice.archive"
+          ]
+        },
+        "fr": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-fr",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_fr_voice.archive"
+          ]
+        },
+        "it": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-it",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_it_voice.archive"
+          ]
+        },
+        "ja": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-ja",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ja_voice.archive"
+          ]
+        },
+        "ko": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-ko",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ko_voice.archive"
+          ]
+        },
+        "pl": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-pl",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_pl_voice.archive"
+          ]
+        },
+        "pt-BR": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-pt-BR",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_pt_voice.archive"
+          ]
+        },
+        "ru": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-ru",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ru_voice.archive"
+          ]
+        },
+        "zh-Hans": {
+          "container": "WEM in ARCHIVE",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp-zh-Hans",
+              "cp-sound"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_zh-cn_voice.archive"
+          ]
+        }
+      },
+      "note": "Join the same stringId through locVoiceoverMap to the female or male WEM resource path. The codec is per asset.",
+      "paths": [
+        "archive/pc/content/"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "Scene lip animation references"
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-lip"
+        ]
+      },
+      "note": "Scene and lip-link wiring is separate from changing the WEM. Retail per-locale payload paths are unverified."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "CR2W JsonResource (subtitle map and entries)",
+          "paths": [
+            "archive/pc/content/lang_en_text.archive",
+            "archive/pc/content/lang_de_text.archive"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-map",
+          "cp-find",
+          "depot-cp"
+        ]
+      },
+      "note": "The subtitle map points to entry resources; entries use stringId."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "CR2W JsonResource (onscreen entries)",
+          "paths": [
+            "archive/pc/content/lang_en_text.archive",
+            "archive/pc/content/lang_de_text.archive"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-loc",
+          "cp-map",
+          "depot-cp"
+        ]
+      },
+      "locales": {
+        "ar": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ar_text.archive"
+          ]
+        },
+        "cs": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_cs_text.archive"
+          ]
+        },
+        "de": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_de_text.archive"
+          ]
+        },
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_en_text.archive"
+          ]
+        },
+        "es-419": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_es-mx_text.archive"
+          ]
+        },
+        "es-ES": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_es-es_text.archive"
+          ]
+        },
+        "fr": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_fr_text.archive"
+          ]
+        },
+        "hu": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_hu_text.archive"
+          ]
+        },
+        "it": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_it_text.archive"
+          ]
+        },
+        "ja": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ja_text.archive"
+          ]
+        },
+        "ko": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ko_text.archive"
+          ]
+        },
+        "pl": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_pl_text.archive"
+          ]
+        },
+        "pt-BR": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_pt_text.archive"
+          ]
+        },
+        "ru": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ru_text.archive"
+          ]
+        },
+        "th": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_th_text.archive"
+          ]
+        },
+        "tr": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_tr_text.archive"
+          ]
+        },
+        "uk": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_ua_text.archive"
+          ]
+        },
+        "zh-Hans": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_zh-cn_text.archive"
+          ]
+        },
+        "zh-Hant": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-cp"
+            ]
+          },
+          "paths": [
+            "archive/pc/content/lang_zh-tw_text.archive"
+          ]
+        }
+      },
+      "note": "Cooked UI entries use a stable text key. JSON export is an editing representation."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "Bink",
+          "paths": [
+            "archive/pc/content/basegame_5_video.archive"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-sound",
+          "cp-cli",
+          "depot-cp"
+        ]
+      },
+      "note": "Tool documentation confirms Bink playback; localized track mapping is unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cp-redmod",
+        "depot-cp"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "bin/x64/Cyberpunk2077.exe",
+      "archive/pc/content/"
+    ],
+    "store_app_id": "1091500"
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "English text example is archive/pc/ep1/lang_en_text.archive. DLC speech ships separately from the base depots."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-loc",
+          "steam-cyberpunk2077"
+        ]
+      },
+      "id": "phantom-liberty"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://wiki.redmodding.org/wolvenkit/wolvenkit-cli/usage/video-and-audio-files-cli"
+      },
+      {
+        "url": "https://wiki.redmodding.org/cyberpunk-2077-modding/modding-guides/sound/finding-an-audio-file"
+      },
+      {
+        "url": "https://hlky.github.io/cyberpunk-quest-authoring/scenes/external-vo-wem-and-lipsync.html"
+      },
+      {
+        "url": "https://wiki.redmodding.org/cyberpunk-2077-modding/modding-guides/everything-else/how-i-uwu-transformed-cyberpunk-2077s-localization"
+      },
+      {
+        "url": "https://hlky.github.io/cyberpunk-quest-authoring/reference/resource-map.html"
+      },
+      {
+        "url": "https://cdn-l-cyberpunk.cdprojektred.com/REDmod-docs.pdf"
+      },
+      {
+        "url": "https://wiki.redmodding.org/wolvenkit/wolvenkit-app/usage/video-and-audio"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091501/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091506/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091507/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091504/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091505/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091508/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1460470/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091502/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1460471/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091503/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1091509/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1091500/?l=english&cc=us"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:redengine",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-map"
+        ]
+      },
+      "id": "subtitle-map-leaf",
+      "severity": "medium",
+      "summary": "Subtitle maps, entry files and voice maps are separate resources."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cp-loc"
+        ]
+      },
+      "id": "base-expansion-scope",
+      "severity": "medium",
+      "summary": "Base and expansion English text live in separate archives."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-cyberpunk2077"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "th",
+      "zh-Hant",
+      "tr",
+      "uk"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "th",
+      "zh-Hant",
+      "tr",
+      "uk"
+    ],
+    "switching": "Use the Steam game Language property when exposed for this PC build. Exact in-game controls are unverified.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-language"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "th",
+      "zh-Hant",
+      "tr",
+      "uk"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cp-redmod"
+      ]
+    },
+    "non_destructive": true,
+    "note": "Use mods/<mod-id>/archives/ with REDmod enabled. Legacy archive/pc/mod also loads; conflicting archive edits can depend on load order.",
+    "requires_repack": true,
+    "strategy": "redmod_separate_mod"
+  },
+  "profile_id": "cyberpunk-2077-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cp-cli",
+      "url": "https://wiki.redmodding.org/wolvenkit/wolvenkit-cli/usage/video-and-audio-files-cli"
+    },
+    {
+      "id": "cp-find",
+      "url": "https://wiki.redmodding.org/cyberpunk-2077-modding/modding-guides/sound/finding-an-audio-file"
+    },
+    {
+      "id": "cp-lip",
+      "url": "https://hlky.github.io/cyberpunk-quest-authoring/scenes/external-vo-wem-and-lipsync.html"
+    },
+    {
+      "id": "cp-loc",
+      "url": "https://wiki.redmodding.org/cyberpunk-2077-modding/modding-guides/everything-else/how-i-uwu-transformed-cyberpunk-2077s-localization"
+    },
+    {
+      "id": "cp-map",
+      "url": "https://hlky.github.io/cyberpunk-quest-authoring/reference/resource-map.html"
+    },
+    {
+      "id": "cp-redmod",
+      "url": "https://cdn-l-cyberpunk.cdprojektred.com/REDmod-docs.pdf"
+    },
+    {
+      "id": "cp-sound",
+      "url": "https://wiki.redmodding.org/wolvenkit/wolvenkit-app/usage/video-and-audio"
+    },
+    {
+      "id": "depot-cp",
+      "url": "https://steamdb.info/depot/1091501/"
+    },
+    {
+      "id": "depot-cp-de",
+      "url": "https://steamdb.info/depot/1091506/"
+    },
+    {
+      "id": "depot-cp-es-ES",
+      "url": "https://steamdb.info/depot/1091507/"
+    },
+    {
+      "id": "depot-cp-fr",
+      "url": "https://steamdb.info/depot/1091504/"
+    },
+    {
+      "id": "depot-cp-it",
+      "url": "https://steamdb.info/depot/1091505/"
+    },
+    {
+      "id": "depot-cp-ja",
+      "url": "https://steamdb.info/depot/1091508/"
+    },
+    {
+      "id": "depot-cp-ko",
+      "url": "https://steamdb.info/depot/1460470/"
+    },
+    {
+      "id": "depot-cp-pl",
+      "url": "https://steamdb.info/depot/1091502/"
+    },
+    {
+      "id": "depot-cp-pt-BR",
+      "url": "https://steamdb.info/depot/1460471/"
+    },
+    {
+      "id": "depot-cp-ru",
+      "url": "https://steamdb.info/depot/1091503/"
+    },
+    {
+      "id": "depot-cp-zh-Hans",
+      "url": "https://steamdb.info/depot/1091509/"
+    },
+    {
+      "id": "steam-cyberpunk2077",
+      "url": "https://store.steampowered.com/app/1091500/?l=english&cc=us"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Cyberpunk 2077",
+    "edition": "Base game (Steam Windows)",
+    "game_id": "cyberpunk-2077",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "source_refs": [
+      "steam-cyberpunk2077"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

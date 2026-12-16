@@ -1,0 +1,127 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use the entry’s spaced French letter names in synthesis text.",
+        "examples": [
+          {
+            "spoken": "u ès bé",
+            "written": "USB"
+          },
+          {
+            "spoken": "dé èl cé",
+            "written": "DLC"
+          }
+        ],
+        "when": "French initialism read as letters"
+      },
+      "id": "fr-tts-letter-names",
+      "source": {
+        "url": "https://ealn.u-bordeaux-montaigne.fr/fr/preparer/creer-ses-ressources/accessibilite-des-ressources.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve the meaning and full token span before substitution. Keep original display text.",
+        "examples": [
+          {
+            "spoken": "L’i a réagit.",
+            "written": "L’IA réagit."
+          },
+          {
+            "spoken": "Version un point zéro point deux.",
+            "written": "Version 1.0.2."
+          }
+        ],
+        "when": "Acronym, brand or number with competing senses"
+      },
+      "id": "fr-tts-context",
+      "source": {
+        "url": "https://dictionnaire-academie.fr/article/QDL079"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use a short French spelling cue aligned to the selected IPA. Preserve accents and avoid adding punctuation within a word.",
+        "examples": [
+          {
+            "spoken": "loute",
+            "written": "loot"
+          },
+          {
+            "spoken": "strime",
+            "written": "stream"
+          },
+          {
+            "spoken": "skine",
+            "written": "skin"
+          }
+        ],
+        "when": "French-integrated loan and unstable literal reading"
+      },
+      "id": "fr-tts-loan",
+      "source": {
+        "url": "https://www.dictionnaire-academie.fr/prononciationAPI.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Keep the source spelling and apply the English IPA target in the language-matched voice span.",
+        "examples": [
+          {
+            "spoken": "gameplay",
+            "written": "gameplay"
+          }
+        ],
+        "when": "Explicit English delivery"
+      },
+      "id": "fr-tts-switch-language",
+      "source": {
+        "url": "https://dictionary.cambridge.org/pronunciation/english/gameplay"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use IPA for comparison and keep the synthesis text in ordinary script.",
+        "examples": [
+          {
+            "ipa": "kɔsplɛ",
+            "spoken": "cosplay",
+            "written": "cosplay"
+          }
+        ],
+        "when": "Pronunciation review"
+      },
+      "id": "fr-tts-ipa",
+      "source": {
+        "url": "https://www.dictionnaire-academie.fr/prononciationAPI.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Use documented literal alias entries. Match complete spans upstream when a substring would collide.",
+        "examples": [
+          {
+            "key": "USB",
+            "type": "alias",
+            "value": "u ès bé"
+          }
+        ],
+        "when": "Fish Audio hosted API pronunciation_dictionary"
+      },
+      "id": "fr-tts-fish-alias",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech.md"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "fr-FR",
+  "schema": "said.locale.pronunciation.v1"
+}

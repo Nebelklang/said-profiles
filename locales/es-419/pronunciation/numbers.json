@@ -1,0 +1,688 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "dieciséis",
+            "written": "16"
+          },
+          {
+            "spoken": "veintitrés",
+            "written": "23"
+          },
+          {
+            "spoken": "treinta y uno",
+            "written": "31"
+          },
+          {
+            "spoken": "cien",
+            "written": "100"
+          },
+          {
+            "spoken": "ciento uno",
+            "written": "101"
+          }
+        ],
+        "rule": "Read as a cardinal. Use cien at 100 and ciento in 101–199.",
+        "when": "Quantity or count"
+      },
+      "id": "es-419-number-cardinal",
+      "source": {
+        "url": "https://www.rae.es/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "veintiún puntos",
+            "written": "21 puntos"
+          },
+          {
+            "spoken": "veintiuna vidas",
+            "written": "21 vidas"
+          },
+          {
+            "spoken": "doscientas monedas",
+            "written": "200 monedas"
+          },
+          {
+            "spoken": "un intento",
+            "written": "1 intento"
+          },
+          {
+            "spoken": "una vida",
+            "written": "1 vida"
+          }
+        ],
+        "when": "Cardinal modifies a noun"
+      },
+      "id": "es-419-number-agreement",
+      "source": {
+        "url": "https://www.rae.es/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "mil",
+            "written": "1 000"
+          },
+          {
+            "spoken": "un millón de puntos",
+            "written": "1 000 000 puntos"
+          },
+          {
+            "spoken": "un millón uno",
+            "written": "1 000 001"
+          },
+          {
+            "spoken": "mil millones",
+            "written": "1 000 000 000"
+          },
+          {
+            "spoken": "un billón",
+            "written": "1 000 000 000 000"
+          }
+        ],
+        "rule": "Use mil at 1,000. Use long-scale billón at 10^12. Insert de after an exact multiple of millón or billón before the counted noun.",
+        "when": "Thousands or exact multiples of million and larger scale nouns"
+      },
+      "id": "es-419-number-scales",
+      "source": {
+        "url": "https://www.rae.es/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres punto cero cinco",
+            "written": "3.05"
+          },
+          {
+            "spoken": "tres coma cero cinco",
+            "written": "3,05"
+          }
+        ],
+        "rule": "Parse the locale's decimal and grouping symbols before verbalization. Read the integer and decimal marker, then read the fractional field digit by digit.",
+        "when": "Decimal with known input locale"
+      },
+      "id": "es-419-number-decimal",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/50/by_type/numbers.symbols.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "1,234"
+          },
+          {
+            "written": "1.234"
+          }
+        ],
+        "rule": "Resolve separator from the input context.",
+        "when": "No input-locale or field metadata and separator could indicate grouping"
+      },
+      "id": "es-419-number-decimal-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/50/by_type/numbers.symbols.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "menos siete",
+            "written": "−7"
+          },
+          {
+            "spoken": "más cinco",
+            "written": "+5"
+          }
+        ],
+        "rule": "Read sign before the magnitude.",
+        "when": "Explicit unary sign"
+      },
+      "id": "es-419-number-signed",
+      "source": {
+        "url": "https://www.rae.es/dpd/s%C3%ADmbolo"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres por diez a la menos cuatro",
+            "written": "3 × 10⁻⁴"
+          }
+        ],
+        "rule": "Read exponent as a signed cardinal.",
+        "when": "Scientific notation in technical speech"
+      },
+      "id": "es-419-number-scientific",
+      "source": {
+        "url": "https://www.bipm.org/en/web/guest/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "media taza",
+            "written": "1/2 taza"
+          },
+          {
+            "spoken": "tres cuartos",
+            "written": "3/4"
+          },
+          {
+            "spoken": "dos tercios",
+            "written": "2/3"
+          }
+        ],
+        "rule": "Use fractional names when their sense is known. Agree with a following unit.",
+        "when": "Fraction quantity"
+      },
+      "id": "es-419-number-fraction",
+      "source": {
+        "url": "https://www.rae.es/dpd/fraccionarios"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "primero",
+            "written": "1.º"
+          },
+          {
+            "spoken": "primer nivel",
+            "written": "1.er nivel"
+          },
+          {
+            "spoken": "tercer puesto",
+            "written": "3.er puesto"
+          },
+          {
+            "spoken": "tercera ronda",
+            "written": "3.ª ronda"
+          },
+          {
+            "spoken": "undécimo",
+            "written": "11.º"
+          },
+          {
+            "spoken": "duodécima",
+            "written": "12.ª"
+          }
+        ],
+        "rule": "Agree with noun gender. Apocopate primero and tercero before a masculine singular noun.",
+        "when": "Number indicates rank or position"
+      },
+      "id": "es-419-number-ordinal",
+      "source": {
+        "url": "https://www.rae.es/dpd/ordinales"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "nivel veintiuno",
+            "written": "nivel 21"
+          },
+          {
+            "spoken": "código cero cero siete",
+            "written": "código 007"
+          }
+        ],
+        "rule": "Read a quantity-free label as a cardinal.",
+        "when": "Level, room or numbered label with meaningful zero padding or established title reading"
+      },
+      "id": "es-419-number-identifier",
+      "source": {
+        "url": "https://www.rae.es/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ocho de diciembre de dos mil veintiséis",
+            "written": "2026-12-08"
+          },
+          {
+            "spoken": "primero de mayo de dos mil veintiséis",
+            "written": "01/05/2026"
+          }
+        ],
+        "rule": "Read day, month, then year. Either primero or uno is valid for day one, with primero preferred in much of America.",
+        "when": "Date with known input order or unambiguous ISO YYYY-MM-DD"
+      },
+      "id": "es-419-number-date",
+      "source": {
+        "url": "https://www.rae.es/dpd/fecha"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "05/06/2026"
+          }
+        ],
+        "rule": "Resolve day/month order before reading.",
+        "when": "Slash date with two viable input orders and unknown source locale"
+      },
+      "id": "es-419-number-date-ambiguous",
+      "source": {
+        "url": "https://www.rae.es/dpd/fecha"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "la una de la tarde",
+            "written": "1:00 p. m."
+          },
+          {
+            "spoken": "las siete y cuarto de la mañana",
+            "written": "7:15 a. m."
+          },
+          {
+            "spoken": "las siete y media de la tarde",
+            "written": "7:30 p. m."
+          },
+          {
+            "spoken": "mediodía",
+            "written": "12:00 p. m."
+          },
+          {
+            "spoken": "medianoche",
+            "written": "12:00 a. m."
+          }
+        ],
+        "rule": "Read time as an hour and minutes. Use la for una and las for other hours.",
+        "when": "Clock time with daypart"
+      },
+      "id": "es-419-number-time-12h",
+      "source": {
+        "url": "https://www.rae.es/dpd/hora"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "las dieciocho horas",
+            "written": "18:00"
+          },
+          {
+            "spoken": "las dieciocho horas con cinco minutos",
+            "written": "18:05"
+          }
+        ],
+        "rule": "Read hour and minutes in 24-hour form when schedule precision is required.",
+        "when": "24-hour spoken schedule"
+      },
+      "id": "es-419-number-time-24h",
+      "source": {
+        "url": "https://www.rae.es/dpd/hora"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un minuto y cinco segundos",
+            "written": "01:05"
+          },
+          {
+            "spoken": "nueve segundos",
+            "written": "00:09"
+          }
+        ],
+        "rule": "Speak minute and second units.",
+        "when": "Explicit elapsed or countdown timer with declared units"
+      },
+      "id": "es-419-number-timer",
+      "source": {
+        "url": "https://www.rae.es/dpd/hora"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un peso mexicano con cinco centavos",
+            "written": "MXN 1.05"
+          },
+          {
+            "spoken": "dos dólares estadounidenses con cincuenta centavos",
+            "written": "USD 2.50"
+          },
+          {
+            "spoken": "un euro con un céntimo",
+            "written": "EUR 1,01"
+          },
+          {
+            "spoken": "quinientos pesos chilenos",
+            "written": "CLP 500"
+          }
+        ],
+        "rule": "Use currency unit or minor unit with grammatical agreement.",
+        "when": "Price or balance with recognized currency"
+      },
+      "id": "es-419-number-money",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "$30"
+          }
+        ],
+        "rule": "Resolve ISO 4217 code before reading the currency unit.",
+        "when": "Currency symbol shared by multiple currencies and no currency context"
+      },
+      "id": "es-419-number-money-unresolved",
+      "source": {
+        "url": "https://www.six-group.com/en/blog/currency-codes.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un kilogramo",
+            "written": "1 kg"
+          },
+          {
+            "spoken": "dos metros",
+            "written": "2 m"
+          },
+          {
+            "spoken": "quince milisegundos",
+            "written": "15 ms"
+          },
+          {
+            "spoken": "sesenta hercios",
+            "written": "60 Hz"
+          },
+          {
+            "spoken": "cinco voltios",
+            "written": "5 V"
+          },
+          {
+            "spoken": "diez metros por segundo",
+            "written": "10 m/s"
+          },
+          {
+            "spoken": "tres metros cuadrados",
+            "written": "3 m²"
+          },
+          {
+            "spoken": "doce grados Celsius",
+            "written": "12 °C"
+          },
+          {
+            "spoken": "noventa grados",
+            "written": "90°"
+          }
+        ],
+        "rule": "Expand each unit.",
+        "when": "Physical measurement with known unit symbol"
+      },
+      "id": "es-419-number-units",
+      "source": {
+        "url": "https://www.bipm.org/en/web/guest/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ocho megabytes",
+            "written": "8 MB"
+          },
+          {
+            "spoken": "ocho megabits",
+            "written": "8 Mb"
+          },
+          {
+            "spoken": "diez mebibytes",
+            "written": "10 MiB"
+          },
+          {
+            "spoken": "cien megabits por segundo",
+            "written": "100 Mb/s"
+          }
+        ],
+        "when": "Data size or throughput with declared unit"
+      },
+      "id": "es-419-number-data-units",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cero por ciento",
+            "written": "0 %"
+          },
+          {
+            "spoken": "veinticinco por ciento",
+            "written": "25 %"
+          },
+          {
+            "spoken": "cien por ciento",
+            "written": "100 %"
+          }
+        ],
+        "rule": "Read number plus por ciento. For 100%, cien por ciento is common in America.",
+        "when": "Percentage"
+      },
+      "id": "es-419-number-percent",
+      "source": {
+        "url": "https://www.rae.es/dpd/porcentaje"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres puntos porcentuales",
+            "written": "3 pp"
+          }
+        ],
+        "rule": "Read points as units of difference.",
+        "when": "Difference in percentage rates"
+      },
+      "id": "es-419-number-percentage-points",
+      "source": {
+        "url": "https://www.rae.es/dpd/porcentaje"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "fáinal fántasi siete",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "capítulo cuatro",
+            "written": "Capítulo IV"
+          }
+        ],
+        "rule": "Resolve the full title first. If the title has no approved override, read the numeral as a cardinal series number.",
+        "when": "Canonical Roman numeral used as a title installment identifier"
+      },
+      "id": "es-419-number-roman-series",
+      "source": {
+        "url": "https://www.rae.es/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "siglo veintiuno",
+            "written": "siglo XXI"
+          },
+          {
+            "spoken": "Enrique octavo",
+            "written": "Enrique VIII"
+          },
+          {
+            "spoken": "Luis catorce",
+            "written": "Luis XIV"
+          }
+        ],
+        "rule": "For centuries I–X use cardinal or ordinal, with ordinal in formal usage. For later centuries use cardinal. In regnal names use ordinal below ten, allow either for ten, and use cardinal above ten.",
+        "when": "Roman numeral names a century, monarch or pope"
+      },
+      "id": "es-419-number-roman-period",
+      "source": {
+        "url": "https://www.rae.es/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "uno punto cero punto dos",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "dos punto diez punto cero",
+            "written": "2.10.0"
+          }
+        ],
+        "rule": "Read the components individually as cardinals with punto at boundaries.",
+        "when": "Version field with dot-delimited components"
+      },
+      "id": "es-419-number-version",
+      "source": {
+        "url": "https://semver.org/lang/es/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres a uno",
+            "written": "3:1"
+          },
+          {
+            "spoken": "cero a cero",
+            "written": "0-0"
+          },
+          {
+            "spoken": "dos a dos",
+            "written": "2:2"
+          }
+        ],
+        "rule": "Maintain source order and read cardinals separated by a.",
+        "when": "Two sides' score in a result field"
+      },
+      "id": "es-419-number-score",
+      "source": {
+        "url": "https://www.univision.com/shows/bundesliga/leverkusen-3-1-bayern-munich-goles-y-resumen-completo-jornada-20-bundesliga-video"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres a uno",
+            "written": "3:1"
+          }
+        ],
+        "rule": "Read the two components with a unless the field specifies another expression.",
+        "when": "Ratio field or numeric comparison explicitly labeled as a proportion"
+      },
+      "id": "es-419-number-ratio",
+      "source": {
+        "url": "https://www.rae.es/dpd/barra"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "3:01"
+          }
+        ],
+        "rule": "Resolve score, clock, elapsed time, ratio or reference from metadata.",
+        "when": "Colon-separated pair with unknown role"
+      },
+      "id": "es-419-number-colon-ambiguous",
+      "source": {
+        "url": "https://www.rae.es/dpd/hora"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "de diez a veinte milisegundos",
+            "written": "10–20 ms"
+          },
+          {
+            "spoken": "de dos a cinco jugadores",
+            "written": "2-5 jugadores"
+          }
+        ],
+        "rule": "Read as a range and pronounce a shared unit once where the scope is clear.",
+        "when": "Hyphen or dash joins measurement endpoints"
+      },
+      "id": "es-419-number-range",
+      "source": {
+        "url": "https://www.rae.es/dpd/guion"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "es-419",
+  "schema": "said.locale.pronunciation.v1"
+}

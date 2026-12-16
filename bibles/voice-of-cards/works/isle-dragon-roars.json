@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "isle-dragon-roars-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1113570",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-isle-dragon-roars-steam-1113570",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "isle-dragon-roars"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1113570/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-isle-dragon-roars-steam-1113570",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "isle-dragon-roars-fact-quest",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "isle-dragon-roars"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1113570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "quest",
+        "type": "term"
+      },
+      "text_en": "A self-proclaimed hero sets out to slay a dragon that has recently awakened."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "isle-dragon-roars-fact-narration",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "isle-dragon-roars"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1113570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "narration",
+        "type": "term"
+      },
+      "text_en": "A gamesmaster narrates the card-based adventure."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "isle-dragon-roars",
+    "level": "work",
+    "parents": [
+      "isle-dragon-roars-setting",
+      "isle-dragon-roars-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1113570/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "isle-dragon-roars-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "isle-dragon-roars-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1113570/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Voice of Cards: The Isle Dragon Roars (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "voice-of-cards"
+    ],
+    "id": "isle-dragon-roars",
+    "lines": [
+      "isle-dragon-roars-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1113570/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1113570/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Voice of Cards: The Isle Dragon Roars",
+    "year": 2021
+  }
+}

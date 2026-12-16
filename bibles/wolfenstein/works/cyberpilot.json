@@ -1,0 +1,186 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "cyberpilot-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1057820",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-cyberpilot-steam-1057820",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "cyberpilot"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1057820/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-cyberpilot-steam-1057820",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cyberpilot-fact-time",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cyberpilot"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP1003-CUSA13450_00-CPILOT0000000000"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "time",
+        "type": "term"
+      },
+      "text_en": "The VR story takes place in Paris in 1980."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cyberpilot-fact-side",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cyberpilot"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1056970/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "side",
+        "type": "term"
+      },
+      "text_en": "The local hacker assists the French resistance."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "cyberpilot-international-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1056970",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-cyberpilot-steam-1056970",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "cyberpilot"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1056970/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-cyberpilot-steam-1056970",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "cyberpilot",
+    "level": "work",
+    "parents": [
+      "cyberpilot-setting",
+      "cyberpilot-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1056970/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "cyberpilot-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "cyberpilot-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1057820/"
+        },
+        "status": "confirmed",
+        "title_en": "Wolfenstein: Cyberpilot (German Steam release)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "cyberpilot-international-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1056970/"
+        },
+        "status": "confirmed",
+        "title_en": "Wolfenstein: Cyberpilot (International Steam release)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "wolfenstein"
+    ],
+    "id": "cyberpilot",
+    "lines": [
+      "cyberpilot-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1056970/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1056970/"
+    },
+    "status": "confirmed",
+    "title_en": "Wolfenstein: Cyberpilot",
+    "year": 2019
+  }
+}

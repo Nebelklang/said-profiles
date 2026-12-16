@@ -1,0 +1,1385 @@
+{
+  "assets": {
+    "audio_voice": {
+      "additional_depot_locales": {
+        "zh-Hans": {
+          "container": "source-vpk",
+          "depot_id": 231,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl2-depot-231"
+            ]
+          },
+          "paths": [
+            "hl2/hl2_sound_vo_schinese_dir.vpk"
+          ]
+        },
+        "zh-Hant": {
+          "container": "source-vpk",
+          "depot_id": 230,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl2-depot-230"
+            ]
+          },
+          "paths": [
+            "hl2/hl2_sound_vo_tchinese_dir.vpk"
+          ]
+        }
+      },
+      "addressing": "Named Source soundscript or scene SPEAK event to resolved sound/vo/ path.",
+      "evidence": {
+        "claim": "source-supported",
+        "source": "hl2-app",
+        "source_refs": [
+          "hl2-base",
+          "hl2-en-vpk",
+          "hl2-app"
+        ],
+        "sources": [
+          "hl2-store",
+          "hl2-base",
+          "hl2-english-vo",
+          "hl2-german-vo",
+          "scene-runtime"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "vpk",
+          "depot_id": 228,
+          "entry_paths": [
+            "sound/vo/**/*.wav"
+          ],
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_german_dir.vpk"
+          ],
+          "source": "hl2-depot-228",
+          "sources": [
+            "hl2-german-vo"
+          ],
+          "steam_token": "german"
+        },
+        "en": {
+          "container": "vpk",
+          "depot_id": 221,
+          "entry_paths": [
+            "sound/vo/**/*.wav"
+          ],
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_english_dir.vpk"
+          ],
+          "source": "hl2-english-vo",
+          "steam_token": "english"
+        },
+        "es-ES": {
+          "container": "vpk",
+          "depot_id": 226,
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_spanish_dir.vpk"
+          ],
+          "source": "hl2-depot-226",
+          "steam_token": "spanish"
+        },
+        "fr": {
+          "container": "vpk",
+          "depot_id": 227,
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_french_dir.vpk"
+          ],
+          "source": "hl2-depot-227",
+          "steam_token": "french"
+        },
+        "it": {
+          "container": "vpk",
+          "depot_id": 232,
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_italian_dir.vpk"
+          ],
+          "source": "hl2-depot-232",
+          "steam_token": "italian"
+        },
+        "ko": {
+          "container": "vpk",
+          "depot_id": 229,
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_koreana_dir.vpk"
+          ],
+          "source": "hl2-depot-229",
+          "steam_token": "koreana"
+        },
+        "ru": {
+          "container": "vpk",
+          "depot_id": 225,
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_russian_dir.vpk"
+          ],
+          "source": "hl2-depot-225",
+          "steam_token": "russian"
+        },
+        "zh-Hans": {
+          "container": "vpk",
+          "depot_id": 231,
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_schinese_dir.vpk"
+          ],
+          "source": "hl2-depot-231",
+          "steam_token": "schinese"
+        },
+        "zh-Hant": {
+          "container": "vpk",
+          "depot_id": 230,
+          "evidence": "source_backed",
+          "paths": [
+            "hl2/hl2_sound_vo_tchinese_dir.vpk"
+          ],
+          "source": "hl2-depot-230",
+          "steam_token": "tchinese"
+        }
+      },
+      "member_roots": [
+        "sound/vo/"
+      ],
+      "note": "Locale entries cover the base campaign and point to VPK directory files. Episode One, Episode Two, Lost Coast and Anniversary commentary require their own inventories.",
+      "soundscripts": [
+        "hl2/scripts/game_sounds_manifest.txt",
+        "hl2/scripts/game_sounds*.txt"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "entry_paths": [
+            "scenes/scenes.image"
+          ],
+          "format": "source-1-scenes-image",
+          "paths": [
+            "hl2/hl2_pak_dir.vpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "inference",
+        "source": "hl2-scenes",
+        "source_refs": [
+          "source-face",
+          "hl2-ann"
+        ],
+        "sources": [
+          "srctools-choreo",
+          "sentence",
+          "hl2-vdat-report"
+        ]
+      },
+      "mechanism_ref": "source-choreography-and-phonemes",
+      "note": "Resolve the scene by its path checksum and inspect the associated speech asset for sentence timing. A community format report identifies the optional VDAT RIFF chunk in Half-Life 2 voice WAVE files."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "vccd",
+          "paths": [
+            "hl2/resource/closecaption_<language>.dat"
+          ]
+        },
+        {
+          "format": "valve-localization-txt",
+          "paths": [
+            "hl2/resource/closecaption_<language>.txt"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "hl2-base",
+        "source_refs": [
+          "hl2-base",
+          "source-cc"
+        ],
+        "sources": [
+          "steam-captions",
+          "caption-format"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "valve-localization-txt",
+          "paths": [
+            "hl2/resource/hl2_<language>.txt",
+            "hl2/resource/gameui_<language>.txt",
+            "hl2_complete/resource/merged_loc_all.txt"
+          ],
+          "token_profile": "valve-localization"
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "hl2-base",
+        "source_refs": [
+          "hl2-base",
+          "sdk13"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "hl2/media/*.bik",
+            "hl2_complete/media/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "hl2-windows",
+        "source_refs": [
+          "hl2-ann",
+          "hl2-base"
+        ],
+        "sources": [
+          "hl2-base",
+          "ffmpeg"
+        ]
+      },
+      "note": "Windows depot 222 lists startup, recap and teaser movies. Embedded streams, spoken audio and language selection require a local probe.",
+      "reference_paths": [
+        "hl2_complete/media/ep1_recap_bink_settings.txt",
+        "hl2_complete/media/startupvids.txt"
+      ],
+      "startup_playlist": "hl2/media/startupvids.txt"
+    }
+  },
+  "build_identity": {
+    "branch": "public",
+    "content_depot_ids": [
+      221
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "hl2-base",
+      "source_refs": [
+        "hl2-base",
+        "hl2-app",
+        "hl2-ann"
+      ],
+      "sources": [
+        "hl2-app",
+        "hl2-windows"
+      ]
+    },
+    "file_size_observations": [
+      {
+        "displayed_size": "111 B",
+        "evidence": "source_backed",
+        "path": "hl2/steam.inf",
+        "source": "hl2-base"
+      },
+      {
+        "displayed_size": "7.64 KiB",
+        "evidence": "source_backed",
+        "path": "hl2/hl2_pak_dir.vpk",
+        "source": "hl2-base"
+      },
+      {
+        "displayed_size": "124.09 KiB",
+        "evidence": "source_backed",
+        "path": "hl2.exe",
+        "source": "hl2-windows"
+      }
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_status": "candidate",
+    "note": "The metadata distinguishes the Anniversary layout from the pre-Anniversary steam_legacy branch. Required paths are candidate checks and do not by themselves identify a patch.",
+    "required_relative_paths": [
+      "hl2.exe",
+      "hl2/gameinfo.txt",
+      "hl2/steam.inf",
+      "hl2/hl2_pak_dir.vpk",
+      "hl2_complete/gameinfo.txt"
+    ],
+    "structure_hashes": [
+      {
+        "evidence": "unverified",
+        "kind": "relative_tree_manifest_sha256",
+        "note": "Paths and sizes only. A complete local install tree was not measured.",
+        "source": "hl2-base"
+      }
+    ],
+    "version_markers": [
+      {
+        "evidence": "source_backed",
+        "reference": "hl2-app",
+        "source": "Steam public branch build ID",
+        "value": "19307283"
+      },
+      {
+        "evidence": "source_backed",
+        "reference": "hl2-base",
+        "source": "Steam public content depot manifest ID",
+        "value": "4622516436473900521"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Public branch steam_legacy preserves the pre-20th Anniversary version. The Anniversary selector and Workshop behavior are branch-specific."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl2-ann"
+        ]
+      },
+      "id": "steam-legacy"
+    },
+    {
+      "assets": {
+        "audio_voice": {
+          "base_content_archive": {
+            "evidence": {
+              "claim": "source-supported",
+              "confidence": "documented_unverified",
+              "source_refs": [
+                "ep1-base"
+              ]
+            },
+            "paths": [
+              "episodic/ep1_pak_dir.vpk"
+            ]
+          },
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "ep1-base"
+            ]
+          },
+          "locales": {
+            "de": {
+              "container": "source-vpk",
+              "depot_id": 382,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-382"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_german_dir.vpk"
+              ]
+            },
+            "en": {
+              "container": "source-vpk",
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "ep1-vpk"
+                ]
+              },
+              "member_roots": [
+                "sound/vo/episode_1/"
+              ],
+              "paths": [
+                "episodic/ep1_pak_dir.vpk"
+              ]
+            },
+            "es-ES": {
+              "container": "source-vpk",
+              "depot_id": 384,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-384"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_spanish_dir.vpk"
+              ]
+            },
+            "fr": {
+              "container": "source-vpk",
+              "depot_id": 381,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "ep1-fr"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_french_dir.vpk"
+              ]
+            },
+            "it": {
+              "container": "source-vpk",
+              "depot_id": 388,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-388"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_italian_dir.vpk"
+              ]
+            },
+            "ko": {
+              "container": "source-vpk",
+              "depot_id": 385,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-385"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_koreana_dir.vpk"
+              ]
+            },
+            "ru": {
+              "container": "source-vpk",
+              "depot_id": 383,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-383"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_russian_dir.vpk"
+              ]
+            },
+            "th": null,
+            "zh-Hans": {
+              "container": "source-vpk",
+              "depot_id": 387,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-387"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_schinese_dir.vpk"
+              ]
+            },
+            "zh-Hant": {
+              "container": "source-vpk",
+              "depot_id": 386,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-386"
+                ]
+              },
+              "paths": [
+                "episodic/ep1_sound_vo_tchinese_dir.vpk"
+              ]
+            }
+          }
+        },
+        "lip_face_data": null,
+        "subtitles": {
+          "containers": [
+            {
+              "format": "source-caption-txt-dat",
+              "paths": [
+                "episodic/resource/closecaption_brazilian.dat",
+                "episodic/resource/closecaption_brazilian.txt",
+                "episodic/resource/closecaption_english.txt",
+                "episodic/resource/closecaption_english.dat"
+              ]
+            }
+          ],
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "ep1-base"
+            ]
+          },
+          "language_path_template": "episodic/resource/closecaption_<steam_language>.{txt,dat}"
+        },
+        "text": null,
+        "video_with_audio": null
+      },
+      "content_root": "episodic/",
+      "differences": {
+        "note": "Integrated into the Anniversary menu and retained as a standalone PC application."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl2-ann",
+          "ep1-store",
+          "ep1-base"
+        ]
+      },
+      "id": "episode-one",
+      "locales": {
+        "basis": "standalone Episode One Steam store feature matrix",
+        "evidence": {
+          "claim": "source-supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "ep1-store"
+          ]
+        },
+        "subtitles": null,
+        "text": [
+          "da",
+          "de",
+          "en",
+          "es-ES",
+          "fi",
+          "fr",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "no",
+          "pl",
+          "pt-PT",
+          "ru",
+          "sv",
+          "th",
+          "zh-Hans",
+          "zh-Hant"
+        ],
+        "voice": [
+          "de",
+          "en",
+          "es-ES",
+          "fr",
+          "it",
+          "ko",
+          "ru",
+          "th",
+          "zh-Hans",
+          "zh-Hant"
+        ]
+      },
+      "release_year": 2006,
+      "steam_app_id": 380
+    },
+    {
+      "assets": {
+        "audio_voice": {
+          "base_content_archive": {
+            "evidence": {
+              "claim": "source-supported",
+              "confidence": "documented_unverified",
+              "source_refs": [
+                "ep2-base"
+              ]
+            },
+            "paths": [
+              "ep2/ep2_pak_dir.vpk"
+            ]
+          },
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "ep2-base"
+            ]
+          },
+          "locales": {
+            "de": {
+              "container": "source-vpk",
+              "depot_id": 422,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-422"
+                ]
+              },
+              "paths": [
+                "ep2/ep2_sound_vo_german_dir.vpk"
+              ]
+            },
+            "en": {
+              "container": "source-vpk",
+              "evidence": {
+                "claim": "inference",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "ep2-vpk",
+                  "ep2-store"
+                ]
+              },
+              "member_roots": null,
+              "note": "The base VPK is the English inventory candidate. Per-campaign waveform bindings remain unresolved.",
+              "paths": [
+                "ep2/ep2_pak_dir.vpk"
+              ]
+            },
+            "es-ES": {
+              "container": "source-vpk",
+              "depot_id": 424,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-424"
+                ]
+              },
+              "paths": [
+                "ep2/ep2_sound_vo_spanish_dir.vpk"
+              ]
+            },
+            "fr": {
+              "container": "source-vpk",
+              "depot_id": 421,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "ep2-fr"
+                ]
+              },
+              "paths": [
+                "ep2/ep2_sound_vo_french_dir.vpk"
+              ]
+            },
+            "ru": {
+              "container": "source-vpk",
+              "depot_id": 423,
+              "evidence": {
+                "claim": "source-supported",
+                "confidence": "documented_unverified",
+                "source_refs": [
+                  "hl2-depot-423"
+                ]
+              },
+              "paths": [
+                "ep2/ep2_sound_vo_russian_dir.vpk"
+              ]
+            }
+          }
+        },
+        "lip_face_data": null,
+        "subtitles": {
+          "containers": [
+            {
+              "format": "source-caption-txt-dat",
+              "paths": [
+                "ep2/resource/closecaption_brazilian.dat",
+                "ep2/resource/closecaption_brazilian.txt",
+                "ep2/resource/closecaption_english.txt",
+                "ep2/resource/closecaption_english.dat"
+              ]
+            }
+          ],
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "ep2-base"
+            ]
+          },
+          "language_path_template": "ep2/resource/closecaption_<steam_language>.{txt,dat}"
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "vgui-localization-tokens",
+              "paths": [
+                "ep2/resource/ep2_english.txt"
+              ]
+            }
+          ],
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "ep2-base"
+            ]
+          }
+        },
+        "video_with_audio": null
+      },
+      "content_root": "ep2/",
+      "differences": {
+        "note": "Integrated into the Anniversary menu and retained as a standalone PC application."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl2-ann",
+          "ep2-store",
+          "ep2-base"
+        ]
+      },
+      "id": "episode-two",
+      "locales": {
+        "basis": "standalone Episode Two Steam store feature matrix",
+        "evidence": {
+          "claim": "source-supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "ep2-store"
+          ]
+        },
+        "subtitles": null,
+        "text": [
+          "da",
+          "de",
+          "en",
+          "es-ES",
+          "fi",
+          "fr",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "no",
+          "pl",
+          "pt-PT",
+          "ru",
+          "sv",
+          "zh-Hans",
+          "zh-Hant"
+        ],
+        "voice": [
+          "de",
+          "en",
+          "es-ES",
+          "fr",
+          "ru"
+        ]
+      },
+      "release_year": 2007,
+      "steam_app_id": 420
+    },
+    {
+      "differences": {
+        "note": "Additional campaign included with the Anniversary application and outside the requested Episode One and Episode Two asset inventory."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl2-ann"
+        ]
+      },
+      "id": "lost-coast"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": "hl2-app"
+    },
+    "runtime": "source-1"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/389/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/381/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/380/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/389/?vpk=85"
+      },
+      {
+        "url": "https://steamdb.info/depot/420/"
+      },
+      {
+        "url": "https://steamdb.info/depot/421/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/420/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/420/?vpk=99"
+      },
+      {
+        "url": "https://www.half-life.com/en/halflife2/20th"
+      },
+      {
+        "url": "https://steamdb.info/app/220/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/221/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/225/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/226/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/228/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/229/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/230/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/231/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/232/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/382/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/383/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/384/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/385/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/386/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/387/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/388/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/422/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/423/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/424/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/221/?vpk=20"
+      },
+      {
+        "url": "https://steamdb.info/depot/227/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/220/?l=english"
+      },
+      {
+        "url": "https://github.com/ValveSoftware/source-sdk-2013"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/73F2-8EEA-1113-69B2"
+      },
+      {
+        "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/server/baseflex.h"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "anniversary-shared-root",
+      "severity": "high",
+      "source": "hl2-mount-report",
+      "summary": "The shared Anniversary root and the active expansion can use different path IDs."
+    },
+    {
+      "evidence": "inference",
+      "id": "voice-cache",
+      "severity": "medium",
+      "source": "hl2-depot-228",
+      "summary": "The German voice depot ships a sound cache alongside its split voice package."
+    },
+    {
+      "evidence": "inference",
+      "id": "scene-and-sentence",
+      "severity": "high",
+      "source": "hl2-scenes",
+      "summary": "A scene image and speech phoneme data can define different timing layers."
+    }
+  ],
+  "language_switching": {
+    "caption_override": "cc_lang <language>",
+    "evidence": {
+      "sources": [
+        "steam-captions",
+        "hl2-app"
+      ]
+    },
+    "independent_captions_voice": true,
+    "mechanism": "steam_per_game_language_and_cc_lang_override",
+    "note": "Steam selects the title language and applicable depot. Valve Steam Support records a separate caption-language command for Half-Life 2. UI language independence from audio and current-branch precedence remain open."
+  },
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "hl2-store"
+      ]
+    },
+    "subtitles": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "caption_selection": {
+        "shared_finding": "source-caption-language",
+        "validation_scope": "Source SDK branch and confirm the selected retail campaign"
+      },
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ko",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "source-supported",
+      "source": "hl2-anniversary",
+      "source_refs": [
+        "hl2-ann"
+      ]
+    },
+    "library_relative_workshop_root": "steamapps/workshop/content/220/<item-id>/",
+    "load_order": null,
+    "note": "Valve supports Workshop replacements. An Anniversary runtime report shows distinct Workshop, map, root_mod and campaign paths.",
+    "path_evidence": {
+      "classification": "source_backed",
+      "confidence": "community_reported",
+      "source": "hl2-mount-report",
+      "sources": [
+        "source1-mount",
+        "hl2-custom-report"
+      ]
+    },
+    "paths": [
+      "hl2/custom/<folder>/",
+      "hl2/custom/<package>.vpk"
+    ],
+    "strategy": "anniversary_workshop_or_local_custom_overlay"
+  },
+  "profile_id": "half-life-2",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "hl2-english-vo",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "hl2-english-vo",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Try a shorter take.",
+        "source": "hl2-english-vo",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "hl2-english-vo",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Try a longer take.",
+        "source": "hl2-english-vo",
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "Rebuild an untouched package and compare the directory file and every numbered archive byte for byte.",
+        "source": "hl2-base",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Replace one member with an equally sized payload.",
+        "source": "hl2-base",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Replace one member with a shorter payload. Recheck offsets, lengths, integrity and the effective mount.",
+        "source": "hl2-base",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Replace an asset with an equivalent record layout.",
+        "source": "hl2-base",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Replace one member with a longer payload.",
+        "source": "hl2-base",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "caption-format",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/public/captioncompiler.h"
+    },
+    {
+      "id": "ffmpeg",
+      "url": "https://www.ffmpeg.org/general.html"
+    },
+    {
+      "id": "hl2-anniversary",
+      "url": "https://www.half-life.com/en/halflife2/20th"
+    },
+    {
+      "id": "hl2-app",
+      "url": "https://steamdb.info/app/220/depots/"
+    },
+    {
+      "id": "hl2-base",
+      "url": "https://steamdb.info/depot/221/"
+    },
+    {
+      "id": "hl2-depot-225",
+      "url": "https://steamdb.info/depot/225/"
+    },
+    {
+      "id": "hl2-depot-226",
+      "url": "https://steamdb.info/depot/226/"
+    },
+    {
+      "id": "hl2-depot-227",
+      "url": "https://steamdb.info/depot/227/"
+    },
+    {
+      "id": "hl2-depot-228",
+      "url": "https://steamdb.info/depot/228/"
+    },
+    {
+      "id": "hl2-depot-229",
+      "url": "https://steamdb.info/depot/229/"
+    },
+    {
+      "id": "hl2-depot-230",
+      "url": "https://steamdb.info/depot/230/"
+    },
+    {
+      "id": "hl2-depot-231",
+      "url": "https://steamdb.info/depot/231/"
+    },
+    {
+      "id": "hl2-depot-232",
+      "url": "https://steamdb.info/depot/232/"
+    },
+    {
+      "id": "hl2-english-vo",
+      "url": "https://steamdb.info/depot/221/?vpk=20"
+    },
+    {
+      "id": "hl2-german-vo",
+      "url": "https://steamdb.info/depot/228/?vpk=42"
+    },
+    {
+      "id": "hl2-mount-report",
+      "url": "https://github.com/ValveSoftware/Source-1-Games/issues/6673"
+    },
+    {
+      "id": "hl2-scenes",
+      "url": "https://steamdb.info/depot/221/?vpk=18"
+    },
+    {
+      "id": "hl2-store",
+      "url": "https://store.steampowered.com/app/220/HalfLife_2/"
+    },
+    {
+      "id": "hl2-vdat-report",
+      "url": "https://forum.csmania.ru/viewtopic.php?f=8&t=43274"
+    },
+    {
+      "id": "hl2-windows",
+      "url": "https://steamdb.info/depot/222/"
+    },
+    {
+      "id": "scene-runtime",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/game/server/sceneentity.cpp"
+    },
+    {
+      "id": "sentence",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/public/sentence.cpp"
+    },
+    {
+      "id": "source1-mount",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/game/mod_hl2mp/gameinfo.txt"
+    },
+    {
+      "id": "srctools-choreo",
+      "url": "https://srctools.readthedocs.io/en/latest/modules/choreo.html"
+    },
+    {
+      "id": "steam-captions",
+      "url": "https://help.steampowered.com/en/faqs/view/73F2-8EEA-1113-69B2"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "ep1-base",
+      "url": "https://steamdb.info/depot/389/apps/"
+    },
+    {
+      "id": "ep1-fr",
+      "url": "https://steamdb.info/depot/381/"
+    },
+    {
+      "id": "ep1-store",
+      "url": "https://store.steampowered.com/app/380/?l=english"
+    },
+    {
+      "id": "ep1-vpk",
+      "url": "https://steamdb.info/depot/389/?vpk=85"
+    },
+    {
+      "id": "ep2-base",
+      "url": "https://steamdb.info/depot/420/"
+    },
+    {
+      "id": "ep2-fr",
+      "url": "https://steamdb.info/depot/421/"
+    },
+    {
+      "id": "ep2-store",
+      "url": "https://store.steampowered.com/app/420/?l=english"
+    },
+    {
+      "id": "ep2-vpk",
+      "url": "https://steamdb.info/depot/420/?vpk=99"
+    },
+    {
+      "id": "hl2-ann",
+      "url": "https://www.half-life.com/en/halflife2/20th"
+    },
+    {
+      "id": "hl2-base",
+      "url": "https://steamdb.info/depot/221/apps/"
+    },
+    {
+      "id": "hl2-depot-225",
+      "url": "https://steamdb.info/depot/225/apps/"
+    },
+    {
+      "id": "hl2-depot-226",
+      "url": "https://steamdb.info/depot/226/apps/"
+    },
+    {
+      "id": "hl2-depot-228",
+      "url": "https://steamdb.info/depot/228/apps/"
+    },
+    {
+      "id": "hl2-depot-229",
+      "url": "https://steamdb.info/depot/229/apps/"
+    },
+    {
+      "id": "hl2-depot-230",
+      "url": "https://steamdb.info/depot/230/apps/"
+    },
+    {
+      "id": "hl2-depot-231",
+      "url": "https://steamdb.info/depot/231/apps/"
+    },
+    {
+      "id": "hl2-depot-232",
+      "url": "https://steamdb.info/depot/232/apps/"
+    },
+    {
+      "id": "hl2-depot-382",
+      "url": "https://steamdb.info/depot/382/apps/"
+    },
+    {
+      "id": "hl2-depot-383",
+      "url": "https://steamdb.info/depot/383/apps/"
+    },
+    {
+      "id": "hl2-depot-384",
+      "url": "https://steamdb.info/depot/384/apps/"
+    },
+    {
+      "id": "hl2-depot-385",
+      "url": "https://steamdb.info/depot/385/apps/"
+    },
+    {
+      "id": "hl2-depot-386",
+      "url": "https://steamdb.info/depot/386/apps/"
+    },
+    {
+      "id": "hl2-depot-387",
+      "url": "https://steamdb.info/depot/387/apps/"
+    },
+    {
+      "id": "hl2-depot-388",
+      "url": "https://steamdb.info/depot/388/apps/"
+    },
+    {
+      "id": "hl2-depot-422",
+      "url": "https://steamdb.info/depot/422/apps/"
+    },
+    {
+      "id": "hl2-depot-423",
+      "url": "https://steamdb.info/depot/423/apps/"
+    },
+    {
+      "id": "hl2-depot-424",
+      "url": "https://steamdb.info/depot/424/apps/"
+    },
+    {
+      "id": "hl2-en-vpk",
+      "url": "https://steamdb.info/depot/221/?vpk=20"
+    },
+    {
+      "id": "hl2-fr",
+      "url": "https://steamdb.info/depot/227/"
+    },
+    {
+      "id": "hl2-store",
+      "url": "https://store.steampowered.com/app/220/?l=english"
+    },
+    {
+      "id": "sdk13",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013"
+    },
+    {
+      "id": "source-cc",
+      "url": "https://help.steampowered.com/en/faqs/view/73F2-8EEA-1113-69B2"
+    },
+    {
+      "id": "source-face",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/server/baseflex.h"
+    }
+  ],
+  "title": {
+    "display_name": "Half-Life 2",
+    "distribution": "steam",
+    "edition": "Steam Anniversary public branch, base campaign",
+    "evidence": "source_backed",
+    "game_id": "half-life-2",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2004,
+    "source": "hl2-store",
+    "steam_app_id": 220,
+    "stores": [
+      "steam"
+    ]
+  }
+}

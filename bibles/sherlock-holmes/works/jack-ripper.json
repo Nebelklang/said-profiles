@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "jack-ripper-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "11190",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-jack-ripper-steam-11190",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "jack-ripper"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/11190/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-jack-ripper-steam-11190",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "jack-ripper-fact-time",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "jack-ripper"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11190/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "time",
+        "type": "term"
+      },
+      "text_en": "The case opens in Whitechapel in 1888."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "jack-ripper-fact-partner",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "jack-ripper"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11190/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "partner",
+        "type": "term"
+      },
+      "text_en": "The player can follow the investigation as Holmes or Watson."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "jack-ripper-fact-mood",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "jack-ripper"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11190/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mood",
+        "type": "term"
+      },
+      "text_en": "Public anxiety grows as the investigation continues."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "jack-ripper",
+    "level": "work",
+    "parents": [
+      "jack-ripper-setting",
+      "jack-ripper-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/11190/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "jack-ripper-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "jack-ripper-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/11190/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sherlock Holmes versus Jack the Ripper (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "jack-ripper",
+    "lines": [
+      "jack-ripper-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/11190/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/11190/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sherlock Holmes versus Jack the Ripper",
+    "year": 2009
+  }
+}

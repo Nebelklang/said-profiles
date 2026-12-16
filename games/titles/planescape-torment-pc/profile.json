@@ -1,0 +1,473 @@
+{
+  "assets": {
+    "subtitles": {
+      "overhead": {
+        "addressing": "KEY-indexed resource",
+        "count": {
+          "offset": "0x00",
+          "type": "u32le"
+        },
+        "entry_bytes": 8,
+        "evidence": "source_backed",
+        "fields": {
+          "strref": "0x00",
+          "weight": "0x04"
+        },
+        "format": "SRC",
+        "resource_type": "0x0803",
+        "scope": "original and Enhanced Edition",
+        "sources": [
+          "ies-formats",
+          "ni-src",
+          "ni-src-entry"
+        ]
+      }
+    }
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "locales": {
+              "en-US": {
+                "evidence": "source_backed",
+                "open_question": "Q-AUDIO",
+                "paths": [
+                  "voice.bif"
+                ],
+                "scope": "English GOG installer 2.0.0.8",
+                "sources": [
+                  "pst-classic-observation"
+                ]
+              }
+            },
+            "open_question": "Q-CLASSIC-VOICE"
+          },
+          "video_with_audio": {
+            "evidence": "source_backed",
+            "paths": [
+              "data/genmovA.bif",
+              "data/movies2.bif",
+              "data/movies4.bif"
+            ],
+            "scope": "observed subset, English GOG installer 2.0.0.8",
+            "sources": [
+              "pst-classic-observation"
+            ]
+          }
+        },
+        "build_identity": {
+          "config_path": "torment.ini",
+          "evidence": "source_backed",
+          "negative_guards": [
+            "movies/sigil.wbm"
+          ],
+          "required_relative_paths": [
+            "torment.exe"
+          ],
+          "sources": [
+            "ni-layout"
+          ]
+        },
+        "locales": {
+          "known_original_localizations": {
+            "distribution_scope": "original commercial localizations",
+            "evidence": "inference",
+            "open_question": "Q-CLASSIC-LOCALE",
+            "sources": [
+              "pst-gog",
+              "pst-classic-observation"
+            ],
+            "text": [
+              "en-US",
+              "fr-FR",
+              "de-DE",
+              "pl-PL"
+            ],
+            "voice": [
+              "en-US",
+              "fr-FR",
+              "de-DE",
+              "pl-PL"
+            ]
+          },
+          "switching": {
+            "evidence": "source_backed",
+            "in_game_selector": false,
+            "mechanism": "localized installer selection",
+            "sources": [
+              "pst-gog-support",
+              "pst-launch"
+            ],
+            "store": "GOG"
+          }
+        },
+        "stores": [
+          "gog"
+        ],
+        "variant": "classic"
+      },
+      "evidence": "source_backed",
+      "id": "original",
+      "sources": [
+        "pst-gog",
+        "ni-layout"
+      ]
+    },
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "evidence": "source_backed",
+            "locales": {
+              "de-DE": [
+                "lang/de_DE/data/voice.bif"
+              ],
+              "en-US": [
+                "data/voice.bif"
+              ],
+              "fr-FR": [
+                "lang/fr_FR/data/voice.bif"
+              ],
+              "pl-PL": [
+                "lang/pl_PL/data/voice.bif"
+              ]
+            },
+            "scope": {
+              "depot": 466301,
+              "manifest": "4833026455837748533",
+              "store": "Steam"
+            },
+            "sources": [
+              "pst-depot"
+            ]
+          },
+          "text": {
+            "localized_graphics": {
+              "evidence": "source_backed",
+              "formats": [
+                "BAM",
+                "PVRZ"
+              ],
+              "path_pattern": "lang/<locale>/override/",
+              "scope": {
+                "depot": 466301,
+                "manifest": "4833026455837748533",
+                "store": "Steam"
+              },
+              "sources": [
+                "pst-depot",
+                "ies-formats"
+              ]
+            }
+          },
+          "video_with_audio": {
+            "evidence": "source_backed",
+            "localized_movie_directories": [
+              "lang/de_DE/movies/",
+              "lang/fr_FR/movies/",
+              "lang/pl_PL/movies/"
+            ],
+            "scope": {
+              "depot": 466301,
+              "manifest": "4833026455837748533",
+              "store": "Steam"
+            },
+            "sources": [
+              "pst-depot"
+            ]
+          }
+        },
+        "build_identity": {
+          "evidence": "source_backed",
+          "required_relative_paths": [
+            "data/MrtGhost.bif",
+            "data/shaders.bif",
+            "engine.lua"
+          ],
+          "sources": [
+            "ni-layout",
+            "pst-depot"
+          ],
+          "version_markers": [
+            {
+              "source": "engine.lua:engine_mode",
+              "value": 3
+            },
+            {
+              "source": "steam_depot_manifest",
+              "value": "4833026455837748533"
+            }
+          ]
+        },
+        "locales": {
+          "evidence": "source_backed",
+          "sources": [
+            "pst-steam"
+          ],
+          "store": "Steam",
+          "subtitles": [
+            "en-US",
+            "cs-CZ",
+            "de-DE",
+            "fr-FR",
+            "it-IT",
+            "ko-KR",
+            "pl-PL",
+            "pt-BR",
+            "ru-RU",
+            "uk-UA",
+            "zh-CN"
+          ],
+          "text": [
+            "en-US",
+            "cs-CZ",
+            "de-DE",
+            "fr-FR",
+            "it-IT",
+            "ko-KR",
+            "pl-PL",
+            "pt-BR",
+            "ru-RU",
+            "uk-UA",
+            "zh-CN"
+          ],
+          "text_only_voice_fallback": {
+            "evidence": "source_backed",
+            "sources": [
+              "pst-steam",
+              "pst-gog"
+            ],
+            "text_locales": [
+              "cs-CZ",
+              "it-IT",
+              "ko-KR",
+              "pt-BR",
+              "ru-RU",
+              "uk-UA",
+              "zh-CN"
+            ],
+            "voice_locale": "en-US"
+          },
+          "voice": [
+            "en-US",
+            "fr-FR",
+            "de-DE",
+            "pl-PL"
+          ],
+          "voice_label": "Full Audio"
+        },
+        "mod_injection": {
+          "asset": "dialog.tlk",
+          "evidence": "source_backed",
+          "home_windows": "%DOCUMENTS%/Planescape Torment - Enhanced Edition",
+          "open_question": "Q-PST-TLK",
+          "priority_high_to_low": [
+            "home:/override/<locale>/dialog.tlk",
+            "home:/override/dialog.tlk",
+            "installed language TLK"
+          ],
+          "since": "3.2.1",
+          "sources": [
+            "pst-32"
+          ]
+        },
+        "stores": [
+          "steam",
+          "gog"
+        ],
+        "variant": "enhanced"
+      },
+      "evidence": "source_backed",
+      "id": "enhanced-edition",
+      "sources": [
+        "pst-steam",
+        "pst-gog",
+        "pst-32"
+      ]
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "ies-formats",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/general.htm"
+      },
+      {
+        "ref": "ni-layout",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+      },
+      {
+        "ref": "ni-src",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/src/SrcResource.java#L71-L81"
+      },
+      {
+        "ref": "ni-src-entry",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/src/Entry.java#L34-L38"
+      },
+      {
+        "ref": "pst-32",
+        "url": "https://steamcommunity.com/app/466300/allnews/"
+      },
+      {
+        "ref": "pst-classic-observation",
+        "url": "https://bugs-devel.debian.org/cgi-bin/bugreport.cgi?bug=800715%3Bmsg%3D82"
+      },
+      {
+        "ref": "pst-depot",
+        "url": "https://steamdb.info/depot/466301/"
+      },
+      {
+        "ref": "pst-gog",
+        "url": "https://www.gog.com/en/game/planescape_torment_enhanced_edition?countryCode=US&currencyCode=USD"
+      },
+      {
+        "ref": "pst-gog-support",
+        "url": "https://support.gog.com/hc/en-us/articles/214063125-Planescape-Torment"
+      },
+      {
+        "ref": "pst-launch",
+        "url": "https://forums.beamdog.com/discussion/63938/planescape-torment-enhanced-edition-announced-pre-orders-available-pre-loads-started"
+      },
+      {
+        "ref": "pst-steam",
+        "url": "https://store.steampowered.com/app/466300/Planescape_Torment_Enhanced_Edition/?l=english"
+      },
+      {
+        "ref": "gemrb",
+        "url": "https://github.com/gemrb/gemrb/blob/master/gemrb/core/Interface.cpp"
+      },
+      {
+        "ref": "ie-formats",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/"
+      },
+      {
+        "ref": "iesdp",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/general.htm"
+      },
+      {
+        "ref": "pst-help",
+        "url": "https://support.gog.com/hc/en-us/articles/214063125-Planescape-Torment"
+      },
+      {
+        "ref": "pst-manual",
+        "url": "https://files.beamdog.com/files/PSTEE_Manual_en.pdf#page=1"
+      },
+      {
+        "ref": "pst-original",
+        "url": "https://www.gogdb.org/product/1207658887"
+      },
+      {
+        "ref": "pst-patch",
+        "url": "https://steamcommunity.com/app/466300/allnews/"
+      },
+      {
+        "ref": "pst-wiki",
+        "url": "https://www.pcgamingwiki.com/wiki/Planescape%3A_Torment"
+      },
+      {
+        "ref": "weidu",
+        "url": "https://github.com/WeiDUorg/weidu"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:infinity-engine"
+  ],
+  "kind": "title",
+  "profile_id": "planescape-torment-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ies-formats",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/general.htm"
+    },
+    {
+      "id": "ni-layout",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+    },
+    {
+      "id": "ni-src",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/src/SrcResource.java#L71-L81"
+    },
+    {
+      "id": "ni-src-entry",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/src/Entry.java#L34-L38"
+    },
+    {
+      "id": "pst-32",
+      "url": "https://steamcommunity.com/app/466300/allnews/"
+    },
+    {
+      "id": "pst-classic-observation",
+      "url": "https://bugs-devel.debian.org/cgi-bin/bugreport.cgi?bug=800715%3Bmsg%3D82"
+    },
+    {
+      "id": "pst-depot",
+      "url": "https://steamdb.info/depot/466301/"
+    },
+    {
+      "id": "pst-gog",
+      "url": "https://www.gog.com/en/game/planescape_torment_enhanced_edition?countryCode=US&currencyCode=USD"
+    },
+    {
+      "id": "pst-gog-support",
+      "url": "https://support.gog.com/hc/en-us/articles/214063125-Planescape-Torment"
+    },
+    {
+      "id": "pst-launch",
+      "url": "https://forums.beamdog.com/discussion/63938/planescape-torment-enhanced-edition-announced-pre-orders-available-pre-loads-started"
+    },
+    {
+      "id": "pst-steam",
+      "url": "https://store.steampowered.com/app/466300/Planescape_Torment_Enhanced_Edition/?l=english"
+    },
+    {
+      "id": "gemrb",
+      "url": "https://github.com/gemrb/gemrb/blob/master/gemrb/core/Interface.cpp"
+    },
+    {
+      "id": "ie-formats",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/"
+    },
+    {
+      "id": "iesdp",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/general.htm"
+    },
+    {
+      "id": "pst-help",
+      "url": "https://support.gog.com/hc/en-us/articles/214063125-Planescape-Torment"
+    },
+    {
+      "id": "pst-manual",
+      "url": "https://files.beamdog.com/files/PSTEE_Manual_en.pdf#page=1"
+    },
+    {
+      "id": "pst-original",
+      "url": "https://www.gogdb.org/product/1207658887"
+    },
+    {
+      "id": "pst-patch",
+      "url": "https://steamcommunity.com/app/466300/allnews/"
+    },
+    {
+      "id": "pst-wiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Planescape%3A_Torment"
+    },
+    {
+      "id": "weidu",
+      "url": "https://github.com/WeiDUorg/weidu"
+    }
+  ],
+  "title": {
+    "display_name": "Planescape: Torment",
+    "game_id": "planescape-torment",
+    "platforms": [
+      "pc-windows"
+    ]
+  }
+}

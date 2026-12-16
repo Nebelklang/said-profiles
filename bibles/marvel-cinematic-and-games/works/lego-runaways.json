@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-runaways-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "720770",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-runaways-steam-720770",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-runaways"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/720770/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-runaways-steam-720770",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-runaways-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-runaways"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/720770/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "The parents of the Runaways form the criminal group The Pride."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-runaways-fact-escape",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-runaways"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/720770/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "escape",
+        "type": "term"
+      },
+      "text_en": "The group needs to repair the Leapfrog at the underwater Marine Vivarium."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-runaways",
+    "level": "work",
+    "parents": [
+      "lego-runaways-setting",
+      "lego-runaways-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/720770/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-runaways-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-runaways-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/720770/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Marvel Super Heroes 2: Runaways (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "lego-marvel-super-heroes-2",
+    "franchises": [
+      "marvel-cinematic-and-games"
+    ],
+    "id": "lego-runaways",
+    "lines": [
+      "lego-runaways-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/720770/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/720770/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO Marvel Super Heroes 2: Runaways",
+    "work_type": "story_expansion",
+    "year": 2018
+  }
+}

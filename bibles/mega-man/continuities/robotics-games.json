@@ -1,0 +1,97 @@
+{
+  "continuity": {
+    "evidence": "source_backed",
+    "id": "robotics-games",
+    "label_en": "Robotics game timeline",
+    "source": {
+      "url": "https://blog.playstation.com/archive/2018/07/18/tell-a-maverick-from-a-reploid-with-capcoms-crash-course-to-the-world-of-mega-man-x-legacy-collection-12/"
+    },
+    "sources": [
+      {
+        "url": "https://news.capcomusa.com/lets/browse/mission-start-mega-man-zero-zx-legacy-collection-is-out-now"
+      }
+    ],
+    "status": "confirmed",
+    "text_en": "Classic, X, Zero and ZX share a timeline."
+  },
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "era-classic",
+      "kind": "world_fact",
+      "relation": "classic_before_x",
+      "scope": {
+        "works": [
+          "mega-man-1",
+          "mega-man-x"
+        ]
+      },
+      "source": {
+        "url": "https://blog.playstation.com/archive/2018/07/18/tell-a-maverick-from-a-reploid-with-capcoms-crash-course-to-the-world-of-mega-man-x-legacy-collection-12/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "continuity:robotics-games",
+        "type": "continuity"
+      },
+      "text_en": "The first X story is set about a century after the Classic era."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "era-zero",
+      "kind": "world_fact",
+      "relation": "x_before_zero",
+      "scope": {
+        "works": [
+          "mega-man-x",
+          "mega-man-zero"
+        ]
+      },
+      "source": {
+        "url": "https://news.capcomusa.com/lets/browse/mission-start-mega-man-zero-zx-legacy-collection-is-out-now"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "continuity:robotics-games",
+        "type": "continuity"
+      },
+      "text_en": "The Zero series follows the X era."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "era-zx",
+      "kind": "world_fact",
+      "relation": "zero_before_zx",
+      "scope": {
+        "works": [
+          "mega-man-zero",
+          "mega-man-zx",
+          "mega-man-zx-advent"
+        ]
+      },
+      "source": {
+        "url": "https://news.capcomusa.com/lets/browse/mission-start-mega-man-zero-zx-legacy-collection-is-out-now"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "continuity:robotics-games",
+        "type": "continuity"
+      },
+      "text_en": "ZX follows the Zero series by centuries. ZX Advent follows ZX by several years."
+    }
+  ],
+  "layer": {
+    "id": "continuity-robotics-games",
+    "level": "continuity",
+    "parents": [
+      "franchise-mega-man"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "robotics-games"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

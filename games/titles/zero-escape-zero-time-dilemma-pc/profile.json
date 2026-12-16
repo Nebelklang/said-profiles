@@ -1,0 +1,181 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "scene_record_voice_index",
+      "container": "cfsi",
+      "member_format": "ogg",
+      "paths": [
+        "voice.cfsi"
+      ]
+    },
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "cfsi",
+          "member_directory": "locale/",
+          "member_format": "bin",
+          "paths": [
+            "00000000.cfsi"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "data/root/movie/op_en.webm",
+            "data/root/movie/op_jp.webm"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "Zero Escape.exe",
+      "00000000.cfsi",
+      "voice.cfsi"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "311240"
+      },
+      {
+        "source": "steam-build-id",
+        "value": "1257965"
+      }
+    ]
+  },
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text",
+          "locales.voice",
+          "known_pitfalls"
+        ],
+        "refs": [
+          "store",
+          "windows"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "build_identity",
+          "assets.audio_voice.paths",
+          "assets.video_with_audio"
+        ],
+        "refs": [
+          "windows"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "assets.text",
+          "assets.subtitles.in_engine_dialogue",
+          "assets.audio_voice.member_format",
+          "assets.audio_voice.addressing"
+        ],
+        "refs": [
+          "windows",
+          "voice-thread"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "locales.switching.voice",
+          "locales.switching.independent_text_voice"
+        ],
+        "refs": [
+          "options"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "mod_injection"
+        ],
+        "refs": [
+          "dreamtrad"
+        ],
+        "status": "source_supported"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/311240/?l=english"
+      },
+      {
+        "ref": "windows",
+        "url": "https://steamdb.info/depot/311242/"
+      },
+      {
+        "ref": "voice-thread",
+        "url": "https://reshax.com/topic/11749-attempting-to-sort-voice-files-from-zero-escape-zero-time-dilemma/"
+      },
+      {
+        "ref": "options",
+        "url": "https://www.thonky.com/zero-time-dilemma/starting-the-game"
+      },
+      {
+        "ref": "dreamtrad",
+        "url": "https://dreamtrad.fr/jeux/ztd/patchfr/installation"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "cinematic-runtime-scenes",
+      "summary": "Story scenes are presented cinematically; the listed WebM files are openings."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "independent_text_voice": true,
+      "voice": "options_spoken_language"
+    },
+    "text": [
+      "en-US",
+      "ja-JP"
+    ],
+    "voice": [
+      "en-US",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "strategy": "dreamtrad_pc_text_patch"
+  },
+  "profile_id": "zero-escape-zero-time-dilemma-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Zero Escape: Zero Time Dilemma",
+    "game_id": "zero-escape-zero-time-dilemma",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

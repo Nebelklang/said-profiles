@@ -1,0 +1,164 @@
+{
+  "entries": [
+    {
+      "channel": "dub_audio",
+      "evidence": "source_backed",
+      "id": "recording-screen-dub-super",
+      "kind": "recording_channel",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super",
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/37721"
+      },
+      "status": "candidate",
+      "studio": {
+        "evidence": "source_backed",
+        "name": "TV+Synchron Berlin",
+        "source": {
+          "url": "https://www.synchronkartei.de/serie/37721"
+        },
+        "status": "candidate"
+      }
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Son Goku"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-goku",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-screen-dub-z-goku"
+        }
+      ],
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/37721"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:goku",
+        "type": "term"
+      },
+      "target": "Son Goku"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Beerus"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-beerus",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-game-l10n-xenoverse-2-beerus"
+        },
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-game-l10n-sparking-zero-beerus"
+        }
+      ],
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/37721"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:beerus",
+        "type": "term"
+      },
+      "target": "Beerus"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Whis"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-whis",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super",
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/37721"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:whis",
+        "type": "term"
+      },
+      "target": "Whis"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Piccolo"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-piccolo",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super",
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/37721"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:piccolo",
+        "type": "term"
+      },
+      "target": "Piccolo"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Vegeta"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-vegeta",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super",
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/37721"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:vegeta",
+        "type": "term"
+      },
+      "target": "Vegeta"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub-super",
+    "label_en": "German Dragon Ball Super television dub",
+    "level": "localization_line",
+    "locale": "de-DE",
+    "parents": [
+      "de-DE:screen-dub"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "localization_lines": [
+        "de-DE:screen-dub-super"
+      ],
+      "works": [
+        "anime-super"
+      ]
+    },
+    "source": {
+      "url": "https://www.synchronkartei.de/serie/37721"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

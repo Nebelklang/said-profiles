@@ -1,0 +1,264 @@
+{
+  "assets": {
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "source": [
+              "dd_depot"
+            ]
+          },
+          "format": "cy",
+          "locale_stems": {
+            "de": "de-de",
+            "en": "en-us",
+            "es-419": "spa-m9",
+            "es-ES": "spa",
+            "fr": "fr-fr",
+            "it": "it-it",
+            "ja": "ja",
+            "ko": "ko",
+            "pt-BR": "pt-br",
+            "ru": "pyc",
+            "zh-Hans": "zh-cn",
+            "zh-Hant": "zh-tw"
+          },
+          "path_template": "Doki Doki Literature Club Plus_Data/StreamingAssets/AssetBundles/Windows/lang{stem}.cy"
+        },
+        {
+          "evidence": {
+            "kind": "inference",
+            "source": [
+              "dd_depot"
+            ]
+          },
+          "format": "cy",
+          "paths": [
+            "Doki Doki Literature Club Plus_Data/StreamingAssets/AssetBundles/Windows/label *.cy"
+          ],
+          "role": "script_label_bundles"
+        }
+      ],
+      "payload_container": {
+        "evidence": {
+          "confidence": "community_reported",
+          "source": [
+            "dd_cy"
+          ]
+        },
+        "format": "unity_assetbundle"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "dd_depot",
+        "dd_engine"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Doki Doki Literature Club Plus_Data/Managed/DDLC.dll",
+      "Doki Doki Literature Club Plus_Data/StreamingAssets/AssetBundles/Windows/langen-us.cy"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 1388881
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "6249609811833785285"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "audio_voice": null,
+        "lip_face_data": null,
+        "subtitles": null,
+        "text": null,
+        "video_with_audio": null
+      },
+      "build_identity": null,
+      "differences": {
+        "note": "November 2026 engine migration report. Epic store audio label is English."
+      },
+      "evidence": {
+        "confidence": "community_reported",
+        "source": [
+          "dd_epi_report",
+          "dd_epi_meta",
+          "dd_epic"
+        ]
+      },
+      "id": "epic-windows-renpy-reported",
+      "inherits": [
+        "engine:renpy"
+      ],
+      "locales": {
+        "switching": null,
+        "voice": null
+      },
+      "mod_injection": null,
+      "store": "epic-games-store"
+    },
+    {
+      "differences": {
+        "note": "Switch, PlayStation and Xbox ports."
+      },
+      "evidence": {
+        "source": [
+          "dd_faq"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dd_engine",
+          "dd_depot"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dd_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "dd_cy",
+        "url": "https://www.reddit.com/r/DDLCMods/comments/oeeeqb/a_ddlc_plus_assets_extractor/"
+      },
+      {
+        "ref": "dd_depot",
+        "url": "https://steamdb.info/depot/1388881/"
+      },
+      {
+        "ref": "dd_engine",
+        "url": "https://teamsalvato.com/news/about-ddlc-plus-datamining-and-modding/"
+      },
+      {
+        "ref": "dd_epi_meta",
+        "url": "https://egdata.app/fi/offers/76cd108ce4354545bd825e181262dbad/changelog"
+      },
+      {
+        "ref": "dd_epi_report",
+        "url": "https://www.reddit.com/r/DDLCMods/comments/1y9hmj0/the_ddlc_plus_mod_manager_mod/"
+      },
+      {
+        "ref": "dd_epic",
+        "url": "https://store.epicgames.com/p/doki-doki-literature-club-plus"
+      },
+      {
+        "ref": "dd_faq",
+        "url": "https://serenityforge.com/games/doki-doki-literature-club-plus/faq"
+      },
+      {
+        "ref": "dd_store",
+        "url": "https://store.steampowered.com/app/1388880/Doki_Doki_Literature_Club_Plus/"
+      },
+      {
+        "ref": "dd_switch",
+        "url": "https://www.reddit.com/r/DDLC/comments/ob8mag/why_is_my_game_in_spanish/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "source": [
+        "dd_store",
+        "dd_faq"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source": [
+          "dd_switch"
+        ]
+      },
+      "mechanism": "in_game_settings"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant",
+      "ko",
+      "ja"
+    ],
+    "voice": []
+  },
+  "profile_id": "doki-doki-literature-club-plus-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dd_cy",
+      "url": "https://www.reddit.com/r/DDLCMods/comments/oeeeqb/a_ddlc_plus_assets_extractor/"
+    },
+    {
+      "id": "dd_depot",
+      "url": "https://steamdb.info/depot/1388881/"
+    },
+    {
+      "id": "dd_engine",
+      "url": "https://teamsalvato.com/news/about-ddlc-plus-datamining-and-modding/"
+    },
+    {
+      "id": "dd_epi_meta",
+      "url": "https://egdata.app/fi/offers/76cd108ce4354545bd825e181262dbad/changelog"
+    },
+    {
+      "id": "dd_epi_report",
+      "url": "https://www.reddit.com/r/DDLCMods/comments/1y9hmj0/the_ddlc_plus_mod_manager_mod/"
+    },
+    {
+      "id": "dd_epic",
+      "url": "https://store.epicgames.com/p/doki-doki-literature-club-plus"
+    },
+    {
+      "id": "dd_faq",
+      "url": "https://serenityforge.com/games/doki-doki-literature-club-plus/faq"
+    },
+    {
+      "id": "dd_store",
+      "url": "https://store.steampowered.com/app/1388880/Doki_Doki_Literature_Club_Plus/"
+    },
+    {
+      "id": "dd_switch",
+      "url": "https://www.reddit.com/r/DDLC/comments/ob8mag/why_is_my_game_in_spanish/"
+    }
+  ],
+  "title": {
+    "display_name": "Doki Doki Literature Club Plus!",
+    "game_id": "doki-doki-literature-club-plus",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

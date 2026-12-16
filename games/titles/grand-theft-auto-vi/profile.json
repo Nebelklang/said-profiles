@@ -1,0 +1,717 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": [
+        "build_id",
+        "archive_relative_path",
+        "bank_byte_offset",
+        "stream_id",
+        "descriptor_ordinal"
+      ],
+      "archives": [
+        "audio.rpf",
+        "pack/story*/story*.rpf",
+        "pack/shared_minigame*/shared_minigame*.rpf"
+      ],
+      "binding_hashes": [
+        "bank_sha256",
+        "encoded_payload_sha256",
+        "pcm_rate_and_samples_sha256"
+      ],
+      "containers": [
+        "ADAT/AWC"
+      ],
+      "evidence_claims": [
+        "awc-inventory",
+        "awc-collision",
+        "awc-face-edit"
+      ],
+      "format_variant": "adat-opus-rsc8",
+      "locales": {
+        "en": {
+          "status": "observed_primary_speech"
+        }
+      },
+      "member_paths": "unresolved",
+      "open_world": {
+        "asset_ref": "audio_voice",
+        "event_binding": "unverified",
+        "speaker_binding": "requires_build_scoped_verified_index"
+      },
+      "sample_layout": {
+        "metadata_source": "stream_format_tag",
+        "observed": [
+          {
+            "channels": 1,
+            "sample_rate_hz": 48000
+          }
+        ]
+      },
+      "scope": "indexed_adat_banks_with_rsc8",
+      "supported_for_production": false
+    },
+    "cutscene": {
+      "prerendered_asset_ref": "video_with_audio",
+      "realtime": {
+        "animation_binding": "unverified",
+        "animation_resource_candidate": "ycd",
+        "audio_asset_ref": "audio_voice",
+        "event_format_and_ids": "unverified",
+        "face_asset_ref": "lip_face_data",
+        "runtime_timing": "unverified",
+        "script_archive_candidates": [
+          "script.rpf",
+          "pack/story*/story*_script.rpf"
+        ],
+        "stem_policy": "prefer_verified_separate_voice_keep_sfx_and_music"
+      }
+    },
+    "fonts_ui": {
+      "container": "unverified",
+      "glyph_coverage": "unverified",
+      "requirements": [
+        "font glyph coverage",
+        "font/UI container identification",
+        "metrics and layout preservation",
+        "in-engine locale verification"
+      ],
+      "status": "not_established",
+      "supported_for_production": false
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "addressing": [
+            "awc_locator",
+            "track_hash",
+            "component",
+            "frame"
+          ],
+          "asset_ref": "audio_voice",
+          "format": "rsc8"
+        },
+        {
+          "addressing": [
+            "rig_set",
+            "rig_id",
+            "control_register",
+            "target_hash"
+          ],
+          "archives": [
+            "anim.rpf"
+          ],
+          "format": "rig0",
+          "internal_path_pattern": "anim/rigset/ped/human/*/body/*",
+          "set_index": "rbf0"
+        },
+        {
+          "addressing": [
+            "resource_locator",
+            "joint_hash"
+          ],
+          "archives": [
+            "packs.rpf"
+          ],
+          "format": "head_skeleton_binding"
+        }
+      ],
+      "evidence_claims": [
+        "rig-curve",
+        "rig-contact"
+      ],
+      "offline_status": "selected_curve_rig_geometry_probes",
+      "runtime_status": "visual_review_pending",
+      "supported_for_production": false,
+      "timebase": {
+        "absolute_audio_clock": "unresolved",
+        "probe_hz": 60
+      }
+    },
+    "packaging": {
+      "containers": [
+        {
+          "format": "rpf9",
+          "paths": [
+            "*.rpf",
+            "pack/*/*.rpf"
+          ]
+        }
+      ],
+      "evidence_claims": [
+        "scarlett-layout"
+      ]
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "asset_ref": "text",
+          "format": "indexed_caption_table"
+        }
+      ],
+      "evidence_claims": [
+        "caption-inventory"
+      ],
+      "link_keys": [
+        "dialogue_key",
+        "label_hash",
+        "wave_key"
+      ],
+      "linking": "locator_bound_candidates_require_review",
+      "speaker_acceptance": "not_implied_by_hash_match",
+      "timing_markers": "~sl:"
+    },
+    "text": {
+      "addressing": [
+        "archive_relative_path",
+        "table_byte_offset",
+        "locale",
+        "row_index",
+        "label_hash"
+      ],
+      "binary_gxt2_reader_writer": "not_verified",
+      "containers": [
+        {
+          "archives": [
+            "data.rpf",
+            "pack/story000/story000.rpf",
+            "pack/shared_minigame000/shared_minigame000.rpf"
+          ],
+          "binary_format": "unverified",
+          "encoding": "unverified",
+          "format": "indexed_caption_table",
+          "member_paths": "unresolved"
+        }
+      ],
+      "evidence_claims": [
+        "caption-inventory"
+      ],
+      "observed_inventory": "multilingual caption tables and hash candidates"
+    },
+    "textures": {
+      "evidence_claims": [
+        "C11"
+      ],
+      "observed_resources": [
+        "appearance_catalog",
+        "TTPF pools",
+        "drawable UV data",
+        "BC5 normal maps"
+      ],
+      "supported_for_production": false,
+      "ytd_read_write_status": "not_verified_for_this_title"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "addressing": [
+            "archive_relative_path",
+            "payload_byte_offset",
+            "audio_track_id"
+          ],
+          "archives": [
+            "movies.rpf",
+            "pack/story000/story000.rpf"
+          ],
+          "audio_codec": "binkaudio_dct",
+          "face_mode": "baked_in_video",
+          "format": "bink-2",
+          "member_glob": "*.bk2",
+          "timing": [
+            "frame_count",
+            "fps_numerator",
+            "fps_denominator",
+            "audio_samples",
+            "audio_sample_rate"
+          ]
+        }
+      ],
+      "evidence_claims": [
+        "bink-inventory"
+      ],
+      "locale_binding": "per_track_and_speech_span_review",
+      "supported_for_production": false,
+      "track_review": {
+        "final_mix": "reference_only_no_lossless_isolation_claim",
+        "separate_voice": "requires_verified_track_role_and_loader",
+        "unknown": "hold"
+      }
+    }
+  },
+  "bible_ref": "bibles/grand-theft-auto/franchise.json",
+  "build_identity": {
+    "build_id": "scarlett-1-0-2-1",
+    "edition": "scarlett-research",
+    "fingerprint_input": {
+      "columns": [
+        "lowercase_posix_relative_path",
+        "decimal_byte_length",
+        "first_4_bytes_lowercase_hex"
+      ],
+      "encoding": "UTF-8",
+      "field_separator": "\t",
+      "glob": "**/*.rpf",
+      "order": "relative_path_ascending",
+      "record_terminator": "\n"
+    },
+    "matching": "all_markers_and_structure_hash_required",
+    "platform_variant": "xbox-series",
+    "required_relative_paths": [
+      "appxmanifest.xml",
+      "MicrosoftGame.Config",
+      "anim.rpf",
+      "audio.rpf",
+      "data.rpf",
+      "movies.rpf",
+      "pack/story000/story000.rpf"
+    ],
+    "retail_build_mapping": "unverified",
+    "status": "structure_verified",
+    "structure_hashes": [
+      {
+        "entries": 22,
+        "kind": "rpf_directory_inventory_v1",
+        "sha256": "0ba3ed2af66aba9037bed7c1771291b35ce264f7287ed129e04832b834c27606"
+      }
+    ],
+    "version_markers": [
+      {
+        "source": "appxmanifest.xml#Identity/@Version",
+        "value": "1.0.2.1"
+      },
+      {
+        "source": "MicrosoftGame.Config#Identity/@Version",
+        "value": "1.0.2.1"
+      },
+      {
+        "source": "MicrosoftGame.Config#Executable/@TargetDeviceFamily",
+        "value": "Scarlett"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "asset_map": "verified_structure_and_historical_probes",
+        "build_identity": "scarlett-1-0-2-1",
+        "platform": "xbox-series"
+      },
+      "id": "scarlett-research"
+    },
+    {
+      "differences": {
+        "asset_map": "unverified",
+        "build_identity": "unverified",
+        "distribution": [
+          "digital",
+          "boxed_download_code"
+        ],
+        "source": "rockstar-editions"
+      },
+      "id": "standard"
+    },
+    {
+      "differences": {
+        "asset_map": "unverified",
+        "build_identity": "unverified",
+        "distribution": [
+          "digital",
+          "standard_plus_ultimate_upgrade"
+        ],
+        "source": "rockstar-editions"
+      },
+      "id": "ultimate"
+    },
+    {
+      "differences": {
+        "asset_map": "unverified",
+        "build_identity": "unverified",
+        "platform": "ps5",
+        "screen_text_includes": [
+          "de"
+        ],
+        "source": "ps5-standard",
+        "store_product_id": "EP1004-PPSA01547_00-GTAVISTANDARD001",
+        "voice": [
+          "en"
+        ]
+      },
+      "id": "edition-grand-theft-auto-6-ps5-standard"
+    }
+  ],
+  "evidence_claims": [
+    "C18"
+  ],
+  "evidence_index": "evidence-index.json",
+  "extraction_recipes": {
+    "audio_voice": "rage-rpf9-awc-opus",
+    "lip_face_data": "rage-awc-rsc8-rig",
+    "scope": "scarlett-1-0-2-1",
+    "subtitles": "rage-rpf9-caption-table",
+    "text": "rage-rpf9-caption-table",
+    "text_command": "said dialogue extract",
+    "text_dispatch": "reader_registration_pending",
+    "video_with_audio": "rage-rpf9-bink-tracks"
+  },
+  "inherits": [
+    "platform:xbox-one-series",
+    "engine:rockstar-rage",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence_claims": [
+        "awc-collision"
+      ],
+      "id": "awc-stream-id-collision",
+      "identity": "audio_voice.addressing"
+    },
+    {
+      "id": "caption-join-ambiguity",
+      "unresolved": [
+        "utterance_identity",
+        "speaker",
+        "scene_occurrence"
+      ]
+    },
+    {
+      "evidence_claims": [
+        "face-clock"
+      ],
+      "id": "independent-timebases",
+      "separate": [
+        "native_pcm",
+        "caption_window",
+        "facial_clip",
+        "script_event",
+        "video_frame"
+      ]
+    },
+    {
+      "analysis_source": "bound_original_track_pcm",
+      "id": "native-bink-audio",
+      "preview_audio": "unverified_for_alignment"
+    },
+    {
+      "granularity": "speech_span",
+      "id": "spoken-language-switches",
+      "unclassified_span": "retain_source"
+    },
+    {
+      "evidence_claims": [
+        "rig-contact",
+        "model-smoke"
+      ],
+      "id": "facial-geometry-vs-runtime",
+      "offline_and_runtime_gates": "separate"
+    },
+    {
+      "id": "speech_and_nonverbal_boundaries",
+      "separate_events": [
+        "speech",
+        "breath",
+        "laughter",
+        "reaction"
+      ],
+      "timing_anchor": "native_pcm_phone_span"
+    }
+  ],
+  "locales": {
+    "matrix": [
+      [
+        "en",
+        "en",
+        "observed_primary",
+        134771
+      ],
+      [
+        "de-DE",
+        "de",
+        "dedicated_voice_unverified",
+        134552
+      ],
+      [
+        "es-419",
+        "es-419",
+        "dedicated_voice_unverified",
+        133555
+      ],
+      [
+        "es-ES",
+        "es-ES",
+        "dedicated_voice_unverified",
+        134597
+      ],
+      [
+        "fr",
+        "fr",
+        "dedicated_voice_unverified",
+        134572
+      ],
+      [
+        "it",
+        "it",
+        "dedicated_voice_unverified",
+        134665
+      ],
+      [
+        "ja",
+        "ja",
+        "dedicated_voice_unverified",
+        134565
+      ],
+      [
+        "ko",
+        "ko",
+        "dedicated_voice_unverified",
+        134588
+      ],
+      [
+        "pl",
+        "pl",
+        "dedicated_voice_unverified",
+        134572
+      ],
+      [
+        "pt",
+        "pt",
+        "dedicated_voice_unverified",
+        134501
+      ],
+      [
+        "ru",
+        "ru",
+        "dedicated_voice_unverified",
+        134868
+      ],
+      [
+        "zh-Hans",
+        "zh-Hans",
+        "dedicated_voice_unverified",
+        134602
+      ],
+      [
+        "zh-Hant",
+        "zh-Hant",
+        "dedicated_voice_unverified",
+        134577
+      ]
+    ],
+    "scope": "scarlett-1-0-2-1",
+    "speech_layout": {
+      "binding": "per_speech_span",
+      "locale_bank_map": "unverified",
+      "retail_voice_matrix": "unverified"
+    },
+    "table_columns": [
+      "locale",
+      "source_code",
+      "speech",
+      "subtitle_cells"
+    ],
+    "target_locale": "de-DE",
+    "target_register": "locales/de-DE/dub/dubbing.json",
+    "unlisted_locales": "unverified"
+  },
+  "policy": {
+    "automatic_discovery": false,
+    "runtime_write_enabled": false
+  },
+  "profile_id": "grand-theft-auto-vi",
+  "profile_version": "0.3.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "cutscene": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "fonts_ui": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence_claims": [
+          "awc-face-edit"
+        ],
+        "scope": "isolated_awc_bank_noop",
+        "status": "partial"
+      },
+      "R1_same_length": {
+        "evidence_claims": [
+          "awc-face-edit",
+          "rig-curve"
+        ],
+        "scope": "isolated_awc_facial_rate_and_curve_edit",
+        "status": "partial"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "textures": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      },
+      "runtime_smoke": {
+        "evidence_claims": [
+          "bink-runtime"
+        ],
+        "scope": "one_loose_bk2_audio_replacement",
+        "status": "observed"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "rockstar-editions",
+      "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+    },
+    {
+      "id": "ps5-standard",
+      "url": "https://store.playstation.com/de-de/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
+    },
+    {
+      "id": "rad-bink-audio",
+      "url": "https://www.radgametools.com/binkhmab.htm"
+    }
+  ],
+  "title": {
+    "display_name": "Grand Theft Auto VI",
+    "game_id": "grand-theft-auto-vi",
+    "platform_source": "rockstar-editions",
+    "platforms": [
+      "xbox-series",
+      "ps5"
+    ]
+  }
+}

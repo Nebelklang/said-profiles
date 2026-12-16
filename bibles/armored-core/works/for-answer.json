@@ -1,0 +1,241 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-otsdarva",
+      "kind": "character",
+      "source": {
+        "url": "https://armoredcore.fandom.com/wiki/Otsdarva"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:otsdarva",
+        "label_en": "Otsdarva",
+        "type": "character"
+      },
+      "text_en": "Lynx and pilot of Stasis."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition-for-answer-ja-jp",
+      "kind": "voice_edition",
+      "locale": "ja-JP",
+      "localization_line": "ja-JP:game-voice",
+      "source": {
+        "url": "https://ps3navi.com/log/2008/01/post_183.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:for-answer",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:maaya-sakamoto",
+      "evidence": "source_backed",
+      "id": "cast-for-answer-fiona-ja-jp",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "localization_line": "ja-JP:game-voice",
+      "source": {
+        "url": "https://ps3navi.com/log/2008/01/post_183.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:fiona",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-for-answer-ja-jp"
+    },
+    {
+      "category": "machine",
+      "evidence": "source_backed",
+      "id": "term-arms-fort",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.de.playstation.com/2023/08/16/die-evolution-der-armored-core-reihe/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:arms-fort",
+        "label_en": "Arms Fort",
+        "type": "term"
+      },
+      "text_en": "Large mobile fortress."
+    },
+    {
+      "category": "ability",
+      "evidence": "source_backed",
+      "id": "term-assault-armor-four",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.de.playstation.com/2023/08/16/die-evolution-der-armored-core-reihe/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:assault-armor-four",
+        "label_en": "Assault Armor",
+        "type": "term"
+      },
+      "text_en": "Primal Armor used offensively."
+    },
+    {
+      "category": "place",
+      "evidence": "source_backed",
+      "id": "term-cradles",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:cradles",
+        "label_en": "Cradles",
+        "type": "term"
+      },
+      "text_en": "Floating cities."
+    },
+    {
+      "category": "organization",
+      "evidence": "source_backed",
+      "id": "term-orca",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:orca",
+        "label_en": "ORCA",
+        "type": "term"
+      }
+    },
+    {
+      "alias_en": "Maximilian Thermidor",
+      "evidence": "source_backed",
+      "id": "alias-otsdarva-thermidor",
+      "kind": "alias",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "event": "Latter ORCA or Destruction route",
+        "work": "for-answer"
+      },
+      "source": {
+        "url": "https://www.neoseeker.com/armored-core-for-answer/faqs/201722-srank.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:otsdarva",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-white-glint-reuse",
+      "kind": "conflict",
+      "scope": {
+        "works": [
+          "ac4",
+          "for-answer"
+        ]
+      },
+      "source": {
+        "url": "https://armoredcore.fandom.com/wiki/Armored_Core_4"
+      },
+      "sources": [
+        {
+          "url": "https://ps3navi.com/log/2008/01/post_183.html"
+        }
+      ],
+      "state": "open",
+      "status": "candidate",
+      "subject": {
+        "id": "issue:white-glint-reuse",
+        "label_en": "White Glint pilot identity",
+        "type": "issue"
+      },
+      "text_en": "The shared machine name spans two games. The for Answer promotion leaves its pilot unidentified."
+    }
+  ],
+  "layer": {
+    "id": "work-for-answer",
+    "level": "work",
+    "parents": [
+      "continuity-lynx",
+      "line-console-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "for-answer"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "lynx": [
+        {
+          "evidence": "source_backed",
+          "relation": "after",
+          "source": {
+            "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+          },
+          "status": "confirmed",
+          "work": "ac4"
+        }
+      ]
+    },
+    "continuities": [
+      "lynx"
+    ],
+    "continuity_evidence": {
+      "evidence": "source_backed",
+      "source": {
+        "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+      },
+      "status": "confirmed"
+    },
+    "editions": [],
+    "evidence": "source_backed",
+    "first_release_platforms": [
+      "PlayStation 3",
+      "Xbox 360"
+    ],
+    "franchises": [
+      "armored-core"
+    ],
+    "id": "for-answer",
+    "language_evidence": [
+      {
+        "evidence": "source_backed",
+        "full_audio": [
+          "en"
+        ],
+        "game_text": [
+          "en"
+        ],
+        "manual": [
+          "de-DE"
+        ],
+        "market": "Germany",
+        "platform": "Xbox 360",
+        "source": {
+          "url": "https://www.nexgam.de/games/2008/Dec/04-Thu/Armored-Core-for-Answer"
+        },
+        "status": "candidate"
+      }
+    ],
+    "lines": [
+      "console-games"
+    ],
+    "medium": "game",
+    "release_order": 21,
+    "source": {
+      "url": "https://www.fromsoftware.jp/jp/pressrelease/20180710_armoredcore_20thA.html"
+    },
+    "status": "confirmed",
+    "title_en": "Armored Core: For Answer",
+    "year": 2008
+  }
+}

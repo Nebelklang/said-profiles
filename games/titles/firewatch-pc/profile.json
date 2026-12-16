@@ -1,0 +1,311 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Numeric WEM filenames in the English(US) subtree.",
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "fw_depot",
+          "store_383870"
+        ]
+      },
+      "format": "Wwise .wem and SoundBanks",
+      "locales": {
+        "en-US": {
+          "container": "loose .wem media",
+          "paths": [
+            "Firewatch_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/English(US)"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "fw_dev",
+          "fw_gdc",
+          "fw_tool"
+        ]
+      },
+      "note": "Campo Santo's community overlay includes conversation-section JSON for text and subtitles; the shipped subtitle container remains unconfirmed."
+    },
+    "text": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "fw_tool"
+        ]
+      },
+      "note": "Campo Santo publishes keyed UTF-8 JSON for its external community overlay; the shipping UI string container remains unconfirmed."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fw_depot",
+        "store_383870"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Firewatch.exe",
+      "Firewatch_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/English(US)"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "383870"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "383871"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Subtitles are documented on Switch, PlayStation 4 and Xbox One, with Japanese availability varying by platform."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fw_dev"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fw_depot",
+        "fw_dev"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/383871/"
+      },
+      {
+        "url": "https://www.firewatchgame.com/about/"
+      },
+      {
+        "url": "https://www.gdcvault.com/play/1024415/Do-You-Copy-Dialog-System"
+      },
+      {
+        "url": "https://github.com/camposantogames/firewatch_localization/blob/master/README.markdown"
+      },
+      {
+        "url": "https://store.steampowered.com/app/383870/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fw_tool"
+        ]
+      },
+      "id": "font-coverage",
+      "summary": "Campo Santo flags glyph coverage and layout constraints in its community-localization documentation."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "fw_depot",
+        "fw_tool"
+      ]
+    },
+    "mechanism": "Campo Santo documents an in-game language dropdown in Settings for community UI and subtitle localization. The depot's English(US) voice root is independent of the text pack."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_383870"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_383870"
+        ]
+      },
+      "voice": {
+        "assessment": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fw_depot",
+          "store_383870"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "switching": "Campo Santo documents an in-game language dropdown in Settings for community UI and subtitle localization. The depot's English(US) voice root is independent of the text pack.",
+    "text": [
+      "en",
+      "ru",
+      "fr",
+      "de",
+      "es-ES",
+      "zh-Hans",
+      "ja"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "fw_tool"
+      ]
+    },
+    "non_destructive": true,
+    "overlay_format": {
+      "format": "UTF-8 JSON keyed by dialogue/UI ID; per-section files with a language-specific extension",
+      "language_registry": "SupportedLanguages.loc",
+      "registry_record": "display name|file extension"
+    },
+    "requires_repack": false,
+    "strategy": "Put SupportedLanguages.loc and section JSON files together in the per-user Localization folder, restart and choose the language in Settings.",
+    "user_overlay_path": "%USERPROFILE%/AppData/LocalLow/CampoSanto/Firewatch/Localization"
+  },
+  "profile_id": "firewatch-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "fw_depot",
+      "url": "https://steamdb.info/depot/383871/"
+    },
+    {
+      "id": "fw_dev",
+      "url": "https://www.firewatchgame.com/about/"
+    },
+    {
+      "id": "fw_gdc",
+      "url": "https://www.gdcvault.com/play/1024415/Do-You-Copy-Dialog-System"
+    },
+    {
+      "id": "fw_tool",
+      "url": "https://github.com/camposantogames/firewatch_localization/blob/master/README.markdown"
+    },
+    {
+      "id": "store_383870",
+      "url": "https://store.steampowered.com/app/383870/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Firewatch",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fw_depot",
+        "store_383870"
+      ]
+    },
+    "game_id": "firewatch",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "three-brothers-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1437000",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-three-brothers-steam-1437000",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "three-brothers"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1437000/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-three-brothers-steam-1437000",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "three-brothers-fact-camp",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "three-brothers"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/outward-the-three-brothers/9MXW4BP8GGQ5/0010"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "camp",
+        "type": "term"
+      },
+      "text_en": "The people of Sirocco need a new home following displacement."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "three-brothers-fact-area",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "three-brothers"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1437000/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "area",
+        "type": "term"
+      },
+      "text_en": "The expansion opens a route into the Caldera region."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "three-brothers-fact-rebuild",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "three-brothers"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1437000/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rebuild",
+        "type": "term"
+      },
+      "text_en": "The settlement project transforms the camp into New Sirocco."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "three-brothers",
+    "level": "work",
+    "parents": [
+      "three-brothers-setting",
+      "three-brothers-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1437000/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "three-brothers-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "three-brothers-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1437000/"
+        },
+        "status": "confirmed",
+        "title_en": "Outward: The Three Brothers (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "outward",
+    "franchises": [
+      "outward"
+    ],
+    "id": "three-brothers",
+    "lines": [
+      "three-brothers-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1437000/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1437000/"
+    },
+    "status": "confirmed",
+    "title_en": "Outward: The Three Brothers",
+    "work_type": "story_expansion",
+    "year": 2020
+  }
+}

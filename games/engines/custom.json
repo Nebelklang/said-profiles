@@ -1,0 +1,370 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": {
+        "scope": "classic Falcom ED6, XSEED PC",
+        "titles": [
+          "trails-in-the-sky",
+          "trails-in-the-sky-sc",
+          "trails-in-the-sky-the-3rd"
+        ]
+      },
+      "asset": "text",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Aureole-Suite",
+          "https://github.com/Aureole-Suite/LB-ARK",
+          "https://steamdb.info/depot/436671/"
+        ]
+      },
+      "format": "classic scenario scripts in DAT/DIR",
+      "id": "classic-sky-paired-archives",
+      "summary": "Classic Sky uses paired DAT data and DIR directory archives. Aureole provides compatible classic screenplay tooling."
+    },
+    {
+      "applies_to": {
+        "scope": "classic Crossbell",
+        "titles": [
+          "trails-from-zero",
+          "trails-to-azure"
+        ]
+      },
+      "asset": "text",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://games.ph3.at/",
+          "https://github.com/Aureole-Suite",
+          "https://github.com/Kyuuhachi/TrailsDoc"
+        ]
+      },
+      "format": "classic Crossbell scenario script",
+      "id": "crossbell-classic-scenarios",
+      "summary": "Aureole's Calmare covers the classic Crossbell scenario scripts. The PH3/NIS America pack and locale paths must be resolved per release."
+    },
+    {
+      "applies_to": {
+        "scope": "FDK releases confirmed by the cited tools",
+        "titles": [
+          "trails-through-daybreak",
+          "trails-through-daybreak-ii",
+          "trails-beyond-the-horizon",
+          "trails-in-the-sky-1st-chapter"
+        ]
+      },
+      "asset": "text",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://automaton-media.com/en/game-development/nihon-falcoms-in-house-game-engine-is-called-fdk-we-ask-ceo-toshihiro-kondo-about-the-technology-behind-trails-in-the-sky-1st-chapter/",
+          "https://github.com/nnguyen259/KuroTools"
+        ]
+      },
+      "format": "FDK DAT/TBL",
+      "id": "fdk-script-table-separation",
+      "summary": "Compatible FDK releases use DAT for scenario scripts and TBL for tables, with game-specific layout and parser limits."
+    },
+    {
+      "applies_to": "MAGES.",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/CommitteeOfZero/compendium/blob/master/general_engine_information.md"
+        ]
+      },
+      "id": "mages-science-adventure",
+      "summary": "The MAGES visual-novel implementation uses structured script markup and game-specific configuration and resources. Use the supported game and branch recipe when binding source data."
+    },
+    {
+      "applies_to": {
+        "scope": "PH3 PC ports for the specified FDK games",
+        "titles": [
+          "trails-through-daybreak",
+          "trails-through-daybreak-ii",
+          "trails-beyond-the-horizon"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://games.ph3.at/",
+          "https://steamdb.info/depot/2138611/",
+          "https://steamdb.info/depot/2668431/",
+          "https://steamdb.info/depot/3316941/"
+        ]
+      },
+      "id": "ph3-p3a",
+      "summary": "PH3 P3A archives support compressed storage, patching and modding. The P3A wrapper is specific to these ports and the file payload keeps its original type."
+    },
+    {
+      "applies_to": {
+        "scope": "Falcom ED8 / Reverie on Sony PhyreEngine",
+        "titles": [
+          "trails-of-cold-steel",
+          "trails-of-cold-steel-ii",
+          "trails-of-cold-steel-iii",
+          "trails-of-cold-steel-iv",
+          "trails-into-reverie"
+        ]
+      },
+      "asset": "text",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/AdmiralCurtiss/SenPatcher",
+          "https://github.com/Ouroboros/Falcom/wiki/Decompiler2-ED8-Usage"
+        ]
+      },
+      "format": "ED8 DAT/TBL",
+      "id": "phyre-ed8-assets",
+      "summary": "Falcom ED8 tooling distinguishes scenario DAT and data TBL."
+    },
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-ii-sotfs",
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "family": "FromSoftware proprietary"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/ividyon/WitchyBND"
+        ]
+      },
+      "id": "engine-family"
+    },
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-ii-sotfs",
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "assets": {
+          "text": {
+            "payload_format": "fmg"
+          }
+        },
+        "encoding_selection": "FMG_header",
+        "entry_addressing": "numeric_string_id"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/soulsmods/SoulsFormatsNEXT/blob/master/SoulsFormats/Formats/FMG.cs",
+          "https://soulsmodding.com/doku.php?id=format:fmg"
+        ]
+      },
+      "id": "fmg"
+    },
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "assets": {
+          "subtitles": {
+            "binder": "menu",
+            "movie_member_ids": [
+              3
+            ],
+            "talk_member_ids": [
+              1
+            ]
+          },
+          "text": {
+            "binder_path_template": "msg/{locale_dir}/{binder}{suffix}.msgbnd.dcx",
+            "binder_stems": [
+              "item",
+              "menu"
+            ],
+            "layers": [
+              "dcx",
+              "bnd",
+              "fmg"
+            ],
+            "stock_suffix": ""
+          }
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/AC6/Fmg%20Descriptor%20Registry.json",
+          "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS1R/Fmg%20Descriptor%20Registry.json",
+          "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS3/Fmg%20Descriptor%20Registry.json",
+          "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/ER/Fmg%20Descriptor%20Registry.json",
+          "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/SDT/Fmg%20Descriptor%20Registry.json",
+          "https://soulsmodding.com/doku.php?id=format:fmg"
+        ]
+      },
+      "id": "message-binders"
+    },
+    {
+      "applies_to": [
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "assets": {
+          "text": {
+            "locale_dirs": {
+              "ar": "araae",
+              "de-DE": "deude",
+              "en-US": "engus",
+              "es-419": "spaar",
+              "es-ES": "spaes",
+              "fr-FR": "frafr",
+              "it-IT": "itait",
+              "ja-JP": "jpnjp",
+              "ko-KR": "korkr",
+              "pl-PL": "polpl",
+              "pt-BR": "porbr",
+              "ru-RU": "rusru",
+              "th-TH": "thath",
+              "zh-Hans": "zhocn",
+              "zh-Hant": "zhotw"
+            },
+            "path_scope": "archive_member"
+          }
+        }
+      },
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/ArmoredCore6Dictionary.txt",
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/DarkSouls3Dictionary.txt",
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/EldenRingDictionary.txt",
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/SekiroDictionary.txt"
+        ]
+      },
+      "id": "modern-message-locales"
+    },
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "bnd3": [
+          "dark-souls-remastered"
+        ],
+        "bnd4": [
+          "dark-souls-iii",
+          "sekiro",
+          "elden-ring",
+          "armored-core-vi"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/ividyon/WitchyBND",
+          "https://soulsmodding.com/doku.php?id=format:main"
+        ]
+      },
+      "id": "binder-generations"
+    },
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-ii-sotfs",
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring"
+      ],
+      "data": {
+        "facegen_role": "face_shape_and_appearance"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://soulsmodding.com/doku.php?id=format:main"
+        ]
+      },
+      "id": "facegen-morph-data"
+    },
+    {
+      "applies_to": [
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring"
+      ],
+      "data": {
+        "assets": {
+          "lip_face_data": {
+            "facegen": {
+              "path_scope": "archive_member",
+              "paths": [
+                "facegen/facegen.fgbnd.dcx"
+              ]
+            }
+          }
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/DarkSouls3Dictionary.txt",
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/EldenRingDictionary.txt",
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/SekiroDictionary.txt"
+        ]
+      },
+      "id": "facegen-binder-path"
+    },
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-ii-sotfs",
+        "dark-souls-iii",
+        "elden-ring"
+      ],
+      "data": {
+        "switching_mechanism": "steam_game_properties_language",
+        "ui_path": [
+          "Steam Library",
+          "Game Properties",
+          "Language"
+        ]
+      },
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2",
+          "https://steamcommunity.com/app/335300/discussions/0/617335934147534557/",
+          "https://steamcommunity.com/app/374320/discussions/0/1633040337763390024/",
+          "https://steamcommunity.com/app/570940/discussions/0/1694922345928969949/",
+          "https://www.reddit.com/r/Eldenring/comments/1lxfkos/"
+        ]
+      },
+      "id": "steam-game-language"
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "custom",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

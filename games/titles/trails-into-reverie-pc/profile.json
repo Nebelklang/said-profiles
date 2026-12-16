@@ -1,0 +1,146 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-reverie"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-reverie",
+        "launch-reverie"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bin/Win64/hnk.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1668540"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trSen"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1668540/?l=english"
+      },
+      {
+        "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+      },
+      {
+        "url": "https://steamdb.info/app/1668540/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-reverie"
+        ]
+      },
+      "id": "reverie-store-locale",
+      "severity": "medium",
+      "summary": "The NIS America Steam page lists Japanese full audio and English interface/subtitles."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-reverie"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en"
+    ],
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "trails-into-reverie-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-reverie",
+      "url": "https://steamdb.info/app/1668540/config/"
+    },
+    {
+      "id": "steam-reverie",
+      "url": "https://store.steampowered.com/app/1668540/?l=english"
+    },
+    {
+      "id": "trSen",
+      "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+    }
+  ],
+  "title": {
+    "display_name": "Trails into Reverie",
+    "game_id": "trails-into-reverie",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

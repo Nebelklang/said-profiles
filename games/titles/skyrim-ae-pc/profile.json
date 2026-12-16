@@ -1,0 +1,432 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "de-DE": {
+          "depot": 489836,
+          "paths": [
+            "Data/Skyrim - Voices_de0.bsa"
+          ]
+        },
+        "en-US": {
+          "depot": 489831,
+          "paths": [
+            "Data/Skyrim - Voices_en0.bsa"
+          ]
+        },
+        "es-ES": {
+          "depot": 489837,
+          "paths": [
+            "Data/Skyrim - Voices_es0.bsa"
+          ]
+        },
+        "fr-FR": {
+          "depot": 489834,
+          "paths": [
+            "Data/Skyrim - Voices_fr0.bsa"
+          ]
+        },
+        "it-IT": {
+          "depot": 489835,
+          "paths": [
+            "Data/Skyrim - Voices_it0.bsa"
+          ]
+        },
+        "ja-JP": {
+          "depot": 544861,
+          "paths": [
+            "Data/Skyrim - Voices_ja0.bsa"
+          ]
+        },
+        "pl-PL": {
+          "depot": 489839,
+          "paths": [
+            "Data/Skyrim - Voices_pl0.bsa"
+          ]
+        },
+        "ru-RU": {
+          "depot": 489838,
+          "paths": [
+            "Data/Skyrim - Voices_ru0.bsa"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "container_ref": "/assets/audio_voice"
+    },
+    "subtitles": {
+      "container_ref": "/assets/text/containers/0"
+    },
+    "text": {
+      "containers": [
+        {
+          "observed_en_table": "Skyrim_ENGLISH.DLSTRINGS",
+          "paths": [
+            "Data/Skyrim - Interface.bsa"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "paths": [
+            "Data/Video/BGS_Logo.bik"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "negative_guards": [
+      "Data/Enderal - Forgotten Stories.esm"
+    ],
+    "required_relative_paths": [
+      "SkyrimSE.exe",
+      "Data/Skyrim.esm",
+      "Data/Skyrim - Interface.bsa"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "489830"
+      },
+      {
+        "source": "steam_anniversary_upgrade_app_id",
+        "value": "1746860"
+      },
+      {
+        "source": "steam_depot_manifest:489833",
+        "value": "4886117324142477814"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "host_app_id": 489830,
+        "upgrade_app_id": 1746860
+      },
+      "id": "steam-anniversary-upgrade"
+    },
+    {
+      "differences": {
+        "steam_depots_apply": false
+      },
+      "id": "gog-anniversary"
+    },
+    {
+      "differences": {},
+      "id": "xbox-app-pc-upgrade"
+    },
+    {
+      "differences": {
+        "platform": "switch-2"
+      },
+      "id": "switch-2"
+    }
+  ],
+  "engine": {
+    "variant": "skyrim-se"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "/assets/audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-disk",
+          "sk-fr",
+          "sk-it",
+          "sk-de",
+          "sk-es",
+          "sk-pl",
+          "sk-ru",
+          "sk-ja",
+          "au-voice"
+        ]
+      },
+      "/assets/lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "sk-disk",
+          "au-voice"
+        ]
+      },
+      "/assets/subtitles": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "sk-core",
+          "au-strings"
+        ]
+      },
+      "/assets/text": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "sk-core",
+          "au-strings",
+          "xtranslator"
+        ]
+      },
+      "/assets/text/containers/0/observed_en_table": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-layout"
+        ]
+      },
+      "/assets/video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-disk",
+          "rad-bink"
+        ]
+      },
+      "/build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-exe",
+          "sk-core",
+          "sk-upgrade",
+          "en-shared"
+        ]
+      },
+      "/editions": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-ae",
+          "sk-upgrade",
+          "sk-gog",
+          "sk-depots",
+          "sk-switch2"
+        ]
+      },
+      "/engine": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-ae",
+          "au-voice"
+        ]
+      },
+      "/known_pitfalls/0": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-ae",
+          "sk-upgrade",
+          "sk-exe"
+        ]
+      },
+      "/locales": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-upgrade",
+          "sk-depots",
+          "steam-language"
+        ]
+      },
+      "/mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-afk",
+          "sk-ae"
+        ]
+      },
+      "/roundtrip_status": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "/title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sk-ae",
+          "sk-upgrade",
+          "sk-gog"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "sk-ae",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/54327/"
+      },
+      {
+        "ref": "sk-upgrade",
+        "url": "https://store.steampowered.com/app/1746860/?l=english"
+      },
+      {
+        "ref": "sk-gog",
+        "url": "https://www.gog.com/en/game/the_elder_scrolls_v_skyrim_anniversary_edition"
+      },
+      {
+        "ref": "sk-depots",
+        "url": "https://steamdb.info/app/489830/depots/"
+      },
+      {
+        "ref": "au-voice",
+        "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University%3AVoice_Line_Implementation"
+      },
+      {
+        "ref": "sk-exe",
+        "url": "https://steamdb.info/depot/489833/apps/"
+      },
+      {
+        "ref": "sk-core",
+        "url": "https://steamdb.info/depot/489832/apps/"
+      },
+      {
+        "ref": "en-shared",
+        "url": "https://steamdb.info/depot/976623/"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "au-strings",
+        "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University%3AFile_Localization"
+      },
+      {
+        "ref": "xtranslator",
+        "url": "https://www.nexusmods.com/skyrimspecialedition/mods/134?tab=description"
+      },
+      {
+        "ref": "sk-disk",
+        "url": "https://steamdb.info/depot/489831/apps/"
+      },
+      {
+        "ref": "sk-fr",
+        "url": "https://steamdb.info/depot/489834/apps/"
+      },
+      {
+        "ref": "sk-it",
+        "url": "https://steamdb.info/depot/489835/apps/"
+      },
+      {
+        "ref": "sk-de",
+        "url": "https://steamdb.info/depot/489836/apps/"
+      },
+      {
+        "ref": "sk-es",
+        "url": "https://steamdb.info/depot/489837/apps/"
+      },
+      {
+        "ref": "sk-pl",
+        "url": "https://steamdb.info/depot/489839/apps/"
+      },
+      {
+        "ref": "sk-ru",
+        "url": "https://steamdb.info/depot/489838/apps/"
+      },
+      {
+        "ref": "sk-ja",
+        "url": "https://steamdb.info/depot/544861/"
+      },
+      {
+        "ref": "rad-bink",
+        "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+      },
+      {
+        "ref": "sk-afk",
+        "url": "https://www.afkmods.com/Unofficial%20Skyrim%20Special%20Edition%20Patch%20Readme%20%2B%20Credits.html"
+      },
+      {
+        "ref": "sk-layout",
+        "url": "https://www.nexusmods.com/skyrimspecialedition/articles/6627"
+      },
+      {
+        "ref": "sk-switch2",
+        "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-2983914.html?s=countries"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:creation",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "ae-is-se-plus-content",
+      "severity": "high",
+      "summary": "SkyrimSE.exe identifies the SE runtime. Anniversary Upgrade ownership and Creation inventory require separate checks."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "steam": "Steam Properties > Language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "pl-PL",
+      "ru-RU",
+      "ja-JP",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "pl-PL",
+      "ru-RU",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "enable": "Creations > Load Order",
+    "strategy": "skyrim_se_data_plugin_and_bsa"
+  },
+  "profile_id": "skyrim-ae-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "The Elder Scrolls V: Skyrim Anniversary Edition",
+    "game_id": "skyrim-ae",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

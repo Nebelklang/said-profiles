@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "majesty-2-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "25980",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-majesty-2-steam-25980",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "majesty-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/25980/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-majesty-2-steam-25980",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "majesty-2-fact-rule",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "majesty-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/25980/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rule",
+        "type": "term"
+      },
+      "text_en": "The ruler of Ardania uses financial incentives to influence independent heroes."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "majesty-2-fact-city",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "majesty-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/25980/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "city",
+        "type": "term"
+      },
+      "text_en": "Monsters threaten the city defended by the heroes."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "majesty-2",
+    "level": "work",
+    "parents": [
+      "majesty-2-setting",
+      "majesty-2-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/25980/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "majesty-2-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "majesty-2-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/25980/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Majesty 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "majesty"
+    ],
+    "id": "majesty-2",
+    "lines": [
+      "majesty-2-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/25980/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/25980/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Majesty 2",
+    "year": 2009
+  }
+}

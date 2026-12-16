@@ -1,0 +1,152 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "reference_prosody",
+          "speaking_rate",
+          "code_switching"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2410.06885"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2410.06885"
+        },
+        {
+          "url": "https://huggingface.co/SWivid/F5-TTS"
+        },
+        {
+          "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS/blob/main/src/f5_tts/api.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "en",
+            "zh"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2410.06885"
+        },
+        {
+          "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS/blob/main/src/f5_tts/infer/SHARED.md"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "f5-tts",
+          "PyTorch",
+          "TensorRT-LLM"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://pypi.org/project/f5-tts/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "backend": "offline PyTorch",
+            "batch": 1,
+            "gpu": "L20",
+            "nfe": 16,
+            "rtf": 0.1467,
+            "variant": "F5TTS_Base",
+            "vocoder": "Vocos"
+          },
+          {
+            "backend": "offline TensorRT-LLM",
+            "batch": 1,
+            "gpu": "L20",
+            "nfe": 16,
+            "rtf": 0.0402,
+            "variant": "F5TTS_Base",
+            "vocoder": "Vocos"
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://pypi.org/project/f5-tts/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "variants": {
+          "F5TTS_Base": {
+            "checkpoint": "F5TTS_Base/model_1200000.safetensors"
+          },
+          "F5TTS_v1_Base": {
+            "checkpoint": "F5TTS_v1_Base/model_1250000.safetensors"
+          }
+        }
+      },
+      "id": "variants",
+      "source": [
+        {
+          "url": "https://huggingface.co/SWivid/F5-TTS"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "user_text_or_asr"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS/blob/main/src/f5_tts/api.py"
+        },
+        {
+          "url": "https://pypi.org/project/f5-tts/"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "f5-tts",
+  "schema": "said.model.registry.v1"
+}

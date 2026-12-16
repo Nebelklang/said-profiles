@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "aot-2-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "601050",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-aot-2-steam-601050",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "aot-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/601050/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-aot-2-steam-601050",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "aot-2-fact-eren",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "aot-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/A-O-T-2-1342097.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "eren",
+        "type": "term"
+      },
+      "text_en": "The player joins Eren and his companions in the struggle to save humanity."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "aot-2-fact-companions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "aot-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/601050/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "companions",
+        "type": "term"
+      },
+      "text_en": "The player creates an original character who can build relationships with the cast."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "aot-2-fact-mikasa",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "aot-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.koeitecmoeurope.com/aot2/dlc.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mikasa",
+        "type": "term"
+      },
+      "text_en": "The publisher lists extra outfits for both Mikasa and Armin."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "aot-2",
+    "level": "work",
+    "parents": [
+      "aot-2-setting",
+      "aot-2-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/601050/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "aot-2-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "aot-2-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/601050/"
+        },
+        "status": "confirmed",
+        "title_en": "Attack on Titan 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "attack-on-titan"
+    ],
+    "id": "aot-2",
+    "lines": [
+      "aot-2-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/601050/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/A-O-T-2-1342097.html"
+    },
+    "status": "confirmed",
+    "title_en": "Attack on Titan 2",
+    "year": 2018
+  }
+}

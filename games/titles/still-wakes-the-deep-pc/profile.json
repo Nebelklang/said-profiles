@@ -1,0 +1,238 @@
+{
+  "assets": {
+    "lip_face_data": {
+      "output": "exported_dialogue_face_animation",
+      "production_tool": "Speech Graphics SGX"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "mp4",
+          "paths": [
+            "Habitat/Content/Movies/Intel-Splash-WithAudio.mp4"
+          ]
+        }
+      ],
+      "scope": "splash"
+    }
+  },
+  "build_identity": {
+    "archive_families": [
+      "pak",
+      "io-store"
+    ],
+    "distribution": "steam",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Habitat/Content/Paks/Habitat-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1622910"
+      },
+      {
+        "source": "steam-depot-manifest",
+        "value": "1622911:8952851089369926879"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "xbox-series-xs",
+          "ps5"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sections": {
+      "assets.lip_face_data": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "face"
+        ]
+      },
+      "assets.video_with_audio": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "layout"
+        ]
+      },
+      "build_identity": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "layout"
+        ]
+      },
+      "editions": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "launch"
+        ]
+      },
+      "inherits": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "engine",
+          "layout"
+        ]
+      },
+      "locales.subtitle_coverage": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "launch",
+          "steam-audio"
+        ]
+      },
+      "locales.subtitle_variants": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "launch"
+        ]
+      },
+      "locales.text": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "launch",
+          "steam-audio"
+        ]
+      },
+      "locales.voice": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "steam-audio"
+        ]
+      },
+      "title": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "launch"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1622910/?l=english"
+      },
+      {
+        "ref": "launch",
+        "url": "https://www.wearesecretmode.com/news/still-wakes-the-deep-adds-scottish-gaelic-language-option"
+      },
+      {
+        "ref": "steam-audio",
+        "url": "https://steamdb.info/app/1622910/info/"
+      },
+      {
+        "ref": "engine",
+        "url": "https://www.unrealengine.com/spotlights/making-waves-developing-realistic-water-mechanics-for-still-wakes-the-deep-in-ue5?lang=en"
+      },
+      {
+        "ref": "layout",
+        "url": "https://steamdb.info/depot/1622911/"
+      },
+      {
+        "ref": "face",
+        "url": "https://www.speech-graphics.com/client-projects/still-wakes-the-deep"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitle_coverage": "same_as_text",
+    "subtitle_variants": {
+      "en": [
+        "literal_transcription",
+        "received_pronunciation"
+      ]
+    },
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "gd",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "still-wakes-the-deep-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "assets",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-localization-in-unreal-engine"
+    },
+    {
+      "id": "engine",
+      "url": "https://www.unrealengine.com/blog/battle-testing-unreal-engine-5-1-s-new-features-on-fortnite-battle-royale-chapter-4"
+    },
+    {
+      "id": "face",
+      "url": "https://www.speech-graphics.com/client-projects/still-wakes-the-deep"
+    },
+    {
+      "id": "launch",
+      "url": "https://steamdb.info/patchnotes/15636841/"
+    },
+    {
+      "id": "layout",
+      "url": "https://forums.unrealengine.com/t/corrupted-fortnite-install-with-the-new-launcher/2840742"
+    },
+    {
+      "id": "steam-audio",
+      "url": "https://steamdb.info/app/1622910/info/"
+    },
+    {
+      "id": "store",
+      "url": "https://store.epicgames.com/p/fortnite?lang=en-US"
+    },
+    {
+      "id": "subtitles",
+      "url": "https://docs.ficsit.app/satisfactory-modding/v3.8.0/Development/Satisfactory/AdaMessages.html"
+    }
+  ],
+  "title": {
+    "display_name": "Still Wakes the Deep",
+    "game_id": "still-wakes-the-deep",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam",
+      "xbox-pc"
+    ]
+  }
+}

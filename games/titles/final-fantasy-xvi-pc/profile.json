@@ -1,0 +1,531 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Map",
+          "ff16Dep",
+          "steam-ff16",
+          "ff16Types"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "FFXVI PAC",
+          "paths": [
+            "data/0024.de.pac"
+          ],
+          "virtual_root": "sound/voice/"
+        },
+        "en": {
+          "container": "FFXVI PAC",
+          "paths": [
+            "data/0024.en.pac"
+          ],
+          "virtual_root": "sound/voice/"
+        },
+        "es-419": {
+          "container": "FFXVI PAC",
+          "paths": [
+            "data/0024.ls.pac"
+          ],
+          "virtual_root": "sound/voice/"
+        },
+        "fr": {
+          "container": "FFXVI PAC",
+          "paths": [
+            "data/0024.fr.pac"
+          ],
+          "virtual_root": "sound/voice/"
+        },
+        "it": {
+          "container": "FFXVI PAC",
+          "paths": [
+            "data/0024.it.pac"
+          ],
+          "virtual_root": "sound/voice/"
+        },
+        "ja": {
+          "container": "FFXVI PAC",
+          "paths": [
+            "data/0024.ja.pac"
+          ],
+          "virtual_root": "sound/voice/"
+        }
+      },
+      "observed_containers": [
+        "SAB and MAB are documented FFXVI sound formats; mapping to individual voice files remains unconfirmed."
+      ],
+      "shared_paths": [
+        "data/0024.pac"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "LSB and LMB lip-sync FlatBuffers"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Types",
+          "ff16Facial",
+          "ff16Lip"
+        ]
+      },
+      "note": "Square Enix describes English facial capture for main cutscenes. Locale-specific retail paths, clips and timing remain open."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "PZD in localized FFXVI PAC",
+          "paths": [
+            "data/0007.en.pac",
+            "data/0007.ja.pac"
+          ],
+          "virtual_root": "nxd/text/"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Sub",
+          "ff16Pzd",
+          "ff16Dep"
+        ]
+      },
+      "note": "English and Japanese are documented extraction examples. Other locale mapping is unverified at subtitle-file level."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "NXD in localized FFXVI PAC",
+          "paths": [
+            "data/0007.pac",
+            "data/0007.*.pac"
+          ],
+          "virtual_root": "nxd/"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Map",
+          "ff16Nxd",
+          "ff16Dep",
+          "ff16Tool"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "FFXVI PAC, inner video and audio codecs unknown",
+          "paths": [
+            "data/0006.pac",
+            "data/0006.h.pac"
+          ],
+          "virtual_root": "movie/"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Map",
+          "ff16Dep"
+        ]
+      },
+      "separate_movie_sound_archive": "data/0017.pac"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ff16",
+        "ff16Dep",
+        "launch-ff16"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ffxvi.exe",
+      "data/0007.pac",
+      "data/0024.pac"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2515020"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Developer-tool pack map documents a separate movie, text and voice group. The pack group assignment to this commercial DLC is inferred. Per-locale retail suffix coverage remains unverified."
+      },
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Map",
+          "steam-ff16"
+        ]
+      },
+      "id": "echoes-of-the-fallen",
+      "pack_group": "2001/2002/2003",
+      "platform_group": "pc"
+    },
+    {
+      "differences": {
+        "note": "Developer-tool pack map documents a separate movie, text and voice group. The pack group assignment to this commercial DLC is inferred. Per-locale retail suffix coverage remains unverified."
+      },
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Map",
+          "steam-ff16"
+        ]
+      },
+      "id": "the-rising-tide",
+      "pack_group": "3001/3002/3003",
+      "platform_group": "pc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ff16Eng"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2515020/?l=english"
+      },
+      {
+        "url": "https://cgworld.jp/article/202309-cgw301-ff16-01.html"
+      },
+      {
+        "url": "https://nenkai.github.io/ffxvi-modding/resources/asset_paths/"
+      },
+      {
+        "url": "https://nenkai.github.io/ffxvi-modding/resources/formats/nxd/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2515021/"
+      },
+      {
+        "url": "https://github.com/Nenkai/FF16Tools"
+      },
+      {
+        "url": "https://game.watch.impress.co.jp/docs/news/1509524.html"
+      },
+      {
+        "url": "https://support.square-enix-games.com/hc/en-us/articles/5672741472927-How-do-I-switch-languages"
+      },
+      {
+        "url": "https://nenkai.github.io/ffxvi-modding/resources/formats/format_list/"
+      },
+      {
+        "url": "https://github.com/KillzXGaming/FF16Converter"
+      },
+      {
+        "url": "https://github.com/roymuke/FF16SubsOrganizer/wiki/How-to-make-a-retranslation"
+      },
+      {
+        "url": "https://jp.finalfantasy.com/topics/573"
+      },
+      {
+        "url": "https://steamdb.info/app/2515020/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ff16Tool"
+        ]
+      },
+      "id": "paired-diff",
+      "severity": "high",
+      "summary": "A locale-specific differential pack depends on the corresponding neutral differential pack."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ff16Lang",
+        "steam-ff16"
+      ]
+    },
+    "independent_text_voice": true,
+    "mechanism": "Title screen > Config > System Settings > Language Settings"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ff16"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "switching": "Title screen > Config > System Settings > Language Settings",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-419",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ff16Tool"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": true,
+    "strategy": "Native differential PAC sideload via paired base and localized diff packs, as documented by FF16Tools"
+  },
+  "profile_id": "final-fantasy-xvi-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff16Dep",
+      "url": "https://steamdb.info/depot/2515021/"
+    },
+    {
+      "id": "ff16Eng",
+      "url": "https://cgworld.jp/article/202309-cgw301-ff16-01.html"
+    },
+    {
+      "id": "ff16Facial",
+      "url": "https://jp.finalfantasy.com/topics/573"
+    },
+    {
+      "id": "ff16Lang",
+      "url": "https://support.square-enix-games.com/hc/en-us/articles/5672741472927-How-do-I-switch-languages"
+    },
+    {
+      "id": "ff16Lip",
+      "url": "https://game.watch.impress.co.jp/docs/news/1509524.html"
+    },
+    {
+      "id": "ff16Map",
+      "url": "https://nenkai.github.io/ffxvi-modding/resources/asset_paths/"
+    },
+    {
+      "id": "ff16Nxd",
+      "url": "https://nenkai.github.io/ffxvi-modding/resources/formats/nxd/"
+    },
+    {
+      "id": "ff16Pzd",
+      "url": "https://github.com/KillzXGaming/FF16Converter"
+    },
+    {
+      "id": "ff16Sub",
+      "url": "https://github.com/roymuke/FF16SubsOrganizer/wiki/How-to-make-a-retranslation"
+    },
+    {
+      "id": "ff16Tool",
+      "url": "https://github.com/Nenkai/FF16Tools"
+    },
+    {
+      "id": "ff16Types",
+      "url": "https://nenkai.github.io/ffxvi-modding/resources/formats/format_list/"
+    },
+    {
+      "id": "launch-ff16",
+      "url": "https://steamdb.info/app/2515020/config/"
+    },
+    {
+      "id": "steam-ff16",
+      "url": "https://store.steampowered.com/app/2515020/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy XVI",
+    "game_id": "final-fantasy-xvi",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "cagliostro-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2004261",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-cagliostro-steam-2004261",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "cagliostro"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2004261/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-cagliostro-steam-2004261",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cagliostro-fact-access",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cagliostro"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/steelrising-cagliostros-secrets/9N6VZVPCKG6V/0010"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "access",
+        "type": "term"
+      },
+      "text_en": "The Bastille area must be completed before the new quest opens."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cagliostro-fact-agent",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cagliostro"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/steelrising-cagliostros-secrets/9N6VZVPCKG6V/0010"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "agent",
+        "type": "term"
+      },
+      "text_en": "The Comte de Cagliostro serves the crown."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cagliostro-fact-place",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cagliostro"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/steelrising-cagliostros-secrets/9N6VZVPCKG6V/0010"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place",
+        "type": "term"
+      },
+      "text_en": "Louis XVI conceals secrets at the Hôpital Saint-Louis."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "cagliostro",
+    "level": "work",
+    "parents": [
+      "cagliostro-setting",
+      "cagliostro-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2004261/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "cagliostro-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "cagliostro-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2004261/"
+        },
+        "status": "confirmed",
+        "title_en": "Steelrising - Cagliostro’s Secrets (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "steelrising",
+    "franchises": [
+      "steelrising"
+    ],
+    "id": "cagliostro",
+    "lines": [
+      "cagliostro-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2004261/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2004261/"
+    },
+    "status": "confirmed",
+    "title_en": "Steelrising - Cagliostro’s Secrets",
+    "work_type": "story_expansion",
+    "year": 2022
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "l4d-app",
+          "l4d-base",
+          "l4d-vpk"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "loose-wav",
+          "depot_id": 557,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "l4d-557"
+            ]
+          },
+          "paths": [
+            "left4dead2_german/sound/",
+            "left4dead2_dlc3_german/sound/"
+          ]
+        },
+        "en": {
+          "container": "source-vpk",
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "l4d-base",
+              "l4d-vpk"
+            ]
+          },
+          "note": "Base package. Complete English campaign and DLC VO routing remains unresolved.",
+          "paths": [
+            "left4dead2/pak01_dir.vpk"
+          ]
+        },
+        "es-ES": {
+          "container": "loose-wav",
+          "depot_id": 558,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "l4d-558"
+            ]
+          },
+          "paths": [
+            "left4dead2_spanish/sound/",
+            "left4dead2_dlc3_spanish/sound/"
+          ]
+        },
+        "fr": {
+          "container": "loose-wav",
+          "depot_id": 556,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "l4d-556"
+            ]
+          },
+          "paths": [
+            "left4dead2_french/sound/",
+            "left4dead2_dlc3_french/sound/"
+          ]
+        },
+        "ru": {
+          "container": "loose-wav",
+          "depot_id": 559,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "l4d-559"
+            ]
+          },
+          "note": "Confirmed DLC1 example. inventory the rest of the Russian mounts per campaign.",
+          "paths": [
+            "left4dead2_dlc1_russian/sound/player/survivor/voice/"
+          ]
+        }
+      }
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "format": "source-caption-dat",
+          "paths": [
+            "left4dead2/resource/closecaption_english.dat",
+            "left4dead2/resource/subtitles_english.dat"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "l4d-base"
+        ]
+      },
+      "language_path_template": "left4dead2/resource/{closecaption,subtitles}_<steam_language>.dat"
+    },
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-video",
+          "paths": [
+            "left4dead2/media/l4d2_intro.bik",
+            "left4dead2/media/l4d2_intro_lv.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "l4d-556",
+          "l4d-557",
+          "l4d-558"
+        ]
+      },
+      "note": "Localized depots can ship different bytes at the same intro paths."
+    }
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      551,
+      552
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "l4d-app",
+        "l4d-base"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "left4dead2/gameinfo.txt",
+      "left4dead2/pak01_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "550"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/556/"
+      },
+      {
+        "url": "https://steamdb.info/depot/557/"
+      },
+      {
+        "url": "https://steamdb.info/depot/558/"
+      },
+      {
+        "url": "https://steamdb.info/depot/559/subs/"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/7743-70E3-E1B4-8BB0"
+      },
+      {
+        "url": "https://steamdb.info/app/550/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/551/"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3440789137"
+      },
+      {
+        "url": "https://store.steampowered.com/app/550/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/551/?vpk=161"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "l4d-556",
+          "l4d-557"
+        ]
+      },
+      "id": "localized-intro-overlap",
+      "summary": "Localized depots list the same intro filenames and differing file sizes."
+    },
+    {
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "l4d-cache-report"
+        ]
+      },
+      "id": "voice-cache",
+      "summary": "A community guide reports that voice overrides can be skipped with a stale cache or different mount order."
+    }
+  ],
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "l4d-store"
+      ]
+    },
+    "subtitles": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "l4d-store",
+        "l4d-addon"
+      ]
+    },
+    "non_destructive": null,
+    "reason": "Use the publisher-supported add-on route only for isolated offline custom content. Base-campaign localization overrides are unsuitable for online or VAC-enabled use.",
+    "scope": "offline_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "left-4-dead-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "l4d-556",
+      "url": "https://steamdb.info/depot/556/"
+    },
+    {
+      "id": "l4d-557",
+      "url": "https://steamdb.info/depot/557/"
+    },
+    {
+      "id": "l4d-558",
+      "url": "https://steamdb.info/depot/558/"
+    },
+    {
+      "id": "l4d-559",
+      "url": "https://steamdb.info/depot/559/subs/"
+    },
+    {
+      "id": "l4d-addon",
+      "url": "https://help.steampowered.com/en/faqs/view/7743-70E3-E1B4-8BB0"
+    },
+    {
+      "id": "l4d-app",
+      "url": "https://steamdb.info/app/550/depots/"
+    },
+    {
+      "id": "l4d-base",
+      "url": "https://steamdb.info/depot/551/"
+    },
+    {
+      "id": "l4d-cache-report",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3440789137"
+    },
+    {
+      "id": "l4d-store",
+      "url": "https://store.steampowered.com/app/550/?l=english"
+    },
+    {
+      "id": "l4d-vpk",
+      "url": "https://steamdb.info/depot/551/?vpk=161"
+    }
+  ],
+  "title": {
+    "display_name": "Left 4 Dead 2",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "l4d-store"
+      ]
+    },
+    "game_id": "left-4-dead-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2009,
+    "stores": [
+      "steam"
+    ]
+  }
+}

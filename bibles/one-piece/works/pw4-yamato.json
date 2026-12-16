@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "pw4-yamato-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2449250",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-pw4-yamato-steam-2449250",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "pw4-yamato"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2449250/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-pw4-yamato-steam-2449250",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "pw4-yamato-fact-guide",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "pw4-yamato"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2449250/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "guide",
+        "type": "term"
+      },
+      "text_en": "Yamato follows the record left by Oden across several locations."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "pw4-yamato",
+    "level": "work",
+    "parents": [
+      "pw4-yamato-setting",
+      "pw4-yamato-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2449250/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "pw4-yamato-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "pw4-yamato-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2449250/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "ONE PIECE: PIRATE WARRIORS 4 Yamato's Grand Tour Logbook & Soul Map 1 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "op-game-pirate-warriors-4-2020",
+    "franchises": [
+      "one-piece"
+    ],
+    "id": "pw4-yamato",
+    "lines": [
+      "pw4-yamato-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2449250/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2449250/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "ONE PIECE: PIRATE WARRIORS 4 Yamato's Grand Tour Logbook & Soul Map 1",
+    "work_type": "story_expansion",
+    "year": 2023
+  }
+}

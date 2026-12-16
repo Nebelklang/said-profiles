@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "number": {
+          "minimum_grouping_digits": 1,
+          "percent_pattern": "#,##0%",
+          "symbols": {
+            "decimal": ".",
+            "group": ","
+          }
+        }
+      },
+      "id": "number",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/es-419/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "currency": {
+          "patterns": {
+            "accounting": "standard",
+            "accounting-alphaNextToNumber": "standard-alphaNextToNumber",
+            "standard": "¤#,##0.00",
+            "standard-alphaNextToNumber": "¤ #,##0.00"
+          }
+        }
+      },
+      "id": "currency",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/currencyData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/es-419/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "datetime": {
+          "day_periods": {
+            "am": "a.m.",
+            "pm": "p.m."
+          },
+          "time": {
+            "full": "h:mm:ss a zzzz",
+            "long": "h:mm:ss a z",
+            "medium": "h:mm:ss a",
+            "short": "h:mm a"
+          }
+        }
+      },
+      "id": "datetime",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-dates-full@49.0.0/main/es-419/ca-gregorian.json"
+        }
+      ]
+    }
+  ],
+  "id": "formatting",
+  "locale": "es-419",
+  "schema": "said.locale.research.v1"
+}

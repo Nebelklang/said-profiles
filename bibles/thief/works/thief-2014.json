@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "thief-2014-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "239160",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-thief-2014-steam-239160",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "thief-2014"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/239160/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-thief-2014-steam-239160",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "thief-2014-fact-unrest",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "thief-2014"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/239160/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "unrest",
+        "type": "term"
+      },
+      "text_en": "The Baron rules through fear while a mysterious illness spreads."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "thief-2014-fact-uprising",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "thief-2014"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/239160/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "uprising",
+        "type": "term"
+      },
+      "text_en": "Orion leads the citizens in revolt."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "thief-2014",
+    "level": "work",
+    "parents": [
+      "thief-2014-setting",
+      "thief-2014-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/239160/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "thief-2014-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "thief-2014-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/239160/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Thief (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "thief"
+    ],
+    "id": "thief-2014",
+    "lines": [
+      "thief-2014-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/239160/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/239160/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Thief",
+    "year": 2014
+  }
+}

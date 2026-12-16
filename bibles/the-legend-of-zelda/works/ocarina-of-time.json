@@ -1,0 +1,200 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-meta-ocarina-of-time",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zelda.nintendo.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:ocarina-of-time",
+        "label_en": "The Legend of Zelda: Ocarina of Time",
+        "type": "work"
+      },
+      "text_en": "The Legend of Zelda: Ocarina of Time (1998, game); release_order 5."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "belief-oot-sheik-identity",
+      "kind": "character_belief",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "ocarina-of-time"
+      },
+      "source": {
+        "url": "https://zeldawiki.wiki/"
+      },
+      "status": "candidate",
+      "subject": {
+        "holder": "char:link",
+        "id": "char:sheik",
+        "type": "character"
+      },
+      "text_en": "Prior to the Temple of Time reveal, Link and Hyrule's people believe Sheik is a male Sheikah survivor rather than Princess Zelda."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "utterance-oot-sheik-claim",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "ocarina-of-time"
+      },
+      "source": {
+        "url": "https://zeldawiki.wiki/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:sheik",
+        "speaker": "char:sheik",
+        "type": "character"
+      },
+      "text_en": "Sheik introduces self only as a survivor of the Sheikah; translations must preserve gender and identity ambiguity until the Temple of Time reveal."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-oot-link-adult-jp",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zeldauniverse.net/"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Nobuyuki Hiyama",
+        "character": "char:link",
+        "locale": "ja-JP",
+        "localization_line": "ja-JP:game-l10n",
+        "recording_channel": "game_vocalizations",
+        "type": "voice_cast",
+        "voice_edition": "original"
+      },
+      "text_en": "Nobuyuki Hiyama voices Adult Link's vocalizations in Ocarina of Time (reused globally)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-oot-link-young-jp",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zeldawiki.wiki/wiki/List_of_Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Fujiko Takimoto",
+        "character": "char:link",
+        "locale": "ja-JP",
+        "localization_line": "ja-JP:game-l10n",
+        "recording_channel": "game_vocalizations",
+        "type": "voice_cast",
+        "voice_edition": "original"
+      },
+      "text_en": "Fujiko Takimoto voices Young Link's vocalizations in Ocarina of Time (reused globally)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-oot-zelda-sheik-jp",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.behindthevoiceactors.com/"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Jun Mizusawa",
+        "character": "char:zelda",
+        "locale": "ja-JP",
+        "localization_line": "ja-JP:game-l10n",
+        "recording_channel": "game_vocalizations",
+        "type": "voice_cast",
+        "voice_edition": "original"
+      },
+      "text_en": "Jun Mizusawa voices Princess Zelda and Sheik's vocalizations in Ocarina of Time."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-oot-ganondorf-jp",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zeldawiki.wiki/wiki/List_of_Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Takashi Nagasako",
+        "character": "char:ganondorf",
+        "locale": "ja-JP",
+        "localization_line": "ja-JP:game-l10n",
+        "recording_channel": "game_vocalizations",
+        "type": "voice_cast",
+        "voice_edition": "original"
+      },
+      "text_en": "Takashi Nagasako voices Ganondorf's vocalizations in Ocarina of Time."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-oot-navi-jp",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zeldawiki.wiki/wiki/List_of_Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Kaori Mizuhashi",
+        "character": "char:navi",
+        "locale": "ja-JP",
+        "localization_line": "ja-JP:game-l10n",
+        "recording_channel": "game_vocalizations",
+        "type": "voice_cast",
+        "voice_edition": "original"
+      },
+      "text_en": "Kaori Mizuhashi voices Navi's callouts in Ocarina of Time."
+    }
+  ],
+  "layer": {
+    "id": "work-ocarina-of-time",
+    "level": "work",
+    "parents": [
+      "franchise-the-legend-of-zelda",
+      "continuity-unified-timeline",
+      "line-mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "the-legend-of-zelda",
+      "work": "ocarina-of-time"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "unified-timeline": 4
+    },
+    "continuities": [
+      "unified-timeline"
+    ],
+    "editions": [
+      {
+        "id": "n64-1998",
+        "label": "Nintendo 64 (1998-11-21)"
+      },
+      {
+        "id": "master-quest-2003",
+        "label": "Ocarina of Time / Master Quest (GC, 2003)"
+      },
+      {
+        "id": "oot-3d-2011",
+        "label": "Ocarina of Time 3D (3DS, 2011-06-16)"
+      }
+    ],
+    "franchises": [
+      "the-legend-of-zelda"
+    ],
+    "id": "ocarina-of-time",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_order": 5,
+    "title_en": "The Legend of Zelda: Ocarina of Time",
+    "year": 1998
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Runtime dialogue text via TextTranslation"
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "ow_dev",
+          "ow_langmod"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "Game TextTranslation tables use keyed entries.",
+      "containers": [
+        {
+          "format": "Unity TextAsset-backed XML translation table"
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "ow_code",
+          "ow_loc"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "MP4 (video candidates)",
+          "paths": [
+            "OuterWilds_Data/StreamingAssets/Video"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "ow_depot"
+        ]
+      },
+      "note": "The public manifest lists two MP4s here, including one whose filename marks it as having no audio. The audio track count for the directory is unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ow_depot",
+        "store_753640"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "OuterWilds.exe",
+      "OuterWilds_Data/resources.assets"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "753640"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "753641"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ow_code",
+        "ow_depot"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xen-42/outer-wilds-localization-utility/main/LocalizationUtility/Patches/TextTranslationPatches.cs"
+      },
+      {
+        "url": "https://steamdb.info/depot/753641/"
+      },
+      {
+        "url": "https://www.mobiusdigitalgames.com/news/localization"
+      },
+      {
+        "url": "https://github.com/Ixrec/OuterWildsLanguageSwap"
+      },
+      {
+        "url": "https://github.com/xen-42/outer-wilds-localization-utility"
+      },
+      {
+        "url": "https://www.reddit.com/r/outerwilds/comments/1s29a1z/i_cant_figure_out_how_to_change_the_language/"
+      },
+      {
+        "url": "https://outerwildsmods.com/mods/voiceactingmod/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/753640/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ow_langmod"
+        ]
+      },
+      "id": "live-language-refresh",
+      "summary": "The standalone language-swap mod reports incomplete UI and font refresh after a direct runtime change."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "ow_code",
+        "ow_menu"
+      ]
+    },
+    "mechanism": "The runtime method is TextTranslation.SetLanguage. Players report a language selector in Settings."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_753640"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_753640"
+        ]
+      },
+      "voice": {
+        "assessment": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ow_voice",
+          "store_753640"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "switching": "The runtime method is TextTranslation.SetLanguage. Players report a language selector in Settings.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "es-ES",
+      "tr"
+    ],
+    "voice_note": "Steam labels English Full Audio. The Voice Acting Mod provides separate fan-recorded character dialogue. Scope of spoken audio already shipped and its files remain unconfirmed."
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "ow_code",
+        "ow_loc"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "With OWML, the Localization Utility registers new XML language tables and can extend runtime translation tables."
+  },
+  "profile_id": "outer-wilds-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ow_code",
+      "url": "https://raw.githubusercontent.com/xen-42/outer-wilds-localization-utility/main/LocalizationUtility/Patches/TextTranslationPatches.cs"
+    },
+    {
+      "id": "ow_depot",
+      "url": "https://steamdb.info/depot/753641/"
+    },
+    {
+      "id": "ow_dev",
+      "url": "https://www.mobiusdigitalgames.com/news/localization"
+    },
+    {
+      "id": "ow_langmod",
+      "url": "https://github.com/Ixrec/OuterWildsLanguageSwap"
+    },
+    {
+      "id": "ow_loc",
+      "url": "https://github.com/xen-42/outer-wilds-localization-utility"
+    },
+    {
+      "id": "ow_menu",
+      "url": "https://www.reddit.com/r/outerwilds/comments/1s29a1z/i_cant_figure_out_how_to_change_the_language/"
+    },
+    {
+      "id": "ow_voice",
+      "url": "https://outerwildsmods.com/mods/voiceactingmod/"
+    },
+    {
+      "id": "store_753640",
+      "url": "https://store.steampowered.com/app/753640/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Outer Wilds",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ow_depot",
+        "store_753640"
+      ]
+    },
+    "game_id": "outer-wilds",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "de-vespe-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1468480",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-de-vespe-steam-1468480",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "de-vespe"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1468480/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-de-vespe-steam-1468480",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "de-vespe-fact-region",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "de-vespe"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1468480/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "region",
+        "type": "term"
+      },
+      "text_en": "The investigation leads to a previously unexplored part of Teer Fradee."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "de-vespe-fact-name",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "de-vespe"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1468480/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "name",
+        "type": "term"
+      },
+      "text_en": "The Flaming Blood is another name for Aidág ol creidaw."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "de-vespe-fact-balance",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "de-vespe"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1468480/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "balance",
+        "type": "term"
+      },
+      "text_en": "The conspiracy threatens the balance of power on the island."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-vespe",
+    "level": "work",
+    "parents": [
+      "de-vespe-setting",
+      "de-vespe-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1468480/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "de-vespe-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "de-vespe-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1468480/"
+        },
+        "status": "confirmed",
+        "title_en": "GreedFall - The De Vespe Conspiracy (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "greedfall",
+    "franchises": [
+      "greedfall"
+    ],
+    "id": "de-vespe",
+    "lines": [
+      "de-vespe-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1468480/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1468480/"
+    },
+    "status": "confirmed",
+    "title_en": "GreedFall - The De Vespe Conspiracy",
+    "work_type": "story_expansion",
+    "year": 2021
+  }
+}

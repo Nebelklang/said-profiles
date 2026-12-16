@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "ja"
+        ],
+        "namespace": "language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://open-jtalk.sourceforge.net/"
+        },
+        {
+          "url": "https://pypi.org/project/pyopenjtalk/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "apis": {
+          "extract_fullcontext": "hts_context_labels",
+          "g2p": "open_jtalk_phone_symbols"
+        }
+      },
+      "id": "output",
+      "source": [
+        {
+          "url": "https://pypi.org/project/pyopenjtalk/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "user_dictionary": "mecab"
+      },
+      "id": "features",
+      "source": [
+        {
+          "url": "https://pypi.org/project/pyopenjtalk/"
+        }
+      ]
+    }
+  ],
+  "family": "g2p",
+  "id": "pyopenjtalk",
+  "schema": "said.model.registry.v1"
+}

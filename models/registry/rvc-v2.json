@@ -1,0 +1,112 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "source_performance",
+          "pitch_shift",
+          "retrieval_index_strength"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://docs.applio.org/getting-started/inference/"
+        },
+        {
+          "url": "https://docs.applio.org/reference/architecture/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "applio_file_export": [
+            "wav",
+            "flac"
+          ],
+          "checkpoint": [
+            "pth"
+          ],
+          "optional_retrieval_index": "index",
+          "output": "waveform",
+          "output_hz": [
+            32000,
+            40000,
+            48000
+          ]
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://docs.applio.org/getting-started/inference/"
+        },
+        {
+          "url": "https://docs.applio.org/getting-started/training/"
+        },
+        {
+          "url": "https://docs.applio.org/reference/architecture/"
+        },
+        {
+          "url": "https://huggingface.co/lj1995/VoiceConversionWebUI/tree/main/pretrained_v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "scope": "source_audio"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://docs.applio.org/reference/architecture/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "RVC WebUI",
+          "Applio"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://docs.applio.org/reference/architecture/"
+        },
+        {
+          "url": "https://huggingface.co/lj1995/VoiceConversionWebUI/tree/main/pretrained_v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "trained_target_checkpoint",
+          "supported": false
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://docs.applio.org/getting-started/training/"
+        },
+        {
+          "url": "https://docs.applio.org/reference/architecture/"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "rvc-v2",
+  "schema": "said.model.registry.v1"
+}

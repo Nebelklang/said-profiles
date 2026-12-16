@@ -1,0 +1,189 @@
+{
+  "assets": {
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink2",
+          "paths": [
+            "SMG028/Content/Movies/**/*.bk2"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "devil.depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "devil.depot"
+      ]
+    },
+    "packaging": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "devil.depot"
+        ]
+      },
+      "format": "unreal-pak",
+      "paths": [
+        "SMG028/Content/Paks/pakchunk*-WindowsNoEditor.pak"
+      ]
+    },
+    "required_relative_paths": [
+      "SMG028/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "devil.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 1567020
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "dark.engine",
+        "dark.spatial",
+        "devil.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "dark.engine",
+        "url": "https://www.unrealengine.com/developer-interviews/how-supermassive-games-redefined-itself-and-birthed-the-dark-pictures-anthology"
+      },
+      {
+        "ref": "dark.spatial",
+        "url": "https://www.asoundeffect.com/designing-the-frightening-sound-of-the-dark-pictures-anthology-with-audio-director-barney-pratt/"
+      },
+      {
+        "ref": "devil.depot",
+        "url": "https://steamdb.info/depot/1567022/"
+      },
+      {
+        "ref": "devil.store",
+        "url": "https://store.steampowered.com/app/1567020/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "devil.store"
+      ]
+    },
+    "german_voice": "full",
+    "subtitles": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "devil.store"
+      ]
+    },
+    "scope": "offline_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "the-dark-pictures-the-devil-in-me-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dark.engine",
+      "url": "https://www.unrealengine.com/developer-interviews/how-supermassive-games-redefined-itself-and-birthed-the-dark-pictures-anthology"
+    },
+    {
+      "id": "dark.spatial",
+      "url": "https://www.asoundeffect.com/designing-the-frightening-sound-of-the-dark-pictures-anthology-with-audio-director-barney-pratt/"
+    },
+    {
+      "id": "devil.depot",
+      "url": "https://steamdb.info/depot/1567022/"
+    },
+    {
+      "id": "devil.store",
+      "url": "https://store.steampowered.com/app/1567020/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "The Dark Pictures Anthology: The Devil in Me",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "devil.store"
+      ]
+    },
+    "game_id": "the-dark-pictures-the-devil-in-me",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "en": {
+          "event_entries": [
+            "soundevents/soundevents_vo_admin.vsndevts_c",
+            "soundevents/soundevents_vo_cave.vsndevts_c",
+            "soundevents/soundevents_vo_grady.vsndevts_c",
+            "soundevents/soundevents_vo_inst.vsndevts_c"
+          ],
+          "paths": [
+            "game/steampal/pak01_dir.vpk"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "scene_archive": "game/steampal/pak01_dir.vpk",
+      "scene_entry_paths": [
+        "scenes/_root.vcdlist_c",
+        "scenes/demo.vcdlist_c"
+      ]
+    },
+    "subtitles": {
+      "format_ref": "engine:source-2#compiled-captions",
+      "paths": [
+        "game/steampal/resource/subtitles/closecaption_<steam_language>.dat"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "archive": "game/steampal/pak01_dir.vpk",
+          "entry_paths": [
+            "resource/localization/steampal_<steam_language>.txt"
+          ],
+          "format": "valve-localization-txt"
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "game/steampal/panorama/videos/office_sunset.webm"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "game/steampal/gameinfo.gi",
+      "game/steampal/pak01_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_appid",
+        "value": 1902490
+      },
+      {
+        "source": "steam_depot_manifest",
+        "value": "1902491:8072925914291252462"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sections": {
+      "assets.audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-vpk",
+          "desk-store"
+        ]
+      },
+      "assets.lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-vpk"
+        ]
+      },
+      "assets.subtitles": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-depot"
+        ]
+      },
+      "assets.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-vpk"
+        ]
+      },
+      "assets.video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-depot"
+        ]
+      },
+      "build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-depot",
+          "desk-vpk"
+        ]
+      },
+      "locales.switching": {
+        "confidence": "community_reported",
+        "review_status": "unverified",
+        "sources": [
+          "desk-switch"
+        ]
+      },
+      "locales.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-store",
+          "steam-locales"
+        ]
+      },
+      "locales.voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-store"
+        ]
+      },
+      "mod_injection": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "desk-store",
+          "s2-games"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "desk-store",
+        "url": "https://store.steampowered.com/app/1902490/"
+      },
+      {
+        "ref": "s2-games",
+        "url": "https://s2v.app/ValveResourceFormat/guides/finding-files.html"
+      },
+      {
+        "ref": "desk-depot",
+        "url": "https://steamdb.info/depot/1902491/"
+      },
+      {
+        "ref": "desk-vpk",
+        "url": "https://steamdb.info/depot/1902491/?vpk=3371"
+      },
+      {
+        "ref": "steam-locales",
+        "url": "https://partner.steamgames.com/doc/store/localization/languages"
+      },
+      {
+        "ref": "desk-switch",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3326380706"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source-2"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "interface_launch_option": "-language <steam_language>",
+      "subtitle_launch_command": "+cc_lang <steam_language>"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "no",
+      "nl",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "aperture-desk-job-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "desk-depot",
+      "url": "https://steamdb.info/depot/1902491/"
+    },
+    {
+      "id": "desk-store",
+      "url": "https://store.steampowered.com/app/1902490/"
+    },
+    {
+      "id": "desk-switch",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3326380706"
+    },
+    {
+      "id": "desk-vpk",
+      "url": "https://steamdb.info/depot/1902491/?vpk=3371"
+    },
+    {
+      "id": "s2-games",
+      "url": "https://s2v.app/ValveResourceFormat/guides/finding-files.html"
+    },
+    {
+      "id": "steam-locales",
+      "url": "https://partner.steamgames.com/doc/store/localization/languages"
+    }
+  ],
+  "title": {
+    "display_name": "Aperture Desk Job",
+    "game_id": "aperture-desk-job",
+    "platforms": [
+      "pc-windows",
+      "pc-linux"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

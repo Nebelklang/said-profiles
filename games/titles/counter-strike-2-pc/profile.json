@@ -1,0 +1,323 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "cs2-tool",
+          "vrf-sound",
+          "cs2-chinese-change"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "source-vpk",
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "cs2-tool",
+              "cs2-store"
+            ]
+          },
+          "member_roots": [
+            "sounds/vo/agents/",
+            "sounds/vo/announcer/"
+          ],
+          "paths": [
+            "game/csgo/pak01_dir.vpk"
+          ],
+          "resource_type": "vsnd_c"
+        }
+      }
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": {
+      "containers": [
+        {
+          "format": "source-2-localization-tokens",
+          "member_paths": [
+            "resource/csgo_<steam_language>.txt"
+          ],
+          "paths": [
+            "game/csgo/pak01_dir.vpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "cs2-tool"
+        ]
+      }
+    },
+    "video_with_audio": null
+  },
+  "build_identity": {
+    "branch": "public",
+    "content_depot_ids": [
+      2347770
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cs2-base",
+        "cs2-tool",
+        "cs2-app"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "game/csgo/gameinfo.gi",
+      "game/csgo/pak01_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "730"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "applies_profile": false,
+      "branch": "csgo",
+      "differences": {
+        "note": "App 730 also has a branch labeled Counter-Strike: Global Offensive. This profile targets the public Source 2 branch."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cs2-app"
+        ]
+      },
+      "id": "csgo-legacy"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/app/730/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2347770/"
+      },
+      {
+        "url": "https://steamdb.info/depot/738/"
+      },
+      {
+        "url": "https://steamdb.info/patchnotes/25947352/"
+      },
+      {
+        "url": "https://www.counter-strike.net/cs2"
+      },
+      {
+        "url": "https://store.steampowered.com/app/730/?l=english"
+      },
+      {
+        "url": "https://s2v.app/ValveResourceFormat/games/counter-strike-2.html"
+      },
+      {
+        "url": "https://s2v.app/ValveResourceFormat/guides/exporting-sounds"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source-2"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cs2-app",
+          "cs2-base"
+        ]
+      },
+      "id": "shared-app-id",
+      "summary": "The Source 2 game and its predecessor share App ID 730."
+    }
+  ],
+  "locales": {
+    "additional_voice_depot": {
+      "depot_id": 738,
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cs2-app",
+          "cs2-chinese",
+          "cs2-chinese-change"
+        ]
+      },
+      "note": "Public CS2 patch metadata still identifies a Chinese Voice Audio depot with a legacy Counter-Strike: Global Offensive label."
+    },
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cs2-store"
+      ]
+    },
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "cs2-store",
+        "cs2-app",
+        "cs2-tool"
+      ]
+    },
+    "non_destructive": null,
+    "reason": "Read-only offline asset inspection. Workshop map authoring provides a separate workflow with no stock localization override established in this research.",
+    "scope": "offline_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "counter-strike-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cs2-app",
+      "url": "https://steamdb.info/app/730/depots/"
+    },
+    {
+      "id": "cs2-base",
+      "url": "https://steamdb.info/depot/2347770/"
+    },
+    {
+      "id": "cs2-chinese",
+      "url": "https://steamdb.info/depot/738/"
+    },
+    {
+      "id": "cs2-chinese-change",
+      "url": "https://steamdb.info/patchnotes/25947352/"
+    },
+    {
+      "id": "cs2-release",
+      "url": "https://www.counter-strike.net/cs2"
+    },
+    {
+      "id": "cs2-store",
+      "url": "https://store.steampowered.com/app/730/?l=english"
+    },
+    {
+      "id": "cs2-tool",
+      "url": "https://s2v.app/ValveResourceFormat/games/counter-strike-2.html"
+    },
+    {
+      "id": "vrf-sound",
+      "url": "https://s2v.app/ValveResourceFormat/guides/exporting-sounds"
+    }
+  ],
+  "title": {
+    "display_name": "Counter-Strike 2",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cs2-store",
+        "cs2-release"
+      ]
+    },
+    "game_id": "counter-strike-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

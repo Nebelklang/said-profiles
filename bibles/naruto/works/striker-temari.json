@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "striker-temari-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1983241",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-striker-temari-steam-1983241",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "striker-temari"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1983241/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-striker-temari-steam-1983241",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "striker-temari-fact-training",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "striker-temari"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1983241/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "training",
+        "type": "term"
+      },
+      "text_en": "Temari teaches ranged wind techniques and a summoning dance."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "striker-temari",
+    "level": "work",
+    "parents": [
+      "striker-temari-setting",
+      "striker-temari-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1983241/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "striker-temari-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "striker-temari-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1983241/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NTBSS Master Character Training Pack - Temari (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "shinobi-striker",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "striker-temari",
+    "lines": [
+      "striker-temari-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1983241/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1983241/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NTBSS Master Character Training Pack - Temari",
+    "year": 2022
+  }
+}

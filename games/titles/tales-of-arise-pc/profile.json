@@ -1,0 +1,292 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "WEM media ID and matching BNK prefetch entry.",
+      "channels": 1,
+      "codec": "vorbis",
+      "container": "wwise-bnk-wem",
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "ta-voice"
+        ]
+      },
+      "note": "The tool author's scope is in-game voice and effects. File paths and coverage by voice locale are unresolved.",
+      "sample_rate_hz": 48000
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "note": "Loose USM animation and composite video assets. Audio tracks and locale binding are unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "Arise/Content/Binaries/Movie/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "ta-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ta-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Arise/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "ta-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "740130"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "ta-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "740131"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The Beyond the Dawn expansion is also sold in Steam bundles. Asset coverage for it remains unresolved."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ta-steam"
+        ]
+      },
+      "id": "beyond-the-dawn"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/740131/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/740130/Tales_of_ARISE/?l=english"
+      },
+      {
+        "url": "https://www.pcgamingwiki.com/wiki/Tales_of_Arise"
+      },
+      {
+        "url": "https://www.nexusmods.com/talesofarise/mods/112?tab=docs"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ta-voice"
+        ]
+      },
+      "id": "voice-prefetch",
+      "severity": "high",
+      "summary": "The author documents the start of streamed voice media in a matching BNK, with prefetched byte counts in XML."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "ta-switch"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "English or Japanese voice can be selected before entering gameplay. The text-language selection route is unresolved."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ta-steam"
+      ]
+    },
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "es-419",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "switching": "English or Japanese voice can be selected before entering gameplay. The text-language selection route is unresolved.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "es-419",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": null,
+  "profile_id": "tales-of-arise-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Tales of Arise",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ta-steam"
+      ]
+    },
+    "game_id": "tales-of-arise",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

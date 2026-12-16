@@ -1,0 +1,210 @@
+{
+  "assets": {
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink2",
+          "paths": [
+            "Iris/Content/Movies/**/*.bk2"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "reunion.depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "reunion.depot"
+      ]
+    },
+    "packaging": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "reunion.depot"
+        ]
+      },
+      "format": "unreal-iostore-and-pak",
+      "paths": [
+        "Iris/Content/Paks/pakchunk0-Windows.{pak,utoc,ucas}"
+      ]
+    },
+    "required_relative_paths": [
+      "Iris/Content/Paks/pakchunk0-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "reunion.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 2624870
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "reunion.engine",
+        "reunion.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "reunion.depot",
+        "url": "https://steamdb.info/depot/2624871/"
+      },
+      {
+        "ref": "reunion.engine",
+        "url": "https://catfortsoftware.com/life-is-strange-reunion/"
+      },
+      {
+        "ref": "reunion.languages",
+        "url": "https://support.square-enix-games.com/hc/en-gb/articles/5825761429535-Which-languages-are-available-in-Life-is-Strange-Reunion"
+      },
+      {
+        "ref": "reunion.release",
+        "url": "https://press.de.square-enix.com/en-GB/LIFE-IS-STRANGE-REUNION-IST-AB-SOFORT-FUR-PC-PLAYSTATION-5-UND-XBOX-SE"
+      },
+      {
+        "ref": "reunion.store",
+        "url": "https://store.steampowered.com/app/2624870/?l=english"
+      },
+      {
+        "ref": "reunion.vortex",
+        "url": "https://www.nexusmods.com/site/mods/2199"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "reunion.store",
+        "reunion.languages"
+      ]
+    },
+    "german_voice": "full",
+    "subtitles": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "fr",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "review_status": "source_supported",
+      "source_refs": [
+        "reunion.vortex"
+      ]
+    },
+    "paths": [
+      "Iris/Content/Paks/"
+    ],
+    "strategy": "additive_pak_utoc_ucas_deployment"
+  },
+  "profile_id": "life-is-strange-reunion-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "reunion.depot",
+      "url": "https://steamdb.info/depot/2624871/"
+    },
+    {
+      "id": "reunion.engine",
+      "url": "https://catfortsoftware.com/life-is-strange-reunion/"
+    },
+    {
+      "id": "reunion.languages",
+      "url": "https://support.square-enix-games.com/hc/en-gb/articles/5825761429535-Which-languages-are-available-in-Life-is-Strange-Reunion"
+    },
+    {
+      "id": "reunion.release",
+      "url": "https://press.de.square-enix.com/en-GB/LIFE-IS-STRANGE-REUNION-IST-AB-SOFORT-FUR-PC-PLAYSTATION-5-UND-XBOX-SE"
+    },
+    {
+      "id": "reunion.store",
+      "url": "https://store.steampowered.com/app/2624870/?l=english"
+    },
+    {
+      "id": "reunion.vortex",
+      "url": "https://www.nexusmods.com/site/mods/2199"
+    }
+  ],
+  "title": {
+    "display_name": "Life is Strange: Reunion",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "reunion.store",
+        "reunion.release"
+      ]
+    },
+    "game_id": "life-is-strange-reunion",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam",
+      "microsoft-store"
+    ]
+  }
+}

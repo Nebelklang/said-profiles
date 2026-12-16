@@ -1,0 +1,64 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "-",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false,
+          "work_titles_style": "quotes"
+        },
+        "language": "Hindi",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "max_chars_per_line": 42,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "single_straight",
+          "outer": "double_straight"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 22,
+              "children": 18
+            },
+            "sdh": {
+              "adult": 25,
+              "children": 20
+            }
+          }
+        },
+        "sdh": {
+          "dub_basis": "dub_audio_or_script",
+          "label_delimiter": "square_brackets",
+          "label_trigger": "not_visually_identifiable",
+          "no_spoiler_identifiers": true,
+          "plot_significant_sound": "caption_unless_clear_from_visuals"
+        }
+      },
+      "id": "hi",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/115003196707-Hindi-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "hi",
+  "schema": "said.locale.research.v1"
+}

@@ -1,0 +1,209 @@
+{
+  "assets": {
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "Discovery/Content/Movies/Tutorials/THE_FINALS_Tutorial_Pointbreak.bk2"
+          ]
+        }
+      ],
+      "scope": "tutorial"
+    }
+  },
+  "build_identity": {
+    "archive_families": [
+      "pak",
+      "io-store"
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Discovery/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2073850"
+      },
+      {
+        "source": "steam-depot-manifest",
+        "value": "2073851:8866302249573776447"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sections": {
+      "assets.video_with_audio": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "layout"
+        ]
+      },
+      "build_identity": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "layout"
+        ]
+      },
+      "inherits": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "engine",
+          "layout"
+        ]
+      },
+      "locales.subtitle_coverage": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "locales.switching": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "language-report"
+        ]
+      },
+      "locales.text": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "locales.voice": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "mod_injection": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "integrity"
+        ]
+      },
+      "title": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2073850/?l=english"
+      },
+      {
+        "ref": "engine",
+        "url": "https://pinglestudio.com/cases/the-finals/"
+      },
+      {
+        "ref": "layout",
+        "url": "https://steamdb.info/depot/2073851/"
+      },
+      {
+        "ref": "integrity",
+        "url": "https://www.reachthefinals.com/patchnotes/760"
+      },
+      {
+        "ref": "language-report",
+        "url": "https://steamcommunity.com/app/2073850/discussions/0/3877095833484114625/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitle_coverage": "same_as_text",
+    "switching": {
+      "mechanism": "steam_game_properties",
+      "menu": [
+        "Properties",
+        "General",
+        "Language"
+      ],
+      "scope": "2023_community_report"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "scope": "structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "the-finals-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "assets",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-localization-in-unreal-engine"
+    },
+    {
+      "id": "engine",
+      "url": "https://www.unrealengine.com/blog/battle-testing-unreal-engine-5-1-s-new-features-on-fortnite-battle-royale-chapter-4"
+    },
+    {
+      "id": "integrity",
+      "url": "https://www.reachthefinals.com/patchnotes/760"
+    },
+    {
+      "id": "language-report",
+      "url": "https://steamcommunity.com/app/2073850/discussions/0/3877095833484114625/"
+    },
+    {
+      "id": "layout",
+      "url": "https://forums.unrealengine.com/t/corrupted-fortnite-install-with-the-new-launcher/2840742"
+    },
+    {
+      "id": "store",
+      "url": "https://store.epicgames.com/p/fortnite?lang=en-US"
+    },
+    {
+      "id": "subtitles",
+      "url": "https://docs.ficsit.app/satisfactory-modding/v3.8.0/Development/Satisfactory/AdaMessages.html"
+    }
+  ],
+  "title": {
+    "display_name": "THE FINALS",
+    "game_id": "the-finals",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

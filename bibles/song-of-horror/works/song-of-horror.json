@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "song-of-horror-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1096570",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-song-of-horror-steam-1096570",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "song-of-horror"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1096570/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-song-of-horror-steam-1096570",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "song-of-horror-fact-missing",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "song-of-horror"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1096570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "missing",
+        "type": "term"
+      },
+      "text_en": "Husher disappears along with his entire family."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "song-of-horror-fact-assistant",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "song-of-horror"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1096570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "assistant",
+        "type": "term"
+      },
+      "text_en": "The assistant sent by the publisher fails to return."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "song-of-horror-fact-suspect",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "song-of-horror"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1096570/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "suspect",
+        "type": "term"
+      },
+      "text_en": "The Presence is suspected of involvement in the disappearances."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "song-of-horror-fact-successor",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "song-of-horror"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1096570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "successor",
+        "type": "term"
+      },
+      "text_en": "A different investigator can continue after a playable character dies."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "song-of-horror",
+    "level": "work",
+    "parents": [
+      "song-of-horror-setting",
+      "song-of-horror-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1096570/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "song-of-horror-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "song-of-horror-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1096570/"
+        },
+        "status": "confirmed",
+        "title_en": "Song of Horror Complete Edition (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "song-of-horror"
+    ],
+    "id": "song-of-horror",
+    "lines": [
+      "song-of-horror-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1096570/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1096570/"
+    },
+    "status": "confirmed",
+    "title_en": "Song of Horror Complete Edition",
+    "year": 2019
+  }
+}

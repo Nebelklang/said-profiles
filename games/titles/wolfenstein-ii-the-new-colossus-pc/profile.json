@@ -1,0 +1,365 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "refs": [
+          "wolf2-credits",
+          "depot-624626",
+          "depot-624744",
+          "depot-624628",
+          "depot-624629",
+          "depot-612889",
+          "depot-624743",
+          "depot-624741"
+        ],
+        "review_status": "source_supported"
+      },
+      "file_templates": [
+        "{locale}.pack",
+        "patch_{n}_{locale}.pack"
+      ],
+      "finding_refs": [
+        "wolf-id6-voice-packs"
+      ],
+      "locale_depots": {
+        "en-US": 624626,
+        "es-ES": 624744,
+        "fr-FR": 624628,
+        "it-IT": 624629,
+        "ja-JP": 612889,
+        "pt-BR": 624743,
+        "ru-RU": 624741
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "reported_paths": [
+            "base/gameresources.resources"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "refs": [
+          "wolf2-sub"
+        ],
+        "review_status": "source_supported"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "blang",
+          "reported_internal_paths": [
+            "strings/english.blang"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "refs": [
+          "wolf2-text"
+        ],
+        "review_status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "finding_refs": [
+        "wolf-id6-row-videos"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-612880",
+        "depot-612882",
+        "depot-612887"
+      ],
+      "review_status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "NewColossus_x64vk.exe",
+      "base/chunkbase_6.resources"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 612880
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": {
+          "version_markers": [
+            {
+              "source": "steam_app_id",
+              "value": 650500
+            }
+          ]
+        },
+        "locales": {
+          "subtitles": [
+            "de-DE"
+          ],
+          "text": [
+            "de-DE"
+          ],
+          "voice": [
+            "de-DE"
+          ]
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "tnc-german"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "steam-german"
+    },
+    {
+      "differences": {
+        "resource_depot": 624624,
+        "video_depot": 624623
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "app-612880"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "steam-japan"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "refs": [
+        "wolf-id6"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "id-tech-6"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-612880",
+        "url": "https://steamdb.info/app/612880/depots/"
+      },
+      {
+        "ref": "depot-612882",
+        "url": "https://steamdb.info/depot/612882/"
+      },
+      {
+        "ref": "depot-612887",
+        "url": "https://steamdb.info/depot/612887/"
+      },
+      {
+        "ref": "depot-612889",
+        "url": "https://steamdb.info/depot/612889/"
+      },
+      {
+        "ref": "depot-624626",
+        "url": "https://steamdb.info/depot/624626/"
+      },
+      {
+        "ref": "depot-624628",
+        "url": "https://steamdb.info/depot/624628/"
+      },
+      {
+        "ref": "depot-624629",
+        "url": "https://steamdb.info/depot/624629/"
+      },
+      {
+        "ref": "depot-624741",
+        "url": "https://steamdb.info/depot/624741/"
+      },
+      {
+        "ref": "depot-624743",
+        "url": "https://steamdb.info/depot/624743/"
+      },
+      {
+        "ref": "depot-624744",
+        "url": "https://steamdb.info/depot/624744/"
+      },
+      {
+        "ref": "tnc-german",
+        "url": "https://steamdb.info/app/650500/"
+      },
+      {
+        "ref": "wolf-id6",
+        "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_6"
+      },
+      {
+        "ref": "wolf2-credits",
+        "url": "https://www.mobygames.com/game/97559/wolfenstein-ii-the-new-colossus/credits/windows/"
+      },
+      {
+        "ref": "wolf2-sub",
+        "url": "https://www.nexusmods.com/wolfenstein2thenewcolossus/mods/toprecent"
+      },
+      {
+        "ref": "wolf2-text",
+        "url": "https://reshax.com/topic/15021-wolfenstein-ii-the-new-colossus-resources-texdb/page/3/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:id-tech",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-612880"
+      ],
+      "review_status": "source_supported"
+    },
+    "subtitles": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "finding_refs": [
+        "wolf-id6-language-launch"
+      ]
+    },
+    "text": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "ru-RU"
+    ]
+  },
+  "profile_id": "wolfenstein-ii-the-new-colossus-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-612880",
+      "url": "https://steamdb.info/app/612880/depots/"
+    },
+    {
+      "id": "depot-612882",
+      "url": "https://steamdb.info/depot/612882/"
+    },
+    {
+      "id": "depot-612887",
+      "url": "https://steamdb.info/depot/612887/"
+    },
+    {
+      "id": "depot-612889",
+      "url": "https://steamdb.info/depot/612889/"
+    },
+    {
+      "id": "depot-624626",
+      "url": "https://steamdb.info/depot/624626/"
+    },
+    {
+      "id": "depot-624628",
+      "url": "https://steamdb.info/depot/624628/"
+    },
+    {
+      "id": "depot-624629",
+      "url": "https://steamdb.info/depot/624629/"
+    },
+    {
+      "id": "depot-624741",
+      "url": "https://steamdb.info/depot/624741/"
+    },
+    {
+      "id": "depot-624743",
+      "url": "https://steamdb.info/depot/624743/"
+    },
+    {
+      "id": "depot-624744",
+      "url": "https://steamdb.info/depot/624744/"
+    },
+    {
+      "id": "tnc-german",
+      "url": "https://steamdb.info/app/650500/"
+    },
+    {
+      "id": "wolf-id6",
+      "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_6"
+    },
+    {
+      "id": "wolf2-credits",
+      "url": "https://www.mobygames.com/game/97559/wolfenstein-ii-the-new-colossus/credits/windows/"
+    },
+    {
+      "id": "wolf2-sub",
+      "url": "https://www.nexusmods.com/wolfenstein2thenewcolossus/mods/toprecent"
+    },
+    {
+      "id": "wolf2-text",
+      "url": "https://reshax.com/topic/15021-wolfenstein-ii-the-new-colossus-resources-texdb/page/3/"
+    }
+  ],
+  "title": {
+    "display_name": "Wolfenstein II: The New Colossus",
+    "game_id": "wolfenstein-ii-the-new-colossus",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

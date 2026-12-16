@@ -1,0 +1,428 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "source": [
+          "CB-PC",
+          "CB-MODS"
+        ]
+      },
+      "note": "Steam lists English full audio. The store does not identify a regional asset suffix or the speech codec. PCK mod audio support is documented."
+    },
+    "subtitles": {
+      "containers": null,
+      "evidence": {
+        "evidence": "source_backed",
+        "source": [
+          "CB-PC"
+        ]
+      },
+      "note": "Steam lists subtitle support. Its relationship to the translation tables is open.",
+      "presentation": "dialogue_nodes_with_translation_keys"
+    },
+    "text": {
+      "addressing": "runtime locale and translation key; keys are not readily enumerable from the compressed table",
+      "containers": [
+        {
+          "format": "compressed Godot PHashTranslation tables",
+          "paths": [
+            "CassetteBeasts.pck"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "source": [
+          "CB-TEXT",
+          "CB-DATA"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": null,
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CB-DATA"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_scope": "discovery_only",
+    "note": "Public structure anchors only. Rounded depot sizes are descriptive and must not be used as equality checks. Exact local build matching is pending.",
+    "required_relative_paths": [
+      "CassetteBeasts.exe",
+      "CassetteBeasts.pck"
+    ],
+    "size_observations": [
+      {
+        "display_size": "981.26 MiB",
+        "path": "CassetteBeasts.pck",
+        "source": [
+          "CB-DATA"
+        ]
+      }
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 1321441
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "2058442176296222812"
+      }
+    ]
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CB-DEV",
+        "GD-READ",
+        "CB-UTIL"
+      ]
+    },
+    "names": [
+      "Cassette Beasts Export Mod",
+      "GDRE Tools",
+      "Cassette Beasts Mod Utils"
+    ],
+    "status": "Officially documented Steam mod support, title export tool and a community runtime translation helper. general PCK recovery cannot prove title replay."
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Nintendo Switch, Xbox One and Xbox Series ports."
+      },
+      "evidence": {
+        "source": [
+          "c_port"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": [
+        "CB-PC",
+        "CB-DEV",
+        "CB-DATA"
+      ]
+    },
+    "runtime": "Title-customized Godot runtime"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "c_engine"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "c_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "c_depot",
+        "url": "https://steamdb.info/depot/1321441/"
+      },
+      {
+        "ref": "c_engine",
+        "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+      },
+      {
+        "ref": "c_mod",
+        "url": "https://wiki.cassettebeasts.com/wiki/Modding:Translations"
+      },
+      {
+        "ref": "c_port",
+        "url": "https://www.youtube.com/watch?v=JBt-B5eT2h4"
+      },
+      {
+        "ref": "c_portrait",
+        "url": "https://wiki.cassettebeasts.com/wiki/Category:Character_Portraits"
+      },
+      {
+        "ref": "c_store",
+        "url": "https://store.steampowered.com/app/1321440/Cassette_Beasts/"
+      },
+      {
+        "ref": "c_table",
+        "url": "https://github.com/Yukitty/CassetteBeasts-modutils/wiki/Translation-Patcher"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:godot"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "compressed-translations",
+      "severity": "medium",
+      "source": [
+        "CB-TEXT"
+      ],
+      "summary": "The community translation helper reports that stock compressed translation keys cannot easily be enumerated or edited in place."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "title-custom-runtime",
+      "severity": "medium",
+      "source": [
+        "CB-DEV"
+      ],
+      "summary": "Bytten Studio records custom engine behavior and warns that resources loaded before mod startup may persist."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "source": [
+        "CB-PC"
+      ]
+    },
+    "mechanism": null,
+    "note": "Publisher's matrix separates interface, full audio and subtitles. Confirm runtime selection and fallback in the game."
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": [
+        "CB-MODS",
+        "CB-DEV"
+      ]
+    },
+    "load_order": "The game loads detected mod packs before scanning mod metadata. Already loaded resources can survive a replacement. Multiple-mod collision order remains open.",
+    "paths": [
+      "mods/",
+      "res://mods/<mod>/metadata.tres"
+    ],
+    "scope": "offline_research_only",
+    "strategy": "Steam Play Cassette Beasts with Mods and Workshop PCKs; title-specific PCK export"
+  },
+  "profile_id": "cassette-beasts-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CB-PC",
+          "CB-MODS",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CB-PC",
+          "CB-MODS",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CB-PC",
+          "CB-MODS",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "CB-PC",
+          "CB-MODS",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CB-PC",
+          "CB-MODS",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CB-TEXT",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CB-TEXT",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CB-TEXT",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "Mod Utils records runtime translation patches. The original compressed table was not rewritten or replayed. Scope is the title's text overlay.",
+        "source": [
+          "CB-TEXT",
+          "CB-DEV"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CB-TEXT",
+          "CB-DEV"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "CB-DATA",
+      "url": "https://steamdb.info/depot/1321441/"
+    },
+    {
+      "id": "CB-DEV",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+    },
+    {
+      "id": "CB-MODS",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_User_Guide"
+    },
+    {
+      "id": "CB-PC",
+      "url": "https://store.steampowered.com/app/1321440/"
+    },
+    {
+      "id": "CB-TEXT",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils/wiki/Translation-Patcher"
+    },
+    {
+      "id": "CB-UTIL",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils"
+    },
+    {
+      "id": "GD-READ",
+      "url": "https://github.com/GDRETools/gdsdecomp"
+    },
+    {
+      "id": "c_depot",
+      "url": "https://steamdb.info/depot/1321441/"
+    },
+    {
+      "id": "c_engine",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+    },
+    {
+      "id": "c_mod",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Translations"
+    },
+    {
+      "id": "c_port",
+      "url": "https://www.youtube.com/watch?v=JBt-B5eT2h4"
+    },
+    {
+      "id": "c_portrait",
+      "url": "https://wiki.cassettebeasts.com/wiki/Category:Character_Portraits"
+    },
+    {
+      "id": "c_store",
+      "url": "https://store.steampowered.com/app/1321440/Cassette_Beasts/"
+    },
+    {
+      "id": "c_table",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils/wiki/Translation-Patcher"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CB-DATA",
+      "url": "https://steamdb.info/depot/1321441/"
+    },
+    {
+      "id": "CB-DEV",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+    },
+    {
+      "id": "CB-MODS",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_User_Guide"
+    },
+    {
+      "id": "CB-PC",
+      "url": "https://store.steampowered.com/app/1321440/"
+    },
+    {
+      "id": "CB-TEXT",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils/wiki/Translation-Patcher"
+    },
+    {
+      "id": "CB-UTIL",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils"
+    },
+    {
+      "id": "GD-READ",
+      "url": "https://github.com/GDRETools/gdsdecomp"
+    }
+  ],
+  "title": {
+    "display_name": "Cassette Beasts",
+    "distribution": "steam",
+    "edition": "Original game, Windows x64",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CB-PC",
+        "CB-DEV",
+        "CB-DATA"
+      ]
+    },
+    "game_id": "cassette-beasts",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "steam_app_id": 1321440,
+    "stores": [
+      "steam"
+    ]
+  }
+}

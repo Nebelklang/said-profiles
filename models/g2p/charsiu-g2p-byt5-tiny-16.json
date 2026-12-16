@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "count": 100,
+        "namespace": "charsiu_language_prefix",
+        "observed_benchmark_ids_from": "quality[0].values"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/klebster/g2p_multilingual_byT5_tiny_onnx/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "format": "ipa",
+        "input": "language_prefixed_tokenized_word"
+      },
+      "id": "output",
+      "source": [
+        {
+          "url": "https://huggingface.co/charsiu/g2p_multilingual_byT5_tiny_16_layers_100"
+        },
+        {
+          "url": "https://huggingface.co/klebster/g2p_multilingual_byT5_tiny_onnx/blob/main/README.md"
+        },
+        {
+          "url": "https://www.isca-archive.org/interspeech_2022/zhu22_interspeech.pdf"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "CharsiuG2P test, exporter baseline",
+        "decoding": "pytorch_cpu_greedy",
+        "metric": "per_pct",
+        "samples_per_id": 500,
+        "values": {
+          "ady": 5.21,
+          "afr": 2.51,
+          "amh": 33.47,
+          "ang": 5.59,
+          "ara": 67.1,
+          "arg": 1.81,
+          "arm-e": 2.15,
+          "arm-w": 0.75,
+          "aze": 0.08,
+          "bak": 1.24,
+          "bel": 0.48,
+          "bos": 1.84,
+          "bul": 1.58,
+          "bur": 17.18,
+          "cat": 15.66,
+          "cze": 0.77,
+          "dan": 21.18,
+          "dut": 3.47,
+          "egy": 37.52,
+          "eng-uk": 15.42,
+          "eng-us": 21.82,
+          "enm": 19.88,
+          "epo": 0.02,
+          "est": 0.72,
+          "eus": 0.56,
+          "fas": 15.03,
+          "fin": 0.11,
+          "fra": 0.75,
+          "fra-qu": 0.41,
+          "geo": 2.54,
+          "ger": 4.54,
+          "gle": 17.75,
+          "glg": 6.9,
+          "grc": 29.44,
+          "gre": 2.32,
+          "hbs-cyrl": 9.67,
+          "hbs-latn": 9.0,
+          "hin": 4.21,
+          "hun": 2.27,
+          "ice": 2.81,
+          "ido": 4.84,
+          "ina": 5.29,
+          "ind": 2.19,
+          "isl": 3.41,
+          "ita": 2.73,
+          "jpn": 10.5,
+          "kaz": 0.55,
+          "khm": 27.87,
+          "kor": 7.76,
+          "kur": 0.93,
+          "lat-clas": 0.94,
+          "lat-eccl": 0.7,
+          "lit": 3.16,
+          "ltz": 12.88,
+          "mac": 1.13,
+          "mlt": 2.26,
+          "mri": 22.14,
+          "msa": 0.08,
+          "nan": 10.69,
+          "nob": 8.74,
+          "ori": 0.28,
+          "pap": 0.19,
+          "pol": 0.57,
+          "por-bz": 8.66,
+          "por-po": 8.72,
+          "ron": 0.72,
+          "rus": 2.11,
+          "san": 7.62,
+          "slk": 2.89,
+          "slo": 4.15,
+          "slv": 18.29,
+          "sme": 2.07,
+          "snd": 26.36,
+          "spa": 0.17,
+          "spa-latin": 0.05,
+          "spa-me": 0.43,
+          "sqi": 1.48,
+          "srp": 6.2,
+          "swa": 0.25,
+          "swe": 0.84,
+          "syc": 37.65,
+          "tam": 0.99,
+          "tat": 0.26,
+          "tgl": 10.66,
+          "tha": 9.21,
+          "tts": 1.96,
+          "tuk": 1.19,
+          "tur": 0.06,
+          "uig": 3.35,
+          "ukr": 3.38,
+          "urd": 23.52,
+          "uzb": 0.43,
+          "vie-c": 1.44,
+          "vie-n": 0.75,
+          "vie-s": 1.12,
+          "wel-nw": 9.67,
+          "wel-sw": 12.91,
+          "yue": 22.38,
+          "zho-s": 29.86,
+          "zho-t": 34.59
+        }
+      },
+      "id": "quality-1",
+      "source": [
+        {
+          "url": "https://huggingface.co/klebster/g2p_multilingual_byT5_tiny_onnx/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "CharsiuG2P test, exporter baseline",
+        "decoding": "pytorch_cpu_greedy",
+        "metric": "per_pct",
+        "values": {
+          "aggregate": 8.12
+        }
+      },
+      "id": "quality-2",
+      "source": [
+        {
+          "url": "https://huggingface.co/klebster/g2p_multilingual_byT5_tiny_onnx/blob/main/README.md"
+        }
+      ]
+    }
+  ],
+  "family": "g2p",
+  "id": "charsiu-g2p-byt5-tiny-16",
+  "schema": "said.model.registry.v1"
+}

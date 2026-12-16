@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "the-saboteur-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "24880",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-the-saboteur-steam-24880",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "the-saboteur"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/24880/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-the-saboteur-steam-24880",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-saboteur-fact-city",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-saboteur"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/24880/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "city",
+        "type": "term"
+      },
+      "text_en": "Sean Devlin works with the French Resistance in occupied Paris."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-saboteur-fact-loss",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-saboteur"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/24880/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "loss",
+        "type": "term"
+      },
+      "text_en": "Sean holds Kurt Dierker responsible for the death of his closest friend."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "the-saboteur",
+    "level": "work",
+    "parents": [
+      "the-saboteur-setting",
+      "the-saboteur-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.gog.com/en/game/saboteur?countryCode=US"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "the-saboteur-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "the-saboteur-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/24880/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Saboteur (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "the-saboteur"
+    ],
+    "id": "the-saboteur",
+    "lines": [
+      "the-saboteur-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/24880/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.gog.com/en/game/saboteur?countryCode=US"
+    },
+    "status": "confirmed",
+    "title_en": "The Saboteur",
+    "year": 2009
+  }
+}

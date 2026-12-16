@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "gibbous-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "914020",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-gibbous-steam-914020",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "gibbous"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/914020/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-gibbous-steam-914020",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gibbous-fact-search",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gibbous"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/914020/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "search",
+        "type": "term"
+      },
+      "text_en": "Don is searching for the book when Buzz comes across it."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gibbous-fact-cat",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gibbous"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/914020/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "cat",
+        "type": "term"
+      },
+      "text_en": "Buzz accidentally gives his cat the ability to speak."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gibbous-fact-town",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gibbous"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/914020/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "town",
+        "type": "term"
+      },
+      "text_en": "Cults emerge across Darkham as rumors about the book return."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "gibbous",
+    "level": "work",
+    "parents": [
+      "gibbous-setting",
+      "gibbous-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/914020/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "gibbous-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "gibbous-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/914020/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Gibbous - A Cthulhu Adventure (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "gibbous"
+    ],
+    "id": "gibbous",
+    "lines": [
+      "gibbous-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/914020/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/914020/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Gibbous - A Cthulhu Adventure",
+    "year": 2019
+  }
+}

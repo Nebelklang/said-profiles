@@ -1,0 +1,55 @@
+{
+  "category": "timed_text",
+  "facts": {
+    "carriage": "video_field",
+    "fields": {
+      "byte_pair": {
+        "bytes": 2,
+        "parity": "odd"
+      },
+      "digital_carriage": {
+        "cc_type=0": "field 1",
+        "cc_type=1": "field 2"
+      },
+      "modes": [
+        "pop-on",
+        "paint-on",
+        "roll-up",
+        "text"
+      ],
+      "service_channels": [
+        "CC1",
+        "CC2",
+        "CC3",
+        "CC4"
+      ]
+    },
+    "parity": true,
+    "time_base": {
+      "clock": "video-field cadence",
+      "legacy_system": "NTSC Line 21"
+    }
+  },
+  "format_id": "cea-608",
+  "name": "CEA-608 / CTA-608 caption coding",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://ccextractor.org/public/general/command_line_usage/",
+    "https://comcast.github.io/caption-inspector/html/docs-page.html",
+    "https://emby.media/learn/articles/subtitles/formats/broadcast/Caption-CTA-608.html",
+    "https://indico.freedesktop.org/event/5/contributions/227/attachments/106/234/2023%20Closed%20Captions%20-%20What%20GStreamer%20Can%20Do%20-%20Matthew%20Waters.pdf",
+    "https://labs.inqscribe.com/exporter/scc/",
+    "https://shop.cta.tech/products/cta-608",
+    "https://www.telestream.net/telestream-Support/captioning/faq.htm",
+    "https://ffmpeg.org/doxygen/trunk/ccaption__dec_8c_source.html",
+    "https://gstreamer.freedesktop.org/documentation/rsclosedcaption/",
+    "https://gstreamer.freedesktop.org/documentation/video/gstvideoanc.html",
+    "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+    "https://www.atsc.org/wp-content/uploads/2021/04/A_53-Part-4-2009.pdf"
+  ],
+  "spec": {
+    "owner": "Consumer Technology Association",
+    "url": "https://shop.cta.tech/products/cta-608",
+    "version": "ANSI/CTA-608-E S-2019 (catalogue identification)"
+  }
+}

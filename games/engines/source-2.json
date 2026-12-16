@@ -1,0 +1,76 @@
+{
+  "engine": {
+    "family": "source-2",
+    "runtime": "Source 2"
+  },
+  "evidence": {
+    "scope": "Generation selection for the Source family. Use the Source 2 fields in the shared family reference."
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://s2v.app/ValveResourceFormat/guides/format-support.html"
+        ]
+      },
+      "id": "compiled-captions",
+      "review_status": "source_supported",
+      "summary": "VCCD .dat caption tables contain CRC32 token hashes. KV1 export cannot restore original token strings from hashes."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://s2v.app/ValveResourceFormat/guides/format-support.html"
+        ]
+      },
+      "id": "compiled-choreography",
+      "review_status": "source_supported",
+      "summary": ".vcdlist_c contains compiled choreography scenes, including binary BVCD entries. Exported .vcd scene text is KV3."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://s2v.app/ValveResourceFormat/guides/exporting-sounds.html",
+          "https://s2v.app/ValveResourceFormat/guides/format-support.html"
+        ]
+      },
+      "id": "compiled-sound",
+      "review_status": "source_supported",
+      "summary": ".vsnd_c sound resources. .vsndevts_c events reference sound resources. Documented export forms are WAV or MP3, with phoneme text when present."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://s2v.app/ValveResourceFormat/guides/finding-files.html",
+          "https://s2v.app/ValveResourceFormat/guides/format-support.html",
+          "https://s2v.app/ValveResourceFormat/guides/game-search-paths.html"
+        ]
+      },
+      "id": "vpk-search-paths",
+      "review_status": "source_supported",
+      "summary": "gameinfo.gi SearchPaths resolve loose files and VPKs. *_dir.vpk indexes numbered VPK chunks. Map VPKs can contain resources."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.source2.wiki/Basics/working-on-content/addons"
+        ]
+      },
+      "id": "workshop-addon-layout",
+      "review_status": "source_supported",
+      "summary": "With Workshop Tools, AddonRoot selects paired content/<AddonRoot>/<addon>/ source and game/<AddonRoot>/<addon>/ compiled folders."
+    }
+  ],
+  "inherits": [
+    "engine:source"
+  ],
+  "kind": "engine",
+  "profile_id": "source-2",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

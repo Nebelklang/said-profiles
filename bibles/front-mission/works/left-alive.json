@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "left-alive-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "714370",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-left-alive-steam-714370",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "left-alive"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/714370/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-left-alive-steam-714370",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "left-alive-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "left-alive"
+        ]
+      },
+      "source": {
+        "url": "https://www.jp.square-enix.com/leftalive/about/index.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The game inherits the world of the Front Mission series."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "left-alive-fact-view",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "left-alive"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/714370/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "view",
+        "type": "term"
+      },
+      "text_en": "Three protagonists experience the invasion of Novo Slava in 2127."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "left-alive-fact-survival",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "left-alive"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/714370/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "survival",
+        "type": "term"
+      },
+      "text_en": "The survivors explore a devastated city while seeking the truth behind the war."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "left-alive",
+    "level": "work",
+    "parents": [
+      "left-alive-setting",
+      "left-alive-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/714370/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "left-alive-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "left-alive-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/714370/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Left Alive (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "front-mission"
+    ],
+    "id": "left-alive",
+    "lines": [
+      "left-alive-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/714370/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/714370/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Left Alive",
+    "year": 2019
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "commandos-two-hd-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1100410",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-commandos-two-hd-steam-1100410",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "commandos-two-hd"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1100410/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-commandos-two-hd-steam-1100410",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "commandos-two-hd-fact-scope",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "commandos-two-hd"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1100410/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "scope",
+        "type": "term"
+      },
+      "text_en": "This edition revisits Men of Courage with revised controls and tutorial."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "commandos-two-hd-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "commandos-two-hd"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1100410/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The German description includes a dog among the nine commandos."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "commandos-two-hd-fact-campaign",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "commandos-two-hd"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1100410/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "campaign",
+        "type": "term"
+      },
+      "text_en": "Ten missions cover nine environments with changing time of day."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "commandos-two-hd",
+    "level": "work",
+    "parents": [
+      "commandos-two-hd-setting",
+      "commandos-two-hd-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1100410/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "commandos-two-hd-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "commandos-two-hd-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1100410/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Commandos 2 - HD Remaster (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "commandos"
+    ],
+    "id": "commandos-two-hd",
+    "lines": [
+      "commandos-two-hd-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1100410/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1100410/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Commandos 2 - HD Remaster",
+    "year": 2020
+  }
+}

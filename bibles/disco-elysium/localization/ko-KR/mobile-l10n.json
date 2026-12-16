@@ -1,0 +1,109 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-ko-mobile-cabinet",
+      "kind": "conflict",
+      "reason": "mobile_store_listing_vs_game_reference",
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=ko&id=com.ZAUM.M0_stable"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.wiki/ko/%EA%B0%80%EC%9D%B4%EB%93%9C/%EC%83%9D%EA%B0%81-%EC%BA%90%EB%B9%84%EB%8B%9B-%EA%B7%9C%EC%B9%99"
+        }
+      ],
+      "status": "candidate",
+      "subjects": [
+        "loc-ko-mobile-thought-cabinet",
+        "loc-ko-game-thought-cabinet"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-ko-mobile-revachol",
+      "kind": "localization_decision",
+      "locale": "ko-KR",
+      "localization_line": "ko-KR:mobile-l10n",
+      "scope": {
+        "usage": "store_listing"
+      },
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=ko&id=com.ZAUM.M0_stable"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place:revachol",
+        "type": "term"
+      },
+      "target": "레바숄"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-ko-mobile-thought-cabinet",
+      "kind": "localization_decision",
+      "locale": "ko-KR",
+      "localization_line": "ko-KR:mobile-l10n",
+      "overrides": [
+        {
+          "reason": "store_listing_policy",
+          "target_id": "loc-ko-game-thought-cabinet"
+        }
+      ],
+      "scope": {
+        "usage": "store_listing"
+      },
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=ko&id=com.ZAUM.M0_stable"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mechanic:thought-cabinet",
+        "type": "term"
+      },
+      "target": "생각 보관장"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-ko-mobile-disco-elysium-android",
+      "kind": "localization_decision",
+      "locale": "ko-KR",
+      "localization_line": "ko-KR:mobile-l10n",
+      "scope": {
+        "usage": "store_listing"
+      },
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=ko&id=com.ZAUM.M0_stable"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "disco-elysium-android",
+        "type": "work"
+      },
+      "target": "Disco Elysium"
+    }
+  ],
+  "layer": {
+    "id": "ko-KR:mobile-l10n",
+    "level": "localization_line",
+    "parents": [
+      "work-disco-elysium-android"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "ko-KR",
+      "localization_line": "ko-KR:mobile-l10n"
+    }
+  },
+  "localization_line": {
+    "evidence": "source_backed",
+    "mode": "text",
+    "source": {
+      "url": "https://play.google.com/store/apps/details?hl=ko&id=com.ZAUM.M0_stable"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

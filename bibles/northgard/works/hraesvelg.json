@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "hraesvelg-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2138500",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-hraesvelg-steam-2138500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "hraesvelg"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2138500/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-hraesvelg-steam-2138500",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "hraesvelg-fact-past",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "hraesvelg"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2138500/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "past",
+        "type": "term"
+      },
+      "text_en": "Grif is the sole survivor of a fallen clan."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "hraesvelg-fact-adoption",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "hraesvelg"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2138500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "adoption",
+        "type": "term"
+      },
+      "text_en": "Followers of Hraesvelg adopted Grif as a child."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "hraesvelg-fact-travel",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "hraesvelg"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2138500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "travel",
+        "type": "term"
+      },
+      "text_en": "Explorers gather resources beyond their own territory."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "hraesvelg",
+    "level": "work",
+    "parents": [
+      "hraesvelg-setting",
+      "hraesvelg-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2138500/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "hraesvelg-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "hraesvelg-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2138500/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Northgard - Hræsvelg, Clan of the Eagle (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "northgard",
+    "franchises": [
+      "northgard"
+    ],
+    "id": "hraesvelg",
+    "lines": [
+      "hraesvelg-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2138500/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2138500/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Northgard - Hræsvelg, Clan of the Eagle",
+    "year": 2022
+  }
+}

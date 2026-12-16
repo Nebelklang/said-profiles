@@ -1,0 +1,534 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "format": "indexed speech CLU, variant-specific payload and index",
+          "paths": [
+            "SPEECH1.CLU",
+            "SPEECH2.CLU"
+          ]
+        }
+      ],
+      "evidence": "source_backed",
+      "sources": [
+        "A1",
+        "A2"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": "source_backed",
+      "format": "script-selected talk animation",
+      "sources": [
+        "L1",
+        "L2"
+      ]
+    },
+    "subtitles": {
+      "cutscenes": "variant-specific",
+      "evidence": "source_backed",
+      "ingame": "dialogue text resources",
+      "sources": [
+        "L1",
+        "L2"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "CLU resource clusters",
+          "paths": [
+            "TEXT.CLU"
+          ],
+          "scope": "classic PC data root"
+        }
+      ],
+      "evidence": "source_backed",
+      "sources": [
+        "T1",
+        "O1",
+        "T2",
+        "L2"
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio": "embedded",
+          "format": "Smacker",
+          "paths": [
+            "*.SMK"
+          ],
+          "video_codec": "Smacker"
+        },
+        {
+          "audio": "external same-stem stream where supplied",
+          "format": "DXA",
+          "paths": [
+            "*.DXA"
+          ],
+          "runtime": "ScummVM",
+          "video_codec": "DXA"
+        }
+      ],
+      "evidence": "source_backed",
+      "scope": "classic PC data search path",
+      "sources": [
+        "V1",
+        "V2",
+        "RAD"
+      ]
+    }
+  },
+  "community_tools": [
+    {
+      "evidence": "source_backed",
+      "name": "ScummVM",
+      "read": [
+        "classic resources",
+        "speech",
+        "movies"
+      ],
+      "sources": [
+        "SC"
+      ],
+      "status": "replacement runtime",
+      "url": "https://github.com/scummvm/scummvm/tree/v2.9.0/engines",
+      "write": []
+    },
+    {
+      "evidence": "source_backed",
+      "name": "ScummVM Tools compress_sword1 / compress_sword2",
+      "read": [
+        "native speech CLU"
+      ],
+      "sources": [
+        "CT"
+      ],
+      "status": "transcoder",
+      "url": "https://github.com/scummvm/scummvm-tools",
+      "write": [
+        "ScummVM compressed speech CLU"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "RAD Video Tools",
+      "read": [
+        "Smacker"
+      ],
+      "sources": [
+        "RAD"
+      ],
+      "status": "vendor legacy codec tooling",
+      "url": "https://www.radgametools.com/binkhlp2.htm",
+      "write": [
+        "Smacker",
+        "Smacker audio-track replacement"
+      ]
+    }
+  ],
+  "engine": {
+    "family": "revolution-sword",
+    "name": "Revolution Broken Sword"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "A1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sound.cpp"
+      },
+      {
+        "ref": "A2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/music.cpp"
+      },
+      {
+        "ref": "CT",
+        "url": "https://github.com/scummvm/scummvm-tools"
+      },
+      {
+        "ref": "F1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sword1.cpp"
+      },
+      {
+        "ref": "F2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/sword2.cpp"
+      },
+      {
+        "ref": "L1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/logic.cpp#L365-L414"
+      },
+      {
+        "ref": "L2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/speech.cpp"
+      },
+      {
+        "ref": "O1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/objectman.cpp#L136-L198"
+      },
+      {
+        "ref": "RAD",
+        "url": "https://www.radgametools.com/binkhlp2.htm"
+      },
+      {
+        "ref": "SC",
+        "url": "https://github.com/scummvm/scummvm/tree/v2.9.0/engines"
+      },
+      {
+        "ref": "T1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/resman.cpp#L87-L138"
+      },
+      {
+        "ref": "T2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/resman.cpp"
+      },
+      {
+        "ref": "V1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/animation.cpp"
+      },
+      {
+        "ref": "V2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/animation.cpp"
+      },
+      {
+        "ref": "W1",
+        "url": "https://reshax.com/files/file/2778-broken-sword-shadow-of-the-templars-1996-clu-tools/"
+      },
+      {
+        "ref": "W2",
+        "url": "https://reshax.com/files/file/2800-broken-sword-2-1997-textclu-tool/"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/sword1.cpp"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/detection_tables.h"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "applies_to": "sword1 Windows native CLU in ScummVM",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/logic.cpp",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/sound.cpp",
+          "https://sources.debian.org/src/scummvm-tools/2.2.0-1/README"
+        ]
+      },
+      "id": "sword1-speech-encoding",
+      "summary": "The speech decoder expands original wave-like speech resources to PCM and the raw speech path plays at 11025 Hz. ScummVM can also use compressed alternatives with distinct extensions. Mouth movement follows speech activity."
+    },
+    {
+      "applies_to": "sword2 Windows native CLU in ScummVM",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/detection_tables.h",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/sound.cpp",
+          "https://sources.debian.org/src/scummvm-tools/2.2.0-1/README"
+        ]
+      },
+      "id": "sword2-speech-encoding",
+      "summary": "Speech is resolved through indexed numbered clusters. Use Sword2-specific tools and cluster handling for original speech resources."
+    },
+    {
+      "applies_to": "sword1 and sword2 original Windows under ScummVM",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://lists.scummvm.org/pipermail/scummvm-git-logs/2020-August/083659.html",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/animation.cpp"
+        ]
+      },
+      "id": "sword-smacker-video",
+      "summary": "Original movies are supported through Smacker. The sword2 code also has alternate DXA/MPEG playback that can use external audio. Establish the movie version before matching its speech."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "sword-clu-variant",
+      "sources": [
+        "T1",
+        "T2",
+        "A1",
+        "A2"
+      ],
+      "summary": "Speech and resource CLU are distinct; Sword1 and Sword2 indexes and codecs differ."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "codec-priority",
+      "sources": [
+        "A1",
+        "A2"
+      ],
+      "summary": "ScummVM checks supported compressed speech clusters before native CLU."
+    }
+  ],
+  "language_switching": {
+    "evidence": "source_backed",
+    "locale_scope": "title/edition",
+    "sources": [
+      "A1",
+      "A2"
+    ],
+    "voice": "language-specific speech data selected by installed files; loader resolves by disc and speech ID"
+  },
+  "mod_injection": {
+    "evidence": "source_backed",
+    "runtime": "ScummVM",
+    "sources": [
+      "A1",
+      "A2"
+    ],
+    "speech_codec_precedence": [
+      "FLAC",
+      "Vorbis",
+      "MP3",
+      "native CLU"
+    ],
+    "strategy": "matched data-root file substitution"
+  },
+  "new_ids": [
+    "revolution-sword"
+  ],
+  "profile_id": "revolution-sword",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "A1",
+          "A2",
+          "CT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "A1",
+          "A2",
+          "CT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "A1",
+          "A2",
+          "CT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "A1",
+          "A2",
+          "CT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "A1",
+          "A2",
+          "CT"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic PC native CLU speech; no build-bound receipt"
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "T1",
+          "T2",
+          "W1",
+          "W2"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "T1",
+          "T2",
+          "W1",
+          "W2"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "T1",
+          "T2",
+          "W1",
+          "W2"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "T1",
+          "T2",
+          "W1",
+          "W2"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "T1",
+          "T2",
+          "W1",
+          "W2"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic PC TEXT.CLU and resource indexes; tool capability only"
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "V1",
+          "V2",
+          "RAD"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "V1",
+          "V2",
+          "RAD"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "V1",
+          "V2",
+          "RAD"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "V1",
+          "V2",
+          "RAD"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "V1",
+          "V2",
+          "RAD"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic PC Smacker; tool capability only"
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "A1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sound.cpp"
+    },
+    {
+      "id": "A2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/music.cpp"
+    },
+    {
+      "id": "CT",
+      "url": "https://github.com/scummvm/scummvm-tools"
+    },
+    {
+      "id": "F1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sword1.cpp"
+    },
+    {
+      "id": "F2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/sword2.cpp"
+    },
+    {
+      "id": "L1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/logic.cpp#L365-L414"
+    },
+    {
+      "id": "L2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/speech.cpp"
+    },
+    {
+      "id": "O1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/objectman.cpp#L136-L198"
+    },
+    {
+      "id": "RAD",
+      "url": "https://www.radgametools.com/binkhlp2.htm"
+    },
+    {
+      "id": "SC",
+      "url": "https://github.com/scummvm/scummvm/tree/v2.9.0/engines"
+    },
+    {
+      "id": "T1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/resman.cpp#L87-L138"
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/resman.cpp"
+    },
+    {
+      "id": "V1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/animation.cpp"
+    },
+    {
+      "id": "V2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/animation.cpp"
+    },
+    {
+      "id": "W1",
+      "url": "https://reshax.com/files/file/2778-broken-sword-shadow-of-the-templars-1996-clu-tools/"
+    },
+    {
+      "id": "W2",
+      "url": "https://reshax.com/files/file/2800-broken-sword-2-1997-textclu-tool/"
+    }
+  ],
+  "typical_paths": {
+    "evidence": "source_backed",
+    "scope": "classic ScummVM game data root",
+    "search_subdirectories": [
+      "video/"
+    ],
+    "sources": [
+      "F1",
+      "F2"
+    ]
+  }
+}

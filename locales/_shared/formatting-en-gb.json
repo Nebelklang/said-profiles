@@ -1,0 +1,123 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "currency": {
+          "local": {
+            "code": "GBP",
+            "symbol": "£"
+          }
+        }
+      },
+      "id": "currency",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/currencyData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/en-GB/currencies.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/en-GB/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "datetime": {
+          "date": {
+            "full": "EEEE, d MMMM y",
+            "long": "d MMMM y",
+            "medium": "d MMM y",
+            "short": "dd/MM/y"
+          },
+          "time": {
+            "full": "HH:mm:ss zzzz",
+            "long": "HH:mm:ss z",
+            "medium": "HH:mm:ss",
+            "short": "HH:mm"
+          }
+        }
+      },
+      "id": "datetime",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-dates-full@49.0.0/main/en-GB/ca-gregorian.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "measurement": {
+          "system": "UK",
+          "weather_temperature": "celsius"
+        }
+      },
+      "id": "measurement",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/measurementData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/unitPreferenceData.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "units": {
+          "duration-hour": {
+            "short": {
+              "one": "{0} hr",
+              "other": "{0} hrs"
+            }
+          },
+          "length-kilometer": {
+            "long": {
+              "one": "{0} kilometre",
+              "other": "{0} kilometres"
+            }
+          },
+          "speed-kilometer-per-hour": {
+            "long": {
+              "one": "{0} kilometre per hour",
+              "other": "{0} kilometres per hour"
+            }
+          }
+        }
+      },
+      "id": "units",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-units-full@49.0.0/main/en-GB/units.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "lists": {
+          "or": {
+            "end": "{0} or {1}"
+          },
+          "standard": {
+            "end": "{0} and {1}"
+          }
+        }
+      },
+      "id": "lists",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-misc-full@49.0.0/main/en-GB/listPatterns.json"
+        }
+      ]
+    }
+  ],
+  "id": "formatting",
+  "locale": "en-GB",
+  "schema": "said.locale.research.v1"
+}

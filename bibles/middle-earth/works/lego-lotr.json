@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-lotr-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "214510",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-lotr-steam-214510",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-lotr"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/214510/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-lotr-steam-214510",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-lotr-fact-mount",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-lotr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/214510/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mount",
+        "type": "term"
+      },
+      "text_en": "Frodo leaves home to take the Ring to Mount Doom."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-lotr-fact-aragorn",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-lotr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/214510/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "aragorn",
+        "type": "term"
+      },
+      "text_en": "Aragorn the ranger and Gandalf the wizard join Frodo."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-lotr-fact-boromir",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-lotr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/214510/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "boromir",
+        "type": "term"
+      },
+      "text_en": "Boromir comes from Gondor."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-lotr-fact-sam",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-lotr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/214510/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sam",
+        "type": "term"
+      },
+      "text_en": "Sam, Merry and Pippin are Frodo’s Hobbit friends."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-lotr",
+    "level": "work",
+    "parents": [
+      "lego-lotr-setting",
+      "lego-lotr-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/214510/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-lotr-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-lotr-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/214510/"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO The Lord of the Rings (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "middle-earth"
+    ],
+    "id": "lego-lotr",
+    "lines": [
+      "lego-lotr-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/214510/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/214510/"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO The Lord of the Rings",
+    "year": 2012
+  }
+}

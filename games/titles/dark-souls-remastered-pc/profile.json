@@ -1,0 +1,256 @@
+{
+  "assets": {
+    "audio_voice": {
+      "bank_examples": {
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "dsr-voice"
+          ]
+        },
+        "paths": [
+          "sound/frpg_sm10.fsb",
+          "sound/frpg_p180101.fsb"
+        ]
+      },
+      "locales": {
+        "en-US": {
+          "paths": [
+            "sound/"
+          ]
+        }
+      },
+      "path_scope": "loose"
+    },
+    "lip_face_data": {
+      "facegen": {
+        "path_scope": "loose",
+        "paths": [
+          "facegen/FaceGen.fgbnd"
+        ]
+      }
+    },
+    "subtitles": {
+      "additional_talk_member_ids": [
+        104
+      ]
+    },
+    "text": {
+      "locale_dirs": {
+        "de-DE": "GERMAN",
+        "en-US": "ENGLISH",
+        "es-ES": "SPANISH",
+        "fr-FR": "FRENCH",
+        "it-IT": "ITALIAN",
+        "ja-JP": "JAPANESE",
+        "ko-KR": "KOREAN",
+        "pl-PL": "POLISH",
+        "pt-BR": "PORTUGUESE",
+        "ru-RU": "RUSSIAN",
+        "zh-Hans": "SCHINESE",
+        "zh-Hant": "TCHINESE"
+      },
+      "other_dirs": [
+        "NSPANISH"
+      ],
+      "path_scope": "loose"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-1",
+          "paths": [
+            "movww/frpg_opening.bik",
+            "movww/frpg_title.bik",
+            "movww/frpg_goodending.bik"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "DarkSoulsRemastered.exe",
+      "msg/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "570940"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "xbox-one",
+          "nintendo-switch"
+        ]
+      },
+      "evidence": {
+        "sources": [
+          "from-products"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "assets.audio_voice": [
+        "dsr-store",
+        "dsr-dict",
+        "dsr-depot"
+      ],
+      "assets.lip_face_data": [
+        "dsr-depot"
+      ],
+      "assets.subtitles": [
+        "dsr-fmg"
+      ],
+      "assets.text": [
+        "dsr-depot"
+      ],
+      "assets.video_with_audio": [
+        "dsr-depot"
+      ],
+      "build_identity": [
+        "dsr-exe",
+        "dsr-depot"
+      ],
+      "locales": [
+        "dsr-store"
+      ],
+      "mod_injection": [
+        "dsr-store"
+      ],
+      "title": [
+        "dsr-store"
+      ]
+    },
+    "sources": [
+      {
+        "ref": "dsr-store",
+        "url": "https://store.steampowered.com/app/570940/?l=english"
+      },
+      {
+        "ref": "dsr-exe",
+        "url": "https://steamdb.info/depot/570943/"
+      },
+      {
+        "ref": "dsr-depot",
+        "url": "https://steamdb.info/depot/570941/manifests/"
+      },
+      {
+        "ref": "dsr-fmg",
+        "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS1R/Fmg%20Descriptor%20Registry.json"
+      },
+      {
+        "ref": "dsr-dict",
+        "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/File%20Dictionaries/DS1R-File-Dictionary.json"
+      },
+      {
+        "ref": "dsr-language",
+        "url": "https://steamcommunity.com/app/570940/discussions/0/1694922345928969949/"
+      },
+      {
+        "ref": "dsr-voice",
+        "url": "https://www.reddit.com/r/DarkSoulsMods/comments/1jizx5p/"
+      },
+      {
+        "ref": "from-products",
+        "url": "https://www.fromsoftware.jp/ww/products.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:fmod",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "dsr-language"
+        ]
+      },
+      "text": "steam_game_properties_language",
+      "voice": "single_advertised_locale"
+    },
+    "text": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dark-souls-remastered-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dsr-depot",
+      "url": "https://steamdb.info/depot/570941/manifests/"
+    },
+    {
+      "id": "dsr-dict",
+      "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/File%20Dictionaries/DS1R-File-Dictionary.json"
+    },
+    {
+      "id": "dsr-exe",
+      "url": "https://steamdb.info/depot/570943/"
+    },
+    {
+      "id": "dsr-fmg",
+      "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS1R/Fmg%20Descriptor%20Registry.json"
+    },
+    {
+      "id": "dsr-language",
+      "url": "https://steamcommunity.com/app/570940/discussions/0/1694922345928969949/"
+    },
+    {
+      "id": "dsr-store",
+      "url": "https://store.steampowered.com/app/570940/?l=english"
+    },
+    {
+      "id": "dsr-voice",
+      "url": "https://www.reddit.com/r/DarkSoulsMods/comments/1jizx5p/"
+    },
+    {
+      "id": "from-products",
+      "url": "https://www.fromsoftware.jp/ww/products.html"
+    }
+  ],
+  "title": {
+    "display_name": "Dark Souls Remastered",
+    "game_id": "dark-souls-remastered",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "format": "rpgmvo",
+          "paths": [
+            "www/audio/**/*.rpgmvo"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "fah-en"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "path_base_for": "rpg-maker:mv:json",
+          "paths": [
+            "www/data/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": [
+          "fah-en",
+          "fah-ru",
+          "fah-update",
+          "fah-textmod"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "www/movies/intro.webm"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "fah-en"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": [
+        "fah-en",
+        "fah-ru"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game.exe",
+      "www/data/Map001.json"
+    ],
+    "version_markers": [
+      {
+        "source": "fah-store",
+        "value": "1002300"
+      },
+      {
+        "source": "fah-en",
+        "value": "manifest:6022209423703190494"
+      },
+      {
+        "source": "fah-en",
+        "value": "depot:1002301"
+      },
+      {
+        "source": "fah-ru",
+        "value": "depot:1002307"
+      }
+    ]
+  },
+  "engine": {
+    "variant": "mv"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "fah-store",
+        "url": "https://store.steampowered.com/app/1002300/"
+      },
+      {
+        "ref": "fah-depots",
+        "url": "https://steamdb.info/app/1002300/depots/"
+      },
+      {
+        "ref": "fah-en",
+        "url": "https://steamdb.info/depot/1002301/"
+      },
+      {
+        "ref": "fah-ru",
+        "url": "https://steamdb.info/depot/1002307/"
+      },
+      {
+        "ref": "fah-update",
+        "url": "https://steamdb.info/patchnotes/4706713/"
+      },
+      {
+        "ref": "fah-textmod",
+        "url": "https://www.nexusmods.com/fearandhunger/mods/23"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source": "fah-depots"
+      },
+      "id": "full-audio-store-flag",
+      "summary": "Steam Full Audio flags do not identify spoken-dialogue tracks."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "fah-depots"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source": "fah-depots"
+      },
+      "mechanism": "steam_per_game_language_depot"
+    },
+    "text": [
+      "en",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "fah-textmod"
+    },
+    "paths": [
+      "www/data/"
+    ],
+    "requires_repack": false,
+    "strategy": "loose_json_replacement"
+  },
+  "profile_id": "fear-and-hunger-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "fah-depots",
+      "url": "https://steamdb.info/app/1002300/depots/"
+    },
+    {
+      "id": "fah-en",
+      "url": "https://steamdb.info/depot/1002301/"
+    },
+    {
+      "id": "fah-ru",
+      "url": "https://steamdb.info/depot/1002307/"
+    },
+    {
+      "id": "fah-store",
+      "url": "https://store.steampowered.com/app/1002300/"
+    },
+    {
+      "id": "fah-textmod",
+      "url": "https://www.nexusmods.com/fearandhunger/mods/23"
+    },
+    {
+      "id": "fah-update",
+      "url": "https://steamdb.info/patchnotes/4706713/"
+    }
+  ],
+  "title": {
+    "display_name": "Fear & Hunger",
+    "edition": "Steam Windows",
+    "game_id": "fear-and-hunger",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

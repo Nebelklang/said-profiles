@@ -1,0 +1,161 @@
+{
+  "conflicts": [
+    {
+      "claims": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "ref": "Grand Theft Auto — game list",
+            "source_id": "source-b752b78fc5ed"
+          },
+          "status": "candidate",
+          "value": "1999-06-01"
+        },
+        {
+          "evidence": "source_backed",
+          "source": {
+            "ref": "Grand Theft Auto: London 1969 / 1961 — game database",
+            "source_id": "source-1ea60d13f3e2"
+          },
+          "status": "candidate",
+          "value": "1999-07-01"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-london-1961-date",
+      "source": {
+        "ref": "Grand Theft Auto — game list",
+        "source_id": "source-b752b78fc5ed"
+      },
+      "status": "candidate",
+      "text_en": "Community sources disagree between 1 June and 1 July 1999 for London 1961. The legacy official download URL redirects to the London 1969 product page.",
+      "type": "release_metadata",
+      "work": "grand-theft-auto-london-1961"
+    }
+  ],
+  "entries": [
+    {
+      "domain": "catalogue_metadata",
+      "evidence": "source_backed",
+      "id": "catalogue-grand-theft-auto-london-1961",
+      "kind": "world_fact",
+      "source": {
+        "source_id": "source-cb654ee62e65",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:grand-theft-auto-london-1961",
+        "label_en": "Grand Theft Auto: London 1961",
+        "type": "work"
+      },
+      "text_en": "A separately catalogued game release."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-grand-theft-auto-london-1961",
+    "level": "work",
+    "parents": [
+      "continuity-2d-universe",
+      "line-story-expansions",
+      "work-grand-theft-auto-london-1969"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "2d-universe"
+      ],
+      "franchise": "grand-theft-auto",
+      "lines": [
+        "story-expansions"
+      ],
+      "works": [
+        "grand-theft-auto-london-1961"
+      ]
+    },
+    "source": {
+      "source_id": "source-cb654ee62e65",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "2d-universe"
+    ],
+    "editions": [
+      {
+        "domain": "production_metadata",
+        "evidence": "source_backed",
+        "id": "grand-theft-auto-london-1961-edition-pc-download",
+        "platforms": [
+          "PC"
+        ],
+        "release_date": null,
+        "source": {
+          "source_id": "source-cb654ee62e65",
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969"
+        },
+        "status": "candidate",
+        "title_en": "Free PC mission pack",
+        "year": 1999
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "grand-theft-auto"
+    ],
+    "id": "grand-theft-auto-london-1961",
+    "known_predecessors_within_group": [
+      "grand-theft-auto-london-1969"
+    ],
+    "lines": [
+      "story-expansions"
+    ],
+    "medium": "game",
+    "parent_work": "grand-theft-auto-london-1969",
+    "publication_interval": {
+      "basis": "range_of_retained_source_claims",
+      "earliest": "1999-06-01",
+      "evidence": "inference",
+      "latest": "1999-07-01",
+      "source": {
+        "source_id": "source-cb654ee62e65",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969"
+      },
+      "status": "candidate"
+    },
+    "release_order": 2,
+    "release_order_basis": "Conservative publication-interval group; equal ordinals mean unresolved ordering, not simultaneous release.",
+    "release_order_evidence": {
+      "evidence": "inference",
+      "source": {
+        "source_id": "source-cb654ee62e65",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969"
+      },
+      "status": "candidate"
+    },
+    "release_order_group": "publication-group-002",
+    "release_order_is_uncertain": true,
+    "scope_evidence": {
+      "evidence": "inference",
+      "source": {
+        "ref": "Grand Theft Auto — franchise overview",
+        "source_id": "source-b752b78fc5ed"
+      },
+      "status": "candidate",
+      "text_en": "Continuity membership and editorial-line assignment are research modeling choices informed by the cited franchise classification."
+    },
+    "source": {
+      "source_id": "source-cb654ee62e65",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969"
+    },
+    "standalone": false,
+    "status": "candidate",
+    "title_en": "Grand Theft Auto: London 1961",
+    "work_type": "mission_pack",
+    "year": 1999
+  }
+}

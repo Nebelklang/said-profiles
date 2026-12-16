@@ -1,0 +1,237 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-sky2r",
+          "sky2Mod"
+        ]
+      },
+      "mod_virtual_root": "voice/"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Falcom PAC with script and table resources",
+          "note": "The tool documents Japanese, English and Simplified Chinese directories. Exact paths for other storefront text locales remain open.",
+          "path_kind": "documented loose-override layout",
+          "virtual_paths": [
+            "script/",
+            "script_en/",
+            "script_sc/",
+            "table/",
+            "table_en/",
+            "table_sc/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sky2Mod"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sky2r",
+        "trSky2Dep",
+        "launch-sky2r"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "sora_2nd.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "4225980"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trFDK",
+        "sky2Mod",
+        "steam-sky2r"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/4225980/?l=english"
+      },
+      {
+        "url": "https://automaton-media.com/en/game-development/nihon-falcoms-in-house-game-engine-is-called-fdk-we-ask-ceo-toshihiro-kondo-about-the-technology-behind-trails-in-the-sky-1st-chapter/"
+      },
+      {
+        "url": "https://github.com/lmaple0/sora2looseload"
+      },
+      {
+        "url": "https://steamdb.info/app/4225980/depots/"
+      },
+      {
+        "url": "https://steamdb.info/app/4225980/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sky2Mod"
+        ]
+      },
+      "id": "sora2-matching-language",
+      "severity": "medium",
+      "summary": "The loader substitutes a matching locale file and falls back to the original PAC when that locale's loose file is absent."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sky2r"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "ja",
+      "fr",
+      "de",
+      "es-ES",
+      "zh-Hans",
+      "zh-Hant",
+      "ko"
+    ],
+    "text": [
+      "en",
+      "ja",
+      "fr",
+      "de",
+      "es-ES",
+      "zh-Hans",
+      "zh-Hant",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "sky2Mod"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "Loose-file loader for the documented Steam release."
+  },
+  "profile_id": "trails-in-the-sky-2nd-chapter-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-sky2r",
+      "url": "https://steamdb.info/app/4225980/config/"
+    },
+    {
+      "id": "sky2Mod",
+      "url": "https://github.com/lmaple0/sora2looseload"
+    },
+    {
+      "id": "steam-sky2r",
+      "url": "https://store.steampowered.com/app/4225980/?l=english"
+    },
+    {
+      "id": "trFDK",
+      "url": "https://automaton-media.com/en/game-development/nihon-falcoms-in-house-game-engine-is-called-fdk-we-ask-ceo-toshihiro-kondo-about-the-technology-behind-trails-in-the-sky-1st-chapter/"
+    },
+    {
+      "id": "trSky2Dep",
+      "url": "https://steamdb.info/app/4225980/depots/"
+    }
+  ],
+  "title": {
+    "display_name": "Trails in the Sky 2nd Chapter",
+    "game_id": "trails-in-the-sky-2nd-chapter",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ]
+  }
+}

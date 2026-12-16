@@ -1,0 +1,274 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "inference",
+        "sources": [
+          "lis2-depot",
+          "lis2-e2",
+          "lis2-e3",
+          "lis2-e4",
+          "lis2-e5",
+          "jp2-depot",
+          "lis2-steam"
+        ]
+      },
+      "locale_paths": {
+        "en": [
+          "LIS2/Content/Paks/LIS2-WindowsNoEditor-E[1-5]-Audio.pak"
+        ],
+        "ja": {
+          "edition_ref": "steam-japanese-language-pack"
+        }
+      }
+    },
+    "text": {
+      "evidence": {
+        "basis": "source_backed",
+        "sources": [
+          "lis2-depot",
+          "lis2-e2",
+          "lis2-e3",
+          "lis2-e4",
+          "lis2-e5"
+        ]
+      },
+      "paths": [
+        "LIS2/Content/Paks/LIS2-WindowsNoEditor-Localization.pak",
+        "LIS2/Content/Paks/LIS2-WindowsNoEditor-E[1-5]-Localization.pak"
+      ]
+    },
+    "video_with_audio": {
+      "evidence": {
+        "basis": "source_backed",
+        "sources": [
+          "lis2-depot",
+          "lis2-e2",
+          "lis2-e3",
+          "lis2-e4",
+          "lis2-e5"
+        ]
+      },
+      "paths": [
+        "LIS2/Content/Paks/LIS2-WindowsNoEditor-E[1-5]-Movies.pak"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis2-steam",
+        "lis2-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "LIS2/Binaries/Win64/LIS2-Win64-Shipping.exe",
+      "LIS2/Content/Paks/LIS2-WindowsNoEditor-Localization.pak"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "532210"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "532211"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "archive_path": "LIS2/Content/Paks/LIS2-WindowsNoEditor-JapanLocalization.pak",
+      "differences": {
+        "note": "Japanese text and dub DLC"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "jp2-depot",
+          "jp2-steam"
+        ]
+      },
+      "id": "steam-japanese-language-pack",
+      "steam_depot_id": 1181740
+    }
+  ],
+  "engine_binding": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis2-fmodel"
+      ]
+    },
+    "tool_engine_version": "4.16"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "jp2-depot",
+        "url": "https://steamdb.info/depot/1181740/"
+      },
+      {
+        "ref": "jp2-steam",
+        "url": "https://store.steampowered.com/app/1181740/?l=english"
+      },
+      {
+        "ref": "lis2-depot",
+        "url": "https://steamdb.info/depot/532211/"
+      },
+      {
+        "ref": "lis2-e2",
+        "url": "https://steamdb.info/depot/895490/apps/"
+      },
+      {
+        "ref": "lis2-e3",
+        "url": "https://steamdb.info/depot/895491/"
+      },
+      {
+        "ref": "lis2-e4",
+        "url": "https://steamdb.info/depot/895492/"
+      },
+      {
+        "ref": "lis2-e5",
+        "url": "https://steamdb.info/depot/895493/"
+      },
+      {
+        "ref": "lis2-fmodel",
+        "url": "https://github.com/FModel/Game-Compatibility/blob/master/TESTED_BUT_BROKEN.md"
+      },
+      {
+        "ref": "lis2-jp",
+        "url": "https://support.jp.square-enix.com/faqarticle.php?c=4&id=18789&kid=79397&la=0&ret=faqtop&sc=0"
+      },
+      {
+        "ref": "lis2-steam",
+        "url": "https://store.steampowered.com/app/532210/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "animation_support": "broken",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis2-fmodel"
+        ]
+      },
+      "id": "fmodel-animation-compatibility",
+      "scope": "FModel"
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis2-steam"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis2-jp",
+          "jp2-steam"
+        ]
+      },
+      "locale": "ja",
+      "mechanism": "steam_title_language_and_dlc",
+      "steam_dlc_id": 1181740
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "life-is-strange-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "jp2-depot",
+      "url": "https://steamdb.info/depot/1181740/"
+    },
+    {
+      "id": "jp2-steam",
+      "url": "https://store.steampowered.com/app/1181740/?l=english"
+    },
+    {
+      "id": "lis2-depot",
+      "url": "https://steamdb.info/depot/532211/"
+    },
+    {
+      "id": "lis2-e2",
+      "url": "https://steamdb.info/depot/895490/apps/"
+    },
+    {
+      "id": "lis2-e3",
+      "url": "https://steamdb.info/depot/895491/"
+    },
+    {
+      "id": "lis2-e4",
+      "url": "https://steamdb.info/depot/895492/"
+    },
+    {
+      "id": "lis2-e5",
+      "url": "https://steamdb.info/depot/895493/"
+    },
+    {
+      "id": "lis2-fmodel",
+      "url": "https://github.com/FModel/Game-Compatibility/blob/master/TESTED_BUT_BROKEN.md"
+    },
+    {
+      "id": "lis2-jp",
+      "url": "https://support.jp.square-enix.com/faqarticle.php?c=4&id=18789&kid=79397&la=0&ret=faqtop&sc=0"
+    },
+    {
+      "id": "lis2-steam",
+      "url": "https://store.steampowered.com/app/532210/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Life is Strange 2",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis2-steam"
+      ]
+    },
+    "game_id": "life-is-strange-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

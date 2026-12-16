@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "destination-berlin-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "6840",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-destination-berlin-steam-6840",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "destination-berlin"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/6840/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-destination-berlin-steam-6840",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "destination-berlin-fact-locations",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "destination-berlin"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/6840/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "locations",
+        "type": "term"
+      },
+      "text_en": "The campaign features Stalingrad, Berlin and Omaha Beach."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "destination-berlin-fact-berlin",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "destination-berlin"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/6840/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "berlin",
+        "type": "term"
+      },
+      "text_en": "The Gestapo headquarters is in the Berlin portion of the story."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "destination-berlin",
+    "level": "work",
+    "parents": [
+      "destination-berlin-setting",
+      "destination-berlin-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/6840/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "destination-berlin-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "destination-berlin-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/6840/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Commandos 3: Destination Berlin (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "commandos"
+    ],
+    "id": "destination-berlin",
+    "lines": [
+      "destination-berlin-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/6840/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/6840/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Commandos 3: Destination Berlin",
+    "year": 2003
+  }
+}

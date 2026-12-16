@@ -1,0 +1,561 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "candidate_lookup": {
+        "containers": [
+          {
+            "evidence": {
+              "confidence": "community_reported",
+              "level": "source_backed",
+              "source": "SF-WWISE",
+              "source_refs": [
+                "SF-WWISE"
+              ]
+            },
+            "format": "wwise-bnk",
+            "path_scope": "Pak virtual path.",
+            "paths": [
+              "FactoryGame/Content/WwiseAudio/Event/**/*.bnk"
+            ]
+          },
+          {
+            "evidence": {
+              "confidence": "community_reported",
+              "level": "source_backed",
+              "source": "SF-WWISE",
+              "source_refs": [
+                "SF-WWISE"
+              ]
+            },
+            "format": "wwise-wem",
+            "path_scope": "Pak virtual path.",
+            "paths": [
+              "FactoryGame/Content/WwiseAudio/Media/**/*.wem"
+            ]
+          }
+        ],
+        "evidence": {
+          "confidence": "community_reported",
+          "level": "source_backed",
+          "source": "SF-WWISE",
+          "source_refs": [
+            "SF-WWISE"
+          ]
+        },
+        "scope": "Earlier community-documented SML generation."
+      },
+      "earlier_release_note": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "level": "source_backed",
+          "source": "SF-PATCH",
+          "source_refs": [
+            "SF-PATCH",
+            "SF-DEPOT"
+          ]
+        },
+        "scope": "Developer report for 1.2.4.1. The Wwise module is also listed in the target manifest. Exact middleware version in the target build is not confirmed.",
+        "version": "2025.1.6"
+      },
+      "evidence": {
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-DEPOT",
+          "SF-PATCH"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "SF-STORE",
+            "source_refs": [
+              "SF-STORE"
+            ]
+          },
+          "full_audio": true,
+          "storefront_label": "English"
+        }
+      },
+      "middleware": "Audiokinetic Wwise"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "level": "unverified",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT"
+        ]
+      },
+      "format": null,
+      "supported": null
+    },
+    "subtitles": {
+      "availability_evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE"
+        ]
+      },
+      "containers": null,
+      "evidence": {
+        "confidence": "unknown",
+        "level": "unverified",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-LANGUAGE"
+        ]
+      },
+      "note": "Steam confirms localized subtitles. The game language setting is documented by the community."
+    },
+    "text": {
+      "availability_evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE"
+        ]
+      },
+      "containers": null,
+      "evidence": {
+        "confidence": "unknown",
+        "level": "unverified",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-DEPOT"
+        ]
+      },
+      "note": "Steam confirms localized interface availability. Cooked gameplay text paths and format versions are open."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "SF-DEPOT",
+            "source_refs": [
+              "SF-DEPOT"
+            ]
+          },
+          "format": "mp4",
+          "path_scope": "Loose install movie paths.",
+          "paths": [
+            "FactoryGame/Content/Movies/*.mp4"
+          ]
+        }
+      ],
+      "evidence": {
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "level": "source_backed",
+      "source": "SF-DEPOT",
+      "source_refs": [
+        "SF-DEPOT"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FactoryGameSteam.exe",
+      "FactoryGame/Content/Paks/FactoryGame-Windows.pak",
+      "FactoryGame/Content/Paks/FactoryGame-Windows.utoc",
+      "FactoryGame/Content/Paks/FactoryGame-Windows.ucas",
+      "FactoryGame/Content/Paks/global.utoc",
+      "FactoryGame/Content/Paks/global.ucas"
+    ],
+    "size_patterns": [
+      {
+        "display_size": "2.24 GiB",
+        "path": "FactoryGame/Content/Paks/FactoryGame-Windows.pak"
+      },
+      {
+        "display_size": "12.42 MiB",
+        "path": "FactoryGame/Content/Paks/FactoryGame-Windows.utoc"
+      },
+      {
+        "display_size": "7.50 GiB",
+        "path": "FactoryGame/Content/Paks/FactoryGame-Windows.ucas"
+      },
+      {
+        "display_size": "144.19 KiB",
+        "path": "FactoryGame/Content/Paks/FactoryGame-Windows.sig"
+      }
+    ],
+    "structure_hashes": [
+      {
+        "kind": "relative_tree_manifest_sha256",
+        "note": "A complete local path-and-exact-size manifest was not available."
+      }
+    ],
+    "version_markers": [
+      {
+        "kind": "steam_public_build_id",
+        "source": "SF-DEPOT",
+        "value": "27064678"
+      },
+      {
+        "kind": "steam_windows_depot_manifest_id",
+        "source": "SF-DEPOT",
+        "value": "6019505857863923776"
+      }
+    ]
+  },
+  "containers": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT"
+        ]
+      },
+      "format": "pak",
+      "paths": [
+        "FactoryGame/Content/Paks/FactoryGame-Windows.pak"
+      ]
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT"
+        ]
+      },
+      "format": "iostore",
+      "paths": [
+        "FactoryGame/Content/Paks/FactoryGame-Windows.utoc",
+        "FactoryGame/Content/Paks/FactoryGame-Windows.ucas",
+        "FactoryGame/Content/Paks/global.utoc",
+        "FactoryGame/Content/Paks/global.ucas"
+      ]
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT"
+        ]
+      },
+      "format": "loose-legacy-package",
+      "note": "Listed loose loading-screen asset. This observation does not identify a dialogue package layout.",
+      "paths": [
+        "FactoryGame/Content/LoadingScreen/Background.uasset"
+      ]
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source": "SF-MOD",
+      "source_refs": [
+        "SF-MOD",
+        "SF-DEPOT"
+      ]
+    },
+    "middleware": [
+      "Audiokinetic Wwise"
+    ],
+    "runtime": "Unreal Engine 5.6.1 for the 1.2 line, per SML documentation"
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "inference",
+        "source": "SF-WWISE",
+        "source_refs": [
+          "SF-WWISE",
+          "SF-PATCH",
+          "SF-DEPOT"
+        ]
+      },
+      "id": "wwise-release-drift",
+      "severity": "high",
+      "summary": "An older community Wwise path and a later middleware update are both documented."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "inference",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT",
+          "UE-PACK",
+          "SF-MOD"
+        ]
+      },
+      "id": "signature-artifact",
+      "severity": "high",
+      "summary": "The depot lists a Pak signature sidecar. Actual runtime enforcement for the stock Pak and rules for a separate mod remain unverified."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source": "SF-LANGUAGE",
+      "source_refs": [
+        "SF-LANGUAGE",
+        "SF-STORE"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "In-game Gameplay language setting, per community documentation.",
+    "note": "Steam lists Full Audio only for English. The exact persisted locale key and fallback behavior remain open."
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "evidence": {
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT"
+        ]
+      },
+      "signature_sidecar": "FactoryGame/Content/Paks/FactoryGame-Windows.sig"
+    },
+    "evidence": {
+      "confidence": "community_reported",
+      "source": "SF-MOD",
+      "source_refs": [
+        "SF-MOD"
+      ]
+    },
+    "game_feature_install_relative_path": "FactoryGame/Mods/GameFeatures/",
+    "install_relative_path": "FactoryGame/Mods/",
+    "load_order": null,
+    "note": "Use target-build compatibility information for the selected mod and loader. Documentation of loading support alone does not establish a stock voice override.",
+    "path_selection": "The documented manual route uses the GameFeature field in the .uplugin descriptor to select the mod directory.",
+    "strategy": "Satisfactory Mod Manager with the Satisfactory Mod Loader ecosystem. The 1.2 line also has an Unreal Game Features route for content registration per the SML maintainers."
+  },
+  "profile_id": "satisfactory-steam-windows",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "SF-WWISE",
+        "source_refs": [
+          "SF-WWISE",
+          "SF-DEPOT",
+          "SF-PATCH"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Mount and play an authored replacement at the same measured duration. Record encoded size independently.",
+        "source": "SF-WWISE",
+        "source_refs": [
+          "SF-WWISE",
+          "SF-DEPOT",
+          "SF-PATCH"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Play a shorter replacement through its normal event and verify the resulting cue transition and subtitle behavior.",
+        "source": "SF-WWISE",
+        "source_refs": [
+          "SF-WWISE",
+          "SF-DEPOT",
+          "SF-PATCH"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "SF-WWISE",
+        "source_refs": [
+          "SF-WWISE",
+          "SF-DEPOT",
+          "SF-PATCH"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Play a longer replacement through its normal event and observe completion, truncation, subtitles and scene timing.",
+        "source": "SF-WWISE",
+        "source_refs": [
+          "SF-WWISE",
+          "SF-DEPOT",
+          "SF-PATCH"
+        ],
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT",
+          "SF-MOD"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT",
+          "SF-MOD"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Recover an authored shorter entry and verify subsequent offsets, indexes and mount resolution.",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT",
+          "SF-MOD"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT",
+          "SF-MOD"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Recover an authored longer entry and verify offsets, compression blocks or partitions, mount and runtime asset loading.",
+        "source": "SF-DEPOT",
+        "source_refs": [
+          "SF-DEPOT",
+          "SF-MOD"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Load a same-encoded-length edit under the original identity.",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Load a shorter translation and check format tokens and fallback.",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Change text while preserving namespace, key, source hash and structural references. Validate the string pool and runtime selection.",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Load a longer translation and check format tokens, fallback and on-screen layout.",
+        "source": "SF-STORE",
+        "source_refs": [
+          "SF-STORE",
+          "SF-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "SF-DEPOT",
+      "url": "https://steamdb.info/depot/526871/"
+    },
+    {
+      "id": "SF-LANGUAGE",
+      "url": "https://satisfactory.wiki.gg/wiki/Settings#Language"
+    },
+    {
+      "id": "SF-MOD",
+      "url": "https://docs.ficsit.app/satisfactory-modding/latest/Development/UpdatingFromSml311.html"
+    },
+    {
+      "id": "SF-PATCH",
+      "url": "https://steamcommunity.com/app/526870/announcements/?l=english"
+    },
+    {
+      "id": "SF-STORE",
+      "url": "https://store.steampowered.com/app/526870/Satisfactory/"
+    },
+    {
+      "id": "SF-WWISE",
+      "url": "https://docs.ficsit.app/satisfactory-modding/v3.9.1/Development/ExtractGameFiles.html"
+    },
+    {
+      "id": "UE-PACK",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/project-section-of-the-unreal-engine-project-settings?lang=en-US"
+    }
+  ],
+  "title": {
+    "display_name": "Satisfactory",
+    "distribution": "steam",
+    "edition": "Steam retail Windows client, public build of December 1, 2026",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "level": "source_backed",
+      "source": "SF-STORE",
+      "source_refs": [
+        "SF-STORE"
+      ]
+    },
+    "game_id": "satisfactory",
+    "platform": "pc-windows"
+  }
+}

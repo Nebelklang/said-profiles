@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dq-heroes-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "410850",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dq-heroes-steam-410850",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dq-heroes"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/410850/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dq-heroes-steam-410850",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-fact-opening",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/410850/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "opening",
+        "type": "term"
+      },
+      "text_en": "A shockwave in Arboria disrupts peace between monsters and humans."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-fact-choice",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/410850/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "choice",
+        "type": "term"
+      },
+      "text_en": "Players can follow Lucian or Rita alongside characters from earlier games."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-fact-past",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes"
+        ]
+      },
+      "source": {
+        "url": "https://www.dragonquest.jp/news/detail/1207/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "past",
+        "type": "term"
+      },
+      "text_en": "The Japanese introduction identifies the two leads as childhood friends."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-fact-crossover",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/410850/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "crossover",
+        "type": "term"
+      },
+      "text_en": "Maya comes from the fourth game and Yangus from the eighth."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dq-heroes",
+    "level": "work",
+    "parents": [
+      "dq-heroes-setting",
+      "dq-heroes-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/410850/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dq-heroes-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dq-heroes-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/410850/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dragon Quest Heroes: Slime Edition (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dragon-quest"
+    ],
+    "id": "dq-heroes",
+    "lines": [
+      "dq-heroes-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.dragonquest.jp/news/detail/1207/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/410850/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dragon Quest Heroes: Slime Edition",
+    "year": 2015
+  }
+}

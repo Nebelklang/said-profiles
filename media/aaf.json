@@ -1,0 +1,60 @@
+{
+  "category": "timeline_exchange",
+  "facts": {
+    "fields": {
+      "Component": [
+        "Length",
+        "DataDefinition"
+      ],
+      "MobSlot": [
+        "SlotID",
+        "Segment"
+      ],
+      "Sequence": [
+        "Components"
+      ],
+      "SourceClip": [
+        "StartTime"
+      ],
+      "SourceReference": [
+        "SourceID",
+        "SourceMobSlotID"
+      ],
+      "TimelineMobSlot": [
+        "EditRate",
+        "Origin"
+      ],
+      "media": [
+        "embedded",
+        "linked"
+      ],
+      "mob_classes": [
+        "CompositionMob",
+        "MasterMob",
+        "SourceMob"
+      ]
+    },
+    "time_base": {
+      "origin": "TimelineMobSlot.Origin",
+      "rate": "Rational per TimelineMobSlot.EditRate",
+      "timecode": [
+        "Timecode.Start",
+        "Timecode.FPS",
+        "Timecode.Drop"
+      ],
+      "unit": "Edit units"
+    }
+  },
+  "file_extensions": [
+    ".aaf"
+  ],
+  "format_id": "aaf",
+  "name": "Advanced Authoring Format",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://aafassociation.org/html/techinfo/index.html",
+    "https://github.com/agfline/LibAAF",
+    "https://github.com/markreidvfx/pyaaf2",
+    "https://raw.githubusercontent.com/markreidvfx/pyaaf2/main/src/aaf2/model/classdefs.py"
+  ]
+}

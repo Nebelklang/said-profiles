@@ -1,0 +1,306 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "ff15VoiceReport",
+          "ff15Audio",
+          "steam-ff15"
+        ]
+      },
+      "note": "Community extraction reports and AudioMog support establish a lead. The per-language retail file mapping and codec remain open.",
+      "observed_containers": [
+        "EARC",
+        "SAB"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "note": "The Cindy author reports a PC text editor. Retail input paths and payload format are unconfirmed."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "ff15Text"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ff15",
+        "ff15Dep",
+        "launch-ff15"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ffxv_s.exe",
+      "datas/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "637650"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Console edition name only."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-ff15",
+          "ff15Mod"
+        ]
+      },
+      "id": "royal-edition-console",
+      "platform_group": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ff15Flag",
+        "ff16Eng"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/637650/?l=english"
+      },
+      {
+        "url": "https://github.com/Kizari/Flagrum"
+      },
+      {
+        "url": "https://cgworld.jp/article/202309-cgw301-ff16-01.html"
+      },
+      {
+        "url": "https://forums.qhimm.com/index.php?topic=18546.0"
+      },
+      {
+        "url": "https://steamcommunity.com/app/637650/discussions/0/1678063648161769844/"
+      },
+      {
+        "url": "https://github.com/Yoraiz0r/AudioMog/blob/master/README.md"
+      },
+      {
+        "url": "https://support.na.square-enix.com/news.php?drt=1592902800&id=14961&la=1&n=2&tag=83ef5a2de33e905415303bcd7b93c922d4433967"
+      },
+      {
+        "url": "https://steamdb.info/depot/637651/"
+      },
+      {
+        "url": "https://support.eu.square-enix.com/faqarticle.php?id=11886&kid=75884&la=2&pv=20"
+      },
+      {
+        "url": "https://steamdb.info/app/637650/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:luminous"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-ff15",
+          "ff15Dep"
+        ]
+      },
+      "id": "pc-release-variants",
+      "severity": "medium",
+      "summary": "Windows Edition is the desktop product. Comrades and PC demo files have different scope."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ff15Lang"
+      ]
+    },
+    "independent_text_voice": true,
+    "mechanism": "Options > Language, with separate voice and subtitle selections"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ff15"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": "Options > Language, with separate voice and subtitle selections",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de",
+      "ja",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ff15",
+        "ff15Mod"
+      ]
+    },
+    "scope": "offline localization structure only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "final-fantasy-xv-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff15Audio",
+      "url": "https://github.com/Yoraiz0r/AudioMog/blob/master/README.md"
+    },
+    {
+      "id": "ff15Dep",
+      "url": "https://steamdb.info/depot/637651/"
+    },
+    {
+      "id": "ff15Flag",
+      "url": "https://github.com/Kizari/Flagrum"
+    },
+    {
+      "id": "ff15Lang",
+      "url": "https://support.eu.square-enix.com/faqarticle.php?id=11886&kid=75884&la=2&pv=20"
+    },
+    {
+      "id": "ff15Mod",
+      "url": "https://support.na.square-enix.com/news.php?drt=1592902800&id=14961&la=1&n=2&tag=83ef5a2de33e905415303bcd7b93c922d4433967"
+    },
+    {
+      "id": "ff15Text",
+      "url": "https://forums.qhimm.com/index.php?topic=18546.0"
+    },
+    {
+      "id": "ff15VoiceReport",
+      "url": "https://steamcommunity.com/app/637650/discussions/0/1678063648161769844/"
+    },
+    {
+      "id": "ff16Eng",
+      "url": "https://cgworld.jp/article/202309-cgw301-ff16-01.html"
+    },
+    {
+      "id": "launch-ff15",
+      "url": "https://steamdb.info/app/637650/config/"
+    },
+    {
+      "id": "steam-ff15",
+      "url": "https://store.steampowered.com/app/637650/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy XV Windows Edition",
+    "game_id": "final-fantasy-xv",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

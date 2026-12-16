@@ -1,0 +1,352 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "hm-store",
+          "hm-audio"
+        ]
+      },
+      "note": "The author of the soundtrack tool identifies Ogg Vorbis in the Updated WAD. This is soundtrack evidence.",
+      "related_container": {
+        "format": "hotline-miami-wad",
+        "member_codec": "vorbis",
+        "paths": [
+          "HotlineMiami_GL.wad"
+        ],
+        "role": "music"
+      },
+      "scope": "no_full_dialogue_voice_listed"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "hm-store",
+          "hm-text"
+        ]
+      },
+      "note": "The Steam matrix lists subtitles. The link from that listing to internal archive members is unverified."
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "community_reported",
+            "sources": [
+              "hm-text"
+            ]
+          },
+          "format": "hotline-miami-wad",
+          "paths": [
+            "HotlineMiami_GL.wad"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "hm-text",
+          "hm-depot",
+          "hm-tool"
+        ]
+      },
+      "note": "The WAD is confirmed by the depot and tool. The text placement inside it is community-reported."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hm-depot",
+        "hm-tool"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "HotlineMiami_GL.wad"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "hm-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "219150"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "build_identity": {
+        "required_relative_paths": null
+      },
+      "differences": {
+        "note": "Original selects the GameMaker runtime. Updated's WAD and language selection do not carry over."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "hm-patch",
+          "hm-lang"
+        ]
+      },
+      "id": "steam-original",
+      "inheritance_mode": "replace",
+      "inherits": [
+        "engine:gamemaker"
+      ],
+      "locales": {
+        "text": null,
+        "voice": null
+      }
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hm-patch"
+      ]
+    },
+    "runtime": "Updated PC engine"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/hartwork/extract-hotline-miami-soundtrack"
+      },
+      {
+        "url": "https://www.playground.ru/hotline_miami/file/hotline_miami_redaktsiya_russkogo_perevoda_1_0_1_beta-1882825"
+      },
+      {
+        "url": "https://steamdb.info/depot/219154/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/219150/discussions/0/792924952992513510/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/219150/discussions/0/357286532027266588/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/219150/?l=english"
+      },
+      {
+        "url": "https://steamcommunity.com/app/219150/discussions/0/451848855016402289/"
+      },
+      {
+        "url": "https://github.com/notandy/hotline-miami-extract"
+      },
+      {
+        "ref": "m_depot",
+        "url": "https://steamdb.info/depot/219154/"
+      },
+      {
+        "ref": "m_faq",
+        "url": "https://steamcommunity.com/app/219150/discussions/0/620700960668203261/"
+      },
+      {
+        "ref": "m_ja",
+        "url": "https://steamcommunity.com/app/219150/discussions/0/483366528919870108/"
+      },
+      {
+        "ref": "m_ja_menu",
+        "url": "https://steamcommunity.com/app/219150/reviews/?browsefilter=toprated&filterLanguage=japanese&p=1"
+      },
+      {
+        "ref": "m_patch",
+        "url": "https://steamcommunity.com/app/219150/discussions/0/846963711038357675/"
+      },
+      {
+        "ref": "m_store",
+        "url": "https://store.steampowered.com/app/219150/?cc=se&l=english"
+      },
+      {
+        "ref": "m_text",
+        "url": "https://steamcommunity.com/app/219150/discussions/0/451848855016402289/"
+      },
+      {
+        "ref": "m_tool",
+        "url": "https://github.com/TcT2k/HLMWadExplorer/releases"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hm-store"
+      ]
+    },
+    "switching": "updated_pc_launcher_language",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "hm-patch",
+          "hm-lang"
+        ]
+      },
+      "mechanism": "updated_pc_launcher_language",
+      "note": "The launcher chooses the engine variant. Community reports indicate that its language setting applies to Updated."
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "ru",
+      "pl"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hm-tool",
+        "hm-delta"
+      ]
+    },
+    "non_destructive": false,
+    "note": "A published community translation targets an exact original WAD. A portable general repack and clean retail audio replacement remain unverified.",
+    "strategy": "build_matched_wad_patch_on_separate_copy"
+  },
+  "profile_id": "hotline-miami-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "hm-audio",
+      "url": "https://github.com/hartwork/extract-hotline-miami-soundtrack"
+    },
+    {
+      "id": "hm-delta",
+      "url": "https://www.playground.ru/hotline_miami/file/hotline_miami_redaktsiya_russkogo_perevoda_1_0_1_beta-1882825"
+    },
+    {
+      "id": "hm-depot",
+      "url": "https://steamdb.info/depot/219154/"
+    },
+    {
+      "id": "hm-lang",
+      "url": "https://steamcommunity.com/app/219150/discussions/0/792924952992513510/"
+    },
+    {
+      "id": "hm-patch",
+      "url": "https://steamcommunity.com/app/219150/discussions/0/357286532027266588/"
+    },
+    {
+      "id": "hm-store",
+      "url": "https://store.steampowered.com/app/219150/?l=english"
+    },
+    {
+      "id": "hm-text",
+      "url": "https://steamcommunity.com/app/219150/discussions/0/451848855016402289/"
+    },
+    {
+      "id": "hm-tool",
+      "url": "https://github.com/notandy/hotline-miami-extract"
+    },
+    {
+      "id": "m_depot",
+      "url": "https://steamdb.info/depot/219154/"
+    },
+    {
+      "id": "m_faq",
+      "url": "https://steamcommunity.com/app/219150/discussions/0/620700960668203261/"
+    },
+    {
+      "id": "m_ja",
+      "url": "https://steamcommunity.com/app/219150/discussions/0/483366528919870108/"
+    },
+    {
+      "id": "m_ja_menu",
+      "url": "https://steamcommunity.com/app/219150/reviews/?browsefilter=toprated&filterLanguage=japanese&p=1"
+    },
+    {
+      "id": "m_patch",
+      "url": "https://steamcommunity.com/app/219150/discussions/0/846963711038357675/"
+    },
+    {
+      "id": "m_store",
+      "url": "https://store.steampowered.com/app/219150/?cc=se&l=english"
+    },
+    {
+      "id": "m_text",
+      "url": "https://steamcommunity.com/app/219150/discussions/0/451848855016402289/"
+    },
+    {
+      "id": "m_tool",
+      "url": "https://github.com/TcT2k/HLMWadExplorer/releases"
+    }
+  ],
+  "title": {
+    "display_name": "Hotline Miami",
+    "edition": "Steam Windows launcher Updated branch",
+    "game_id": "hotline-miami",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2012,
+    "stores": [
+      "steam"
+    ]
+  }
+}

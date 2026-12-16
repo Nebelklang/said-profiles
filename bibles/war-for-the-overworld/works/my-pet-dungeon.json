@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "my-pet-dungeon-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "542160",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-my-pet-dungeon-steam-542160",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "my-pet-dungeon"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/542160/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-my-pet-dungeon-steam-542160",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "my-pet-dungeon-fact-time",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "my-pet-dungeon"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/542160/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "time",
+        "type": "term"
+      },
+      "text_en": "The journey takes place long before the wars in Kairos."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "my-pet-dungeon-fact-companions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "my-pet-dungeon"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/542160/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "companions",
+        "type": "term"
+      },
+      "text_en": "Mendechaus leads the Underlords through the Aether."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "my-pet-dungeon-fact-unlock",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "my-pet-dungeon"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/542160/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "unlock",
+        "type": "term"
+      },
+      "text_en": "Finishing the campaign unlocks God Mode."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "my-pet-dungeon",
+    "level": "work",
+    "parents": [
+      "my-pet-dungeon-setting",
+      "my-pet-dungeon-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/542160/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "my-pet-dungeon-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "my-pet-dungeon-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/542160/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "War for the Overworld: My Pet Dungeon (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "war-for-the-overworld",
+    "franchises": [
+      "war-for-the-overworld"
+    ],
+    "id": "my-pet-dungeon",
+    "lines": [
+      "my-pet-dungeon-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/542160/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/542160/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "War for the Overworld: My Pet Dungeon",
+    "work_type": "story_expansion",
+    "year": 2017
+  }
+}

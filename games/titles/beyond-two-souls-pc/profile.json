@@ -1,0 +1,269 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing_ref": "engine:quantic-dream#flowdialog",
+      "archive_ref": "engine_binding.archive_indexes",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "bts-reader"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "binding": "FlowDialog-linked facial animation on PS3",
+      "evidence": {
+        "basis": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "bts-format",
+          "bts-reader"
+        ]
+      }
+    },
+    "subtitles": {
+      "cue_addressing_ref": "engine:quantic-dream#flowdialog",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "bts-reader"
+        ]
+      },
+      "location_ref": "assets.text",
+      "page_identity": "authored cue ID"
+    },
+    "text": {
+      "archive_ref": "engine_binding.archive_indexes",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "bts-reader"
+        ]
+      },
+      "format": "typed-localization-resources",
+      "resource_types": {
+        "localized_texture": 4,
+        "speech_reference": 1,
+        "text_label": 2
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "bts-depot"
+        ]
+      },
+      "paths": [
+        "Videos/ENG/PC/*.bik"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "bts-steam",
+        "bts-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "BeyondTwoSouls_Steam.exe",
+      "BigFile_PC.idx",
+      "BigFile_PC.dat"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "960990"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "960991"
+      }
+    ]
+  },
+  "engine_binding": {
+    "archive_indexes": [
+      "BigFile_PC.idx",
+      "BigFile_PC_*.idx"
+    ],
+    "archive_payloads": [
+      "BigFile_PC*.dat",
+      "BigFile_PC*.dNN"
+    ],
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "bts-depot",
+        "qd-tool"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "bts-depot",
+        "url": "https://steamdb.info/depot/960991/"
+      },
+      {
+        "ref": "bts-format",
+        "url": "https://hugo.fyi/projects/reverse-engineering-b2s"
+      },
+      {
+        "ref": "bts-reader",
+        "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/docs/game-audits/beyond.md"
+      },
+      {
+        "ref": "bts-steam",
+        "url": "https://store.steampowered.com/app/960990/?l=english"
+      },
+      {
+        "ref": "qd-epic",
+        "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/bb67465281d790f910243757f1a900c8.pdf#page=1"
+      },
+      {
+        "ref": "qd-read",
+        "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/INSTALL.md"
+      },
+      {
+        "ref": "qd-steam",
+        "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/a63cdb38342d3a5dea94ad8bcdbcd9a0.pdf#page=1"
+      },
+      {
+        "ref": "qd-tool",
+        "url": "https://github.com/Ekey/QD.BIG.Tool/blob/main/README.md"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:quantic-dream",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "bts-steam"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "qd-read"
+        ]
+      },
+      "subtitles": "in_game",
+      "voice": "steam_game_language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-PT",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "zh-Hant",
+      "tr"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "nl",
+      "ja",
+      "pl",
+      "pt-PT",
+      "pt-BR",
+      "ru",
+      "es-419"
+    ]
+  },
+  "profile_id": "beyond-two-souls-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bts-depot",
+      "url": "https://steamdb.info/depot/960991/"
+    },
+    {
+      "id": "bts-format",
+      "url": "https://hugo.fyi/projects/reverse-engineering-b2s"
+    },
+    {
+      "id": "bts-reader",
+      "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/docs/game-audits/beyond.md"
+    },
+    {
+      "id": "bts-steam",
+      "url": "https://store.steampowered.com/app/960990/?l=english"
+    },
+    {
+      "id": "qd-epic",
+      "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/bb67465281d790f910243757f1a900c8.pdf#page=1"
+    },
+    {
+      "id": "qd-read",
+      "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/INSTALL.md"
+    },
+    {
+      "id": "qd-steam",
+      "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/a63cdb38342d3a5dea94ad8bcdbcd9a0.pdf#page=1"
+    },
+    {
+      "id": "qd-tool",
+      "url": "https://github.com/Ekey/QD.BIG.Tool/blob/main/README.md"
+    }
+  ],
+  "title": {
+    "display_name": "Beyond: Two Souls",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "bts-steam",
+        "qd-steam",
+        "qd-epic"
+      ]
+    },
+    "game_id": "beyond-two-souls",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

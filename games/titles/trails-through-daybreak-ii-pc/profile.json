@@ -1,0 +1,257 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trDB2Dep",
+          "steam-daybreak2"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "P3A",
+          "paths": [
+            "voice_en.p3a"
+          ]
+        },
+        "ja": {
+          "container": "P3A",
+          "paths": [
+            "voice.p3a"
+          ]
+        }
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "P3A",
+          "note": "P3A wrappers are physical files. Script encoding remains unverified.",
+          "paths": [
+            "script.p3a",
+            "script_en.p3a"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trDB2Dep",
+          "trKuro"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "WebM",
+          "paths": [
+            "movie_en/*.webm",
+            "movie_en_jp/*.webm"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trDB2Dep"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-daybreak2",
+        "trDB2Dep",
+        "launch-daybreak2"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "kuro2.exe",
+      "script.p3a",
+      "voice_en.p3a"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2668430"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trFDK",
+        "trKuro",
+        "ysPort"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2668430/?l=english"
+      },
+      {
+        "url": "https://automaton-media.com/en/game-development/nihon-falcoms-in-house-game-engine-is-called-fdk-we-ask-ceo-toshihiro-kondo-about-the-technology-behind-trails-in-the-sky-1st-chapter/"
+      },
+      {
+        "url": "https://github.com/nnguyen259/KuroTools"
+      },
+      {
+        "url": "https://games.ph3.at/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2668431/"
+      },
+      {
+        "url": "https://steamdb.info/app/2668430/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-daybreak2"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "trails-through-daybreak-ii-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-daybreak2",
+      "url": "https://steamdb.info/app/2668430/config/"
+    },
+    {
+      "id": "steam-daybreak2",
+      "url": "https://store.steampowered.com/app/2668430/?l=english"
+    },
+    {
+      "id": "trDB2Dep",
+      "url": "https://steamdb.info/depot/2668431/"
+    },
+    {
+      "id": "trFDK",
+      "url": "https://automaton-media.com/en/game-development/nihon-falcoms-in-house-game-engine-is-called-fdk-we-ask-ceo-toshihiro-kondo-about-the-technology-behind-trails-in-the-sky-1st-chapter/"
+    },
+    {
+      "id": "trKuro",
+      "url": "https://github.com/nnguyen259/KuroTools"
+    },
+    {
+      "id": "ysPort",
+      "url": "https://games.ph3.at/"
+    }
+  ],
+  "title": {
+    "display_name": "Trails through Daybreak II",
+    "game_id": "trails-through-daybreak-ii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "we-were-here-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "582500",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-we-were-here-steam-582500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "we-were-here"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/582500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-we-were-here-steam-582500",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "we-were-here-fact-first",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "we-were-here"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP4697-CUSA24932_00-6782739703863447"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "first",
+        "type": "term"
+      },
+      "text_en": "The first player is isolated in a small part of the castle."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "we-were-here-fact-second",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "we-were-here"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP4697-CUSA24932_00-6782739703863447"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "second",
+        "type": "term"
+      },
+      "text_en": "The second player searches the halls for the first."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "we-were-here-fact-radio",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "we-were-here"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP4697-CUSA24932_00-6782739703863447"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "radio",
+        "type": "term"
+      },
+      "text_en": "The partners recognize a familiar voice over the radio."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "we-were-here",
+    "level": "work",
+    "parents": [
+      "we-were-here-setting",
+      "we-were-here-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/582500/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "we-were-here-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "we-were-here-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/582500/"
+        },
+        "status": "confirmed",
+        "title_en": "We Were Here (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "we-were-here"
+    ],
+    "id": "we-were-here",
+    "lines": [
+      "we-were-here-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/582500/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/582500/"
+    },
+    "status": "confirmed",
+    "title_en": "We Were Here",
+    "year": 2017
+  }
+}

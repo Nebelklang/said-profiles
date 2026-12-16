@@ -1,0 +1,389 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "source_refs": [
+          "pwaat-capcom-update",
+          "steam-787480"
+        ],
+        "status": "source_supported"
+      },
+      "publisher_reported_additional_voice_support": [
+        "es-419",
+        "pt-BR"
+      ],
+      "scope": "Voice additions described in the November 2025 update. Exact cue inventory unresolved."
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "unity-assetbundle",
+          "paths": [
+            "PWAAT_Data/StreamingAssets/GS1/TextureAnmRelations/Characters/*.unity3d"
+          ],
+          "role": "character animation bundle candidates"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "depot-787481"
+        ],
+        "status": "inference"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "source_refs": [
+          "pwaat-translation-plugin",
+          "pwaat-gstools",
+          "steam-787480"
+        ],
+        "status": "inference"
+      },
+      "role": "on-screen scenario dialogue",
+      "text_asset_ref": "assets.text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "pwaat-mdt",
+          "paths": [
+            "PWAAT_Data/StreamingAssets/GS1/scenario/*.mdt",
+            "PWAAT_Data/StreamingAssets/GS2/scenario/*.mdt",
+            "PWAAT_Data/StreamingAssets/GS3/scenario/*.mdt"
+          ]
+        },
+        {
+          "format": "pwaat-scenario-bin-cho",
+          "paths": [
+            "PWAAT_Data/StreamingAssets/GS1/scenario/*.bin",
+            "PWAAT_Data/StreamingAssets/GS1/scenario/*.cho",
+            "PWAAT_Data/StreamingAssets/GS2/scenario/*.bin",
+            "PWAAT_Data/StreamingAssets/GS2/scenario/*.cho",
+            "PWAAT_Data/StreamingAssets/GS3/scenario/*.bin",
+            "PWAAT_Data/StreamingAssets/GS3/scenario/*.cho"
+          ]
+        },
+        {
+          "format": "pwaat-menu-bin",
+          "paths": [
+            "PWAAT_Data/StreamingAssets/menu/text/*.bin"
+          ]
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "pwaat-translation-plugin",
+          "pwaat-gstools",
+          "depot-787481"
+        ],
+        "status": "source_supported"
+      },
+      "reference_tool": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "pwaat-translation-plugin"
+          ],
+          "status": "source_supported"
+        },
+        "tested_build_id": "4185660"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "unity-assetbundle",
+          "note": "Bundle grouping name. Media payloads remain uninspected.",
+          "paths": [
+            "PWAAT_Data/StreamingAssets/GS1/Movie/*.unity3d"
+          ]
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "depot-787481"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-787480",
+        "depot-787481"
+      ],
+      "status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "PWAAT.exe",
+      "PWAAT_Data/StreamingAssets/GS1/scenario/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "787480"
+      },
+      {
+        "source": "steam-content-depot-id",
+        "value": "787481"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Xbox Play Anywhere includes a Windows PC edition."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "microsoft-aa"
+        ],
+        "status": "source_supported"
+      },
+      "id": "microsoft-store-windows",
+      "platform": "pc-windows",
+      "resource_overrides": null,
+      "store": "microsoft-store",
+      "store_product_id": "C4R4RB3SB1NN"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.xbox.com/en-us/games/store/phoenix-wright-ace-attorney-trilogy/C4R4RB3SB1NN"
+      },
+      {
+        "url": "https://store.steampowered.com/app/787480/?l=english&cc=us"
+      },
+      {
+        "url": "https://steamdb.info/depot/787481/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/787480/discussions/0/2605804632879144654/"
+      },
+      {
+        "url": "https://github.com/Kaplas80/TranslationFramework2/blob/master/src/Plugins/TFGame.PhoenixWrightTrilogy/Game.cs"
+      },
+      {
+        "url": "https://github.com/funkkiy/GSTools"
+      },
+      {
+        "url": "https://steamcommunity.com/app/787480/allnews/"
+      },
+      {
+        "url": "https://steamdb.info/app/787480/depots/"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-787480",
+          "pwaat-capcom-update"
+        ],
+        "status": "inference"
+      },
+      "id": "voice-matrix-scope",
+      "severity": "medium",
+      "summary": "Steam marks no locale as Full Audio. Capcom advertises voice support for two new languages."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source_refs": [
+        "pwaat-language-menu-report"
+      ],
+      "status": "source_supported"
+    },
+    "mechanism": "in_game_settings_language"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-787480"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "ja",
+      "fr",
+      "de",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419",
+      "pt-BR"
+    ],
+    "switching": "in_game_settings_language",
+    "text": [
+      "en",
+      "ja",
+      "fr",
+      "de",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419",
+      "pt-BR"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "encrypted": true,
+      "scope": "Some scenario assets in the tool's documented target build."
+    },
+    "evidence": {
+      "source_refs": [
+        "pwaat-translation-plugin",
+        "pwaat-gstools"
+      ],
+      "status": "source_supported"
+    },
+    "strategy": null
+  },
+  "profile_id": "phoenix-wright-ace-attorney-trilogy-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-787481",
+      "url": "https://steamdb.info/depot/787481/"
+    },
+    {
+      "id": "microsoft-aa",
+      "url": "https://www.xbox.com/en-us/games/store/phoenix-wright-ace-attorney-trilogy/C4R4RB3SB1NN"
+    },
+    {
+      "id": "pwaat-capcom-update",
+      "url": "https://steamcommunity.com/app/787480/allnews/"
+    },
+    {
+      "id": "pwaat-depot-app",
+      "url": "https://steamdb.info/app/787480/depots/"
+    },
+    {
+      "id": "pwaat-gstools",
+      "url": "https://github.com/funkkiy/GSTools"
+    },
+    {
+      "id": "pwaat-language-menu-report",
+      "url": "https://steamcommunity.com/app/787480/discussions/0/2605804632879144654/"
+    },
+    {
+      "id": "pwaat-translation-plugin",
+      "url": "https://github.com/Kaplas80/TranslationFramework2/blob/master/src/Plugins/TFGame.PhoenixWrightTrilogy/Game.cs"
+    },
+    {
+      "id": "steam-787480",
+      "url": "https://store.steampowered.com/app/787480/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Phoenix Wright: Ace Attorney Trilogy",
+    "game_id": "phoenix-wright-ace-attorney-trilogy",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam",
+      "microsoft-store"
+    ]
+  }
+}

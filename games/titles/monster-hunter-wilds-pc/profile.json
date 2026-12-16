@@ -1,0 +1,380 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhws",
+          "wilds-voice-update"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhws",
+          "wilds-voice-update"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "de": {
+          "path_suffix_token": "de"
+        },
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "es-ES": {
+          "path_suffix_token": "es"
+        },
+        "fr": {
+          "path_suffix_token": "fr"
+        },
+        "it": {
+          "path_suffix_token": "it"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        },
+        "pt-BR": {
+          "path_suffix_token": "ptbr"
+        },
+        "ru": {
+          "path_suffix_token": "ru"
+        },
+        "zh-Hans": {
+          "path_suffix_token": "zhcn"
+        }
+      },
+      "note": "Capcom added Latin American Spanish voice in 1.041.00.00. The pinned filename catalog exposes es but no independently identified Latin American Spanish dialogue-bank token.",
+      "path_groups": [
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".sbnk.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist-and-dlgtml",
+          "paths": [
+            "natives/stm/gamedesign/event/evc/evc0001/evc0001_51/chara/npc101_00_003_00/face/evc0001_51_npc101_00_003_00_face.motlist.992",
+            "natives/stm/gamedesign/dialogue/dia/**/*.dlgtml.85002"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhws"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/gamedesign/text/dialogue/*.msg.23"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-mhws"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            23
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/gamedesign/text/dialogue/*.msg.23"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhws"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "paths": [
+            "natives/stm/gamedesign/event/resource/_movies/*.mov.1*",
+            "natives/stm/streaming/gamedesign/event/resource/_movies/*.mov.1*"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhws"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-2246340",
+        "paths-mhws"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-mhws",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2246340"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "MHWs_STM_Release"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2246340/?l=english&cc=us"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/MHWs_STM_Release.list"
+      },
+      {
+        "url": "https://store.steampowered.com/news/posts/?enddate=1771456944&feed=steam_community_announcements"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "source_refs": [
+        "wilds-voice-update"
+      ],
+      "status": "source_supported"
+    },
+    "mechanism": "title_menu_options_voice_language"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-2246340"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "th"
+    ],
+    "switching": "title_menu_options_voice_language",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "th"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "es-419",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-2246340"
+      ],
+      "status": "inference"
+    },
+    "non_destructive": null,
+    "note": "Steam advertises online co-op and cross-platform play. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "monster-hunter-wilds-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "paths-mhws",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/MHWs_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "steam-2246340",
+      "url": "https://store.steampowered.com/app/2246340/?l=english&cc=us"
+    },
+    {
+      "id": "wilds-voice-update",
+      "url": "https://store.steampowered.com/news/posts/?enddate=1771456944&feed=steam_community_announcements"
+    }
+  ],
+  "title": {
+    "display_name": "Monster Hunter Wilds",
+    "game_id": "monster-hunter-wilds",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

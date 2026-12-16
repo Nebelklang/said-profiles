@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "whispering-valley-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1512390",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-whispering-valley-steam-1512390",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "whispering-valley"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1512390/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-whispering-valley-steam-1512390",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "whispering-valley-fact-year",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "whispering-valley"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1512390/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "year",
+        "type": "term"
+      },
+      "text_en": "The village lies in a Quebec valley in 1896."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "whispering-valley-fact-reports",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "whispering-valley"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1512390/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reports",
+        "type": "term"
+      },
+      "text_en": "Some residents see the presence while others only hear it whisper."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "whispering-valley",
+    "level": "work",
+    "parents": [
+      "whispering-valley-setting",
+      "whispering-valley-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1512390/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "whispering-valley-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "whispering-valley-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1512390/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Whispering Valley (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "whispering-valley"
+    ],
+    "id": "whispering-valley",
+    "lines": [
+      "whispering-valley-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "fr"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1512390/?l=french"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1512390/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The Whispering Valley",
+    "year": 2022
+  }
+}

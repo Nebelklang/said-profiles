@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sanitarium-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "284050",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sanitarium-steam-284050",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sanitarium"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/284050/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sanitarium-steam-284050",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sanitarium-fact-arrival",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sanitarium"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/284050/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "arrival",
+        "type": "term"
+      },
+      "text_en": "The protagonist wakes with a bandaged head after a road accident."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sanitarium-fact-question",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sanitarium"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/284050/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "question",
+        "type": "term"
+      },
+      "text_en": "The reason for being in the asylum is initially unclear."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sanitarium",
+    "level": "work",
+    "parents": [
+      "sanitarium-setting",
+      "sanitarium-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/284050/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sanitarium-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sanitarium-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/284050/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sanitarium (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sanitarium"
+    ],
+    "id": "sanitarium",
+    "lines": [
+      "sanitarium-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/284050/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/284050/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sanitarium",
+    "year": 1998
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "evidence": {
+    "note": "Localized audio can be organized in language-specific SoundBanks and media. Bank layout and runtime language routing depend on integration.",
+    "source": "https://www.audiokinetic.com/en/library/edge/?source=Help&id=managing_languages"
+  },
+  "findings": [
+    {
+      "applies_to": [
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "bank_path_scope": "archive_member",
+        "disk_archive_paths": [
+          "sd/sd.bhd",
+          "sd/sd.bdt"
+        ],
+        "english_bank_dir": "sd/enus/",
+        "media_format": "wem",
+        "voice_container": "bnk"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/lugia19/Arena_Tool/blob/master/docs/arena_format.md",
+          "https://github.com/ndahn/er_soundbank_helper/blob/main/README.md",
+          "https://github.com/vswarte/rewwise",
+          "https://steamdb.info/depot/1245621/",
+          "https://steamdb.info/depot/1888161/"
+        ]
+      },
+      "id": "wwise-voice"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/bnnm/wwiser/blob/master/doc/WWISER.md",
+          "https://www.audiokinetic.com/download/documents/Wwise_v2011.2_ReleaseNotes.pdf#page=6"
+        ]
+      },
+      "id": "wwise-packages",
+      "summary": ".pck is a file package, .bnk is a SoundBank, .wem is encoded media."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.audiokinetic.com/download/documents/Wwise_v2011.2_ReleaseNotes.pdf#page=6"
+        ]
+      },
+      "id": "wwise-localized-media",
+      "summary": "Localized streamed media can be resolved by the current Wwise language."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Vextil/Wwise-Unpacker",
+          "https://www.audiokinetic.com/download/documents/WwiseProjectAdventure_en.pdf#page=127"
+        ]
+      },
+      "id": "bank-and-media",
+      "summary": "BNK banks and PCK file packages can contain WEM media. Localized voice media follows the active Wwise language."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.audiokinetic.com/download/documents/WwiseProjectAdventure_en.pdf#page=127"
+        ]
+      },
+      "id": "wwise-localized-voice",
+      "summary": "Wwise authoring defines game languages and uses language-specific voice media."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/bnnm/wwiser-utils/blob/master/scripts/wwise_pck_extractor.bms",
+          "https://www.audiokinetic.com/download/documents/Wwise_v2011.2.2_ReleaseNotes.pdf#page=7"
+        ]
+      },
+      "findings": {
+        "codec": "per stream",
+        "encoded_media": ".wem",
+        "file_package": ".pck",
+        "soundbank": ".bnk"
+      },
+      "id": "wwise-media"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/audiokinetic/WwiseUnityAddressables"
+        ]
+      },
+      "id": "addressables-integration",
+      "summary": "Audiokinetic provides an optional package to distribute and load Wwise assets through Unity Addressables."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/vgmstream/vgmstream",
+          "https://www.audiokinetic.com/download/documents/Wwise_Fundamental_Approach_en.pdf",
+          "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_UserGuide_en.pdf"
+        ]
+      },
+      "id": "banks-and-media",
+      "summary": "Wwise separates SoundBanks from streamed media and can bundle banks and media with the File Packager. Bank or pack extensions alone do not identify the embedded codec."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/bnnm/wwiser/blob/master/doc/WWISER.md",
+          "https://www.audiokinetic.com/download/documents/Wwise_v2011.2.2_ReleaseNotes.pdf#page=7"
+        ]
+      },
+      "id": "soundbank-media-addressing",
+      "summary": "Wwise SoundBanks map playback objects to media IDs. WEM media may be bank-resident, streamed or prefetched, depending on the project."
+    },
+    {
+      "display_name": "Wwise",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/arcusmaximus/TrRebootModTools/blob/main/Documentation.md",
+          "https://wiki.eternalmods.com/books/eternal-reverse-engineering-file-formats/page/sound-archives-snd",
+          "https://wiki.redmodding.org/wolvenkit/wolvenkit-app/usage/video-and-audio"
+        ]
+      },
+      "id": "wem-container-and-codec",
+      "scope": "Projects can store WEM loose, in banks or in engine archives.",
+      "summary": "The WEM extension identifies encoded media. Determine the actual codec and stream parameters from the media and bank metadata."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_UserGuide_en.pdf#page=83"
+        ]
+      },
+      "id": "wwise-asset-roles",
+      "parents": [
+        "middleware:wwise"
+      ],
+      "summary": "SoundBanks hold runtime bank metadata and may carry media. File packages can group banks and streamed media."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/bnnm/vgm-tools/blob/master/docs/FORMATS.md",
+          "https://github.com/bnnm/wwiser"
+        ]
+      },
+      "format": "wwise-wem",
+      "id": "wwise-id-routing",
+      "summary": "BNK records include event and media routing. PCK can package BNK and WEM media. Resolve media IDs through the bank hierarchy and retain the original codec, channels and sample rate per inspected stream.",
+      "topic": "audio"
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.audiokinetic.com/download/documents/Wwise_Fundamental_Approach_en.pdf#page=51",
+          "https://www.audiokinetic.com/download/documents/Wwise_v2011.2.2_ReleaseNotes.pdf#page=7"
+        ]
+      },
+      "id": "wwise-media-bank",
+      "scope": "Wwise SDK",
+      "summary": "Encoded media .wem. SoundBank .bnk. The runtime can select a current language."
+    }
+  ],
+  "format_facts": {
+    "baldurs-gate-3-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "Larian PAK / WEM"
+            },
+            {
+              "format": "Larian PAK / LSF"
+            },
+            {
+              "format": "Larian PAK / Wwise"
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "Larian PAK / WEM"
+            }
+          }
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "loca inside Larian PAK"
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "loca"
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Data/"
+        ]
+      },
+      "sources": [
+        "https://docs.baldursgate3.game/index.php?title=Adding_Localisation",
+        "https://docs.baldursgate3.game/index.php?title=Getting_Started:_Publishing_a_Mod",
+        "https://github.com/maxkagamine/Serifu.org/blob/master/Serifu.Importer.Generic/README_BG3.md",
+        "https://github.com/s-thom/bg3-sounds-converter",
+        "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/"
+      ]
+    },
+    "cyberpunk-2077-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "REDengine archive",
+              "paths": [
+                "archive/pc/content/lang_en_voice.archive",
+                "archive/pc/content/audio_2_soundbanks.archive",
+                "archive/pc/content/audio_1_general.archive"
+              ]
+            },
+            {
+              "extensions": [
+                ".wem"
+              ],
+              "format": "wwise-encoded-media"
+            },
+            {
+              "extensions": [
+                ".opuspak",
+                ".opusinfo",
+                ".bnk"
+              ],
+              "format": "additional-audio-storage"
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "REDengine archive / WEM",
+              "paths": [
+                "archive/pc/content/lang_en_voice.archive"
+              ]
+            }
+          }
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "REDengine JSON resource"
+            }
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "Bink video inside REDengine archive",
+              "paths": [
+                "archive/pc/content/basegame_5_video.archive"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "bin/x64/Cyberpunk2077.exe"
+        ]
+      },
+      "sources": [
+        "https://cdn-l-cyberpunk.cdprojektred.com/REDmod-docs.pdf",
+        "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+        "https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/files-and-what-they-do/audio-files",
+        "https://wiki.redmodding.org/wolvenkit/wolvenkit-cli/usage/video-and-audio-files-cli"
+      ]
+    },
+    "elden-ring-nightreign-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "extensions": [
+                ".bnk"
+              ],
+              "format": "wwise-soundbank",
+              "paths": [
+                "Game/sd/"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-nightreign-now-available-worldwide",
+        "https://ndahn.github.io/yonder/wwise/soundbanks/",
+        "https://ndahn.github.io/yonder/yonder/games/",
+        "https://ndahn.github.io/yonder/yonder/howto/"
+      ]
+    },
+    "elden-ring-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "extensions": [
+                ".bnk"
+              ],
+              "format": "wwise-soundbank",
+              "paths": [
+                "Game/sd/"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Game/eldenring.exe"
+        ]
+      },
+      "sources": [
+        "https://github.com/sekirodubi/BinkyBuilder",
+        "https://github.com/soulsmods/ModEngine2/blob/main/launcher/launcher.cpp",
+        "https://ndahn.github.io/yonder/wwise/soundbanks/",
+        "https://ndahn.github.io/yonder/yonder/games/",
+        "https://ndahn.github.io/yonder/yonder/howto/",
+        "https://store.steampowered.com/app/1245620/ELDEN_RING/"
+      ]
+    },
+    "microsoft-flight-simulator-2020-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "engine": {
+        "runtime": "Wwise Sound Engine"
+      },
+      "sources": [
+        "https://docs.flightsimulator.com/html/Asset_Creation/Sounds/Sounds.htm",
+        "https://docs.flightsimulator.com/html/Asset_Creation/Sounds/Using_Wwise.htm",
+        "https://docs.flightsimulator.com/html/Introduction/SDK_Overview.htm",
+        "https://docs.flightsimulator.com/msfs2024/retail/sound/audio-migration-and-updating/",
+        "https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator_40th_Anniversary_Edition/"
+      ]
+    },
+    "microsoft-flight-simulator-2024-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "engine": {
+        "runtime": "Wwise Sound Engine"
+      },
+      "sources": [
+        "https://docs.flightsimulator.com/msfs2024/retail/devmode/menus/tools_info/virtual-file-system/virtual-file-system-information/",
+        "https://docs.flightsimulator.com/msfs2024/retail/sound/audio-migration-and-updating/",
+        "https://docs.flightsimulator.com/msfs2024/retail/sound/using-wwise/",
+        "https://store.steampowered.com/app/2537590/Microsoft_Flight_Simulator_2024/"
+      ]
+    },
+    "nier-replicant-2021-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/NSACloud/NieR-Audio-Tools",
+        "https://github.com/f1ac/Wwise-Audio-Unpacker/blob/master/README.md",
+        "https://store.steampowered.com/app/1113560/NieR_Replicant_ver122474487139/"
+      ]
+    },
+    "resident-evil-2-2019-non-rt-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "Wwise BNK with RE Engine suffix"
+            },
+            {
+              "format": "Wwise PCK with RE Engine suffix"
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "BNK/PCK"
+            }
+          }
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/ValveSoftware/Proton/issues/2266?timeline_page=1",
+        "https://store.steampowered.com/app/883710/Resident_Evil_2/",
+        "https://www.nexusmods.com/residentevil22019/articles/121",
+        "https://www.nexusmods.com/residentevil22019/articles/124"
+      ]
+    },
+    "the-witcher-3-wild-hunt-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "w3speech"
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "w3speech",
+              "paths": [
+                "content/content0/enpc.w3speech"
+              ]
+            },
+            "jp": {
+              "container": "w3speech",
+              "paths": [
+                "content/content0/jppc.w3speech"
+              ]
+            }
+          }
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "content/"
+        ]
+      },
+      "sources": [
+        "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/36339714/",
+        "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6326845/",
+        "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6327994/",
+        "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6328202/",
+        "https://github.com/maxkagamine/Serifu.org/blob/master/Serifu.Importer.Generic/README_WITCHER.md",
+        "https://www.cdprojekt.com/en/capital-group/history/"
+      ]
+    },
+    "wwise": {
+      "assets": {
+        "audio_voice": {
+          "codecs": [
+            {
+              "id": "pcm"
+            },
+            {
+              "id": "adpcm"
+            },
+            {
+              "id": "vorbis"
+            },
+            {
+              "id": "opus"
+            }
+          ],
+          "containers": [
+            {
+              "extensions": [
+                ".bnk"
+              ],
+              "format": "wwise-soundbank",
+              "id": "wwise-bnk"
+            },
+            {
+              "extensions": [
+                ".wem"
+              ],
+              "format": "wwise-encoded-media",
+              "id": "wwise-wem"
+            },
+            {
+              "extensions": [
+                ".pck"
+              ],
+              "format": "wwise-file-package",
+              "id": "wwise-pck"
+            }
+          ]
+        }
+      },
+      "engine": {
+        "display_name": "Audiokinetic Wwise",
+        "runtime": "Wwise Sound Engine"
+      },
+      "sources": [
+        "https://docs.unity3d.com/2022.3/Documentation/Manual/StreamingAssets.html",
+        "https://github.com/audiokinetic/Gyms/blob/main_24.1/Unity/Assets/Wwise/ScriptableObjects/AkWwiseInitializationSettings.asset",
+        "https://github.com/audiokinetic/WwiseIncludes/blob/master/SDK/include/AK/SoundEngine/Common/AkSoundEngine.h",
+        "https://github.com/audiokinetic/WwiseUnityAddressables/blob/ed4685d9/Editor/AkAddressablesEditorUtilities.cs",
+        "https://github.com/audiokinetic/WwiseUnityAddressables/blob/ed4685d9/Runtime/AkAddressableBankManager.cs",
+        "https://github.com/bnnm/wwiser/blob/master/doc/WWISER.md",
+        "https://github.com/vgmstream/vgmstream/blob/master/src/meta/wwise.c",
+        "https://help.autodesk.com/cloudhelp/ENU/Stingray-Help/stingray_help/managing_content/localizing/localizing_audio.html",
+        "https://www.audiokinetic.com/download/documents/Wwise_Fundamental_Approach_en.pdf#page=51",
+        "https://www.audiokinetic.com/download/documents/Wwise_v2011.2_ReleaseNotes.pdf#page=6",
+        "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_UserGuide_en.pdf#page=83"
+      ],
+      "typical_relative_paths": [
+        {
+          "id": "generic-localized-layout"
+        },
+        {
+          "id": "unity-loose-layout"
+        },
+        {
+          "id": "generated-categories"
+        }
+      ]
+    }
+  },
+  "kind": "middleware",
+  "name": "Audiokinetic Wwise",
+  "profile_id": "wwise",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

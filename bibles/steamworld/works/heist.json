@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "heist-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "322190",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-heist-steam-322190",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "heist"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/322190/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-heist-steam-322190",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "heist-fact-command",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "heist"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-3DS-Download-Software/SteamWorld-Heist-1027259.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "command",
+        "type": "term"
+      },
+      "text_en": "Piper commands a team of steambots in space."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "heist-fact-mission",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "heist"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-3DS-Download-Software/SteamWorld-Heist-1027259.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mission",
+        "type": "term"
+      },
+      "text_en": "The crew searches for dwindling reserves of water."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "heist-fact-rivals",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "heist"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-3DS-Download-Software/SteamWorld-Heist-1027259.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rivals",
+        "type": "term"
+      },
+      "text_en": "The occupants of enemy vessels defend their cargo."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "heist",
+    "level": "work",
+    "parents": [
+      "heist-setting",
+      "heist-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/322190/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "heist-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "heist-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/322190/"
+        },
+        "status": "confirmed",
+        "title_en": "SteamWorld Heist (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "steamworld"
+    ],
+    "id": "heist",
+    "lines": [
+      "heist-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/322190/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/322190/"
+    },
+    "status": "confirmed",
+    "title_en": "SteamWorld Heist",
+    "year": 2016
+  }
+}

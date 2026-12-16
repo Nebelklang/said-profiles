@@ -1,0 +1,396 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      },
+      "locales": {
+        "de": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "en": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "es-ES": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "fr": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "it": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "ru": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "zh-Hans": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "reText"
+        ]
+      },
+      "note": "The project author reports translated dialogue and cutscenes."
+    },
+    "text": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "reText"
+        ]
+      },
+      "note": "A fan translation reports UI and dialogue scope for the base game and three DLCs. The retail text mount and file format remain open."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "Remnant2/Content/Paks/pakchunk0-Windows.pak",
+          "Remnant2/Content/Paks/pakchunk0-Windows.ucas",
+          "Remnant2/Content/Paks/pakchunk0-Windows.utoc",
+          "Remnant2/Content/Paks/pakchunk0-Windows.sig"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "Remnant2/Content/Paks/pakchunk0-Windows.pak",
+      "Remnant2/Content/Paks/pakchunk0-Windows.ucas",
+      "Remnant2/Content/Paks/pakchunk0-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "1282100"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "1282101"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 5 edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "reEngine"
+        ]
+      },
+      "id": "ps5"
+    },
+    {
+      "differences": {
+        "note": "Xbox Series X|S edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "reEngine"
+        ]
+      },
+      "id": "xbox-series"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "reUE"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/1282101/"
+      },
+      {
+        "ref": "reEngine",
+        "url": "https://gunfiregames.com/remnant-ii"
+      },
+      {
+        "ref": "reText",
+        "url": "https://dykugierkuje.pl/spolszczenie/remnant-2"
+      },
+      {
+        "ref": "reUE",
+        "url": "https://www.creativebloq.com/features/making-remnant-2-from-the-ashes"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1282100/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5"
+  ],
+  "kind": "title",
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ru",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "depot"
+        ]
+      },
+      "signature_sidecars_present": true
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "note": "The Steam title includes online play.",
+    "scope": "offline_localization_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "remnant-ii-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "reEngine",
+      "url": "https://gunfiregames.com/remnant-ii"
+    },
+    {
+      "id": "reText",
+      "url": "https://dykugierkuje.pl/spolszczenie/remnant-2"
+    },
+    {
+      "id": "reUE",
+      "url": "https://www.creativebloq.com/features/making-remnant-2-from-the-ashes"
+    }
+  ],
+  "title": {
+    "display_name": "Remnant II",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "remnant-ii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

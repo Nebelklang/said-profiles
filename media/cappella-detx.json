@@ -1,0 +1,111 @@
+{
+  "category": "rythmo_exchange",
+  "facts": {
+    "fields": {
+      "body": [
+        "loop",
+        "shot",
+        "line"
+      ],
+      "container": "XML",
+      "header": [
+        "cappella/@version",
+        "title",
+        "title2",
+        "episode",
+        "author",
+        "detector",
+        "production",
+        "notes",
+        "summary",
+        "videofile",
+        "audiofile",
+        "detectionfile",
+        "last_position/@timecode",
+        "last_position/@track"
+      ],
+      "line": [
+        "@role",
+        "@voice",
+        "@track",
+        "@type",
+        "lipsync",
+        "text"
+      ],
+      "line/lipsync": [
+        "@type",
+        "@timecode",
+        "@tc",
+        "@link"
+      ],
+      "line/lipsync/@link": [
+        "on",
+        "off"
+      ],
+      "line/text": [
+        "br"
+      ],
+      "roles/role": [
+        "@id",
+        "@name",
+        "@gender",
+        "@color",
+        "@description",
+        "image"
+      ],
+      "sections": [
+        "header",
+        "roles",
+        "body"
+      ],
+      "types": {
+        "line/@track": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "line/@type": [
+          "normal",
+          "reac"
+        ],
+        "line/@voice": [
+          "on",
+          "off",
+          "semi_off"
+        ],
+        "line/lipsync/@type": [
+          "in_open",
+          "in_close",
+          "out_open",
+          "out_close",
+          "mpb",
+          "fvr",
+          "weuqueu",
+          "a",
+          "i",
+          "o",
+          "neutral"
+        ]
+      }
+    },
+    "time_base": {
+      "attribute": [
+        "timecode",
+        "tc"
+      ],
+      "syntax": "HH:MM:SS:FF"
+    }
+  },
+  "file_extensions": [
+    ".detx"
+  ],
+  "format_id": "cappella-detx",
+  "name": "Cappella / Joker DetX",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://cappella.app/documentation6.html",
+    "https://github.com/TomMasson/detxtotxt",
+    "https://raw.githubusercontent.com/JokerSync/Joker/master/DetX.md"
+  ]
+}

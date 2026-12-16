@@ -1,0 +1,180 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "source_backed",
+        "sources": [
+          "tc-depot"
+        ]
+      },
+      "integration": "middleware:wwise"
+    },
+    "text": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "community_reported",
+        "sources": [
+          "tc-patch"
+        ]
+      },
+      "override_directory_ref": "engine_binding.archive_root"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tc-steam",
+        "tc-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Siren/Binaries/Win64/Siren-Win64-Shipping.exe",
+      "Siren/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "936790"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "936791"
+      }
+    ]
+  },
+  "engine_binding": {
+    "archive_root": "Siren/Content/Paks/",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tc-depot",
+        "tc-depot2"
+      ]
+    },
+    "packaging": "pakchunk*-WindowsNoEditor.pak"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "tc-depot",
+        "url": "https://steamdb.info/depot/936791/apps/"
+      },
+      {
+        "ref": "tc-depot2",
+        "url": "https://steamdb.info/depot/936792/"
+      },
+      {
+        "ref": "tc-langs",
+        "url": "https://support.square-enix-games.com/hc/en-us/articles/5667140667935-Which-languages-will-Life-is-Strange-True-Colors-be-available-in"
+      },
+      {
+        "ref": "tc-patch",
+        "url": "https://kuli.com.ua/life-is-strange-true-colors"
+      },
+      {
+        "ref": "tc-steam",
+        "url": "https://store.steampowered.com/app/936790/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tc-steam",
+        "tc-langs"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "directory_ref": "engine_binding.archive_root",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "community_reported",
+      "sources": [
+        "tc-patch"
+      ]
+    },
+    "example": "pakchunk7-WindowsNoEditor.pak",
+    "strategy": "additional-pak"
+  },
+  "profile_id": "life-is-strange-true-colors-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "tc-depot",
+      "url": "https://steamdb.info/depot/936791/apps/"
+    },
+    {
+      "id": "tc-depot2",
+      "url": "https://steamdb.info/depot/936792/"
+    },
+    {
+      "id": "tc-langs",
+      "url": "https://support.square-enix-games.com/hc/en-us/articles/5667140667935-Which-languages-will-Life-is-Strange-True-Colors-be-available-in"
+    },
+    {
+      "id": "tc-patch",
+      "url": "https://kuli.com.ua/life-is-strange-true-colors"
+    },
+    {
+      "id": "tc-steam",
+      "url": "https://store.steampowered.com/app/936790/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Life is Strange: True Colors",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tc-steam",
+        "tc-langs"
+      ]
+    },
+    "game_id": "life-is-strange-true-colors",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

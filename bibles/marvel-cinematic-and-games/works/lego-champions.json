@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-champions-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "720740",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-champions-steam-720740",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-champions"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/720740/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-champions-steam-720740",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-champions-fact-team",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-champions"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/720740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "team",
+        "type": "term"
+      },
+      "text_en": "Young heroes from around the world form the Champions."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-champions-fact-pair",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-champions"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/720740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "pair",
+        "type": "term"
+      },
+      "text_en": "The roster lists Viv Vision and Sparky together."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-champions",
+    "level": "work",
+    "parents": [
+      "lego-champions-setting",
+      "lego-champions-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/720740/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-champions-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-champions-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/720740/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Marvel Super Heroes 2: Champions Character Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "lego-marvel-super-heroes-2",
+    "franchises": [
+      "marvel-cinematic-and-games"
+    ],
+    "id": "lego-champions",
+    "lines": [
+      "lego-champions-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/720740/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/720740/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO Marvel Super Heroes 2: Champions Character Pack",
+    "year": 2018
+  }
+}

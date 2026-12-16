@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "rhapsody-ii-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2002870",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-rhapsody-ii-steam-2002870",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "rhapsody-ii"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2002870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-rhapsody-ii-steam-2002870",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "rhapsody-ii-fact-parents",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "rhapsody-ii"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Rhapsody-Marl-Kingdom-Chronicles-2419782.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "parents",
+        "type": "term"
+      },
+      "text_en": "The princess is the daughter of Cornet and Ferdinand."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "rhapsody-ii-fact-age",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "rhapsody-ii"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2002870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "age",
+        "type": "term"
+      },
+      "text_en": "Kururu begins her search at the age of twelve."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "rhapsody-ii-fact-example",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "rhapsody-ii"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2002870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "example",
+        "type": "term"
+      },
+      "text_en": "Kururu hopes to find love as her mother did."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "rhapsody-ii",
+    "level": "work",
+    "parents": [
+      "rhapsody-ii-setting",
+      "rhapsody-ii-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://nippon1.jp/25th/history/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "rhapsody-ii-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "rhapsody-ii-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2002870/"
+        },
+        "status": "confirmed",
+        "title_en": "Rhapsody II: Ballad of the Little Princess (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "rhapsody"
+    ],
+    "id": "rhapsody-ii",
+    "lines": [
+      "rhapsody-ii-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://nippon1.jp/25th/history/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://nippon1.jp/25th/history/"
+    },
+    "status": "confirmed",
+    "title_en": "Rhapsody II: Ballad of the Little Princess",
+    "year": 2023
+  }
+}

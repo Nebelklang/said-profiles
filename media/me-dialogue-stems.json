@@ -1,0 +1,41 @@
+{
+  "category": "audio_delivery_workflow",
+  "facts": {
+    "container": "WAVE",
+    "roles": [
+      "dialogue",
+      "M&E"
+    ],
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "netflix-stem-precision",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360002110287-Dubbing-and-Audio-Description-Archival-Asset-Specifications"
+        ],
+        "value": {
+          "bit_depth": 24,
+          "configurations": [
+            "5.1",
+            "2.0"
+          ],
+          "sample_rate_hz": 48000
+        }
+      }
+    ]
+  },
+  "file_extensions": [
+    ".wav"
+  ],
+  "format_id": "me-dialogue-stems",
+  "name": "Music & effects, dialogue and optional stems",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360002110287-Dubbing-and-Audio-Description-Archival-Asset-Specifications",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing",
+    "https://portal.amazonstudios.com/hc/en-us/articles/15986851525147-Delivery-QC"
+  ],
+  "spec": {
+    "url": "https://portal.amazonstudios.com/hc/en-us/articles/15986851525147-Delivery-QC"
+  }
+}

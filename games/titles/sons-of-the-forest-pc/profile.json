@@ -1,0 +1,189 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "fmod-studio-bank",
+      "evidence": {
+        "review_status": "inference",
+        "source": "sons-depot"
+      },
+      "mapping_status": "candidate_banks",
+      "paths": [
+        "SonsOfTheForest_Data/StreamingAssets/sotf_Timmy.bank",
+        "SonsOfTheForest_Data/StreamingAssets/sotf_intro.bank",
+        "SonsOfTheForest_Data/StreamingAssets/sotf_epilogue.bank"
+      ]
+    },
+    "subtitles": {
+      "coverage": "same_as_text",
+      "evidence": {
+        "source": "sons-store"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "unity-localization-string-table",
+          "locales_path": "SonsOfTheForest_Data/StreamingAssets/aa/StandaloneWindows64/localization-locales_assets_all.bundle",
+          "observed_locale_keys": {
+            "es-ES": "es",
+            "evidence": {
+              "confidence": "documented_unverified",
+              "review_status": "inference",
+              "source": "sons-depot"
+            },
+            "pt-BR": "pt",
+            "zh-Hans": "zh"
+          },
+          "paths": [
+            "SonsOfTheForest_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-*_assets_all.bundle"
+          ],
+          "shared_keys_path": "SonsOfTheForest_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-shared_assets_all.bundle"
+        }
+      ],
+      "evidence": {
+        "source": "sons-depot"
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "source": "sons-voice"
+      },
+      "scope": "voiced cutscenes and found footage"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "sons-depot"
+    },
+    "required_relative_paths": [
+      "SonsOfTheForest.exe",
+      "SonsOfTheForest_Data/StreamingAssets/aa/catalog.json"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1326470"
+      },
+      {
+        "depot_id": "1326471",
+        "source": "steam_depot_manifest",
+        "value": "8162016777027728069"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "sons-depot",
+        "url": "https://steamdb.info/depot/1326471/"
+      },
+      {
+        "ref": "sons-options",
+        "url": "https://sonsoftheforest.fandom.com/wiki/Options"
+      },
+      {
+        "ref": "sons-red",
+        "url": "https://sotf-mods.com/create"
+      },
+      {
+        "ref": "sons-store",
+        "url": "https://store.steampowered.com/app/1326470/"
+      },
+      {
+        "ref": "sons-voice",
+        "url": "https://store.steampowered.com/news/posts/?enddate=1708624920&feed=steam_community_announcements"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "sons-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source": "sons-options"
+      },
+      "text": "Options > Gameplay > GUI > Language"
+    },
+    "text": [
+      "cs",
+      "de",
+      "en",
+      "es-ES",
+      "fi",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "sv",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ],
+    "voice_evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "inference",
+      "source": "sons-store",
+      "supporting_sources": [
+        "sons-voice"
+      ]
+    }
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": "sons-red"
+    },
+    "strategy": "redloader_sonssdk_runtime_plugin"
+  },
+  "profile_id": "sons-of-the-forest-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "sons-depot",
+      "url": "https://steamdb.info/depot/1326471/"
+    },
+    {
+      "id": "sons-options",
+      "url": "https://sonsoftheforest.fandom.com/wiki/Options"
+    },
+    {
+      "id": "sons-red",
+      "url": "https://sotf-mods.com/create"
+    },
+    {
+      "id": "sons-store",
+      "url": "https://store.steampowered.com/app/1326470/"
+    },
+    {
+      "id": "sons-voice",
+      "url": "https://store.steampowered.com/news/posts/?enddate=1708624920&feed=steam_community_announcements"
+    }
+  ],
+  "title": {
+    "display_name": "Sons of the Forest",
+    "game_id": "sons-of-the-forest",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

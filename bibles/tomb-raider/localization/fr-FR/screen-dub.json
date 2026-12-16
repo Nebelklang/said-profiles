@@ -1,0 +1,502 @@
+{
+  "conflicts": [
+    {
+      "additional_sources": [
+        {
+          "ref": "renard",
+          "url": "https://francerenard.book.fr/voix"
+        }
+      ],
+      "entry_ids": [
+        "cast-lara-croft-shadow-fr-fr-game-l10n",
+        "cast-lara-croft-series-fr-fr-screen-dub"
+      ],
+      "evidence": "source_backed",
+      "id": "variant-fr-fr-survivor-lara-croft-voice",
+      "kind": "conflict",
+      "resolution": "Apply the work and localization line. The French series credit is series-level.",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-shadow",
+          "tr-netflix-s1",
+          "tr-netflix-s2"
+        ]
+      },
+      "source": {
+        "ref": "sig",
+        "url": "https://www.youtube.com/watch?v=Z75rQj0VHpA"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:survivor:lara-croft",
+        "type": "character"
+      },
+      "type": "cross_line_cast_variant"
+    },
+    {
+      "additional_sources": [
+        {
+          "ref": "nffr",
+          "url": "https://www.netflix.com/fr/title/81361105"
+        }
+      ],
+      "entry_ids": [
+        "loc-croft-manor-rise-blood-ties-fr-fr-game-l10n",
+        "loc-croft-manor-rise-blood-ties-vr-fr-fr-game-l10n",
+        "loc-croft-manor-netflix-s1-fr-fr-screen-dub"
+      ],
+      "evidence": "source_backed",
+      "id": "variant-fr-fr-croft-manor",
+      "kind": "conflict",
+      "resolution": "Keep the publisher and Netflix synopsis forms in their attested channels.",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-rise-blood-ties",
+          "tr-rise-laras-nightmare",
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "frsteam",
+        "url": "https://store.steampowered.com/app/391220/rise-of-the-tomb-raider/?l=french"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:croft-manor",
+        "type": "term"
+      },
+      "type": "source_discrepancy"
+    }
+  ],
+  "entries": [
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-camilla-roth-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:camilla-roth",
+        "type": "term"
+      },
+      "target": "Camilla Roth"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "conflict_ids": [
+        "variant-fr-fr-croft-manor"
+      ],
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-croft-manor-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "overrides": [
+        {
+          "evidence": "inference",
+          "reason": "medium_localization_policy",
+          "scope": {
+            "continuities": [
+              "survivor"
+            ],
+            "works": [
+              "tr-netflix-s1"
+            ]
+          },
+          "source": {
+            "ref": "nffr",
+            "url": "https://www.netflix.com/fr/title/81361105"
+          },
+          "status": "candidate",
+          "target_id": "loc-croft-manor-rise-blood-ties-fr-fr-game-l10n"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:croft-manor",
+        "type": "term"
+      },
+      "target": "manoir des Croft"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-devereaux-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:devereaux",
+        "type": "term"
+      },
+      "target": "Devereaux"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-jonah-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:jonah",
+        "type": "term"
+      },
+      "target": "Jonah"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-knights-templar-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:knights-templar",
+        "type": "term"
+      },
+      "target": "Templiers"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-kunlun-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:kunlun",
+        "type": "term"
+      },
+      "target": "Kunlun"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-lara-croft-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:lara-croft",
+        "type": "term"
+      },
+      "target": "Lara Croft"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-peril-stones-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "term:peril-stones",
+        "type": "term"
+      },
+      "target": "Pierres du Péril"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-series-title-netflix-s1-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "works": [
+          "tr-netflix-s1",
+          "tr-netflix-s2"
+        ]
+      },
+      "source": {
+        "ref": "nffr",
+        "url": "https://www.netflix.com/fr/title/81361105"
+      },
+      "spoken_realization_verified": false,
+      "status": "confirmed",
+      "subject": {
+        "id": "line-animated-series",
+        "type": "line"
+      },
+      "target": "Tomb Raider : La légende de Lara Croft"
+    },
+    {
+      "attestation_channel": "platform_synopsis",
+      "enforcement": "attested_channel_only",
+      "evidence": "source_backed",
+      "id": "loc-title-film-2003-fr-fr-screen-dub",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "scope": {
+        "continuities": [
+          "film-2001"
+        ],
+        "works": [
+          "tr-film-2003"
+        ]
+      },
+      "source": {
+        "ref": "frf2",
+        "url": "https://www.netflix.com/fr/title/60029176"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tr-film-2003",
+        "type": "work"
+      },
+      "target": "Lara Croft Tomb Raider : le berceau de la vie"
+    },
+    {
+      "actor_id": "actor:francoise-cadol",
+      "credit_scope": "named_works_only",
+      "credited_actor_as": "Françoise Cadol",
+      "credited_as": "Lara Croft",
+      "evidence": "source_backed",
+      "id": "cast-lara-croft-film-2001-fr-fr-screen-dub",
+      "kind": "voice_cast",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "performance_type": "localized_voice",
+      "scope": {
+        "continuities": [
+          "film-2001"
+        ],
+        "works": [
+          "tr-film-2001",
+          "tr-film-2003"
+        ]
+      },
+      "source": {
+        "ref": "cadol",
+        "url": "https://www.tombraider.com/news/community/fan-film-feature-july"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:film-2001:lara-croft",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:anna-sigalevitch",
+      "credit_scope": "named_works_only",
+      "credited_actor_as": "Anna Sigalevitch",
+      "credited_as": "Lara Croft",
+      "evidence": "source_backed",
+      "id": "cast-lara-croft-film-2018-fr-fr-screen-dub",
+      "kind": "voice_cast",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "performance_type": "localized_voice",
+      "scope": {
+        "continuities": [
+          "film-2018"
+        ],
+        "works": [
+          "tr-film-2018"
+        ]
+      },
+      "source": {
+        "ref": "sigfilm",
+        "url": "https://www.tombraiderfrance.com/podcast-interview-anna-sigalevitch-on-a-discute-avec-la-nouvelle-voix-de-lara-croft/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:film-2018:lara-croft",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:france-renard",
+      "background_only": true,
+      "conflict_ids": [
+        "variant-fr-fr-survivor-lara-croft-voice"
+      ],
+      "credit_scope": "series_level_only",
+      "credited_actor_as": "France Renard",
+      "credited_as": "Lara Croft",
+      "evidence": "source_backed",
+      "id": "cast-lara-croft-series-fr-fr-screen-dub",
+      "kind": "voice_cast",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub",
+      "performance_type": "localized_voice",
+      "scope": {
+        "continuities": [
+          "survivor"
+        ],
+        "lines": [
+          "line-animated-series"
+        ]
+      },
+      "source": {
+        "ref": "renard",
+        "url": "https://francerenard.book.fr/voix"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:survivor:lara-croft",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "identity-actor-france-renard",
+      "kind": "actor",
+      "source": {
+        "ref": "renard",
+        "url": "https://francerenard.book.fr/voix"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:france-renard",
+        "label_en": "France Renard",
+        "type": "actor"
+      }
+    }
+  ],
+  "layer": {
+    "id": "fr-FR:screen-dub",
+    "level": "localization_line",
+    "parents": [
+      "franchise-tomb-raider"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:screen-dub"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,230 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-ramizel-erlenmeyer",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/sophie2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ramizel-erlenmeyer",
+        "label_en": "Ramizel Erlenmeyer",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-ramizel-erlenmeyer",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/sophie2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ramizel-erlenmeyer",
+        "type": "character"
+      },
+      "value_en": "mediator in Erde Wiege"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-sophie-2-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/sophie2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sophie-2",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:yuuka-aisaka",
+      "evidence": "source_backed",
+      "id": "cast-sophie-2-sophie-neuenmuller-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/sophie2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:sophie-neuenmuller",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-sophie-2-ja-credits"
+    },
+    {
+      "actor": "actor:yuka-iguchi",
+      "evidence": "source_backed",
+      "id": "cast-sophie-2-plachta-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "performance_roles": [
+        "young alchemist",
+        "doll-bodied companion"
+      ],
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/sophie2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:plachta",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-sophie-2-ja-credits"
+    },
+    {
+      "actor": "actor:rie-takahashi",
+      "evidence": "source_backed",
+      "id": "cast-sophie-2-ramizel-erlenmeyer-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/sophie2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ramizel-erlenmeyer",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-sophie-2-ja-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-plachta-shared-name",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "sophie-2"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/sophie2/"
+      },
+      "sources": [
+        {
+          "url": "https://www.koeitecmoamerica.com/sophie2/dlc.html"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:plachta",
+        "type": "character"
+      },
+      "text_en": "The young alchemist in Erde Wiege shares the name Plachta and initially does not recognize Sophie."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-sophie-2-chronology",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/news/two-new-characters-join-the-party-in-atelier-sophie-2-the-alchemist-of-the-mysterious-dream/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sophie-2",
+        "type": "work"
+      },
+      "text_en": "Sophie’s visit to Erde Wiege takes place shortly after Atelier Sophie."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-erde-wiege",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/news/two-new-characters-join-the-party-in-atelier-sophie-2-the-alchemist-of-the-mysterious-dream/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:erde-wiege",
+        "label_en": "Erde Wiege",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-panel-synthesis",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/news/two-new-characters-join-the-party-in-atelier-sophie-2-the-alchemist-of-the-mysterious-dream/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:panel-synthesis",
+        "label_en": "Panel Synthesis",
+        "type": "ability"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-sophie-2",
+    "level": "work",
+    "parents": [
+      "continuity-mysterious",
+      "line-mysterious-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "sophie-2"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "mysterious": 2
+    },
+    "continuities": [
+      "mysterious"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "sophie-2",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/1621310/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "mysterious-games"
+    ],
+    "medium": "game",
+    "release_order": 48,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/sophie2/"
+    },
+    "sources": [
+      {
+        "url": "https://www.koeitecmoamerica.com/news/two-new-characters-join-the-party-in-atelier-sophie-2-the-alchemist-of-the-mysterious-dream/"
+      },
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Sophie 2: The Alchemist of the Mysterious Dream",
+    "year": 2022
+  }
+}

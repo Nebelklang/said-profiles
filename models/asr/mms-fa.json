@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "training_languages": 1130
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://docs.pytorch.org/audio/stable/generated/torchaudio.pipelines.MMS_FA.html"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "input": [
+          "audio",
+          "normalized_romanized_reference_words"
+        ],
+        "method": "ctc_forced_alignment",
+        "output": "token_spans_grouped_by_reference_words"
+      },
+      "id": "word-timing",
+      "source": [
+        {
+          "url": "https://docs.pytorch.org/audio/main/tutorials/forced_alignment_for_multilingual_data_tutorial.html"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "mms-fa",
+  "schema": "said.model.registry.v1"
+}

@@ -1,0 +1,201 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-sumika",
+      "kind": "character",
+      "source": {
+        "url": "https://www.mobygames.com/game/6964/armored-core-project-phantasma/credits/playstation/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:sumika",
+        "label_en": "Sumika Juutilainen",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition-project-phantasma-ja-jp",
+      "kind": "voice_edition",
+      "locale": "ja-JP",
+      "localization_line": "ja-JP:game-voice",
+      "source": {
+        "url": "https://www.mobygames.com/game/6964/armored-core-project-phantasma/credits/playstation/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:project-phantasma",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:miki-nagasawa",
+      "evidence": "source_backed",
+      "id": "cast-project-phantasma-sumika-ja-jp",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "localization_line": "ja-JP:game-voice",
+      "source": {
+        "url": "https://www.mobygames.com/game/6964/armored-core-project-phantasma/credits/playstation/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:sumika",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-project-phantasma-ja-jp"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-stinger",
+      "kind": "character",
+      "source": {
+        "url": "https://www.mobygames.com/game/6964/armored-core-project-phantasma/credits/playstation/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:stinger",
+        "label_en": "Stinger",
+        "type": "character"
+      }
+    },
+    {
+      "actor": "actor:sho-hayami",
+      "evidence": "source_backed",
+      "id": "cast-project-phantasma-stinger-ja-jp",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "localization_line": "ja-JP:game-voice",
+      "source": {
+        "url": "https://www.mobygames.com/game/6964/armored-core-project-phantasma/credits/playstation/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:stinger",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-project-phantasma-ja-jp"
+    }
+  ],
+  "layer": {
+    "id": "work-project-phantasma",
+    "level": "work",
+    "parents": [
+      "continuity-classic",
+      "line-console-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "project-phantasma"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "classic": [
+        {
+          "evidence": "source_backed",
+          "relation": "before",
+          "source": {
+            "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+          },
+          "status": "confirmed",
+          "work": "ac1"
+        }
+      ]
+    },
+    "continuities": [
+      "classic"
+    ],
+    "continuity_evidence": {
+      "evidence": "source_backed",
+      "source": {
+        "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+      },
+      "status": "confirmed"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "pp-ps1-na",
+        "market": "North America",
+        "platforms": [
+          "PlayStation"
+        ],
+        "source": {
+          "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+        },
+        "status": "confirmed",
+        "type": "release",
+        "year": 1998
+      },
+      {
+        "evidence": "source_backed",
+        "id": "pp-game-archives",
+        "market": "Japan",
+        "platforms": [
+          "PlayStation Network"
+        ],
+        "source": {
+          "url": "https://www.fromsoftware.jp/jp/detail.html?csm=005&lang=en"
+        },
+        "status": "confirmed",
+        "type": "reissue",
+        "year": 2007
+      },
+      {
+        "evidence": "source_backed",
+        "id": "pp-classics",
+        "market": "Germany",
+        "platforms": [
+          "PlayStation 4",
+          "PlayStation 5"
+        ],
+        "source": {
+          "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21308_00-ARMOREDCOREPP000"
+        },
+        "status": "confirmed",
+        "type": "emulated_reissue",
+        "year": 2025
+      }
+    ],
+    "evidence": "source_backed",
+    "first_release_platforms": [
+      "PlayStation"
+    ],
+    "franchises": [
+      "armored-core"
+    ],
+    "id": "project-phantasma",
+    "language_evidence": [
+      {
+        "edition": "pp-classics",
+        "evidence": "source_backed",
+        "full_audio": [
+          "en"
+        ],
+        "screen": [
+          "en"
+        ],
+        "source": {
+          "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21308_00-ARMOREDCOREPP000"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "console-games"
+    ],
+    "medium": "game",
+    "release_order": 2,
+    "source": {
+      "url": "https://www.fromsoftware.jp/jp/pressrelease/20180710_armoredcore_20thA.html"
+    },
+    "status": "confirmed",
+    "title_en": "Armored Core: Project Phantasma",
+    "year": 1997
+  }
+}

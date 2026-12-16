@@ -1,0 +1,741 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "RPF8 archive and AWC stream identifier. Decoded cutscene dialogue can be multichannel.",
+      "archive_format": "rpf8",
+      "codec": "vorbis-common",
+      "engine_finding_ref": "rage-awc-codec-selection",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "community_reported",
+        "corroborating_sources": [
+          "redm-formats",
+          "vgm-awc"
+        ],
+        "source": "or-rdr",
+        "source_refs": [
+          "rdr_audio",
+          "rdr_openrage",
+          "rdr_forge"
+        ]
+      },
+      "locales": {
+        "en": {
+          "documented_codec_families": [
+            "vorbis",
+            "pcm"
+          ],
+          "evidence": {
+            "corroborating_sources": [
+              "redm-formats",
+              "vgm-releases",
+              "steam-rdr",
+              "depot-rdr-audio"
+            ],
+            "source": "or-rdr"
+          },
+          "note": "Vorbis predominates in the tool author's inventory. PCM is documented for some streams. Cutscene dialogue and music can use multichannel layouts. STREAMS_AS.rpf is a documented bank locator. Identify any speech stream by its metadata.",
+          "paths": [
+            "x64/audio/sfx/STREAMS_AS.rpf/*.awc",
+            "x64/audio/sfx/*.rpf/**/*.awc"
+          ]
+        },
+        "en-US": {
+          "path_kind": "archive_examples_and_pattern",
+          "paths": [
+            "x64/audio/sfx/CUTSCENE_MASTERED_ONLY.rpf",
+            "x64/audio/sfx/PEDS_*.rpf"
+          ],
+          "speech_coverage": "cutscene and character audio"
+        }
+      },
+      "speech_metadata": {
+        "evidence": {
+          "classification": "source_backed",
+          "confidence": "community_reported",
+          "source": "redm-formats"
+        },
+        "format": "dat14-rel",
+        "name": "speech2.dat14.rel",
+        "note": "Community reconstruction associates voice/context and take numbers with stored stream IDs in documented speech cases."
+      }
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "ycd",
+          "role": "Clip dictionaries can drive facial controls."
+        },
+        {
+          "format": "yed",
+          "role": "Expression dictionaries support rig evaluation."
+        },
+        {
+          "format": "awc-animation-chunk",
+          "role": "RedM Forge identifies AWC tag 0x5C as animation/lip sync and 0x2B as gesture data."
+        }
+      ],
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "community_reported",
+        "corroborating_sources": [
+          "or-rdr"
+        ],
+        "source": "redm-formats",
+        "source_refs": [
+          "rdr_openrage"
+        ]
+      },
+      "note": "YCD clip dictionaries and metaped expressions are documented. A retail path for per-line lip animation remains unresolved.",
+      "related_formats": [
+        ".ycd"
+      ]
+    },
+    "packaging": {
+      "addressing": "Archive chain and stored entry hash. A resolved name may identify a virtual override.",
+      "containers": [
+        {
+          "format": "rpf8",
+          "paths": [
+            "data_0.rpf",
+            "movies_0.rpf",
+            "packs_0.rpf",
+            "packs_1.rpf",
+            "update_1.rpf",
+            "update_4.rpf",
+            "x64/audio/sfx/*.rpf"
+          ]
+        }
+      ],
+      "evidence": {
+        "corroborating_sources": [
+          "swage",
+          "depot-rdr-base",
+          "depot-rdr-update"
+        ],
+        "source": "or-rdr"
+      }
+    },
+    "subtitles": {
+      "addressing": "Language archive, YLDB table and text hash. Tables are documented per voice or conversation.",
+      "containers": [
+        {
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "corroborating_sources": [
+              "redm-formats"
+            ],
+            "source": "or-rdr"
+          },
+          "format": "yldb",
+          "paths": [
+            "data_0.rpf/data/lang/<locale>_rel.rpf/*.yldb"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_type": "source_supported",
+        "classification": "source_backed",
+        "confidence": "community_reported",
+        "corroborating_sources": [
+          "or-rdr",
+          "steam-rdr"
+        ],
+        "source": "redm-formats",
+        "source_refs": [
+          "rdr_openrage",
+          "rdr_forge"
+        ]
+      },
+      "localized_locales": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES",
+        "ja",
+        "ko",
+        "pl",
+        "pt-BR",
+        "ru",
+        "zh-Hans",
+        "es-419",
+        "zh-Hant"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "corroborating_sources": [
+              "redm-formats"
+            ],
+            "source": "or-rdr"
+          },
+          "format": "yldb",
+          "paths": [
+            "data_0.rpf/data/lang/<locale>_rel.rpf/global.yldb"
+          ]
+        }
+      ],
+      "engine_finding_ref": "rage-hashed-labels",
+      "evidence": {
+        "claim_type": "source_supported",
+        "corroborating_sources": [
+          "steam-rdr",
+          "redm-formats",
+          "openiv-changelog"
+        ],
+        "source": "rg-rdr-store",
+        "source_refs": [
+          "rdr_base",
+          "rdr_openrage",
+          "rdr_forge"
+        ]
+      },
+      "interface_locales": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES",
+        "ja",
+        "ko",
+        "pl",
+        "pt-BR",
+        "ru",
+        "zh-Hans",
+        "es-419",
+        "zh-Hant"
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "addressing": "Movie member plus embedded audio track ID, if present.",
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "corroborating_sources": [
+              "depot-rdr-base",
+              "rad-bink"
+            ],
+            "source": "lml"
+          },
+          "file_extension": ".bk2",
+          "format": "bink-2",
+          "paths": [
+            "movies_0.rpf/movies/*.bk2"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_type": "source_supported",
+        "classification": "source_backed",
+        "confidence": "community_reported",
+        "source": "lml",
+        "source_refs": [
+          "rdr_base"
+        ]
+      },
+      "note": "The loader author's example locates the movie directory. Track roles and the presence of speech are per file."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "depot-rdr-base"
+      ],
+      "source": "depot-rdr-update",
+      "source_refs": [
+        "rdr_base",
+        "rdr_exe",
+        "rdr_store"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "observed_relative_sizes": [
+      {
+        "displayed_size": "85.41 MiB",
+        "evidence": {
+          "classification": "source_backed",
+          "confidence": "documented_unverified",
+          "source": "depot-rdr-update"
+        },
+        "note": "Rounded value from the cited public Steam depot listing. Inventory hint only.",
+        "path": "RDR2.exe"
+      }
+    ],
+    "required_relative_paths": [
+      "RDR2.exe",
+      "data_0.rpf",
+      "movies_0.rpf"
+    ],
+    "scope": "Documented Steam structure.",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1174180"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Console system language controls text selection. This profile covers the PC asset layout."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "rdr_switch"
+        ]
+      },
+      "id": "console-ports"
+    }
+  ],
+  "engine": {
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+      },
+      {
+        "url": "https://steamdb.info/depot/1174186/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1174182/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1174184/"
+      },
+      {
+        "url": "https://www.redm-forge.com/docs/"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/Sp8Gfr1ny2FS2G5bTbK6j/red-dead-redemption-2-supported-languages"
+      },
+      {
+        "url": "https://openrage.dev/rdr2/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1174180/?l=english"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/6ZSsAaVCIBrg5m6Ovc5EDe/how-to-change-the-language-in-red-dead-redemption-2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rockstar-rage",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": "lml"
+      },
+      "id": "virtual-mount-name",
+      "severity": "high",
+      "summary": "The loader mount can differ from the physical archive name."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": "or-rdr"
+      },
+      "id": "nested-and-sfx-overrides",
+      "severity": "high",
+      "summary": "Community archive readback leaves runtime audio routing and packfile-cache behavior open."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": "lml"
+      },
+      "id": "movie-suffix",
+      "severity": "medium",
+      "summary": "LML's beta 7 notes specify a doubled .bk2 suffix for movie replacement lookup."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": "redm-formats"
+      },
+      "id": "speech-metadata",
+      "severity": "high",
+      "summary": "Audio duration, take choice and face controls belong to distinct layers."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "corroborating_sources": [
+        "steam-rdr"
+      ],
+      "source": "rg-rdr-switch"
+    },
+    "mechanism": "launcher_language",
+    "note": "The Steam store lists English as the sole full-audio language. Rockstar records language selection per launcher.",
+    "routes": {
+      "epic_games_store": {
+        "control": "Epic Games Launcher profile > Settings > language, then restart the launcher."
+      },
+      "rockstar_games_launcher": {
+        "control": "Launcher Settings > language selector."
+      },
+      "steam": {
+        "control": "Game Properties > language selector."
+      }
+    }
+  },
+  "locales": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "rdr_switch",
+        "rdr_locale",
+        "rdr_store"
+      ]
+    },
+    "independent_text_voice": false,
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Use Rockstar Games Launcher's Settings language dropdown, Steam Library > Red Dead Redemption 2 > Properties, or Epic Games Launcher's Settings language dropdown. Rockstar documents restarting the Epic launcher after changing its language.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "availability": "offline_structure_only",
+    "encryption_or_drm": {
+      "encrypted": null,
+      "evidence": {
+        "corroborating_sources": [
+          "swage"
+        ]
+      },
+      "note": "Encrypted archives and signature metadata are documented. Exact runtime checks remain unresolved."
+    },
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "community_reported",
+      "corroborating_sources": [
+        "or-rdr"
+      ],
+      "source": "lml",
+      "source_refs": [
+        "rdr_store",
+        "rage_policy"
+      ]
+    },
+    "loader_needed": true,
+    "manifest_pattern": "lml/<mod>/install.xml",
+    "non_destructive": null,
+    "note": "A loose replacement leaves the top-level archive unchanged. A tool can also stage a full nested archive. Audio-bank redirection under x64/audio/sfx and lookup through the packfile cache remain open.",
+    "path_rule": "lml/replace/<virtual archive mount>/<member path>",
+    "precedence": {
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "community_reported",
+        "source": "lml"
+      },
+      "same_asset": "A matching virtual replacement takes the place of the requested original entry. An author example selects the update entry ahead of the common entry.",
+      "stream_scope": "Streaming resources can be addressed by name or documented hash filename form."
+    },
+    "strategy": "lenny_mod_loader",
+    "stream_path": "lml/stream/"
+  },
+  "profile_id": "rdr2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "rdr-audio-releases",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "rdr-audio-releases",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "rdr-audio-releases",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "rdr-audio-releases",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "rdr-audio-releases",
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "redm-formats",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "redm-formats",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "redm-formats",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "redm-formats",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "redm-formats",
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The tool author reports archive copy, edit, readback and undo. Equivalent structure and runtime load for a localization replacement still need a receipt.",
+        "source": "or-rdr",
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "lml",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "lml",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "lml",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "lml",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "lml",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-rdr-audio",
+      "url": "https://steamdb.info/depot/1174186/"
+    },
+    {
+      "id": "depot-rdr-base",
+      "url": "https://steamdb.info/depot/1174182/apps/"
+    },
+    {
+      "id": "depot-rdr-update",
+      "url": "https://steamdb.info/depot/1174184/"
+    },
+    {
+      "id": "lml",
+      "url": "https://www.rdr2mods.com/downloads/rdr2/tools/76-lennys-mod-loader-rdr/"
+    },
+    {
+      "id": "openiv-changelog",
+      "url": "https://openiv.com/bugs/changelog_page.php"
+    },
+    {
+      "id": "or-rdr",
+      "url": "https://openrage.dev/rdr2/"
+    },
+    {
+      "id": "rad-bink",
+      "url": "https://www.radgametools.com/bnkmain.htm"
+    },
+    {
+      "id": "rdr-audio-releases",
+      "url": "https://github.com/WesternSpace/RDR2AudioTool/releases"
+    },
+    {
+      "id": "redm-formats",
+      "url": "https://www.redm-forge.com/docs/"
+    },
+    {
+      "id": "rg-rdr-store",
+      "url": "https://store.rockstargames.com/game/buy-red-dead-redemption-2"
+    },
+    {
+      "id": "rg-rdr-switch",
+      "url": "https://support.rockstargames.com/articles/6ZSsAaVCIBrg5m6Ovc5EDe/how-to-change-the-language-in-red-dead-redemption-2"
+    },
+    {
+      "id": "steam-rdr",
+      "url": "https://store.steampowered.com/app/1174180/?cc=de"
+    },
+    {
+      "id": "swage",
+      "url": "https://github.com/0x1F9F1/Swage/blob/201320d61ae04909f01af247c41f864a9174b691/src/games/rage/rpf.md"
+    },
+    {
+      "id": "vgm-awc",
+      "url": "https://github.com/vgmstream/vgmstream/blob/343729d237dfff911a768f05444f586e4be812ea/src/meta/awc.c"
+    },
+    {
+      "id": "vgm-releases",
+      "url": "https://github.com/vgmstream/vgmstream/releases"
+    },
+    {
+      "id": "rage_policy",
+      "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+    },
+    {
+      "id": "rdr_audio",
+      "url": "https://steamdb.info/depot/1174186/"
+    },
+    {
+      "id": "rdr_base",
+      "url": "https://steamdb.info/depot/1174182/"
+    },
+    {
+      "id": "rdr_exe",
+      "url": "https://steamdb.info/depot/1174184/"
+    },
+    {
+      "id": "rdr_forge",
+      "url": "https://www.redm-forge.com/docs/"
+    },
+    {
+      "id": "rdr_locale",
+      "url": "https://support.rockstargames.com/articles/Sp8Gfr1ny2FS2G5bTbK6j/red-dead-redemption-2-supported-languages"
+    },
+    {
+      "id": "rdr_openrage",
+      "url": "https://openrage.dev/rdr2/"
+    },
+    {
+      "id": "rdr_store",
+      "url": "https://store.steampowered.com/app/1174180/?l=english"
+    },
+    {
+      "id": "rdr_switch",
+      "url": "https://support.rockstargames.com/articles/6ZSsAaVCIBrg5m6Ovc5EDe/how-to-change-the-language-in-red-dead-redemption-2"
+    }
+  ],
+  "title": {
+    "display_name": "Red Dead Redemption 2",
+    "distribution": "steam",
+    "edition": "Retail with Story Mode",
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "steam-rdr"
+    },
+    "game_id": "red-dead-redemption-2",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_date": "2019-12-05",
+    "release_year": 2019,
+    "stores": [
+      "steam",
+      "rockstar-games-launcher",
+      "epic-games-store"
+    ]
+  }
+}

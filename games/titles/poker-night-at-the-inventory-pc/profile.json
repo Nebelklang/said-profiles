@@ -1,0 +1,235 @@
+{
+  "assets": {
+    "audio_voice": {
+      "codec_evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "format_evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-31281"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/2_CelebrityPoker_pc_voice.ttarch"
+          ]
+        }
+      },
+      "resource_format": "vox"
+    },
+    "text": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-31281"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "Pack/1_CelebrityPoker_pc_data.ttarch"
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "negative_guards": [
+      "Archives/CP_pc_Common_compressed.ttarch2"
+    ],
+    "required_relative_paths": [
+      "CelebrityPoker.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steamdb-31280",
+        "source": "steam-app",
+        "value": "31280"
+      },
+      {
+        "evidence": "depot-31281",
+        "source": "steam-windows-depot",
+        "value": "31281"
+      },
+      {
+        "evidence": "depot-31281",
+        "source": "steam-build",
+        "value": "19273"
+      },
+      {
+        "depot_id": 31281,
+        "evidence": "depot-31281",
+        "source": "steam-depot-manifest",
+        "value": "5383173937078049497"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "asset_pack": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-3897801"
+            ]
+          },
+          "format": "ttarch2",
+          "paths": [
+            "Archives/CP_pc_Common_compressed.ttarch2",
+            "Archives/CP_pc_Common_uncompressed.ttarch2"
+          ]
+        },
+        "kind": "remaster",
+        "negative_guards": [
+          "Pack/1_CelebrityPoker_pc_data.ttarch"
+        ],
+        "required_relative_paths": [
+          "CelebrityPoker.exe",
+          "Archives/CP_pc_Common_compressed.ttarch2"
+        ],
+        "version_markers": [
+          {
+            "evidence": "steam-3897800",
+            "source": "steam-app",
+            "value": "3897800"
+          },
+          {
+            "evidence": "depot-3897801",
+            "source": "steam-windows-depot",
+            "value": "3897801"
+          },
+          {
+            "depot_id": 3897801,
+            "evidence": "depot-3897801",
+            "source": "steam-depot-manifest",
+            "value": "3572877448519399280"
+          }
+        ],
+        "year": 2026
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "steam-3897800",
+          "depot-3897801",
+          "telltale-explorer",
+          "depots-3897800"
+        ]
+      },
+      "id": "skunkape-remaster-2026",
+      "inherits": [
+        "engine:telltale-tool",
+        "middleware:fmod"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-31280",
+        "depot-31281"
+      ]
+    },
+    "middleware": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-31280"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-31281",
+        "url": "https://steamdb.info/depot/31281/"
+      },
+      {
+        "ref": "depot-3897801",
+        "url": "https://steamdb.info/depot/3897801/"
+      },
+      {
+        "ref": "depots-3897800",
+        "url": "https://steamdb.info/app/3897800/depots/"
+      },
+      {
+        "ref": "speech-extractor",
+        "url": "https://quickandeasysoftware.net/readmes/TelltaleSpeechExtractor.html"
+      },
+      {
+        "ref": "steam-3897800",
+        "url": "https://store.steampowered.com/app/3897800/?l=english"
+      },
+      {
+        "ref": "steamdb-31280",
+        "url": "https://steamdb.info/app/31280/info/"
+      },
+      {
+        "ref": "telltale-community-faq",
+        "url": "https://community.telltalegames.com/discussion/21051/telltale-general-faq"
+      },
+      {
+        "ref": "telltale-explorer",
+        "url": "https://quickandeasysoftware.net/readmes/TelltaleExplorer.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-31280",
+        "depot-31281",
+        "speech-extractor",
+        "telltale-community-faq"
+      ]
+    },
+    "german": "unavailable",
+    "subtitles": "same_as_text",
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "poker-night-at-the-inventory-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Poker Night at the Inventory",
+    "game_id": "poker-night-at-the-inventory",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2010,
+    "stores": [
+      "steam"
+    ]
+  }
+}

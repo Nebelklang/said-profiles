@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "pw4-film-red-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2449170",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-pw4-film-red-steam-2449170",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "pw4-film-red"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2449170/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-pw4-film-red-steam-2449170",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "pw4-film-red-fact-film",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "pw4-film-red"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2449170/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "film",
+        "type": "term"
+      },
+      "text_en": "The fifth pack brings Uta, Shanks and Koby from Film Red into the game."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "pw4-film-red",
+    "level": "work",
+    "parents": [
+      "pw4-film-red-setting",
+      "pw4-film-red-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2449170/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "pw4-film-red-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "pw4-film-red-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2449170/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "ONE PIECE: PIRATE WARRIORS 4 One Piece Film: Red Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "op-game-pirate-warriors-4-2020",
+    "franchises": [
+      "one-piece"
+    ],
+    "id": "pw4-film-red",
+    "lines": [
+      "pw4-film-red-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2449170/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2449170/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "ONE PIECE: PIRATE WARRIORS 4 One Piece Film: Red Pack",
+    "year": 2024
+  }
+}

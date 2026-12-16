@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "m-for-mystery-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1581935",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-m-for-mystery-steam-1581935",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "m-for-mystery"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1581935/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-m-for-mystery-steam-1581935",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "m-for-mystery-fact-loss",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "m-for-mystery"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581935/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "loss",
+        "type": "term"
+      },
+      "text_en": "Mycroft’s agents lose confidential documents."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "m-for-mystery-fact-rival",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "m-for-mystery"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581935/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rival",
+        "type": "term"
+      },
+      "text_en": "The missing documents prompt the search for a figure known as M."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "m-for-mystery-fact-start",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "m-for-mystery"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581935/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "start",
+        "type": "term"
+      },
+      "text_en": "The first main case and the tutorial precede the quest line."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "m-for-mystery",
+    "level": "work",
+    "parents": [
+      "m-for-mystery-setting",
+      "m-for-mystery-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1581935/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "m-for-mystery-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "m-for-mystery-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1581935/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sherlock Holmes Chapter One - M for Mystery (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "holmes-chapter-one",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "m-for-mystery",
+    "lines": [
+      "m-for-mystery-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1581935/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1581935/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sherlock Holmes Chapter One - M for Mystery",
+    "work_type": "story_expansion",
+    "year": 2022
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "category": "image_localization_tools",
+  "facts": {
+    "tools": [
+      {
+        "category": "ocr",
+        "id": "paddleocr",
+        "inputs": [
+          "raster frame or rectified crop",
+          "local detection and recognition models"
+        ],
+        "local_runnable": true,
+        "name": "PaddleOCR with PP-OCRv5 server models",
+        "outputs": [
+          "text polygons",
+          "recognized text",
+          "confidence"
+        ],
+        "source_indexes": [
+          22,
+          40,
+          41
+        ]
+      },
+      {
+        "category": "ocr",
+        "id": "tesseract",
+        "inputs": [
+          "raster crop",
+          "trained language data"
+        ],
+        "local_runnable": true,
+        "name": "Tesseract",
+        "outputs": [
+          "recognized text",
+          "bounding boxes and confidence with a suitable output mode"
+        ],
+        "source_indexes": [
+          37
+        ]
+      },
+      {
+        "category": "ocr_preprocessing",
+        "id": "videosubfinder",
+        "inputs": [
+          "video file",
+          "search region"
+        ],
+        "local_runnable": true,
+        "name": "VideoSubFinder",
+        "outputs": [
+          "timed hard-subtitle candidates",
+          "cleaned text images for OCR"
+        ],
+        "source_indexes": [
+          46
+        ]
+      },
+      {
+        "category": "shot_detection",
+        "id": "pyscenedetect",
+        "inputs": [
+          "video file or stream"
+        ],
+        "local_runnable": true,
+        "name": "PySceneDetect",
+        "outputs": [
+          "detected shot boundaries"
+        ],
+        "source_indexes": [
+          17
+        ]
+      },
+      {
+        "category": "video_text_spotting",
+        "id": "transdetr",
+        "inputs": [
+          "video frame sequences",
+          "released model weights"
+        ],
+        "local_runnable": true,
+        "name": "TransDETR",
+        "outputs": [
+          "text detections",
+          "tracking identities"
+        ],
+        "source_indexes": [
+          38
+        ]
+      },
+      {
+        "category": "geometry_and_tracking",
+        "id": "opencv",
+        "inputs": [
+          "raster frames",
+          "feature points or pixel neighborhoods"
+        ],
+        "local_runnable": true,
+        "name": "OpenCV",
+        "outputs": [
+          "tracked points",
+          "flow",
+          "homographies or projected coordinates"
+        ],
+        "source_indexes": [
+          6,
+          7,
+          45
+        ]
+      },
+      {
+        "category": "video_mask_propagation",
+        "id": "sam2",
+        "inputs": [
+          "video frames",
+          "point or box prompts",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "SAM 2 / SAM 2.1",
+        "outputs": [
+          "propagated region masks"
+        ],
+        "source_indexes": [
+          26
+        ]
+      },
+      {
+        "category": "planar_compositing",
+        "id": "blender",
+        "inputs": [
+          "movie clip",
+          "planar tracking markers",
+          "replacement artwork"
+        ],
+        "local_runnable": true,
+        "name": "Blender",
+        "outputs": [
+          "tracked plane",
+          "warped composite or rendered frames"
+        ],
+        "source_indexes": [
+          3,
+          48
+        ]
+      },
+      {
+        "category": "text_shaping",
+        "id": "harfbuzz",
+        "inputs": [
+          "Unicode text",
+          "font",
+          "direction, script and language"
+        ],
+        "local_runnable": true,
+        "name": "HarfBuzz",
+        "outputs": [
+          "positioned glyphs",
+          "glyph clusters"
+        ],
+        "source_indexes": [
+          28,
+          39,
+          47
+        ]
+      },
+      {
+        "category": "glyph_rasterization",
+        "id": "freetype",
+        "inputs": [
+          "font face",
+          "glyph IDs",
+          "size and rasterization parameters"
+        ],
+        "local_runnable": true,
+        "name": "FreeType",
+        "outputs": [
+          "glyph outlines or pixel coverage"
+        ],
+        "source_indexes": [
+          27
+        ]
+      },
+      {
+        "category": "subtitle_rendering",
+        "id": "libass",
+        "inputs": [
+          "ASS/SSA events and styles",
+          "fonts",
+          "render dimensions and time"
+        ],
+        "local_runnable": true,
+        "name": "libass",
+        "outputs": [
+          "rasterized subtitle images"
+        ],
+        "source_indexes": [
+          30
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "sttn",
+        "inputs": [
+          "video or frames",
+          "per-frame masks",
+          "STTN checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "STTN",
+        "outputs": [
+          "inpainted video frames"
+        ],
+        "source_indexes": [
+          34,
+          35
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "fgt",
+        "inputs": [
+          "frame sequence",
+          "mask sequence",
+          "model and flow components"
+        ],
+        "local_runnable": true,
+        "name": "Flow-Guided Transformer for Video Inpainting",
+        "outputs": [
+          "inpainted frames and preview video"
+        ],
+        "source_indexes": [
+          29,
+          42
+        ]
+      },
+      {
+        "category": "image_inpainting",
+        "id": "lama",
+        "inputs": [
+          "single raster image",
+          "inpainting mask",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "LaMa / Big LaMa",
+        "outputs": [
+          "inpainted image"
+        ],
+        "source_indexes": [
+          23,
+          24,
+          43
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "propainter",
+        "inputs": [
+          "video or frames",
+          "mask sequence",
+          "checkpoints"
+        ],
+        "local_runnable": true,
+        "name": "ProPainter",
+        "outputs": [
+          "temporally inpainted frames or video"
+        ],
+        "source_indexes": [
+          36,
+          44
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "e2fgvi",
+        "inputs": [
+          "video or frames",
+          "masks",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "E2FGVI / E2FGVI-HQ",
+        "outputs": [
+          "inpainted frames or video"
+        ],
+        "source_indexes": [
+          18,
+          19
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "diffueraser",
+        "inputs": [
+          "video",
+          "masks",
+          "pretrained components",
+          "prior video"
+        ],
+        "local_runnable": true,
+        "name": "DiffuEraser",
+        "outputs": [
+          "inpainted video"
+        ],
+        "source_indexes": [
+          31,
+          36
+        ]
+      },
+      {
+        "category": "media_processing",
+        "id": "ffmpeg",
+        "inputs": [
+          "media streams",
+          "images or filtered frames",
+          "explicit stream mapping"
+        ],
+        "local_runnable": true,
+        "name": "FFmpeg",
+        "outputs": [
+          "encoded media",
+          "remuxed tracks",
+          "hash manifests"
+        ],
+        "source_indexes": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          49,
+          53
+        ]
+      },
+      {
+        "category": "media_inspection",
+        "id": "ffprobe",
+        "inputs": [
+          "media asset"
+        ],
+        "local_runnable": true,
+        "name": "ffprobe",
+        "outputs": [
+          "JSON stream, frame, packet and side-data observations"
+        ],
+        "source_indexes": [
+          13,
+          49
+        ]
+      },
+      {
+        "category": "video_encoding",
+        "id": "libvpx",
+        "inputs": [
+          "encoder-supported frame samples"
+        ],
+        "local_runnable": true,
+        "name": "libvpx",
+        "outputs": [
+          "VP8 or VP9 bitstream"
+        ],
+        "source_indexes": [
+          0,
+          1,
+          54
+        ]
+      },
+      {
+        "category": "video_encoding",
+        "id": "x264",
+        "inputs": [
+          "encoder-supported frame samples"
+        ],
+        "local_runnable": true,
+        "name": "x264",
+        "outputs": [
+          "H.264/AVC bitstream"
+        ],
+        "source_indexes": [
+          10,
+          32,
+          33
+        ]
+      },
+      {
+        "category": "video_encoding",
+        "id": "x265",
+        "inputs": [
+          "encoder-supported frame samples"
+        ],
+        "local_runnable": true,
+        "name": "x265",
+        "outputs": [
+          "H.265/HEVC bitstream"
+        ],
+        "source_indexes": [
+          55,
+          56
+        ]
+      },
+      {
+        "category": "game_media_authoring",
+        "id": "rad-bink",
+        "inputs": [
+          "supported video or image sequence",
+          "optional audio"
+        ],
+        "local_runnable": true,
+        "name": "RAD Video Tools Bink compressor and mixer",
+        "outputs": [
+          "Bink 1 or Bink 2 media",
+          "Bink audio tracks"
+        ],
+        "source_indexes": [
+          2,
+          50,
+          51,
+          52
+        ]
+      },
+      {
+        "category": "game_media_authoring",
+        "id": "sofdec",
+        "inputs": [
+          "video materials",
+          "optional audio and authored cue or subtitle data"
+        ],
+        "local_runnable": true,
+        "name": "CRI Sofdec2 Encoding Wizard",
+        "outputs": [
+          "CRI Sofdec USM movie"
+        ],
+        "source_indexes": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "category": "game_media_inspection",
+        "id": "wannacri",
+        "inputs": [
+          "authorized unencrypted USM",
+          "supported elementary VP9 input"
+        ],
+        "local_runnable": true,
+        "name": "WannaCRI",
+        "outputs": [
+          "extracted supported streams",
+          "limited USM output"
+        ],
+        "source_indexes": [
+          16,
+          25
+        ]
+      },
+      {
+        "category": "video_quality_assessment",
+        "id": "vmaf",
+        "inputs": [
+          "aligned reference frames",
+          "candidate frames",
+          "quality model"
+        ],
+        "local_runnable": true,
+        "name": "Netflix VMAF",
+        "outputs": [
+          "perceptual quality scores"
+        ],
+        "source_indexes": [
+          20,
+          21
+        ]
+      },
+      {
+        "category": "cloud_comparator",
+        "id": "google-video-ocr",
+        "inputs": [
+          "video submitted to the hosted service"
+        ],
+        "local_runnable": false,
+        "name": "Google Cloud Video Intelligence text detection",
+        "outputs": [
+          "recognized strings",
+          "temporal segments",
+          "time-coded rotated bounding boxes"
+        ],
+        "source_indexes": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "format_id": "image-video-text",
+  "name": "Video text",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://chromium.googlesource.com/webm/libvpx/%2B/refs/heads/main/LICENSE",
+    "https://chromium.googlesource.com/webm/libvpx/%2B/refs/heads/main/examples/vp9_lossless_encoder.c",
+    "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine",
+    "https://docs.blender.org/manual/en/4.2/compositing/types/tracking/plane_track_deform.html",
+    "https://docs.cloud.google.com/video-intelligence/docs/feature-text-detection",
+    "https://docs.cloud.google.com/video-intelligence/docs/reference/rest/v1/AnnotateVideoResponse",
+    "https://docs.opencv.org/4.x/d1/de0/tutorial_py_feature_homography.html",
+    "https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html",
+    "https://ffmpeg.org/doxygen/trunk/libavcodec_2bink_8c_source.html",
+    "https://ffmpeg.org/doxygen/trunk/libavformat_2bink_8c_source.html",
+    "https://ffmpeg.org/ffmpeg-codecs.html",
+    "https://ffmpeg.org/ffmpeg-formats.html",
+    "https://ffmpeg.org/ffmpeg.html",
+    "https://ffmpeg.org/ffprobe.html",
+    "https://game.criware.jp/manual/native/sofdec2/latest/crisofdec_tools_license.html",
+    "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_overview.html",
+    "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_usr_cmew_codec.html",
+    "https://github.com/Breakthrough/PySceneDetect",
+    "https://github.com/MCG-NKU/E2FGVI",
+    "https://github.com/MCG-NKU/E2FGVI/blob/master/LICENSE",
+    "https://github.com/Netflix/vmaf",
+    "https://github.com/Netflix/vmaf/blob/master/LICENSE",
+    "https://github.com/PaddlePaddle/PaddleOCR",
+    "https://github.com/advimman/lama",
+    "https://github.com/advimman/lama/blob/main/LICENSE",
+    "https://github.com/donmai-me/WannaCRI",
+    "https://github.com/facebookresearch/sam2",
+    "https://github.com/freetype/freetype/blob/master/LICENSE.TXT",
+    "https://github.com/harfbuzz/harfbuzz/blob/main/COPYING",
+    "https://github.com/hitachinsk/FGT",
+    "https://github.com/libass/libass",
+    "https://github.com/lixiaowen-xw/DiffuEraser",
+    "https://github.com/mirror/x264/blob/master/x264.c",
+    "https://github.com/mirror/x264/blob/master/x264.h",
+    "https://github.com/researchmm/STTN",
+    "https://github.com/researchmm/STTN/blob/master/LICENSE",
+    "https://github.com/sczhou/ProPainter",
+    "https://github.com/tesseract-ocr/tesseract",
+    "https://github.com/weijiawu/TransDETR",
+    "https://harfbuzz.github.io/what-does-harfbuzz-do.html",
+    "https://huggingface.co/PaddlePaddle/PP-OCRv5_server_det",
+    "https://huggingface.co/PaddlePaddle/PP-OCRv5_server_rec",
+    "https://huggingface.co/hitachinsk/FGT",
+    "https://huggingface.co/smartywu/big-lama",
+    "https://openaccess.thecvf.com/content/ICCV2023/papers/Zhou_ProPainter_Improving_Propagation_and_Transformer_for_Video_Inpainting_ICCV_2023_paper.pdf",
+    "https://opencv.org/license/",
+    "https://sourceforge.net/projects/videosubfinder/",
+    "https://unicode.org/reports/tr9/",
+    "https://www.blender.org/about/license/",
+    "https://www.ffmpeg.org/legal.html",
+    "https://www.radgametools.com/binkfaq.htm",
+    "https://www.radgametools.com/binkhcwb.htm",
+    "https://www.radgametools.com/binkhmab.htm",
+    "https://www.rfc-editor.org/rfc/rfc9043",
+    "https://www.webmproject.org/about/faq/",
+    "https://x265.readthedocs.io/en/master/introduction.html",
+    "https://x265.readthedocs.io/en/release_4.1/lossless.html"
+  ]
+}

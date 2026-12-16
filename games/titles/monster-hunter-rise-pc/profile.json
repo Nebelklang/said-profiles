@@ -1,0 +1,435 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "event_list_example": "natives/stm/sound/asset/dialouge/npc_chatvoice/eventlist/dialogue_npc_chat.wel.11",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhr"
+        ],
+        "status": "source_supported"
+      },
+      "fictional_voice_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhr",
+          "rise-sound-team"
+        ],
+        "status": "inference"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhr"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "art-x-mhl": {
+          "path_suffix_token": "fc"
+        },
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        }
+      },
+      "note": "The fc suffix to Monster Hunter Language mapping is an inference from the third cataloged set and Capcom's three-option description.",
+      "path_groups": [
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".bnk.2.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/event/evc0001/npc001_00_00/evc0001_npc001_00_00_face_p00.motlist.528",
+            "natives/stm/player/face_mot/*.motlist.528"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhr"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/event/**/*.msg.539100710",
+            "natives/stm/npc/message/**/*.msg.539100710"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-mhr"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            539100710
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/event/**/*.msg.539100710",
+            "natives/stm/npc/message/**/*.msg.539100710"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhr"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "note": "Logo resource example. Prerendered dialogue video inventory remains unknown.",
+          "paths": [
+            "natives/stm/movie/re_logo_animation_nsw.mov.1.stm"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhr"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1446780",
+        "paths-mhr"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-mhr",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1446780"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "MHR_STM_Release"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Sunbreak extends the event and UI resource inventory, with an observed separate system_mr message branch."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-mhr",
+          "rise-win-manual"
+        ],
+        "status": "source_supported"
+      },
+      "id": "sunbreak-dlc",
+      "resource_overrides": {
+        "text_path": "natives/stm/message/system_mr/*.msg.539100710"
+      }
+    },
+    {
+      "differences": {
+        "note": "Xbox Play Anywhere includes a Windows PC edition. The shared Steam path catalog does not establish Microsoft Store resource parity."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "microsoft-rise"
+        ],
+        "status": "source_supported"
+      },
+      "id": "microsoft-store-windows",
+      "platform": "pc-windows",
+      "resource_overrides": null,
+      "store": "microsoft-store",
+      "store_product_id": "9N1VP8WDQK4D"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/MHR_STM_Release.list"
+      },
+      {
+        "url": "https://game.capcom.com/manual/Multi-Platform/en/windows/page/4/4"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/monster-hunter-rise/9N1VP8WDQK4D"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1446780/?l=english&cc=us"
+      },
+      {
+        "url": "https://news.capcomusa.com/2021/03/03/monster-hunter-rise-interview-with-the-sound-team/"
+      },
+      {
+        "url": "https://www.capcom-support.com/hc/en-us/articles/5730199229724-Monster-Hunter-Rise-Supported-languages-for-North-American-version-Steam"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "source_refs": [
+        "rise-capcom-steam-languages",
+        "rise-win-manual"
+      ],
+      "status": "source_supported"
+    },
+    "independent_text_voice": true,
+    "mechanism": "title_menu_options_language_text_and_voice"
+  },
+  "locales": {
+    "additional_voice_options": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "rise-sound-team"
+          ],
+          "status": "source_supported"
+        },
+        "label": "Monster Hunter Language",
+        "locale": "art-x-mhl"
+      }
+    ],
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1446780"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "es-419"
+    ],
+    "switching": "title_menu_options_language_text_and_voice",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "ja",
+      "art-x-mhl"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1446780"
+      ],
+      "status": "inference"
+    },
+    "non_destructive": null,
+    "note": "Steam advertises online co-op. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "monster-hunter-rise-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "microsoft-rise",
+      "url": "https://www.xbox.com/en-us/games/store/monster-hunter-rise/9N1VP8WDQK4D"
+    },
+    {
+      "id": "paths-mhr",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/MHR_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "rise-capcom-steam-languages",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/5730199229724-Monster-Hunter-Rise-Supported-languages-for-North-American-version-Steam"
+    },
+    {
+      "id": "rise-sound-team",
+      "url": "https://news.capcomusa.com/2021/03/03/monster-hunter-rise-interview-with-the-sound-team/"
+    },
+    {
+      "id": "rise-win-manual",
+      "url": "https://game.capcom.com/manual/Multi-Platform/en/windows/page/4/4"
+    },
+    {
+      "id": "steam-1446780",
+      "url": "https://store.steampowered.com/app/1446780/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Monster Hunter Rise",
+    "game_id": "monster-hunter-rise",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam",
+      "microsoft-store"
+    ]
+  }
+}

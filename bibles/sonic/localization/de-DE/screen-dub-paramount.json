@@ -1,0 +1,188 @@
+{
+  "entries": [
+    {
+      "channel": "official_film_synopsis",
+      "check": {
+        "kind": "contains",
+        "value": "Green Hills"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-green-hills-town-de-screen-dub-paramount",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-paramount",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "screen-paramount-2"
+      },
+      "scope": {
+        "continuities": [
+          "paramount"
+        ],
+        "works": [
+          "screen-paramount-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.paramount.de/sonic-the-hedgehog-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sonic:green-hills-town",
+        "type": "term"
+      },
+      "target": "Green Hills"
+    },
+    {
+      "channel": "official_film_synopsis",
+      "check": {
+        "kind": "contains",
+        "value": "Dr. Robotnik"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-eggman-name-de-screen-dub-paramount",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-paramount",
+      "overrides": [
+        {
+          "reason": "work_or_medium_specific_rendering",
+          "target_id": "loc-eggman-name-de-game-l10n"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "paramount"
+        ],
+        "works": [
+          "screen-paramount-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.paramount.de/sonic-the-hedgehog-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sonic:eggman-name",
+        "type": "term"
+      },
+      "target": "Dr. Robotnik",
+      "text_en": "A medium-specific naming observation for the film counterpart; it does not merge the game and film characters."
+    },
+    {
+      "channel": "official_film_synopsis",
+      "check": {
+        "kind": "contains",
+        "value": "Sonic"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-sonic-name-de-screen-dub-paramount",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-paramount",
+      "scope": {
+        "continuities": [
+          "paramount"
+        ],
+        "works": [
+          "screen-paramount-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.paramount.de/sonic-the-hedgehog-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sonic:sonic-name",
+        "type": "term"
+      },
+      "target": "Sonic"
+    },
+    {
+      "channel": "official_film_synopsis",
+      "check": {
+        "kind": "contains",
+        "value": "Tails"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-tails-name-de-screen-dub-paramount",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-paramount",
+      "scope": {
+        "continuities": [
+          "paramount"
+        ],
+        "works": [
+          "screen-paramount-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.paramount.de/sonic-the-hedgehog-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sonic:tails-name",
+        "type": "term"
+      },
+      "target": "Tails"
+    },
+    {
+      "channel": "official_film_synopsis",
+      "check": {
+        "kind": "contains",
+        "value": "Knuckles"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-knuckles-name-de-screen-dub-paramount",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-paramount",
+      "scope": {
+        "continuities": [
+          "paramount"
+        ],
+        "works": [
+          "screen-paramount-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.paramount.de/sonic-the-hedgehog-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sonic:knuckles-name",
+        "type": "term"
+      },
+      "target": "Knuckles"
+    }
+  ],
+  "layer": {
+    "id": "localization-de-DE-screen-dub-paramount",
+    "level": "localization_line",
+    "parents": [
+      "franchise-sonic"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "sonic",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-paramount"
+    }
+  },
+  "localization_line": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub-paramount",
+    "locale": "de-DE",
+    "source": {
+      "url": "https://www.paramount.de/sonic-the-hedgehog"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

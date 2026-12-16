@@ -1,0 +1,169 @@
+{
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ox-steam",
+        "ox-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "OXENFREE.exe",
+      "OXENFREE_Data/StreamingAssets/AssetBundles/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "388880"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "388881"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate subtitle matrix, 30+ languages"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ox-press"
+        ]
+      },
+      "id": "netflix-mobile",
+      "platforms": [
+        "android",
+        "ios"
+      ]
+    }
+  ],
+  "engine_binding": {
+    "bundle_root": "OXENFREE_Data/StreamingAssets/AssetBundles/",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ox-depot"
+      ]
+    },
+    "serialized_asset_paths": [
+      "OXENFREE_Data/sharedassets*.assets",
+      "OXENFREE_Data/sharedassets*.resource"
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "ox-depot",
+        "url": "https://steamdb.info/depot/388881/"
+      },
+      {
+        "ref": "ox-news",
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Oxenfree&appids=388880&enddate=1616980241&feed=steam_community_announcements"
+      },
+      {
+        "ref": "ox-patch",
+        "url": "https://nightschoolstudio.com/oxenfree-3-2-patch-notes/"
+      },
+      {
+        "ref": "ox-press",
+        "url": "https://nightschoolstudio.com/press-kit/oxenfree-press-kit/"
+      },
+      {
+        "ref": "ox-steam",
+        "url": "https://store.steampowered.com/app/388880/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ox-steam"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ox-news"
+        ]
+      },
+      "mechanism": "in_game",
+      "menu": [
+        "Options",
+        "Language"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ru",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "oxenfree-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ox-depot",
+      "url": "https://steamdb.info/depot/388881/"
+    },
+    {
+      "id": "ox-news",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Oxenfree&appids=388880&enddate=1616980241&feed=steam_community_announcements"
+    },
+    {
+      "id": "ox-patch",
+      "url": "https://nightschoolstudio.com/oxenfree-3-2-patch-notes/"
+    },
+    {
+      "id": "ox-press",
+      "url": "https://nightschoolstudio.com/press-kit/oxenfree-press-kit/"
+    },
+    {
+      "id": "ox-steam",
+      "url": "https://store.steampowered.com/app/388880/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Oxenfree",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ox-steam",
+        "ox-press",
+        "ox-patch"
+      ]
+    },
+    "game_id": "oxenfree",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

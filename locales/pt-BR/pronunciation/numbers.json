@@ -1,0 +1,644 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "integer_quantity",
+        "examples": [
+          {
+            "spoken": "vinte e uma vidas",
+            "written": "21 vidas"
+          },
+          {
+            "spoken": "duzentas e duas moedas",
+            "written": "202 moedas"
+          },
+          {
+            "spoken": "mil e vinte e três itens",
+            "written": "1.023 itens"
+          }
+        ],
+        "rule": "Use cardinal words and retain noun gender in the relevant groups."
+      },
+      "id": "pt-br-number-cardinal",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "condition": "integer_100_or_101_199",
+        "examples": [
+          {
+            "spoken": "cem",
+            "written": "100"
+          },
+          {
+            "spoken": "cento e um",
+            "written": "101"
+          }
+        ],
+        "rule": "Use the exact hundred form at 100 and the combining form above 100."
+      },
+      "id": "pt-br-number-hundred",
+      "source": {
+        "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf#page=91"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "pt_br_grouping",
+        "examples": [
+          {
+            "spoken": "mil duzentos e trinta e quatro",
+            "written": "1.234"
+          },
+          {
+            "spoken": "um milhão",
+            "written": "1.000.000"
+          }
+        ],
+        "rule": "Parse dots only as group separators in typed pt-BR quantities."
+      },
+      "id": "pt-br-number-thousands",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "integer_scale",
+        "examples": [
+          {
+            "spoken": "dois milhões de créditos",
+            "written": "2.000.000 de créditos"
+          },
+          {
+            "spoken": "um bilhão",
+            "written": "1.000.000.000"
+          }
+        ],
+        "rule": "Agree with the long unit count and insert de before a counted noun after an exact million multiple."
+      },
+      "id": "pt-br-number-large-scales",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "decimal_quantity",
+        "examples": [
+          {
+            "spoken": "três vírgula cinco",
+            "written": "3,5"
+          },
+          {
+            "spoken": "zero vírgula zero cinco",
+            "written": "0,05"
+          },
+          {
+            "spoken": "menos dois vírgula cinco",
+            "written": "−2,5"
+          }
+        ],
+        "rule": "Use vírgula. Retain leading fractional zeros through digit-by-digit reading where precision matters."
+      },
+      "id": "pt-br-number-decimal",
+      "source": {
+        "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/si_versao_final.pdf#page=134"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "scientific_notation",
+        "examples": [
+          {
+            "spoken": "um vírgula dois vezes dez elevado a menos três",
+            "written": "1,2 × 10⁻³"
+          }
+        ],
+        "rule": "Read the multiplier and the signed exponent."
+      },
+      "id": "pt-br-number-scientific",
+      "source": {
+        "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/si_versao_final.pdf#page=134"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "condition": "ordinal_marker",
+        "examples": [
+          {
+            "spoken": "primeiro lugar",
+            "written": "1º lugar"
+          },
+          {
+            "spoken": "segunda fase",
+            "written": "2ª fase"
+          },
+          {
+            "spoken": "vigésima primeira rodada",
+            "written": "21ª rodada"
+          }
+        ]
+      },
+      "id": "pt-br-number-ordinal",
+      "source": {
+        "url": "https://sme.goiania.go.gov.br/conexaoescola/ensino_fundamental/numeros-ordinais/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "fraction_quantity",
+        "examples": [
+          {
+            "spoken": "um meio",
+            "written": "1/2"
+          },
+          {
+            "spoken": "três quartos",
+            "written": "3/4"
+          },
+          {
+            "spoken": "sete doze avos",
+            "written": "7/12"
+          }
+        ],
+        "rule": "Use conventional common denominator forms or avos for larger denominators."
+      },
+      "id": "pt-br-number-fraction",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "condition": "pt_br_calendar_date",
+        "examples": [
+          {
+            "spoken": "primeiro de maio de dois mil e vinte e seis",
+            "written": "01/05/2026"
+          },
+          {
+            "spoken": "oito de dezembro de dois mil e vinte e seis",
+            "written": "08/12/2026"
+          }
+        ],
+        "rule": "Use day, month and year. Read day 1 as an ordinal."
+      },
+      "id": "pt-br-number-date",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "calendar_year",
+        "examples": [
+          {
+            "spoken": "mil novecentos e noventa e oito",
+            "written": "1998"
+          },
+          {
+            "spoken": "dois mil e vinte e seis",
+            "written": "2026"
+          }
+        ],
+        "rule": "Use a cardinal, including for four-digit years."
+      },
+      "id": "pt-br-number-year",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/numeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "clock_time",
+        "examples": [
+          {
+            "spoken": "uma hora",
+            "written": "01:00"
+          },
+          {
+            "spoken": "duas horas e cinco minutos",
+            "written": "02:05"
+          },
+          {
+            "spoken": "dezoito horas e trinta minutos",
+            "written": "18h30"
+          }
+        ],
+        "rule": "Use hour and minute, with feminine agreement. A zero minute can be silent."
+      },
+      "id": "pt-br-number-clock",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/hora"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "conversational_clock",
+        "examples": [
+          {
+            "spoken": "nove e meia",
+            "written": "09:30"
+          },
+          {
+            "spoken": "meio-dia",
+            "written": "12:00"
+          },
+          {
+            "spoken": "meia-noite",
+            "written": "00:00"
+          }
+        ],
+        "rule": "Use conventional half-hour and day-boundary forms where suitable."
+      },
+      "id": "pt-br-number-clock-idioms",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/hora"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "elapsed_time",
+        "examples": [
+          {
+            "spoken": "uma hora e dois minutos",
+            "written": "1h02min"
+          },
+          {
+            "spoken": "um minuto e dois segundos",
+            "written": "01:02"
+          },
+          {
+            "spoken": "quinhentos milissegundos",
+            "written": "500 ms"
+          }
+        ],
+        "rule": "Use explicitly typed elapsed units."
+      },
+      "id": "pt-br-number-duration",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/hora"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "currency_amount",
+        "examples": [
+          {
+            "spoken": "um real e um centavo",
+            "written": "R$ 1,01"
+          },
+          {
+            "spoken": "cinquenta centavos",
+            "written": "R$ 0,50"
+          },
+          {
+            "spoken": "doze dólares americanos",
+            "written": "US$ 12,00"
+          },
+          {
+            "spoken": "dois euros e cinquenta centavos de euro",
+            "written": "€ 2,50"
+          }
+        ],
+        "rule": "Read the named major and minor units with agreement."
+      },
+      "id": "pt-br-number-currency",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/dinheiro"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "measurement",
+        "examples": [
+          {
+            "spoken": "um quilômetro",
+            "written": "1 km"
+          },
+          {
+            "spoken": "dois quilogramas",
+            "written": "2 kg"
+          },
+          {
+            "spoken": "dois vírgula cinco metros",
+            "written": "2,5 m"
+          },
+          {
+            "spoken": "duas horas",
+            "written": "2 h"
+          },
+          {
+            "spoken": "noventa quilômetros por hora",
+            "written": "90 km/h"
+          },
+          {
+            "spoken": "vinte graus Celsius",
+            "written": "20 °C"
+          },
+          {
+            "spoken": "quatro metros quadrados",
+            "written": "4 m²"
+          },
+          {
+            "spoken": "sessenta hertz",
+            "written": "60 Hz"
+          },
+          {
+            "spoken": "dois volts",
+            "written": "2 V"
+          }
+        ],
+        "rule": "Expand the typed case-sensitive unit."
+      },
+      "id": "pt-br-number-unit",
+      "source": {
+        "url": "https://www.ipem.sp.gov.br/index.php/cidadao/conceitos-metrologia-e-qualidade"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "data_size_or_rate",
+        "examples": [
+          {
+            "spoken": "dezesseis gigabytes",
+            "written": "16 GB"
+          },
+          {
+            "spoken": "cem megabits por segundo",
+            "written": "100 Mb/s"
+          },
+          {
+            "spoken": "um gibibyte",
+            "written": "1 GiB"
+          }
+        ],
+        "rule": "Distinguish byte and bit and preserve the written prefix."
+      },
+      "id": "pt-br-number-data-rate",
+      "source": {
+        "url": "https://webstore.iec.ch/en/publication/87379"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "condition": "percent_quantity",
+        "examples": [
+          {
+            "spoken": "vinte e cinco por cento",
+            "written": "25%"
+          },
+          {
+            "spoken": "zero vírgula cinco por cento",
+            "written": "0,5%"
+          }
+        ],
+        "rule": "Read % as por cento."
+      },
+      "id": "pt-br-number-percent",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/porcentagem"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "difference_in_percentages",
+        "examples": [
+          {
+            "spoken": "dois pontos percentuais",
+            "written": "2 p.p."
+          }
+        ],
+        "rule": "Expand p.p. only when the semantic unit is percentage points."
+      },
+      "id": "pt-br-number-percentage-points",
+      "source": {
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/porcentagem"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "confirmed_title_installment",
+        "examples": [
+          {
+            "spoken": "fáinal fêntasi sete",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "fáinal fêntasi catorze",
+            "written": "Final Fantasy XIV"
+          }
+        ],
+        "rule": "Read a cardinal in a registered title unless its spoken naming convention overrides the numeral."
+      },
+      "id": "pt-br-number-roman-title",
+      "source": {
+        "url": "https://blog.br.playstation.com/?p=112396"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "condition": "regnal_name",
+        "examples": [
+          {
+            "spoken": "rei Carlos terceiro",
+            "written": "Rei Carlos III"
+          },
+          {
+            "spoken": "Luís catorze",
+            "written": "Luís XIV"
+          }
+        ],
+        "rule": "Read I through X as ordinals and XI and above as cardinals for the regnal-name convention."
+      },
+      "id": "pt-br-number-roman-rank",
+      "source": {
+        "url": "https://www12.senado.leg.br/institucional/estrutura/SF/OAS/CONLEG/arquivos/manuais/manual-de-elaboracao-de-textos#page=27"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "semantic_version_core",
+        "examples": [
+          {
+            "spoken": "um ponto zero ponto dois",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "dois ponto dez ponto zero",
+            "written": "2.10.0"
+          }
+        ],
+        "rule": "Read each component as an integer separated by ponto."
+      },
+      "id": "pt-br-number-version",
+      "source": {
+        "url": "https://semver.org/lang/pt-BR/spec/v2.0.0.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "semantic_version_suffix",
+        "examples": [
+          {
+            "spoken": "um ponto zero ponto dois hífen bêta ponto um",
+            "written": "1.0.2-beta.1"
+          },
+          {
+            "spoken": "um ponto zero ponto dois mais cinco",
+            "written": "1.0.2+5"
+          }
+        ]
+      },
+      "id": "pt-br-number-version-suffix",
+      "source": {
+        "url": "https://semver.org/lang/pt-BR/spec/v2.0.0.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "competitive_score",
+        "examples": [
+          {
+            "spoken": "três a um",
+            "written": "3:1"
+          },
+          {
+            "spoken": "zero a zero",
+            "written": "0–0"
+          }
+        ],
+        "rule": "Read a between team totals in display order."
+      },
+      "id": "pt-br-number-score",
+      "source": {
+        "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/esportes/audio/2026-11/brasileirao-palmeiras-joga-contra-o-remo-cruzeiro-enfrenta-o-bahia"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "digit_identifier",
+        "examples": [
+          {
+            "spoken": "zero zero quatro dois",
+            "written": "0042"
+          },
+          {
+            "spoken": "um seis zero",
+            "written": "160"
+          }
+        ]
+      },
+      "id": "pt-br-number-identifier",
+      "source": {
+        "url": "https://www.al.sp.gov.br/arquivos/documentacao/estudos-e-manuais/ManualRA.pdf#page=91"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "numeric_ratio",
+        "examples": [
+          {
+            "spoken": "três para um",
+            "written": "3:1"
+          }
+        ],
+        "rule": "Use para between terms in a typed ratio."
+      },
+      "id": "pt-br-number-ratio",
+      "source": {
+        "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/si_versao_final.pdf#page=134"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "numeric_interval",
+        "examples": [
+          {
+            "spoken": "três a cinco",
+            "written": "3–5"
+          },
+          {
+            "spoken": "menos cinco a menos um",
+            "written": "−5 a −1"
+          }
+        ],
+        "rule": "Use a between limits. A negative sign belongs to its number."
+      },
+      "id": "pt-br-number-range",
+      "source": {
+        "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/si_versao_final.pdf#page=134"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "condition": "arithmetic_product",
+        "examples": [
+          {
+            "spoken": "três vezes quatro",
+            "written": "3 × 4"
+          }
+        ],
+        "rule": "Use vezes in arithmetic."
+      },
+      "id": "pt-br-number-multiplication",
+      "source": {
+        "url": "https://sme.goiania.go.gov.br/conexaoescola/eaja/matematica-situacoes-problemas-envolvendo-adicao-subtracao-e-multiplicacao/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "condition": "screen_or_object_dimensions",
+        "examples": [
+          {
+            "spoken": "mil novecentos e vinte por mil e oitenta",
+            "written": "1920×1080"
+          },
+          {
+            "spoken": "cinco por sete centímetros",
+            "written": "5 × 7 cm"
+          }
+        ],
+        "rule": "Use por between dimensions."
+      },
+      "id": "pt-br-number-dimensions",
+      "source": {
+        "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/si_versao_final.pdf#page=134"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "pt-BR",
+  "schema": "said.locale.pronunciation.v1"
+}

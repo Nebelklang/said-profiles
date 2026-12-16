@@ -1,0 +1,118 @@
+{
+  "build_identity": {
+    "engine_marker": "UnityPlayer.dll",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "beat-depot"
+    },
+    "required_relative_paths": [
+      "Beat Saber.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "620980"
+      },
+      {
+        "depot_id": "620981",
+        "source": "steam_depot_manifest",
+        "value": "2764976676560597127"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PS VR and PS VR2 variants"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "beat-console"
+      },
+      "id": "playstation-vr",
+      "platforms": [
+        "ps4",
+        "ps5"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "beat-bsmg",
+        "url": "https://bsmg.wiki/modding/pc/setup.html"
+      },
+      {
+        "ref": "beat-console",
+        "url": "https://beatsaber.com/faq.html"
+      },
+      {
+        "ref": "beat-depot",
+        "url": "https://steamdb.info/depot/620981/"
+      },
+      {
+        "ref": "beat-store",
+        "url": "https://store.steampowered.com/app/620980/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "beat-store"
+    },
+    "store_audio": "same_as_text",
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "ja",
+      "ko"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": "beat-bsmg"
+    },
+    "strategy": "bsipa_runtime_plugin"
+  },
+  "profile_id": "beat-saber-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "beat-bsmg",
+      "url": "https://bsmg.wiki/modding/pc/setup.html"
+    },
+    {
+      "id": "beat-console",
+      "url": "https://beatsaber.com/faq.html"
+    },
+    {
+      "id": "beat-depot",
+      "url": "https://steamdb.info/depot/620981/"
+    },
+    {
+      "id": "beat-store",
+      "url": "https://store.steampowered.com/app/620980/"
+    }
+  ],
+  "title": {
+    "display_name": "Beat Saber",
+    "game_id": "beat-saber",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

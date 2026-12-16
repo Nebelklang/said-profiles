@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "cayne-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "532840",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-cayne-steam-532840",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "cayne"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/532840/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-cayne-steam-532840",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cayne-fact-timeline",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cayne"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/532840/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "timeline",
+        "type": "term"
+      },
+      "text_en": "Hadley is nine months pregnant when she wakes in the medical facility."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cayne-fact-threat",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cayne"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/532840/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "threat",
+        "type": "term"
+      },
+      "text_en": "The people holding Hadley want her unborn child."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "cayne",
+    "level": "work",
+    "parents": [
+      "cayne-setting",
+      "cayne-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/532840/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "cayne-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "cayne-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/532840/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "CAYNE (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "stasis"
+    ],
+    "id": "cayne",
+    "lines": [
+      "cayne-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/532840/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/532840/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "CAYNE",
+    "year": 2017
+  }
+}

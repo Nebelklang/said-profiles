@@ -1,0 +1,181 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "war-of-chosen-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "593380",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-war-of-chosen-steam-593380",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "war-of-chosen"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/593380/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-war-of-chosen-steam-593380",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "war-of-chosen-fact-capture",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "war-of-chosen"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/xcom-2-war-of-the-chosen/C1XFQQN4P57J"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "capture",
+        "type": "term"
+      },
+      "text_en": "The Chosen want to recapture the Commander."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "war-of-chosen-fact-factions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "war-of-chosen"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/593380/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "factions",
+        "type": "term"
+      },
+      "text_en": "Three resistance factions have contrasting philosophies."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "war-of-chosen-fact-spectre",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "war-of-chosen"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/593380/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "spectre",
+        "type": "term"
+      },
+      "text_en": "The Spectre creates dark copies of XCOM personnel."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "war-of-chosen-fact-bonds",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "war-of-chosen"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/593380/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "bonds",
+        "type": "term"
+      },
+      "text_en": "Compatible squad members can form bonds."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "war-of-chosen",
+    "level": "work",
+    "parents": [
+      "war-of-chosen-setting",
+      "war-of-chosen-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/593380/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "war-of-chosen-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "war-of-chosen-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/593380/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "XCOM 2: War of the Chosen (Steam)",
+        "year": 2018
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "xcom-2",
+    "franchises": [
+      "xcom"
+    ],
+    "id": "war-of-chosen",
+    "lines": [
+      "war-of-chosen-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/593380/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://news.xbox.com/en-us/2017/08/26/next-week-on-xbox-new-games-august-28-september-3/"
+    },
+    "status": "confirmed",
+    "title_en": "XCOM 2: War of the Chosen",
+    "work_type": "story_expansion",
+    "year": 2017
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "blacklist-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "235600",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-blacklist-steam-235600",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "blacklist"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/235600/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-blacklist-steam-235600",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "blacklist-fact-threat",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "blacklist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/235600/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "threat",
+        "type": "term"
+      },
+      "text_en": "The Engineers launch an escalating series of attacks called the Blacklist."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "blacklist-fact-team",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "blacklist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/235600/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "team",
+        "type": "term"
+      },
+      "text_en": "Sam forms Fourth Echelon with Grim, Isaac Briggs and Charlie Cole."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "blacklist-fact-role",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "blacklist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/235600/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "role",
+        "type": "term"
+      },
+      "text_en": "Grim manages technical operations while Cole is the hacker."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "blacklist-fact-base",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "blacklist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/235600/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "base",
+        "type": "term"
+      },
+      "text_en": "The team operates from a converted aircraft named Paladin."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "blacklist",
+    "level": "work",
+    "parents": [
+      "blacklist-setting",
+      "blacklist-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/235600/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "blacklist-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "blacklist-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/235600/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Tom Clancy’s Splinter Cell: Blacklist (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "splinter-cell"
+    ],
+    "id": "blacklist",
+    "lines": [
+      "blacklist-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/235600/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/235600/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Tom Clancy’s Splinter Cell: Blacklist",
+    "year": 2013
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "localization_handle_and_voicemeta_lsf_to_wem_filename",
+      "container": "Wwise WEM in LSPK (.pak)",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bg3-import",
+          "depot-bg3"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "Wwise WEM in LSPK (.pak)",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-bg3",
+              "bg3-import"
+            ]
+          },
+          "paths": [
+            "Data/Localization/Voice.pak",
+            "Data/Localization/VoiceMeta.pak"
+          ]
+        }
+      },
+      "note": "VoiceMeta LSF resources join audio filenames to dialogue IDs. The importer documents the virtual Gustav English Soundbanks path. Patch content can override earlier resources.",
+      "paths": [
+        "Data/Localization/"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "English animation PAK",
+          "paths": [
+            "Data/Localization/English_Animations.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-bg3"
+        ]
+      },
+      "note": "Documented archive label. Exact facial animation layout and per-line binding remain unverified."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "LOCA in LSPK (.pak)",
+          "paths": [
+            "Data/Localization/English.pak",
+            "Data/Localization/Japanese/Japanese.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bg3-import",
+          "depot-bg3"
+        ]
+      },
+      "note": "Dialogue handles bind localized display text. Resolve from the dialogue node and active language."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "LOCA in LSPK (.pak)",
+          "paths": [
+            "Data/Localization/English.pak",
+            "Data/Localization/Japanese/Japanese.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-bg3",
+          "bg3-import",
+          "lslib"
+        ]
+      },
+      "note": "The archive contains per-language LOCA resources, addressable by localization handle."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "Gustav_Video PAK",
+          "paths": [
+            "Data/Gustav_Video.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-bg3"
+        ]
+      },
+      "note": "Outer container is documented. Embedded audio and video format remain unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-bg3"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "Data/Gustav.pak",
+      "Data/GustavX.pak"
+    ],
+    "store_app_id": "1086940"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/maxkagamine/Serifu.org/blob/master/Serifu.Importer.Generic/README_BG3.md"
+      },
+      {
+        "url": "https://docs.baldursgate3.game/index.php?title=Adding_Localisation"
+      },
+      {
+        "url": "https://steamdb.info/depot/1086941/"
+      },
+      {
+        "url": "https://github.com/Norbyte/lslib"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1086940/?l=english&cc=us"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:divinity",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bg3-import",
+          "depot-bg3"
+        ]
+      },
+      "id": "voice-meta-binding",
+      "severity": "medium",
+      "summary": "The English VoiceMeta PAK maps dialogue IDs to recorded filenames."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-bg3"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "tr",
+      "pt-BR",
+      "it",
+      "es-419",
+      "zh-Hant",
+      "uk",
+      "ko",
+      "ja"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "tr",
+      "pt-BR",
+      "it",
+      "es-419",
+      "zh-Hant",
+      "uk",
+      "ko",
+      "ja"
+    ],
+    "switching": "Use the Steam game language property when exposed. The Windows storefront lists English as the sole full-audio locale.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-language",
+        "steam-bg3"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "tr",
+      "pt-BR",
+      "it",
+      "es-419",
+      "zh-Hant",
+      "uk",
+      "ko",
+      "ja"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-bg3",
+        "bg3-loc"
+      ]
+    },
+    "note": "Online co-op features. First-party toolkit localization docs are applicable to authoring; this profile covers offline assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "baldurs-gate-3-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bg3-import",
+      "url": "https://github.com/maxkagamine/Serifu.org/blob/master/Serifu.Importer.Generic/README_BG3.md"
+    },
+    {
+      "id": "bg3-loc",
+      "url": "https://docs.baldursgate3.game/index.php?title=Adding_Localisation"
+    },
+    {
+      "id": "depot-bg3",
+      "url": "https://steamdb.info/depot/1086941/"
+    },
+    {
+      "id": "lslib",
+      "url": "https://github.com/Norbyte/lslib"
+    },
+    {
+      "id": "steam-bg3",
+      "url": "https://store.steampowered.com/app/1086940/?l=english&cc=us"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Baldur's Gate 3",
+    "edition": "Retail (Steam Windows)",
+    "game_id": "baldurs-gate-3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "source_refs": [
+      "steam-bg3"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "raging-loop-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "648100",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-raging-loop-steam-648100",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "raging-loop"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/648100/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-raging-loop-steam-648100",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raging-loop-fact-travel",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raging-loop"
+        ]
+      },
+      "source": {
+        "url": "https://www.kemco.jp/sp/games/rl/ja/story.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "travel",
+        "type": "term"
+      },
+      "text_en": "Haruaki loses his way during a motorcycle trip."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raging-loop-fact-rescue",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raging-loop"
+        ]
+      },
+      "source": {
+        "url": "https://www.kemco.jp/sp/games/rl/ja/story.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rescue",
+        "type": "term"
+      },
+      "text_en": "A young woman rescues him and invites him to a gathering."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raging-loop-fact-loop",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raging-loop"
+        ]
+      },
+      "source": {
+        "url": "https://www.kemco.jp/sp/games/rl/ja/story.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "loop",
+        "type": "term"
+      },
+      "text_en": "After dying he returns to the first night of his journey."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raging-loop-fact-change",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raging-loop"
+        ]
+      },
+      "source": {
+        "url": "https://www.kemco.jp/sp/games/rl/ja/story.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "change",
+        "type": "term"
+      },
+      "text_en": "On returning to the settlement he avoids the encounter that killed him."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raging-loop-fact-barrier",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raging-loop"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/648100/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "barrier",
+        "type": "term"
+      },
+      "text_en": "Mist prevents the inhabitants from leaving Yasumizu."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "raging-loop",
+    "level": "work",
+    "parents": [
+      "raging-loop-setting",
+      "raging-loop-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.kemco.jp/sp/games/rl/ja/story.html"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "raging-loop-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "raging-loop-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/648100/"
+        },
+        "status": "confirmed",
+        "title_en": "Raging Loop (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "raging-loop"
+    ],
+    "id": "raging-loop",
+    "lines": [
+      "raging-loop-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.kemco.jp/sp/games/rl/ja/story.html"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.kemco.jp/sp/games/rl/ja/story.html"
+    },
+    "status": "confirmed",
+    "title_en": "Raging Loop",
+    "year": 2017
+  }
+}

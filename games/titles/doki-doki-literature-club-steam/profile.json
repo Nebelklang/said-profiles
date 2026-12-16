@@ -1,0 +1,413 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "archive_member",
+      "containers": null,
+      "evidence": {
+        "additional_sources": [
+          "ddlc-store"
+        ],
+        "claim_status": "source_supported",
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "ddlc-depot",
+        "sources": [
+          "ddlc-depot",
+          "ddlc-ost",
+          "ddlc-credits"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "rpa",
+          "member_paths": [
+            "credits.ogg"
+          ],
+          "paths": [
+            "game/audio.rpa"
+          ]
+        }
+      },
+      "note": "Steam marks English Full Audio and the depot lists game/audio.rpa. Those records leave the type, coverage and location of any dialogue speech unresolved.",
+      "scope": "credits_vocals"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "additional_sources": [
+          "ddlc-depot"
+        ],
+        "claim_status": "unverified",
+        "source": "ddlc-store",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "binding": "script_dialogue",
+      "containers": null,
+      "evidence": {
+        "claim_status": "source_supported",
+        "source": "ddlc-store",
+        "sources": [
+          "ddlc-store",
+          "ddlc-template"
+        ]
+      },
+      "note": "Steam marks English subtitle support. Its physical caption representation remains open."
+    },
+    "text": {
+      "addressing": null,
+      "containers": [
+        {
+          "format": "rpa",
+          "paths": [
+            "game/scripts.rpa"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "ddlc-manual",
+          "ren-build"
+        ],
+        "claim_status": "source_supported",
+        "evidence": "inference",
+        "source": "ddlc-depot",
+        "sources": [
+          "ddlc-depot",
+          "ddlc-rpa"
+        ]
+      },
+      "note": "The archive role follows from its name and the documented engine. Individual script members and version are open."
+    },
+    "video_with_audio": {
+      "containers": null,
+      "evidence": {
+        "additional_sources": [
+          "ddlc-depot"
+        ],
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "ddlc-store",
+        "sources": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "additional_sources": [
+        "ddlc-version",
+        "ddlc-steam-version"
+      ],
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": "ddlc-depot",
+      "sources": [
+        "ddlc-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "The version is the publisher's documented release label, also shown for the cited Steam update. The path and rounded-size sample is from the displayed manifest dated 2018-04-15.",
+    "required_relative_paths": [
+      "DDLC.exe",
+      "game/scripts.rpa",
+      "game/audio.rpa"
+    ],
+    "size_patterns": [
+      {
+        "approximate_display_size": "2.58 MiB",
+        "path": "game/scripts.rpa"
+      },
+      {
+        "approximate_display_size": "62.64 MiB",
+        "path": "game/audio.rpa"
+      }
+    ],
+    "version_markers": [
+      {
+        "source": "ddlc-steam-version",
+        "value": "1.1.1"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate PC and console release. Its game data is outside the original release's profile."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ddlc-plus"
+        ]
+      },
+      "id": "plus"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "additional_sources": [
+        "ddlc-manual"
+      ],
+      "claim_status": "source_supported",
+      "source": "ddlc-store",
+      "sources": [
+        "ddlc-template"
+      ]
+    },
+    "runtime": "Ren'Py"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "additional_sources": [
+      "ddlc-manual"
+    ],
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "source": "ddlc-store",
+    "sources": [
+      {
+        "url": "https://www.mobygames.com/game/96870/doki-doki-literature-club/credits/windows/"
+      },
+      {
+        "url": "https://steamdb.info/depot/698781/"
+      },
+      {
+        "url": "https://doki-doki-literature-club.fandom.com/wiki/In-Game_Music_%28DDLC%29"
+      },
+      {
+        "url": "https://teamsalvato.com/news/about-ddlc-plus-datamining-and-modding/"
+      },
+      {
+        "url": "https://github.com/yorkyang2333/ddlc-renpy8"
+      },
+      {
+        "url": "https://store.steampowered.com/app/698780/?l=english"
+      },
+      {
+        "url": "https://github.com/DSCoder555/DDLCMod"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:renpy"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "additional_sources": [
+          "ddlc-store"
+        ],
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": "ddlc-depot"
+      },
+      "id": "edition-boundary",
+      "severity": "high",
+      "summary": "The profile is scoped to the original Steam title."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "ddlc-depot"
+      },
+      "id": "audio-bank-role",
+      "severity": "medium",
+      "summary": "The audio bank name alone leaves speech inventory and addressing unresolved."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "source": "ddlc-store"
+    },
+    "mechanism": null,
+    "note": "Steam lists English support. Script locale settings and voice selection for this build remain open."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ddlc-store",
+        "ddlc-credits",
+        "ddlc-ost"
+      ]
+    },
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ddlc-store"
+        ]
+      },
+      "note": "The original Windows SKU lists English only."
+    },
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "additional_sources": [
+        "ddlc-depot"
+      ],
+      "claim_status": "source_supported",
+      "source": "ddlc-policy",
+      "sources": [
+        "ddlc-template",
+        "ddlc-rpa",
+        "ddlc-plus"
+      ]
+    },
+    "load_order": "Confirm original player and archive behavior against the intended Windows build. The publisher's fan-content guidance is the title-specific entry point.",
+    "note": "Use the template release that matches the original runtime.",
+    "requires_repack": null,
+    "strategy": "publisher_guided_fan_mods"
+  },
+  "profile_id": "doki-doki-literature-club-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "additional_sources": [
+          "ddlc-policy"
+        ],
+        "evidence": "unverified",
+        "note": "The public listing identifies an audio archive. No no-op rebuild or voice path receipt exists in this research.",
+        "source": "ddlc-depot",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "additional_sources": [
+          "ddlc-policy"
+        ],
+        "evidence": "unverified",
+        "source": "ddlc-depot",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "additional_sources": [
+          "ddlc-policy"
+        ],
+        "evidence": "unverified",
+        "source": "ddlc-depot",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "additional_sources": [
+          "ddlc-policy"
+        ],
+        "evidence": "unverified",
+        "source": "ddlc-depot",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "additional_sources": [
+          "ddlc-policy"
+        ],
+        "evidence": "unverified",
+        "source": "ddlc-depot",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ddlc-depot",
+      "url": "https://steamdb.info/depot/698781/"
+    },
+    {
+      "id": "ddlc-manual",
+      "url": "https://cdn.akamai.steamstatic.com/steam/apps/698780/manuals/README.pdf?t=1681943582"
+    },
+    {
+      "id": "ddlc-policy",
+      "url": "https://teamsalvato.com/ip-guidelines"
+    },
+    {
+      "id": "ddlc-steam-version",
+      "url": "https://steamdb.info/patchnotes/2691100/"
+    },
+    {
+      "id": "ddlc-store",
+      "url": "https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/"
+    },
+    {
+      "id": "ddlc-version",
+      "url": "https://teamsalvato.itch.io/ddlc/devlog/30080/ddlc-v111-update"
+    },
+    {
+      "id": "ren-build",
+      "url": "https://www.renpy.org/doc/html/build.html"
+    },
+    {
+      "id": "unverified",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    },
+    {
+      "id": "ddlc-credits",
+      "url": "https://www.mobygames.com/game/96870/doki-doki-literature-club/credits/windows/"
+    },
+    {
+      "id": "ddlc-ost",
+      "url": "https://doki-doki-literature-club.fandom.com/wiki/In-Game_Music_%28DDLC%29"
+    },
+    {
+      "id": "ddlc-plus",
+      "url": "https://teamsalvato.com/news/about-ddlc-plus-datamining-and-modding/"
+    },
+    {
+      "id": "ddlc-rpa",
+      "url": "https://github.com/yorkyang2333/ddlc-renpy8"
+    },
+    {
+      "id": "ddlc-store",
+      "url": "https://store.steampowered.com/app/698780/?l=english"
+    },
+    {
+      "id": "ddlc-template",
+      "url": "https://github.com/DSCoder555/DDLCMod"
+    }
+  ],
+  "title": {
+    "display_name": "Doki Doki Literature Club!",
+    "distribution": "steam",
+    "edition": "Original Steam Windows release",
+    "game_id": "doki-doki-literature-club",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

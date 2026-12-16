@@ -1,0 +1,1020 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "0",
+            "spoken": "null"
+          },
+          {
+            "input": "1",
+            "spoken": "eins"
+          },
+          {
+            "input": "16",
+            "spoken": "sechzehn"
+          },
+          {
+            "input": "17",
+            "spoken": "siebzehn"
+          },
+          {
+            "input": "21",
+            "spoken": "einundzwanzig"
+          },
+          {
+            "input": "30",
+            "spoken": "dreißig"
+          },
+          {
+            "input": "61",
+            "spoken": "einundsechzig"
+          },
+          {
+            "input": "105",
+            "spoken": "einhundertfünf"
+          }
+        ],
+        "operation": "cardinal",
+        "when": "quantity"
+      },
+      "id": "de-num-cardinal-integer",
+      "source": {
+        "url": "https://sources.debian.org/src/unicode-cldr-core/32.0.1-1/common/rbnf/de.xml"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1 Minute",
+            "spoken": "eine Minute"
+          },
+          {
+            "input": "1 Liter",
+            "spoken": "ein Liter"
+          },
+          {
+            "input": "mit 1 Liter",
+            "spoken": "mit einem Liter"
+          }
+        ],
+        "operation": "inflect-one",
+        "when": "quantity-before-noun"
+      },
+      "id": "de-num-one-agreement",
+      "source": {
+        "url": "https://sources.debian.org/src/unicode-cldr-core/32.0.1-1/common/rbnf/de.xml"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "1.000",
+            "spoken": "eintausend"
+          },
+          {
+            "input": "1.000.000",
+            "spoken": "eine Million"
+          },
+          {
+            "input": "2.000.000.000",
+            "spoken": "zwei Milliarden"
+          }
+        ],
+        "operation": "cardinal-scales",
+        "when": "quantity"
+      },
+      "id": "de-num-large-number",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Zahlw%C3%B6rter-und-ihre-Schreibung"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "12.345",
+            "spoken": "zwölftausenddreihundertfünfundvierzig"
+          },
+          {
+            "input": "12.345,06",
+            "spoken": "zwölftausenddreihundertfünfundvierzig Komma null sechs"
+          }
+        ],
+        "operation": "remove-valid-grouping",
+        "when": "de-DE-grouped-quantity"
+      },
+      "id": "de-num-group-separator",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "0,05",
+            "spoken": "null Komma null fünf"
+          },
+          {
+            "input": "2,50",
+            "spoken": "zwei Komma fünf null"
+          },
+          {
+            "input": "1,0",
+            "spoken": "eins Komma null"
+          }
+        ],
+        "operation": "cardinal-komma-digits",
+        "when": "de-DE-decimal-quantity"
+      },
+      "id": "de-num-decimal",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "−3",
+            "spoken": "minus drei"
+          },
+          {
+            "input": "+2",
+            "spoken": "plus zwei"
+          },
+          {
+            "input": "-0,5",
+            "spoken": "minus null Komma fünf"
+          }
+        ],
+        "operation": "sign-cardinal-or-decimal",
+        "when": "explicit-sign"
+      },
+      "id": "de-num-signed-number",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Code 007",
+            "spoken": "Code null null sieben"
+          },
+          {
+            "input": "PIN 0471",
+            "spoken": "PIN null vier sieben eins"
+          }
+        ],
+        "operation": "digitwise-keep-leading-zero",
+        "when": "typed-identifier"
+      },
+      "id": "de-num-identifier-digits",
+      "source": {
+        "url": "https://www.w3.org/TR/speech-synthesis/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "+49 0000 123",
+            "spoken": "plus vier neun null null null null eins zwei drei"
+          }
+        ],
+        "operation": "digitwise-keep-leading-zero-and-country-plus",
+        "when": "typed-phone"
+      },
+      "id": "de-num-telephone",
+      "source": {
+        "url": "https://www.w3.org/TR/speech-synthesis/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "der 1. Versuch",
+            "spoken": "der erste Versuch"
+          },
+          {
+            "input": "am 3. Tag",
+            "spoken": "am dritten Tag"
+          },
+          {
+            "input": "das 8. Signal",
+            "spoken": "das achte Signal"
+          },
+          {
+            "input": "auf dem 21. Platz",
+            "spoken": "auf dem einundzwanzigsten Platz"
+          }
+        ],
+        "operation": "ordinal-stem-inflect",
+        "when": "dot-plus-ordinal-context"
+      },
+      "id": "de-num-ordinal",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Schreibung-der-Ordnungszahlen"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "am 08.12.2026",
+            "spoken": "am achten Dezember zweitausendsechsundzwanzig"
+          },
+          {
+            "input": "der 1.5.",
+            "spoken": "der erste Mai"
+          },
+          {
+            "input": "zum 3.10.",
+            "spoken": "zum dritten Oktober"
+          }
+        ],
+        "operation": "day-ordinal-month-name-year",
+        "when": "valid-typed-dmy-date"
+      },
+      "id": "de-num-date-dmy",
+      "source": {
+        "url": "https://www.goethe.de/resources/files/pdf163/zeit-plagat_web_final_jun2017_n1.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "am 2026-12-08",
+            "spoken": "am achten Dezember zweitausendsechsundzwanzig"
+          }
+        ],
+        "operation": "year-month-day-to-dmy",
+        "when": "valid-typed-iso-date"
+      },
+      "id": "de-num-date-iso",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1998",
+            "spoken": "neunzehnhundertachtundneunzig"
+          },
+          {
+            "input": "2005",
+            "spoken": "zweitausendfünf"
+          }
+        ],
+        "operation": "year-style",
+        "when": "typed-calendar-year"
+      },
+      "id": "de-num-year",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Zahlw%C3%B6rter-und-ihre-Schreibung"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "01:00",
+            "spoken": "ein Uhr"
+          },
+          {
+            "input": "14:00",
+            "spoken": "vierzehn Uhr"
+          }
+        ],
+        "operation": "hour-uhr",
+        "when": "typed-clock-hh-mm-zero"
+      },
+      "id": "de-num-clock-hour",
+      "source": {
+        "url": "https://static.dw.com/downloads/51354612/nicos-weg-a1-e8-l1-lehrerhandreichung-und-uebungen.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "08:05",
+            "spoken": "acht Uhr fünf"
+          },
+          {
+            "input": "14:30",
+            "spoken": "vierzehn Uhr dreißig"
+          },
+          {
+            "input": "00:05",
+            "spoken": "null Uhr fünf"
+          }
+        ],
+        "operation": "hour-uhr-minute",
+        "when": "typed-clock-hh-mm-nonzero"
+      },
+      "id": "de-num-clock-minute",
+      "source": {
+        "url": "https://static.dw.com/downloads/51354612/nicos-weg-a1-e8-l1-lehrerhandreichung-und-uebungen.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "08:30",
+            "spoken": "halb neun"
+          },
+          {
+            "input": "10:15",
+            "spoken": "Viertel nach zehn"
+          },
+          {
+            "input": "14:45",
+            "spoken": "Viertel vor drei"
+          }
+        ],
+        "operation": "half-next-hour-or-minute-phrase",
+        "when": "typed-clock-colloquial-opt-in"
+      },
+      "id": "de-num-clock-colloquial",
+      "source": {
+        "url": "https://static.dw.com/downloads/51354612/nicos-weg-a1-e8-l1-lehrerhandreichung-und-uebungen.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "03:12",
+            "spoken": "drei Minuten und zwölf Sekunden"
+          },
+          {
+            "input": "00:08",
+            "spoken": "acht Sekunden"
+          }
+        ],
+        "operation": "minute-and-second-units",
+        "when": "typed-elapsed-mm-ss"
+      },
+      "id": "de-num-duration-clock",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1,00 €",
+            "spoken": "ein Euro"
+          },
+          {
+            "input": "0,50 €",
+            "spoken": "fünfzig Cent"
+          },
+          {
+            "input": "1,05 €",
+            "spoken": "ein Euro und fünf Cent"
+          },
+          {
+            "input": "−2,10 €",
+            "spoken": "minus zwei Euro und zehn Cent"
+          }
+        ],
+        "operation": "major-and-minor-units",
+        "when": "typed-eur-amount"
+      },
+      "id": "de-num-euro",
+      "source": {
+        "url": "https://www.ecb.europa.eu/euro/coins/html/index.en.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "USD 12,50",
+            "spoken": "zwölf US-Dollar und fünfzig US-Cent"
+          },
+          {
+            "input": "JPY 1200",
+            "spoken": "eintausendzweihundert Yen"
+          },
+          {
+            "input": "GBP 0,01",
+            "spoken": "ein Penny"
+          }
+        ],
+        "operation": "named-major-and-minor-units",
+        "when": "typed-known-iso-currency"
+      },
+      "id": "de-num-currency",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "input": "$5"
+          }
+        ],
+        "operation": "review",
+        "review_ref": "currency-context",
+        "when": "untyped-dollar-sign"
+      },
+      "id": "de-num-currency-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "1/2",
+            "spoken": "ein Halb"
+          },
+          {
+            "input": "3/4",
+            "spoken": "drei Viertel"
+          },
+          {
+            "input": "2 1/2",
+            "spoken": "zweieinhalb"
+          },
+          {
+            "input": "1/3 l",
+            "spoken": "ein Drittel Liter"
+          }
+        ],
+        "operation": "fraction-word",
+        "when": "typed-fraction"
+      },
+      "id": "de-num-fraction",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Grundzahlen-und-Bruchzahlen"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1/2 Stunde",
+            "spoken": "eine halbe Stunde"
+          },
+          {
+            "input": "1/2 m",
+            "spoken": "ein halber Meter"
+          }
+        ],
+        "operation": "inflect-half-or-fraction-word",
+        "when": "fraction-before-unit"
+      },
+      "id": "de-num-fraction-quantity",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Grundzahlen-und-Bruchzahlen"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "5–8 km",
+            "spoken": "fünf bis acht Kilometer"
+          },
+          {
+            "input": "-5 bis -2 °C",
+            "spoken": "minus fünf bis minus zwei Grad Celsius"
+          }
+        ],
+        "operation": "first-bis-last",
+        "when": "typed-inclusive-range"
+      },
+      "id": "de-num-range",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6123"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1 mm",
+            "spoken": "ein Millimeter"
+          },
+          {
+            "input": "2 cm",
+            "spoken": "zwei Zentimeter"
+          },
+          {
+            "input": "1,5 m",
+            "spoken": "eins Komma fünf Meter"
+          },
+          {
+            "input": "5 km",
+            "spoken": "fünf Kilometer"
+          }
+        ],
+        "operation": "expand-unit-cardinal-agreement",
+        "when": "space-optional-case-sensitive-si"
+      },
+      "id": "de-num-unit-length",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1 g",
+            "spoken": "ein Gramm"
+          },
+          {
+            "input": "2 kg",
+            "spoken": "zwei Kilogramm"
+          },
+          {
+            "input": "1 l",
+            "spoken": "ein Liter"
+          },
+          {
+            "input": "5 mL",
+            "spoken": "fünf Milliliter"
+          }
+        ],
+        "operation": "expand-unit-cardinal-agreement",
+        "when": "space-optional-case-sensitive-si"
+      },
+      "id": "de-num-unit-mass-volume",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1 ms",
+            "spoken": "eine Millisekunde"
+          },
+          {
+            "input": "2 s",
+            "spoken": "zwei Sekunden"
+          },
+          {
+            "input": "1 min",
+            "spoken": "eine Minute"
+          },
+          {
+            "input": "2 h",
+            "spoken": "zwei Stunden"
+          }
+        ],
+        "operation": "expand-unit-cardinal-agreement",
+        "when": "typed-duration-unit"
+      },
+      "id": "de-num-unit-time",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "60 km/h",
+            "spoken": "sechzig Kilometer pro Stunde"
+          },
+          {
+            "input": "3 m/s",
+            "spoken": "drei Meter pro Sekunde"
+          }
+        ],
+        "operation": "expand-numerator-and-pro-denominator",
+        "when": "typed-speed"
+      },
+      "id": "de-num-unit-speed",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "240 W",
+            "spoken": "zweihundertvierzig Watt"
+          },
+          {
+            "input": "2 kWh",
+            "spoken": "zwei Kilowattstunden"
+          },
+          {
+            "input": "5 V",
+            "spoken": "fünf Volt"
+          },
+          {
+            "input": "1 A",
+            "spoken": "ein Ampere"
+          }
+        ],
+        "operation": "expand-unit",
+        "when": "typed-power-energy-or-voltage"
+      },
+      "id": "de-num-unit-power",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "−4 °C",
+            "spoken": "minus vier Grad Celsius"
+          },
+          {
+            "input": "300 K",
+            "spoken": "dreihundert Kelvin"
+          }
+        ],
+        "operation": "sign-and-expand-scale",
+        "when": "typed-temperature"
+      },
+      "id": "de-num-unit-temperature",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "60 Hz",
+            "spoken": "sechzig Hertz"
+          },
+          {
+            "input": "2,4 GHz",
+            "spoken": "zwei Komma vier Gigahertz"
+          },
+          {
+            "input": "48 kHz",
+            "spoken": "achtundvierzig Kilohertz"
+          }
+        ],
+        "operation": "expand-unit",
+        "when": "typed-frequency"
+      },
+      "id": "de-num-unit-frequency",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1 m²",
+            "spoken": "ein Quadratmeter"
+          },
+          {
+            "input": "4 m³",
+            "spoken": "vier Kubikmeter"
+          }
+        ],
+        "operation": "expand-exponent-as-unit-prefix",
+        "when": "typed-area-or-volume"
+      },
+      "id": "de-num-unit-area-volume",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "32 GB",
+            "spoken": "zweiunddreißig Gigabyte"
+          },
+          {
+            "input": "2 GiB",
+            "spoken": "zwei Gibibyte"
+          },
+          {
+            "input": "8 Mbit/s",
+            "spoken": "acht Megabit pro Sekunde"
+          },
+          {
+            "input": "8 MB/s",
+            "spoken": "acht Megabyte pro Sekunde"
+          }
+        ],
+        "operation": "expand-unit-preserve-bit-byte-and-binary",
+        "when": "typed-computing-unit-case-sensitive"
+      },
+      "id": "de-num-unit-data",
+      "source": {
+        "url": "https://webstore.iec.ch/en/publication/87379"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "1 %",
+            "spoken": "ein Prozent"
+          },
+          {
+            "input": "12,5 %",
+            "spoken": "zwölf Komma fünf Prozent"
+          },
+          {
+            "input": "100%",
+            "spoken": "hundert Prozent"
+          }
+        ],
+        "operation": "cardinal-or-decimal-percent-word",
+        "when": "percentage-literal"
+      },
+      "id": "de-num-percent",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6123"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1 Prozentpkt.",
+            "spoken": "ein Prozentpunkt"
+          },
+          {
+            "input": "2 Prozentpkt.",
+            "spoken": "zwei Prozentpunkte"
+          }
+        ],
+        "operation": "expand-magnitude-and-point-unit",
+        "when": "typed-percentage-point"
+      },
+      "id": "de-num-percentage-point",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "2 ‰",
+            "spoken": "zwei Promille"
+          }
+        ],
+        "operation": "cardinal-promille",
+        "when": "typed-per-mille"
+      },
+      "id": "de-num-permille",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Final Fantasy VII",
+            "spoken": "Final Fantasy sieben"
+          }
+        ],
+        "operation": "catalogue-reading-then-cardinal-if-approved",
+        "when": "verified-title-with-roman-installment"
+      },
+      "id": "de-num-roman-title",
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/final-fantasy-vii-remake/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Kapitel IV",
+            "spoken": "Kapitel vier"
+          },
+          {
+            "input": "Band XII",
+            "spoken": "Band zwölf"
+          }
+        ],
+        "operation": "decode-roman-cardinal",
+        "when": "typed-roman-index-canonical"
+      },
+      "id": "de-num-roman-index",
+      "source": {
+        "url": "https://unicode.org/reports/tr35/tr35-numbers.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Karl V.",
+            "spoken": "Karl der Fünfte"
+          },
+          {
+            "input": "unter Karl V.",
+            "spoken": "unter Karl dem Fünften"
+          }
+        ],
+        "operation": "decode-roman-and-inflect-ordinal",
+        "when": "typed-roman-regnal-name"
+      },
+      "id": "de-num-roman-regnal",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Schreibung-der-Ordnungszahlen"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "input": "X"
+          },
+          {
+            "input": "IIX"
+          }
+        ],
+        "operation": "review",
+        "review_ref": "roman-context",
+        "when": "untyped-isolated-roman-like-token"
+      },
+      "id": "de-num-roman-ambiguous",
+      "source": {
+        "url": "https://unicode.org/reports/tr35/tr35-numbers.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "1.0.2",
+            "spoken": "eins Punkt null Punkt zwei"
+          },
+          {
+            "input": "v2.10.0",
+            "spoken": "Version zwei Punkt zehn Punkt null"
+          },
+          {
+            "input": "0.9.4-rc.2",
+            "spoken": "null Punkt neun Punkt vier Bindestrich Er Zeh Punkt zwei"
+          }
+        ],
+        "operation": "read-each-component-with-punkt",
+        "when": "typed-dot-separated-version"
+      },
+      "id": "de-num-version",
+      "source": {
+        "url": "https://semver.org/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "3:1",
+            "spoken": "drei zu eins"
+          },
+          {
+            "input": "0:0",
+            "spoken": "null zu null"
+          },
+          {
+            "input": "12:10",
+            "spoken": "zwölf zu zehn"
+          }
+        ],
+        "operation": "cardinal-zu-cardinal",
+        "when": "typed-score"
+      },
+      "id": "de-num-score",
+      "source": {
+        "url": "https://www.sportschau.de/fussball/bundesliga/als-werder-bremen-gegen-bayern-der-klassiker-war%2Cfussball-1536.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Spielstand 3",
+            "spoken": "Spielstand drei"
+          },
+          {
+            "input": "Speicherplatz 007",
+            "spoken": "Speicherplatz null null sieben"
+          }
+        ],
+        "operation": "label-and-cardinal-or-preserve-id-digits",
+        "when": "typed-slot-number"
+      },
+      "id": "de-num-save-slot",
+      "source": {
+        "url": "https://sources.debian.org/src/unicode-cldr-core/32.0.1-1/common/rbnf/de.xml"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "input": "03:01"
+          }
+        ],
+        "operation": "review",
+        "review_ref": "numeric-context",
+        "when": "untyped-number-colon-number"
+      },
+      "id": "de-num-colon-ambiguous",
+      "source": {
+        "url": "https://www.w3.org/TR/speech-synthesis/"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "input": "1.234"
+          },
+          {
+            "input": "1.0.2"
+          }
+        ],
+        "operation": "review",
+        "review_ref": "numeric-context",
+        "when": "untyped-dotted-numeric-token"
+      },
+      "id": "de-num-dot-ambiguous",
+      "source": {
+        "url": "https://www.w3.org/TR/speech-synthesis/"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "de-DE",
+  "schema": "said.locale.pronunciation.v1"
+}

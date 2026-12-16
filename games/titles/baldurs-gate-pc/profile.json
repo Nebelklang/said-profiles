@@ -1,0 +1,448 @@
+{
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "locales": {
+              "en-US": {
+                "evidence": "source_backed",
+                "open_question": "Q-AUDIO",
+                "paths": [
+                  "data/NPCSound.bif",
+                  "data/CHASound.bif",
+                  "data/MPSounds.bif"
+                ],
+                "scope": "English GOG The Original Saga",
+                "sources": [
+                  "bg-classic-package"
+                ]
+              }
+            },
+            "open_question": "Q-CLASSIC-VOICE"
+          },
+          "subtitles": {
+            "dialogue_delta": {
+              "evidence": "source_backed",
+              "header_flags_at_0x30": false,
+              "sources": [
+                "ies-dlg"
+              ],
+              "structure": "DLG V1"
+            }
+          },
+          "text": {
+            "dialogue_archive": {
+              "evidence": "source_backed",
+              "paths": [
+                "data/Dialog.bif"
+              ],
+              "scope": "English GOG The Original Saga",
+              "sources": [
+                "bg-classic-package"
+              ]
+            },
+            "polish_encoding": {
+              "encoding": "CD Projekt custom single-byte mapping",
+              "evidence": "source_backed",
+              "sources": [
+                "gem-encoding"
+              ]
+            }
+          },
+          "video_with_audio": {
+            "evidence": "source_backed",
+            "paths": [
+              "movies/MOVIES.BIF",
+              "movies/MOVIECD[1-5].BIF",
+              "movies/MovieCD6.bif"
+            ],
+            "scope": "English GOG The Original Saga",
+            "sources": [
+              "bg-classic-package"
+            ]
+          }
+        },
+        "build_identity": {
+          "config_path": "baldur.ini",
+          "evidence": "source_backed",
+          "negative_guards": [
+            "movies/bgenter.wbm",
+            "BGConfig.exe"
+          ],
+          "required_relative_paths": [
+            "baldur.exe",
+            "Config.exe"
+          ],
+          "sources": [
+            "ni-layout"
+          ]
+        },
+        "known_pitfalls": [
+          {
+            "evidence": "source_backed",
+            "id": "bg1-tlk-flags-03",
+            "sources": [
+              "ies-tlk"
+            ],
+            "summary": "TLK flag value 0x03 also occurs on sound-only messages."
+          }
+        ],
+        "locales": {
+          "complete_release_matrix": {
+            "evidence": "unverified",
+            "open_question": "Q-CLASSIC-LOCALE"
+          },
+          "documented_english_install": {
+            "evidence": "source_backed",
+            "scope": "GOG The Original Saga",
+            "sources": [
+              "bg-classic-package"
+            ],
+            "text": [
+              "en-US"
+            ],
+            "voice": [
+              "en-US"
+            ]
+          },
+          "other_original_voice": {
+            "evidence": "source_backed",
+            "locales": [
+              "fr-FR",
+              "pl-PL"
+            ],
+            "scope": "original content with localized VO documented by Beamdog",
+            "sources": [
+              "bg-french-voice"
+            ]
+          }
+        },
+        "stores": [
+          "gog"
+        ],
+        "variant": "classic"
+      },
+      "evidence": "source_backed",
+      "id": "original",
+      "sources": [
+        "bg-gog",
+        "bg-classic-package",
+        "ni-layout"
+      ]
+    },
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "evidence": "source_backed",
+            "locales": {
+              "de-DE": [
+                "lang/de_DE/data/LocCha.bif",
+                "lang/de_DE/data/LocNpc.bif",
+                "lang/de_DE/override/*.wav"
+              ],
+              "en-US": [
+                "data/NPCSOUND.BIF",
+                "data/CHASOUND.BIF"
+              ],
+              "fr-FR": [
+                "lang/fr_FR/data/LocCha.bif",
+                "lang/fr_FR/data/LocNpc.bif",
+                "lang/fr_FR/data/NPCSound.bif"
+              ],
+              "pl-PL": [
+                "lang/pl_PL/data/LocCha.bif",
+                "lang/pl_PL/data/LocNpc.bif",
+                "lang/pl_PL/override/*.wav"
+              ]
+            },
+            "open_question": "Q-AUDIO",
+            "scope": {
+              "depot": 228284,
+              "manifest": "3822749788400181170",
+              "store": "Steam"
+            },
+            "sources": [
+              "bg-depot"
+            ]
+          },
+          "subtitles": {
+            "cinematics": {
+              "array": "movies",
+              "container": "BGEE.LUA",
+              "evidence": "source_backed",
+              "row_fields": [
+                "movie_resref",
+                "start_frame",
+                "end_frame",
+                "tlk_strref",
+                "horizontal_alignment",
+                "vertical_alignment"
+              ],
+              "scope": "documented BGEE/SoD builds",
+              "sources": [
+                "bg-movie-cues"
+              ],
+              "timing_scope": "global movie cues"
+            }
+          },
+          "video_with_audio": {
+            "evidence": "source_backed",
+            "localized_movie_directories": [
+              "lang/de_DE/movies/"
+            ],
+            "scope": {
+              "depot": 228284,
+              "manifest": "3822749788400181170",
+              "store": "Steam"
+            },
+            "sources": [
+              "bg-depot"
+            ]
+          }
+        },
+        "build_identity": {
+          "evidence": "source_backed",
+          "required_relative_paths": [
+            "movies/bgenter.wbm"
+          ],
+          "sources": [
+            "ni-layout",
+            "bg-depot"
+          ],
+          "version_markers": [
+            {
+              "source": "steam_depot_manifest",
+              "value": "3822749788400181170"
+            }
+          ]
+        },
+        "dlc_differences": {
+          "siege_of_dragonspear": {
+            "packaging": {
+              "evidence": "source_backed",
+              "key": "mod.key",
+              "path": "dlc/sod-dlc.zip",
+              "scope": "documented Steam SoD package",
+              "sources": [
+                "bg-sod-layout"
+              ],
+              "tlk_priority": "archive locale TLK before base locale TLK"
+            },
+            "switching": {
+              "campaign_locale_set": "SoD translations",
+              "evidence": "source_backed",
+              "since": "2.7",
+              "sources": [
+                "beamdog-27"
+              ],
+              "unsupported_selected_locale_fallback": "en-US"
+            },
+            "tool": {
+              "evidence": "source_backed",
+              "name": "DLC Merger",
+              "read": [
+                "EE DLC archives"
+              ],
+              "sources": [
+                "bg-sod-tool"
+              ],
+              "status": "published",
+              "url": "https://github.com/Argent77/A7-DlcMerger",
+              "write": [
+                "merged base-game installation"
+              ]
+            }
+          }
+        },
+        "locales": {
+          "evidence": "source_backed",
+          "sources": [
+            "bg-steam"
+          ],
+          "store": "Steam",
+          "subtitles": [
+            "en-US",
+            "cs-CZ",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "hu-HU",
+            "it-IT",
+            "ja-JP",
+            "ko-KR",
+            "pl-PL",
+            "pt-BR",
+            "ru-RU",
+            "tr-TR",
+            "uk-UA",
+            "zh-CN"
+          ],
+          "text": [
+            "en-US",
+            "cs-CZ",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "hu-HU",
+            "it-IT",
+            "ja-JP",
+            "ko-KR",
+            "pl-PL",
+            "pt-BR",
+            "ru-RU",
+            "tr-TR",
+            "uk-UA",
+            "zh-CN"
+          ],
+          "voice": [
+            "en-US",
+            "de-DE",
+            "fr-FR",
+            "pl-PL"
+          ],
+          "voice_label": "Full Audio"
+        },
+        "stores": [
+          "steam",
+          "gog"
+        ],
+        "variant": "enhanced"
+      },
+      "evidence": "source_backed",
+      "id": "enhanced-edition",
+      "sources": [
+        "bg-steam",
+        "bg-gog",
+        "beamdog-27"
+      ]
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "beamdog-27",
+        "url": "https://forums.beamdog.com/discussion/90724/2-7-baldur-039-s-gate-icewind-dale-ees-update-new-languages-improved-cloud-support-mobile-modding"
+      },
+      {
+        "ref": "bg-classic-package",
+        "url": "https://alioth-lists-archive.debian.net/pipermail/pkg-games-commits/2017-July/051047.html"
+      },
+      {
+        "ref": "bg-depot",
+        "url": "https://steamdb.info/depot/228284/"
+      },
+      {
+        "ref": "bg-french-voice",
+        "url": "https://files.beamdog.com/files/BG-2.0-2.3-ReleaseNotes.pdf#page=7"
+      },
+      {
+        "ref": "bg-gog",
+        "url": "https://www.gog.com/en/game/baldurs_gate_enhanced_edition"
+      },
+      {
+        "ref": "bg-movie-cues",
+        "url": "https://www.gibberlings3.net/forums/topic/37162-this-is-a-bug-for-ee-fixpack-a-sod-cinematic-subtitles-problem/?comment=327131&do=findComment"
+      },
+      {
+        "ref": "bg-sod-layout",
+        "url": "https://forums.beamdog.com/discussion/49877/bgee-sod-directory-structure"
+      },
+      {
+        "ref": "bg-sod-tool",
+        "url": "https://github.com/Argent77/A7-DlcMerger/blob/devel/README.md"
+      },
+      {
+        "ref": "bg-steam",
+        "url": "https://store.steampowered.com/app/228280/?l=english"
+      },
+      {
+        "ref": "gem-encoding",
+        "url": "https://gemrb.org/Text-encodings.html"
+      },
+      {
+        "ref": "ies-dlg",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/dlg_v1.htm"
+      },
+      {
+        "ref": "ies-tlk",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/tlk_v1.htm"
+      },
+      {
+        "ref": "ni-layout",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:infinity-engine"
+  ],
+  "kind": "title",
+  "profile_id": "baldurs-gate-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "beamdog-27",
+      "url": "https://forums.beamdog.com/discussion/90724/2-7-baldur-039-s-gate-icewind-dale-ees-update-new-languages-improved-cloud-support-mobile-modding"
+    },
+    {
+      "id": "bg-classic-package",
+      "url": "https://alioth-lists-archive.debian.net/pipermail/pkg-games-commits/2017-July/051047.html"
+    },
+    {
+      "id": "bg-depot",
+      "url": "https://steamdb.info/depot/228284/"
+    },
+    {
+      "id": "bg-french-voice",
+      "url": "https://files.beamdog.com/files/BG-2.0-2.3-ReleaseNotes.pdf#page=7"
+    },
+    {
+      "id": "bg-gog",
+      "url": "https://www.gog.com/en/game/baldurs_gate_enhanced_edition"
+    },
+    {
+      "id": "bg-movie-cues",
+      "url": "https://www.gibberlings3.net/forums/topic/37162-this-is-a-bug-for-ee-fixpack-a-sod-cinematic-subtitles-problem/?comment=327131&do=findComment"
+    },
+    {
+      "id": "bg-sod-layout",
+      "url": "https://forums.beamdog.com/discussion/49877/bgee-sod-directory-structure"
+    },
+    {
+      "id": "bg-sod-tool",
+      "url": "https://github.com/Argent77/A7-DlcMerger/blob/devel/README.md"
+    },
+    {
+      "id": "bg-steam",
+      "url": "https://store.steampowered.com/app/228280/?l=english"
+    },
+    {
+      "id": "gem-encoding",
+      "url": "https://gemrb.org/Text-encodings.html"
+    },
+    {
+      "id": "ies-dlg",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/dlg_v1.htm"
+    },
+    {
+      "id": "ies-tlk",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/tlk_v1.htm"
+    },
+    {
+      "id": "ni-layout",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+    }
+  ],
+  "title": {
+    "display_name": "Baldur's Gate",
+    "game_id": "baldurs-gate",
+    "platforms": [
+      "pc-windows"
+    ]
+  }
+}

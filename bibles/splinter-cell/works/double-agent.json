@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "double-agent-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "13580",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-double-agent-steam-13580",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "double-agent"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/13580/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-double-agent-steam-13580",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "double-agent-fact-conflict",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "double-agent"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/13580/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "conflict",
+        "type": "term"
+      },
+      "text_en": "Sam faces conflicting demands from the NSA and the group he has joined undercover."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "double-agent-fact-choices",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "double-agent"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/13580/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "choices",
+        "type": "term"
+      },
+      "text_en": "His decisions lead to different endings."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "double-agent-fact-stakes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "double-agent"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/13580/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "stakes",
+        "type": "term"
+      },
+      "text_en": "The threat reaches New York and Los Angeles."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "double-agent",
+    "level": "work",
+    "parents": [
+      "double-agent-setting",
+      "double-agent-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/13580/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "double-agent-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "double-agent-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/13580/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Tom Clancy’s Splinter Cell: Double Agent (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "splinter-cell"
+    ],
+    "id": "double-agent",
+    "lines": [
+      "double-agent-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/13580/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/13580/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Tom Clancy’s Splinter Cell: Double Agent",
+    "year": 2006
+  }
+}

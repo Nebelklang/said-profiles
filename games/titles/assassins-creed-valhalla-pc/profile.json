@@ -1,0 +1,380 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "PCK",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-acVal-en"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-de"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_ger.pck",
+            "sounddata/PC/sounds_ger_playgo.pck"
+          ]
+        },
+        "en": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-en"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_eng.pck",
+            "sounddata/PC/sounds_eng_playgo.pck"
+          ]
+        },
+        "es-ES": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-es-ES"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_spa.pck",
+            "sounddata/PC/sounds_spa_playgo.pck"
+          ]
+        },
+        "fr": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-fr"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_fre.pck",
+            "sounddata/PC/sounds_fre_playgo.pck"
+          ]
+        },
+        "it": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-it"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_ita.pck",
+            "sounddata/PC/sounds_ita_playgo.pck"
+          ]
+        },
+        "ja": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-ja"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_jap.pck",
+            "sounddata/PC/sounds_jap_playgo.pck"
+          ]
+        },
+        "pt-BR": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-pt-BR"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_bra.pck",
+            "sounddata/PC/sounds_bra_playgo.pck"
+          ]
+        },
+        "ru": {
+          "container": "PCK",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-acVal-ru"
+            ]
+          },
+          "paths": [
+            "sounddata/PC/sounds_rus.pck",
+            "sounddata/PC/sounds_rus_playgo.pck"
+          ]
+        }
+      },
+      "note": "Locale-specific banks are separate from base SFX packages. Listed examples are base and playgo banks, with music and title-update siblings in the same depots.",
+      "paths": [
+        "sounddata/PC/"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-val"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "ACValhalla.exe",
+      "DataPC.forge",
+      "localization.lang"
+    ],
+    "store_app_id": "2208920"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.ubisoft.com/en-gb/help/assassins-creed-valhalla/gameplay/article/changing-language-options-in-assassins-creed-valhalla/000079347?origin=middle"
+      },
+      {
+        "url": "https://www.nexusmods.com/site/mods/455?tab=docs"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208926/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208922/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208929/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208923/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208927/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208924/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208925/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208928/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2208921/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2208920/?l=english&cc=us"
+      },
+      {
+        "url": "https://www.ubisoft.com/en-gb/help/connectivity-and-performance/article/installing-additional-languages-for-ubisoft-games/000065269"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:anvil",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-acValhalla"
+      ]
+    },
+    "independent_text_voice": true,
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru"
+    ],
+    "switching": "Select the interface/subtitle and audio languages in the game's language settings. Install a missing audio pack through Ubisoft Connect when prompted.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ac-val-lang",
+        "ub-pack"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "anvil-kit"
+      ]
+    },
+    "note": "FORGE handling is documented. A localization override or voice write route remains unverified.",
+    "requires_repack": true,
+    "strategy": "anviltoolkit_offline_copy_only"
+  },
+  "profile_id": "assassins-creed-valhalla-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ac-val-lang",
+      "url": "https://www.ubisoft.com/en-gb/help/assassins-creed-valhalla/gameplay/article/changing-language-options-in-assassins-creed-valhalla/000079347?origin=middle"
+    },
+    {
+      "id": "anvil-kit",
+      "url": "https://www.nexusmods.com/site/mods/455?tab=docs"
+    },
+    {
+      "id": "depot-acVal-de",
+      "url": "https://steamdb.info/depot/2208926/"
+    },
+    {
+      "id": "depot-acVal-en",
+      "url": "https://steamdb.info/depot/2208922/"
+    },
+    {
+      "id": "depot-acVal-es-ES",
+      "url": "https://steamdb.info/depot/2208929/"
+    },
+    {
+      "id": "depot-acVal-fr",
+      "url": "https://steamdb.info/depot/2208923/"
+    },
+    {
+      "id": "depot-acVal-it",
+      "url": "https://steamdb.info/depot/2208927/"
+    },
+    {
+      "id": "depot-acVal-ja",
+      "url": "https://steamdb.info/depot/2208924/"
+    },
+    {
+      "id": "depot-acVal-pt-BR",
+      "url": "https://steamdb.info/depot/2208925/"
+    },
+    {
+      "id": "depot-acVal-ru",
+      "url": "https://steamdb.info/depot/2208928/"
+    },
+    {
+      "id": "depot-val",
+      "url": "https://steamdb.info/depot/2208921/"
+    },
+    {
+      "id": "steam-acValhalla",
+      "url": "https://store.steampowered.com/app/2208920/?l=english&cc=us"
+    },
+    {
+      "id": "ub-pack",
+      "url": "https://www.ubisoft.com/en-gb/help/connectivity-and-performance/article/installing-additional-languages-for-ubisoft-games/000065269"
+    }
+  ],
+  "title": {
+    "display_name": "Assassin's Creed Valhalla",
+    "edition": "Base game (Steam Windows)",
+    "game_id": "assassins-creed-valhalla",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "source_refs": [
+      "steam-acValhalla"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

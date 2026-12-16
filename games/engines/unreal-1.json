@@ -1,0 +1,409 @@
+{
+  "assets": {
+    "audio_voice": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "export_class": "Sound",
+          "format": "unreal-package",
+          "paths": [
+            "Sounds/*.uax"
+          ],
+          "payload_container": "RIFF/WAVE"
+        }
+      ],
+      "evidence": "source_backed",
+      "open_question": "U-A",
+      "sources": [
+        "U03",
+        "U04",
+        "U07"
+      ]
+    },
+    "lip_face_data": {
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "open_question": "U-A",
+      "sources": [
+        "U07",
+        "D03"
+      ]
+    },
+    "subtitles": {
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "open_question": "U-A",
+      "sources": [
+        "U01",
+        "D03"
+      ]
+    },
+    "text": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "addressing": "package.section.key",
+          "format": "INI-style localization",
+          "paths": [
+            "System/*.<language>",
+            "System/*.int"
+          ]
+        },
+        {
+          "paths": [
+            "SystemLocalized/<language>/*.<language>"
+          ],
+          "scope": "OldUnreal UT99 updates using relocated assets"
+        }
+      ],
+      "evidence": "source_backed",
+      "language_tokens": {
+        "English": "int",
+        "French": "frt",
+        "German": "det",
+        "Italian": "itt",
+        "Spanish": "est"
+      },
+      "sources": [
+        "U01",
+        "U02"
+      ]
+    },
+    "video_with_audio": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "format": "in-engine map cinematic",
+          "paths": [
+            "Maps/CityIntro.unr"
+          ],
+          "scope": "UT99 opening"
+        },
+        {
+          "format": "AVI",
+          "paths": [
+            "System/*.avi"
+          ],
+          "scope": "Klingon Honor Guard, SurrealEngine branch"
+        }
+      ],
+      "evidence": "source_backed",
+      "open_question": "U-A",
+      "sources": [
+        "U09",
+        "U05"
+      ]
+    }
+  },
+  "community_tools": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "Unreal Package Reader",
+      "read": [
+        "UE1 package metadata and exports"
+      ],
+      "sources": [
+        "U06"
+      ],
+      "status": "open-source reader",
+      "url": "https://github.com/bunnytrack/unreal-package-reader",
+      "write": []
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "UnrealEd",
+      "read": [
+        "UE1 packages"
+      ],
+      "sources": [
+        "U02"
+      ],
+      "status": "OldUnreal-maintained UT99 editor",
+      "url": "https://github.com/OldUnreal/UnrealTournamentPatches/blob/master/ReleaseNotes.md",
+      "write": [
+        "UE1 packages"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "UCC DumpInt",
+      "read": [
+        "package localizable properties"
+      ],
+      "sources": [
+        "U01"
+      ],
+      "status": "Unreal 227 and UT99 469 commandlet",
+      "url": "https://www.oldunreal.com/wiki/index.php?title=Localization",
+      "write": [
+        ".int export"
+      ]
+    }
+  ],
+  "engine": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "family": "unreal-1",
+    "reference_runtimes": [
+      "Unreal",
+      "Unreal Tournament (1999)"
+    ],
+    "sources": [
+      "U01",
+      "U02"
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "D03",
+        "url": "https://mirror.deusexnetwork.com/planetdeusex.com/dx1/help/editing/ion_conedit/index.html"
+      },
+      {
+        "ref": "U01",
+        "url": "https://www.oldunreal.com/wiki/index.php?title=Localization"
+      },
+      {
+        "ref": "U02",
+        "url": "https://github.com/OldUnreal/UnrealTournamentPatches/blob/master/ReleaseNotes.md"
+      },
+      {
+        "ref": "U03",
+        "url": "https://bunnytrack.net/ut-package-format/"
+      },
+      {
+        "ref": "U04",
+        "url": "https://darkrealm.333networks.com/index.php?dir=Deus+Ex%2FUEditor+Developing%2F&file=UT-package-file-format.pdf#page=19"
+      },
+      {
+        "ref": "U05",
+        "url": "https://github.com/dpjudas/SurrealEngine/blob/master/SurrealEngine/Package/PackageManager.cpp"
+      },
+      {
+        "ref": "U06",
+        "url": "https://github.com/bunnytrack/unreal-package-reader"
+      },
+      {
+        "ref": "U07",
+        "url": "https://github.com/SplittyDev/openhp1/blob/main/docs/unreal-package-format.md"
+      },
+      {
+        "ref": "U08",
+        "url": "https://unrealarchive.org/unreal-tournament/documents/reference/unrealscript/january-2000-issue-of-the-unrealscript-qa/index.html"
+      },
+      {
+        "ref": "U09",
+        "url": "https://beyondunrealwiki.github.io/pages/making-an-interpolation-pat.html"
+      },
+      {
+        "url": "https://oldunreal.com/wiki/index.php?title=Localization"
+      },
+      {
+        "url": "https://www.gamedeveloper.com/design/classic-tools-retrospective-the-tools-that-built-deus-ex-with-chris-norden"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "applies_to": "Unreal 1 localized package properties",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://oldunreal.com/wiki/index.php?title=Localization"
+        ]
+      },
+      "id": "unreal-localization-table",
+      "summary": "Localized properties are looked up in INI-style files by package and language suffix. The configured engine language selects the suffix and the international English table can be used as fallback."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "package-version-dependent",
+      "sources": [
+        "U03",
+        "U07"
+      ],
+      "summary": "Header and name serialization vary with package version."
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "patch-encoding-path",
+      "sources": [
+        "U02"
+      ],
+      "summary": "OldUnreal UT99 patch releases changed localization path and encoding."
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "network-package-identity",
+      "sources": [
+        "U01"
+      ],
+      "summary": "Binary package edits can invalidate multiplayer package matching."
+    }
+  ],
+  "language_switching": {
+    "confidence": "documented_unverified",
+    "config": "System/<game>.ini",
+    "evidence": "source_backed",
+    "key": "Language",
+    "priority_high_to_low": [
+      "package.<language>",
+      "package.int",
+      "embedded package text"
+    ],
+    "section": "Engine.Engine",
+    "sources": [
+      "U01",
+      "U05"
+    ]
+  },
+  "mod_injection": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "keys": [
+        "Paths",
+        "Paths[n] (early builds)"
+      ],
+      "open_question": "U-L",
+      "section": "Core.System",
+      "sources": [
+        "U05",
+        "U07"
+      ],
+      "strategy": "configured_package_search"
+    },
+    {
+      "confidence": "documented_unverified",
+      "directory_priority": "first matching configured path",
+      "evidence": "inference",
+      "package_priority_within_matching_path": [
+        ".<language>_<extension>",
+        ".<extension>"
+      ],
+      "scope": "SurrealEngine reimplementation",
+      "sources": [
+        "U05"
+      ],
+      "voice_override_example": "Sounds/*.<language>_uax"
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "extension": ".umod",
+      "scope": "Unreal Tournament",
+      "sources": [
+        "U08",
+        "U02"
+      ],
+      "strategy": "UMOD installer"
+    }
+  ],
+  "packaging": {
+    "addressing": "package.group.object",
+    "compact_index_bytes": [
+      1,
+      5
+    ],
+    "confidence": "documented_unverified",
+    "endian": "little",
+    "evidence": "source_backed",
+    "format": "unreal-package",
+    "header_offsets_hex": {
+      "export_count": "0x14",
+      "export_offset": "0x18",
+      "import_count": "0x1C",
+      "import_offset": "0x20",
+      "name_count": "0x0C",
+      "name_offset": "0x10",
+      "package_flags": "0x08",
+      "version_word": "0x04"
+    },
+    "magic_u32_hex": "0x9E2A83C1",
+    "sources": [
+      "U03",
+      "U07"
+    ],
+    "typical_paths": [
+      "System/*.u",
+      "Sounds/*.uax",
+      "Music/*.umx",
+      "Maps/*.unr",
+      "Textures/*.utx"
+    ]
+  },
+  "profile_id": "unreal-1",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "U-RT",
+        "sources": [
+          "U03",
+          "U04",
+          "U06"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "U-RT",
+        "sources": [
+          "U03",
+          "U04",
+          "U06"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "U-RT",
+        "sources": [
+          "U03",
+          "U04",
+          "U06"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "U-RT",
+        "sources": [
+          "U03",
+          "U04",
+          "U06"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "U-RT",
+        "sources": [
+          "U03",
+          "U04",
+          "U06"
+        ],
+        "status": "unverified"
+      },
+      "scope": "UE1 Sound payload repack and stock build playback"
+    }
+  },
+  "schema": "said.game.profile.v1"
+}

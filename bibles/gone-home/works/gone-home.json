@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "gone-home-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "232430",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-gone-home-steam-232430",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "gone-home"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-13",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/232430/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-gone-home-steam-232430",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gone-home-fact-katie",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gone-home"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Gone-Home-1433996.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "katie",
+        "type": "term"
+      },
+      "text_en": "The player returns after a year away to find the house empty."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gone-home-fact-sam",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gone-home"
+        ]
+      },
+      "source": {
+        "url": "https://blog.de.playstation.com/2020/09/02/8-bewegende-ps-trophaeen/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sam",
+        "type": "term"
+      },
+      "text_en": "Sam is Katie’s sister and the author of the diary."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gone-home-fact-diary",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gone-home"
+        ]
+      },
+      "source": {
+        "url": "https://blog.de.playstation.com/2020/09/02/8-bewegende-ps-trophaeen/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "diary",
+        "type": "term"
+      },
+      "text_en": "The diary records events during Katie’s absence."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gone-home-fact-date",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gone-home"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/232430/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "date",
+        "type": "term"
+      },
+      "text_en": "The German description places the return at 1:15 in the morning."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "gone-home",
+    "level": "work",
+    "parents": [
+      "gone-home-setting",
+      "gone-home-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/232430/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "gone-home-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "gone-home-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/232430/"
+        },
+        "status": "confirmed",
+        "title_en": "Gone Home (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "gone-home"
+    ],
+    "id": "gone-home",
+    "lines": [
+      "gone-home-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/232430/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/232430/"
+    },
+    "status": "confirmed",
+    "title_en": "Gone Home",
+    "year": 2013
+  }
+}

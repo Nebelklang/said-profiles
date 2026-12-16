@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "grand-bazaar-2025-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2508780",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-grand-bazaar-2025-steam-2508780",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "grand-bazaar-2025"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2508780/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-grand-bazaar-2025-steam-2508780",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "grand-bazaar-2025-fact-town",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "grand-bazaar-2025"
+        ]
+      },
+      "source": {
+        "url": "https://www.bokumono.com/sub/grabaza.php"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "town",
+        "type": "term"
+      },
+      "text_en": "The 2025 edition draws on a 2008 game."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "grand-bazaar-2025-fact-bazaar",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "grand-bazaar-2025"
+        ]
+      },
+      "source": {
+        "url": "https://marvelousgames.com/de/games/story-of-seasons-grand-bazaar"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "bazaar",
+        "type": "term"
+      },
+      "text_en": "Residents hold the bazaar weekly."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "grand-bazaar-2025-fact-mills",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "grand-bazaar-2025"
+        ]
+      },
+      "source": {
+        "url": "https://marvelousgames.com/de/games/story-of-seasons-grand-bazaar"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mills",
+        "type": "term"
+      },
+      "text_en": "Windmills turn farm produce into new goods for sale."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "grand-bazaar-2025",
+    "level": "work",
+    "parents": [
+      "grand-bazaar-2025-setting",
+      "grand-bazaar-2025-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.bokumono.com/sub/grabaza.php"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "grand-bazaar-2025-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "grand-bazaar-2025-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2508780/"
+        },
+        "status": "confirmed",
+        "title_en": "Story of Seasons: Grand Bazaar (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "story-of-seasons"
+    ],
+    "id": "grand-bazaar-2025",
+    "lines": [
+      "grand-bazaar-2025-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.bokumono.com/sub/grabaza.php"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.bokumono.com/sub/grabaza.php"
+    },
+    "status": "confirmed",
+    "title_en": "Story of Seasons: Grand Bazaar",
+    "year": 2025
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Resolve logical sound or event names to candidate virtual audio paths.",
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "sound-emitter",
+        "sources": [
+          "scene-runtime",
+          "vrf-formats",
+          "alyx-tools"
+        ]
+      },
+      "formats": [
+        {
+          "evidence": "source_backed",
+          "format": "RIFF WAVE or supported MP3",
+          "generation": "source-1",
+          "note": "Use the soundscript wave selection and the resolved path. The file extension does not determine the codec, sample rate or channels.",
+          "paths": [
+            "<mod>/sound/vo/",
+            "<mod>/scripts/game_sounds_manifest.txt",
+            "<mod>/scripts/game_sounds*.txt"
+          ],
+          "source": "sound-emitter",
+          "sources": [
+            "portal2-base",
+            "hl2-english-vo",
+            "scene-runtime"
+          ]
+        },
+        {
+          "entry_paths": [
+            "sounds/vo/",
+            "soundevents/*.vsndevts_c"
+          ],
+          "evidence": "source_backed",
+          "format": "Source 2 compiled sound (.vsnd_c)",
+          "generation": "source-2",
+          "note": "Use the named sound event and its referenced sound resource. Read the stored codec from each resource. VRF records a reconstructed WAVE header for PCM/ADPCM exports.",
+          "paths": [
+            "game/<mod>/pak01_dir.vpk"
+          ],
+          "possible_codecs": [
+            "pcm",
+            "adpcm",
+            "mp3"
+          ],
+          "source": "vrf-formats",
+          "sources": [
+            "vrf-alyx",
+            "alyx-tools",
+            "alyx-vpk"
+          ]
+        }
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "scene-compiler",
+        "sources": [
+          "srctools-choreo",
+          "vrf-formats"
+        ]
+      },
+      "formats": [
+        {
+          "evidence": "source_backed",
+          "format": "VCD, scenes.image and optional WAVE sentence data",
+          "generation": "source-1",
+          "note": "VCD stores actors, channels and events such as SPEAK. Compiled scenes may use LZMA and are indexed by a checksum of the scene path. The SDK includes a Windows SAPI 5.1 phoneme extractor and a sentence format with timed words, phonemes and emphasis.",
+          "paths": [
+            "<mod>/scenes/*.vcd",
+            "<mod>/scenes/scenes.image"
+          ],
+          "source": "scene-compiler",
+          "sources": [
+            "srctools-choreo",
+            "scene-runtime",
+            "sentence",
+            "phoneme-extractor"
+          ]
+        },
+        {
+          "evidence": "source_backed",
+          "format": "vcdlist_c, embedded binary choreography and sound-linked phonemes",
+          "generation": "source-2",
+          "note": "VRF parses scene events and facial flex curves from scene lists. Where the source sound carries phonemes, VRF exports companion text for resource compilation.",
+          "paths": [
+            "game/<mod>/pak01_dir.vpk"
+          ],
+          "source": "vrf-formats",
+          "sources": [
+            "alyx-vpk"
+          ]
+        }
+      ],
+      "supported": true
+    },
+    "subtitles": {
+      "addressing": "In the Source SDK 2013 VCCD v1 layout, the directory maps a CRC-32 of the lowercased token to a block, byte offset and byte length. Source 2 Viewer records hash-only keys in its caption reader.",
+      "containers": [
+        {
+          "evidence": "source_backed",
+          "format": "valve-localization-txt",
+          "generation": "source-1",
+          "paths": [
+            "<mod>/resource/closecaption_<language>.txt"
+          ],
+          "source": "steam-captions"
+        },
+        {
+          "evidence": "source_backed",
+          "format": "vccd",
+          "generation": "source-1",
+          "note": "The separate subtitles table is branch-specific.",
+          "paths": [
+            "<mod>/resource/closecaption_<language>.dat",
+            "<mod>/resource/subtitles_<language>.dat"
+          ],
+          "source": "portal2-base"
+        },
+        {
+          "evidence": "source_backed",
+          "format": "vccd",
+          "generation": "source-2",
+          "note": "Alyx layout. Confirm the target reader and compiler before assuming format compatibility across games.",
+          "paths": [
+            "game/<mod>/resource/subtitles/closecaption_<language>.dat"
+          ],
+          "source": "alyx-base"
+        }
+      ],
+      "encoding": "Windows Source SDK v1 compiled captions use UTF-16LE text. Detect the source text encoding and preserve token spelling and caption markup.",
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "caption-format",
+        "sources": [
+          "caption-compiler",
+          "vrf-formats"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": "source_backed",
+          "format": "valve-localization-txt",
+          "generation": "source-1",
+          "paths": [
+            "<mod>/resource/<table>_<language>.txt"
+          ],
+          "source": "portal2-base",
+          "token_profile": "valve-localization"
+        },
+        {
+          "entry_paths": [
+            "panorama/localization/<table>_<language>.txt"
+          ],
+          "evidence": "source_backed",
+          "format": "panorama-localization-txt",
+          "generation": "source-2",
+          "paths": [],
+          "source": "alyx-text",
+          "token_profile": "valve-localization"
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "portal2-base",
+        "sources": [
+          "alyx-text"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "evidence": "source_backed",
+          "format": "bink",
+          "generation": "source-1",
+          "paths": [
+            "<mod>/media/*.bik"
+          ],
+          "source": "portal2-base"
+        },
+        {
+          "evidence": "source_backed",
+          "format": "webm",
+          "generation": "source-2",
+          "paths": [
+            "game/<mod>/panorama/videos/*.webm"
+          ],
+          "source": "alyx-base"
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "portal2-base",
+        "sources": [
+          "alyx-base",
+          "ffmpeg"
+        ]
+      }
+    }
+  },
+  "engine": {
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "sdk",
+      "sources": [
+        "vrf"
+      ]
+    },
+    "family": "source",
+    "generations": [
+      "source-1",
+      "source-2"
+    ],
+    "scope": "Shared Source family format reference. Refer to the generation annotations and title profiles for applicability."
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://help.steampowered.com/en/faqs/view/73F2-8EEA-1113-69B2"
+        ]
+      },
+      "id": "source-captions",
+      "review_status": "source_supported",
+      "summary": "Closed captions use language-specific source .txt and compiled .dat tables."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://srctools.readthedocs.io/en/stable/modules/choreo.html"
+        ]
+      },
+      "id": "source-choreography",
+      "review_status": "source_supported",
+      "summary": "Faceposer authors .vcd scenes. scenes.image stores compiled scenes indexed by VCD filename CRC."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "vpk-index-and-payload",
+      "severity": "high",
+      "source": "vpk-reader",
+      "summary": "A split package has a directory index and separate numbered data files. Some files begin with inline preload bytes."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "caption-hash-only",
+      "severity": "high",
+      "source": "caption-format",
+      "summary": "Compiled captions store hashes instead of the original token strings."
+    },
+    {
+      "evidence": "inference",
+      "id": "wav-transcode-metadata",
+      "severity": "high",
+      "source": "sentence",
+      "summary": "A WAVE export can omit engine-specific chunks. The duration of an encoded sound, a caption and a choreographed scene can differ."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "resource-export-fidelity",
+      "severity": "high",
+      "source": "vrf-formats",
+      "summary": "Exporting a Source 2 stream can reconstruct a WAVE header and omit the original compiled resource structure."
+    },
+    {
+      "evidence": "inference",
+      "id": "mount-order",
+      "severity": "high",
+      "source": "source1-mount",
+      "summary": "Archive layout and filesystem policy both affect which logical path wins."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "steam-language",
+      "sources": [
+        "steam-depots",
+        "caption-runtime"
+      ]
+    },
+    "mechanism": "steam_per_game_language_and_branch_specific_caption_selection",
+    "note": "Steam can deliver language-specific depots. The Source SDK 2013 caption language defaults to the current UI language and can be overridden with cc_lang. The runtime rule for a particular retail title belongs in its title profile."
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "source1-mount"
+    },
+    "load_order": [
+      {
+        "evidence": "source_backed",
+        "generation": "source-1",
+        "rule": "Valve's SDK example mounts the configured custom wildcard at startup, in alphabetical order, then follows configured search paths. The actual retail order is resolved per path ID, launch mode and branch.",
+        "source": "source1-mount"
+      },
+      {
+        "evidence": "source_backed",
+        "generation": "source-2",
+        "rule": "Game search roots come from gameinfo.gi. Use the title's enabled addon workflow for a local project. Addon and base priority can vary by title, path ID and resource type.",
+        "source": "vrf-mount",
+        "sources": [
+          "alyx-tools-news",
+          "alyx-tools",
+          "alyx-mount-report"
+        ]
+      }
+    ],
+    "non_destructive": true,
+    "paths": [
+      "<mod>/gameinfo.txt",
+      "<mod>/custom/<package>.vpk",
+      "<mod>/custom/<folder>/",
+      "game/<mod>/gameinfo.gi",
+      "content/<mod>_addons/<addon>/",
+      "game/<mod>_addons/<addon>/"
+    ],
+    "strategy": "branch_specific_search_paths_or_addon"
+  },
+  "packaging": {
+    "addressing": "Virtual path from the extension, directory and filename tree. Each record gives CRC-32, preload length, archive index, offset and payload length. The preload bytes begin the logical file. Archive index 0x7FFF addresses embedded data after the header and tree. Otherwise the offset is relative to the numbered archive.",
+    "byte_order": "little_endian",
+    "documented_versions": [
+      1,
+      2
+    ],
+    "entry_compression": "none",
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "vpk-reader",
+      "sources": [
+        "valvepak"
+      ]
+    },
+    "format": "vpk",
+    "header_magic": "0x55AA1234",
+    "integrity": "Version 2 declares archive and package hash sections and a signature section. Presence and enforcement are separate build properties.",
+    "single_file_path": "<mount>/<base>.vpk",
+    "split_paths": [
+      "<mount>/<base>_dir.vpk",
+      "<mount>/<base>_<number>.vpk"
+    ]
+  },
+  "profile_id": "source",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "vrf-formats",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "vrf-formats",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Try a shorter take.",
+        "source": "vrf-formats",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "vrf-formats",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Try a longer take.",
+        "source": "vrf-formats",
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "Rebuild an untouched package and compare the directory file and every numbered archive byte for byte.",
+        "source": "valvepak",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Replace one member with an equally sized payload.",
+        "source": "valvepak",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Replace one member with a shorter payload. Recheck offsets, lengths, integrity and the effective mount.",
+        "source": "valvepak",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Replace an asset with an equivalent record layout.",
+        "source": "valvepak",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Replace one member with a longer payload.",
+        "source": "valvepak",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "alyx-base",
+      "url": "https://steamdb.info/depot/546561/"
+    },
+    {
+      "id": "alyx-mount-report",
+      "url": "https://www.source2.wiki/Basics/content-mounting"
+    },
+    {
+      "id": "alyx-text",
+      "url": "https://steamdb.info/patchnotes/26227071/"
+    },
+    {
+      "id": "alyx-tools",
+      "url": "https://steamdb.info/depot/1295040/"
+    },
+    {
+      "id": "alyx-tools-news",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1592349047&feed=steam_community_announcements"
+    },
+    {
+      "id": "alyx-vpk",
+      "url": "https://steamdb.info/depot/546561/?vpk=2556"
+    },
+    {
+      "id": "caption-compiler",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/utils/captioncompiler/captioncompiler.cpp"
+    },
+    {
+      "id": "caption-format",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/public/captioncompiler.h"
+    },
+    {
+      "id": "caption-runtime",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/game/client/hud_closecaption.cpp"
+    },
+    {
+      "id": "ffmpeg",
+      "url": "https://www.ffmpeg.org/general.html"
+    },
+    {
+      "id": "hl2-english-vo",
+      "url": "https://steamdb.info/depot/221/?vpk=20"
+    },
+    {
+      "id": "phoneme-extractor",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/utils/phonemeextractor/phonemeextractor.cpp"
+    },
+    {
+      "id": "portal2-base",
+      "url": "https://steamdb.info/depot/621/"
+    },
+    {
+      "id": "scene-compiler",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/game/shared/sceneimage.cpp"
+    },
+    {
+      "id": "scene-runtime",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/game/server/sceneentity.cpp"
+    },
+    {
+      "id": "sdk",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013"
+    },
+    {
+      "id": "sentence",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/public/sentence.cpp"
+    },
+    {
+      "id": "sound-emitter",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/public/SoundEmitterSystem/isoundemittersystembase.h"
+    },
+    {
+      "id": "source1-mount",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/game/mod_hl2mp/gameinfo.txt"
+    },
+    {
+      "id": "srctools-choreo",
+      "url": "https://srctools.readthedocs.io/en/latest/modules/choreo.html"
+    },
+    {
+      "id": "steam-captions",
+      "url": "https://help.steampowered.com/en/faqs/view/73F2-8EEA-1113-69B2"
+    },
+    {
+      "id": "steam-depots",
+      "url": "https://partner.steamgames.com/doc/store/application/depots"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "valvepak",
+      "url": "https://github.com/ValveResourceFormat/ValvePak"
+    },
+    {
+      "id": "vpk-reader",
+      "url": "https://github.com/ValvePython/vpk/blob/master/vpk/__init__.py"
+    },
+    {
+      "id": "vrf",
+      "url": "https://github.com/ValveResourceFormat/ValveResourceFormat"
+    },
+    {
+      "id": "vrf-alyx",
+      "url": "https://s2v.app/ValveResourceFormat/games/half-life-alyx.html"
+    },
+    {
+      "id": "vrf-formats",
+      "url": "https://s2v.app/ValveResourceFormat/guides/format-support.html"
+    },
+    {
+      "id": "vrf-mount",
+      "url": "https://s2v.app/ValveResourceFormat/guides/game-search-paths.html"
+    }
+  ]
+}

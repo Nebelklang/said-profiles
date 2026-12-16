@@ -1,0 +1,44 @@
+{
+  "category": "timed_text",
+  "facts": {
+    "fields": {
+      "extension": ".scc",
+      "payload_profile": "cea-608",
+      "row": [
+        "timecode",
+        "tab",
+        "space-separated hexadecimal byte pairs"
+      ],
+      "signature": "Scenarist_SCC V1.0"
+    },
+    "payload": "CEA-608",
+    "representation": "hex",
+    "time_base": {
+      "drop_frame": "HH:MM:SS;FF",
+      "fps": "30000/1001",
+      "non_drop_frame": "HH:MM:SS:FF"
+    },
+    "timing": "frame_labels"
+  },
+  "file_extensions": [
+    ".scc"
+  ],
+  "format_id": "scc",
+  "name": "Scenarist Closed Captions (SCC)",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://broadstream.com/WebHelp/Export/Export_a_file.htm",
+    "https://comcast.github.io/caption-inspector/html/docs-page.html",
+    "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+    "https://labs.inqscribe.com/exporter/scc/",
+    "https://ooona.atlassian.net/wiki/spaces/OHC/pages/902758405/SCC%2BScenarist%2BClosed%2BCaptions",
+    "https://www.telestream.net/telestream-Support/captioning/faq.htm",
+    "https://ffmpeg.org/doxygen/6.0/sccenc_8c_source.html",
+    "https://shop.cta.tech/products/cta-608",
+    "https://www.ffmpeg.org/doxygen/trunk/sccdec_8c.html",
+    "https://www.ffmpeg.org/ffmpeg-formats.html"
+  ],
+  "spec": {
+    "version": "Scenarist_SCC V1.0 header convention"
+  }
+}

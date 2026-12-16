@@ -1,0 +1,485 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re8"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re8"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "de": {
+          "path_suffix_token": "de"
+        },
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "es-ES": {
+          "path_suffix_token": "es"
+        },
+        "fr": {
+          "path_suffix_token": "fr"
+        },
+        "it": {
+          "path_suffix_token": "it"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        },
+        "pt-BR": {
+          "path_suffix_token": "ptbr"
+        },
+        "ru": {
+          "path_suffix_token": "ru"
+        },
+        "zh-Hans": {
+          "path_suffix_token": "zhcn"
+        }
+      },
+      "note": "Latin American Spanish is advertised as full audio on Steam. Its relation to cataloged es packs is unresolved.",
+      "path_groups": [
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".bnk.2.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/character/ch/**/motlist/*facial*.motlist.486"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re8"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/sce/**/*.msg.33685777"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-re8"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            33685777
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/gui/*.msg.33685777"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re8"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "paths": [
+            "natives/stm/movie/moviefile/*.mov.1.x64",
+            "natives/stm/streaming/movie/moviefile/*.mov.1.x64"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re8"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1196590",
+        "paths-re8"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-re8",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1196590"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "RE8_STM_Release"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The retail catalog includes a separate _ge content branch with facial motion lists and sound event resources. The packaged base is distinct from the separate Re:Verse app."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re8",
+          "steam-1196590"
+        ],
+        "status": "source_supported"
+      },
+      "id": "winters-expansion-gold",
+      "resource_overrides": {
+        "event_path": "natives/stm/_ge/sound/sound_asset/snd_eventlist/**/*.wel.11",
+        "facial_path": "natives/stm/_ge/character/ch/animation/**/motlist/*facial*.motlist.486"
+      }
+    },
+    {
+      "differences": {
+        "note": "Xbox Play Anywhere includes a Windows PC edition. The Xbox store lists regional audio and subtitle sets."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "microsoft-re8"
+        ],
+        "status": "source_supported"
+      },
+      "id": "microsoft-store-windows",
+      "platform": "pc-windows",
+      "regional_locales": [
+        {
+          "markets": [
+            "TW",
+            "HK",
+            "KR",
+            "SG"
+          ],
+          "subtitles": [
+            "en",
+            "ja",
+            "zh-Hans",
+            "zh-Hant",
+            "ko",
+            "th",
+            "pl"
+          ],
+          "voice": [
+            "en",
+            "ja",
+            "cmn-CN",
+            "es-MX"
+          ]
+        },
+        {
+          "markets": "other regions as stated by the Microsoft product page",
+          "subtitles": [
+            "en",
+            "fr",
+            "it",
+            "de",
+            "es",
+            "ja",
+            "ru",
+            "pt-BR",
+            "ar",
+            "pl"
+          ],
+          "voice": [
+            "en",
+            "fr",
+            "it",
+            "de",
+            "es",
+            "ja",
+            "ru",
+            "pt-BR",
+            "es-MX"
+          ]
+        }
+      ],
+      "resource_overrides": null,
+      "store": "microsoft-store",
+      "store_product_id": "9MW7MFV29CMF"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE8_STM_Release.list"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1196590/?l=english&cc=us"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/resident-evil-village/9MW7MFV29CMF"
+      },
+      {
+        "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+      },
+      {
+        "url": "https://github.com/kagenocookie/REE-Content-Editor"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "confidence": "unknown",
+      "source_refs": [],
+      "status": "unverified"
+    },
+    "mechanism": null
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1196590"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ar",
+      "th",
+      "es-419",
+      "pl"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ar",
+      "th",
+      "es-419",
+      "pl"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fluffy-manager",
+        "fluffy-re-guide",
+        "ree-content-editor"
+      ],
+      "status": "source_supported"
+    },
+    "strategy": "inherit:re-offline-overrides"
+  },
+  "profile_id": "resident-evil-village-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "fluffy-manager",
+      "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+    },
+    {
+      "id": "fluffy-re-guide",
+      "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+    },
+    {
+      "id": "microsoft-re8",
+      "url": "https://www.xbox.com/en-us/games/store/resident-evil-village/9MW7MFV29CMF"
+    },
+    {
+      "id": "paths-re8",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE8_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "ree-content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "steam-1196590",
+      "url": "https://store.steampowered.com/app/1196590/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil Village",
+    "game_id": "resident-evil-village",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "microsoft-store"
+    ]
+  }
+}

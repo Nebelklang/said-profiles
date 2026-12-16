@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "arty-facts-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "4114070",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-arty-facts-steam-4114070",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "arty-facts"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/4114070/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-arty-facts-steam-4114070",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "arty-facts-fact-studio",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "arty-facts"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/4114070/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "studio",
+        "type": "term"
+      },
+      "text_en": "Experts create their own paintings and sculptures in the museum studio."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "arty-facts-fact-site",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "arty-facts"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/4114070/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "site",
+        "type": "term"
+      },
+      "text_en": "The gallery at Undee Docks features interactive art."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "arty-facts-fact-skill",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "arty-facts"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/4114070/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill",
+        "type": "term"
+      },
+      "text_en": "Specialists distinguish genuine works from imitations."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "arty-facts",
+    "level": "work",
+    "parents": [
+      "arty-facts-setting",
+      "arty-facts-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/4114070/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "arty-facts-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "arty-facts-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/4114070/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Two Point Museum: Arty-Facts (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "two-point-museum",
+    "franchises": [
+      "two-point"
+    ],
+    "id": "arty-facts",
+    "lines": [
+      "arty-facts-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/4114070/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/4114070/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Two Point Museum: Arty-Facts",
+    "work_type": "story_expansion",
+    "year": 2026
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "evil-caribbean-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "711680",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-evil-caribbean-steam-711680",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "evil-caribbean"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/711680/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-evil-caribbean-steam-711680",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-caribbean-fact-trip",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-caribbean"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/711680/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "trip",
+        "type": "term"
+      },
+      "text_en": "Thalya is sent to Turtoga for a holiday."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-caribbean-fact-work",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-caribbean"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/711680/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work",
+        "type": "term"
+      },
+      "text_en": "Her supposed vacation still includes assignments for her superior."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "evil-caribbean",
+    "level": "work",
+    "parents": [
+      "evil-caribbean-setting",
+      "evil-caribbean-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/711680/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "evil-caribbean-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "evil-caribbean-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/711680/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeons 3 - Evil of the Caribbean (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "dungeons-3",
+    "franchises": [
+      "dungeons-kalypso"
+    ],
+    "id": "evil-caribbean",
+    "lines": [
+      "evil-caribbean-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/711680/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/711680/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeons 3 - Evil of the Caribbean",
+    "work_type": "story_expansion",
+    "year": 2018
+  }
+}

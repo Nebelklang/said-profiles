@@ -1,0 +1,207 @@
+{
+  "assets": {
+    "audio_nonvoice": {
+      "containers": [
+        {
+          "evidence": {
+            "source": [
+              "k_depot"
+            ]
+          },
+          "format": "gamemaker_audio_group",
+          "paths": [
+            "audiogroup1.dat",
+            "audiogroup2.dat",
+            "audiogroup3.dat",
+            "audiogroup4.dat"
+          ]
+        }
+      ],
+      "scope": "general_audio"
+    },
+    "subtitles": {
+      "evidence": {
+        "source": [
+          "k_store"
+        ]
+      },
+      "presentation": "in_game_subtitles"
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "source": [
+              "k_tool",
+              "k_depot"
+            ]
+          },
+          "format": "pe_embedded_strings",
+          "paths": [
+            "Katana ZERO.exe"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "k_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Katana ZERO.exe",
+      "data.win"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 460951
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "7302141199497370222"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Nintendo Switch port."
+      },
+      "evidence": {
+        "source": [
+          "k_port"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "k_engine"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "k_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "k_depot",
+        "url": "https://steamdb.info/depot/460951/"
+      },
+      {
+        "ref": "k_engine",
+        "url": "https://stage.gamemaker.io/en/showcase/katana-zero"
+      },
+      {
+        "ref": "k_port",
+        "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Katana-ZERO-1532339.html?nsuid=70010000017134"
+      },
+      {
+        "ref": "k_store",
+        "url": "https://store.steampowered.com/app/460950/Katana_ZERO/"
+      },
+      {
+        "ref": "k_switch",
+        "url": "https://steamcommunity.com/app/460950/discussions/0/1679189548064550509/"
+      },
+      {
+        "ref": "k_tool",
+        "url": "https://github.com/zWolfrost/strindex"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamemaker"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "source": [
+        "k_store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source": [
+          "k_switch"
+        ]
+      },
+      "mechanism": "in_game_language_selection"
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": [
+        "k_tool"
+      ]
+    },
+    "scope": "documented_supported_strings",
+    "strategy": "executable_string_patch",
+    "tool": "strindex"
+  },
+  "profile_id": "katana-zero-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "k_depot",
+      "url": "https://steamdb.info/depot/460951/"
+    },
+    {
+      "id": "k_engine",
+      "url": "https://stage.gamemaker.io/en/showcase/katana-zero"
+    },
+    {
+      "id": "k_port",
+      "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Katana-ZERO-1532339.html?nsuid=70010000017134"
+    },
+    {
+      "id": "k_store",
+      "url": "https://store.steampowered.com/app/460950/Katana_ZERO/"
+    },
+    {
+      "id": "k_switch",
+      "url": "https://steamcommunity.com/app/460950/discussions/0/1679189548064550509/"
+    },
+    {
+      "id": "k_tool",
+      "url": "https://github.com/zWolfrost/strindex"
+    }
+  ],
+  "title": {
+    "display_name": "Katana ZERO",
+    "game_id": "katana-zero",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-knight-main",
+          "arkham-knight-fr",
+          "arkham-knight-de",
+          "arkham-knight-it",
+          "arkham-knight-es",
+          "arkham-knight-pt",
+          "arkham-knight-ja",
+          "arkham-wad-tool",
+          "arkham-knight-matrix"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/German/DEU_*.wad"
+          ]
+        },
+        "en-US": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/English(US)/INT_*.wad"
+          ]
+        },
+        "es-ES": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/Spanish(Spain)/ESN_*.wad"
+          ]
+        },
+        "es-MX": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/Spanish(Mexico)/ESM_*.wad"
+          ]
+        },
+        "fr-FR": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/French(France)/FRA_*.wad"
+          ]
+        },
+        "it-IT": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/Italian/ITA_*.wad"
+          ]
+        },
+        "ja-JP": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/Japanese/JPN_*.wad"
+          ]
+        },
+        "pt-BR": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/Portuguese(Brazil)/PTB_*.wad"
+          ]
+        }
+      },
+      "note": "The Spanish download also contains a Mexico Spanish WAD set. Its selectable status is separate from the Steam language matrix. A single locale's banks span numbered, startup, and patch files. Interpret the WAD contents using the community reader evidence."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "BmGame/Localization/INT/PatchedSubtitles.int",
+            "BmGame/Localization/DEU/PatchedSubtitles.deu"
+          ]
+        },
+        {
+          "addressing": "AkDialogueEvent export and tool language index",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "arkham-knight-main",
+              "arkham-knight-subtitle-code"
+            ]
+          },
+          "format": "ue3-akdialogueevent-subtitles",
+          "paths": [
+            "BmGame/CookedPCConsole/**/*.upk"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-knight-main",
+          "arkham-knight-de",
+          "arkham-knight-subtitle-tool",
+          "arkham-knight-subtitle-code"
+        ]
+      },
+      "note": "English and German patched text tables are documented. The subtitle tool also handles localized subtitle fields in AkDialogueEvent exports. Resolve the matching exports within the cooked packages."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "BmGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-knight-main",
+          "arkham-knight-de",
+          "arkham-knight-ja"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "ja-JP": "JPN"
+      },
+      "note": "English, German and Japanese examples are bound to observed locale directories. Other text paths remain unresolved here."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "paths": [
+            "BmGame/Movies/*.usm"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-knight-main"
+        ]
+      },
+      "note": "Audio presence and language-selection IDs are unresolved per movie."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-knight-main"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win64/BatmanAK.exe",
+      "BmGame/CookedPCConsole/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "208650"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Baseline for the listed Windows retail depots."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-knight-matrix",
+          "arkham-knight-main"
+        ]
+      },
+      "id": "steam"
+    },
+    {
+      "differences": {
+        "note": "Epic's LanguageSelector.exe saves the selected language. The publisher describes the supported choices in the launcher."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-knight-epic"
+        ]
+      },
+      "id": "epic-games-store",
+      "locales": {
+        "switching": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "arkham-knight-epic"
+            ]
+          },
+          "independent_text_voice": null,
+          "mechanism": "language_selector",
+          "path": "Binaries/Win64/LanguageSelector.exe"
+        }
+      }
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/208654/"
+      },
+      {
+        "url": "https://dcgamessupport.wbgames.com/hc/en-us/articles/360036775914-How-do-I-change-the-language-of-the-Batman-Arkham-Knight-from-the-Epic-Games-Store"
+      },
+      {
+        "url": "https://steamdb.info/depot/208655/"
+      },
+      {
+        "url": "https://steamdb.info/depot/208652/"
+      },
+      {
+        "url": "https://steamdb.info/depot/208653/"
+      },
+      {
+        "url": "https://steamdb.info/depot/208657/"
+      },
+      {
+        "url": "https://steamdb.info/depot/208651/"
+      },
+      {
+        "url": "https://steamdb.info/app/208650/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/208656/"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/rm-NoobInCoding/BatmanAK-SubtitleTool/master/Tool.cs"
+      },
+      {
+        "url": "https://github.com/rm-NoobInCoding/BatmanAK-SubtitleTool"
+      },
+      {
+        "url": "https://www.zenhax.com/viewtopic.php%40t%3D1130.html"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:cri-usm",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "arkham-wad-tool"
+        ]
+      },
+      "id": "knight-wad-reader",
+      "severity": "medium",
+      "summary": "The tool author reports WAD bank extraction for Knight. Codec and bank-reference replacement are unresolved."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-knight-matrix"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "arkham-knight-matrix"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "pt-BR",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "ru-RU"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "pt-BR",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-knight-subtitle-tool",
+        "arkham-knight-subtitle-code"
+      ]
+    },
+    "note": "The authoring tool reads uncompressed UPKs and writes modified copies. There is no verified runtime load or subtitle round-trip in this study.",
+    "requires_repack": true,
+    "strategy": "documented_offline_upk_subtitle_rewrite_candidate"
+  },
+  "profile_id": "batman-arkham-knight-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Batman: Arkham Knight",
+    "game_id": "batman-arkham-knight",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

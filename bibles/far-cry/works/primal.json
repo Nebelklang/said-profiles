@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "primal-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "371660",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-primal-steam-371660",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "primal"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/371660/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-primal-steam-371660",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "primal-fact-survivor",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "primal"
+        ]
+      },
+      "source": {
+        "url": "https://www.ubisoft.com/de-de/games/far-cry-primal/editions/apex"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "survivor",
+        "type": "term"
+      },
+      "text_en": "Takkar is an experienced hunter and the last survivor of his group."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "primal-fact-tribe",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "primal"
+        ]
+      },
+      "source": {
+        "url": "https://news.ubisoft.com/en-us/article/6ZIzOcy94SWneFR6LIKoIO/far-cry-primal-out-now-on-pc"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tribe",
+        "type": "term"
+      },
+      "text_en": "The scattered Wenja face two rivals, the Udam and the Izila."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "primal-fact-language",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "primal"
+        ]
+      },
+      "source": {
+        "url": "https://montreal.ubisoft.com/en/the-tribe-of-far-cry-primal-stone-age-experts/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "language",
+        "type": "term"
+      },
+      "text_en": "Performers learned Wenja, a constructed language adapted from Proto-Indo-European for this game."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "primal-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "primal"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/371660/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The landscapes of Oros range from taiga to glaciated mountains."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "primal",
+    "level": "work",
+    "parents": [
+      "primal-setting",
+      "primal-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/371660/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "primal-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "primal-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/371660/"
+        },
+        "status": "confirmed",
+        "title_en": "Far Cry Primal (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "far-cry"
+    ],
+    "id": "primal",
+    "lines": [
+      "primal-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/371660/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/371660/"
+    },
+    "status": "confirmed",
+    "title_en": "Far Cry Primal",
+    "year": 2016
+  }
+}

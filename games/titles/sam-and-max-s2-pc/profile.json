@@ -1,0 +1,257 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "numeric_vox_filename",
+      "codec_evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1909350"
+            ]
+          },
+          "format": "vox",
+          "path_template": "ep201/Pack/SamMax201_english/{numeric_id}.vox",
+          "scope": "episode_1"
+        }
+      }
+    },
+    "text": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-1909350"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "ep201/Pack/SamMax201_english/SamMax201_english.ttarch"
+      ],
+      "scope": "episode_1"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ep201/Pack/SamMax201_english/SamMax201_english.ttarch"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steam-1909350",
+        "source": "steam-app",
+        "value": "1909350"
+      },
+      {
+        "evidence": "depot-1909350",
+        "source": "steam-windows-depot",
+        "value": "1909350"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": null,
+        "kind": "retail_variant",
+        "locale_delta": {
+          "german": "dub_present_coverage_unknown",
+          "voice_unknown": [
+            "de"
+          ]
+        },
+        "stores": [
+          "retail-disc"
+        ]
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "refs": [
+          "sam-two-german-retail-dub",
+          "sam-two-retail-community"
+        ]
+      },
+      "id": "german-retail"
+    },
+    {
+      "differences": {
+        "assets": {
+          "package_archives": {
+            "evidence": {
+              "classification": "inference",
+              "confidence": "documented_unverified",
+              "refs": [
+                "depot-1747051"
+              ]
+            },
+            "format": "ttarch2",
+            "path_patterns": [
+              "Archives/SM2_pc_SamMax20[1-5]_compressed.ttarch2",
+              "Archives/SM2_pc_SamMax20[1-5]_uncompressed.ttarch2"
+            ]
+          },
+          "text": {
+            "localized": {
+              "evidence": {
+                "classification": "inference",
+                "confidence": "documented_unverified",
+                "refs": [
+                  "depot-1747051"
+                ]
+              },
+              "format": "ttarch2",
+              "language_tokens": [
+                "French",
+                "German",
+                "Italian",
+                "Spanish"
+              ],
+              "path_pattern": "Archives/SM2_pc_{language}_compressed.ttarch2"
+            }
+          }
+        },
+        "kind": "remaster",
+        "locale_delta": {},
+        "release_audio": "reencoded",
+        "stores": [
+          "steam",
+          "gog"
+        ],
+        "version_markers": [
+          {
+            "evidence": "steam-1747050",
+            "source": "steam-app",
+            "value": "1747050"
+          },
+          {
+            "evidence": "depot-1747051",
+            "source": "steam-windows-depot",
+            "value": "1747051"
+          },
+          {
+            "depot_id": 1747051,
+            "evidence": "depot-1747051",
+            "source": "steam-depot-manifest",
+            "value": "4146488076971422355"
+          }
+        ],
+        "year": 2021
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "steam-1747050",
+          "skunkape-faq",
+          "depot-1747051",
+          "steamdb-1747050"
+        ]
+      },
+      "id": "skunkape-remaster",
+      "inherits": [
+        "engine:telltale-tool",
+        "middleware:fmod"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-1909350",
+        "depot-1909350",
+        "skunkape-faq"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-1747051",
+        "url": "https://steamdb.info/depot/1747051/"
+      },
+      {
+        "ref": "depot-1909350",
+        "url": "https://steamdb.info/depot/1909350/"
+      },
+      {
+        "ref": "sam-two-german-retail-dub",
+        "url": "https://community.telltale.com/discussion/16580/sam-max-season-2-worst-german-dub-ever"
+      },
+      {
+        "ref": "sam-two-retail-community",
+        "url": "https://community.telltalegames.com/discussion/10217/sam-max-seasons-version-comparison"
+      },
+      {
+        "ref": "skunkape-faq",
+        "url": "https://skunkapegames.com/samandmax/faq/"
+      },
+      {
+        "ref": "speech-extractor",
+        "url": "https://quickandeasysoftware.net/readmes/TelltaleSpeechExtractor.html"
+      },
+      {
+        "ref": "steam-1747050",
+        "url": "https://store.steampowered.com/app/1747050/?l=english"
+      },
+      {
+        "ref": "steam-1909350",
+        "url": "https://store.steampowered.com/app/1909350/?l=english"
+      },
+      {
+        "ref": "steamdb-1747050",
+        "url": "https://steamdb.info/app/1747050/info/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-1909350"
+      ]
+    },
+    "german": "subtitles_only",
+    "scope": "steam_original_episodes_dlc",
+    "subtitles": "same_as_text",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "sam-and-max-s2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Sam & Max Beyond Time and Space",
+    "game_id": "sam-and-max-s2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2007,
+    "stores": [
+      "steam"
+    ]
+  }
+}

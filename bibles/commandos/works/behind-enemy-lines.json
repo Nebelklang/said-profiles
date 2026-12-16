@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "behind-enemy-lines-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "6800",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-behind-enemy-lines-steam-6800",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "behind-enemy-lines"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/6800/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-behind-enemy-lines-steam-6800",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "behind-enemy-lines-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "behind-enemy-lines"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/6800/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The player commands six specialists."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "behind-enemy-lines-fact-regions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "behind-enemy-lines"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/6800/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "regions",
+        "type": "term"
+      },
+      "text_en": "Twenty missions take place across Europe and North Africa."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "behind-enemy-lines",
+    "level": "work",
+    "parents": [
+      "behind-enemy-lines-setting",
+      "behind-enemy-lines-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/6800/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "behind-enemy-lines-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "behind-enemy-lines-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/6800/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Commandos: Behind Enemy Lines (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "commandos"
+    ],
+    "id": "behind-enemy-lines",
+    "lines": [
+      "behind-enemy-lines-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/6800/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/6800/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Commandos: Behind Enemy Lines",
+    "year": 1998
+  }
+}

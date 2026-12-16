@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "cars-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "331160",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-cars-steam-331160",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "cars"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/331160/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-cars-steam-331160",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cars-fact-rookie",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cars"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/331160/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rookie",
+        "type": "term"
+      },
+      "text_en": "Lightning McQueen starts as a newcomer aiming for the Piston Cup Championship."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "cars-fact-cast",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "cars"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/331160/?cc=de&l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "cast",
+        "type": "term"
+      },
+      "text_en": "Ten film characters are playable across more than thirty races and minigames."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "cars",
+    "level": "work",
+    "parents": [
+      "cars-setting",
+      "cars-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/331160/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "cars-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "cars-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/331160/"
+        },
+        "status": "confirmed",
+        "title_en": "Cars (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "pixar-cars"
+    ],
+    "id": "cars",
+    "lines": [
+      "cars-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/331160/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/331160/"
+    },
+    "status": "confirmed",
+    "title_en": "Cars",
+    "year": 2006
+  }
+}

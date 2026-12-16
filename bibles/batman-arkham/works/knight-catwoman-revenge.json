@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "knight-catwoman-revenge-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "401630",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-knight-catwoman-revenge-steam-401630",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "knight-catwoman-revenge"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/401630/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-knight-catwoman-revenge-steam-401630",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knight-catwoman-revenge-fact-timing",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knight-catwoman-revenge"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/401630/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "timing",
+        "type": "term"
+      },
+      "text_en": "The episode follows the events of Arkham Knight."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knight-catwoman-revenge-fact-target",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knight-catwoman-revenge"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/401630/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "target",
+        "type": "term"
+      },
+      "text_en": "Catwoman pursues a personal vendetta against the Riddler."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "knight-catwoman-revenge",
+    "level": "work",
+    "parents": [
+      "knight-catwoman-revenge-setting",
+      "knight-catwoman-revenge-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/401630/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "knight-catwoman-revenge-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "knight-catwoman-revenge-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/401630/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Batman: Arkham Knight - Catwoman's Revenge (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "batman-arkham-knight",
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "knight-catwoman-revenge",
+    "lines": [
+      "knight-catwoman-revenge-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/401630/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/401630/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Batman: Arkham Knight - Catwoman's Revenge",
+    "work_type": "story_expansion",
+    "year": 2015
+  }
+}

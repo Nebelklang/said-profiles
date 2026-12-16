@@ -1,0 +1,177 @@
+{
+  "conflicts": [
+    {
+      "additional_sources": [
+        {
+          "source_id": "root-sony-extinction",
+          "url": "https://www.sonypictures.com/movies/residentevilextinction"
+        }
+      ],
+      "automatic_override": false,
+      "evidence": "source_backed",
+      "id": "conflict-extinction-official-year",
+      "scope": {
+        "works": [
+          "re-extinction"
+        ]
+      },
+      "source": {
+        "source_id": "root-sony-extinction",
+        "url": "https://www.sonypictures.com/movies/residentevilextinction"
+      },
+      "status": "confirmed",
+      "text_en": "The Sony page heading says 2008 while its FAQ and copyright identify 2007. The catalogue records 2007 without silently discarding the conflicting heading.",
+      "type": "metadata_source_disagreement"
+    }
+  ],
+  "entries": [
+    {
+      "actor": "actor:meret-becker",
+      "actor_label": "Meret Becker",
+      "character": "character:anderson:alice",
+      "evidence": "source_backed",
+      "id": "cast:re-extinction:anderson:alice:de-DE:voice:first-german-dub",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "revealed_in": {
+        "work": "re-extinction"
+      },
+      "role": "voice",
+      "scope": {
+        "continuities": [
+          "continuity-anderson-films"
+        ]
+      },
+      "source": {
+        "source_id": "cc-alice-de",
+        "url": "https://www.synchronkartei.de/person/oU--yFufZ/darsteller"
+      },
+      "status": "candidate",
+      "voice_edition": "voice-edition:re-extinction:de-DE:first-german-dub",
+      "work": "re-extinction"
+    },
+    {
+      "edition_label_en": "first german dub",
+      "evidence": "source_backed",
+      "id": "voice-edition:re-extinction:de-DE:first-german-dub",
+      "inheritance_policy_en": "Applies only to the named language edition; no automatic carryover to every port or redub.",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "source_id": "cc-alice-de",
+        "url": "https://www.synchronkartei.de/person/oU--yFufZ/darsteller"
+      },
+      "status": "candidate",
+      "work": "re-extinction"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "layer-work-re-extinction",
+    "label_en": "Resident Evil: Extinction",
+    "level": "work",
+    "parents": [
+      "franchise-resident-evil",
+      "continuity-anderson-films",
+      "line-anderson-films"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "resident-evil",
+      "works": [
+        "re-extinction"
+      ]
+    },
+    "source": {
+      "source_id": "root-sony-extinction",
+      "url": "https://www.sonypictures.com/movies/residentevilextinction"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "additional_sources": [
+      {
+        "source_id": "root-sony-extinction",
+        "url": "https://www.sonypictures.com/movies/residentevilextinction"
+      }
+    ],
+    "catalogue_order": 29,
+    "continuities": [
+      "continuity-anderson-films"
+    ],
+    "continuity_assignment": {
+      "evidence": "source_backed",
+      "note_en": "Work scope is separate from editorial product-line membership.",
+      "source": {
+        "source_id": "root-sony-extinction",
+        "url": "https://www.sonypictures.com/movies/residentevilextinction"
+      },
+      "status": "confirmed"
+    },
+    "continuity_status": "assigned",
+    "date_precision": "year",
+    "editions": [],
+    "editorial_line_assignment": {
+      "evidence": "inference",
+      "source": {
+        "source_id": "root-sony-extinction",
+        "url": "https://www.sonypictures.com/movies/residentevilextinction"
+      },
+      "status": "candidate"
+    },
+    "evidence": "source_backed",
+    "franchises": [
+      "resident-evil"
+    ],
+    "id": "re-extinction",
+    "lines": [
+      "line-anderson-films"
+    ],
+    "medium": "film",
+    "metadata_evidence": [
+      {
+        "evidence": "source_backed",
+        "fields": [
+          "title_en",
+          "medium",
+          "year",
+          "release_status"
+        ],
+        "source": {
+          "source_id": "root-sony-extinction",
+          "url": "https://www.sonypictures.com/movies/residentevilextinction"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "relations": [],
+    "release_order": 11,
+    "release_order_basis": {
+      "evidence": "inference",
+      "note_en": "Dense rank of the recorded first-release year; equal ranks do not assert an order within that year.",
+      "source": {
+        "source_id": "root-sony-extinction",
+        "url": "https://www.sonypictures.com/movies/residentevilextinction"
+      },
+      "status": "candidate"
+    },
+    "release_order_in_line": 3,
+    "release_order_precision": "year_group",
+    "scope_policy_en": "Work and edition scopes constrain all facts; continuity membership does not merge incompatible versions.",
+    "source": {
+      "source_id": "root-sony-extinction",
+      "url": "https://www.sonypictures.com/movies/residentevilextinction"
+    },
+    "status": "confirmed",
+    "text_en": "Installment 3 of the Alice live-action film sequence.",
+    "title_en": "Resident Evil: Extinction",
+    "voice_edition_ids": [
+      "voice-edition:re-extinction:de-DE:first-german-dub"
+    ],
+    "work_status": "released",
+    "year": 2007
+  }
+}

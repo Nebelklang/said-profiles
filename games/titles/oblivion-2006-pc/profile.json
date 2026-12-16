@@ -1,0 +1,458 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_member_directory": "Sound/Voice/Oblivion.esm/",
+      "codec": "mp3",
+      "documented_authoring_bitrate_kbps": 64,
+      "documented_authoring_channels": 1,
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_files",
+          "obl_dep",
+          "obl_ck",
+          "obl_lip",
+          "obl_locfix"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "obl_de"
+            ]
+          },
+          "paths": [
+            "Data/Oblivion - Voices1.bsa",
+            "Data/Oblivion - Voices2.bsa"
+          ],
+          "steam_depot": 22336
+        },
+        "en-US": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "obl_files"
+            ]
+          },
+          "paths": [
+            "Data/Oblivion - Voices1.bsa",
+            "Data/Oblivion - Voices2.bsa"
+          ],
+          "steam_depot": 22331
+        },
+        "es-ES": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "obl_es"
+            ]
+          },
+          "paths": [
+            "Data/Oblivion - Voices1.bsa",
+            "Data/Oblivion - Voices2.bsa"
+          ],
+          "steam_depot": 22334
+        },
+        "fr-FR": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "obl_fr"
+            ]
+          },
+          "paths": [
+            "Data/Oblivion - Voices1.bsa",
+            "Data/Oblivion - Voices2.bsa"
+          ],
+          "steam_depot": 22335
+        },
+        "it-IT": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "obl_it"
+            ]
+          },
+          "paths": [
+            "Data/Oblivion - Voices1.bsa",
+            "Data/Oblivion - Voices2.bsa"
+          ],
+          "steam_depot": 22337
+        }
+      },
+      "loose_override_directory": "Data/Sound/Voice/<plugin>/<race>/<sex>/"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_lip",
+          "obl_locfix"
+        ]
+      },
+      "format": "lip",
+      "pairing": "Matching voice filename stem in the same race and sex folder.",
+      "same_asset_tree_as": "audio_voice",
+      "supported": true
+    },
+    "subtitles": {
+      "engine_finding_ref": "gamebryo-inline-dialogue-text",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_ck",
+          "xedit"
+        ]
+      },
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "esm",
+          "paths": [
+            "Data/Oblivion.esm"
+          ]
+        }
+      ],
+      "engine_finding_ref": "gamebryo-inline-dialogue-text",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_files",
+          "xedit"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "evidence": {
+            "claim_type": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "obl_files",
+              "beth_bink"
+            ]
+          },
+          "format": "bink",
+          "observed_track_locale": "en-US",
+          "paths": [
+            "Data/Video/OblivionIntro.bik"
+          ]
+        },
+        {
+          "format": "bink",
+          "paths": [
+            "Data/Video/OblivionOutro.bik"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_files",
+          "beth_bink"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "obl_files",
+        "obl_dep",
+        "obl_release"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/Oblivion.esm",
+      "Data/Oblivion - Voices1.bsa",
+      "Data/Oblivion - Voices2.bsa"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "22330"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Steam marks the classic Deluxe edition English-only and lists additional classic DLC."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_store"
+        ]
+      },
+      "id": "steam-goty-deluxe",
+      "locales": {
+        "text": [
+          "en-US"
+        ],
+        "voice": [
+          "en-US"
+        ]
+      }
+    },
+    {
+      "build_identity": null,
+      "differences": {
+        "note": "The original retail release launched in 2006. The install markers and archive paths below use Steam GOTY as the scope."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_release",
+          "obl_store"
+        ]
+      },
+      "id": "original-disc"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/matiaszanolli/ByroRedux/blob/main/docs/feature-matrix.md"
+      },
+      {
+        "url": "https://cs.uesp.net/wiki/Category%3AEditing_Dialogue"
+      },
+      {
+        "url": "https://steamdb.info/depot/22336/"
+      },
+      {
+        "url": "https://steamdb.info/app/22330/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22334/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22331/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22335/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22337/"
+      },
+      {
+        "url": "https://cs.uesp.net/wiki/TES_Construction_Set"
+      },
+      {
+        "url": "https://cs.uesp.net/wiki/Fix_dialogues_in_localized_non_english_versions"
+      },
+      {
+        "url": "https://cs.uesp.net/wiki/Oblivion_Mods_FAQ"
+      },
+      {
+        "url": "https://ir.take2games.com/static-files/35916868-10ab-442f-a4d9-6ef9b3df3a33"
+      },
+      {
+        "url": "https://store.steampowered.com/app/22330/?l=english"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://tes5edit.github.io/whatsnew.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamebryo",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_locfix",
+          "obl_ck"
+        ]
+      },
+      "id": "localized-race-directory",
+      "severity": "high",
+      "summary": "Voice paths may contain localized race-directory names. An English-named voice path can miss in another language."
+    },
+    {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obl_mod"
+        ]
+      },
+      "id": "loose-precedence",
+      "severity": "high",
+      "summary": "The classic resource resolver can consider modification dates when choosing a loose asset over a BSA member."
+    }
+  ],
+  "locales": {
+    "baseline_edition": "steam-goty",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam_lang",
+        "obl_store",
+        "obl_dep"
+      ]
+    },
+    "independent_text_voice": false,
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Select the supported language for Steam GOTY. Steam's Deluxe package is English-only.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "obl_ck",
+        "obl_lip",
+        "obl_mod",
+        "obl_locfix"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "construction_set_esp_and_managed_voice_assets"
+  },
+  "profile_id": "oblivion-2006-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "beth_bink",
+      "url": "https://github.com/matiaszanolli/ByroRedux/blob/main/docs/feature-matrix.md"
+    },
+    {
+      "id": "obl_ck",
+      "url": "https://cs.uesp.net/wiki/Category%3AEditing_Dialogue"
+    },
+    {
+      "id": "obl_de",
+      "url": "https://steamdb.info/depot/22336/"
+    },
+    {
+      "id": "obl_dep",
+      "url": "https://steamdb.info/app/22330/depots/"
+    },
+    {
+      "id": "obl_es",
+      "url": "https://steamdb.info/depot/22334/"
+    },
+    {
+      "id": "obl_files",
+      "url": "https://steamdb.info/depot/22331/"
+    },
+    {
+      "id": "obl_fr",
+      "url": "https://steamdb.info/depot/22335/"
+    },
+    {
+      "id": "obl_it",
+      "url": "https://steamdb.info/depot/22337/"
+    },
+    {
+      "id": "obl_lip",
+      "url": "https://cs.uesp.net/wiki/TES_Construction_Set"
+    },
+    {
+      "id": "obl_locfix",
+      "url": "https://cs.uesp.net/wiki/Fix_dialogues_in_localized_non_english_versions"
+    },
+    {
+      "id": "obl_mod",
+      "url": "https://cs.uesp.net/wiki/Oblivion_Mods_FAQ"
+    },
+    {
+      "id": "obl_release",
+      "url": "https://ir.take2games.com/static-files/35916868-10ab-442f-a4d9-6ef9b3df3a33"
+    },
+    {
+      "id": "obl_store",
+      "url": "https://store.steampowered.com/app/22330/?l=english"
+    },
+    {
+      "id": "steam_lang",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "xedit",
+      "url": "https://tes5edit.github.io/whatsnew.html"
+    }
+  ],
+  "title": {
+    "display_name": "The Elder Scrolls IV: Oblivion (2006)",
+    "game_id": "oblivion-2006",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2006,
+    "stores": [
+      "steam"
+    ]
+  }
+}

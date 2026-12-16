@@ -1,0 +1,100 @@
+{
+  "build_identity": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "limitations": [
+      "Public depot listing has no file names for the observed build.",
+      "The manifest pointer comes from Steam configuration; the platform prefix is community-reported.",
+      "Non-Steam flavour, game version, asset decoding, runtime and overlay are unverified."
+    ],
+    "required_relative_paths": [
+      "platform/steam/PBZ.exe",
+      "ProjectPBZ/SteamInput/steam_input_manifest.vdf"
+    ],
+    "scope": "Steam Windows layout, including an independently located folder with the same markers.",
+    "sources": [
+      "pbz-steamdb-config",
+      "pbz-community-install-layout",
+      "pbz-publisher-announcements"
+    ]
+  },
+  "engine_identity": {
+    "display_name": "Unreal Engine 5",
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "pbz-publisher-engine-description"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "inherits": [
+    "engine:unreal-5"
+  ],
+  "kind": "title",
+  "locales": {
+    "distribution_notes": [
+      {
+        "listed_audio": [
+          "en",
+          "zh-Hans"
+        ],
+        "listed_german_text": true,
+        "observed_date": "2026-12-12",
+        "platform": "pc-windows",
+        "product": "phantom-blade-zero-e78a35",
+        "source_refs": [
+          "pbz-epic-game"
+        ],
+        "store": "epic-games"
+      }
+    ]
+  },
+  "profile_id": "phantom-blade-zero-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "pbz-steam-support",
+      "url": "https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue?appid=4115450"
+    },
+    {
+      "id": "pbz-steamdb-config",
+      "url": "https://steamdb.info/app/4115450/config/"
+    },
+    {
+      "id": "pbz-steamdb-depot",
+      "url": "https://steamdb.info/depot/4115451/"
+    },
+    {
+      "id": "pbz-publisher-announcements",
+      "url": "https://steamcommunity.com/app/4115450/announcements/"
+    },
+    {
+      "id": "pbz-epic-game",
+      "url": "https://store.epicgames.com/p/phantom-blade-zero-e78a35"
+    },
+    {
+      "id": "pbz-community-install-layout",
+      "url": "https://www.nexusmods.com/phantombladezero/mods/149"
+    },
+    {
+      "id": "pbz-publisher-engine-description",
+      "url": "https://store.playstation.com/de-de/product/UB2134-PPSA34579_00-0622032276386943"
+    }
+  ],
+  "title": {
+    "display_name": "Phantom Blade Zero",
+    "evidence": "source_backed",
+    "game_id": "phantom-blade-zero",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "sources": [
+      "pbz-steam-support"
+    ],
+    "steam_app_id": 4115450
+  }
+}

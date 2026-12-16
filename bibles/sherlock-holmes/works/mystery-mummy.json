@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "mystery-mummy-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "11130",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mystery-mummy-steam-11130",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mystery-mummy"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/11130/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mystery-mummy-steam-11130",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mystery-mummy-fact-client",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mystery-mummy"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11130/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "client",
+        "type": "term"
+      },
+      "text_en": "Elisabeth asks Holmes to explain the death of her father Lord Montcalfe."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mystery-mummy-fact-alone",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mystery-mummy"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11130/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alone",
+        "type": "term"
+      },
+      "text_en": "Watson is on a family holiday, so Holmes travels to the property alone."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mystery-mummy-fact-place",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mystery-mummy"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11130/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place",
+        "type": "term"
+      },
+      "text_en": "The mystery centers on a manor and a mummy."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mystery-mummy",
+    "level": "work",
+    "parents": [
+      "mystery-mummy-setting",
+      "mystery-mummy-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/11130/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mystery-mummy-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mystery-mummy-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/11130/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sherlock Holmes: The Mystery of the Mummy (Steam)",
+        "year": 2008
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "mystery-mummy",
+    "lines": [
+      "mystery-mummy-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/11130/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.gog.com/dreamlist/game/sherlock-holmes-the-mystery-of-the-mummy-2002"
+    },
+    "status": "confirmed",
+    "title_en": "Sherlock Holmes: The Mystery of the Mummy",
+    "year": 2002
+  }
+}

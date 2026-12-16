@@ -1,0 +1,438 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Wwise events are exposed by the official Zone Kit.",
+      "authoring_project": "S2_WwiseProject",
+      "container": "Wwise SoundBanks",
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "stAudio"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "uk": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        }
+      },
+      "system": "Wwise"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "stLang"
+        ]
+      },
+      "selection_scope": "The Text Language control covers subtitles."
+    },
+    "text": {
+      "containers": [
+        {
+          "filename": "Game.locres",
+          "format": "unreal-locres",
+          "scope": "Retail base localization."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "stWork",
+          "stDB"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "Stalker2/Content/Movies/TempCutscenes/Cutscenes/",
+            "Stalker2/Content/Movies/TempCutscenes/FlashBacks/"
+          ],
+          "scope": "Loose retail cutscene and flashback video inventory."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "Stalker2/Content/Paks/pakchunk25-Windows.pak",
+          "Stalker2/Content/Paks/pakchunk25-Windows.ucas",
+          "Stalker2/Content/Paks/pakchunk25-Windows.utoc"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "Stalker2/Content/Paks/pakchunk25-Windows.pak",
+      "Stalker2/Content/Paks/pakchunk25-Windows.ucas",
+      "Stalker2/Content/Paks/pakchunk25-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "1643320"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "1643321"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Xbox Series X|S edition described in the fact sheet."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "stEngine"
+        ]
+      },
+      "id": "xbox-series"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "stEngine"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/1643321/"
+      },
+      {
+        "ref": "stAudio",
+        "url": "https://zonekit-support.stalker2.com/en-US/kb/article/155/zone-kit-%E2%80%93-audio-modding-quick-start-guide"
+      },
+      {
+        "ref": "stDB",
+        "url": "https://www.nexusmods.com/stalker2heartofchornobyl/articles/275"
+      },
+      {
+        "ref": "stEngine",
+        "url": "https://vcdn.stalker2.com/Stalker_2_Heart_of_Chornobyl/press-kit/S2HoC_GSC_GameWorld_Fact_Sheet.pdf#page=1"
+      },
+      {
+        "ref": "stLang",
+        "url": "https://support.stalker2.com/en-US/kb/article/31/language-settings"
+      },
+      {
+        "ref": "stPack",
+        "url": "https://zonekit-support.stalker2.com/en-US/kb/article/149/getting-started-with-zone-kit-or-zone-kit-full-guide"
+      },
+      {
+        "ref": "stWork",
+        "url": "https://github.com/markoca/STALKER2LocalizationTool"
+      },
+      {
+        "ref": "stZone",
+        "url": "https://www.stalker2.com/news/zone-kit-phase-2-new-features"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1643320/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "stDB",
+          "stWork"
+        ]
+      },
+      "id": "base-text-and-mod-localization-database",
+      "severity": "high",
+      "summary": "Post-2.0 Zone Kit mods can own a ModLocalizationDatabaseDataAsset package separately from the base Game.locres. Mod string IDs can resolve from that database."
+    }
+  ],
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "uk",
+      "ar",
+      "cs",
+      "es-419",
+      "tr",
+      "sr"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "stLang"
+        ]
+      },
+      "independent_text_voice": true,
+      "mechanism": "in_game",
+      "text_selector": "Text Language",
+      "voice_selector": "Voiceover language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "uk",
+      "ar",
+      "cs",
+      "es-419",
+      "tr",
+      "sr"
+    ],
+    "voice": [
+      "en",
+      "uk"
+    ]
+  },
+  "mod_injection": {
+    "authoring_staging_paths": [
+      "Stalker2/SavedMods/Staged/"
+    ],
+    "encryption_or_drm": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "stZone",
+        "stAudio",
+        "stPack"
+      ]
+    },
+    "note": "Create and package a separate Zone Kit mod. The official audio route authors Wwise banks and reconciles the Unreal event assets.",
+    "requires_repack": true,
+    "strategy": "official_zone_kit"
+  },
+  "profile_id": "stalker-2-heart-of-chornobyl-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "stAudio",
+      "url": "https://zonekit-support.stalker2.com/en-US/kb/article/155/zone-kit-%E2%80%93-audio-modding-quick-start-guide"
+    },
+    {
+      "id": "stDB",
+      "url": "https://www.nexusmods.com/stalker2heartofchornobyl/articles/275"
+    },
+    {
+      "id": "stEngine",
+      "url": "https://vcdn.stalker2.com/Stalker_2_Heart_of_Chornobyl/press-kit/S2HoC_GSC_GameWorld_Fact_Sheet.pdf#page=1"
+    },
+    {
+      "id": "stLang",
+      "url": "https://support.stalker2.com/en-US/kb/article/31/language-settings"
+    },
+    {
+      "id": "stPack",
+      "url": "https://zonekit-support.stalker2.com/en-US/kb/article/149/getting-started-with-zone-kit-or-zone-kit-full-guide"
+    },
+    {
+      "id": "stWork",
+      "url": "https://github.com/markoca/STALKER2LocalizationTool"
+    },
+    {
+      "id": "stZone",
+      "url": "https://www.stalker2.com/news/zone-kit-phase-2-new-features"
+    }
+  ],
+  "title": {
+    "display_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "stalker-2-heart-of-chornobyl",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

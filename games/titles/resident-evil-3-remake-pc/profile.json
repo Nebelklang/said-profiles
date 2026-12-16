@@ -1,0 +1,463 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re3_rt"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re3_rt"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "de": {
+          "path_suffix_token": "de"
+        },
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "es-ES": {
+          "path_suffix_token": "es"
+        },
+        "fr": {
+          "path_suffix_token": "fr"
+        },
+        "it": {
+          "path_suffix_token": "it"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        },
+        "zh-Hans": {
+          "path_suffix_token": "zhcn"
+        }
+      },
+      "path_groups": [
+        {
+          "directory": "natives/stm/escape/sound/wwise",
+          "filename_suffix": ".bnk.2.stm.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/escape/sound/wwise",
+          "filename_suffix": ".pck.3.stm.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/escape/sound/wwise",
+          "filename_suffix": ".pck.3.stm.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/escape/character/enemy/em0000/animation/list/facial/em0000_facecommon.motlist.524"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re3_rt"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/escape/message/scenario/*_scenario.msg.67305745"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-re3_rt"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            67305745
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/escape/message/**/*.msg.67305745"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re3_rt"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "paths": [
+            "natives/stm/escape/movie/*.mov.1.stm",
+            "natives/stm/streaming/escape/movie/*.mov.1.stm"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re3_rt"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-952060",
+        "paths-re3_rt"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-re3_rt",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "952060"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "RE3_RT_STM_Release"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Public legacy DirectX 11 branch. Capcom ended technical support on July 12, 2023."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "capcom-dx11-support",
+          "capcom-dx11-restore",
+          "paths-re3"
+        ],
+        "status": "source_supported"
+      },
+      "id": "steam-dx11-non-rt",
+      "platform": "pc-windows",
+      "resource_overrides": {
+        "base_text_filename_version": 15,
+        "cutscene_tml_version": 34,
+        "facial_motlist_version": 99
+      }
+    },
+    {
+      "differences": {
+        "note": "Windows SKU is separately sold and omits the Resistance companion game."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "microsoft-re3"
+        ],
+        "status": "source_supported"
+      },
+      "id": "microsoft-store-windows",
+      "platform": "pc-windows",
+      "resource_overrides": null,
+      "store": "microsoft-store",
+      "store_product_id": "9P7T44TTDL7M"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamcommunity.com/games/883710/announcements/detail/3680045594774528911?l=english"
+      },
+      {
+        "url": "https://steamcommunity.com/games/418370/announcements/detail/5148191896085662008"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE3_STM_Release.list"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/resident-evil-3/9P7T44TTDL7M"
+      },
+      {
+        "url": "https://store.steampowered.com/app/952060/?l=english&cc=us"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE3_RT_STM_Release.list"
+      },
+      {
+        "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+      },
+      {
+        "url": "https://github.com/kagenocookie/REE-Content-Editor"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-952060",
+          "re-filename-catalog"
+        ],
+        "status": "source_supported"
+      },
+      "id": "resistance-separate",
+      "severity": "medium",
+      "summary": "The Steam package promotes Resident Evil Resistance as a separate multiplayer game."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "unknown",
+      "source_refs": [],
+      "status": "unverified"
+    },
+    "mechanism": null
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-952060"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ar",
+      "th",
+      "es-419"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ar",
+      "th",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "zh-Hans",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fluffy-manager",
+        "fluffy-re-guide",
+        "ree-content-editor"
+      ],
+      "status": "source_supported"
+    },
+    "strategy": "inherit:re-offline-overrides"
+  },
+  "profile_id": "resident-evil-3-remake-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "capcom-dx11-restore",
+      "url": "https://steamcommunity.com/games/418370/announcements/detail/5148191896085662008"
+    },
+    {
+      "id": "capcom-dx11-support",
+      "url": "https://steamcommunity.com/games/883710/announcements/detail/3680045594774528911?l=english"
+    },
+    {
+      "id": "fluffy-manager",
+      "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+    },
+    {
+      "id": "fluffy-re-guide",
+      "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+    },
+    {
+      "id": "microsoft-re3",
+      "url": "https://www.xbox.com/en-us/games/store/resident-evil-3/9P7T44TTDL7M"
+    },
+    {
+      "id": "paths-re3",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE3_STM_Release.list"
+    },
+    {
+      "id": "paths-re3_rt",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE3_RT_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "ree-content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "steam-952060",
+      "url": "https://store.steampowered.com/app/952060/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil 3 (2020)",
+    "game_id": "resident-evil-3-remake",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam",
+      "microsoft-store"
+    ]
+  }
+}

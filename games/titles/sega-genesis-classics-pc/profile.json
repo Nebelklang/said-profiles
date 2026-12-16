@@ -1,0 +1,245 @@
+{
+  "assets": {
+    "package": {
+      "containers": [
+        {
+          "format": "pak",
+          "paths": [
+            "data/*.pak"
+          ],
+          "scope": "per_game_dlc"
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "mega_drive_rom",
+          "paths": [
+            "uncompressed ROMs/*.68K",
+            "uncompressed ROMs/*.SGD"
+          ],
+          "scope": "per_game_rom"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "SEGAGameRoom.exe",
+      "SEGAGameRoom_Data/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "34270"
+      },
+      {
+        "source": "steam_depot_id",
+        "value": "34271"
+      },
+      {
+        "source": "steam_depot_manifest_id",
+        "value": "6494616657151704087"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "2016 3D Hub update. The 2010 Steam release used the earlier launcher."
+      },
+      "id": "steam-hub"
+    },
+    {
+      "differences": {
+        "note": "2018 port for PS4, Xbox One and Nintendo Switch."
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "title.display_name",
+          "title.stores",
+          "title.release_year",
+          "locales.text"
+        ],
+        "sources": [
+          "sg"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "editions",
+          "locales.switching",
+          "mod_injection.scope"
+        ],
+        "sources": [
+          "sgh",
+          "sgp"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "inherits",
+          "build_identity"
+        ],
+        "sources": [
+          "sgh",
+          "sgd"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "assets.text",
+          "assets.package"
+        ],
+        "sources": [
+          "sga",
+          "sgl"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "mod_injection.offline_route"
+        ],
+        "sources": [
+          "sgh",
+          "sgw"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "known_pitfalls"
+        ],
+        "sources": [
+          "sgs"
+        ],
+        "status": "source_supported"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "sg",
+        "url": "https://steamdb.info/app/34270/depots/"
+      },
+      {
+        "ref": "sgh",
+        "url": "https://d3tltd.com/our-work/sega-mega-drive-classics-hub/"
+      },
+      {
+        "ref": "sgp",
+        "url": "https://d3tltd.com/our-work/sega-mega-drive-classics/"
+      },
+      {
+        "ref": "sgd",
+        "url": "https://steamdb.info/depot/34271/"
+      },
+      {
+        "ref": "sga",
+        "url": "https://steamdb.info/depot/34276/"
+      },
+      {
+        "ref": "sgl",
+        "url": "https://steamdb.info/depot/71118/"
+      },
+      {
+        "ref": "sgw",
+        "url": "https://steamcommunity.com/workshop/about/?appid=34270"
+      },
+      {
+        "ref": "sgs",
+        "url": "https://support.sega.com/hc/en-us/articles/29776767664145-SEGA-CLASSICS"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "sgs",
+      "id": "steam_delisted",
+      "severity": "medium",
+      "summary": "Delisted in December 2024. Existing Steam entitlements retain library access."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "game": "Game Library > regional ROM (where supplied)"
+    },
+    "text": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "offline_route": "official_steam_workshop_rom_mod",
+    "scope": "online_multiplayer",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "sega-genesis-classics-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "sg",
+      "url": "https://steamdb.info/app/34270/depots/"
+    },
+    {
+      "id": "sga",
+      "url": "https://steamdb.info/depot/34276/"
+    },
+    {
+      "id": "sgd",
+      "url": "https://steamdb.info/depot/34271/"
+    },
+    {
+      "id": "sgh",
+      "url": "https://d3tltd.com/our-work/sega-mega-drive-classics-hub/"
+    },
+    {
+      "id": "sgl",
+      "url": "https://steamdb.info/depot/71118/"
+    },
+    {
+      "id": "sgp",
+      "url": "https://d3tltd.com/our-work/sega-mega-drive-classics/"
+    },
+    {
+      "id": "sgs",
+      "url": "https://support.sega.com/hc/en-us/articles/29776767664145-SEGA-CLASSICS"
+    },
+    {
+      "id": "sgw",
+      "url": "https://steamcommunity.com/workshop/about/?appid=34270"
+    }
+  ],
+  "title": {
+    "display_name": "SEGA Mega Drive & Genesis Classics",
+    "game_id": "sega-genesis-classics",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2010,
+    "stores": [
+      "steam"
+    ]
+  }
+}

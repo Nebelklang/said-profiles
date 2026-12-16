@@ -1,0 +1,264 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "bank/event/media ID",
+      "archive_ref": "engine_binding",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dbh-aud",
+          "qd-read"
+        ]
+      },
+      "media_formats_ref": "middleware:wwise#bank-and-media"
+    },
+    "subtitles": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dbh-txt",
+          "qd-read"
+        ]
+      },
+      "location_ref": "assets.text"
+    },
+    "text": {
+      "archive_ref": "engine_binding",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dbh-txt",
+          "dbh-doc"
+        ]
+      },
+      "format": "localization-string-table",
+      "record_type": 1016
+    },
+    "video_with_audio": {
+      "archive_ref": "engine_binding",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dbh-doc"
+        ]
+      },
+      "file_extension": ".bk2",
+      "format_ref": "middleware:bink#video"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dbh-steam",
+        "dbh-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "DetroitBecomeHuman.exe",
+      "BigFile_PC.idx",
+      "BigFile_PC.dat"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1222140"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "1222141"
+      }
+    ]
+  },
+  "engine_binding": {
+    "archive_index": "BigFile_PC.idx",
+    "archive_payloads": [
+      "BigFile_PC.dat",
+      "BigFile_PC.dNN"
+    ],
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dbh-depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "dbh-aud",
+        "url": "https://github.com/Detroit-Become-Human-Readable/Audio/blob/master/README.md"
+      },
+      {
+        "ref": "dbh-depot",
+        "url": "https://steamdb.info/depot/1222141/"
+      },
+      {
+        "ref": "dbh-doc",
+        "url": "https://github.com/BLiNXthetimesweeperGOD/Detroit-Become-Documented/blob/main/README.md"
+      },
+      {
+        "ref": "dbh-gdc",
+        "url": "https://media.gdcvault.com/gdc2018/presentations/Marchalot_Ronan_ClusteredRenderingAnd.pdf#page=4"
+      },
+      {
+        "ref": "dbh-steam",
+        "url": "https://store.steampowered.com/app/1222140/?l=english"
+      },
+      {
+        "ref": "dbh-txt",
+        "url": "https://github.com/zerlkung/DBH-Text-Toolkit"
+      },
+      {
+        "ref": "qd-epic",
+        "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/bb67465281d790f910243757f1a900c8.pdf#page=1"
+      },
+      {
+        "ref": "qd-read",
+        "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/INSTALL.md"
+      },
+      {
+        "ref": "qd-steam",
+        "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/a63cdb38342d3a5dea94ad8bcdbcd9a0.pdf#page=1"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:quantic-dream",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dbh-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "da",
+      "fi",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-PT",
+      "pt-BR",
+      "es-419",
+      "sv",
+      "tr",
+      "nl",
+      "ru",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pl",
+      "pt-PT",
+      "pt-BR",
+      "es-419",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dbh-txt"
+      ]
+    },
+    "requires_repack": true,
+    "scope": "text",
+    "strategy": "bigfile-localization-record-repack"
+  },
+  "profile_id": "detroit-become-human-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dbh-aud",
+      "url": "https://github.com/Detroit-Become-Human-Readable/Audio/blob/master/README.md"
+    },
+    {
+      "id": "dbh-depot",
+      "url": "https://steamdb.info/depot/1222141/"
+    },
+    {
+      "id": "dbh-doc",
+      "url": "https://github.com/BLiNXthetimesweeperGOD/Detroit-Become-Documented/blob/main/README.md"
+    },
+    {
+      "id": "dbh-gdc",
+      "url": "https://media.gdcvault.com/gdc2018/presentations/Marchalot_Ronan_ClusteredRenderingAnd.pdf#page=4"
+    },
+    {
+      "id": "dbh-steam",
+      "url": "https://store.steampowered.com/app/1222140/?l=english"
+    },
+    {
+      "id": "dbh-txt",
+      "url": "https://github.com/zerlkung/DBH-Text-Toolkit"
+    },
+    {
+      "id": "qd-epic",
+      "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/bb67465281d790f910243757f1a900c8.pdf#page=1"
+    },
+    {
+      "id": "qd-read",
+      "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/INSTALL.md"
+    },
+    {
+      "id": "qd-steam",
+      "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/a63cdb38342d3a5dea94ad8bcdbcd9a0.pdf#page=1"
+    }
+  ],
+  "title": {
+    "display_name": "Detroit: Become Human",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dbh-steam",
+        "qd-steam",
+        "qd-epic",
+        "dbh-gdc"
+      ]
+    },
+    "game_id": "detroit-become-human",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

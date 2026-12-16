@@ -1,0 +1,97 @@
+{
+  "entries": [
+    {
+      "application_policy": "observation_only_pending_interior_verification",
+      "channel": "retailer_hosted_publisher_blurb",
+      "check": {
+        "kind": "contains",
+        "value": "Chaos Emeralds"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-chaos-emeralds-de-book-panini-volume-1",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book-panini",
+      "scope": {
+        "continuities": [
+          "dc-crossover"
+        ],
+        "editions": [
+          "edition-dc-sonic-panini-1"
+        ],
+        "works": [
+          "comic-dc-sonic"
+        ]
+      },
+      "source": {
+        "url": "https://www.hugendubel.de/de/taschenbuch/ian_flynn_adam_bryce_thomas-dc_x_sonic_the_hedgehog-50358722-produkt-details.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:sonic:chaos-emeralds",
+        "type": "term"
+      },
+      "target": "Chaos Emeralds"
+    },
+    {
+      "application_policy": "observation_only_pending_interior_verification",
+      "channel": "retailer_hosted_publisher_blurb",
+      "check": {
+        "kind": "contains",
+        "value": "Chaos-Smaragde"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-chaos-emeralds-de-book-panini-volume-2",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book-panini",
+      "scope": {
+        "continuities": [
+          "dc-crossover"
+        ],
+        "editions": [
+          "edition-dc-sonic-panini-2"
+        ],
+        "works": [
+          "comic-dc-sonic"
+        ]
+      },
+      "source": {
+        "url": "https://www.thalia.de/shop/home/artikeldetails/A1075259394"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:sonic:chaos-emeralds",
+        "type": "term"
+      },
+      "target": "Chaos-Smaragde",
+      "text_en": "The two volume blurbs differ; no uniform translation policy is inferred for the comic interiors."
+    }
+  ],
+  "layer": {
+    "id": "localization-de-DE-book-panini",
+    "level": "localization_line",
+    "parents": [
+      "franchise-sonic"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "sonic",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book-panini"
+    }
+  },
+  "localization_line": {
+    "evidence": "inference",
+    "id": "de-DE:book-panini",
+    "locale": "de-DE",
+    "source": {
+      "url": "https://www.hugendubel.de/de/taschenbuch/ian_flynn_adam_bryce_thomas-dc_x_sonic_the_hedgehog-50358722-produkt-details.html"
+    },
+    "status": "candidate",
+    "text_en": "Publisher-specific research routing prevents automatic inheritance of another publisher or medium wording."
+  },
+  "schema": "said.bible.layer.v1"
+}

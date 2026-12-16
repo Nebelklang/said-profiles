@@ -1,0 +1,209 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "char-maneha",
+      "kind": "character",
+      "source": {
+        "url": "https://steamcommunity.com/achievements/291650?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:maneha",
+        "label_en": "Maneha",
+        "type": "character"
+      },
+      "text_en": "Recruitable companion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-abbey-fallen-moon",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://steamcommunity.com/achievements/291650?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:abbey-fallen-moon",
+        "label_en": "Abbey of the Fallen Moon",
+        "type": "place"
+      }
+    },
+    {
+      "edition_type": "original_voice_track",
+      "evidence": "source_backed",
+      "id": "voice-edition-white-march-2-steam-en",
+      "kind": "voice_edition",
+      "locale": "en",
+      "platform": "steam",
+      "source": {
+        "url": "https://store.steampowered.com/app/373740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:white-march-2",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "white-march-2-fact-party",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "white-march-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/373740/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "party",
+        "type": "term"
+      },
+      "text_en": "With Maneha representing the Barbarian class, all eleven classes have a companion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "white-march-2-fact-region",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "white-march-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/373740/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "region",
+        "type": "term"
+      },
+      "text_en": "The party returns north and uncovers secrets about the gods of Eora."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "white-march-2-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "373740",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-white-march-2-steam-373740",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "white-march-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/373740/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-white-march-2-steam-373740",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "white-march-2",
+    "level": "work",
+    "parents": [
+      "franchise-pillars-of-eternity",
+      "mainline-games",
+      "eora-prime"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "works": [
+        "white-march-2"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "after": [
+      "white-march-1"
+    ],
+    "continuities": [
+      "eora-prime"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "white-march-2-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/373740/"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "pillars-of-eternity",
+    "franchises": [
+      "pillars-of-eternity"
+    ],
+    "id": "white-march-2",
+    "language_support": [
+      {
+        "audio": [
+          "en"
+        ],
+        "evidence": "source_backed",
+        "interface_de": true,
+        "platforms": [
+          "steam"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/373740/?l=german"
+        },
+        "status": "confirmed",
+        "subtitles_de": true
+      }
+    ],
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/373740/"
+        }
+      }
+    ],
+    "release_order": 12,
+    "released": "2016-02-16",
+    "source": {
+      "url": "https://store.steampowered.com/app/373740/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Pillars of Eternity: The White March - Part II",
+    "work_type": "story_expansion",
+    "year": 2016
+  }
+}

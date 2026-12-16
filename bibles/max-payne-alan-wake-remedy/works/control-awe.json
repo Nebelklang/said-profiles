@@ -1,0 +1,202 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "term-altered-world-event",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2020/08/06/controls-awe-expansion-shines-light-into-new-mysteries-on-aug-27th/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:altered-world-event",
+        "label_en": "Altered World Event",
+        "type": "concept"
+      },
+      "term_type": "event_class"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-investigations-sector",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2020/08/06/controls-awe-expansion-shines-light-into-new-mysteries-on-aug-27th/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:investigations-sector",
+        "label_en": "Investigations Sector",
+        "type": "concept"
+      },
+      "term_type": "place"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-surge",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2020/08/06/controls-awe-expansion-shines-light-into-new-mysteries-on-aug-27th/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:surge",
+        "label_en": "Surge",
+        "type": "concept"
+      },
+      "term_type": "item"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-hiss-ranger",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2020/08/06/controls-awe-expansion-shines-light-into-new-mysteries-on-aug-27th/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:hiss-ranger",
+        "label_en": "Hiss Ranger",
+        "type": "concept"
+      },
+      "term_type": "entity"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-arcade-machines",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2020/08/06/controls-awe-expansion-shines-light-into-new-mysteries-on-aug-27th/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:arcade-machines",
+        "label_en": "Arcade Machines",
+        "type": "concept"
+      },
+      "term_type": "item_class"
+    },
+    {
+      "actor_id": "actor:adam-numm",
+      "evidence": "source_backed",
+      "id": "cast-control-awe-alan-wake-de-de",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://spielestimmen.de/spiele/control/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:alan-wake",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:gilles-karolyi",
+      "evidence": "source_backed",
+      "id": "cast-control-awe-thomas-zane-de-de",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://spielestimmen.de/spiele/control/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:thomas-zane",
+        "type": "character"
+      }
+    },
+    {
+      "audio": true,
+      "evidence": "source_backed",
+      "id": "language-control-awe-work-de-de",
+      "kind": "language_availability",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://spielestimmen.de/spiele/control/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "control-awe",
+        "type": "work"
+      }
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://www.mobygames.com/game/46408/alan-wake/credits/xbox360/"
+        },
+        {
+          "url": "https://www.alanwake.com/de/story/faq-zu-alan-wake-2/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "ambiguity-zane",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "control-awe"
+      },
+      "scope": {
+        "works": [
+          "alan-wake",
+          "control-awe",
+          "alan-wake-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.gamespot.com/articles/what-controls-awe-dlc-tells-us-about-alan-wakes-story/1100-6481849/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:ambiguity-zane",
+        "label_en": "Thomas Zane's occupation",
+        "type": "conflict"
+      },
+      "text_en": "The original story associates Zane with poetry and the Diver. Later appearances associate Zane with filmmaking."
+    }
+  ],
+  "layer": {
+    "id": "control-awe",
+    "level": "work",
+    "parents": [
+      "rcu",
+      "control-main",
+      "control-expansions"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "control-awe"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "rcu"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "franchise-control"
+    ],
+    "id": "control-awe",
+    "lines": [
+      "control-main",
+      "control-expansions"
+    ],
+    "medium": "game",
+    "part_of": "control",
+    "release_order": 21,
+    "source": {
+      "url": "https://blog.playstation.com/2020/08/06/controls-awe-expansion-shines-light-into-new-mysteries-on-aug-27th/"
+    },
+    "status": "confirmed",
+    "title_en": "Control: AWE",
+    "year": 2020
+  }
+}

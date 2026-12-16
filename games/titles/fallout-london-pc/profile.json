@@ -1,0 +1,313 @@
+{
+  "assets": {
+    "audio_voice": {
+      "expected_format_ref": "engine:creation/fallout4-dialogue-media",
+      "locales": {
+        "en-US": {
+          "paths": [
+            "Data/LondonWorldSpace - Voices.ba2",
+            "Data/LondonWorldSpace - VoicesExtra.ba2"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "expected_format_ref": "engine:creation/fallout4-dialogue-media"
+    },
+    "subtitles": {
+      "container_ref": "/assets/text/containers/0"
+    },
+    "text": {
+      "containers": [
+        {
+          "paths": [
+            "Data/LondonWorldSpace.esm"
+          ]
+        },
+        {
+          "observed_en_member": "translate_en.txt",
+          "paths": [
+            "Data/LondonWorldSpace - Interface.ba2"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "basename": "intro.bk2"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/LondonWorldSpace.esm"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_host_runtime",
+        "value": "1.10.163.0"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "distribution": "gog",
+        "host": "Fallout 4 GOTY (Steam)",
+        "host_runtime": "1.10.163.0"
+      },
+      "id": "steam-host"
+    },
+    {
+      "differences": {
+        "host_dependency": "Fallout 4 GOTY",
+        "standalone_installer": true
+      },
+      "id": "gog-one-click"
+    },
+    {
+      "differences": {
+        "release_year": 2025
+      },
+      "id": "rabbit-and-pork"
+    }
+  ],
+  "engine": {
+    "variant": "fallout4"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "/assets/audio_voice": {
+        "confidence": "community_reported",
+        "review_status": "inference",
+        "sources": [
+          "fl-voices",
+          "fl-team",
+          "fl-gog"
+        ]
+      },
+      "/assets/audio_voice/expected_format_ref": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "fl-gog"
+        ]
+      },
+      "/assets/lip_face_data/expected_format_ref": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "fl-gog"
+        ]
+      },
+      "/assets/subtitles": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "fl-master",
+          "xtranslator",
+          "fl-zh"
+        ]
+      },
+      "/assets/text/containers/0": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "fl-master",
+          "fl-zh",
+          "xtranslator"
+        ]
+      },
+      "/assets/text/containers/1": {
+        "confidence": "community_reported",
+        "review_status": "inference",
+        "sources": [
+          "fl-voices",
+          "fl-team"
+        ]
+      },
+      "/assets/text/containers/1/observed_en_member": {
+        "confidence": "community_reported",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-ui"
+        ]
+      },
+      "/assets/video_with_audio": {
+        "confidence": "community_reported",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-video"
+        ]
+      },
+      "/build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "fl-master",
+          "fl-team"
+        ]
+      },
+      "/editions": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-team",
+          "fl-oneclick",
+          "fl-dlc"
+        ]
+      },
+      "/engine": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-gog",
+          "fl-team"
+        ]
+      },
+      "/known_pitfalls/0": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-team",
+          "fl-oneclick"
+        ]
+      },
+      "/locales": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-gog",
+          "fl-oneclick",
+          "fl-zh"
+        ]
+      },
+      "/mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-team",
+          "fl-oneclick",
+          "fl-master"
+        ]
+      },
+      "/roundtrip_status": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "/title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "fl-gog",
+          "fl-team"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "fl-gog",
+        "url": "https://www.gog.com/en/game/fallout_london"
+      },
+      {
+        "ref": "fl-team",
+        "url": "https://fallout4london.com/release/"
+      },
+      {
+        "ref": "fl-oneclick",
+        "url": "https://www.gog.com/en/game/fallout_london_oneclick_edition"
+      },
+      {
+        "ref": "fl-dlc",
+        "url": "https://www.gog.com/en/news/update_bfallout_london_rabbit_pork_dlcb"
+      },
+      {
+        "ref": "fl-master",
+        "url": "https://www.nexusmods.com/fallout4london/mods/131?tab=description"
+      },
+      {
+        "ref": "fl-zh",
+        "url": "https://www.nexusmods.com/fallout4london/mods/786"
+      },
+      {
+        "ref": "xtranslator",
+        "url": "https://www.nexusmods.com/skyrimspecialedition/mods/134?tab=description"
+      },
+      {
+        "ref": "fl-voices",
+        "url": "https://www.reddit.com/r/fallout4london/comments/1h3qilg"
+      },
+      {
+        "ref": "fl-video",
+        "url": "https://www.reddit.com/r/fallout4london/comments/1hizbl0"
+      },
+      {
+        "ref": "fl-ui",
+        "url": "https://www.nexusmods.com/fallout4london/mods/147?tab=posts"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:creation",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "host-runtime",
+      "severity": "high",
+      "summary": "The documented manual Steam-host layout targets Fallout 4 1.10.163.0. The GOG One-click Edition has its own installer."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "add_on_text": [
+        "zh-Hans"
+      ],
+      "base": "English Fallout 4 GOTY host"
+    },
+    "text": [
+      "en-US"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "host_master": "LondonWorldSpace.esm",
+    "strategy": "fallout4_goty_total_conversion_plus_dependent_plugin"
+  },
+  "profile_id": "fallout-london-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Fallout: London",
+    "game_id": "fallout-london",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "gog"
+    ]
+  }
+}

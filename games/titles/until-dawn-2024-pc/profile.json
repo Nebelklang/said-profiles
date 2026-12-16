@@ -1,0 +1,213 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "source_backed",
+        "sources": [
+          "ud-depot"
+        ]
+      },
+      "integration": "middleware:wwise"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "basis": "source_backed",
+        "sources": [
+          "ud-blog"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "basis": "source_backed",
+        "sources": [
+          "ud-depot"
+        ]
+      },
+      "localized_filename_variants": [
+        "previously_movie_eng.bk2",
+        "*_ja.bk2"
+      ],
+      "paths": [
+        "Windows/Bates/Content/Movies/*.bk2"
+      ],
+      "variant_scope": "manifest filenames"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ud-steam",
+        "ud-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Windows/Bates.exe",
+      "Windows/Bates/Content/Paks/Bates-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2172010"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "2172011"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Parallel remake release"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ud-blog"
+        ]
+      },
+      "id": "ps5-2024"
+    }
+  ],
+  "engine_binding": {
+    "archive_paths": [
+      "Windows/Bates/Content/Paks/Bates-Windows.pak",
+      "Windows/Bates/Content/Paks/Bates-Windows.utoc",
+      "Windows/Bates/Content/Paks/Bates-Windows.ucas"
+    ],
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ud-depot"
+      ]
+    },
+    "package_layout_ref": "engine:unreal-5#iostore"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "ud-blog",
+        "url": "https://blog.playstation.com/2024/01/31/an-enhanced-version-of-until-dawn-comes-to-ps5-and-pc-this-year/"
+      },
+      {
+        "ref": "ud-depot",
+        "url": "https://steamdb.info/depot/2172011/"
+      },
+      {
+        "ref": "ud-steam",
+        "url": "https://store.steampowered.com/app/2172010/?l=english"
+      },
+      {
+        "ref": "ud-support",
+        "url": "https://www.playstation.com/en-us/support/games/until-dawn-pc/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ud-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "da",
+      "nl",
+      "fi",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "zh-Hant",
+      "tr",
+      "es-ES"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "ja",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "es-419",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "basis": "source_backed",
+      "sources": [
+        "ud-support"
+      ]
+    },
+    "scope": "pc_release_with_publisher_documented_psn_requirement",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "until-dawn-2024-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ud-blog",
+      "url": "https://blog.playstation.com/2024/01/31/an-enhanced-version-of-until-dawn-comes-to-ps5-and-pc-this-year/"
+    },
+    {
+      "id": "ud-depot",
+      "url": "https://steamdb.info/depot/2172011/"
+    },
+    {
+      "id": "ud-steam",
+      "url": "https://store.steampowered.com/app/2172010/?l=english"
+    },
+    {
+      "id": "ud-support",
+      "url": "https://www.playstation.com/en-us/support/games/until-dawn-pc/"
+    }
+  ],
+  "title": {
+    "display_name": "Until Dawn (2024)",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ud-steam",
+        "ud-blog"
+      ]
+    },
+    "game_id": "until-dawn-2024",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

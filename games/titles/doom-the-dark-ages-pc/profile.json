@@ -1,0 +1,369 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "sample_id",
+      "bank_index": "Titan.pck",
+      "evidence": {
+        "refs": [
+          "depot-3017864",
+          "snd-format"
+        ],
+        "review_status": "source_supported"
+      },
+      "finding_refs": [
+        "doom-snd-archives",
+        "doom-sound-metadata"
+      ],
+      "media_format": "wem",
+      "sample_metadata": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "refs": [
+            "snd-metadata"
+          ],
+          "review_status": "source_supported"
+        },
+        "fields": [
+          "sample_id",
+          "language",
+          "playback_time_seconds"
+        ]
+      },
+      "snd_templates": [
+        "{locale}.snd",
+        "{locale}_patch_1.snd"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "community_reported",
+            "refs": [
+              "dark-ages-text",
+              "depot-3017867"
+            ],
+            "review_status": "source_supported"
+          },
+          "paths": [
+            "base/common_patch2.resources"
+          ],
+          "scope": "reported_english_text_archive"
+        }
+      ],
+      "finding_refs": [
+        "idtech8-string-decls"
+      ]
+    },
+    "video_with_audio": {
+      "evidence": {
+        "refs": [
+          "depot-3017864"
+        ],
+        "review_status": "source_supported"
+      },
+      "separate_cinematic_audio": [
+        "base/sound/soundbanks/pc/CINEMATIC*.snd"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-3017860",
+        "depot-3017862",
+        "depot-3017867"
+      ],
+      "review_status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "DOOMTheDarkAges.exe",
+      "base/common.resources"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 3017860
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "language_switching": "system_language",
+        "platforms": [
+          "ps5",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "dark-ages-lang",
+          "id8"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "refs": [
+        "id8"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "id-tech-8"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-3017860",
+        "url": "https://steamdb.info/app/3017860/depots/"
+      },
+      {
+        "ref": "atlan-config",
+        "url": "https://wiki.eternalmods.com/books/atlan-mod-loader/page/atlan-config-file"
+      },
+      {
+        "ref": "atlan-types",
+        "url": "https://wiki.eternalmods.com/books/atlan-mod-loader/page/atlans-supported-file-types"
+      },
+      {
+        "ref": "dark-ages-greek",
+        "url": "https://www.nexusmods.com/doomthedarkages/mods/157?tab=description"
+      },
+      {
+        "ref": "dark-ages-lang",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/70421/~/how-do-i-select-the-language-to-play-doom%3A-the-dark-ages"
+      },
+      {
+        "ref": "dark-ages-split",
+        "url": "https://www.reddit.com/r/Doom/comments/1kldusr/heres_how_to_change_game_language_in_any_pc/"
+      },
+      {
+        "ref": "dark-ages-text",
+        "url": "https://forum.theredteam.vn/threads/doom-the-dark-ages-text-tool.1973/"
+      },
+      {
+        "ref": "depot-3017862",
+        "url": "https://steamdb.info/depot/3017862/"
+      },
+      {
+        "ref": "depot-3017864",
+        "url": "https://steamdb.info/depot/3017864/manifests/"
+      },
+      {
+        "ref": "depot-3017867",
+        "url": "https://steamdb.info/depot/3017867/"
+      },
+      {
+        "ref": "id8",
+        "url": "https://slayersclub.bethesda.net/en-US/news/doom-the-dark-ages-pc-specs"
+      },
+      {
+        "ref": "snd-format",
+        "url": "https://wiki.eternalmods.com/books/eternal-reverse-engineering-file-formats/page/sound-archives-snd"
+      },
+      {
+        "ref": "snd-metadata",
+        "url": "https://wiki.eternalmods.com/books/eternal-reverse-engineering-file-formats/page/soundmetadatabin"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:id-tech",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-3017860"
+      ],
+      "review_status": "source_supported"
+    },
+    "subtitles": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "tr-TR",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "dark-ages-lang"
+        ],
+        "review_status": "source_supported"
+      },
+      "mechanism_by_store": {
+        "battle-net": "game_settings_language",
+        "steam": "steam_game_language",
+        "xbox-pc": "system_language"
+      },
+      "reported_override": {
+        "evidence": {
+          "confidence": "community_reported",
+          "refs": [
+            "dark-ages-split"
+          ],
+          "review_status": "source_supported"
+        },
+        "text_cvar": "sys_lang",
+        "voice_cvar": "sys_langAudio"
+      }
+    },
+    "text": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "tr-TR",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "refs": [
+        "atlan-types",
+        "atlan-config",
+        "dark-ages-greek"
+      ],
+      "review_status": "source_supported"
+    },
+    "manifest": "darkagesmod.txt",
+    "root": "mods/{mod}/rs_streamfile/",
+    "scope": "offline_campaign",
+    "strategy": "atlan_mod_overlay"
+  },
+  "profile_id": "doom-the-dark-ages-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-3017860",
+      "url": "https://steamdb.info/app/3017860/depots/"
+    },
+    {
+      "id": "atlan-config",
+      "url": "https://wiki.eternalmods.com/books/atlan-mod-loader/page/atlan-config-file"
+    },
+    {
+      "id": "atlan-types",
+      "url": "https://wiki.eternalmods.com/books/atlan-mod-loader/page/atlans-supported-file-types"
+    },
+    {
+      "id": "dark-ages-greek",
+      "url": "https://www.nexusmods.com/doomthedarkages/mods/157?tab=description"
+    },
+    {
+      "id": "dark-ages-lang",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/70421/~/how-do-i-select-the-language-to-play-doom%3A-the-dark-ages"
+    },
+    {
+      "id": "dark-ages-split",
+      "url": "https://www.reddit.com/r/Doom/comments/1kldusr/heres_how_to_change_game_language_in_any_pc/"
+    },
+    {
+      "id": "dark-ages-text",
+      "url": "https://forum.theredteam.vn/threads/doom-the-dark-ages-text-tool.1973/"
+    },
+    {
+      "id": "depot-3017862",
+      "url": "https://steamdb.info/depot/3017862/"
+    },
+    {
+      "id": "depot-3017864",
+      "url": "https://steamdb.info/depot/3017864/manifests/"
+    },
+    {
+      "id": "depot-3017867",
+      "url": "https://steamdb.info/depot/3017867/"
+    },
+    {
+      "id": "id8",
+      "url": "https://slayersclub.bethesda.net/en-US/news/doom-the-dark-ages-pc-specs"
+    },
+    {
+      "id": "snd-format",
+      "url": "https://wiki.eternalmods.com/books/eternal-reverse-engineering-file-formats/page/sound-archives-snd"
+    },
+    {
+      "id": "snd-metadata",
+      "url": "https://wiki.eternalmods.com/books/eternal-reverse-engineering-file-formats/page/soundmetadatabin"
+    },
+    {
+      "id": "wem",
+      "url": "https://www.audiokinetic.com/download/documents/Wwise_v2011.2.2_ReleaseNotes.pdf#page=7"
+    }
+  ],
+  "title": {
+    "display_name": "DOOM: The Dark Ages",
+    "game_id": "doom-the-dark-ages",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

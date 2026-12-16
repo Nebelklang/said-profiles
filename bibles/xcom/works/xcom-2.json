@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "xcom-2-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "268500",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-xcom-2-steam-268500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "xcom-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/268500/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-xcom-2-steam-268500",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "xcom-2-fact-time",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "xcom-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/268500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "time",
+        "type": "term"
+      },
+      "text_en": "The story begins twenty years after world leaders surrendered."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "xcom-2-fact-base",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "xcom-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/268500/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "base",
+        "type": "term"
+      },
+      "text_en": "XCOM converted an alien supply ship into the Avenger headquarters."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "xcom-2-fact-advent",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "xcom-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/268500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "advent",
+        "type": "term"
+      },
+      "text_en": "ADVENT enforces alien rule on Earth."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "xcom-2",
+    "level": "work",
+    "parents": [
+      "xcom-2-setting",
+      "xcom-2-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/268500/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "xcom-2-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "xcom-2-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/268500/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "XCOM 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "xcom"
+    ],
+    "id": "xcom-2",
+    "lines": [
+      "xcom-2-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/268500/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/268500/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "XCOM 2",
+    "year": 2016
+  }
+}

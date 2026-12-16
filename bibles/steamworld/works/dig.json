@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dig-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "252410",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dig-steam-252410",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dig"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/252410/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dig-steam-252410",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dig-fact-arrival",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dig"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/252410/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "arrival",
+        "type": "term"
+      },
+      "text_en": "Rusty arrives in a town short of mining workers."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dig-fact-below",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dig"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/252410/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "below",
+        "type": "term"
+      },
+      "text_en": "His exploration leads to an ancient threat underground."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dig-fact-past",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dig"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/252410/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "past",
+        "type": "term"
+      },
+      "text_en": "The underground world contains remnants of a human civilisation."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dig",
+    "level": "work",
+    "parents": [
+      "dig-setting",
+      "dig-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/252410/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dig-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dig-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/252410/"
+        },
+        "status": "confirmed",
+        "title_en": "SteamWorld Dig (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "steamworld"
+    ],
+    "id": "dig",
+    "lines": [
+      "dig-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/252410/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/252410/"
+    },
+    "status": "confirmed",
+    "title_en": "SteamWorld Dig",
+    "year": 2013
+  }
+}

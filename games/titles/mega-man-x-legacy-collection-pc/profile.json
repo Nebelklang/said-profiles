@@ -1,0 +1,373 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "format": "sngw",
+          "locale": "en",
+          "paths": [
+            "nativeDX10/X4/sound/voice/wav/VOICE*/eng/*.sngw"
+          ],
+          "scope": "x4"
+        },
+        {
+          "format": "sngw",
+          "locale": "ja",
+          "locale_mapping": "inference",
+          "paths": [
+            "nativeDX10/X4/sound/voice/wav/VOICE*/*.sngw"
+          ],
+          "scope": "x4"
+        },
+        {
+          "format": "xsew",
+          "paths": [
+            "nativeDX10/Common/sound/se/xc/wav/VOICE/*.xsew"
+          ],
+          "scope": "x_challenge"
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "arc",
+          "paths": [
+            "nativeDX10/Common/romPC/ArtGalleryGMD.arc"
+          ],
+          "scope": "gallery_text_candidate"
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "nativeDX10/Common/Movie/THEDAYOFSIGMA_FHD*.webm"
+          ],
+          "scope": "the_day_of_sigma"
+        },
+        {
+          "audio_stream": "reported",
+          "format": "webm",
+          "paths": [
+            "nativeDX10/X4/movie/eng/*.webm",
+            "nativeDX10/X4/movie/jpn/*.webm"
+          ],
+          "scope": "x4"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "RXC1.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "743890"
+      },
+      {
+        "source": "steam_depot_id",
+        "value": "743891"
+      },
+      {
+        "source": "steam_depot_manifest_id",
+        "value": "1036283505936301385"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "codec": null,
+              "format": "arc",
+              "paths": [
+                "nativeDX10/X6/romPC/demo_voice.arc"
+              ],
+              "scope": "x6_demo_voice_candidate"
+            },
+            {
+              "codec": null,
+              "format": "xsew",
+              "locale": "en",
+              "paths": [
+                "nativeDX10/Common/sound/se/xc/wav/VOICE_ENG/*.xsew"
+              ],
+              "scope": "x_challenge_voice_candidate"
+            }
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "audio_stream": null,
+              "format": "webm",
+              "paths": [
+                "nativeDX10/X6/movie/*.webm"
+              ],
+              "scope": "x6"
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "RXC2.exe"
+        ],
+        "version_markers": [
+          {
+            "source": "steam_app_id",
+            "value": "743900"
+          },
+          {
+            "source": "steam_depot_id",
+            "value": "743901"
+          },
+          {
+            "source": "steam_depot_manifest_id",
+            "value": "1685310364114588712"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Mega Man X5–X8."
+      },
+      "id": "collection-2",
+      "locales": {
+        "subtitles": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "ja"
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "title",
+          "locales"
+        ],
+        "sources": [
+          "x1"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "editions.0.differences",
+          "editions.0.locales"
+        ],
+        "sources": [
+          "x2"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "inherits"
+        ],
+        "sources": [
+          "xw",
+          "x1d",
+          "x2d"
+        ],
+        "status": "inference"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "build_identity",
+          "assets.audio_voice.containers.0",
+          "assets.audio_voice.containers.2"
+        ],
+        "sources": [
+          "x1d"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "assets.text"
+        ],
+        "sources": [
+          "x1d",
+          "x2d"
+        ],
+        "status": "inference"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "assets.audio_voice.containers.1.locale"
+        ],
+        "sources": [
+          "x1d",
+          "xc"
+        ],
+        "status": "inference"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "assets.audio_voice.containers.1.paths",
+          "assets.video_with_audio"
+        ],
+        "sources": [
+          "x1d"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "assets.video_with_audio.containers.1.audio_stream",
+          "mod_injection"
+        ],
+        "sources": [
+          "xc"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "editions.0.build_identity",
+          "editions.0.assets.video_with_audio",
+          "editions.0.assets.audio_voice.containers.0.paths",
+          "editions.0.assets.audio_voice.containers.1.paths"
+        ],
+        "sources": [
+          "x2d"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "editions.0.assets.audio_voice.containers.0.scope",
+          "editions.0.assets.audio_voice.containers.1.scope",
+          "editions.0.assets.audio_voice.containers.1.locale"
+        ],
+        "sources": [
+          "x2d"
+        ],
+        "status": "inference"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "x1",
+        "url": "https://store.steampowered.com/app/743890/?l=english"
+      },
+      {
+        "ref": "x2",
+        "url": "https://store.steampowered.com/app/743900/Mega_Man_X_Legacy_Collection_2__X___2/"
+      },
+      {
+        "ref": "xw",
+        "url": "https://www.pcgamingwiki.com/wiki/Mega_Man_X_Legacy_Collection"
+      },
+      {
+        "ref": "x1d",
+        "url": "https://steamdb.info/depot/743891/"
+      },
+      {
+        "ref": "x2d",
+        "url": "https://steamdb.info/depot/743901/"
+      },
+      {
+        "ref": "xc",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2063700212"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:mt-framework"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitles": [
+      "en",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "scope": "collection-1_nativeDX10",
+    "strategy": "community_asset_replacement"
+  },
+  "profile_id": "mega-man-x-legacy-collection-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "de",
+      "url": "https://www.digitaleclipse.com/page/presskit"
+    },
+    {
+      "id": "x1",
+      "url": "https://store.steampowered.com/app/743890/?l=english"
+    },
+    {
+      "id": "x1d",
+      "url": "https://steamdb.info/depot/743891/"
+    },
+    {
+      "id": "x2",
+      "url": "https://store.steampowered.com/app/743900/Mega_Man_X_Legacy_Collection_2__X___2/"
+    },
+    {
+      "id": "x2d",
+      "url": "https://steamdb.info/depot/743901/"
+    },
+    {
+      "id": "xc",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2063700212"
+    },
+    {
+      "id": "xw",
+      "url": "https://www.pcgamingwiki.com/wiki/Mega_Man_X_Legacy_Collection"
+    }
+  ],
+  "title": {
+    "display_name": "Mega Man X Legacy Collection",
+    "game_id": "mega-man-x-legacy-collection",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

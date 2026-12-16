@@ -1,0 +1,310 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-ys",
+          "ysPort"
+        ]
+      },
+      "note": "PH3 documents Opus for the port. The available evidence does not establish a per-locale speech bank or that every spoken asset uses that codec."
+    },
+    "text": {
+      "containers": [
+        {
+          "note": "Translation mod author reports dialogue, subtitle, quest and UI coverage. The complete NIS America path and inner text format remain open."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ysTL"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ys",
+        "ysDep",
+        "launch-ys"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ys9.exe",
+      "actev/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1351630"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "asset_overrides": null,
+      "build_identity": {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "steam-ysjp",
+            "ysCLEDep",
+            "launch-ysjp"
+          ]
+        },
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "negative_guards": null,
+        "required_relative_paths": [
+          "bin/ys9.exe"
+        ],
+        "structure_hashes": null,
+        "version_markers": [
+          {
+            "source": "steam-app-id",
+            "value": "1732330"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Separate commercial Windows app. A publisher update enables selection of interface and subtitle language in Steam Library properties. The storefront lists Traditional Chinese and Korean text with Japanese audio."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-ysjp",
+          "ysCLEPatch",
+          "ysCLEDep"
+        ]
+      },
+      "id": "clouded-leopard-steam",
+      "locales": {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "steam-ysjp"
+          ]
+        },
+        "storefront_subtitle_labels": [
+          "zh-Hant",
+          "ko"
+        ],
+        "switching": "Steam Library > Properties > Language on the patched Clouded Leopard release",
+        "text": [
+          "zh-Hant",
+          "ko"
+        ],
+        "voice": [
+          "ja"
+        ]
+      },
+      "release_year": 2022
+    },
+    {
+      "differences": {
+        "note": "Original console edition. The PH3 PC port has its own output structure and options."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ysPort"
+        ]
+      },
+      "id": "console",
+      "platform_group": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ysPort"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1351630/?l=english"
+      },
+      {
+        "url": "https://games.ph3.at/"
+      },
+      {
+        "url": "https://tomeocam.vn/game/ys-ix-monstrum-nox/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1732330/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/patchnotes/8093888/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1732331/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1351631/"
+      },
+      {
+        "url": "https://steamdb.info/app/1351630/config/"
+      },
+      {
+        "url": "https://steamdb.info/app/1732330/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-ys",
+          "steam-ysjp"
+        ]
+      },
+      "id": "ys9-distinct-steam-apps",
+      "severity": "high",
+      "summary": "The NIS America and Clouded Leopard ports have separate Steam app IDs and language matrices."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ys"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "ys-ix-monstrum-nox-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-ys",
+      "url": "https://steamdb.info/app/1351630/config/"
+    },
+    {
+      "id": "launch-ysjp",
+      "url": "https://steamdb.info/app/1732330/config/"
+    },
+    {
+      "id": "steam-ys",
+      "url": "https://store.steampowered.com/app/1351630/?l=english"
+    },
+    {
+      "id": "steam-ysjp",
+      "url": "https://store.steampowered.com/app/1732330/?l=english"
+    },
+    {
+      "id": "ysCLEDep",
+      "url": "https://steamdb.info/depot/1732331/"
+    },
+    {
+      "id": "ysCLEPatch",
+      "url": "https://steamdb.info/patchnotes/8093888/"
+    },
+    {
+      "id": "ysDep",
+      "url": "https://steamdb.info/depot/1351631/"
+    },
+    {
+      "id": "ysPort",
+      "url": "https://games.ph3.at/"
+    },
+    {
+      "id": "ysTL",
+      "url": "https://tomeocam.vn/game/ys-ix-monstrum-nox/"
+    }
+  ],
+  "title": {
+    "display_name": "Ys IX: Monstrum Nox",
+    "game_id": "ys-ix-monstrum-nox",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

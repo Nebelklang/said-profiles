@@ -1,0 +1,242 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-darktide",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja": {
+          "full_audio": false
+        }
+      },
+      "platform": "Steam",
+      "source": {
+        "url": "https://store.steampowered.com/app/1361210/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "darktide",
+        "type": "work"
+      }
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://www.mobygames.com/game/195786/warhammer-40000-darktide/credits/windows/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "character-zola",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "darktide"
+        ]
+      },
+      "source": {
+        "url": "https://www.playdarktide.com/news/short-story-into-the-shadows"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:zola",
+        "label_en": "Orgustine Zola",
+        "type": "character"
+      },
+      "text_en": "Explicator in Grendyl's warband."
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://noelgay.com/2022/12/toby-longworth-and-paul-litchfield-lend-their-voices-to-warhammer-40000-darktide/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "character-rannick",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "darktide"
+        ]
+      },
+      "source": {
+        "url": "https://www.playdarktide.com/news/short-story-into-the-shadows"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rannick",
+        "label_en": "Iven Rannick",
+        "type": "character"
+      },
+      "text_en": "Interrogator in Grendyl's warband."
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://www.mobygames.com/game/195786/warhammer-40000-darktide/credits/windows/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "character-morrow",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "darktide"
+        ]
+      },
+      "source": {
+        "url": "https://www.playdarktide.com/news/zolas-journal-iv"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:morrow",
+        "label_en": "Vincent Morrow",
+        "type": "character"
+      },
+      "text_en": "Warband officer and adviser to Zola."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-darktide-player-identity",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/1361210/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:darktide-player-identity",
+        "label_en": "Player operative",
+        "type": "concept"
+      },
+      "text_en": "Appearance, voice and origin are selectable."
+    },
+    {
+      "actor": "actor:rebecca-perfect",
+      "evidence": "source_backed",
+      "id": "cast-zola-rebecca-perfect-en-darktide",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "scope": {
+        "works": [
+          "darktide"
+        ]
+      },
+      "source": {
+        "url": "https://www.mobygames.com/game/195786/warhammer-40000-darktide/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:zola",
+        "type": "character"
+      }
+    },
+    {
+      "actor": "actor:paul-litchfield",
+      "evidence": "source_backed",
+      "id": "cast-rannick-paul-litchfield-en-darktide",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "scope": {
+        "works": [
+          "darktide"
+        ]
+      },
+      "source": {
+        "url": "https://noelgay.com/2022/12/toby-longworth-and-paul-litchfield-lend-their-voices-to-warhammer-40000-darktide/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rannick",
+        "type": "character"
+      }
+    },
+    {
+      "actor": "actor:harry-myers",
+      "evidence": "source_backed",
+      "id": "cast-morrow-harry-myers-en-darktide",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "scope": {
+        "works": [
+          "darktide"
+        ]
+      },
+      "source": {
+        "url": "https://gunghobookings.com/talent/harry-myers/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:morrow",
+        "type": "character"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-darktide",
+    "level": "work",
+    "parents": [
+      "continuity-darktide",
+      "line-darktide"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "darktide"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "darktide"
+    ],
+    "editions": [
+      {
+        "edition_kind": "edition",
+        "evidence": "source_backed",
+        "id": "edition-darktide-imperial",
+        "platform": "Windows",
+        "source": {
+          "url": "https://store.steampowered.com/app/1361210/?l=german"
+        },
+        "status": "confirmed",
+        "title_en": "Imperial Edition"
+      },
+      {
+        "edition_kind": "port",
+        "evidence": "source_backed",
+        "id": "edition-darktide-ps5",
+        "platform": "PlayStation 5",
+        "source": {
+          "url": "https://www.playdarktide.com/news/playstation-5-grim-protocols-launch"
+        },
+        "status": "confirmed",
+        "title_en": "PlayStation 5 edition",
+        "year": 2024
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "warhammer"
+    ],
+    "id": "darktide",
+    "lines": [
+      "darktide"
+    ],
+    "medium": "game",
+    "release_date": "2022-11-30",
+    "release_order": 21,
+    "source": {
+      "url": "https://store.steampowered.com/app/1361210/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Warhammer 40,000: Darktide",
+    "year": 2022
+  }
+}

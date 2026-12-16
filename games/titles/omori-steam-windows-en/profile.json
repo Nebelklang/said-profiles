@@ -1,0 +1,427 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "additional_sources": [
+          "omori-community",
+          "omori-store"
+        ],
+        "claim_status": "source_supported",
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "sources": [
+          "omori-store"
+        ]
+      },
+      "note": "The depot and community index show general audio resources. Their presence does not identify a dialogue voice bank.",
+      "scope": "no_full_dialogue_voice_listed"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "additional_sources": [
+          "omori-store"
+        ],
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "binding": "dialogue_yaml",
+      "evidence": {
+        "additional_sources": [
+          "omori-store"
+        ],
+        "claim_status": "source_supported",
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "sources": [
+          "omori-store",
+          "omori-text"
+        ]
+      },
+      "note": "The title's language resources are listed. Timed caption assets and their linkage remain unknown."
+    },
+    "text": {
+      "addressing": "language_directory_plus_dialogue_id",
+      "containers": [
+        {
+          "extension": ".HERO",
+          "format": "omori-language-resource",
+          "paths": [
+            "www/languages/en/"
+          ]
+        },
+        {
+          "format": "omori-data-resource",
+          "paths": [
+            "www/data/"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "omori-community"
+        ],
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": "omori-depot",
+        "sources": [
+          "omori-depot",
+          "omori-types",
+          "omori-text"
+        ]
+      },
+      "note": "The English depot shows a separate language directory and title-specific plugin files. Disk payload format and text identifiers require title evidence."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "sources": []
+      },
+      "note": "A video-player plugin appears in the depot. The playable files, codecs and audio tracks remain open."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": "omori-depot",
+      "sources": [
+        "omori-depot",
+        "omori-depots"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "language_depots": {
+      "en": "1150694",
+      "ja": "1150696",
+      "ko": "1150698",
+      "zh-Hans": "1150692"
+    },
+    "required_relative_paths": [
+      "www/js/rpg_core.js",
+      "www/js/rpg_managers.js",
+      "www/js/plugins.js",
+      "www/languages/en/"
+    ],
+    "size_patterns": [
+      {
+        "approximate_display_size": "238.67 KiB",
+        "path": "www/js/rpg_core.js"
+      },
+      {
+        "approximate_display_size": "276.93 KiB",
+        "path": "www/js/plugins.js"
+      }
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "omori-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "1150690"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "additional_sources": [
+        "mv-data",
+        "mv-output"
+      ],
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "evidence": "inference",
+      "source": "omori-depot",
+      "sources": [
+        "omori-text"
+      ]
+    },
+    "runtime": "mv-nwjs-windows",
+    "variant": "mv"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "additional_sources": [
+      "omori-depot"
+    ],
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "source": "omori-store",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1150694/"
+      },
+      {
+        "url": "https://steamdb.info/app/1150690/depots/"
+      },
+      {
+        "url": "https://github.com/rphsoftware/OneLoader"
+      },
+      {
+        "url": "https://omori-modding.gitbook.io/wiki/getting-started/installing-mods"
+      },
+      {
+        "url": "https://steamcommunity.com/games/1150690/announcements/detail/5446538888939096856?l=english"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1150690/?l=english"
+      },
+      {
+        "url": "https://omori-modding.gitbook.io/wiki/rpgmaker/yaml-texts-and-dialogues"
+      },
+      {
+        "url": "https://omori-modding.gitbook.io/wiki/getting-started/omori-files-guide/common-file-types"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "additional_sources": [
+          "mv-data"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "omori-depot"
+      },
+      "id": "title-specific-wrappers",
+      "severity": "high",
+      "summary": "The depot includes .HERO language resources and .OMORI plugin files alongside standard JS files."
+    },
+    {
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": "omori-depots"
+      },
+      "id": "localized-depots",
+      "severity": "high",
+      "summary": "Windows language depots are listed individually."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": "omori-depots"
+    },
+    "mechanism": "Steam distributes separate Windows depots labeled English, Japanese, Korean and Simplified Chinese.",
+    "note": "The documented distribution mapping concerns the Windows depots. Any in-game language switch or per-voice selector remains open."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "omori-store"
+      ]
+    },
+    "switching": "steam_game_language",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "omori-steam-language",
+          "omori-depots"
+        ]
+      },
+      "mechanism": "steam_game_language",
+      "note": "The publisher documents selecting Japanese in the game's Steam language properties. Windows depot metadata also identifies distinct English, Korean and Simplified Chinese deliveries."
+    },
+    "text": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "ko"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "encrypted": true,
+      "note": "Community documentation reports protection for some asset families. The scope and enforcement on the cited Windows manifest remain unverified."
+    },
+    "evidence": {
+      "additional_sources": [
+        "omori-depot"
+      ],
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": "omori-community",
+      "sources": [
+        "omori-loader",
+        "omori-mods",
+        "omori-types"
+      ]
+    },
+    "note": "Mod-side YAML is distinct from the protected retail HERO wrapper. No protected-asset handling is specified.",
+    "paths": [
+      "www/mods/"
+    ],
+    "strategy": "document_oneloader_mod_directory"
+  },
+  "profile_id": "omori-steam-windows-en",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "additional_sources": [
+          "omori-community",
+          "mv-audio"
+        ],
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "additional_sources": [
+          "omori-community",
+          "mv-audio"
+        ],
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "additional_sources": [
+          "omori-community",
+          "mv-audio"
+        ],
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "additional_sources": [
+          "omori-community",
+          "mv-audio"
+        ],
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "additional_sources": [
+          "omori-community",
+          "mv-audio"
+        ],
+        "evidence": "unverified",
+        "source": "omori-depot",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mv-audio",
+      "url": "https://raw.githubusercontent.com/rpgtkoolmv/corescript/182e31449707ba7e406db0485c44c2a9d11e2dcd/js/rpg_managers/AudioManager.js"
+    },
+    {
+      "id": "mv-data",
+      "url": "https://raw.githubusercontent.com/rpgtkoolmv/corescript/182e31449707ba7e406db0485c44c2a9d11e2dcd/js/rpg_managers/DataManager.js"
+    },
+    {
+      "id": "mv-output",
+      "url": "https://rpgmakerofficial.com/product/MV_Help/page/01_11_03.html"
+    },
+    {
+      "id": "omori-community",
+      "url": "https://omori-modding.gitbook.io/wiki/getting-started/omori-files-guide/omori-files-index"
+    },
+    {
+      "id": "omori-depot",
+      "url": "https://steamdb.info/depot/1150694/"
+    },
+    {
+      "id": "omori-depots",
+      "url": "https://steamdb.info/app/1150690/depots/"
+    },
+    {
+      "id": "omori-store",
+      "url": "https://store.steampowered.com/app/1150690/OMORI/"
+    },
+    {
+      "id": "unverified",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    },
+    {
+      "id": "omori-loader",
+      "url": "https://github.com/rphsoftware/OneLoader"
+    },
+    {
+      "id": "omori-mods",
+      "url": "https://omori-modding.gitbook.io/wiki/getting-started/installing-mods"
+    },
+    {
+      "id": "omori-steam-language",
+      "url": "https://steamcommunity.com/games/1150690/announcements/detail/5446538888939096856?l=english"
+    },
+    {
+      "id": "omori-store",
+      "url": "https://store.steampowered.com/app/1150690/?l=english"
+    },
+    {
+      "id": "omori-text",
+      "url": "https://omori-modding.gitbook.io/wiki/rpgmaker/yaml-texts-and-dialogues"
+    },
+    {
+      "id": "omori-types",
+      "url": "https://omori-modding.gitbook.io/wiki/getting-started/omori-files-guide/common-file-types"
+    }
+  ],
+  "title": {
+    "display_name": "OMORI",
+    "distribution": "steam",
+    "edition": "Steam Windows English depot",
+    "game_id": "omori",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "LocalizedSimpleSoundResource language mask plus WaveResource metadata and per-language data-source entries",
+      "codec_detection": "Read WaveData.Encoding from the HZD voice resource. The tool selects the decoder per resource.",
+      "containers": [
+        {
+          "format": "Decima packfile .bin with RTTI resources",
+          "path_scope": "original Horizon Zero Dawn PC",
+          "paths": [
+            "Packed_DX12/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "DE-VOICE",
+          "HZD-BASE",
+          "DE-PLAYLIST"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Decima localization resources"
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "DE-CLI"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "localized resource, then locale",
+      "containers": [
+        {
+          "format": "Decima RTTI LocalizedTextResource",
+          "path_scope": "original Horizon Zero Dawn PC",
+          "paths": [
+            "Packed_DX12/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "DE-CLI",
+          "DE-REL",
+          "HZD-BASE"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    }
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "DE-TOOLS",
+        "DE-REL"
+      ]
+    },
+    "names": [
+      "Decima Workshop"
+    ],
+    "status": "Established community resource editor and pack tooling. Localization import/export and audio export are documented. Retail voice replacement remains unverified."
+  },
+  "engine": {
+    "display_name": "Decima",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "DE-ENGINE"
+      ]
+    },
+    "family": "decima",
+    "runtime": "Guerrilla Decima, original Horizon Zero Dawn PC resource variant"
+  },
+  "findings": [
+    {
+      "display_name": "Decima",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/ShadelessFox/decima-workshop/wiki/Archives"
+        ]
+      },
+      "id": "archive-backend-selection",
+      "scope": "Published PC builds covered by Decima Workshop. Codec and injection support are per backend and edition.",
+      "summary": "Decima resource lookup depends on the game's archive backend. PackFile, streaming graph and DirectStorage layouts need different locators."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github-wiki-see.page/m/ShadelessFox/decima-workshop/wiki/Archives"
+        ]
+      },
+      "id": "decima-resources",
+      "scope": "documented PC branches",
+      "summary": "PackFile and DirectStorage layouts expose resource cores and separate stream payloads. Archive indexing differs by branch."
+    },
+    {
+      "display_name": "Decima",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/ShadelessFox/decima-workshop/releases",
+          "https://github.com/ShadelessFox/decima-workshop/wiki/CLI"
+        ]
+      },
+      "id": "localized-core-interchange",
+      "scope": "Documented for original Horizon Zero Dawn and Death Stranding. Protection policy and version gates still apply.",
+      "summary": "Decima Workshop decodes and recompiles localized core resources with a JSON interchange format for supported original PC backends."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "tool-order-scope",
+      "severity": "high",
+      "source": [
+        "DE-PACK",
+        "HZD-BASE"
+      ],
+      "summary": "The tool's patch lookup order is known. The game's arbitrary overlay naming and collision rules need separate evidence."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "DE-VOICE"
+      ]
+    },
+    "note": "The HZD parser represents voice locales explicitly. Runtime selection belongs to the title."
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "DE-CLI",
+        "DE-PACK",
+        "HZD-BASE",
+        "HZD-MOD"
+      ]
+    },
+    "non_destructive": true,
+    "note": "An original-HZD mod author records adding and removing a Patch_-named overlay in Packed_DX12. Decima Workshop resolves normalized path hashes and prioritizes patches in its own reader. Retail collision order is open.",
+    "paths": [
+      "Packed_DX12/"
+    ],
+    "requires_repack": true,
+    "strategy": "Separate title-specific patch pack in Packed_DX12"
+  },
+  "profile_id": "decima",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "Decima Workshop records localization export/import and serialization. A retail equal-structure replay was not recorded. Scope is documented HZD localized resources.",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "DE-CLI",
+      "url": "https://github.com/ShadelessFox/decima-workshop/wiki/CLI"
+    },
+    {
+      "id": "DE-ENGINE",
+      "url": "https://www.guerrilla-games.com/media/News/Files/DecimaSiggraph2017.pdf"
+    },
+    {
+      "id": "DE-PACK",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/packfile/PackfileManager.java"
+    },
+    {
+      "id": "DE-PLAYLIST",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-ui/src/main/java/com/shade/decima/ui/data/viewer/audio/playlists/hzd/HZDLocalizedSoundPlaylist.java"
+    },
+    {
+      "id": "DE-REL",
+      "url": "https://github.com/ShadelessFox/decima-workshop/releases"
+    },
+    {
+      "id": "DE-TOOLS",
+      "url": "https://github.com/ShadelessFox/decima-workshop"
+    },
+    {
+      "id": "DE-VOICE",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/rtti/messages/hzd/HZDLocalizedSimpleSoundResourceHandler.java"
+    },
+    {
+      "id": "HZD-BASE",
+      "url": "https://steamdb.info/depot/1151641/"
+    },
+    {
+      "id": "HZD-MOD",
+      "url": "https://www.nexusmods.com/horizonzerodawn/mods/103?tab=docs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DE-CLI",
+      "url": "https://github.com/ShadelessFox/decima-workshop/wiki/CLI"
+    },
+    {
+      "id": "DE-ENGINE",
+      "url": "https://www.guerrilla-games.com/media/News/Files/DecimaSiggraph2017.pdf"
+    },
+    {
+      "id": "DE-PACK",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/packfile/PackfileManager.java"
+    },
+    {
+      "id": "DE-PLAYLIST",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-ui/src/main/java/com/shade/decima/ui/data/viewer/audio/playlists/hzd/HZDLocalizedSoundPlaylist.java"
+    },
+    {
+      "id": "DE-REL",
+      "url": "https://github.com/ShadelessFox/decima-workshop/releases"
+    },
+    {
+      "id": "DE-TOOLS",
+      "url": "https://github.com/ShadelessFox/decima-workshop"
+    },
+    {
+      "id": "DE-VOICE",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/rtti/messages/hzd/HZDLocalizedSimpleSoundResourceHandler.java"
+    },
+    {
+      "id": "HZD-BASE",
+      "url": "https://steamdb.info/depot/1151641/"
+    },
+    {
+      "id": "HZD-MOD",
+      "url": "https://www.nexusmods.com/horizonzerodawn/mods/103?tab=docs"
+    }
+  ]
+}

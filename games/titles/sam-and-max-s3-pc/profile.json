@@ -1,0 +1,232 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-3162640"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "ep301/Pack/2_SamMax301_pc_voice.ttarch",
+            "ep302/Pack/2_SamMax302_pc_voice.ttarch",
+            "ep303/Pack/2_SamMax303_pc_voice.ttarch",
+            "ep304/Pack/2_SamMax304_pc_voice.ttarch",
+            "ep305/Pack/2_SamMax305_pc_voice.ttarch"
+          ],
+          "scope": "episodes_1_5"
+        }
+      }
+    },
+    "text": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-3162640"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "ep301/Pack/1_SamMax301_pc_data.ttarch",
+        "ep302/Pack/1_SamMax302_pc_data.ttarch",
+        "ep303/Pack/1_SamMax303_pc_data.ttarch",
+        "ep304/Pack/1_SamMax304_pc_data.ttarch",
+        "ep305/Pack/1_SamMax305_pc_data.ttarch"
+      ],
+      "scope": "episodes_1_5"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ep301/SamMax301-orig.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steam-3162640",
+        "source": "steam-app",
+        "value": "3162640"
+      },
+      {
+        "evidence": "depot-3162640",
+        "source": "steam-windows-depot",
+        "value": "3162640"
+      },
+      {
+        "evidence": "depot-3162640",
+        "source": "steam-build",
+        "value": "15398658"
+      },
+      {
+        "depot_id": 3162640,
+        "evidence": "depot-3162640",
+        "source": "steam-depot-manifest",
+        "value": "1811656606867179178"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "package_archives": {
+            "evidence": {
+              "classification": "inference",
+              "confidence": "documented_unverified",
+              "refs": [
+                "depot-2648051"
+              ]
+            },
+            "format": "ttarch2",
+            "path_patterns": [
+              "Archives/SM3_pc_SamMax30[1-5]_compressed.ttarch2",
+              "Archives/SM3_pc_SamMax30[1-5]_uncompressed.ttarch2"
+            ]
+          },
+          "text": {
+            "localized": {
+              "evidence": {
+                "classification": "inference",
+                "confidence": "documented_unverified",
+                "refs": [
+                  "depot-2648051"
+                ]
+              },
+              "format": "ttarch2",
+              "language_tokens": [
+                "French",
+                "German",
+                "Russian"
+              ],
+              "path_pattern": "Archives/SM3_pc_{language}_compressed.ttarch2"
+            }
+          }
+        },
+        "kind": "remaster",
+        "locale_delta": {},
+        "release_audio": "reencoded",
+        "stores": [
+          "steam",
+          "gog"
+        ],
+        "version_markers": [
+          {
+            "evidence": "steam-2648050",
+            "source": "steam-app",
+            "value": "2648050"
+          },
+          {
+            "evidence": "depot-2648051",
+            "source": "steam-windows-depot",
+            "value": "2648051"
+          },
+          {
+            "depot_id": 2648051,
+            "evidence": "depot-2648051",
+            "source": "steam-depot-manifest",
+            "value": "2612513217319284043"
+          }
+        ],
+        "year": 2024
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "steam-2648050",
+          "skunkape-faq",
+          "depot-2648051",
+          "steamdb-2648050"
+        ]
+      },
+      "id": "skunkape-remaster",
+      "inherits": [
+        "engine:telltale-tool",
+        "middleware:fmod"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-3162640",
+        "depot-3162640",
+        "skunkape-faq"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-2648051",
+        "url": "https://steamdb.info/depot/2648051/"
+      },
+      {
+        "ref": "depot-3162640",
+        "url": "https://steamdb.info/depot/3162640/"
+      },
+      {
+        "ref": "skunkape-faq",
+        "url": "https://skunkapegames.com/samandmax/faq/"
+      },
+      {
+        "ref": "steam-2648050",
+        "url": "https://store.steampowered.com/app/2648050/?l=english"
+      },
+      {
+        "ref": "steam-3162640",
+        "url": "https://store.steampowered.com/app/3162640/?l=english"
+      },
+      {
+        "ref": "steamdb-2648050",
+        "url": "https://steamdb.info/app/2648050/info/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-3162640"
+      ]
+    },
+    "german": "subtitles_only",
+    "scope": "steam_original_episodes_dlc",
+    "subtitles": "same_as_text",
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "ru"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "sam-and-max-s3-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Sam & Max: The Devil's Playhouse",
+    "game_id": "sam-and-max-s3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2010,
+    "stores": [
+      "steam"
+    ]
+  }
+}

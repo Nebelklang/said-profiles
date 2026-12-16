@@ -1,0 +1,180 @@
+{
+  "conflicts": [
+    {
+      "entry_ids": [
+        "loc-cerberus-zh-cn-game-catalog-me-2",
+        "loc-cerberus-zh-cn-book-me-ascension"
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-zh-cn-cerberus-label",
+      "source": {
+        "url": "https://help.ea.com/zh/articles/orders-and-rewards/dlc-for-classic-games/"
+      },
+      "status": "candidate",
+      "supporting_sources": [
+        {
+          "url": "https://book.douban.com/subject/10529103/"
+        }
+      ],
+      "type": "medium_localization_policy"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-revelation-zh-cn-book-me-revelation",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:book",
+      "scope": {
+        "works": [
+          "me-revelation"
+        ]
+      },
+      "source": {
+        "url": "https://www.goodreads.com/work/editions/224323-mass-effect-revelation"
+      },
+      "source_context": "secondary_reference",
+      "status": "candidate",
+      "subject": {
+        "id": "work:me-revelation",
+        "type": "work_title"
+      },
+      "target": "质量效应：天启"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-ascension-zh-cn-book-me-ascension",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:book",
+      "scope": {
+        "isbn": "9787229049799",
+        "works": [
+          "me-ascension"
+        ]
+      },
+      "source": {
+        "url": "https://www.yami.com/us/zh/p/book/3100186911"
+      },
+      "source_context": "secondary_reference",
+      "status": "candidate",
+      "subject": {
+        "id": "work:me-ascension",
+        "type": "work_title"
+      },
+      "target": "质量效应：升天"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-retribution-zh-cn-book-me-retribution",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:book",
+      "scope": {
+        "isbn": "9787229049805",
+        "works": [
+          "me-retribution"
+        ]
+      },
+      "source": {
+        "url": "https://bkso.baidu.com/item/%E8%B4%A8%E9%87%8F%E6%95%88%E5%BA%94%EF%BC%9A%E5%A4%A9%E7%BD%9A/8882191"
+      },
+      "source_context": "secondary_reference",
+      "status": "candidate",
+      "subject": {
+        "id": "work:me-retribution",
+        "type": "work_title"
+      },
+      "target": "质量效应：天罚"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-cerberus-zh-cn-book-me-ascension",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:book",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-cerberus-zh-cn-game-catalog-me-2"
+        }
+      ],
+      "scope": {
+        "isbn": "9787229049799",
+        "works": [
+          "me-ascension"
+        ]
+      },
+      "source": {
+        "url": "https://book.douban.com/subject/10529103/"
+      },
+      "source_context": "secondary_reference",
+      "status": "candidate",
+      "subject": {
+        "id": "concept:cerberus",
+        "type": "term"
+      },
+      "target": "地狱犬"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-citadel-council-zh-cn-book-me-ascension",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:book",
+      "scope": {
+        "isbn": "9787229049799",
+        "works": [
+          "me-ascension"
+        ]
+      },
+      "source": {
+        "url": "https://book.douban.com/subject/10529103/"
+      },
+      "source_context": "secondary_reference",
+      "status": "candidate",
+      "subject": {
+        "id": "concept:citadel-council",
+        "type": "term"
+      },
+      "target": "神堡理事会"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-reapers-zh-cn-book-me-ascension",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:book",
+      "scope": {
+        "isbn": "9787229049799",
+        "works": [
+          "me-ascension"
+        ]
+      },
+      "source": {
+        "url": "https://book.douban.com/subject/10529103/"
+      },
+      "source_context": "secondary_reference",
+      "status": "candidate",
+      "subject": {
+        "id": "concept:reapers",
+        "type": "term"
+      },
+      "target": "收割者"
+    }
+  ],
+  "layer": {
+    "id": "localization-zh-cn-book",
+    "level": "localization_line",
+    "parents": [
+      "franchise-mass-effect"
+    ],
+    "revision": 1
+  },
+  "localization_line": {
+    "id": "zh-CN:book",
+    "locale": "zh-CN"
+  },
+  "schema": "said.bible.layer.v1"
+}

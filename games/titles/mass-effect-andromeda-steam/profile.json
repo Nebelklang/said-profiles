@@ -1,0 +1,616 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "MEA-DATA",
+          "MEA-DE"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "localized Frostbite bundle index and CAS",
+          "paths": [
+            "Data/Win32/loc/de.toc",
+            "Data/Win32/streaminginstall/ayainstallpackage/de/cas.cat",
+            "Data/Win32/streaminginstall/ayainstallpackage/de/cas_01.cas"
+          ]
+        },
+        "en-US": {
+          "container": "localized Frostbite bundle index and catalog",
+          "paths": [
+            "Data/Win32/loc/en.toc",
+            "Data/Win32/streaminginstall/multiplayerinstallpackage/en/cas.cat"
+          ]
+        }
+      },
+      "note": "Public locale path anchors. Individual dialogue event binding and codec remain open."
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "Frostbite bundle index named locfacefx",
+          "paths": [
+            "Data/Win32/locfacefx/en.toc",
+            "Data/Win32/locfacefx/de.toc"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "MEA-DATA",
+          "MEA-DE"
+        ]
+      },
+      "note": "The index names suggest localized FaceFX resources. Payload schema and per-line binding remain open.",
+      "supported": true
+    },
+    "text": {
+      "containers": [
+        {
+          "encoding": "Huffman-coded text in the documented BioWare resource variant",
+          "format": "frostbite-bundle-localized-string-resource",
+          "paths": [
+            "Data/Win32/loctext/en.toc",
+            "Data/Win32/loctext/de.toc"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "MEA-DATA",
+          "FB-LOC",
+          "FB-TEXT-CODE"
+        ]
+      },
+      "format_ref": "bioware-localized-string-resource",
+      "locale_codes": {
+        "de": "de",
+        "en": "en",
+        "es-ES": "es",
+        "fr": "fr",
+        "it": "it",
+        "pl": "pl",
+        "pt-BR": "br",
+        "ru": "ru"
+      },
+      "paths": [
+        "Data/Win32/loctext/<lang>.sb",
+        "Data/Win32/loctext/<lang>.toc",
+        "Patch/Win32/loctext/<lang>.sb",
+        "Patch/Win32/loctext/<lang>.toc"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "mea-steam"
+      ],
+      "evidence": "source_backed",
+      "source": [
+        "MEA-DATA"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_scope": "discovery_only",
+    "note": "Public structure anchors only. Rounded depot sizes are descriptive and must not be used as equality checks. Exact local build matching is pending.",
+    "required_relative_paths": [
+      "MassEffectAndromeda.exe",
+      "Data/Win32/loctext/en.toc"
+    ],
+    "size_observations": [
+      {
+        "display_size": "72.12 MiB",
+        "path": "MassEffectAndromeda.exe",
+        "source": [
+          "MEA-DATA"
+        ]
+      }
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1238000"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1238001"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "6296001788461090948"
+      }
+    ]
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "FB-TOOLS",
+        "FB-RELEASE"
+      ]
+    },
+    "names": [
+      "Frosty Editor",
+      "Frosty Mod Manager"
+    ],
+    "status": "Established community editor and overlay manager with title-specific profiles. Sound import and localized string editing are documented features."
+  },
+  "editions": [
+    {
+      "differences": {
+        "display_name": "Deluxe Edition",
+        "store": "steam"
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "mea-steam"
+      },
+      "id": "deluxe"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "xbox-one"
+        ]
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "mea-ea"
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": [
+        "MEA-EA",
+        "FB-LOC",
+        "FB-TOOLS"
+      ]
+    },
+    "runtime": "BioWare Frostbite"
+  },
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "mea-engine",
+    "sources": [
+      {
+        "ref": "mea-steam",
+        "url": "https://store.steampowered.com/app/1238000/"
+      },
+      {
+        "ref": "mea-content",
+        "url": "https://steamdb.info/depot/1238001/"
+      },
+      {
+        "ref": "mea-engine",
+        "url": "https://s204.q4cdn.com/701424631/files/doc_financials/2017/q3/EA_Transcript_Q317.pdf#page=4"
+      },
+      {
+        "ref": "mea-ea",
+        "url": "https://www.ea.com/games/mass-effect/mass-effect-andromeda"
+      },
+      {
+        "ref": "mea-menu",
+        "url": "https://masseffectandromeda.fandom.com/wiki/Language"
+      },
+      {
+        "ref": "mea-region",
+        "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-en/ea-app-mass-effect-andromeda---region-language-change/9201732/replies/9201736"
+      },
+      {
+        "ref": "mea-fr",
+        "url": "https://steamdb.info/depot/1238003/"
+      },
+      {
+        "ref": "mea-de",
+        "url": "https://steamdb.info/depot/1238004/"
+      },
+      {
+        "ref": "mea-movies",
+        "url": "https://www.nexusmods.com/masseffectandromeda/mods/883?file_id=6765"
+      }
+    ]
+  },
+  "format_facts": {
+    "mass-effect-andromeda-pc": {
+      "assets": {
+        "audio_voice": {
+          "container": "Frostbite SB/TOC locale bundle",
+          "locales": {
+            "en": {
+              "container": "Frostbite SB/TOC locale bundle",
+              "paths": [
+                "Data/Win32/loc/en.sb",
+                "Data/Win32/loc/en.toc"
+              ]
+            }
+          },
+          "paths": [
+            "Data/Win32/loc/"
+          ]
+        },
+        "lip_face_data": {
+          "containers": [
+            {
+              "format": "FaceFX locale bundles",
+              "paths": [
+                "Data/Win32/locfacefx/en.sb",
+                "Data/Win32/locfacefx/en.toc"
+              ]
+            }
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "BioWare localized strings",
+              "paths": [
+                "Data/Win32/loctext/"
+              ]
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "BioWare localized strings in Frostbite SB/TOC",
+              "paths": [
+                "Data/Win32/loctext/"
+              ]
+            }
+          ],
+          "locales": {
+            "de": {
+              "paths": [
+                "Data/Win32/loctext/de.sb",
+                "Data/Win32/loctext/de.toc"
+              ]
+            },
+            "en": {
+              "paths": [
+                "Data/Win32/loctext/en.sb",
+                "Data/Win32/loctext/en.toc"
+              ]
+            },
+            "es-ES": {
+              "paths": [
+                "Data/Win32/loctext/es.sb",
+                "Data/Win32/loctext/es.toc"
+              ]
+            },
+            "fr": {
+              "paths": [
+                "Data/Win32/loctext/fr.sb",
+                "Data/Win32/loctext/fr.toc"
+              ]
+            },
+            "it": {
+              "paths": [
+                "Data/Win32/loctext/it.sb",
+                "Data/Win32/loctext/it.toc"
+              ]
+            },
+            "pl": {
+              "paths": [
+                "Data/Win32/loctext/pl.sb",
+                "Data/Win32/loctext/pl.toc"
+              ]
+            },
+            "pt-BR": {
+              "paths": [
+                "Data/Win32/loctext/br.sb",
+                "Data/Win32/loctext/br.toc"
+              ]
+            },
+            "ru": {
+              "paths": [
+                "Data/Win32/loctext/ru.sb",
+                "Data/Win32/loctext/ru.toc"
+              ]
+            }
+          }
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Data/Win32/loctext/en.toc",
+          "Data/Win32/locfacefx/en.toc"
+        ]
+      },
+      "locales": {
+        "subtitles": [
+          "en",
+          "fr",
+          "de"
+        ],
+        "text": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "pl",
+          "ru",
+          "pt-BR"
+        ]
+      },
+      "sources": [
+        "https://help.ea.com/en/articles/platforms/ea-app-change-language-settings/",
+        "https://steamdb.info/depot/1238001/",
+        "https://store.steampowered.com/app/1238000/?l=english&cc=us",
+        "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=description"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "bioware-plugin-version",
+      "severity": "high",
+      "source": [
+        "FB-LOC"
+      ],
+      "summary": "The documented plugin release targets Frosty 1.0.6.x and excludes the 2.0 rewrite."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "evidence": "inference",
+      "source": [
+        "MEA-DE",
+        "SH-STEAM"
+      ]
+    },
+    "mechanism": "Steam per-game locale delivery where exposed",
+    "note": "A distinct German delivery depot is documented. Confirm the in-game text and speech controls for the installed entitlement."
+  },
+  "profile_id": "mass-effect-andromeda-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "MEA-DATA",
+          "MEA-DE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "MEA-DATA",
+          "MEA-DE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "MEA-DATA",
+          "MEA-DE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "MEA-DATA",
+          "MEA-DE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "MEA-DATA",
+          "MEA-DE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The plugin records editing existing text IDs and merging their modified resources. No byte or playthrough comparison is available. Scope is the BioWare text-resource mod path.",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "FB-EXEC",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/FrostyModSupport/FrostyModExecutor.cs"
+    },
+    {
+      "id": "FB-LOC",
+      "url": "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=docs"
+    },
+    {
+      "id": "FB-RELEASE",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/releases"
+    },
+    {
+      "id": "FB-SOUND",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/Plugins/SoundEditorPlugin/FrostySoundWaveEditor.cs"
+    },
+    {
+      "id": "FB-TEXT-CODE",
+      "url": "https://github.com/KrrKsThunder/FrostyToolsuite/blob/BWLoclizationPlugin_DAI_BugFixes/Plugins/BiowareLocalizationPlugin/LocalizedResources/LocalizedStringResource.cs"
+    },
+    {
+      "id": "FB-TOOLS",
+      "url": "https://github.com/FrostyToolsuite/FrostyToolsuite"
+    },
+    {
+      "id": "MEA-DATA",
+      "url": "https://steamdb.info/depot/1238001/"
+    },
+    {
+      "id": "MEA-DE",
+      "url": "https://steamdb.info/depot/1238004/"
+    },
+    {
+      "id": "MEA-EA",
+      "url": "https://www.ea.com/games/mass-effect/mass-effect-andromeda"
+    },
+    {
+      "id": "SH-STEAM",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "mea-content",
+      "url": "https://steamdb.info/depot/1238001/"
+    },
+    {
+      "id": "mea-de",
+      "url": "https://steamdb.info/depot/1238004/"
+    },
+    {
+      "id": "mea-ea",
+      "url": "https://www.ea.com/games/mass-effect/mass-effect-andromeda"
+    },
+    {
+      "id": "mea-engine",
+      "url": "https://s204.q4cdn.com/701424631/files/doc_financials/2017/q3/EA_Transcript_Q317.pdf#page=4"
+    },
+    {
+      "id": "mea-fr",
+      "url": "https://steamdb.info/depot/1238003/"
+    },
+    {
+      "id": "mea-menu",
+      "url": "https://masseffectandromeda.fandom.com/wiki/Language"
+    },
+    {
+      "id": "mea-movies",
+      "url": "https://www.nexusmods.com/masseffectandromeda/mods/883?file_id=6765"
+    },
+    {
+      "id": "mea-region",
+      "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-en/ea-app-mass-effect-andromeda---region-language-change/9201732/replies/9201736"
+    },
+    {
+      "id": "mea-steam",
+      "url": "https://store.steampowered.com/app/1238000/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "FB-EXEC",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/FrostyModSupport/FrostyModExecutor.cs"
+    },
+    {
+      "id": "FB-LOC",
+      "url": "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=docs"
+    },
+    {
+      "id": "FB-RELEASE",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/releases"
+    },
+    {
+      "id": "FB-SOUND",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/Plugins/SoundEditorPlugin/FrostySoundWaveEditor.cs"
+    },
+    {
+      "id": "FB-TEXT-CODE",
+      "url": "https://github.com/KrrKsThunder/FrostyToolsuite/blob/BWLoclizationPlugin_DAI_BugFixes/Plugins/BiowareLocalizationPlugin/LocalizedResources/LocalizedStringResource.cs"
+    },
+    {
+      "id": "FB-TOOLS",
+      "url": "https://github.com/FrostyToolsuite/FrostyToolsuite"
+    },
+    {
+      "id": "MEA-DATA",
+      "url": "https://steamdb.info/depot/1238001/"
+    },
+    {
+      "id": "MEA-DE",
+      "url": "https://steamdb.info/depot/1238004/"
+    },
+    {
+      "id": "MEA-EA",
+      "url": "https://www.ea.com/games/mass-effect/mass-effect-andromeda"
+    },
+    {
+      "id": "SH-STEAM",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Mass Effect: Andromeda",
+    "distribution": "steam",
+    "edition": "Deluxe Edition",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "MEA-EA",
+        "FB-LOC",
+        "FB-TOOLS"
+      ]
+    },
+    "game_id": "mass-effect-andromeda",
+    "platform": "pc-windows",
+    "steam_app_id": 1238000
+  }
+}

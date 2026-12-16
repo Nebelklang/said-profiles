@@ -1,0 +1,284 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "format": "ogg",
+          "paths": [
+            "Audio/**/*.ogg"
+          ]
+        },
+        {
+          "format": "wav",
+          "paths": [
+            "Audio/**/*.wav"
+          ]
+        },
+        {
+          "format": "mp3",
+          "paths": [
+            "Audio/**/*.mp3"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "one-common"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "gettext-po",
+          "paths": [
+            "Languages/*.po",
+            "Languages/internal/*.po"
+          ]
+        },
+        {
+          "format": "loc",
+          "paths": [
+            "Languages/*.loc"
+          ]
+        },
+        {
+          "format": "txt",
+          "paths": [
+            "Languages/safetext/*/*.txt"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "one-common"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "one-common"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/CommonEvents.rxdata",
+      "Languages/en.po"
+    ],
+    "version_markers": [
+      {
+        "source": "one-store",
+        "value": "420530"
+      },
+      {
+        "source": "one-common",
+        "value": "depot:420531"
+      },
+      {
+        "source": "one-common",
+        "value": "manifest:4285785410124802121"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Original Windows freeware build."
+      },
+      "engine": {
+        "variant": "2003"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "one-versions"
+      },
+      "id": "freeware-2014"
+    },
+    {
+      "assets": {
+        "audio_voice": null,
+        "lip_face_data": null,
+        "subtitles": null,
+        "text": null,
+        "video_with_audio": null
+      },
+      "build_identity": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "inference",
+          "source": "one-wme-engine"
+        },
+        "version_markers": [
+          {
+            "source": "one-wme",
+            "value": "2915460"
+          }
+        ]
+      },
+      "differences": {
+        "note": "2024 Steam release of console rebuild."
+      },
+      "engine": {
+        "runtime": "monogame"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "one-wme"
+      },
+      "id": "world-machine-edition",
+      "inherits": [
+        "engine:xna-fna"
+      ],
+      "locales": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source": "one-wme"
+        },
+        "switching": null,
+        "text": [
+          "en",
+          "fr",
+          "it",
+          "es-ES",
+          "ja",
+          "ko",
+          "pt-BR",
+          "ru",
+          "zh-Hans",
+          "zh-Hant"
+        ],
+        "voice": null
+      }
+    }
+  ],
+  "engine": {
+    "runtime": "mkxp-oneshot",
+    "variant": "xp"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "one-store",
+        "url": "https://store.steampowered.com/app/420530/"
+      },
+      {
+        "ref": "one-common",
+        "url": "https://steamdb.info/depot/420531/"
+      },
+      {
+        "ref": "one-guide",
+        "url": "https://steamcommunity.com/app/420530/discussions/2/3598968030055831716/"
+      },
+      {
+        "ref": "one-settings",
+        "url": "https://steamcommunity.com/app/420530/discussions/0/4354495356178189561/"
+      },
+      {
+        "ref": "one-versions",
+        "url": "https://oneshot.wiki.gg/wiki/OneShot"
+      },
+      {
+        "ref": "one-wme",
+        "url": "https://store.steampowered.com/app/2915460/"
+      },
+      {
+        "ref": "one-wme-engine",
+        "url": "https://steamdb.info/app/2915460/depots/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "one-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "review_status": "source_supported",
+        "source": "one-settings"
+      },
+      "mechanism": "in_game_settings_language"
+    },
+    "text": [
+      "en",
+      "ja",
+      "fr",
+      "es-ES",
+      "pt-BR",
+      "ko",
+      "zh-Hans",
+      "it",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "review_status": "source_supported",
+      "source": "one-guide"
+    },
+    "paths": [
+      "Languages/<language_code>.po"
+    ],
+    "requires_repack": false,
+    "strategy": "gettext_po_overlay"
+  },
+  "profile_id": "oneshot-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "one-common",
+      "url": "https://steamdb.info/depot/420531/"
+    },
+    {
+      "id": "one-guide",
+      "url": "https://steamcommunity.com/app/420530/discussions/2/3598968030055831716/"
+    },
+    {
+      "id": "one-settings",
+      "url": "https://steamcommunity.com/app/420530/discussions/0/4354495356178189561/"
+    },
+    {
+      "id": "one-store",
+      "url": "https://store.steampowered.com/app/420530/"
+    },
+    {
+      "id": "one-versions",
+      "url": "https://oneshot.wiki.gg/wiki/OneShot"
+    },
+    {
+      "id": "one-wme",
+      "url": "https://store.steampowered.com/app/2915460/"
+    },
+    {
+      "id": "one-wme-engine",
+      "url": "https://steamdb.info/app/2915460/depots/"
+    }
+  ],
+  "title": {
+    "display_name": "OneShot",
+    "edition": "2016 Steam release",
+    "game_id": "oneshot",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

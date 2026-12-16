@@ -1,0 +1,378 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Dialogue Sound field and loose MP3 paths, including race/sex and miscellaneous folders.",
+      "codec": "mp3",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mw_voice",
+          "mw_d22321",
+          "mw_d22322",
+          "mw_d22323"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "mw_d22322"
+            ]
+          },
+          "paths": [
+            "Data Files/Sound/Vo/"
+          ],
+          "steam_depot": 22322
+        },
+        "en-US": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "mw_d22321"
+            ]
+          },
+          "paths": [
+            "Data Files/Sound/Vo/"
+          ],
+          "steam_depot": 22321
+        },
+        "fr-FR": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "mw_d22323"
+            ]
+          },
+          "paths": [
+            "Data Files/Sound/Vo/"
+          ],
+          "steam_depot": 22323
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_type": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mw_voice",
+          "mw_gog"
+        ]
+      },
+      "note": "Dialogue INFO responses can supply subtitle text for voiced greetings. A response can also carry a separate sound reference.",
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "esm3",
+          "paths": [
+            "Data Files/Morrowind.esm"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mw_install",
+          "mw_voice",
+          "mw_bethesda"
+        ]
+      },
+      "note": "Dialogue response strings are stored in the localized master or plugin.",
+      "records": [
+        "DIAL",
+        "INFO"
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "format": "bink",
+          "observed_edition": "retail GOTY",
+          "paths": [
+            "Data Files/Video/mw_intro.bik"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mw_video",
+          "mw_introaudio",
+          "mw_install"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mw_install",
+        "mw_bethesda",
+        "mw_d22321"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data Files/Morrowind.esm",
+      "Data Files/Sound/Vo/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "22320"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Optional engine replacement for the retail data. A later data-directory entry can supply resources and an enabled plugin can override records."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mw_engine",
+          "mw_mod",
+          "mw_install"
+        ]
+      },
+      "id": "openmw-runtime",
+      "mod_injection": {
+        "non_destructive": true,
+        "requires_repack": false,
+        "strategy": "openmw_additional_data_directory_and_enabled_plugin"
+      }
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mw_engine",
+        "mw_lineage"
+      ]
+    },
+    "runtime": "netimmerse"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/17379"
+      },
+      {
+        "url": "https://steamdb.info/depot/22321/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22322/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22323/"
+      },
+      {
+        "url": "https://openmw.org/faq/"
+      },
+      {
+        "url": "https://www.gog.com/en/game/the_elder_scrolls_iii_morrowind_goty_edition"
+      },
+      {
+        "url": "https://openmw.readthedocs.io/en/openmw-0.51.0/manuals/installation/install-game-files.html"
+      },
+      {
+        "url": "https://berrry.wine/docs/re-notes/morrowind.html"
+      },
+      {
+        "url": "https://www.gamedeveloper.com/audio/classic-tools-retrospective-the-birth-death-and-re-birth-of-gamebryo-2"
+      },
+      {
+        "url": "https://openmw.readthedocs.io/en/stable/reference/modding/mod-install.html"
+      },
+      {
+        "url": "https://store.steampowered.com/app/22320/?l=english"
+      },
+      {
+        "url": "https://modding-openmw.com/lists/morrowind-starter-pack/115/"
+      },
+      {
+        "url": "https://github.com/OpenMW/openmw/blob/master/apps/openmw/mwdialogue/dialoguemanagerimp.cpp"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamebryo",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mw_voice"
+        ]
+      },
+      "id": "text-and-voice-coverage",
+      "severity": "high",
+      "summary": "An INFO record may have dialogue text with no associated recording."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam_lang",
+        "mw_store",
+        "mw_gog",
+        "mw_install"
+      ]
+    },
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Select a localized PC delivery in the store or installer. The GOG page lists French, German and English audio and text. A retail in-game independent voice switch is unresolved.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE"
+    ],
+    "voice_scope": "Recorded lines only. The profile includes dialogue presented as text even when the response has no recording."
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mw_bethesda",
+        "mw_install"
+      ]
+    },
+    "non_destructive": true,
+    "note": "Enable a separate ESP using the original launcher Data Files panel. Deploy owned loose voice replacements in the matching path in an isolated install or a managed data layer.",
+    "requires_repack": false,
+    "strategy": "native_launcher_data_files_plugin"
+  },
+  "profile_id": "morrowind-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mw_bethesda",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/17379"
+    },
+    {
+      "id": "mw_d22321",
+      "url": "https://steamdb.info/depot/22321/"
+    },
+    {
+      "id": "mw_d22322",
+      "url": "https://steamdb.info/depot/22322/"
+    },
+    {
+      "id": "mw_d22323",
+      "url": "https://steamdb.info/depot/22323/"
+    },
+    {
+      "id": "mw_engine",
+      "url": "https://openmw.org/faq/"
+    },
+    {
+      "id": "mw_gog",
+      "url": "https://www.gog.com/en/game/the_elder_scrolls_iii_morrowind_goty_edition"
+    },
+    {
+      "id": "mw_install",
+      "url": "https://openmw.readthedocs.io/en/openmw-0.51.0/manuals/installation/install-game-files.html"
+    },
+    {
+      "id": "mw_introaudio",
+      "url": "https://berrry.wine/docs/re-notes/morrowind.html"
+    },
+    {
+      "id": "mw_lineage",
+      "url": "https://www.gamedeveloper.com/audio/classic-tools-retrospective-the-birth-death-and-re-birth-of-gamebryo-2"
+    },
+    {
+      "id": "mw_mod",
+      "url": "https://openmw.readthedocs.io/en/stable/reference/modding/mod-install.html"
+    },
+    {
+      "id": "mw_store",
+      "url": "https://store.steampowered.com/app/22320/?l=english"
+    },
+    {
+      "id": "mw_video",
+      "url": "https://modding-openmw.com/lists/morrowind-starter-pack/115/"
+    },
+    {
+      "id": "mw_voice",
+      "url": "https://github.com/OpenMW/openmw/blob/master/apps/openmw/mwdialogue/dialoguemanagerimp.cpp"
+    },
+    {
+      "id": "steam_lang",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "The Elder Scrolls III: Morrowind",
+    "game_id": "morrowind",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2002,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "assets": {
+    "audio_voice": {
+      "additional_voice_projects": [
+        "main",
+        "smain"
+      ],
+      "addressing": "fmod_event_v_plus_nine_digits",
+      "bank_version": "FSB5",
+      "codec": "vorbis",
+      "locales": {
+        "en-US": {
+          "paths": [
+            "sound/fdp_vm*.fsb"
+          ]
+        }
+      },
+      "path_scope": "archive_member"
+    },
+    "subtitles": {
+      "additional_talk_member_ids": [
+        230,
+        270
+      ]
+    },
+    "text": {
+      "active_binder_suffix": "_dlc2"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-1",
+          "paths": [
+            "movie/fdp_opening.bik",
+            "movie/fdp_endroll_ww.bik"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "asset_root": "Game",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game/DarkSoulsIII.exe",
+      "Game/Data0.bhd",
+      "Game/Data0.bdt"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "374320"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "end_credits_movie": "movie/fdp_endroll_jp.bik"
+      },
+      "evidence": {
+        "sources": [
+          "ds3-jp"
+        ]
+      },
+      "id": "steam-japan"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "xbox-one"
+        ]
+      },
+      "evidence": {
+        "sources": [
+          "from-products"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "assets.audio_voice": [
+        "ds3-dict",
+        "ds3-banks",
+        "ds3-codec"
+      ],
+      "assets.lip_face_data": [
+        "ds3-dict"
+      ],
+      "assets.subtitles": [
+        "ds3-fmg"
+      ],
+      "assets.text": [
+        "ds3-dict",
+        "fmg-wiki"
+      ],
+      "assets.video_with_audio": [
+        "ds3-depot"
+      ],
+      "build_identity": [
+        "ds3-depot"
+      ],
+      "locales": [
+        "ds3-store"
+      ],
+      "mod_injection": [
+        "ds3-store"
+      ],
+      "title": [
+        "ds3-store"
+      ]
+    },
+    "sources": [
+      {
+        "ref": "ds3-store",
+        "url": "https://store.steampowered.com/app/374320/?l=english"
+      },
+      {
+        "ref": "ds3-depot",
+        "url": "https://steamdb.info/depot/374321/apps/"
+      },
+      {
+        "ref": "ds3-jp",
+        "url": "https://steamdb.info/depot/374322/manifests/"
+      },
+      {
+        "ref": "ds3-dict",
+        "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/DarkSouls3Dictionary.txt"
+      },
+      {
+        "ref": "ds3-fmg",
+        "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS3/Fmg%20Descriptor%20Registry.json"
+      },
+      {
+        "ref": "ds3-banks",
+        "url": "https://soulsmodding.com/doku.php?id=ds3-refmat:sound-bank-and-types"
+      },
+      {
+        "ref": "ds3-codec",
+        "url": "https://www.fig14.com/ds3/sound.html"
+      },
+      {
+        "ref": "ds3-language",
+        "url": "https://steamcommunity.com/app/374320/discussions/0/1633040337763390024/"
+      },
+      {
+        "ref": "from-products",
+        "url": "https://www.fromsoftware.jp/ww/products.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:fmod",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "ds3-language"
+        ]
+      },
+      "text": "steam_game_properties_language",
+      "voice": "single_advertised_locale"
+    },
+    "text": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dark-souls-iii-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ds3-banks",
+      "url": "https://soulsmodding.com/doku.php?id=ds3-refmat:sound-bank-and-types"
+    },
+    {
+      "id": "ds3-codec",
+      "url": "https://www.fig14.com/ds3/sound.html"
+    },
+    {
+      "id": "ds3-depot",
+      "url": "https://steamdb.info/depot/374321/apps/"
+    },
+    {
+      "id": "ds3-dict",
+      "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/DarkSouls3Dictionary.txt"
+    },
+    {
+      "id": "ds3-fmg",
+      "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS3/Fmg%20Descriptor%20Registry.json"
+    },
+    {
+      "id": "ds3-jp",
+      "url": "https://steamdb.info/depot/374322/manifests/"
+    },
+    {
+      "id": "ds3-language",
+      "url": "https://steamcommunity.com/app/374320/discussions/0/1633040337763390024/"
+    },
+    {
+      "id": "ds3-store",
+      "url": "https://store.steampowered.com/app/374320/?l=english"
+    },
+    {
+      "id": "fmg-wiki",
+      "url": "https://soulsmodding.com/doku.php?id=format:fmg"
+    },
+    {
+      "id": "from-products",
+      "url": "https://www.fromsoftware.jp/ww/products.html"
+    }
+  ],
+  "title": {
+    "display_name": "Dark Souls III",
+    "game_id": "dark-souls-iii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "the-mortuary-assistant-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1295920",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-the-mortuary-assistant-steam-1295920",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "the-mortuary-assistant"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1295920/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-the-mortuary-assistant-steam-1295920",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-mortuary-assistant-fact-call",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-mortuary-assistant"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/p/9N8D86T5ZWKG"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "call",
+        "type": "term"
+      },
+      "text_en": "The trainee receives an evening assignment at River Fields."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-mortuary-assistant-fact-teacher",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-mortuary-assistant"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/p/9N8D86T5ZWKG"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "teacher",
+        "type": "term"
+      },
+      "text_en": "The senior mortician contacts the trainee by telephone."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-mortuary-assistant-fact-past",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-mortuary-assistant"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1295920/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "past",
+        "type": "term"
+      },
+      "text_en": "The history of Rebecca Owens is part of the mystery."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "the-mortuary-assistant",
+    "level": "work",
+    "parents": [
+      "the-mortuary-assistant-setting",
+      "the-mortuary-assistant-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1295920/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "the-mortuary-assistant-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "the-mortuary-assistant-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1295920/"
+        },
+        "status": "confirmed",
+        "title_en": "The Mortuary Assistant (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "mortuary-assistant"
+    ],
+    "id": "the-mortuary-assistant",
+    "lines": [
+      "the-mortuary-assistant-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1295920/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1295920/"
+    },
+    "status": "confirmed",
+    "title_en": "The Mortuary Assistant",
+    "year": 2022
+  }
+}

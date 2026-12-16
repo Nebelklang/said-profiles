@@ -1,0 +1,193 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "phantom-brave-pc-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "409870",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-phantom-brave-pc-steam-409870",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "phantom-brave-pc"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/409870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-phantom-brave-pc-steam-409870",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-brave-pc-fact-household",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-brave-pc"
+        ]
+      },
+      "source": {
+        "url": "https://store-jp.nintendo.com/item/software/D70010000043832"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "household",
+        "type": "term"
+      },
+      "text_en": "Marona shares her island home with the spirit of Ash."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-brave-pc-fact-parents",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-brave-pc"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/409870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "parents",
+        "type": "term"
+      },
+      "text_en": "Marona lost her parents at a young age."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-brave-pc-fact-work",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-brave-pc"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/409870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work",
+        "type": "term"
+      },
+      "text_en": "Requests arrive in bottles but some clients withhold payment."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-brave-pc-fact-goal",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-brave-pc"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/409870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "goal",
+        "type": "term"
+      },
+      "text_en": "Marona hopes to buy the island she currently rents."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-brave-pc-fact-edition",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-brave-pc"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/409870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "edition",
+        "type": "term"
+      },
+      "text_en": "The PC release includes content from The Hermuda Triangle and We Meet Again."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "phantom-brave-pc",
+    "level": "work",
+    "parents": [
+      "phantom-brave-pc-setting",
+      "phantom-brave-pc-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store-jp.nintendo.com/item/software/D70010000043832"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "phantom-brave-pc-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "phantom-brave-pc-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/409870/"
+        },
+        "status": "confirmed",
+        "title_en": "Phantom Brave PC (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "phantom-brave"
+    ],
+    "id": "phantom-brave-pc",
+    "lines": [
+      "phantom-brave-pc-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store-jp.nintendo.com/item/software/D70010000043832"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store-jp.nintendo.com/item/software/D70010000043832"
+    },
+    "status": "confirmed",
+    "title_en": "Phantom Brave PC",
+    "year": 2016
+  }
+}

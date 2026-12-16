@@ -1,0 +1,326 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "Frostbite SB/TOC locale bundle",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dai"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "Frostbite SB/TOC locale bundle",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-dai"
+            ]
+          },
+          "paths": [
+            "Data/Win32/loc/en.sb",
+            "Data/Win32/loc/en.toc"
+          ]
+        }
+      },
+      "note": "English locale SB/TOC pair is documented; stream subtype and codec are unverified.",
+      "paths": [
+        "Data/Win32/loc/"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "FaceFX locale bundles",
+          "paths": [
+            "Data/Win32/locfacefx/en.sb",
+            "Data/Win32/locfacefx/en.toc"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dai"
+        ]
+      },
+      "note": "English facial metadata bundle. Exact dialogue-line binding and update precedence are unverified."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "BioWare localized strings in Frostbite SB/TOC",
+          "paths": [
+            "Data/Win32/loctext/en.sb",
+            "Data/Win32/loctext/en.toc"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dai",
+          "frosty-local"
+        ]
+      },
+      "note": "Localized strings are edited as tables by ID. DLC and patch resource selection is build-dependent."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-dai"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "Data/Win32/loctext/en.toc",
+      "Data/Win32/locfacefx/en.toc"
+    ],
+    "store_app_id": "1222690"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1222691/"
+      },
+      {
+        "url": "https://help.ea.com/en/articles/platforms/ea-app-change-language-settings/"
+      },
+      {
+        "url": "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=description"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1222690/?l=english&cc=us"
+      },
+      {
+        "ref": "dai-steam",
+        "url": "https://store.steampowered.com/app/1222690/Dragon_Age_Inquisition/?cc=fr&l=english"
+      },
+      {
+        "ref": "dai-content",
+        "url": "https://steamdb.info/depot/1222691/"
+      },
+      {
+        "ref": "dai-engine",
+        "url": "https://gulu-dev.com/post/2018-01-25-ea-dice-tech-overview/2018-dice.pdf#page=2"
+      },
+      {
+        "ref": "dai-menu",
+        "url": "https://forums.ea.com/discussions/dragon-age-franchise-discussion-en/dragon-age-inquisition-change-voice-language/7510553"
+      },
+      {
+        "ref": "dai-fr",
+        "url": "https://steamdb.info/depot/1222693/"
+      },
+      {
+        "ref": "dai-de",
+        "url": "https://steamdb.info/depot/1222695/"
+      },
+      {
+        "ref": "dai-hakkon",
+        "url": "https://steamdb.info/depot/1255352/"
+      },
+      {
+        "ref": "dai-subtitles",
+        "url": "https://gameaccessibilityguidelines.com/dragon-age-inquisition-subtitle-settings/"
+      },
+      {
+        "ref": "dai-voice",
+        "url": "https://www.tapatalk.com/groups/daitools/inquisitor-voice-files-t1661.html"
+      },
+      {
+        "ref": "dai-descent",
+        "url": "https://steamdb.info/depot/1255349/"
+      },
+      {
+        "ref": "dai-trespasser",
+        "url": "https://steamdb.info/depot/1255350/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "frosty-local"
+        ]
+      },
+      "id": "language-bundle-availability",
+      "severity": "medium",
+      "summary": "The Frosty localization plugin documents differing language bundles by installed edition."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-dai"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru"
+    ],
+    "switching": "EA documents choosing a language during game installation and using in-game settings where exposed. Storefront and region determine available packages.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ea-language",
+        "steam-dai"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-dai",
+        "frosty-local"
+      ]
+    },
+    "note": "Online multiplayer features. Scope covers installed offline campaign localization.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dragon-age-inquisition-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-dai",
+      "url": "https://steamdb.info/depot/1222691/"
+    },
+    {
+      "id": "ea-language",
+      "url": "https://help.ea.com/en/articles/platforms/ea-app-change-language-settings/"
+    },
+    {
+      "id": "frosty-local",
+      "url": "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=description"
+    },
+    {
+      "id": "steam-dai",
+      "url": "https://store.steampowered.com/app/1222690/?l=english&cc=us"
+    },
+    {
+      "id": "dai-content",
+      "url": "https://steamdb.info/depot/1222691/"
+    },
+    {
+      "id": "dai-de",
+      "url": "https://steamdb.info/depot/1222695/"
+    },
+    {
+      "id": "dai-descent",
+      "url": "https://steamdb.info/depot/1255349/"
+    },
+    {
+      "id": "dai-engine",
+      "url": "https://gulu-dev.com/post/2018-01-25-ea-dice-tech-overview/2018-dice.pdf#page=2"
+    },
+    {
+      "id": "dai-fr",
+      "url": "https://steamdb.info/depot/1222693/"
+    },
+    {
+      "id": "dai-hakkon",
+      "url": "https://steamdb.info/depot/1255352/"
+    },
+    {
+      "id": "dai-menu",
+      "url": "https://forums.ea.com/discussions/dragon-age-franchise-discussion-en/dragon-age-inquisition-change-voice-language/7510553"
+    },
+    {
+      "id": "dai-steam",
+      "url": "https://store.steampowered.com/app/1222690/Dragon_Age_Inquisition/?cc=fr&l=english"
+    },
+    {
+      "id": "dai-subtitles",
+      "url": "https://gameaccessibilityguidelines.com/dragon-age-inquisition-subtitle-settings/"
+    },
+    {
+      "id": "dai-trespasser",
+      "url": "https://steamdb.info/depot/1255350/"
+    },
+    {
+      "id": "dai-voice",
+      "url": "https://www.tapatalk.com/groups/daitools/inquisitor-voice-files-t1661.html"
+    }
+  ],
+  "title": {
+    "display_name": "Dragon Age: Inquisition",
+    "edition": "Game of the Year Edition (Steam Windows)",
+    "game_id": "dragon-age-inquisition",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "source_refs": [
+      "steam-dai"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

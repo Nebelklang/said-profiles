@@ -1,0 +1,232 @@
+{
+  "assets": {
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink2",
+          "paths": [
+            "SMG024/Content/Movies/**/*.bk2"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "little.depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "little.depot"
+      ]
+    },
+    "packaging": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "little.depot"
+        ]
+      },
+      "format": "unreal-pak",
+      "paths": [
+        "SMG024/Content/Paks/pakchunk*-WindowsNoEditor.pak"
+      ]
+    },
+    "required_relative_paths": [
+      "SMG024/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "little.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 1194630
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "subtitle_size_control": true
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "dark.2022.update"
+        ]
+      },
+      "id": "pc-accessibility-update-2022"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "playstation-5",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "dark.2022.update"
+        ]
+      },
+      "id": "current-generation-console-port"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "dark.engine",
+        "little.middleware",
+        "little.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "dark.2022.update",
+        "url": "https://en.bandainamcoent.eu/the-dark-pictures/news/man-of-medan-little-hope-free-update-new-gen-release"
+      },
+      {
+        "ref": "dark.engine",
+        "url": "https://www.unrealengine.com/developer-interviews/how-supermassive-games-redefined-itself-and-birthed-the-dark-pictures-anthology"
+      },
+      {
+        "ref": "little.depot",
+        "url": "https://steamdb.info/depot/1194633/"
+      },
+      {
+        "ref": "little.middleware",
+        "url": "https://www.mobygames.com/game/152257/the-dark-pictures-anthology-little-hope/credits/windows/"
+      },
+      {
+        "ref": "little.store",
+        "url": "https://store.steampowered.com/app/1194630/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "little.store"
+      ]
+    },
+    "german_voice": "full",
+    "subtitles": [
+      "ar",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "text": [
+      "ar",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "little.store"
+      ]
+    },
+    "scope": "offline_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "the-dark-pictures-little-hope-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dark.2022.update",
+      "url": "https://en.bandainamcoent.eu/the-dark-pictures/news/man-of-medan-little-hope-free-update-new-gen-release"
+    },
+    {
+      "id": "dark.engine",
+      "url": "https://www.unrealengine.com/developer-interviews/how-supermassive-games-redefined-itself-and-birthed-the-dark-pictures-anthology"
+    },
+    {
+      "id": "little.depot",
+      "url": "https://steamdb.info/depot/1194633/"
+    },
+    {
+      "id": "little.middleware",
+      "url": "https://www.mobygames.com/game/152257/the-dark-pictures-anthology-little-hope/credits/windows/"
+    },
+    {
+      "id": "little.store",
+      "url": "https://store.steampowered.com/app/1194630/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "The Dark Pictures Anthology: Little Hope",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "little.store"
+      ]
+    },
+    "game_id": "the-dark-pictures-little-hope",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

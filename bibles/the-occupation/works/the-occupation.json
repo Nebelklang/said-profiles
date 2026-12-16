@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "the-occupation-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "765880",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-the-occupation-steam-765880",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "the-occupation"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/765880/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-the-occupation-steam-765880",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-occupation-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-occupation"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP3717-CUSA13141_00-THEOCCUPATIONPS4"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "A journalist investigates events in northwestern England on 24 October 1987."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-occupation-fact-aftermath",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-occupation"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP3717-CUSA13141_00-THEOCCUPATIONPS4"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "aftermath",
+        "type": "term"
+      },
+      "text_en": "An explosion results in a controversial measure affecting civil liberties."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-occupation-fact-accounts",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-occupation"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP3717-CUSA13141_00-THEOCCUPATIONPS4"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "accounts",
+        "type": "term"
+      },
+      "text_en": "Witnesses give different accounts of the fatal night."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "the-occupation",
+    "level": "work",
+    "parents": [
+      "the-occupation-setting",
+      "the-occupation-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/765880/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "the-occupation-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "the-occupation-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/765880/"
+        },
+        "status": "confirmed",
+        "title_en": "The Occupation (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "the-occupation"
+    ],
+    "id": "the-occupation",
+    "lines": [
+      "the-occupation-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/765880/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/765880/"
+    },
+    "status": "confirmed",
+    "title_en": "The Occupation",
+    "year": 2019
+  }
+}

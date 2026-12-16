@@ -1,0 +1,52 @@
+{
+  "category": "cinema_subtitle",
+  "facts": {
+    "fields": {
+      "asset": ".xml",
+      "cue": [
+        "SpotNumber",
+        "TimeIn",
+        "TimeOut",
+        "FadeUpTime",
+        "FadeDownTime"
+      ],
+      "header": [
+        "SubtitleID",
+        "MovieTitle",
+        "ReelNumber",
+        "Language",
+        "LoadFont"
+      ],
+      "payload": [
+        "Font",
+        "Text",
+        "Image"
+      ],
+      "root": "DCSubtitle",
+      "sidecars": [
+        "TrueType/OpenType font",
+        "PNG"
+      ]
+    },
+    "time_base": {
+      "clock": [
+        "HH:MM:SS:TTT",
+        "HH:MM:SS.fraction"
+      ],
+      "origin": "reel",
+      "tick_range": [
+        0,
+        249
+      ],
+      "ticks_per_second": 250
+    }
+  },
+  "format_id": "dcp-interop",
+  "name": "dcp-interop",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://dcpomatic.com/manual-2.18.x/pdf/dcpomatic.pdf",
+    "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/94/pdf_5F00_dlp_5F00_cinema_5F00_cinecanvas_5F00_rev_5F00_c.pdf#page=6",
+    "https://www.easydcp.com/download-manual.php?file=easyDCP_Creator_User_Manual.pdf&name=easyDCP+Creator+manual#page=46"
+  ]
+}

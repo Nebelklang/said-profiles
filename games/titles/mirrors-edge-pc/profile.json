@@ -1,0 +1,305 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mirror-content"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "ue3-upk",
+          "paths": [
+            "TdGame/CookedPC/Audio/DEU/A_VO_*_DEU.upk"
+          ]
+        },
+        "en-US": {
+          "container": "ue3-upk",
+          "paths": [
+            "TdGame/CookedPC/Audio/int/A_VO_*.upk"
+          ]
+        },
+        "es-ES": {
+          "container": "ue3-upk",
+          "paths": [
+            "TdGame/CookedPC/Audio/ESN/A_VO_*_ESN.upk"
+          ]
+        },
+        "fr-FR": {
+          "container": "ue3-upk",
+          "paths": [
+            "TdGame/CookedPC/Audio/FRA/A_VO_*_FRA.upk"
+          ]
+        },
+        "it-IT": {
+          "container": "ue3-upk",
+          "paths": [
+            "TdGame/CookedPC/Audio/ITA/A_VO_*_ITA.upk"
+          ]
+        },
+        "ru-RU": {
+          "container": "ue3-upk",
+          "paths": [
+            "TdGame/CookedPC/Audio/RUS/A_VO_*_RUS.upk"
+          ]
+        }
+      },
+      "note": "English packages are in lowercase int and include separate _CUE entries. The localized directory and filename patterns shown here are for voiced locales."
+    },
+    "subtitles": {
+      "associated_timing_sidecars": [
+        {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "mirror-content"
+            ]
+          },
+          "paired_with": "TdGame/Movies/Scene_*.bik",
+          "paths": [
+            "TdGame/Movies/Scene_*.txt"
+          ]
+        }
+      ],
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "TdGame/Localization/<locale-code>/A_VO_*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mirror-content",
+          "mirror-text-mod"
+        ]
+      },
+      "note": "Candidate in-game spoken-line tables. The documented English text mod also changes a subset of cinema timings."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "TdGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mirror-content"
+        ]
+      },
+      "locale_codes": {
+        "cs-CZ": "CZE",
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "es-ES": "ESN",
+        "fr-FR": "FRA",
+        "hu-HU": "HUN",
+        "it-IT": "ITA",
+        "pl-PL": "POL",
+        "pt-PT": "POR",
+        "ru-RU": "RUS"
+      },
+      "note": "The locale map gives observed codes where resolved."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "TdGame/Movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mirror-content"
+        ]
+      },
+      "note": "Scene movie timing sidecars occur beside some files. Audio presence and IDs remain unresolved per file."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mirror-content"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/MirrorsEdge.exe",
+      "TdGame/CookedPC/Audio/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "17410"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The original game, with Windows Steam marker and asset trees."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mirror-store",
+          "mirror-content"
+        ]
+      },
+      "id": "steam-windows"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/17411/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/17410/?l=english"
+      },
+      {
+        "url": "https://www.moddb.com/games/mirrors-edge/addons/better-subtitles"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mirror-text-mod"
+        ]
+      },
+      "id": "mirrors-edge-timing-layer",
+      "severity": "medium",
+      "summary": "The English subtitle project distinguishes loose text corrections from movie subtitle timing edits."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mirror-store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "mirror-store"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ru-RU",
+      "cs-CZ",
+      "pl-PL",
+      "hu-HU",
+      "pt-PT"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ru-RU"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mirror-text-mod",
+        "mirror-content"
+      ]
+    },
+    "non_destructive": false,
+    "note": "The Better Subtitles author documents an English TdGame replacement workflow. Validate individual modified paths in a separate install copy.",
+    "requires_repack": false,
+    "strategy": "documented_loose_subtitle_replacement"
+  },
+  "profile_id": "mirrors-edge-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Mirror's Edge",
+    "game_id": "mirrors-edge",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2008,
+    "stores": [
+      "steam"
+    ]
+  }
+}

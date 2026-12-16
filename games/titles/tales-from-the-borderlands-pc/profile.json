@@ -1,0 +1,224 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "tales-depot",
+          "tales-steam",
+          "tt-speech-code"
+        ]
+      },
+      "locale_paths": {
+        "en": [
+          "archives/Borderlands_pc_Borderlands10[1-5]_voice.ttarch2"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "animation_archive_paths": [
+        "archives/Borderlands_pc_Borderlands101_anichore.ttarch2"
+      ],
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "tales-depot"
+        ]
+      }
+    },
+    "text": {
+      "archive_paths_by_locale": {
+        "de": "archives/Borderlands_pc_german_compressed.ttarch2",
+        "es-ES": "archives/Borderlands_pc_spanish_compressed.ttarch2",
+        "fr": "archives/Borderlands_pc_french_compressed.ttarch2",
+        "it": "archives/Borderlands_pc_italian_compressed.ttarch2",
+        "pt-BR": "archives/Borderlands_pc_portuguese_compressed.ttarch2"
+      },
+      "evidence": {
+        "basis": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "tales-depot",
+          "tales-steam"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tales-steam",
+        "tales-depot",
+        "tales-depots"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Borderlands.exe",
+      "archives/Borderlands_pc_Borderlands101_voice.ttarch2"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "330830"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "330831"
+      },
+      {
+        "evidence": {
+          "basis": "source_backed",
+          "confidence": "documented_unverified",
+          "sources": [
+            "tales-depots"
+          ]
+        },
+        "source": "steam-windows-episode-depot-ids",
+        "values": [
+          330833,
+          330835,
+          330837,
+          330839
+        ]
+      }
+    ]
+  },
+  "editions": [
+    {
+      "build_identity": {
+        "format_delta": null
+      },
+      "differences": {
+        "note": "2K re-release, Steam store date 2021-02-16"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "tales-2k",
+          "tales-steam"
+        ]
+      },
+      "id": "2021-reissue"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "tales-2k",
+        "url": "https://newsroom.2k.com/news/tales-from-the-borderlands-out-now-on-consoles-and-pc"
+      },
+      {
+        "ref": "tales-depot",
+        "url": "https://steamdb.info/depot/330831/"
+      },
+      {
+        "ref": "tales-depots",
+        "url": "https://steamdb.info/app/330830/depots/"
+      },
+      {
+        "ref": "tales-steam",
+        "url": "https://store.steampowered.com/app/330830/?l=english"
+      },
+      {
+        "ref": "tt-mod",
+        "url": "https://github.com/HeitorSpectre/TTG-Tools/releases"
+      },
+      {
+        "ref": "tt-speech-code",
+        "url": "https://github.com/bgbennyboy/Telltale-Speech-Extractor/blob/master/uTelltaleResourceFileDetector.pas"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tales-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "archive_root": "archives/",
+    "edition": "2014–2015",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tt-mod",
+        "tales-depot"
+      ]
+    },
+    "strategy": "ttg-tools-mod-creator"
+  },
+  "profile_id": "tales-from-the-borderlands-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "tales-2k",
+      "url": "https://newsroom.2k.com/news/tales-from-the-borderlands-out-now-on-consoles-and-pc"
+    },
+    {
+      "id": "tales-depot",
+      "url": "https://steamdb.info/depot/330831/"
+    },
+    {
+      "id": "tales-depots",
+      "url": "https://steamdb.info/app/330830/depots/"
+    },
+    {
+      "id": "tales-steam",
+      "url": "https://store.steampowered.com/app/330830/?l=english"
+    },
+    {
+      "id": "tt-mod",
+      "url": "https://github.com/HeitorSpectre/TTG-Tools/releases"
+    },
+    {
+      "id": "tt-speech-code",
+      "url": "https://github.com/bgbennyboy/Telltale-Speech-Extractor/blob/master/uTelltaleResourceFileDetector.pas"
+    }
+  ],
+  "title": {
+    "display_name": "Tales from the Borderlands",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tales-steam",
+        "tales-2k"
+      ]
+    },
+    "game_id": "tales-from-the-borderlands",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

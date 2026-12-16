@@ -1,0 +1,287 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "streaming_graph_dialogue_group_and_clip_reference",
+      "codec": "ATRAC9",
+      "container": "ATRAC9 in CORE.STREAM packages",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "deciwaves",
+          "depot-hfw",
+          "decima-archives"
+        ]
+      },
+      "note": "Use the title's streaming graph/links to bind the streamed clip to its dialogue group. Per-language package IDs remain unverified.",
+      "paths": [
+        "LocalCacheWinGame/package/"
+      ]
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Dialogue group strings in streaming graph",
+          "paths": [
+            "LocalCacheWinGame/package/streaming_graph.core"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "deciwaves",
+          "depot-hfw",
+          "decima-archives"
+        ]
+      },
+      "note": "Read-only tooling documents direct subtitle binding per dialogue group. This path is an index, not the subtitle payload."
+    },
+    "text": {
+      "containers": [
+        {
+          "paths": [
+            "LocalCacheWinGame/package/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-hfw",
+          "decima-archives"
+        ]
+      },
+      "note": "Package-level location only. The exact UI-string resource and per-locale file mapping are unverified."
+    },
+    "video_with_audio": null
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-hfw"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "LocalCacheWinGame/package/streaming_graph.core",
+      "LocalCacheWinGame/package/streaming_links.stream"
+    ],
+    "store_app_id": "2420110"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/ShadelessFox/decima-workshop/wiki/Archives"
+      },
+      {
+        "url": "https://pypi.org/project/deciwaves/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2420111/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/2420110/discussions/0/4292566446027208243/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2420110/?l=english&cc=us"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:decima"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-hfw"
+      ]
+    },
+    "independent_text_voice": true,
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "th",
+      "zh-Hant",
+      "tr"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "th",
+      "zh-Hant",
+      "tr"
+    ],
+    "switching": "Steam users report selecting Speech and Movie Language under Accessibility after installing the chosen language with Steam.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "hfw-voice-setting"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "th",
+      "zh-Hant",
+      "tr"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "unverified",
+      "confidence": "unknown",
+      "source_refs": []
+    },
+    "non_destructive": null,
+    "note": "No independently documented localization deployment route for this PC archive backend.",
+    "requires_repack": null,
+    "strategy": null
+  },
+  "profile_id": "horizon-forbidden-west-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "decima-archives",
+      "url": "https://github.com/ShadelessFox/decima-workshop/wiki/Archives"
+    },
+    {
+      "id": "deciwaves",
+      "url": "https://pypi.org/project/deciwaves/"
+    },
+    {
+      "id": "depot-hfw",
+      "url": "https://steamdb.info/depot/2420111/"
+    },
+    {
+      "id": "hfw-voice-setting",
+      "url": "https://steamcommunity.com/app/2420110/discussions/0/4292566446027208243/"
+    },
+    {
+      "id": "steam-hfw",
+      "url": "https://store.steampowered.com/app/2420110/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Horizon Forbidden West",
+    "edition": "Complete Edition (Steam Windows)",
+    "game_id": "horizon-forbidden-west",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "source_refs": [
+      "steam-hfw"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

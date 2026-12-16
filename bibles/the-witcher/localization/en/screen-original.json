@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Jaskier"
+      },
+      "evidence": "source_backed",
+      "id": "loc-dandelion-en-screen-primary",
+      "kind": "localization_decision",
+      "locale": "en",
+      "localization_line": "en:screen-original",
+      "observed_channel": "official_cast_guide",
+      "overrides": [
+        {
+          "application_en": "Use only for English Netflix naming; it does not change any German target.",
+          "evidence": "inference",
+          "reason": "original_language_adaptation_naming",
+          "scope": {
+            "continuities": [
+              "netflix"
+            ],
+            "works": [
+              "netflix-season-2"
+            ]
+          },
+          "source": {
+            "source_id": "src-109",
+            "url": "https://www.netflix.com/tudum/articles/all-the-characters-vying-for-power-in-the-witcher-season-2"
+          },
+          "status": "candidate",
+          "target_id": "loc-dandelion-en-game-primary"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "netflix"
+        ],
+        "works": [
+          "netflix-season-2"
+        ]
+      },
+      "source": {
+        "source_id": "src-109",
+        "url": "https://www.netflix.com/tudum/articles/all-the-characters-vying-for-power-in-the-witcher-season-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:dandelion",
+        "label_en": "Dandelion",
+        "type": "term"
+      },
+      "target": "Jaskier"
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "localization-en-screen-original",
+    "level": "localization_line",
+    "parents": [
+      "franchise-the-witcher"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "the-witcher",
+      "locale": "en",
+      "localization_line": "en:screen-original"
+    },
+    "source": {
+      "source_id": "src-109",
+      "url": "https://www.netflix.com/tudum/articles/all-the-characters-vying-for-power-in-the-witcher-season-2"
+    },
+    "status": "candidate"
+  },
+  "localization_line": {
+    "evidence": "inference",
+    "fallback_from_other_lines": false,
+    "id": "en:screen-original",
+    "locale": "en",
+    "source": {
+      "source_id": "src-109",
+      "url": "https://www.netflix.com/tudum/articles/all-the-characters-vying-for-power-in-the-witcher-season-2"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

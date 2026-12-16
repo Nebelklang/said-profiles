@@ -1,0 +1,66 @@
+{
+  "engine": {
+    "family": "UbiArt Framework"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "url": "https://github.com/RayCarrot/RaymanControlPanel/wiki/Mod-Loader"
+      },
+      {
+        "url": "https://github.com/byvar/ubi-canvas-delta"
+      },
+      {
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ubi_raki.c"
+      },
+      {
+        "url": "https://github.com/wukko/ubiart-loc8-converter"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/RayCarrot/RaymanControlPanel/wiki/Mod-Loader",
+          "https://github.com/byvar/ubi-canvas-delta",
+          "https://github.com/wukko/ubiart-loc8-converter"
+        ]
+      },
+      "findings": {
+        "archive": ".ipk",
+        "text": {
+          "addressing": "numeric string ID",
+          "format": "loc8"
+        },
+        "tool": "UbiArt LOC8 converter"
+      },
+      "id": "ubiart-localization",
+      "scope": "UbiArt LOC8/IPK titles"
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ubi_raki.c"
+        ]
+      },
+      "findings": {
+        "audio": {
+          "codec": "per stream",
+          "container": "RAKI",
+          "member_extension": ".wav.ckd"
+        }
+      },
+      "id": "ubiart-raki",
+      "scope": "RAKI-based UbiArt PC audio"
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "ubiart",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

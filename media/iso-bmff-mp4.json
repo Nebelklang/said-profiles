@@ -1,0 +1,57 @@
+{
+  "category": "media_container",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "mp4-time-boxes",
+        "scope": "Decode, composition and presentation timeline",
+        "sources": [
+          "https://mp4ra.org/registered-types/boxes"
+        ],
+        "value": {
+          "composition_offsets": "ctts",
+          "decode_time_table": "stts",
+          "edit_list": "elst",
+          "inspect": [
+            "media time base",
+            "movie time base",
+            "edits"
+          ]
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "mp4-audio-replacement",
+        "scope": "Preserve existing tracks and the exact presentation timeline",
+        "sources": [
+          "https://mp4ra.org/registered-types/boxes",
+          "https://ffmpeg.org/ffprobe.html"
+        ],
+        "value": {
+          "rate_known": "Use rational sample timing rather than a rounded fps label.",
+          "unverified": [
+            "unsupported edit-list forms",
+            "unreadable auxiliary signals"
+          ],
+          "verification": [
+            "compare DTS, PTS and packet durations in rational seconds",
+            "check all edit-bound audible start offsets",
+            "compare retained encoded packets and decoded samples of the new master"
+          ]
+        }
+      }
+    ]
+  },
+  "file_extensions": [
+    ".mp4",
+    ".m4a"
+  ],
+  "format_id": "iso-bmff-mp4",
+  "name": "ISO Base Media File Format and MP4 timing",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://mp4ra.org/registered-types/boxes",
+    "https://ffmpeg.org/ffprobe.html"
+  ]
+}

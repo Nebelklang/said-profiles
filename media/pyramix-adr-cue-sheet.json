@@ -1,0 +1,38 @@
+{
+  "category": "adr_cue_sheet",
+  "facts": {
+    "fields": {
+      "ui_loop_columns": [
+        "ID",
+        "In",
+        "Out",
+        "Duration",
+        "Scene",
+        "Character",
+        "Type",
+        "Date",
+        "Takes",
+        "Selected",
+        "Status",
+        "Comments"
+      ],
+      "ui_timing_settings": [
+        "Play Pre Roll",
+        "Play Post Roll",
+        "Punch In Pre Roll",
+        "Punch Out Post Roll"
+      ]
+    },
+    "time_base": {
+      "loop_positions": "Project timecode",
+      "scene_origin_field": "Video TC In",
+      "syntax": "HH:MM:SS:FF"
+    }
+  },
+  "format_id": "pyramix-adr-cue-sheet",
+  "name": "Pyramix ADR loop list",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://www.merging.com/uploads/assets/Merging_pdfs/Pyramix_6_1/ADR/ADR%20Guide.pdf"
+  ]
+}

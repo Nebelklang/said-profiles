@@ -1,0 +1,397 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Numeric Wwise media ID linked by event assets.",
+      "container": "Wwise media",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "shAudio",
+          "shWwise"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "shAudio",
+              "shWwise"
+            ]
+          },
+          "outer_archive_ref": "#/build_identity/package_sets/0/paths/0",
+          "path_kind": "archive_virtual",
+          "paths": [
+            "SHproto/content/wwiseaudio/media/English/"
+          ]
+        },
+        "ja": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        }
+      },
+      "media_extension": ".wem",
+      "note": "The community report covers English voice media and gives extractor-rendered path spelling. Confirm case and the Japanese directory against the exact build.",
+      "system": "Wwise",
+      "virtual_event_directory": "SHproto/content/wwiseaudio/Events/"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "SHProto/Content/Movies/"
+          ],
+          "scope": "Loose loading and in-world video assets."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "SHProto/Content/Paks/SHProto-Windows.pak",
+          "SHProto/Content/Paks/SHProto-Windows.ucas",
+          "SHProto/Content/Paks/SHProto-Windows.utoc"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "SHProto/Content/Paks/SHProto-Windows.pak",
+      "SHProto/Content/Paks/SHProto-Windows.ucas",
+      "SHProto/Content/Paks/SHProto-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "2124490"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "2124491"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 5 edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "shPS"
+        ]
+      },
+      "id": "ps5"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "shEpic",
+        "depot"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/2124491/"
+      },
+      {
+        "ref": "shAudio",
+        "url": "https://www.reddit.com/r/silenthill/comments/1g2ktjx/guide_how_to_extract_assets_and_audio_from_sh2/"
+      },
+      {
+        "ref": "shEpic",
+        "url": "https://dev.epicgames.com/community/learning/talks-and-demos/9lZa/unreal-engine-creating-the-otherworld-of-silent-hill-2-unreal-fest-orlando-2025"
+      },
+      {
+        "ref": "shPS",
+        "url": "https://www.playstation.com/en-us/games/silent-hill-2/"
+      },
+      {
+        "ref": "shText",
+        "url": "https://www.nexusmods.com/silenthill2/mods/429"
+      },
+      {
+        "ref": "shVortex",
+        "url": "https://www.nexusmods.com/site/mods/963"
+      },
+      {
+        "ref": "shWwise",
+        "url": "https://www.nexusmods.com/silenthill2/mods/279?tab=description"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2124490/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "es-419",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "uk",
+      "pt-BR"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "es-419",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "uk",
+      "pt-BR"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "shVortex",
+        "shText"
+      ]
+    },
+    "note": "The Vortex extension and a community text overlay exist. Current retail localization overlay priority and requirements are open.",
+    "strategy": "community_mod_manager_overlay"
+  },
+  "profile_id": "silent-hill-2-2024-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "shAudio",
+      "url": "https://www.reddit.com/r/silenthill/comments/1g2ktjx/guide_how_to_extract_assets_and_audio_from_sh2/"
+    },
+    {
+      "id": "shEpic",
+      "url": "https://dev.epicgames.com/community/learning/talks-and-demos/9lZa/unreal-engine-creating-the-otherworld-of-silent-hill-2-unreal-fest-orlando-2025"
+    },
+    {
+      "id": "shPS",
+      "url": "https://www.playstation.com/en-us/games/silent-hill-2/"
+    },
+    {
+      "id": "shText",
+      "url": "https://www.nexusmods.com/silenthill2/mods/429"
+    },
+    {
+      "id": "shVortex",
+      "url": "https://www.nexusmods.com/site/mods/963"
+    },
+    {
+      "id": "shWwise",
+      "url": "https://www.nexusmods.com/silenthill2/mods/279?tab=description"
+    }
+  ],
+  "title": {
+    "display_name": "Silent Hill 2 (2024)",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "silent-hill-2-2024",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

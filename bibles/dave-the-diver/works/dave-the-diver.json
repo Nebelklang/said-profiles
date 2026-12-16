@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dave-the-diver-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1868140",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dave-the-diver-steam-1868140",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dave-the-diver"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1868140/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dave-the-diver-steam-1868140",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dave-the-diver-fact-dave",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dave-the-diver"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/dave-the-diver/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "dave",
+        "type": "term"
+      },
+      "text_en": "Dave catches fish during the day and serves them in a seaside restaurant at night."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dave-the-diver-fact-hole",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dave-the-diver"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/dave-the-diver/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "hole",
+        "type": "term"
+      },
+      "text_en": "Both the terrain and ecology of the dive site change."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dave-the-diver-fact-restaurant",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dave-the-diver"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/dave-the-diver/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "restaurant",
+        "type": "term"
+      },
+      "text_en": "Profits can fund staff recruitment and better diving equipment."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dave-the-diver",
+    "level": "work",
+    "parents": [
+      "dave-the-diver-setting",
+      "dave-the-diver-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.mintrocketgames.com/ko/game/game.php"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dave-the-diver-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dave-the-diver-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1868140/"
+        },
+        "status": "confirmed",
+        "title_en": "Dave the Diver (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dave-the-diver"
+    ],
+    "id": "dave-the-diver",
+    "lines": [
+      "dave-the-diver-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ko"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.mintrocketgames.com/ko/game/game.php"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.mintrocketgames.com/ko/game/game.php"
+    },
+    "status": "confirmed",
+    "title_en": "Dave the Diver",
+    "year": 2023
+  }
+}

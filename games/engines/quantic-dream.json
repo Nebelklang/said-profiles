@@ -1,0 +1,48 @@
+{
+  "engine": {
+    "family": "Quantic Dream proprietary engine family"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "url": "https://github.com/Ekey/QD.BIG.Tool/blob/main/README.md"
+      },
+      {
+        "url": "https://media.gdcvault.com/gdc2018/presentations/Marchalot_Ronan_ClusteredRenderingAnd.pdf#page=4"
+      },
+      {
+        "url": "https://steamdb.info/depot/1222141/"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Ekey/QD.BIG.Tool/blob/main/README.md",
+          "https://steamdb.info/depot/1222141/",
+          "https://steamdb.info/depot/960911/",
+          "https://steamdb.info/depot/960991/"
+        ]
+      },
+      "id": "bigfile",
+      "summary": "BigFile uses an index plus a DAT payload and optional numbered data segments. Index layouts vary by release."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/docs/game-audits/beyond.md",
+          "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/docs/heavy-rain-support.md"
+        ]
+      },
+      "id": "flowdialog",
+      "summary": "Heavy Rain and Beyond PC dialogue references bind authored text to language-specific audio partitions and cue offsets."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "quantic-dream",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

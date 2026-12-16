@@ -1,0 +1,305 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "container": "wwise-soundbank",
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "bl-pak",
+          "bl-depot"
+        ]
+      },
+      "locales": {
+        "en": {
+          "archive_path_patterns": [
+            "OakGame/Content/Paks/pakchunk3-*.pak"
+          ]
+        }
+      },
+      "note": "The documented range covers base-game non-English audio in aggregate. The exact locale-to-chunk mapping remains unresolved.",
+      "other_voice_chunk_range": {
+        "first": 85,
+        "last": 91
+      },
+      "path_scope": "mounted_archive",
+      "paths": [
+        "OakGame/Content/WwiseAudio/"
+      ]
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "mp4",
+          "note": "Loose MP4 files include logos and in-game video assets. Audio and locale assignment are unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "OakGame/Content/Movies/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "bl-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "bl-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "OakGame/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "bl-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "397540"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "bl-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "397541"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/397541/"
+      },
+      {
+        "url": "https://github.com/BLCM/BLCMods/wiki/Pakfile-Modding"
+      },
+      {
+        "url": "https://store.steampowered.com/app/397540/?l=english"
+      },
+      {
+        "url": "https://www.nexusmods.com/borderlands3/mods/204?tab=description"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "bl-pak"
+        ]
+      },
+      "id": "localized-audio-patch-scope",
+      "severity": "high",
+      "summary": "Language chunks have patches. DLC can bundle localized voices with level data."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "sources": [
+        "bl-voice"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "Independent text and voice has been reported for a third-party setup. A supported retail selector is unresolved."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "bl-steam"
+      ]
+    },
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": "Independent text and voice has been reported for a third-party setup. A supported retail selector is unresolved.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "bl-steam"
+      ]
+    },
+    "non_destructive": null,
+    "reason": "The Steam title supports online and cross-platform co-op.",
+    "scope": "offline_localization_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "borderlands-3-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Borderlands 3",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "bl-steam"
+      ]
+    },
+    "game_id": "borderlands-3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

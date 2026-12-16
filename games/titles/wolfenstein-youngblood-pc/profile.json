@@ -1,0 +1,279 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "refs": [
+          "depot-1056963",
+          "youngblood-lang"
+        ],
+        "review_status": "source_supported"
+      },
+      "file_templates": [
+        "patch_2_{locale}.pack",
+        "patch_3_{locale}.pack"
+      ],
+      "finding_refs": [
+        "wolf-id6-voice-packs"
+      ]
+    },
+    "video_with_audio": {
+      "finding_refs": [
+        "wolf-id6-row-videos"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-1056960",
+        "depot-1056962",
+        "depot-1056963"
+      ],
+      "review_status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Youngblood_x64vk.exe",
+      "base/sound/soundbanks/pc/wwise_project.bin"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 1056960
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": {
+          "version_markers": [
+            {
+              "source": "steam_app_id",
+              "value": 1057810
+            }
+          ]
+        },
+        "locales": {
+          "subtitles": [
+            "de-DE"
+          ],
+          "text": [
+            "de-DE"
+          ],
+          "voice": [
+            "de-DE"
+          ]
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "youngblood-german",
+          "youngblood-lang"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "steam-german"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "refs": [
+        "wolf-id6"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "id-tech-6"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-1056960",
+        "url": "https://steamdb.info/app/1056960/depots/"
+      },
+      {
+        "ref": "depot-1056962",
+        "url": "https://steamdb.info/depot/1056962/"
+      },
+      {
+        "ref": "depot-1056963",
+        "url": "https://steamdb.info/depot/1056963/"
+      },
+      {
+        "ref": "wolf-id6",
+        "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_6"
+      },
+      {
+        "ref": "youngblood-german",
+        "url": "https://steamdb.info/app/1057810/"
+      },
+      {
+        "ref": "youngblood-lang",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/48674/~/what-languages-does-wolfenstein%253A-youngblood-support%253F"
+      },
+      {
+        "ref": "youngblood-split",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/48021/~/is-it-possible-to-have-my-audio-and-subtitles-be-in-different-language-in"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:id-tech",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "app-1056960",
+          "depot-1056963"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "placeholder-sound-depots",
+      "summary": "Listed language depots and patch_4 locale packs are 132-byte placeholders. Substantive patch_2 and patch_3 packs are in the Game Resources depot."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-1056960",
+        "youngblood-lang"
+      ],
+      "review_status": "source_supported"
+    },
+    "subtitles": [
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "youngblood-split"
+        ],
+        "review_status": "source_supported"
+      },
+      "independent_text_voice": false,
+      "reported_override": {
+        "finding_refs": [
+          "wolf-id6-language-launch"
+        ]
+      }
+    },
+    "text": [
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "pt-BR",
+      "ru-RU"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "refs": [
+        "app-1056960"
+      ],
+      "review_status": "source_supported"
+    },
+    "recommendation": "not_recommended",
+    "scope": "offline_campaign"
+  },
+  "profile_id": "wolfenstein-youngblood-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-1056960",
+      "url": "https://steamdb.info/app/1056960/depots/"
+    },
+    {
+      "id": "depot-1056962",
+      "url": "https://steamdb.info/depot/1056962/"
+    },
+    {
+      "id": "depot-1056963",
+      "url": "https://steamdb.info/depot/1056963/"
+    },
+    {
+      "id": "wolf-id6",
+      "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_6"
+    },
+    {
+      "id": "youngblood-german",
+      "url": "https://steamdb.info/app/1057810/"
+    },
+    {
+      "id": "youngblood-lang",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/48674/~/what-languages-does-wolfenstein%253A-youngblood-support%253F"
+    },
+    {
+      "id": "youngblood-split",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/48021/~/is-it-possible-to-have-my-audio-and-subtitles-be-in-different-language-in"
+    }
+  ],
+  "title": {
+    "display_name": "Wolfenstein: Youngblood",
+    "game_id": "wolfenstein-youngblood",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "assets": {
+    "audio_voice": null,
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "note": "Loose Bink 2 cutscene assets, including a separate DLC entry directory. Embedded audio and alternate versions require inspection.",
+          "path_scope": "install_relative",
+          "paths": [
+            "LiesofP/Content/Movies/Cutscene/",
+            "LiesofP/Content/Movies/DLC_Enter/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "li-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "li-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "LiesofP/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "li-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "1627720"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "li-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "1627721"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Overture is a separate PC story expansion. Its asset and localization coverage is unresolved."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "li-steam"
+        ]
+      },
+      "id": "overture-expansion"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1627721/"
+      },
+      {
+        "url": "https://kuli.com.ua/lies-of-p"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1627720/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "language_switching": null,
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "li-steam"
+      ]
+    },
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ru",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "pt-BR",
+      "pl",
+      "ko",
+      "it"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ru",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "pt-BR",
+      "pl",
+      "ko",
+      "it"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "li-overlay"
+      ]
+    },
+    "note": "The cited translation catalogue documents this Steam override directory for its own mod.",
+    "path": "LiesofP/Content/Paks/mods/",
+    "requires_repack": true,
+    "strategy": "pak_overlay"
+  },
+  "profile_id": "lies-of-p-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Lies of P",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "li-steam"
+      ]
+    },
+    "game_id": "lies-of-p",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

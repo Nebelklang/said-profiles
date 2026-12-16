@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-classic-guardians-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "720690",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-classic-guardians-steam-720690",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-classic-guardians"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/720690/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-classic-guardians-steam-720690",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-classic-guardians-fact-legacy",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-classic-guardians"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/720690/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "legacy",
+        "type": "term"
+      },
+      "text_en": "The pack presents a team that carried the Guardians name before the group featuring Star-Lord and Gamora."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-classic-guardians",
+    "level": "work",
+    "parents": [
+      "lego-classic-guardians-setting",
+      "lego-classic-guardians-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/720690/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-classic-guardians-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-classic-guardians-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/720690/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Marvel Super Heroes 2: Classic Guardians of the Galaxy (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "lego-marvel-super-heroes-2",
+    "franchises": [
+      "marvel-cinematic-and-games"
+    ],
+    "id": "lego-classic-guardians",
+    "lines": [
+      "lego-classic-guardians-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/720690/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/720690/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO Marvel Super Heroes 2: Classic Guardians of the Galaxy",
+    "year": 2017
+  }
+}

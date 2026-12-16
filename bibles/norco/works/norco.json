@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "norco-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1221250",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-norco-steam-1221250",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "norco"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1221250/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-norco-steam-1221250",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "norco-fact-brother",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "norco"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1221250/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "brother",
+        "type": "term"
+      },
+      "text_en": "Blake disappears after the death of the siblings’ mother."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "norco-fact-android",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "norco"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1221250/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "android",
+        "type": "term"
+      },
+      "text_en": "The search for Blake involves following a fugitive security android."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "norco-fact-mall",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "norco"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/norco/9nzfzxdrzqlr"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mall",
+        "type": "term"
+      },
+      "text_en": "The cult occupies an abandoned shopping center outside New Orleans."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "norco",
+    "level": "work",
+    "parents": [
+      "norco-setting",
+      "norco-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1221250/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "norco-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "norco-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1221250/"
+        },
+        "status": "confirmed",
+        "title_en": "NORCO (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "norco"
+    ],
+    "id": "norco",
+    "lines": [
+      "norco-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1221250/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1221250/"
+    },
+    "status": "confirmed",
+    "title_en": "NORCO",
+    "year": 2022
+  }
+}

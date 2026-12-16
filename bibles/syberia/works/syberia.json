@@ -1,0 +1,178 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "syberia-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "46500",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-syberia-steam-46500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "syberia"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/46500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-syberia-steam-46500",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "syberia-fact-assignment",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "syberia"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/46500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "assignment",
+        "type": "term"
+      },
+      "text_en": "Kate expects to complete a factory sale and return home to the United States."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "syberia-fact-factory",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "syberia"
+        ]
+      },
+      "source": {
+        "url": "https://www.microids.com/fr/retour-sur-20-ans-de-syberia-avec-microids-studio-paris/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "factory",
+        "type": "term"
+      },
+      "text_en": "The factory stands in Valadilène in the French Alps."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "syberia-fact-companion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "syberia"
+        ]
+      },
+      "source": {
+        "url": "https://www.microids.com/fr/jeu-syberia/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "companion",
+        "type": "term"
+      },
+      "text_en": "An automaton named Oscar travels with Kate."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "syberia-fact-search",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "syberia"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/46500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "search",
+        "type": "term"
+      },
+      "text_en": "The search for inventor Hans takes Kate across Europe."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "syberia",
+    "level": "work",
+    "parents": [
+      "syberia-setting",
+      "syberia-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.microids.com/fr/jeu-syberia/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "syberia-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "syberia-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/46500/"
+        },
+        "status": "confirmed",
+        "title_en": "Syberia (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "syberia"
+    ],
+    "id": "syberia",
+    "lines": [
+      "syberia-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "fr"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.microids.com/fr/jeu-syberia/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.microids.com/fr/jeu-syberia/"
+    },
+    "status": "confirmed",
+    "title_en": "Syberia",
+    "year": 2002
+  }
+}

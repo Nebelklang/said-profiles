@@ -1,0 +1,366 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "ACB cue and AWB entry where paired",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hedgeAudio",
+          "hedgeDep",
+          "steam-sonic"
+        ]
+      },
+      "observed_codec": "HCA documented for sample audio banks; per-voice-bank inspection required",
+      "observed_containers": [
+        "CRI ACB",
+        "CRI AWB"
+      ],
+      "shared_paths": [
+        "image/x64/raw/sound/"
+      ]
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Localized CNVRS-TEXT lead",
+          "note": "The text root is documented. Confirm the exact base-game and update cutscene tables by scene.",
+          "paths": [
+            "image/x64/raw/text/*.pac"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hedgeDep",
+          "hedgeText",
+          "hedgeModHub"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "CNVRS-TEXT in Hedgehog PAC",
+          "paths": [
+            "image/x64/raw/text/*.pac"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hedgeDep",
+          "hedgeText",
+          "hedgeModHub"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "format": "CRI USM",
+          "paths": [
+            "image/x64/raw/movie/*.usm"
+          ],
+          "variant_suffix": "_4k"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hedgeDep",
+          "hedgeModHub"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sonic",
+        "hedgeDep",
+        "hedgeAudio",
+        "launch-sonic"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "SonicFrontiers.exe",
+      "image/x64/raw/text/",
+      "image/x64/raw/sound/",
+      "image/x64/raw/movie/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1237320"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate PC storefront supported by HedgeModManager. Steam path and locale details remain scoped to the Steam base profile."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hedgeMgr",
+          "hedgeSega"
+        ]
+      },
+      "id": "epic-games-store",
+      "store": "epic-games-store"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "hedgeModHub",
+        "hedgePac"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1237320/?l=english"
+      },
+      {
+        "url": "https://github.com/CamoRF/Sonic-Frontiers-Mod-Hub/blob/main/README.md"
+      },
+      {
+        "url": "https://hemodding.wiki/index.php/Tools/HedgeArcPack"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237321/"
+      },
+      {
+        "url": "https://gamebanana.com/tuts/15635"
+      },
+      {
+        "url": "https://hedgedocs.github.io/guides/hedgehog-engine/rangers/audio/replacing/"
+      },
+      {
+        "url": "https://github.com/thesupersonic16/HedgeModManager"
+      },
+      {
+        "url": "https://asia.sega.com/SonicFrontiers/en/"
+      },
+      {
+        "url": "https://sonic-city.net/wiki/sonic-frontiers/"
+      },
+      {
+        "url": "https://steamdb.info/app/1237320/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:hedgehog-engine",
+    "middleware:cri-adx2",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hedgeDep",
+          "hedgeModHub"
+        ]
+      },
+      "id": "movie-resolution-variants",
+      "severity": "medium",
+      "summary": "Some cutscene sets have a separate _4k asset."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "hedgeLang",
+        "hedgeSega"
+      ]
+    },
+    "independent_text_voice": true,
+    "mechanism": "Title-screen language settings, separate text and voice selections"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sonic"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "switching": "Title-screen language settings, separate text and voice selections",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "hedgeMgr",
+        "hedgeModHub"
+      ]
+    },
+    "non_destructive": true,
+    "strategy": "HedgeModManager per-mod raw asset override, with compatible PAC rebuild for nested text edits"
+  },
+  "profile_id": "sonic-frontiers-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Sonic Frontiers",
+    "game_id": "sonic-frontiers",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

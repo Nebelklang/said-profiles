@@ -1,0 +1,145 @@
+{
+  "entries": [
+    {
+      "attestation": "publisher_text",
+      "evidence": "source_backed",
+      "id": "loc-green-goblin-comics",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "scope": {
+        "lines": [
+          "marvel-comics-reference"
+        ]
+      },
+      "source": {
+        "url": "https://paninishop.de/media/pdf/ee/86/fd/Panini-Vorschau-95.pdf#page=23"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:green-goblin",
+        "type": "term"
+      },
+      "target": "Grüner Kobold"
+    },
+    {
+      "attestation": "publisher_text",
+      "evidence": "source_backed",
+      "id": "loc-the-hand-comics",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "scope": {
+        "lines": [
+          "marvel-comics-reference"
+        ]
+      },
+      "source": {
+        "url": "https://paninishop.de/media/pdf/ee/86/fd/Panini-Vorschau-95.pdf#page=23"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:the-hand",
+        "type": "term"
+      },
+      "target": "Hand"
+    },
+    {
+      "attestation": "publisher_text",
+      "evidence": "source_backed",
+      "id": "loc-iron-man-comics",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "overrides": [
+        {
+          "reason": "publisher_epithet",
+          "target_id": "loc-iron-man-mcu"
+        }
+      ],
+      "scope": {
+        "lines": [
+          "marvel-comics-reference"
+        ]
+      },
+      "source": {
+        "url": "https://paninishop.de/media/pdf/0c/c6/d1/Panini-Vorschau-108-Web.pdf#page=22"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:iron-man",
+        "type": "term"
+      },
+      "target": "der Eiserne"
+    },
+    {
+      "attestation": "publisher_text",
+      "evidence": "source_backed",
+      "id": "loc-avengers-comics",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "overrides": [
+        {
+          "reason": "publisher_epithet",
+          "target_id": "loc-avengers-mcu"
+        }
+      ],
+      "scope": {
+        "lines": [
+          "marvel-comics-reference"
+        ]
+      },
+      "source": {
+        "url": "https://paninishop.de/media/pdf/9e/9a/f4/Panini-Vorschau-105-Neuheiten-Sep-Okt-2022-DPAVO00422-Final.pdf#page=45"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:avengers",
+        "type": "term"
+      },
+      "target": "Rächer"
+    },
+    {
+      "attestation": "publisher_text",
+      "evidence": "source_backed",
+      "id": "loc-spider-man-comics",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "scope": {
+        "lines": [
+          "marvel-comics-reference"
+        ]
+      },
+      "source": {
+        "url": "https://api.pageplace.de/preview/DT0400.9783736731295_A30306754/preview-9783736731295_A30306754.pdf#page=2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:spider-man",
+        "type": "term"
+      },
+      "target": "Spider-Man"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:book",
+    "label_en": "German comics and books reference",
+    "level": "localization_line",
+    "parents": [
+      "marvel-comics-reference"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "de-DE",
+      "localization_line": "de-DE:book"
+    },
+    "source": {
+      "url": "https://paninishop.de/media/pdf/ee/86/fd/Panini-Vorschau-95.pdf#page=23"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,108 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "space_separated_pt_br_letter_names",
+        "condition": "resolved_letter_reading",
+        "examples": [
+          {
+            "spoken": "ene pê cê",
+            "written": "NPC"
+          },
+          {
+            "spoken": "efe bê i",
+            "written": "FBI"
+          }
+        ]
+      },
+      "id": "pt-br-tts-letters",
+      "source": {
+        "url": "https://michaelis.uol.com.br/escolar-espanhol/transcricao-fonetica-do-portugues/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "expand_each_segment_in_order",
+        "condition": "resolved_letter_and_number_or_word_reading",
+        "examples": [
+          {
+            "spoken": "pê esse cinco",
+            "written": "PS5"
+          },
+          {
+            "spoken": "u esse bê cê",
+            "written": "USB-C"
+          }
+        ]
+      },
+      "id": "pt-br-tts-mixed",
+      "source": {
+        "url": "https://www.playstation.com/pt-br/support/hardware/ps5-usb-ports-guide/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "select_typed_rule_or_review",
+        "condition": "reading_depends_on_token_context",
+        "examples": [
+          {
+            "spoken": "efe pê esse",
+            "written": "FPS"
+          },
+          {
+            "spoken": "sessenta quadros por segundo",
+            "written": "60 FPS"
+          }
+        ]
+      },
+      "id": "pt-br-tts-context",
+      "source": {
+        "url": "https://www.playstation.com/en-us/editorial/playstation-ultimate-gaming-glossary/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "use_pt_br_vowel_and_stress_marks_in_spoken_layer",
+        "condition": "adapted_loan_with_ambiguous_stress",
+        "examples": [
+          {
+            "spoken": "uébi",
+            "written": "web"
+          },
+          {
+            "spoken": "sófiti-uér",
+            "written": "software"
+          }
+        ]
+      },
+      "id": "pt-br-tts-stress",
+      "source": {
+        "url": "https://www.repositorio.ufal.br/bitstream/riufal/471/1/JoaoHenriquedaCostaCardoso.pdf#page=101"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "use_english_retained_variant",
+        "condition": "deliberate_english_code_switch",
+        "examples": [
+          {
+            "spoken": "gameplay",
+            "written": "gameplay"
+          }
+        ]
+      },
+      "id": "pt-br-tts-code-switch",
+      "source": {
+        "url": "https://dictionary.cambridge.org/pronunciation/english/gameplay"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "pt-BR",
+  "schema": "said.locale.pronunciation.v1"
+}

@@ -1,0 +1,116 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "tone_color_conversion",
+          "source_or_frontend_performance"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2312.01479"
+        },
+        {
+          "url": "https://huggingface.co/myshell-ai/OpenVoiceV2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "pth"
+          ],
+          "output": "wav",
+          "output_hz": 22050
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/myshell-ai/OpenVoiceV2/blob/main/converter/config.json"
+        },
+        {
+          "url": "https://huggingface.co/myshell-ai/OpenVoiceV2/tree/main/converter"
+        },
+        {
+          "url": "https://huggingface.co/spaces/myshell-ai/OpenVoiceV2/blob/main/app.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "en",
+            "es",
+            "fr",
+            "ja",
+            "ko",
+            "zh"
+          ],
+          "converter_scope": "source_audio",
+          "scope": "bundled_frontend"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2312.01479"
+        },
+        {
+          "url": "https://huggingface.co/myshell-ai/OpenVoiceV2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "OpenVoice",
+          "PyTorch",
+          "MeloTTS_frontend"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/myshell-ai/OpenVoiceV2"
+        },
+        {
+          "url": "https://huggingface.co/spaces/myshell-ai/OpenVoiceV2/blob/main/app.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "cross_lingual": true,
+          "mode": "source_audio_and_target_reference",
+          "reference_transcript": "not_required"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2312.01479"
+        },
+        {
+          "url": "https://huggingface.co/myshell-ai/OpenVoiceV2"
+        },
+        {
+          "url": "https://huggingface.co/spaces/myshell-ai/OpenVoiceV2/blob/main/app.py"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "openvoice-v2",
+  "schema": "said.model.registry.v1"
+}

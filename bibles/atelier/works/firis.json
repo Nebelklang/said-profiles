@@ -1,0 +1,260 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-firis-mistlud",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/lydieandsuelle/world.html"
+      },
+      "sources": [
+        {
+          "url": "https://www.koeitecmoamerica.com/mysteriousdx/"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:firis-mistlud",
+        "label_en": "Firis Mistlud",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-firis-mistlud",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/mysteriousdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:firis-mistlud",
+        "type": "character"
+      },
+      "value_en": "traveling alchemist"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-firis-mistlud",
+      "kind": "pronunciation",
+      "label": "Firis",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/mysteriousdx/about.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:firis-mistlud",
+        "type": "character"
+      },
+      "value": "Firisu"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-firis-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/mysteriousdx/about.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "firis",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:kaede-hondo",
+      "evidence": "source_backed",
+      "id": "cast-firis-firis-mistlud-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/mysteriousdx/about.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:firis-mistlud",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-firis-ja-credits"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-firis-en-credits",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "role": "dub",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Firis_Mistlud"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "firis",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:faye-mata",
+      "evidence": "source_backed",
+      "id": "cast-firis-firis-mistlud-en",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Firis_Mistlud"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:firis-mistlud",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-firis-en-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-mass-synthesis",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/firis/system_01.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:mass-synthesis",
+        "label_en": "Mass Synthesis",
+        "type": "ability"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-catalyst",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/firis/system_01.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:catalyst",
+        "label_en": "Catalyst",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-artificial-sun",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "firis"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/firis/system_01.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:artificial-sun",
+        "label_en": "Artificial Sun",
+        "type": "item"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-firis",
+    "level": "work",
+    "parents": [
+      "continuity-mysterious",
+      "line-mysterious-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "firis"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "mysterious": 3
+    },
+    "continuities": [
+      "mysterious"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "firis-dx",
+        "source": {
+          "url": "https://www.koeitecmoamerica.com/mysteriousdx/"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/1502980/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Firis: The Alchemist and the Mysterious Journey DX",
+        "type": "dx",
+        "year": 2021
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "firis",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja",
+          "en"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/527290/?l=english"
+        },
+        "status": "confirmed"
+      },
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "firis-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/1502980/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "mysterious-games"
+    ],
+    "medium": "game",
+    "release_order": 37,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/mysteriousdx/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Firis: The Alchemist and the Mysterious Journey",
+    "year": 2016
+  }
+}

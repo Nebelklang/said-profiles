@@ -1,0 +1,166 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "knight-harley-quinn-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "313100",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-knight-harley-quinn-steam-313100",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "knight-harley-quinn"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/313100/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-knight-harley-quinn-steam-313100",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knight-harley-quinn-fact-before",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knight-harley-quinn"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/313100/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "before",
+        "type": "term"
+      },
+      "text_en": "Harley enters the police department before the events of Arkham Knight."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knight-harley-quinn-fact-rescue",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knight-harley-quinn"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/313100/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rescue",
+        "type": "term"
+      },
+      "text_en": "Harley goes to Blüdhaven to free her accomplice Poison Ivy."
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://store.steampowered.com/app/313100/?l=english"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "knight-harley-quinn-fact-wording",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knight-harley-quinn"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/313100/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "wording",
+        "type": "term"
+      },
+      "text_en": "The German description calls Harley the girlfriend of Joker while the English one describes her as his sidekick."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "knight-harley-quinn",
+    "level": "work",
+    "parents": [
+      "knight-harley-quinn-setting",
+      "knight-harley-quinn-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/313100/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "knight-harley-quinn-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "knight-harley-quinn-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/313100/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Batman: Arkham Knight - Harley Quinn Story Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "batman-arkham-knight",
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "knight-harley-quinn",
+    "lines": [
+      "knight-harley-quinn-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/313100/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/313100/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Batman: Arkham Knight - Harley Quinn Story Pack",
+    "work_type": "story_expansion",
+    "year": 2015
+  }
+}

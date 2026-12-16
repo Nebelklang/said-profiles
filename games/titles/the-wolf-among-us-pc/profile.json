@@ -1,0 +1,246 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wolf-depot",
+          "wolf-e2",
+          "wolf-e3",
+          "wolf-e4",
+          "wolf-e5",
+          "tt-speech-code",
+          "wolf-speech"
+        ]
+      },
+      "locale_paths": {
+        "en": [
+          "Pack/Fables_pc_Fables10[1-5]_ms.ttarch2"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "animation_archive_paths": [
+        "Pack/Fables_pc_Fables10[1-5]_anichore.ttarch2"
+      ],
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wolf-depot",
+          "wolf-e2",
+          "wolf-e3",
+          "wolf-e4",
+          "wolf-e5"
+        ]
+      }
+    },
+    "text": {
+      "archive_paths": [
+        "Pack/Fables_pc_Fables10[1-5]_data.ttarch2"
+      ],
+      "evidence": {
+        "basis": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wolf-depot",
+          "tt-tools",
+          "wolf-e2",
+          "wolf-e3",
+          "wolf-e4",
+          "wolf-e5"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "wolf-steam",
+        "wolf-depot",
+        "wolf-depots"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "TheWolfAmongUs.exe",
+      "Pack/Fables_pc_Fables101_data.ttarch2"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "250320"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "250321"
+      },
+      {
+        "evidence": {
+          "basis": "source_backed",
+          "confidence": "documented_unverified",
+          "sources": [
+            "wolf-depots"
+          ]
+        },
+        "source": "steam-windows-episode-depot-ids",
+        "values": [
+          250332,
+          250323,
+          250325,
+          250327
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "tt-mod",
+        "url": "https://github.com/HeitorSpectre/TTG-Tools/releases"
+      },
+      {
+        "ref": "tt-speech-code",
+        "url": "https://github.com/bgbennyboy/Telltale-Speech-Extractor/blob/master/uTelltaleResourceFileDetector.pas"
+      },
+      {
+        "ref": "tt-tools",
+        "url": "https://github.com/HeitorSpectre/TTG-Tools"
+      },
+      {
+        "ref": "wolf-depot",
+        "url": "https://steamdb.info/depot/250321/"
+      },
+      {
+        "ref": "wolf-depots",
+        "url": "https://steamdb.info/app/250320/depots/"
+      },
+      {
+        "ref": "wolf-e2",
+        "url": "https://steamdb.info/depot/250332/"
+      },
+      {
+        "ref": "wolf-e3",
+        "url": "https://steamdb.info/depot/250323/"
+      },
+      {
+        "ref": "wolf-e4",
+        "url": "https://steamdb.info/depot/250325/"
+      },
+      {
+        "ref": "wolf-e5",
+        "url": "https://steamdb.info/depot/250327/"
+      },
+      {
+        "ref": "wolf-speech",
+        "url": "https://quickandeasysoftware.net/speech-extractor-update"
+      },
+      {
+        "ref": "wolf-steam",
+        "url": "https://store.steampowered.com/app/250320/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "wolf-steam"
+      ]
+    },
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tt-mod",
+        "wolf-depot"
+      ]
+    },
+    "mount_directory": "Pack/",
+    "strategy": "ttg-tools-mod-creator"
+  },
+  "profile_id": "the-wolf-among-us-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "tt-mod",
+      "url": "https://github.com/HeitorSpectre/TTG-Tools/releases"
+    },
+    {
+      "id": "tt-speech-code",
+      "url": "https://github.com/bgbennyboy/Telltale-Speech-Extractor/blob/master/uTelltaleResourceFileDetector.pas"
+    },
+    {
+      "id": "tt-tools",
+      "url": "https://github.com/HeitorSpectre/TTG-Tools"
+    },
+    {
+      "id": "wolf-depot",
+      "url": "https://steamdb.info/depot/250321/"
+    },
+    {
+      "id": "wolf-depots",
+      "url": "https://steamdb.info/app/250320/depots/"
+    },
+    {
+      "id": "wolf-e2",
+      "url": "https://steamdb.info/depot/250332/"
+    },
+    {
+      "id": "wolf-e3",
+      "url": "https://steamdb.info/depot/250323/"
+    },
+    {
+      "id": "wolf-e4",
+      "url": "https://steamdb.info/depot/250325/"
+    },
+    {
+      "id": "wolf-e5",
+      "url": "https://steamdb.info/depot/250327/"
+    },
+    {
+      "id": "wolf-speech",
+      "url": "https://quickandeasysoftware.net/speech-extractor-update"
+    },
+    {
+      "id": "wolf-steam",
+      "url": "https://store.steampowered.com/app/250320/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "The Wolf Among Us",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "wolf-steam"
+      ]
+    },
+    "game_id": "the-wolf-among-us",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

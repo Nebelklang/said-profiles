@@ -1,0 +1,289 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "Voice PAK family",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dosClassic"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "Voice PAK family",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-dosClassic"
+            ]
+          },
+          "note": "Shared depot observation. Confirm active edition before use.",
+          "paths": [
+            "Data/Localization/Voice.pak",
+            "Data/Localization/Voice_1.pak",
+            "Data/Localization/Voice_2.pak",
+            "Data/Localization/Voice_3.pak",
+            "Data/Localization/Voice_4.pak",
+            "Data/Localization/Voice_5.pak"
+          ]
+        }
+      },
+      "note": "Manifest documents multipart Voice PAKs in the shared Windows depot. Definitive runtime binding and entry codec are unverified.",
+      "paths": [
+        "Data/Localization/"
+      ]
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Dialogue text localization PAK",
+          "paths": [
+            "Data/Localization/English.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dosClassic",
+          "dos2-loc",
+          "dos2-dialog"
+        ]
+      },
+      "note": "Shared depot path. Resolve display strings from the dialogue nodes and selected language."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Localization PAK (editor XML)",
+          "paths": [
+            "Data/Localization/English.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dosClassic",
+          "dos2-loc"
+        ]
+      },
+      "note": "Path is a shared Windows depot observation. Editor XML and language.lsx are documented; the precise cooked format for the Definitive Edition is unverified."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "Video PAK family",
+          "paths": [
+            "Data/Localization/Video.pak",
+            "Data/Localization/Video_1.pak",
+            "Data/Localization/Video_2.pak",
+            "Data/Localization/Video_3.pak",
+            "Data/Localization/Video_4.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dosClassic"
+        ]
+      },
+      "note": "Shared Windows depot listing. Codec, audio track layout, and Definitive Edition binding are unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "unverified",
+      "confidence": "unknown",
+      "source_refs": []
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "store_app_id": "435150"
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Classic executable and localization packages appear in app 435150's shared depot. Use an edition-specific receipt before assigning a path to either runtime."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-dosClassic",
+          "steam-dos2"
+        ]
+      },
+      "id": "classic"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/435151/"
+      },
+      {
+        "url": "https://docs.larian.game/Dialog_editor"
+      },
+      {
+        "url": "https://docs.larian.game/Modding%3A_Localization"
+      },
+      {
+        "url": "https://store.steampowered.com/app/435150/?l=english&cc=us"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:divinity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-dos2"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "de",
+      "ru",
+      "pl",
+      "es-ES",
+      "zh-Hans",
+      "zh-Hant",
+      "it",
+      "ko",
+      "cs",
+      "pt-BR",
+      "ja"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "ru",
+      "pl",
+      "es-ES",
+      "zh-Hans",
+      "zh-Hant",
+      "it",
+      "ko",
+      "cs",
+      "pt-BR",
+      "ja"
+    ],
+    "switching": "Use the Steam game Language property when exposed. The editor uses language.lsx to name localizations.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-language",
+        "dos2-loc"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "ru",
+      "pl",
+      "es-ES",
+      "zh-Hans",
+      "zh-Hant",
+      "it",
+      "ko",
+      "cs",
+      "pt-BR",
+      "ja"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-dos2",
+        "dos2-loc"
+      ]
+    },
+    "note": "Online co-op features. The official editor's localization add-on format is documented for offline asset research.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "divinity-original-sin-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-dosClassic",
+      "url": "https://steamdb.info/depot/435151/"
+    },
+    {
+      "id": "dos2-dialog",
+      "url": "https://docs.larian.game/Dialog_editor"
+    },
+    {
+      "id": "dos2-loc",
+      "url": "https://docs.larian.game/Modding%3A_Localization"
+    },
+    {
+      "id": "steam-dos2",
+      "url": "https://store.steampowered.com/app/435150/?l=english&cc=us"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Divinity: Original Sin 2",
+    "edition": "Definitive Edition (Steam Windows)",
+    "game_id": "divinity-original-sin-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "source_refs": [
+      "steam-dos2"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

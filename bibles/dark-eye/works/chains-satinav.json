@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "chains-satinav-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "203830",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-chains-satinav-steam-203830",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "chains-satinav"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/203830/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-chains-satinav-steam-203830",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chains-satinav-fact-occupation",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chains-satinav"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/203830/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "occupation",
+        "type": "term"
+      },
+      "text_en": "Geron works as a bird catcher in Andergast."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chains-satinav-fact-reputation",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chains-satinav"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Das-Schwarze-Auge-Satinavs-Ketten-1897891.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reputation",
+        "type": "term"
+      },
+      "text_en": "Geron hopes to prove that he does not bring bad luck."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chains-satinav-fact-omen",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chains-satinav"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/203830/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "omen",
+        "type": "term"
+      },
+      "text_en": "The crows herald a greater threat to the kingdom."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "chains-satinav",
+    "level": "work",
+    "parents": [
+      "chains-satinav-setting",
+      "chains-satinav-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/203830/?l=german"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "chains-satinav-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "chains-satinav-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/203830/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Dark Eye: Chains of Satinav (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dark-eye"
+    ],
+    "id": "chains-satinav",
+    "lines": [
+      "chains-satinav-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/203830/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/203830/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "The Dark Eye: Chains of Satinav",
+    "year": 2012
+  }
+}

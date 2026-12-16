@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "mission-babylon-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3489240",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mission-babylon-steam-3489240",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mission-babylon"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3489240/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mission-babylon-steam-3489240",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mission-babylon-fact-invasion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mission-babylon"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Asterix-Obelix-Mission-Babylon-2904592.html?nsuid=70010000093781"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "invasion",
+        "type": "term"
+      },
+      "text_en": "The Parthian Empire faces an impending Roman invasion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mission-babylon-fact-alliance",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mission-babylon"
+        ]
+      },
+      "source": {
+        "url": "https://www.microids.com/fr/asterix-obelix-mission-babylone/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alliance",
+        "type": "term"
+      },
+      "text_en": "The sorcerer allied with Caesar is responsible for the king’s illness."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mission-babylon-fact-rescue",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mission-babylon"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Asterix-Obelix-Mission-Babylon-2904592.html?nsuid=70010000093781"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rescue",
+        "type": "term"
+      },
+      "text_en": "The Gauls gather ingredients to save the king and help villagers along the way."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mission-babylon",
+    "level": "work",
+    "parents": [
+      "mission-babylon-setting",
+      "mission-babylon-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.microids.com/fr/asterix-obelix-mission-babylone/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mission-babylon-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mission-babylon-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3489240/"
+        },
+        "status": "confirmed",
+        "title_en": "Asterix & Obelix - Mission Babylon (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "asterix"
+    ],
+    "id": "mission-babylon",
+    "lines": [
+      "mission-babylon-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "fr"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.microids.com/fr/asterix-obelix-mission-babylone/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.microids.com/fr/asterix-obelix-mission-babylone/"
+    },
+    "status": "confirmed",
+    "title_en": "Asterix & Obelix - Mission Babylon",
+    "year": 2025
+  }
+}

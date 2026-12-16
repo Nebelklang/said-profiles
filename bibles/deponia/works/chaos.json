@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "chaos-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "220740",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-chaos-steam-220740",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "chaos"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/220740/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-chaos-steam-220740",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chaos-fact-return",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chaos"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/220740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "return",
+        "type": "term"
+      },
+      "text_en": "An accident brings Goal back to Deponia."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chaos-fact-split",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chaos"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/220740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "split",
+        "type": "term"
+      },
+      "text_en": "Three disks each contain a different part of her personality."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chaos-fact-task",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chaos"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/220740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "task",
+        "type": "term"
+      },
+      "text_en": "Rufus tries to persuade all three parts to become one again."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "chaos",
+    "level": "work",
+    "parents": [
+      "chaos-setting",
+      "chaos-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/220740/?l=german"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "chaos-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "chaos-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/220740/"
+        },
+        "status": "confirmed",
+        "title_en": "Chaos on Deponia (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "deponia"
+    ],
+    "id": "chaos",
+    "lines": [
+      "chaos-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/220740/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/220740/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Chaos on Deponia",
+    "year": 2012
+  }
+}

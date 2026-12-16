@@ -1,0 +1,159 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_scope": "English world sound pair observed",
+      "bank_version": 132,
+      "install_root": "data_win64/worlds/london",
+      "locale_ids": {
+        "en": "english"
+      },
+      "path_pattern": "london_sound_{locale_id}.{fat,dat}"
+    },
+    "video_with_audio": {
+      "archive_stem": "data_win64/videos"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bin/WatchDogsLegion.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2239550"
+      }
+    ]
+  },
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "legion-steam",
+        "url": "https://store.steampowered.com/app/2239550/?l=english&cc=us"
+      },
+      {
+        "ref": "legion-main",
+        "url": "https://steamdb.info/depot/2239551/"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "legion-ui",
+        "url": "https://bmesolutions.co.uk/blind-low-vision-game-review-watch-dogs-legion/"
+      },
+      {
+        "ref": "legion-en",
+        "url": "https://steamdb.info/depot/2239553/history/"
+      },
+      {
+        "ref": "legion-audio",
+        "url": "https://github.com/rehan-remade/universal-modder/blob/main/knowledge/techniques/wwise-soundbank-versions-and-open-toolchain.md"
+      },
+      {
+        "ref": "legion-access",
+        "url": "https://news.ubisoft.com/en-us/article/5uzsLCqRVNAtodBfm0bpRH/addressing-accessibility-in-watch-dogs-legion"
+      },
+      {
+        "ref": "disrupt-archives",
+        "url": "https://pkg.go.dev/github.com/wrenchcore/disrupt"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:disrupt",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "legion-en",
+      "id": "empty-root-english-sound",
+      "summary": "English depot sound_english.dat is 0 bytes. The London world sound pair is populated."
+    }
+  ],
+  "locales": {
+    "subtitles": "same_as_text",
+    "switching": {
+      "independent_text_voice": true,
+      "menu": "Settings / Audio and Language",
+      "text": "Written Language",
+      "voice": "Spoken Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "nl",
+      "ja",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant",
+      "ko",
+      "pt-BR"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ru",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "reason": "online_multiplayer",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "watch-dogs-legion-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "disrupt-archives",
+      "url": "https://pkg.go.dev/github.com/wrenchcore/disrupt"
+    },
+    {
+      "id": "legion-access",
+      "url": "https://news.ubisoft.com/en-us/article/5uzsLCqRVNAtodBfm0bpRH/addressing-accessibility-in-watch-dogs-legion"
+    },
+    {
+      "id": "legion-audio",
+      "url": "https://github.com/rehan-remade/universal-modder/blob/main/knowledge/techniques/wwise-soundbank-versions-and-open-toolchain.md"
+    },
+    {
+      "id": "legion-en",
+      "url": "https://steamdb.info/depot/2239553/history/"
+    },
+    {
+      "id": "legion-main",
+      "url": "https://steamdb.info/depot/2239551/"
+    },
+    {
+      "id": "legion-steam",
+      "url": "https://store.steampowered.com/app/2239550/?l=english&cc=us"
+    },
+    {
+      "id": "legion-ui",
+      "url": "https://bmesolutions.co.uk/blind-low-vision-game-review-watch-dogs-legion/"
+    }
+  ],
+  "title": {
+    "display_name": "Watch Dogs: Legion",
+    "game_id": "watch-dogs-legion",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

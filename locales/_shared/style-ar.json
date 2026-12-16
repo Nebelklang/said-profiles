@@ -1,0 +1,75 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "- ",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false
+        },
+        "language": "Arabic",
+        "lines": {
+          "avoid_one_word_second_line": true,
+          "max_chars_per_line": 42,
+          "pyramid_for_bottom": "bottom_heavy",
+          "split_same_speaker_topic_change": true
+        },
+        "numbers": {
+          "numerals_for": [
+            "time",
+            "date"
+          ],
+          "numerals_from": 11,
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "quotes": {
+          "direct_speech_introducer": [
+            "colon",
+            "comma"
+          ],
+          "multi_cue": "whole_quote_same_speaker",
+          "nested": "parentheses",
+          "outer": "double_straight",
+          "punctuation": "inside_independent_clause",
+          "quote_proper_person_and_place_names": true
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 20,
+              "children": 17
+            },
+            "sdh": {
+              "adult": 23,
+              "children": 20
+            }
+          }
+        },
+        "sdh": {
+          "dub_basis": "dub_audio_or_script",
+          "label_case": "lowercase_except_proper_nouns_where_cased",
+          "label_delimiter": "square_brackets",
+          "label_register": "modern_standard_arabic_for_arabic_source",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "plot_significant_sound": "caption_unless_clear_from_visuals"
+        }
+      },
+      "id": "ar",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215517947-Arabic-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "ar",
+  "schema": "said.locale.research.v1"
+}

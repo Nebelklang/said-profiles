@@ -1,0 +1,343 @@
+{
+  "assets": {
+    "audio_voice": {
+      "format_ref": "engine:source-2#compiled-sound",
+      "locales": {
+        "en": {
+          "entry_paths": [
+            "sounds/vo/<hero>/",
+            "sounds/vo/announcer/",
+            "sounds/vo/announcer_dlc_<name>/"
+          ],
+          "paths": [
+            "game/dota/pak01_dir.vpk"
+          ]
+        },
+        "ko": {
+          "entry_paths": [
+            "sounds/vo/"
+          ],
+          "paths": [
+            "game/dota_koreana/pak01_dir.vpk"
+          ]
+        },
+        "ru": {
+          "entry_paths": [
+            "sounds/vo/"
+          ],
+          "paths": [
+            "game/dota_russian/pak01_dir.vpk"
+          ]
+        },
+        "zh-Hans": {
+          "paths": [
+            "game/dota_schinese/pak01_dir.vpk"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "scene_paths": [
+        "game/dota_schinese_addons/aghanim/scenes/aghanim.vcdlist_c",
+        "game/dota_schinese_addons/aghanim/scenes/announcer_aghanim.vcdlist_c"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "archive": "game/dota/pak01_dir.vpk",
+          "entry_paths": [
+            "resource/localization/abilities_english.txt",
+            "resource/localization/items_english.txt"
+          ],
+          "format": "valve-localization-txt"
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "game/dota/panorama/videos/**/*.webm"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "game/dota/pak01_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_appid",
+        "value": 570
+      },
+      {
+        "source": "steam_depot_manifest",
+        "value": "373301:6238241297675051737"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sections": {
+      "assets.audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-assets",
+          "dota-ko",
+          "dota-zh",
+          "dota-ru"
+        ]
+      },
+      "assets.lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-zh"
+        ]
+      },
+      "assets.subtitles": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "assets.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-assets"
+        ]
+      },
+      "assets.video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-depot"
+        ]
+      },
+      "build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-depot"
+        ]
+      },
+      "known_pitfalls": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-ru",
+          "dota-store"
+        ]
+      },
+      "locales.switching": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "steam-game-language",
+          "dota-store"
+        ]
+      },
+      "locales.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-store",
+          "steam-locales"
+        ]
+      },
+      "locales.voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-store"
+        ]
+      },
+      "mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-workshop",
+          "s2-addons"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "dota-store",
+          "dota-reborn"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "dota-store",
+        "url": "https://store.steampowered.com/app/570/Dota_2/?l=english"
+      },
+      {
+        "ref": "dota-reborn",
+        "url": "https://www.dota2.com/reborn/part3"
+      },
+      {
+        "ref": "dota-depot",
+        "url": "https://steamdb.info/depot/373301/"
+      },
+      {
+        "ref": "steam-locales",
+        "url": "https://partner.steamgames.com/doc/store/localization/languages"
+      },
+      {
+        "ref": "steam-game-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "dota-assets",
+        "url": "https://s2v.app/ValveResourceFormat/games/dota-2"
+      },
+      {
+        "ref": "dota-ko",
+        "url": "https://steamdb.info/depot/373308/?vpk=909"
+      },
+      {
+        "ref": "dota-zh",
+        "url": "https://steamdb.info/depot/373309/"
+      },
+      {
+        "ref": "dota-ru",
+        "url": "https://steamdb.info/depot/381456/?vpk=1042"
+      },
+      {
+        "ref": "dota-workshop",
+        "url": "https://www.dota2.com/reborn/part2"
+      },
+      {
+        "ref": "s2-addons",
+        "url": "https://www.source2.wiki/Basics/working-on-content/addons"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source-2"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "dota-ru",
+      "id": "russian-vo",
+      "summary": "Russian VO resources listed in depot 381456. Full Audio coverage is unconfirmed."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "interface": "steam_game_language"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "no",
+      "nl",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ko",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "compiled_root": "game/dota_addons/<addon>/",
+    "scope": "local_tools_only",
+    "source_root": "content/dota_addons/<addon>/",
+    "strategy": "workshop_custom_game"
+  },
+  "profile_id": "dota-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dota-assets",
+      "url": "https://s2v.app/ValveResourceFormat/games/dota-2"
+    },
+    {
+      "id": "dota-depot",
+      "url": "https://steamdb.info/depot/373301/"
+    },
+    {
+      "id": "dota-ko",
+      "url": "https://steamdb.info/depot/373308/?vpk=909"
+    },
+    {
+      "id": "dota-reborn",
+      "url": "https://www.dota2.com/reborn/part3"
+    },
+    {
+      "id": "dota-ru",
+      "url": "https://steamdb.info/depot/381456/?vpk=1042"
+    },
+    {
+      "id": "dota-store",
+      "url": "https://store.steampowered.com/app/570/Dota_2/?l=english"
+    },
+    {
+      "id": "dota-workshop",
+      "url": "https://www.dota2.com/reborn/part2"
+    },
+    {
+      "id": "dota-zh",
+      "url": "https://steamdb.info/depot/373309/"
+    },
+    {
+      "id": "s2-addons",
+      "url": "https://www.source2.wiki/Basics/working-on-content/addons"
+    },
+    {
+      "id": "steam-game-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "steam-locales",
+      "url": "https://partner.steamgames.com/doc/store/localization/languages"
+    }
+  ],
+  "title": {
+    "display_name": "Dota 2",
+    "game_id": "dota-2",
+    "platforms": [
+      "pc-windows",
+      "pc-linux",
+      "pc-macos"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

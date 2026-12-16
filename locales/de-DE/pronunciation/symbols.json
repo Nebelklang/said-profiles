@@ -1,0 +1,455 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "Forschung & Technik",
+            "spoken": "Forschung und Technik"
+          }
+        ],
+        "operation": "expand",
+        "when": "conjunction",
+        "written": "&"
+      },
+      "id": "de-sym-ampersand-and",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6123"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Ratchet & Clank",
+            "spoken": "Ratchet and Clank"
+          }
+        ],
+        "operation": "lexicon-only",
+        "when": "catalogued-name",
+        "written": "&"
+      },
+      "id": "de-sym-ampersand-name",
+      "source": {
+        "url": "https://www.w3.org/TR/speech-synthesis/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "name@example.org",
+            "spoken": "Name ät example Punkt Org"
+          }
+        ],
+        "operation": "expand",
+        "when": "typed-email",
+        "written": "@"
+      },
+      "id": "de-sym-at-email",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Das-Zeichen"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "@muster",
+            "spoken": "ät Muster"
+          }
+        ],
+        "operation": "expand",
+        "when": "spoken-handle-mention",
+        "written": "@"
+      },
+      "id": "de-sym-at-handle",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Das-Zeichen"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "#Probe",
+            "spoken": "Hashtag Probe"
+          }
+        ],
+        "operation": "expand-prefix",
+        "when": "social-hashtag",
+        "written": "#"
+      },
+      "id": "de-sym-hash-hashtag",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/hashtags"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Zeichen #",
+            "spoken": "Zeichen Raute"
+          }
+        ],
+        "operation": "expand",
+        "when": "literal-symbol",
+        "written": "#"
+      },
+      "id": "de-sym-hash-literal",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/hashtags"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "#7",
+            "spoken": "Nummer sieben"
+          }
+        ],
+        "operation": "expand-number-label",
+        "when": "typed-number-label",
+        "written": "#"
+      },
+      "id": "de-sym-hash-label",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/hashtags"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "8 %",
+            "spoken": "acht Prozent"
+          }
+        ],
+        "operation": "numbers:percent",
+        "target_id": "de-num-percent",
+        "when": "numeric-percent",
+        "written": "%"
+      },
+      "id": "de-sym-percent",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6123"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "2 + 3",
+            "spoken": "zwei plus drei"
+          }
+        ],
+        "operation": "expand",
+        "when": "addition-or-explicit-positive-sign",
+        "written": "+"
+      },
+      "id": "de-sym-plus-math",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Disney+",
+            "spoken": "Disney Plus"
+          }
+        ],
+        "operation": "lexicon-only",
+        "when": "catalogued-name",
+        "written": "+"
+      },
+      "id": "de-sym-plus-product",
+      "source": {
+        "url": "https://www.w3.org/TR/speech-synthesis/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "ja/nein",
+            "spoken": "ja oder nein"
+          }
+        ],
+        "operation": "expand-or",
+        "when": "typed-alternatives",
+        "written": "/"
+      },
+      "id": "de-sym-slash-alternative",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6122"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "km/h",
+            "spoken": "Kilometer pro Stunde"
+          }
+        ],
+        "operation": "numbers:unit-speed",
+        "target_id": "de-num-unit-speed",
+        "when": "typed-rate",
+        "written": "/"
+      },
+      "id": "de-sym-slash-rate",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6122"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "3/4",
+            "spoken": "drei Viertel"
+          }
+        ],
+        "operation": "numbers:fraction",
+        "target_id": "de-num-fraction",
+        "when": "typed-fraction",
+        "written": "/"
+      },
+      "id": "de-sym-slash-fraction",
+      "source": {
+        "url": "https://www.duden.de/sprachwissen/sprachratgeber/Grundzahlen-und-Bruchzahlen"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Pfadzeichen /",
+            "spoken": "Pfadzeichen Schrägstrich"
+          }
+        ],
+        "operation": "expand-character-name",
+        "when": "verbatim-character",
+        "written": "/"
+      },
+      "id": "de-sym-slash-literal",
+      "source": {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "input": "A/B"
+          }
+        ],
+        "operation": "review",
+        "review_ref": "slash-context",
+        "when": "untyped-alternatives-or-joiner",
+        "written": "/"
+      },
+      "id": "de-sym-slash-ambiguous",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6122"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "5 − 3",
+            "spoken": "fünf minus drei"
+          },
+          {
+            "input": "−2",
+            "spoken": "minus zwei"
+          }
+        ],
+        "operation": "expand",
+        "when": "typed-negative-or-subtraction",
+        "written": "- −"
+      },
+      "id": "de-sym-minus-math",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/latest/summary/de.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "USB-Kabel",
+            "spoken": "U Ess Be Kabel"
+          }
+        ],
+        "operation": "silent-join",
+        "when": "word-joiner",
+        "written": "- ‐"
+      },
+      "id": "de-sym-hyphen-compound",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6123"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Kennung A-7",
+            "spoken": "Kennung A Bindestrich sieben"
+          }
+        ],
+        "operation": "expand-character-name",
+        "when": "verbatim-character",
+        "written": "-"
+      },
+      "id": "de-sym-hyphen-literal",
+      "source": {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "2–4 Tage",
+            "spoken": "zwei bis vier Tage"
+          }
+        ],
+        "operation": "numbers:range",
+        "target_id": "de-num-range",
+        "when": "typed-range",
+        "written": "– -"
+      },
+      "id": "de-sym-dash-range",
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6123"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "3 × 2",
+            "spoken": "drei mal zwei"
+          },
+          {
+            "input": "20 × 30 cm",
+            "spoken": "zwanzig mal dreißig Zentimeter"
+          }
+        ],
+        "operation": "expand",
+        "when": "typed-multiplication-or-dimensions",
+        "written": "×"
+      },
+      "id": "de-sym-multiply",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "Alles klar 👍",
+            "spoken": "Alles klar"
+          }
+        ],
+        "operation": "omit-token",
+        "when": "decorative-only",
+        "written": "emoji"
+      },
+      "id": "de-sym-emoji-decorative",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "👍",
+            "spoken": "Daumen hoch"
+          },
+          {
+            "input": "❤️",
+            "spoken": "rotes Herz"
+          }
+        ],
+        "operation": "cldr-german-short-name",
+        "when": "explicit-spoken-label",
+        "written": "emoji"
+      },
+      "id": "de-sym-emoji-literal",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/annotations/germanic.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "input": "👩‍💻",
+            "spoken": "👩‍💻"
+          }
+        ],
+        "operation": "match-complete-sequence",
+        "when": "typed-emoji-sequence",
+        "written": "emoji"
+      },
+      "id": "de-sym-emoji-sequence",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "input": "🙃"
+          }
+        ],
+        "operation": "review",
+        "review_ref": "emoji-intent",
+        "when": "unknown-dialogue-intent",
+        "written": "emoji"
+      },
+      "id": "de-sym-emoji-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    }
+  ],
+  "id": "symbols",
+  "locale": "de-DE",
+  "schema": "said.locale.pronunciation.v1"
+}

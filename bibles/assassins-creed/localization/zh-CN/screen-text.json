@@ -1,0 +1,172 @@
+{
+  "conflicts": [
+    {
+      "entry_ids": [
+        "loc-said-ac-zh-screen-text-templar-order-ac-film-2016",
+        "loc-said-ac-zh-game-l10n-templar-order"
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-said-ac-zh-templar-medium",
+      "source": {
+        "ref": "zh-film",
+        "url": "https://zh-cn.ubisoft.com/news_detail.html?id=1271"
+      },
+      "sources": [
+        {
+          "ref": "zh-evo",
+          "url": "https://zh-cn.ubisoft.com/ac_shadows/news_detail?id=4115"
+        }
+      ],
+      "status": "confirmed",
+      "type": "medium_localization_policy"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-said-ac-zh-screen-text-ac-film-2016-ac-film-2016",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-text",
+      "scope": {
+        "continuities": [
+          "film-2016"
+        ],
+        "usage_domain": "distributor_catalogue",
+        "works": [
+          "ac-film-2016"
+        ]
+      },
+      "source": {
+        "ref": "zh-film",
+        "url": "https://zh-cn.ubisoft.com/news_detail.html?id=1271"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:ac-film-2016",
+        "type": "title"
+      },
+      "target": "刺客信条"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-said-ac-zh-screen-text-aguilar-ac-film-2016",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-text",
+      "scope": {
+        "continuities": [
+          "film-2016"
+        ],
+        "usage_domain": "distributor_catalogue",
+        "works": [
+          "ac-film-2016"
+        ]
+      },
+      "source": {
+        "ref": "zh-film",
+        "url": "https://zh-cn.ubisoft.com/news_detail.html?id=1271"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:aguilar",
+        "type": "term"
+      },
+      "target": "阿圭拉"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-said-ac-zh-screen-text-callum-lynch-ac-film-2016",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-text",
+      "scope": {
+        "continuities": [
+          "film-2016"
+        ],
+        "usage_domain": "distributor_catalogue",
+        "works": [
+          "ac-film-2016"
+        ]
+      },
+      "source": {
+        "ref": "zh-film",
+        "url": "https://zh-cn.ubisoft.com/news_detail.html?id=1271"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:callum-lynch",
+        "type": "term"
+      },
+      "target": "卡勒姆·林奇"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-said-ac-zh-screen-text-templar-order-ac-film-2016",
+      "kind": "localization_decision",
+      "locale": "zh-CN",
+      "localization_line": "zh-CN:screen-text",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-said-ac-zh-game-l10n-templar-order"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "film-2016"
+        ],
+        "usage_domain": "distributor_catalogue",
+        "works": [
+          "ac-film-2016"
+        ]
+      },
+      "source": {
+        "ref": "zh-film",
+        "url": "https://zh-cn.ubisoft.com/news_detail.html?id=1271"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:templar-order",
+        "type": "term"
+      },
+      "target": "圣殿骑士组织"
+    }
+  ],
+  "layer": {
+    "id": "zh-CN:screen-text",
+    "level": "localization_line",
+    "parents": [
+      "franchise-assassins-creed"
+    ],
+    "revision": 1
+  },
+  "localization_line": {
+    "evidence": "source_backed",
+    "id": "zh-CN:screen-text",
+    "label_en": "Screen text",
+    "locale": "zh-CN",
+    "source": {
+      "ref": "zh-film",
+      "url": "https://zh-cn.ubisoft.com/news_detail.html?id=1271"
+    },
+    "status": "confirmed"
+  },
+  "open_questions": [
+    {
+      "edition_scope": [
+        "theatrical",
+        "home_video"
+      ],
+      "evidence": "unverified",
+      "field": "dub_audio",
+      "id": "question-said-ac-zh-film-audio",
+      "source": {
+        "ref": "zh-film",
+        "url": "https://zh-cn.ubisoft.com/news_detail.html?id=1271"
+      },
+      "work": "ac-film-2016"
+    }
+  ],
+  "schema": "said.bible.layer.v1"
+}

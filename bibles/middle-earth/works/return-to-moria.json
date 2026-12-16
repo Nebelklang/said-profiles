@@ -1,0 +1,138 @@
+{
+  "entries": [
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-gimli-lockbearer",
+      "kind": "world_fact",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "return-to-moria"
+      },
+      "source": {
+        "url": "https://www.playstation.com/en-us/games/the-lord-of-the-rings-return-to-moria/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:gimli-lockbearer",
+        "type": "term"
+      },
+      "value": "character:gimli"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-moria-fourth-age",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.returntomoria.com/news-updates/aug27-golden-update"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:return-to-moria",
+        "type": "work"
+      },
+      "text_en": "The expedition takes place in the Fourth Age."
+    },
+    {
+      "audio_locales": [
+        "en"
+      ],
+      "evidence": "source_backed",
+      "id": "fact-moria-audio-languages",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/2933130/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:return-to-moria",
+        "type": "work"
+      },
+      "text_locales_include": [
+        "de-DE"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "layer-return-to-moria",
+    "level": "work",
+    "parents": [
+      "continuity-return-to-moria",
+      "line-return-to-moria"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "return-to-moria"
+      ]
+    },
+    "source": {
+      "url": "https://www.returntomoria.com/news-updates/aug27-golden-update"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "continuity-return-to-moria"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "moria-ps5-2023",
+        "release_date": "2023-12-05",
+        "source": {
+          "url": "https://www.returntomoria.com/news-updates/aug27-golden-update"
+        },
+        "status": "confirmed",
+        "title_en": "PlayStation 5",
+        "year": 2023
+      },
+      {
+        "evidence": "source_backed",
+        "id": "moria-steam-xbox-2024",
+        "release_date": "2024-08-27",
+        "source": {
+          "url": "https://www.returntomoria.com/news-updates/available-today-on-steam-and-xbox"
+        },
+        "status": "confirmed",
+        "title_en": "Steam / Xbox Series X|S; Golden Update",
+        "year": 2024
+      },
+      {
+        "evidence": "source_backed",
+        "id": "return-to-moria-ps5-collectors-2025",
+        "platform": "PlayStation 5",
+        "region": "US",
+        "release_date": "2025-07-22",
+        "source": {
+          "url": "https://store.playstation.com/en-us/product/UP7583-PPSA26860_00-0238583276761241"
+        },
+        "status": "confirmed",
+        "title_en": "The Lord of the Rings: Return to Moria - Collector's Edition",
+        "year": 2025
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "middle-earth"
+    ],
+    "id": "return-to-moria",
+    "lines": [
+      "line-return-to-moria"
+    ],
+    "medium": "game",
+    "release_date": "2023-10-24",
+    "release_order": 1,
+    "release_order_evidence": "inference",
+    "release_order_scope": "line-return-to-moria",
+    "source": {
+      "url": "https://www.returntomoria.com/news-updates/aug27-golden-update"
+    },
+    "status": "confirmed",
+    "title_en": "The Lord of the Rings: Return to Moria",
+    "year": 2023
+  }
+}

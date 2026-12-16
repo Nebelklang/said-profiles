@@ -1,0 +1,400 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "delimiters": {
+          "corner": [
+            "「",
+            "」"
+          ],
+          "double_corner": [
+            "『",
+            "』"
+          ],
+          "double_curly": [
+            "“",
+            "”"
+          ],
+          "double_low_left": [
+            "„",
+            "“"
+          ],
+          "double_low_right": [
+            "„",
+            "”"
+          ],
+          "double_prime": [
+            "〝",
+            "〞"
+          ],
+          "double_straight": [
+            "\"",
+            "\""
+          ],
+          "full_width_parentheses": [
+            "（",
+            "）"
+          ],
+          "guillemets": [
+            "«",
+            "»"
+          ],
+          "guillemets_inward": [
+            "»",
+            "«"
+          ],
+          "parentheses": [
+            "(",
+            ")"
+          ],
+          "single_curly": [
+            "‘",
+            "’"
+          ],
+          "single_low_left": [
+            "‚",
+            "‘"
+          ],
+          "single_right_pair": [
+            "’",
+            "’"
+          ],
+          "single_straight": [
+            "'",
+            "'"
+          ],
+          "square_brackets": [
+            "[",
+            "]"
+          ]
+        },
+        "profiles": {
+          "bbc": {
+            "evidence": "source_backed",
+            "italics": {
+              "emphasis": "experimental_online_exclusives"
+            },
+            "lines": {
+              "break_at": [
+                "punctuation",
+                "syntactic_boundary"
+              ],
+              "keep_together": [
+                "article_noun",
+                "preposition_phrase",
+                "conjunction_clause",
+                "pronoun_verb",
+                "complex_verb",
+                "word"
+              ],
+              "online_video_width_percent": {
+                "16:9": 68,
+                "1:1": 90,
+                "4:3": 90,
+                "9:16": 90
+              },
+              "priority": "syntax_before_shape",
+              "recommended_max_lines": {
+                "16:9": 2,
+                "1:1": 2,
+                "4:3": 2,
+                "9:16": 3
+              },
+              "teletext_colour_may_reduce_limit": true,
+              "teletext_max_monospaced_chars": 37
+            },
+            "locale": "en-GB",
+            "numbers": {
+              "day_of_month_suffix": "lowercase_ordinal",
+              "general": "digits",
+              "numerals_for": [
+                "measurements",
+                "time_of_day",
+                "day_of_month"
+              ],
+              "spell_out_if_editorially_suitable": [
+                1,
+                10
+              ]
+            },
+            "quotes": {
+              "outer": "double_straight",
+              "voiceover_multi_cue": "open_each_cue_close_last"
+            },
+            "reading_speed": {
+              "cue_target_min_s_per_word": 0.3,
+              "recommended_wpm": [
+                160,
+                180
+              ]
+            },
+            "scope": "closed_subtitles",
+            "sdh": {
+              "label_case": "upper",
+              "label_colour": "#FFFFFF",
+              "label_content": "sound",
+              "label_placement": "separate_line",
+              "label_syntax": "subject_active_finite_verb",
+              "sound_selection": "editorially_significant"
+            },
+            "source": "bbc",
+            "speaker": {
+              "background": "#000000",
+              "colours_priority": [
+                "#FFFFFF",
+                "#FFFF00",
+                "#00FFFF",
+                "#00FF00"
+              ],
+              "fallback_label": {
+                "case": "upper",
+                "colour": "#FFFFFF",
+                "placement": "preceding_line_when_time_allows",
+                "suffix": ":"
+              },
+              "mechanically_reproduced_or_quoted": "double_straight",
+              "preferred": "colour",
+              "voiceover_if_ambiguous": "single_straight"
+            },
+            "version": "1.2.5"
+          },
+          "ebu_access_2004": {
+            "break_at": [
+              "grammatical_boundary"
+            ],
+            "evidence": "source_backed",
+            "recommended_max_lines": 2,
+            "reported_live_wpm_up_to": 200,
+            "scope": "2004_access_services_report",
+            "source": "ebu_access",
+            "typical_prepared_wpm_max": 140,
+            "typical_single_row_duration_s": [
+              2,
+              3.5
+            ]
+          },
+          "ebu_r110": {
+            "evidence": "source_backed",
+            "optional_additional_conformance": "EBU-TT-D",
+            "scope": "2023_online_tv_distribution",
+            "source": "ebu_distribution",
+            "text_profile": "IMSC Text"
+          },
+          "ebu_teletext": {
+            "absolute_displayable_text_chars": 38,
+            "evidence": "source_backed",
+            "line_cells_including_controls": 40,
+            "scope": "teletext_stl_mapping",
+            "source": "ebu_teletext",
+            "typical_text_chars": [
+              36,
+              37
+            ]
+          },
+          "game_accessibility_guidelines": {
+            "captions": {
+              "channels": [
+                "captions",
+                "visuals"
+              ],
+              "independent_toggle": true,
+              "sound_scope": [
+                "story",
+                "gameplay",
+                "atmosphere"
+              ],
+              "source": "gag_sounds"
+            },
+            "display": {
+              "availability": [
+                "initial_size",
+                "player_option"
+              ],
+              "avoid_hud_overlap": true,
+              "background": [
+                "solid",
+                "semi_opaque"
+              ],
+              "exception_lines_max": 3,
+              "min_available_text_px_at_1080p": 46,
+              "recommended_chars_per_line_max": 40,
+              "recommended_lines_max": 2,
+              "source": "gag_display",
+              "text_case": "mixed"
+            },
+            "evidence": "source_backed",
+            "reading_speed": {
+              "criterion": "target_age_group",
+              "numeric_target": {
+                "evidence": "unverified",
+                "question": "GAME-WPM"
+              },
+              "source": "gag_wpm",
+              "unit": "wpm"
+            },
+            "scope": "game_subtitles_and_captions",
+            "settings": {
+              "options": [
+                "text_size",
+                "background_opacity",
+                "font",
+                "speaker_names_and_colours",
+                "captions",
+                "background_dialogue"
+              ],
+              "source": "gag_settings"
+            },
+            "speaker": {
+              "name_at": [
+                "first_scene_appearance",
+                "off_screen_dialogue"
+              ],
+              "source": "gag_speaker",
+              "visual_channels": [
+                "name",
+                "colour",
+                "position",
+                "portrait"
+              ]
+            },
+            "unknown": {
+              "locale_text_size_px": {
+                "evidence": "unverified",
+                "question": "GAME-LOCALE-SIZE"
+              }
+            }
+          },
+          "netflix": {
+            "evidence": "source_backed",
+            "lines": {
+              "break_after": [
+                "punctuation"
+              ],
+              "break_before": [
+                "conjunction",
+                "preposition"
+              ],
+              "keep_together": [
+                "article_noun",
+                "adjective_noun",
+                "given_family_name",
+                "subject_pronoun_verb",
+                "prepositional_verb_preposition",
+                "verb_auxiliary",
+                "verb_reflexive",
+                "verb_negation"
+              ],
+              "max_lines": 2,
+              "prefer_one_line_if_fits": true,
+              "source": "netflix_general"
+            },
+            "reading_speed": {
+              "character_based_script_half_width": {
+                "latin": 0.5,
+                "punctuation": 0.5
+              },
+              "include": [
+                "spaces",
+                "punctuation"
+              ],
+              "scope": "cue",
+              "source": "netflix_count",
+              "unit": "cps"
+            },
+            "scope": "netflix_timed_text",
+            "template_english": {
+              "audience_cps_max": {
+                "adult": 17,
+                "children": 15
+              },
+              "source": "netflix_templates"
+            },
+            "unknown": {
+              "target_wpm": {
+                "evidence": "unverified",
+                "question": "NETFLIX-WPM"
+              }
+            }
+          },
+          "xbox_large_clear_subtitles_tag": {
+            "evidence": "source_backed",
+            "metric": "ascender_to_descender_px",
+            "min_available_scaled_px_at_1080p": {
+              "pc": 46
+            },
+            "minimum_launch_px_at_1080p": {
+              "console": 32,
+              "pc": 32
+            },
+            "other_resolutions": "proportional_equivalence",
+            "scope": "spoken_game_dialogue_feature_tag",
+            "source": "xbox_subtitles_tag",
+            "speaker_id": "visible_or_option"
+          },
+          "xbox_xag104": {
+            "captions": {
+              "category_toggles": [
+                "main_dialogue",
+                "background_dialogue",
+                "ambient_sound"
+              ],
+              "off_screen_cue": "direction",
+              "sound_scope": "important_unrepresented_sounds",
+              "source": "xbox_104"
+            },
+            "evidence": "source_backed",
+            "presentation": {
+              "adjustable_reach_min_percent_of_minimum": 200,
+              "avoid_hud_overlap_at_max_size": true,
+              "background_opacity_percent": [
+                0,
+                100
+              ],
+              "breaks": "manual_editorial",
+              "chars_per_line_max": 40,
+              "exception_lines_max": 3,
+              "lines_max": 2,
+              "source": "xbox_104"
+            },
+            "scope": "xag_subtitles_and_captions",
+            "sizing": {
+              "metric": "ascender_to_descender_px",
+              "minimum_launch_px": {
+                "console": {
+                  "1080p": 26,
+                  "4K": 52
+                },
+                "mobile_or_streaming": {
+                  "100dpi": 18,
+                  "200dpi": 36,
+                  "400dpi": 72
+                },
+                "pc_or_vr": {
+                  "1080p": 18,
+                  "4K": 36
+                }
+              },
+              "source": "xbox_101"
+            },
+            "speaker": {
+              "colour_requires_name": true,
+              "name_on": "speaker_change_or_significant_pause",
+              "source": "xbox_104",
+              "spatial_cues": [
+                "arrow",
+                "descriptor"
+              ]
+            }
+          }
+        }
+      },
+      "id": "subtitles",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements"
+      }
+    }
+  ],
+  "id": "subtitles",
+  "schema": "said.locale.research.v1"
+}

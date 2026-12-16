@@ -1,0 +1,396 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xcom-de",
+          "xcom-main",
+          "xcom-fr",
+          "xcom-it",
+          "xcom-es",
+          "xcom-pl",
+          "xcom-ru"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "ue3-upk",
+          "paths": [
+            "XComGame/CookedPCConsole/DEU/Voice_*_SF_LOC_DEU.upk",
+            "XComGame/CookedPCConsole/DEU/SN*_SF_LOC_DEU.upk"
+          ]
+        },
+        "en-US": {
+          "container": "ue3-upk",
+          "paths": [
+            "XComGame/CookedPCConsole/MaleVoice*_Bank*_SF_LOC_INT.upk",
+            "XComGame/CookedPCConsole/FemaleVoice*_Bank*_SF_LOC_INT.upk"
+          ]
+        },
+        "es-ES": {
+          "container": "ue3-upk",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "xcom-es",
+              "xcom-de",
+              "xcom-main"
+            ]
+          },
+          "paths": [
+            "XComGame/CookedPCConsole/ESN/SN*_SF_LOC_ESN.upk"
+          ]
+        },
+        "fr-FR": {
+          "container": "ue3-upk",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "xcom-fr",
+              "xcom-de",
+              "xcom-main"
+            ]
+          },
+          "paths": [
+            "XComGame/CookedPCConsole/FRA/SN*_SF_LOC_FRA.upk"
+          ]
+        },
+        "it-IT": {
+          "container": "ue3-upk",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "xcom-it",
+              "xcom-de",
+              "xcom-main"
+            ]
+          },
+          "paths": [
+            "XComGame/CookedPCConsole/ITA/SN*_SF_LOC_ITA.upk"
+          ]
+        },
+        "pl-PL": {
+          "container": "ue3-upk",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "xcom-pl",
+              "xcom-de",
+              "xcom-main"
+            ]
+          },
+          "paths": [
+            "XComGame/CookedPCConsole/POL/SN*_SF_LOC_POL.upk"
+          ]
+        },
+        "ru-RU": {
+          "container": "ue3-upk",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "xcom-ru",
+              "xcom-de",
+              "xcom-main"
+            ]
+          },
+          "paths": [
+            "XComGame/CookedPCConsole/RUS/SN*_SF_LOC_RUS.upk"
+          ]
+        }
+      },
+      "note": "English has named soldier voice banks in the cooked root. German has named voice and numbered localized packages. The other language depots show corresponding numbered families, which are candidate voice packages. Resolve media exports and full campaign coverage on an install."
+    },
+    "subtitles": {
+      "associated_timing_sidecars": [
+        {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "xcom-main"
+            ]
+          },
+          "paired_with": "XComGame/Movies/*_LOC.bik",
+          "paths": [
+            "XComGame/Movies/*_LOC.txt"
+          ]
+        }
+      ],
+      "containers": [
+        {
+          "format": "ue3-wavedata-localization",
+          "paths": [
+            "XComGame/Localization/INT/*WaveData.int",
+            "XComGame/Localization/DEU/*WaveData.deu"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xcom-main",
+          "xcom-de"
+        ]
+      },
+      "note": "WaveData is the candidate spoken-line text layer. Key-to-speech and scene coverage require an install check."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "XComGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xcom-main",
+          "xcom-de"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT"
+      },
+      "note": "English and German localization trees directly identified, including WaveData text."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "XComGame/Movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xcom-main"
+        ]
+      },
+      "note": "Some films have _LOC names and corresponding timing-sidecar names. Track mapping is unresolved."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "xcom-binaries",
+        "xcom-main"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win32/XComGame.exe",
+      "Binaries/Win32/Version.txt",
+      "XComGame/CookedPCConsole/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "200510"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Base Enemy Unknown layout."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xcom-matrix",
+          "xcom-main"
+        ]
+      },
+      "id": "steam-enemy-unknown"
+    },
+    {
+      "differences": {
+        "note": "Expansion has its own payload. This profile covers the base launch target."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xcom-uncooker"
+        ]
+      },
+      "id": "enemy-within"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://steamdb.info/depot/200512/"
+      },
+      {
+        "url": "https://steamdb.info/depot/200516/"
+      },
+      {
+        "url": "https://steamdb.info/depot/200517/"
+      },
+      {
+        "url": "https://steamdb.info/depot/200514/"
+      },
+      {
+        "url": "https://steamdb.info/depot/200515/"
+      },
+      {
+        "url": "https://steamdb.info/depot/200511/"
+      },
+      {
+        "url": "https://steamdb.info/app/200510/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/200519/"
+      },
+      {
+        "url": "https://steamdb.info/depot/200520/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/200510/XCOM_Enemy_Unknown/?curator_clanid=37533879"
+      },
+      {
+        "url": "https://github.com/chrishayesmu/XCOM-Uncooker"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xcom-uncooker"
+        ]
+      },
+      "id": "xcom-eu-ew-scope",
+      "severity": "medium",
+      "summary": "The Enemy Within target must be identified independently. Package tool support is read-side evidence."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "xcom-matrix"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "xcom-matrix"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ru-RU",
+      "pl-PL",
+      "ja-JP",
+      "ko-KR",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ru-RU",
+      "pl-PL"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "xcom-matrix",
+        "xcom-store"
+      ]
+    },
+    "scope": "offline_localization_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "xcom-enemy-unknown-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "XCOM: Enemy Unknown",
+    "game_id": "xcom-enemy-unknown",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2012,
+    "stores": [
+      "steam"
+    ]
+  }
+}

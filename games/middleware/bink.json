@@ -1,0 +1,165 @@
+{
+  "evidence": {
+    "note": "A video may contain multiple embedded audio tracks.",
+    "source": "https://www.radgametools.com/bnkmain.htm"
+  },
+  "findings": [
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-iii",
+        "sekiro",
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "audio_track_layout": "file_specific",
+        "track_addressing": "numeric_track_id"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.radgametools.com/binkhmab.htm"
+        ]
+      },
+      "id": "bink-tracks"
+    },
+    {
+      "applies_to": [
+        "elden-ring",
+        "armored-core-vi"
+      ],
+      "data": {
+        "assets": {
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "bink-2",
+                "paths": [
+                  "movie/*.bk2"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://steamdb.info/depot/1245621/",
+          "https://steamdb.info/depot/1888161/"
+        ]
+      },
+      "id": "bink2-movie-directory"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.radgametools.com/binkhmab.htm"
+        ]
+      },
+      "id": "video",
+      "summary": "Bink video supports multiple multiplexed audio tracks with distinct track IDs."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine"
+        ]
+      },
+      "id": "bink-audio-tracks",
+      "summary": "Unreal's Bink player supports configurable sound-track modes and track indices."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/vgmstream/vgmstream/blob/master/doc/FORMATS.md"
+        ]
+      },
+      "findings": {
+        "video": [
+          {
+            "extension": ".bik",
+            "format": "Bink"
+          },
+          {
+            "extension": ".bk2",
+            "format": "Bink 2"
+          }
+        ]
+      },
+      "id": "bink-containers"
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.radgametools.com/binkhmab.htm"
+        ]
+      },
+      "id": "audio-track-ids",
+      "summary": "Bink can carry multiple audio tracks with author-selected, potentially sparse track IDs. Track order alone cannot establish locale selection."
+    },
+    {
+      "display_name": "Bink",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://steamdb.info/depot/1151641/",
+          "https://steamdb.info/depot/480491/",
+          "https://steamdb.info/depot/750921/",
+          "https://wiki.redmodding.org/wolvenkit/wolvenkit-app/usage/video-and-audio"
+        ]
+      },
+      "id": "bik-bk2-movie-families",
+      "scope": "Examples from covered titles. Movie format by itself does not establish embedded audio.",
+      "summary": "The documented PC releases use BIK or BK2 movie files. Stream encoding, count and language routing require title/build evidence."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.radgametools.com/binkhmab.htm"
+        ]
+      },
+      "id": "bink-track-ids",
+      "parents": [
+        "middleware:bink"
+      ],
+      "summary": "Embedded audio tracks use track IDs. Language mapping is title-specific."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine"
+        ]
+      },
+      "id": "bink-ue-subtitles",
+      "scope": "Unreal Bink plugin",
+      "summary": "Optional language-suffixed .srt beside the .bk2 movie."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/bink-video-for-unreal-engine"
+        ]
+      },
+      "id": "bink2-audio-routing",
+      "summary": "Bink 2 uses .bk2 files. The Bink integration supports optional embedded audio and track selection, with a separate supported subtitle route."
+    }
+  ],
+  "kind": "middleware",
+  "name": "Bink Video",
+  "profile_id": "bink",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

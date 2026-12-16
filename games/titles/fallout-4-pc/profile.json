@@ -1,0 +1,485 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_format": "ba2",
+      "archive_member_directory": "Sound/Voice/Fallout4.esm/",
+      "engine_finding_ref": "creation-fuz-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo4_depots",
+          "fo4_locale",
+          "fo4_example",
+          "fo4_en"
+        ]
+      },
+      "example_addressing": "<INFO FormID>_<response number>.fuz under the voice type in the documented tool example.",
+      "locales": {
+        "de-DE": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo4_dde"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_de.ba2"
+          ],
+          "steam_depot": 377166
+        },
+        "en-US": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo4_en"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices.ba2"
+          ],
+          "steam_depot": 377164
+        },
+        "es-ES": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo4_des"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_es.ba2"
+          ],
+          "steam_depot": 377168
+        },
+        "fr-FR": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo4_dfr"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_fr.ba2"
+          ],
+          "steam_depot": 377165
+        },
+        "it-IT": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo4_dit"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_it.ba2"
+          ],
+          "steam_depot": 377167
+        },
+        "ja-JP": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo4_dja"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_jp.ba2",
+            "Data/Fallout4 - Voices_rep_ja.ba2"
+          ],
+          "steam_depot": 393884
+        }
+      }
+    },
+    "lip_face_data": {
+      "engine_finding_ref": "creation-fuz-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fuz",
+          "fo4_example"
+        ]
+      },
+      "same_container_as": "audio_voice"
+    },
+    "subtitles": {
+      "engine_finding_ref": "creation-localized-plugin-strings",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xedit",
+          "xtranslator",
+          "fo4_core"
+        ]
+      },
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ba2",
+          "member_directory": "Strings/",
+          "paths": [
+            "Data/Fallout4 - Interface.ba2"
+          ]
+        },
+        {
+          "format": "esm",
+          "paths": [
+            "Data/Fallout4.esm"
+          ],
+          "role": "base records"
+        }
+      ],
+      "engine_finding_ref": "creation-localized-plugin-strings",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo4_core",
+          "xtranslator"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "fo4_en",
+              "fo4_mov_audio"
+            ]
+          },
+          "extension": ".bk2",
+          "format": "bink",
+          "paths": [
+            "Data/Video/Intro.bk2"
+          ]
+        },
+        {
+          "extension": ".bk2",
+          "format": "bink",
+          "paths": [
+            "Data/Video/Endgame_*.bk2",
+            "Data/Video/GameIntro_V3_B.bk2",
+            "Data/Video/GameIntro_V3_B_ja.bk2"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo4_bink",
+          "fo4_en",
+          "fo4_dja",
+          "fo4_mov_audio"
+        ]
+      },
+      "note": "The campaign intro and ending videos are distinct from the separate startup video. The Windows intro track IDs are unresolved."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fo4_core",
+        "fo4_store"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/Fallout4.esm",
+      "Data/Fallout4 - Interface.ba2"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "377160"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "asset_paths": null,
+      "differences": {
+        "note": "The Steam base application is the packaging reference. DLC and Anniversary Creations add separate content and need their own locale inventory."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo4_store",
+          "fo4_depots"
+        ]
+      },
+      "id": "goty-and-anniversary"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/377161/"
+      },
+      {
+        "url": "https://steamdb.info/depot/377163/"
+      },
+      {
+        "url": "https://steamdb.info/depot/377166/"
+      },
+      {
+        "url": "https://steamdb.info/app/377160/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/377168/"
+      },
+      {
+        "url": "https://steamdb.info/depot/377165/"
+      },
+      {
+        "url": "https://steamdb.info/depot/377167/"
+      },
+      {
+        "url": "https://steamdb.info/depot/393884/"
+      },
+      {
+        "url": "https://steamdb.info/depot/377164/"
+      },
+      {
+        "url": "https://github.com/charlestietjen/fallout4-revoiced-tool"
+      },
+      {
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/31175/"
+      },
+      {
+        "url": "https://forums.nexusmods.com/topic/10191938-bink-videos-not-playing-sound/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/377160/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/393883/"
+      },
+      {
+        "url": "https://openfacefx.com/docs/api/exporters/"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://tes5edit.github.io/whatsnew.html"
+      },
+      {
+        "url": "https://github.com/TES5Edit/TES5Edit"
+      },
+      {
+        "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:creation",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo4_store",
+          "fo4_locale",
+          "fo4_en",
+          "fo4_zh"
+        ]
+      },
+      "id": "steam-full-audio-conflicts",
+      "severity": "high",
+      "summary": "Steam audio flags exceed Bethesda's documented dub coverage. The Traditional Chinese depot even lists the same voice archive name and size as the English depot."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam_lang",
+        "fo4_store",
+        "fo4_locale",
+        "fo4_depots"
+      ]
+    },
+    "fallback_voice_locales": {
+      "pl-PL": "en-US",
+      "pt-BR": "en-US",
+      "ru-RU": "en-US",
+      "zh-Hant": "en-US"
+    },
+    "locale_identifier_standard": "BCP 47",
+    "publisher_regional_text_only": [
+      "es-419"
+    ],
+    "switching": "Select the language in Steam. Bethesda documents English voice fallback for Brazilian Portuguese, Polish, Russian and Traditional Chinese text.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hant",
+      "ja-JP"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "xedit_tools",
+        "xtranslator",
+        "fo4_example"
+      ]
+    },
+    "note": "Author localized record overrides in a separate plugin. Use a managed data package for replacement voice assets and validate the path and loaded plugin owner.",
+    "strategy": "separate_localized_plugin_and_asset_package"
+  },
+  "profile_id": "fallout-4-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "fo4_bink",
+      "url": "https://steamdb.info/depot/377161/"
+    },
+    {
+      "id": "fo4_core",
+      "url": "https://steamdb.info/depot/377163/"
+    },
+    {
+      "id": "fo4_dde",
+      "url": "https://steamdb.info/depot/377166/"
+    },
+    {
+      "id": "fo4_depots",
+      "url": "https://steamdb.info/app/377160/depots/"
+    },
+    {
+      "id": "fo4_des",
+      "url": "https://steamdb.info/depot/377168/"
+    },
+    {
+      "id": "fo4_dfr",
+      "url": "https://steamdb.info/depot/377165/"
+    },
+    {
+      "id": "fo4_dit",
+      "url": "https://steamdb.info/depot/377167/"
+    },
+    {
+      "id": "fo4_dja",
+      "url": "https://steamdb.info/depot/393884/"
+    },
+    {
+      "id": "fo4_en",
+      "url": "https://steamdb.info/depot/377164/"
+    },
+    {
+      "id": "fo4_example",
+      "url": "https://github.com/charlestietjen/fallout4-revoiced-tool"
+    },
+    {
+      "id": "fo4_locale",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/31175/"
+    },
+    {
+      "id": "fo4_mov_audio",
+      "url": "https://forums.nexusmods.com/topic/10191938-bink-videos-not-playing-sound/"
+    },
+    {
+      "id": "fo4_store",
+      "url": "https://store.steampowered.com/app/377160/?l=english"
+    },
+    {
+      "id": "fo4_zh",
+      "url": "https://steamdb.info/depot/393883/"
+    },
+    {
+      "id": "fuz",
+      "url": "https://openfacefx.com/docs/api/exporters/"
+    },
+    {
+      "id": "steam_lang",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "xedit",
+      "url": "https://tes5edit.github.io/whatsnew.html"
+    },
+    {
+      "id": "xedit_tools",
+      "url": "https://github.com/TES5Edit/TES5Edit"
+    },
+    {
+      "id": "xtranslator",
+      "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+    }
+  ],
+  "title": {
+    "display_name": "Fallout 4",
+    "game_id": "fallout-4",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

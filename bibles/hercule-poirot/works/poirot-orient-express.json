@@ -1,0 +1,197 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "poirot-orient-express-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1904790",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-poirot-orient-express-steam-1904790",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "poirot-orient-express"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1904790/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-poirot-orient-express-steam-1904790",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "poirot-orient-express-fact-train",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "poirot-orient-express"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Agatha-Christie-Mord-im-Orient-Express-2448599.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "train",
+        "type": "term"
+      },
+      "text_en": "The adaptation moves the train investigation to 2023."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "poirot-orient-express-fact-joanna",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "poirot-orient-express"
+        ]
+      },
+      "source": {
+        "url": "https://www.agathachristie.com/en/games/murder-on-the-orient-express"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "joanna",
+        "type": "term"
+      },
+      "text_en": "Joanna Locke was added for this game and features in playable flashbacks."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "poirot-orient-express-fact-country",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "poirot-orient-express"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Agatha-Christie-Mord-im-Orient-Express-2448599.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "country",
+        "type": "term"
+      },
+      "text_en": "A second investigation takes place in the United States."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "poirot-orient-express-fact-perspectives",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "poirot-orient-express"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1904790/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "perspectives",
+        "type": "term"
+      },
+      "text_en": "Players can investigate as both Poirot and Joanna."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "poirot-orient-express-fact-reason",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "poirot-orient-express"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1904790/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reason",
+        "type": "term"
+      },
+      "text_en": "Mind maps represent deductions inside Poirot’s thought process."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "poirot-orient-express",
+    "level": "work",
+    "parents": [
+      "poirot-orient-express-setting",
+      "poirot-orient-express-line"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://www.agathachristie.com/en/games/murder-on-the-orient-express"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "poirot-orient-express-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "poirot-orient-express-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1904790/"
+        },
+        "status": "confirmed",
+        "title_en": "Agatha Christie - Murder on the Orient Express (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "hercule-poirot"
+    ],
+    "id": "poirot-orient-express",
+    "lines": [
+      "poirot-orient-express-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.agathachristie.com/en/games/murder-on-the-orient-express"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.agathachristie.com/en/games/murder-on-the-orient-express"
+    },
+    "status": "confirmed",
+    "title_en": "Agatha Christie - Murder on the Orient Express",
+    "year": 2023
+  }
+}

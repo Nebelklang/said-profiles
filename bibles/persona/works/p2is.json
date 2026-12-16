@@ -1,0 +1,192 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-tatsuya",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "p2is"
+        ]
+      },
+      "source": {
+        "url": "https://www.atlus.co.jp/title-archive/p2is/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:tatsuya",
+        "label_en": "Tatsuya Suou",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-p2is-psp-na-en-us",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "localization_line": "en-US:game-vo",
+      "recording_channel": "dub",
+      "scope": {
+        "editions": [
+          "p2is-psp-na"
+        ],
+        "works": [
+          "p2is"
+        ]
+      },
+      "source": {
+        "url": "https://megatenwiki.com/wiki/Maya_Amano"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:p2is",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:peggy-o-neal",
+      "evidence": "source_backed",
+      "id": "cast-maya-p2is-psp-na-en-us-peggy-o-neal",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "localization_line": "en-US:game-vo",
+      "scope": {
+        "editions": [
+          "p2is-psp-na"
+        ],
+        "works": [
+          "p2is"
+        ]
+      },
+      "source": {
+        "url": "https://megatenwiki.com/wiki/Maya_Amano"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:maya",
+        "type": "character"
+      },
+      "voice_edition": "voice-p2is-psp-na-en-us"
+    },
+    {
+      "category": "place",
+      "evidence": "source_backed",
+      "id": "term-seven-sisters",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "p2is"
+        ]
+      },
+      "source": {
+        "url": "https://www.atlus.co.jp/title-archive/p2is/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:seven-sisters",
+        "label_en": "Seven Sisters High School",
+        "type": "concept"
+      },
+      "text_en": "School linked to the strange rumors."
+    },
+    {
+      "category": "mechanic",
+      "evidence": "source_backed",
+      "id": "term-rumor",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "p2is",
+          "p2ep"
+        ]
+      },
+      "source": {
+        "url": "https://www.segasammy.co.jp/en/ir/individual/interviews/segasammania002_part1/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:rumor",
+        "label_en": "Rumor",
+        "type": "concept"
+      },
+      "text_en": "Circulating rumors can become real."
+    }
+  ],
+  "layer": {
+    "id": "work-p2is",
+    "level": "work",
+    "parents": [
+      "franchise-persona",
+      "p2-innocent",
+      "rpg"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "p2is"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "p2-innocent"
+    ],
+    "continuity_evidence": "inference",
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "first_release": "2011-04-14",
+        "id": "p2is-psp",
+        "kind": "remake",
+        "locales": [
+          "ja-JP"
+        ],
+        "platforms": [
+          "PSP"
+        ],
+        "region": "jpn",
+        "source": {
+          "url": "https://p-ch.jp/titles/"
+        },
+        "status": "confirmed",
+        "title_en": "Shin Megami Tensei: Persona 2: Innocent Sin",
+        "year": 2011
+      },
+      {
+        "evidence": "source_backed",
+        "first_release": "2011-09-20",
+        "id": "p2is-psp-na",
+        "kind": "regional_localization",
+        "locales": [
+          "en-US"
+        ],
+        "platforms": [
+          "PSP"
+        ],
+        "region": "na",
+        "source": {
+          "url": "https://atlus.com/atlus-titles/persona2/"
+        },
+        "status": "confirmed",
+        "title_en": "Shin Megami Tensei: Persona 2: Innocent Sin",
+        "year": 2011
+      }
+    ],
+    "evidence": "source_backed",
+    "first_release": "1999-06-24",
+    "franchises": [
+      "persona"
+    ],
+    "id": "p2is",
+    "lines": [
+      "rpg"
+    ],
+    "medium": "game",
+    "release_order": 6,
+    "source": {
+      "url": "https://asia.sega.com/p30th/en/"
+    },
+    "status": "confirmed",
+    "title_en": "Persona 2: Innocent Sin",
+    "year": 1999
+  }
+}

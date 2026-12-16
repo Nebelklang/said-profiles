@@ -1,0 +1,266 @@
+{
+  "assets": {
+    "audio_voice": {
+      "asset_path_pattern": "A3/Sound/VO/SP/**/English/",
+      "asset_path_scope": "English campaign example",
+      "asset_type": "SoundWaveAsset",
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "sw-audio"
+        ],
+        "source": "sw-campaign"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "sw-subtitles"
+      },
+      "supported": true
+    },
+    "text": {
+      "asset_examples": {
+        "en": "Localization/WSLocalization_English"
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "corroborating_sources": [
+          "sw-localicer"
+        ],
+        "source": "sw-text"
+      },
+      "format_ref": "binary-localization-chunk"
+    },
+    "video_with_audio": {
+      "asset_type": "MovieTexture2Asset",
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "sw-movie"
+      },
+      "format_ref": "movie-asset-routing"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "sw-steam"
+      ],
+      "source": "sw-content"
+    },
+    "required_relative_paths": [
+      "starwarsbattlefrontii.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1237950"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1237951"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "1092172661111760910"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "display_name": "Celebration Edition",
+        "store": "steam"
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "sw-steam"
+      },
+      "id": "celebration"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "xbox-one"
+        ]
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "sw-ea"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "sw-engine",
+    "sources": [
+      {
+        "ref": "sw-steam",
+        "url": "https://store.steampowered.com/app/1237950/"
+      },
+      {
+        "ref": "sw-content",
+        "url": "https://steamdb.info/depot/1237951/"
+      },
+      {
+        "ref": "sw-engine",
+        "url": "https://frostytoolsuitedev.gitlab.io/downloads.html"
+      },
+      {
+        "ref": "sw-ea",
+        "url": "https://www.ea.com/games/starwars/star-wars-battlefront-2?setLocale=en-us"
+      },
+      {
+        "ref": "sw-en",
+        "url": "https://steamdb.info/depot/1237952/"
+      },
+      {
+        "ref": "sw-text",
+        "url": "https://www.nexusmods.com/starwarsbattlefront22017/articles/420"
+      },
+      {
+        "ref": "sw-subtitles",
+        "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_%282017%29"
+      },
+      {
+        "ref": "sw-campaign",
+        "url": "https://swbf2frosty.wiki.gg/wiki/Data_Explorer_%28Text%29_1_of_5"
+      },
+      {
+        "ref": "sw-audio",
+        "url": "https://swbf2frosty.wiki.gg/wiki/SFX"
+      },
+      {
+        "ref": "sw-movie",
+        "url": "https://swbf2frosty.wiki.gg/wiki/MovieTexture2Asset_Editor_Utils_Plugin"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "sw-steam"
+    },
+    "switching": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "steam-language"
+        ],
+        "source": "sw-en"
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "es-419",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "es-419",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source": "sw-steam"
+    },
+    "scope": "offline_localization_structure",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "star-wars-battlefront-ii-2017-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "sw-audio",
+      "url": "https://swbf2frosty.wiki.gg/wiki/SFX"
+    },
+    {
+      "id": "sw-campaign",
+      "url": "https://swbf2frosty.wiki.gg/wiki/Data_Explorer_%28Text%29_1_of_5"
+    },
+    {
+      "id": "sw-content",
+      "url": "https://steamdb.info/depot/1237951/"
+    },
+    {
+      "id": "sw-ea",
+      "url": "https://www.ea.com/games/starwars/star-wars-battlefront-2?setLocale=en-us"
+    },
+    {
+      "id": "sw-en",
+      "url": "https://steamdb.info/depot/1237952/"
+    },
+    {
+      "id": "sw-engine",
+      "url": "https://frostytoolsuitedev.gitlab.io/downloads.html"
+    },
+    {
+      "id": "sw-localicer",
+      "url": "https://github.com/gideon-pol/Localicer"
+    },
+    {
+      "id": "sw-movie",
+      "url": "https://swbf2frosty.wiki.gg/wiki/MovieTexture2Asset_Editor_Utils_Plugin"
+    },
+    {
+      "id": "sw-steam",
+      "url": "https://store.steampowered.com/app/1237950/"
+    },
+    {
+      "id": "sw-subtitles",
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars_Battlefront_II_%282017%29"
+    },
+    {
+      "id": "sw-text",
+      "url": "https://www.nexusmods.com/starwarsbattlefront22017/articles/420"
+    }
+  ],
+  "title": {
+    "display_name": "Star Wars Battlefront II (2017)",
+    "game_id": "star-wars-battlefront-ii-2017",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

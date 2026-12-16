@@ -1,0 +1,79 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "de",
+          "en",
+          "es",
+          "fr"
+        ],
+        "namespace": "language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/nvidia/canary-1b-flash"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "method": "predicted_timestamp_tokens",
+        "output": "word_spans_seconds"
+      },
+      "id": "word-timing",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2509.14128v1"
+        },
+        {
+          "url": "https://huggingface.co/nvidia/canary-1b-flash"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Common Voice 16.1 test",
+        "metric": "wer_pct",
+        "values": {
+          "de": 4.09,
+          "en": 6.99,
+          "es": 3.62,
+          "fr": 6.15
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://huggingface.co/nvidia/canary-1b-flash"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "collar_ms": 200,
+        "dataset": "LibriSpeech test",
+        "language": "en",
+        "metric": "f1_pct",
+        "values": {
+          "test-clean": 95.5,
+          "test-other": 93.5
+        }
+      },
+      "id": "timing-quality",
+      "source": [
+        {
+          "url": "https://huggingface.co/nvidia/canary-1b-flash"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "canary-1b-flash",
+  "schema": "said.model.registry.v1"
+}

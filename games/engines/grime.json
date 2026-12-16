@@ -1,0 +1,518 @@
+{
+  "archive_layout": {
+    "classic_entry_table_offset": 16,
+    "entry_bytes": 16,
+    "entry_layout": [
+      "name_offset:u32le",
+      "file_offset:u32le",
+      "file_size:u32le",
+      "unused_by_parser:u32le"
+    ],
+    "evidence": "source_backed",
+    "filename_table_offset": "16 * (entry_count + 1)",
+    "magic": "LABN",
+    "sources": [
+      "GL"
+    ]
+  },
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "codecs": [
+            "VIMA",
+            "raw PCM block"
+          ],
+          "format": "LABN",
+          "member": "<message-id>.wav",
+          "paths": [
+            "VOX????.LAB"
+          ],
+          "payload": "MCMP",
+          "stream_parameters": "per member header"
+        }
+      ],
+      "evidence": "source_backed",
+      "sources": [
+        "GL",
+        "GR",
+        "GA",
+        "GS"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": "source_backed",
+      "magic": "LIP!",
+      "member": "<message-id>.lip",
+      "record_layout": [
+        "frame:u16le",
+        "phoneme:u16le"
+      ],
+      "records_offset": 8,
+      "sources": [
+        "GP",
+        "GS"
+      ],
+      "timing": "queried at voice playback ticks of 16 ms"
+    },
+    "subtitles": {
+      "addressing": "message ID",
+      "evidence": "source_backed",
+      "format": "TAB dialogue strings",
+      "presentation": [
+        "text_only",
+        "voice_only",
+        "voice_and_text"
+      ],
+      "sources": [
+        "GT",
+        "GS",
+        "GN"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Grim LABN",
+          "member": "grim.tab",
+          "paths": [
+            "*.LAB"
+          ]
+        },
+        {
+          "addressing": "tab-separated string ID and value",
+          "format": "classic TAB",
+          "paths": [
+            "grim.tab"
+          ],
+          "scope": "resource search name"
+        }
+      ],
+      "evidence": "source_backed",
+      "sources": [
+        "GL",
+        "GT",
+        "GR"
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codec": "VIMA",
+          "format": "SMUSH",
+          "member": "*.snm",
+          "paths": [
+            "MOVIE??.LAB"
+          ],
+          "video_codec": "Blocky16"
+        }
+      ],
+      "evidence": "source_backed",
+      "sources": [
+        "GR",
+        "GM",
+        "GV"
+      ]
+    }
+  },
+  "community_tools": [
+    {
+      "evidence": "source_backed",
+      "name": "ScummVM",
+      "read": [
+        "classic LAB",
+        "classic TAB",
+        "MCMP",
+        "SMUSH",
+        "LIP"
+      ],
+      "sources": [
+        "GC"
+      ],
+      "status": "classic Windows supported",
+      "url": "https://www.scummvm.org/en/compatibility/2026.4.0/grim%3Agrim/",
+      "write": []
+    },
+    {
+      "evidence": "source_backed",
+      "name": "Resource File Creator and Dumper",
+      "read": [
+        "LAB",
+        "M4B"
+      ],
+      "sources": [
+        "GW"
+      ],
+      "status": "released legacy version 1.1",
+      "url": "https://quickandeasysoftware.net/software/resource-file-creator-and-dumper",
+      "write": [
+        "LAB",
+        "M4B"
+      ]
+    }
+  ],
+  "engine": {
+    "family": "grime",
+    "name": "GrimE"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "GA",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/imuse/imuse_mcmp_mgr.cpp"
+      },
+      {
+        "ref": "GC",
+        "url": "https://www.scummvm.org/en/compatibility/2026.4.0/grim%3Agrim/"
+      },
+      {
+        "ref": "GL",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/lab.cpp"
+      },
+      {
+        "ref": "GM",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/movie/smush.cpp"
+      },
+      {
+        "ref": "GN",
+        "url": "https://mocagh.org/lucasfilm/grimfandango-manual.pdf#page=20"
+      },
+      {
+        "ref": "GP",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/lipsync.cpp"
+      },
+      {
+        "ref": "GR",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/resource.cpp"
+      },
+      {
+        "ref": "GS",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/actor.cpp"
+      },
+      {
+        "ref": "GT",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/localize.cpp"
+      },
+      {
+        "ref": "GV",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/movie/codecs/smush_decoder.cpp"
+      },
+      {
+        "ref": "GW",
+        "url": "https://quickandeasysoftware.net/software/resource-file-creator-and-dumper"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/grim/localize.cpp"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/grim/resource.cpp"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "applies_to": "GrimE family",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/grim/actor.cpp",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/grim/resource.cpp"
+        ]
+      },
+      "id": "grime-lab-lip",
+      "summary": "GrimE's resource loader indexes LAB archives and loads LIP resources for actor speech. Actor speech addressing uses message IDs to derive matching resources."
+    },
+    {
+      "applies_to": "GrimE remastered branch",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/grim/actor.cpp",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/grim/localize.cpp"
+        ]
+      },
+      "id": "grim-remaster-tab-voice",
+      "summary": "The reference loader selects grim.<language>.tab and tokenizes keys and text on tabs/newlines. The Grim actor code prefixes voice WAV resource names with a language code, with lip lookup based on the speech ID."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "wav-extension",
+      "sources": [
+        "GA",
+        "GS"
+      ],
+      "summary": "Classic Grim voice members named .wav carry MCMP framing."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "classic-tab-lines",
+      "sources": [
+        "GT"
+      ],
+      "summary": "Classic Grim TAB parser stops at the first CR-led empty line."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "remastered-runtime",
+      "sources": [
+        "GC"
+      ],
+      "summary": "ScummVM 2026.4.0 support scope is classic Windows."
+    }
+  ],
+  "language_switching": {
+    "evidence": "source_backed",
+    "mechanism": "localized release data",
+    "scope": "classic Grim PC",
+    "sources": [
+      "GT",
+      "GS"
+    ]
+  },
+  "mod_injection": {
+    "archive_order": [
+      "datausr.lab when enabled",
+      "recognized LAB filenames in descending case-insensitive order"
+    ],
+    "evidence": "source_backed",
+    "loose_archives_precedence": "loose search before LAB archives registered with negative priorities",
+    "option": "datausr_load",
+    "runtime": "ScummVM",
+    "sources": [
+      "GR"
+    ],
+    "strategy": "loose resources and datausr.lab"
+  },
+  "new_ids": [
+    "grime"
+  ],
+  "profile_id": "grime",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "GA",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "GA",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "GA",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "GA",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "GA",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic Grim PC MCMP and LAB"
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "GP",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "GP",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "GP",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "GP",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "GP",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic Grim PC LIP and LAB"
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "GT",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "GT",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "GT",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "GT",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "GT",
+          "GW"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic Grim PC TAB and LAB"
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "GV",
+          "GM"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "GV",
+          "GM"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "GV",
+          "GM"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "GV",
+          "GM"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "GV",
+          "GM"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic Grim PC SMUSH and LAB"
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "GA",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/imuse/imuse_mcmp_mgr.cpp"
+    },
+    {
+      "id": "GC",
+      "url": "https://www.scummvm.org/en/compatibility/2026.4.0/grim%3Agrim/"
+    },
+    {
+      "id": "GL",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/lab.cpp"
+    },
+    {
+      "id": "GM",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/movie/smush.cpp"
+    },
+    {
+      "id": "GN",
+      "url": "https://mocagh.org/lucasfilm/grimfandango-manual.pdf#page=20"
+    },
+    {
+      "id": "GP",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/lipsync.cpp"
+    },
+    {
+      "id": "GR",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/resource.cpp"
+    },
+    {
+      "id": "GS",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/actor.cpp"
+    },
+    {
+      "id": "GT",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/localize.cpp"
+    },
+    {
+      "id": "GV",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/movie/codecs/smush_decoder.cpp"
+    },
+    {
+      "id": "GW",
+      "url": "https://quickandeasysoftware.net/software/resource-file-creator-and-dumper"
+    }
+  ]
+}

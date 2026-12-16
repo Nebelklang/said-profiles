@@ -1,0 +1,143 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "said-l15-loc-it-it-book-the-last-wish-title",
+      "kind": "localization_decision",
+      "locale": "it-IT",
+      "localization_line": "it-IT:book",
+      "observed_channel": "book_catalog",
+      "scope": {
+        "works": [
+          "the-last-wish"
+        ]
+      },
+      "source": {
+        "url": "https://www.ibs.it/guardiano-degli-innocenti-the-witcher-libro-andrzej-sapkowski/e/9788842934875"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "the-last-wish",
+        "type": "work_title"
+      },
+      "target": "Il guardiano degli innocenti"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "said-l15-loc-it-it-book-sword-of-destiny-title",
+      "kind": "localization_decision",
+      "locale": "it-IT",
+      "localization_line": "it-IT:book",
+      "observed_channel": "book_catalog",
+      "scope": {
+        "works": [
+          "sword-of-destiny"
+        ]
+      },
+      "source": {
+        "url": "https://it.wikipedia.org/wiki/La_spada_del_destino"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "sword-of-destiny",
+        "type": "work_title"
+      },
+      "target": "La spada del destino"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "said-l15-loc-it-it-book-the-last-wish-geralt",
+      "kind": "localization_decision",
+      "locale": "it-IT",
+      "localization_line": "it-IT:book",
+      "observed_channel": "publisher_text",
+      "scope": {
+        "works": [
+          "the-last-wish"
+        ]
+      },
+      "source": {
+        "url": "https://www.ibs.it/guardiano-degli-innocenti-the-witcher-libro-andrzej-sapkowski/e/9788842934875"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:geralt",
+        "type": "character"
+      },
+      "target": "Geralt"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "said-l15-loc-it-it-book-the-last-wish-witcher",
+      "kind": "localization_decision",
+      "locale": "it-IT",
+      "localization_line": "it-IT:book",
+      "observed_channel": "publisher_text",
+      "scope": {
+        "works": [
+          "the-last-wish"
+        ]
+      },
+      "source": {
+        "url": "https://www.ibs.it/guardiano-degli-innocenti-the-witcher-libro-andrzej-sapkowski/e/9788842934875"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:witcher",
+        "type": "term"
+      },
+      "target": "strigo"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "said-l15-loc-it-it-book-sword-of-destiny-dandelion",
+      "kind": "localization_decision",
+      "locale": "it-IT",
+      "localization_line": "it-IT:book",
+      "observed_channel": "publisher_text",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "scope": {
+            "works": [
+              "sword-of-destiny"
+            ]
+          },
+          "target_id": "said-l15-loc-it-it-game-l10n-witcher-3-dandelion"
+        }
+      ],
+      "scope": {
+        "works": [
+          "sword-of-destiny"
+        ]
+      },
+      "source": {
+        "url": "https://it.wikipedia.org/wiki/La_spada_del_destino"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:dandelion",
+        "type": "character"
+      },
+      "target": "Ranuncolo"
+    }
+  ],
+  "layer": {
+    "id": "localization-it-it-book",
+    "level": "localization_line",
+    "parents": [
+      "franchise-the-witcher"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "the-witcher",
+      "locale": "it-IT",
+      "localization_line": "it-IT:book"
+    }
+  },
+  "localization_line": {
+    "id": "it-IT:book",
+    "locale": "it-IT"
+  },
+  "schema": "said.bible.layer.v1"
+}

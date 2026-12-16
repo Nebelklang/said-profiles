@@ -1,0 +1,391 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "event message command, cue ID and ACB, with corresponding AWB media",
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "p3Text",
+          "p3Audio"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "CRI ACB/AWB",
+          "virtual_paths": [
+            "P3R/Content/Xrd777/CriDataEn/CueSheet/"
+          ]
+        },
+        "ja": {
+          "container": "CRI ACB/AWB",
+          "virtual_paths": [
+            "P3R/Content/Xrd777/CriData/CueSheet/"
+          ]
+        }
+      }
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Cooked BMD message assets for event dialogue"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "p3Text"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "BMD and BF payloads in cooked Unreal UAssets",
+          "paths": [
+            "P3R/Content/Paks/"
+          ],
+          "virtual_root": "P3R/Content/Xrd777/"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "p3Text",
+          "p3Dep"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codec_variants": [
+            "ADX",
+            "HCA"
+          ],
+          "embedded_audio": true,
+          "format": "CRI USM",
+          "virtual_paths": [
+            "P3R/Content/Xrd777/CriData/Stream/Movie/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "p3Cut"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-p3",
+        "p3Dep",
+        "launch-p3"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "P3R/Binaries/Win64/P3R.exe",
+      "P3R/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2161700"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate DLC scope. Its localization resources were not mapped."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-p3"
+        ]
+      },
+      "id": "episode-aigis-expansion",
+      "platform_group": "pc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "p3Engine",
+        "p3Text",
+        "p3Dep"
+      ]
+    },
+    "runtime": null,
+    "sdk_adapters": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2161700/?l=english"
+      },
+      {
+        "url": "https://github.com/zyloxmods/P3R-Project"
+      },
+      {
+        "url": "https://gamebanana.com/tuts/17261"
+      },
+      {
+        "url": "https://steamdb.info/depot/2161701/"
+      },
+      {
+        "url": "https://personamodding.com/p3r/cutscene/usm-extraction/"
+      },
+      {
+        "url": "https://www.reddit.com/r/persona3reload/comments/1f0yumm/steam_version_voice_language/"
+      },
+      {
+        "url": "https://github.com/rirurin/riri.eventframework"
+      },
+      {
+        "url": "https://gamebanana.com/tools/16988"
+      },
+      {
+        "url": "https://steamdb.info/app/2161700/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:cri-adx2",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "p3Text",
+          "p3Dep"
+        ]
+      },
+      "id": "reload-cooked-payload",
+      "severity": "medium",
+      "summary": "BMD/BF logic from older Atlus games exists inside Unreal assets here."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "p3Loc"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "Voice language in the title-screen settings, as reported by Steam players"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-p3"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "tr"
+    ],
+    "switching": "Voice language in the title-screen settings, as reported by Steam players",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "tr"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "p3Mod"
+      ]
+    },
+    "strategy": "Reloaded-II P3R event framework for supported cooked event and dialogue overrides"
+  },
+  "profile_id": "persona-3-reload-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-p3",
+      "url": "https://steamdb.info/app/2161700/config/"
+    },
+    {
+      "id": "p3Audio",
+      "url": "https://gamebanana.com/tools/16988"
+    },
+    {
+      "id": "p3Cut",
+      "url": "https://personamodding.com/p3r/cutscene/usm-extraction/"
+    },
+    {
+      "id": "p3Dep",
+      "url": "https://steamdb.info/depot/2161701/"
+    },
+    {
+      "id": "p3Engine",
+      "url": "https://github.com/zyloxmods/P3R-Project"
+    },
+    {
+      "id": "p3Loc",
+      "url": "https://www.reddit.com/r/persona3reload/comments/1f0yumm/steam_version_voice_language/"
+    },
+    {
+      "id": "p3Mod",
+      "url": "https://github.com/rirurin/riri.eventframework"
+    },
+    {
+      "id": "p3Text",
+      "url": "https://gamebanana.com/tuts/17261"
+    },
+    {
+      "id": "steam-p3",
+      "url": "https://store.steampowered.com/app/2161700/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Persona 3 Reload",
+    "game_id": "persona-3-reload",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

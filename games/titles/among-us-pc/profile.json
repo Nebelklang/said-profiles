@@ -1,0 +1,185 @@
+{
+  "assets": {
+    "text": {
+      "containers": [
+        {
+          "format": "unity-addressables-bundle",
+          "paths": [
+            "Among Us_Data/StreamingAssets/aa/Steam/StandaloneWindows/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "inference",
+        "source": "among-depot"
+      },
+      "historical_payload": {
+        "addressing": "Assets/CDN/ReferenceData/Languages/English.tsv",
+        "evidence": {
+          "confidence": "community_reported",
+          "source": "among-tsv"
+        },
+        "format": "tsv"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "among-depot"
+    },
+    "required_relative_paths": [
+      "Among Us.exe",
+      "Among Us_Data/StreamingAssets/aa/catalog.json"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "945360"
+      },
+      {
+        "depot_id": "945361",
+        "source": "steam_depot_manifest",
+        "value": "689509847792777216"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "switch",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "among-console"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "among-console",
+        "url": "https://www.innersloth.com/games/among-us/"
+      },
+      {
+        "ref": "among-depot",
+        "url": "https://steamdb.info/depot/945361/"
+      },
+      {
+        "ref": "among-menu",
+        "url": "https://among-us.fandom.com/wiki/Settings"
+      },
+      {
+        "ref": "among-settings",
+        "url": "https://acmi-website-media-prod.s3.amazonaws.com/media/documents/Game_lesson_-_Languages_with_Among_Us__final.pdf#page=6"
+      },
+      {
+        "ref": "among-store",
+        "url": "https://store.steampowered.com/app/945360/"
+      },
+      {
+        "ref": "among-tsv",
+        "url": "https://www.reddit.com/r/AmongUsMods/comments/uhcoc1/translations_not_working_build_help/"
+      },
+      {
+        "ref": "among-unity",
+        "url": "https://unity.com/resources/innersloth-among-us"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "among-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source": "among-menu"
+      },
+      "supporting_sources": [
+        "among-settings"
+      ],
+      "text": "Main menu > Settings > Data > Language"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": "among-store"
+    },
+    "strategy": "not_recommended"
+  },
+  "profile_id": "among-us-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "scope": "offline_structure",
+  "source_references": [
+    {
+      "id": "among-console",
+      "url": "https://www.innersloth.com/games/among-us/"
+    },
+    {
+      "id": "among-depot",
+      "url": "https://steamdb.info/depot/945361/"
+    },
+    {
+      "id": "among-menu",
+      "url": "https://among-us.fandom.com/wiki/Settings"
+    },
+    {
+      "id": "among-settings",
+      "url": "https://acmi-website-media-prod.s3.amazonaws.com/media/documents/Game_lesson_-_Languages_with_Among_Us__final.pdf#page=6"
+    },
+    {
+      "id": "among-store",
+      "url": "https://store.steampowered.com/app/945360/"
+    },
+    {
+      "id": "among-tsv",
+      "url": "https://www.reddit.com/r/AmongUsMods/comments/uhcoc1/translations_not_working_build_help/"
+    },
+    {
+      "id": "among-unity",
+      "url": "https://unity.com/resources/innersloth-among-us"
+    }
+  ],
+  "title": {
+    "display_name": "Among Us",
+    "game_id": "among-us",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

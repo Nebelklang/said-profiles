@@ -1,0 +1,387 @@
+{
+  "category": "image_localization_tools",
+  "facts": {
+    "tools": [
+      {
+        "category": "bitmap-atlas-generator",
+        "id": "angelcode-bmfont",
+        "inputs": [
+          "installed source font",
+          "character selection",
+          "export settings"
+        ],
+        "local_runnable": true,
+        "name": "AngelCode Bitmap Font Generator",
+        "outputs": [
+          "BMFont descriptor",
+          "texture pages"
+        ],
+        "source_indexes": [
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "category": "bitmap-atlas-generator",
+        "id": "hiero",
+        "inputs": [
+          "font",
+          "character set",
+          "render settings"
+        ],
+        "local_runnable": true,
+        "name": "Hiero (libGDX)",
+        "outputs": [
+          "BMFont descriptor",
+          "bitmap atlas"
+        ],
+        "source_indexes": [
+          29,
+          40,
+          41
+        ]
+      },
+      {
+        "category": "distance-field-generator",
+        "id": "msdfgen",
+        "inputs": [
+          "font glyph or vector outline",
+          "field configuration"
+        ],
+        "local_runnable": true,
+        "name": "msdfgen",
+        "outputs": [
+          "per-glyph SDF, PSDF, MSDF or MTSDF"
+        ],
+        "source_indexes": [
+          18,
+          19
+        ]
+      },
+      {
+        "category": "distance-field-atlas-generator",
+        "id": "msdf-atlas-gen",
+        "inputs": [
+          "font",
+          "Unicode character set or glyph index set",
+          "atlas settings"
+        ],
+        "local_runnable": true,
+        "name": "msdf-atlas-gen",
+        "outputs": [
+          "atlas image",
+          "glyph mapping and metrics"
+        ],
+        "source_indexes": [
+          16,
+          17
+        ]
+      },
+      {
+        "category": "font-rasterizer",
+        "id": "freetype",
+        "inputs": [
+          "font face",
+          "glyph index",
+          "size and load/render settings"
+        ],
+        "local_runnable": true,
+        "name": "FreeType",
+        "outputs": [
+          "glyph outline or bitmap",
+          "advances and bearings"
+        ],
+        "source_indexes": [
+          14,
+          15
+        ]
+      },
+      {
+        "category": "text-shaper",
+        "id": "harfbuzz",
+        "inputs": [
+          "font",
+          "text run",
+          "direction, script, language and features"
+        ],
+        "local_runnable": true,
+        "name": "HarfBuzz",
+        "outputs": [
+          "glyph indices",
+          "cluster mapping",
+          "advances and offsets"
+        ],
+        "source_indexes": [
+          24,
+          36,
+          37,
+          38
+        ]
+      },
+      {
+        "category": "unicode-text-analysis",
+        "id": "icu4c",
+        "inputs": [
+          "Unicode text",
+          "locale",
+          "paragraph direction or segmentation settings"
+        ],
+        "local_runnable": true,
+        "name": "ICU4C",
+        "outputs": [
+          "break boundaries",
+          "bidi levels and visual runs",
+          "normalized text"
+        ],
+        "source_indexes": [
+          32,
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "category": "font-inspection-and-subsetting",
+        "id": "fonttools",
+        "inputs": [
+          "TrueType or OpenType font",
+          "text, Unicode or glyph selection",
+          "subset options"
+        ],
+        "local_runnable": true,
+        "name": "fontTools (TTX and subset)",
+        "outputs": [
+          "TTX XML or rebuilt font",
+          "font subset"
+        ],
+        "source_indexes": [
+          13,
+          23
+        ]
+      },
+      {
+        "category": "font-authoring",
+        "id": "fontforge",
+        "inputs": [
+          "outline or bitmap font sources",
+          "glyph edits"
+        ],
+        "local_runnable": true,
+        "name": "FontForge",
+        "outputs": [
+          "edited font",
+          "generated outlines or bitmaps"
+        ],
+        "source_indexes": [
+          12,
+          22
+        ]
+      },
+      {
+        "category": "dictionary-hyphenation",
+        "id": "libhyphen",
+        "inputs": [
+          "word",
+          "language-specific patterns"
+        ],
+        "local_runnable": true,
+        "name": "Hunspell Hyphen (libhyphen)",
+        "outputs": [
+          "hyphenation positions and applicable replacement information"
+        ],
+        "source_indexes": [
+          0,
+          25,
+          26
+        ]
+      },
+      {
+        "category": "paragraph-layout",
+        "id": "pango",
+        "inputs": [
+          "text",
+          "font description",
+          "layout constraints and attributes"
+        ],
+        "local_runnable": true,
+        "name": "Pango",
+        "outputs": [
+          "laid-out lines",
+          "pango-unit or pixel extents"
+        ],
+        "source_indexes": [
+          33,
+          34
+        ]
+      },
+      {
+        "category": "fallback-font-resource",
+        "id": "noto-sans-cjk",
+        "inputs": [
+          "selected locale and deployment variant"
+        ],
+        "name": "Noto Sans CJK",
+        "outputs": [
+          "regional OpenType font face or collection"
+        ],
+        "source_indexes": [
+          30,
+          31
+        ]
+      },
+      {
+        "category": "engine-font-assets",
+        "id": "unreal-font-editor",
+        "inputs": [
+          "TTF or OTF",
+          "font asset and composite font settings"
+        ],
+        "local_runnable": true,
+        "name": "Unreal Engine Font Editor",
+        "outputs": [
+          "Font Face and Font assets",
+          "runtime font configuration or offline atlas"
+        ],
+        "source_indexes": [
+          1,
+          2,
+          3,
+          4,
+          48
+        ]
+      },
+      {
+        "category": "engine-font-assets",
+        "id": "unity-tmp-font-assets",
+        "inputs": [
+          "imported TrueType or OpenType face",
+          "character selection or dynamic population settings",
+          "atlas/material settings"
+        ],
+        "local_runnable": true,
+        "name": "Unity TextMesh Pro font assets (uGUI)",
+        "outputs": [
+          "TMP font asset with glyph and character data",
+          "atlas texture and material"
+        ],
+        "source_indexes": [
+          6,
+          7,
+          8,
+          9,
+          20,
+          21,
+          39
+        ]
+      },
+      {
+        "category": "engine-import-reference",
+        "id": "godot-fontfile",
+        "inputs": [
+          "BMFont descriptor and referenced atlas images"
+        ],
+        "local_runnable": true,
+        "name": "Godot FontFile",
+        "outputs": [
+          "loaded bitmap FontFile resource"
+        ],
+        "source_indexes": [
+          5,
+          35,
+          47
+        ]
+      },
+      {
+        "category": "subtitle-renderer",
+        "id": "libass",
+        "inputs": [
+          "ASS/SSA cues and styling",
+          "font sources and renderer settings",
+          "frame timestamp"
+        ],
+        "local_runnable": true,
+        "name": "libass",
+        "outputs": [
+          "positioned glyph image masks for compositing"
+        ],
+        "source_indexes": [
+          27,
+          28
+        ]
+      },
+      {
+        "category": "video-compositing",
+        "id": "ffmpeg-subtitles",
+        "inputs": [
+          "decoded video",
+          "subtitle input",
+          "font lookup options"
+        ],
+        "local_runnable": true,
+        "name": "FFmpeg subtitles filter",
+        "outputs": [
+          "frames with composited subtitles"
+        ],
+        "source_indexes": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "format_id": "image-fonts-typesetting",
+  "name": "Fonts typesetting",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://api.libreoffice.org/share/readme/LICENSE.html",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/font-asset-and-editor-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/importing-fonts-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-signed-distance-field-text-rendering-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/SlateCore/ETextShapingMethod?lang=en-US",
+    "https://docs.godotengine.org/en/stable/tutorials/io/runtime_file_loading_and_saving.html",
+    "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/FontAssetsFallback.html",
+    "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/FontAssetsProperties.html",
+    "https://docs.unity3d.com/ja/current/ScriptReference/TextCore.LowLevel.FontEngine.html",
+    "https://docs.unity3d.com/jp/current/ScriptReference/TextGeneratorType.Advanced.html",
+    "https://ffmpeg.org/ffmpeg-filters.html#subtitles-1",
+    "https://ffmpeg.org/legal.html",
+    "https://fontforge.org/docs/",
+    "https://fonttools.readthedocs.io/en/latest/subset/",
+    "https://freetype.org/freetype2/docs/glyphs/glyphs-3.html",
+    "https://freetype.org/license",
+    "https://github.com/Chlumsky/msdf-atlas-gen",
+    "https://github.com/Chlumsky/msdf-atlas-gen/blob/master/LICENSE.txt",
+    "https://github.com/Chlumsky/msdfgen",
+    "https://github.com/Chlumsky/msdfgen/blob/master/LICENSE.txt",
+    "https://github.com/Unity-Technologies/uGUI/blob/main/com.unity.ugui/Documentation~/TextMeshPro/exportdoc.md",
+    "https://github.com/Unity-Technologies/uGUI/blob/main/com.unity.ugui/LICENSE.md",
+    "https://github.com/fontforge/fontforge/blob/master/LICENSE",
+    "https://github.com/fonttools/fonttools",
+    "https://github.com/harfbuzz/harfbuzz/blob/main/COPYING",
+    "https://github.com/hunspell/hyphen",
+    "https://github.com/hunspell/hyphen/blob/master/COPYING",
+    "https://github.com/libass/libass",
+    "https://github.com/libass/libass/blob/master/libass/ass.h",
+    "https://github.com/libgdx/libgdx/blob/master/LICENSE",
+    "https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE",
+    "https://github.com/notofonts/noto-cjk/blob/main/Sans/README.md",
+    "https://github.com/unicode-org/icu/blob/main/LICENSE",
+    "https://gnome.pages.gitlab.gnome.org/gtk/Pango/",
+    "https://gnome.pages.gitlab.gnome.org/gtk/Pango/class.Layout.html",
+    "https://godotengine.org/license/",
+    "https://harfbuzz.github.io/shaping-and-shape-plans.html",
+    "https://harfbuzz.github.io/utilities.html",
+    "https://harfbuzz.github.io/working-with-harfbuzz-clusters.html",
+    "https://learn.unity.com/tutorial/textmesh-pro-font-asset-creation-1",
+    "https://libgdx.com/wiki/graphics/2d/fonts/distance-field-fonts",
+    "https://libgdx.com/wiki/tools/hiero",
+    "https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/ubidi_8h.html",
+    "https://unicode-org.github.io/icu/userguide/boundaryanalysis/",
+    "https://unicode-org.github.io/icu/userguide/icu4c/",
+    "https://www.angelcode.com/products/bmfont/",
+    "https://www.angelcode.com/products/bmfont/doc/export_options.html",
+    "https://www.angelcode.com/products/bmfont/doc/file_format.html",
+    "https://www.unrealengine.com/eula/unreal"
+  ]
+}

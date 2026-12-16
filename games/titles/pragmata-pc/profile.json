@@ -1,0 +1,260 @@
+{
+  "assets": {
+    "subtitles": {
+      "format": "re-msg"
+    }
+  },
+  "build_identity": {
+    "archives": {
+      "layout_ref": "re-pak-split"
+    },
+    "required_relative_paths": [
+      "PRAGMATA.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "3357650"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "3357651"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "3357652"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps5",
+          "xbox-series",
+          "switch-2"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claims": {
+      "assets.subtitles.format": {
+        "assessment": "source_backed",
+        "confidence": "community_reported",
+        "sources": [
+          "pr-subs"
+        ]
+      },
+      "build_identity": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "pr-content",
+          "pr-win"
+        ]
+      },
+      "editions": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "pr-faq"
+        ]
+      },
+      "inherits.middleware:wwise": {
+        "assessment": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "pr-win",
+          "re-wwise"
+        ]
+      },
+      "locales": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "pr-faq",
+          "pr-store",
+          "pr-languages"
+        ]
+      },
+      "mod_injection.alternate_strategy": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "pr-vortex"
+        ]
+      },
+      "mod_injection.encryption_or_drm.product": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "pr-languages"
+        ]
+      },
+      "mod_injection.strategy": {
+        "assessment": "source_backed",
+        "confidence": "community_reported",
+        "sources": [
+          "pr-subs"
+        ]
+      },
+      "title": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "pr-languages",
+          "pr-engine"
+        ]
+      }
+    },
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "pr-languages",
+        "url": "https://store.steampowered.com/api/appdetails?appids=3357650&l=english"
+      },
+      {
+        "ref": "pr-engine",
+        "url": "https://developer.nvidia.com/blog/?p=119888"
+      },
+      {
+        "ref": "pr-faq",
+        "url": "https://www.capcom-support.com/hc/en-us/articles/26854337316124-PRAGMATA-Frequently-Asked-Questions-All-Platforms"
+      },
+      {
+        "ref": "pr-content",
+        "url": "https://steamdb.info/depot/3357651/manifests/"
+      },
+      {
+        "ref": "pr-win",
+        "url": "https://steamdb.info/depot/3357652/manifests/"
+      },
+      {
+        "ref": "pr-store",
+        "url": "https://store.steampowered.com/app/3357650/"
+      },
+      {
+        "ref": "re-wwise",
+        "url": "https://media.gdcvault.com/gdc2017/Presentations/Usami_Ken_The_Sound_of.pdf#page=12"
+      },
+      {
+        "ref": "pr-subs",
+        "url": "https://www.nexusmods.com/pragmata/mods/82"
+      },
+      {
+        "ref": "pr-vortex",
+        "url": "https://www.nexusmods.com/site/mods/1652"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "independent_text_voice": true,
+      "menu_path": [
+        "Title Menu",
+        "Options",
+        "Language"
+      ]
+    },
+    "text": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "alternate_strategy": "fluffy_loose_override",
+    "encryption_or_drm": {
+      "product": "Denuvo Anti-tamper"
+    },
+    "strategy": "reframework_loose_files"
+  },
+  "profile_id": "pragmata-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "pr-content",
+      "url": "https://steamdb.info/depot/3357651/manifests/"
+    },
+    {
+      "id": "pr-engine",
+      "url": "https://developer.nvidia.com/blog/?p=119888"
+    },
+    {
+      "id": "pr-faq",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/26854337316124-PRAGMATA-Frequently-Asked-Questions-All-Platforms"
+    },
+    {
+      "id": "pr-languages",
+      "url": "https://store.steampowered.com/api/appdetails?appids=3357650&l=english"
+    },
+    {
+      "id": "pr-store",
+      "url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
+      "id": "pr-subs",
+      "url": "https://www.nexusmods.com/pragmata/mods/82"
+    },
+    {
+      "id": "pr-vortex",
+      "url": "https://www.nexusmods.com/site/mods/1652"
+    },
+    {
+      "id": "pr-win",
+      "url": "https://steamdb.info/depot/3357652/manifests/"
+    },
+    {
+      "id": "re-wwise",
+      "url": "https://media.gdcvault.com/gdc2017/Presentations/Usami_Ken_The_Sound_of.pdf#page=12"
+    },
+    {
+      "id": "ref",
+      "url": "https://reframework.praydog.com/"
+    }
+  ],
+  "title": {
+    "display_name": "PRAGMATA",
+    "game_id": "pragmata",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ]
+  }
+}

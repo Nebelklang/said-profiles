@@ -1,0 +1,178 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "risen-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "40300",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-risen-steam-40300",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "risen"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/40300/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-risen-steam-40300",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "risen-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "risen"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Risen-2331202.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The Inquisitors dispatch an expedition to Faranga."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "risen-fact-storm",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "risen"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Risen-2331202.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "storm",
+        "type": "term"
+      },
+      "text_en": "A storm sinks the expedition ship."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "risen-fact-survivor",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "risen"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Risen-2331202.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "survivor",
+        "type": "term"
+      },
+      "text_en": "The survivor wakes alone on the shore of the volcanic island."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "risen-fact-quakes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "risen"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/40300/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "quakes",
+        "type": "term"
+      },
+      "text_en": "Mysterious earthquakes trouble Faranga."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "risen",
+    "level": "work",
+    "parents": [
+      "risen-setting",
+      "risen-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/40300/?l=german"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "risen-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "risen-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/40300/"
+        },
+        "status": "confirmed",
+        "title_en": "Risen (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "risen"
+    ],
+    "id": "risen",
+    "lines": [
+      "risen-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/40300/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/40300/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Risen",
+    "year": 2009
+  }
+}

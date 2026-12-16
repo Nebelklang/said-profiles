@@ -1,0 +1,238 @@
+{
+  "assets": {
+    "audio_voice": {
+      "available": false,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff8-steam"
+        ]
+      }
+    },
+    "subtitles": {
+      "available": true,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff8-steam"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "zzz",
+          "paths": [
+            "main.zzz",
+            "other.zzz"
+          ]
+        },
+        {
+          "archive_name": "field.fs",
+          "format": "msd",
+          "member_example": "FIELD/mapdata/bc/bccent12/bccent12.msd",
+          "scope": "FFNx documented FFVIII field lookup"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff8-depot",
+          "ff8-zzz",
+          "ff8-ffnx",
+          "ff8-deling"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "audio_layout": {
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "ff8-fmv-audio"
+          ]
+        },
+        "value": "separate WAV for FMVs (reported)"
+      },
+      "containers": [
+        {
+          "override_directory": "DEMASTER_EXP/data/movies/"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff8-fmv"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff8-depot",
+        "ff8-steam"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FFVIII.exe",
+      "main.zzz",
+      "other.zzz"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1026680"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "1026681"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-deling",
+        "url": "https://github.com/myst6re/deling/releases"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-demaster",
+        "url": "https://github.com/MaKiPL/FF8_demaster/blob/master/README.md"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-depot",
+        "url": "https://steamdb.info/depot/1026681/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-ffnx",
+        "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/misc/FFNx.toml"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-fmv",
+        "url": "https://www.nexusmods.com/finalfantasy8/mods/21"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ff8-fmv-audio",
+        "url": "https://forums.qhimm.com/index.php?topic=19505.0"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-reborn",
+        "url": "https://github.com/Faga250885/FF8-Reborn"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-steam",
+        "url": "https://store.steampowered.com/app/1026680/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8-zzz",
+        "url": "https://github.com/Sebanisu/zzzDeArchive"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff8-steam"
+      ]
+    },
+    "switching": "official launcher language setting",
+    "switching_evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff8-reborn"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff8-demaster",
+        "ff8-fmv"
+      ]
+    },
+    "non_destructive": true,
+    "path": "DEMASTER_EXP/",
+    "requires_repack": false,
+    "strategy": "Demaster unpacked-data override"
+  },
+  "profile_id": "final-fantasy-viii-remastered-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff8-deling",
+      "url": "https://github.com/myst6re/deling/releases"
+    },
+    {
+      "id": "ff8-demaster",
+      "url": "https://github.com/MaKiPL/FF8_demaster/blob/master/README.md"
+    },
+    {
+      "id": "ff8-depot",
+      "url": "https://steamdb.info/depot/1026681/"
+    },
+    {
+      "id": "ff8-ffnx",
+      "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/misc/FFNx.toml"
+    },
+    {
+      "id": "ff8-fmv",
+      "url": "https://www.nexusmods.com/finalfantasy8/mods/21"
+    },
+    {
+      "id": "ff8-fmv-audio",
+      "url": "https://forums.qhimm.com/index.php?topic=19505.0"
+    },
+    {
+      "id": "ff8-reborn",
+      "url": "https://github.com/Faga250885/FF8-Reborn"
+    },
+    {
+      "id": "ff8-steam",
+      "url": "https://store.steampowered.com/app/1026680/?l=english"
+    },
+    {
+      "id": "ff8-zzz",
+      "url": "https://github.com/Sebanisu/zzzDeArchive"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy VIII Remastered",
+    "game_id": "final-fantasy-viii-remastered",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

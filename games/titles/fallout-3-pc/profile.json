@@ -1,0 +1,442 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_member_directory": "Sound/Voice/Fallout3.esm/",
+      "documented_authoring_sample_rate_hz": 44100,
+      "engine_finding_ref": "gamebryo-geck-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo3_depots",
+          "geck_lip"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo3_d22373"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices.bsa",
+            "Data/Fallout - MenuVoices.bsa"
+          ],
+          "steam_depot": 22373
+        },
+        "en-US": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo3_d22371"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices.bsa",
+            "Data/Fallout - MenuVoices.bsa"
+          ],
+          "steam_depot": 22371
+        },
+        "es-ES": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo3_d22374"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices.bsa",
+            "Data/Fallout - MenuVoices.bsa"
+          ],
+          "steam_depot": 22374
+        },
+        "fr-FR": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo3_d22372"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices.bsa",
+            "Data/Fallout - MenuVoices.bsa"
+          ],
+          "steam_depot": 22372
+        },
+        "it-IT": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo3_d22375"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices.bsa",
+            "Data/Fallout - MenuVoices.bsa"
+          ],
+          "steam_depot": 22375
+        }
+      }
+    },
+    "lip_face_data": {
+      "engine_finding_ref": "gamebryo-geck-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "geck_lip",
+          "fo3_d22371"
+        ]
+      },
+      "same_asset_tree_as": "audio_voice",
+      "supported": true
+    },
+    "subtitles": {
+      "engine_finding_ref": "gamebryo-inline-dialogue-text",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xedit",
+          "geck_dialog"
+        ]
+      },
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "esm",
+          "path_kind": "loose_file",
+          "paths": [
+            "Data/Fallout3.esm"
+          ]
+        }
+      ],
+      "engine_finding_ref": "gamebryo-inline-dialogue-text",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo3_d22371",
+          "xedit"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "evidence": {
+            "claim_type": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fo3_d22371",
+              "beth_bink"
+            ]
+          },
+          "extension": ".bik",
+          "format": "bink",
+          "observed_track_locale": "en-US",
+          "paths": [
+            "Data/Video/Fallout INTRO Vsk.bik"
+          ]
+        },
+        {
+          "extension": ".bik",
+          "format": "bink",
+          "paths": [
+            "Data/Video/*.bik"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "engine_lookup_finding_ref": "gamebryo-geck-bink-lookup",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo3_d22371",
+          "geck_bink"
+        ]
+      },
+      "note": "Steam GOTY ships loose Bink movies."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fo3_d22371",
+        "fo3_depots"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/Fallout3.esm",
+      "Data/Fallout - Voices.bsa"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "22370"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "build_identity": null,
+      "differences": {
+        "note": "GOG lists the same five dubbed and text locales. The PC file layout is proven here by Steam depots."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo3_gog",
+          "fo3_depots"
+        ]
+      },
+      "id": "gog-goty"
+    },
+    {
+      "build_identity": null,
+      "differences": {
+        "note": "The GOTY inventory includes expansion masters and content. The original base release requires its own edition and build check."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo3_store",
+          "fo3_depots"
+        ]
+      },
+      "id": "original-base"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/matiaszanolli/ByroRedux/blob/main/docs/feature-matrix.md"
+      },
+      {
+        "url": "https://steamdb.info/depot/22371/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22372/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22373/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22374/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22375/"
+      },
+      {
+        "url": "https://steamdb.info/app/22370/depots/"
+      },
+      {
+        "url": "https://www.gog.com/en/game/fallout_3_game_of_the_year_edition"
+      },
+      {
+        "url": "https://store.steampowered.com/app/22370/?l=english"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/PlayBink"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/BSA_Files"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/Conversation_Tab"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/Facial_Animation"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://tes5edit.github.io/whatsnew.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamebryo",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fo3_store",
+          "fo3_gog",
+          "fo3_depots",
+          "fo3_d22371",
+          "fo3_d22373"
+        ]
+      },
+      "id": "storefront-audio-column-blank",
+      "severity": "high",
+      "summary": "Steam leaves the full-audio column blank. GOG marks all five languages as audio-supported, and Steam has five distinct voice archive deliveries."
+    }
+  ],
+  "locales": {
+    "baseline_edition": "steam-goty",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam_lang",
+        "fo3_store",
+        "fo3_depots",
+        "fo3_gog"
+      ]
+    },
+    "independent_text_voice": false,
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Choose the Steam game language for the corresponding GOTY locale depot.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "engine_finding_ref": "gamebryo-geck-voice",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "geck_dialog",
+        "geck_lip",
+        "geck_bsa"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "geck_plugin_and_managed_voice_files"
+  },
+  "profile_id": "fallout-3-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "beth_bink",
+      "url": "https://github.com/matiaszanolli/ByroRedux/blob/main/docs/feature-matrix.md"
+    },
+    {
+      "id": "fo3_d22371",
+      "url": "https://steamdb.info/depot/22371/"
+    },
+    {
+      "id": "fo3_d22372",
+      "url": "https://steamdb.info/depot/22372/"
+    },
+    {
+      "id": "fo3_d22373",
+      "url": "https://steamdb.info/depot/22373/"
+    },
+    {
+      "id": "fo3_d22374",
+      "url": "https://steamdb.info/depot/22374/"
+    },
+    {
+      "id": "fo3_d22375",
+      "url": "https://steamdb.info/depot/22375/"
+    },
+    {
+      "id": "fo3_depots",
+      "url": "https://steamdb.info/app/22370/depots/"
+    },
+    {
+      "id": "fo3_gog",
+      "url": "https://www.gog.com/en/game/fallout_3_game_of_the_year_edition"
+    },
+    {
+      "id": "fo3_store",
+      "url": "https://store.steampowered.com/app/22370/?l=english"
+    },
+    {
+      "id": "geck_bink",
+      "url": "https://geckwiki.com/index.php/PlayBink"
+    },
+    {
+      "id": "geck_bsa",
+      "url": "https://geckwiki.com/index.php/BSA_Files"
+    },
+    {
+      "id": "geck_dialog",
+      "url": "https://geckwiki.com/index.php/Conversation_Tab"
+    },
+    {
+      "id": "geck_lip",
+      "url": "https://geckwiki.com/index.php/Facial_Animation"
+    },
+    {
+      "id": "steam_lang",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "xedit",
+      "url": "https://tes5edit.github.io/whatsnew.html"
+    }
+  ],
+  "title": {
+    "display_name": "Fallout 3",
+    "game_id": "fallout-3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2008,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "xv2-legend-patrol-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2023140",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-xv2-legend-patrol-steam-2023140",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "xv2-legend-patrol"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2023140/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-xv2-legend-patrol-steam-2023140",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "xv2-legend-patrol-fact-past",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "xv2-legend-patrol"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2023140/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "past",
+        "type": "term"
+      },
+      "text_en": "The first Xenoverse campaign returns alongside material from GT."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "xv2-legend-patrol",
+    "level": "work",
+    "parents": [
+      "xv2-legend-patrol-setting",
+      "xv2-legend-patrol-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2023140/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "xv2-legend-patrol-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "xv2-legend-patrol-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2023140/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "xenoverse-2",
+    "franchises": [
+      "dragon-ball"
+    ],
+    "id": "xv2-legend-patrol",
+    "lines": [
+      "xv2-legend-patrol-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2023140/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2023140/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "XENOVERSE 2 - Legend Patrol Pack",
+    "work_type": "story_expansion",
+    "year": 2022
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-94591"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/2_Grickle102_english_pc_voice.ttarch"
+          ]
+        }
+      }
+    },
+    "text": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-94591"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "Pack/1_Grickle102_english_pc_data.ttarch"
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Grickle102.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steam-94590",
+        "source": "steam-app",
+        "value": "94590"
+      },
+      {
+        "evidence": "depot-94591",
+        "source": "steam-windows-depot",
+        "value": "94591"
+      },
+      {
+        "evidence": "depot-94591",
+        "source": "steam-build",
+        "value": "25500"
+      },
+      {
+        "depot_id": 94591,
+        "evidence": "depot-94591",
+        "source": "steam-depot-manifest",
+        "value": "3568493192823544604"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-94590",
+        "depot-94591"
+      ]
+    },
+    "middleware": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-94590"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-94591",
+        "url": "https://steamdb.info/depot/94591/"
+      },
+      {
+        "ref": "steam-94590",
+        "url": "https://store.steampowered.com/app/94590/?l=english"
+      },
+      {
+        "ref": "steamdb-94590",
+        "url": "https://steamdb.info/app/94590/info/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-94590",
+        "depot-94591"
+      ]
+    },
+    "german": "unavailable",
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "puzzle-agent-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Puzzle Agent 2",
+    "game_id": "puzzle-agent-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2011,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "6020",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-jedi-academy-steam-6020",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "jedi-academy"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/6020/STAR_WARS_Jedi_Knight__Jedi_Academy/?cc=it&l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-jedi-academy-steam-6020",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio",
+        "subtitles"
+      ]
+    },
+    {
+      "availability": {
+        "scope": {
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "star_wars_jedi_knight_jedi_academy",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-jedi-academy-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "jedi-academy"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/star_wars_jedi_knight_jedi_academy"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-jedi-academy-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "edition-jedi-academy-ps4-2020",
+          "market": "de",
+          "platform": "ps4",
+          "store": "playstation",
+          "store_product_id": "EP1875-CUSA17820_00-STARWARSACADEMY1",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-jedi-academy-playstation-ps4-2020",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "jedi-academy"
+        ]
+      },
+      "source": {
+        "listed_title": "Star Wars Jedi Knight: Jedi Academy",
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://store.playstation.com/de-de/product/EP1875-CUSA17820_00-STARWARSACADEMY1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-jedi-academy-playstation-ps4-2020",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "screen_text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "jedi-academy",
+    "level": "work",
+    "parents": [
+      "jedi-knight",
+      "legends"
+    ],
+    "revision": 4,
+    "source": {
+      "url": "https://www.starwars.com/news/jedi-academy-the-force-unleashed"
+    },
+    "sources": [
+      {
+        "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+      }
+    ],
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "legends"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.starwars.com/news/jedi-academy-the-force-unleashed"
+      },
+      "sources": [
+        {
+          "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+        }
+      ],
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "edition_type": "port",
+        "evidence": "source_backed",
+        "id": "edition-jedi-academy-ps4-2020",
+        "release_date": "2020-03-25",
+        "source": {
+          "url": "https://store.playstation.com/de-de/product/EP1875-CUSA17820_00-STARWARSACADEMY1"
+        },
+        "status": "confirmed",
+        "title_en": "Star Wars Jedi Knight: Jedi Academy (ps4-2020)",
+        "year": 2020
+      }
+    ],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "jedi-academy",
+    "lines": [
+      "jedi-knight"
+    ],
+    "medium": "game",
+    "release_order": 16,
+    "title_en": "Star Wars Jedi Knight: Jedi Academy",
+    "year": 2003
+  }
+}

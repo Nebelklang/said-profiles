@@ -1,0 +1,186 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "source_backed",
+        "sources": [
+          "krz-steam"
+        ]
+      },
+      "full_voice": false
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "krz-steam",
+        "krz-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "KentuckyRouteZero.exe",
+      "KentuckyRouteZero_Data/resources.assets"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "231200"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "231203"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "August 2023 UI and locale update"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "krz-patch"
+        ]
+      },
+      "id": "postmodern-update"
+    },
+    {
+      "differences": {
+        "note": "Console release, parallel Postmodern update"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "krz-patch",
+          "krz-mod"
+        ]
+      },
+      "id": "tv-edition"
+    }
+  ],
+  "engine_binding": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "krz-depot"
+      ]
+    },
+    "serialized_asset_paths": [
+      "KentuckyRouteZero_Data/resources.assets",
+      "KentuckyRouteZero_Data/sharedassets*.assets"
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "krz-depot",
+        "url": "https://steamdb.info/depot/231203/"
+      },
+      {
+        "ref": "krz-mod",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2803188356"
+      },
+      {
+        "ref": "krz-patch",
+        "url": "https://www.patreon.com/cardboardcomputer/posts/kentucky-route-87845941"
+      },
+      {
+        "ref": "krz-steam",
+        "url": "https://store.steampowered.com/app/231200/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "krz-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ru",
+      "es-419",
+      "ja",
+      "ar",
+      "ko",
+      "pl",
+      "pt-BR",
+      "zh-Hans",
+      "sv",
+      "th",
+      "zh-Hant",
+      "tr"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "community_reported",
+      "sources": [
+        "krz-mod"
+      ]
+    },
+    "scope": "pre-Postmodern Japanese translation",
+    "strategy": "unity-asset-replacement"
+  },
+  "profile_id": "kentucky-route-zero-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "krz-depot",
+      "url": "https://steamdb.info/depot/231203/"
+    },
+    {
+      "id": "krz-mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2803188356"
+    },
+    {
+      "id": "krz-patch",
+      "url": "https://www.patreon.com/cardboardcomputer/posts/kentucky-route-87845941"
+    },
+    {
+      "id": "krz-steam",
+      "url": "https://store.steampowered.com/app/231200/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Kentucky Route Zero",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "krz-steam",
+        "krz-patch"
+      ]
+    },
+    "game_id": "kentucky-route-zero",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam",
+      "itch.io"
+    ]
+  }
+}

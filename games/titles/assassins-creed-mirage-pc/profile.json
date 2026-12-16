@@ -1,0 +1,251 @@
+{
+  "assets": {
+    "audio_voice": {
+      "format": "Wwise PCK",
+      "install_root": "sounddata/PC",
+      "locale_ids": {
+        "ar": "ara",
+        "de": "ger",
+        "en": "eng",
+        "fr": "fre",
+        "it": "ita",
+        "ja": "jap"
+      },
+      "path_pattern": "sounds_{locale_id}.pck"
+    },
+    "text": {
+      "mod_archive_ref": "mod_injection.title_targets"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "WebM",
+          "paths": [
+            "videos/*.webm"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ACMirage.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "3035570"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "audio_voice_pattern": "dlc_2/sounds_{locale_id}_dlc_2.pck",
+        "locale_id_overrides": {
+          "es-ES": "spa",
+          "pt-BR": "bra"
+        }
+      },
+      "id": "dlc-2"
+    },
+    {
+      "differences": {
+        "note": "Separate PS4, PS5, Xbox One and Xbox Series builds."
+      },
+      "id": "console-ports"
+    }
+  ],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "mirage-steam",
+        "url": "https://store.steampowered.com/app/3035570/?l=english&cc=us"
+      },
+      {
+        "ref": "mirage-main",
+        "url": "https://steamdb.info/depot/3035571/manifests/"
+      },
+      {
+        "ref": "mirage-settings",
+        "url": "https://www.ubisoft.com/en-gb/help/assassins-creed-mirage/gameplay/article/changing-language-options-in-assassin-s-creed-mirage/000105416"
+      },
+      {
+        "ref": "mirage-audio",
+        "url": "https://www.asoundeffect.com/assassins-creed-mirage-game-audio/"
+      },
+      {
+        "ref": "mirage-ar",
+        "url": "https://steamdb.info/depot/3035572/apps/"
+      },
+      {
+        "ref": "mirage-en",
+        "url": "https://steamdb.info/depot/3035573/apps/"
+      },
+      {
+        "ref": "mirage-fr",
+        "url": "https://steamdb.info/depot/3035574/"
+      },
+      {
+        "ref": "mirage-de",
+        "url": "https://steamdb.info/depot/3035575/"
+      },
+      {
+        "ref": "mirage-it",
+        "url": "https://steamdb.info/depot/3035576/manifests/"
+      },
+      {
+        "ref": "mirage-ja",
+        "url": "https://steamdb.info/depot/3035577/apps/"
+      },
+      {
+        "ref": "mirage-cz",
+        "url": "https://www.nexusmods.com/assassinscreedmirage/mods/208"
+      },
+      {
+        "ref": "mirage-dlc",
+        "url": "https://steamdb.info/depot/3035571/"
+      },
+      {
+        "ref": "mirage-release",
+        "url": "https://news.ubisoft.com/en-us/article/5HKZEQn6zdHlK4LpgfwVdp"
+      },
+      {
+        "ref": "anvil-tool",
+        "url": "https://www.nexusmods.com/assassinscreedmirage/mods/103?tab=docs"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:anvil",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "mirage-ar",
+      "id": "separate-voice-downloads",
+      "summary": "Language PCKs may be separate Steam depots."
+    }
+  ],
+  "locales": {
+    "subtitles": "same_as_text",
+    "switching": {
+      "additional_voice_download": true,
+      "independent_text_voice": true,
+      "subtitles": "Options / Sound / Subtitles & Closed Captions / Subtitle Language",
+      "text": "Options / Interface / Interface Language",
+      "voice": "Options / Sound / Voice Language"
+    },
+    "text": [
+      "en",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru",
+      "fr"
+    ],
+    "voice": [
+      "en",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pt-BR",
+      "fr"
+    ]
+  },
+  "mod_injection": {
+    "requires_repack": true,
+    "scope": "documented text mod",
+    "strategy": "forge_replacement",
+    "title_targets": [
+      "DataPC_patch_01.forge",
+      "dlc_2/DataPC_2_dlc.forge"
+    ]
+  },
+  "profile_id": "assassins-creed-mirage-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "anvil-tool",
+      "url": "https://www.nexusmods.com/assassinscreedmirage/mods/103?tab=docs"
+    },
+    {
+      "id": "mirage-ar",
+      "url": "https://steamdb.info/depot/3035572/apps/"
+    },
+    {
+      "id": "mirage-audio",
+      "url": "https://www.asoundeffect.com/assassins-creed-mirage-game-audio/"
+    },
+    {
+      "id": "mirage-cz",
+      "url": "https://www.nexusmods.com/assassinscreedmirage/mods/208"
+    },
+    {
+      "id": "mirage-de",
+      "url": "https://steamdb.info/depot/3035575/"
+    },
+    {
+      "id": "mirage-dlc",
+      "url": "https://steamdb.info/depot/3035571/"
+    },
+    {
+      "id": "mirage-en",
+      "url": "https://steamdb.info/depot/3035573/apps/"
+    },
+    {
+      "id": "mirage-fr",
+      "url": "https://steamdb.info/depot/3035574/"
+    },
+    {
+      "id": "mirage-it",
+      "url": "https://steamdb.info/depot/3035576/manifests/"
+    },
+    {
+      "id": "mirage-ja",
+      "url": "https://steamdb.info/depot/3035577/apps/"
+    },
+    {
+      "id": "mirage-main",
+      "url": "https://steamdb.info/depot/3035571/manifests/"
+    },
+    {
+      "id": "mirage-release",
+      "url": "https://news.ubisoft.com/en-us/article/5HKZEQn6zdHlK4LpgfwVdp"
+    },
+    {
+      "id": "mirage-settings",
+      "url": "https://www.ubisoft.com/en-gb/help/assassins-creed-mirage/gameplay/article/changing-language-options-in-assassin-s-creed-mirage/000105416"
+    },
+    {
+      "id": "mirage-steam",
+      "url": "https://store.steampowered.com/app/3035570/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Assassin's Creed Mirage",
+    "game_id": "assassins-creed-mirage",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

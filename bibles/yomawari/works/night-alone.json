@@ -1,0 +1,156 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "night-alone-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "477870",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-night-alone-steam-477870",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "night-alone"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/477870/Yomawari_Night_Alone/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-night-alone-steam-477870",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "night-alone-fact-sis",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "night-alone"
+        ]
+      },
+      "source": {
+        "url": "https://www.nisamerica.com/yomawari-night-alone/character.php"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sis",
+        "type": "term"
+      },
+      "text_en": "The sister leaves to find Poro and fails to return before dark."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "night-alone-fact-hero",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "night-alone"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/477870/Yomawari_Night_Alone/?cc=us&l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "hero",
+        "type": "term"
+      },
+      "text_en": "The younger girl sets out to find both her sister and the dog."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "night-alone-fact-place",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "night-alone"
+        ]
+      },
+      "source": {
+        "url": "https://nippon1.jp/consumer/yomawari/system.php"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place",
+        "type": "term"
+      },
+      "text_en": "The search includes a park, an old school and a declining shopping district."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "night-alone",
+    "level": "work",
+    "parents": [
+      "night-alone-setting",
+      "night-alone-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://nippon1.jp/consumer/yomawari/story.php"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "night-alone-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "night-alone-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/477870/Yomawari_Night_Alone/"
+        },
+        "status": "confirmed",
+        "title_en": "Yomawari: Night Alone (Steam)",
+        "year": 2016
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "yomawari"
+    ],
+    "id": "night-alone",
+    "lines": [
+      "night-alone-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://nippon1.jp/consumer/yomawari/story.php"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://nippon1.jp/consumer/yomawari/story.php"
+    },
+    "status": "confirmed",
+    "title_en": "Yomawari: Night Alone",
+    "year": 2015
+  }
+}

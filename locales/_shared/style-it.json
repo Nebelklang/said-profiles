@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "- ",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "use_for": [
+            "work_titles",
+            "unfamiliar_foreign_words",
+            "electronic_media_speaker_absent",
+            "narration_or_voiceover",
+            "sung_lyrics"
+          ]
+        },
+        "language": "Italian",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "max_chars_per_line": 42,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "open": {
+          "reading_speed.cps_max.sdh": {
+            "evidence": "unverified",
+            "id": "IT-SDH-CPS"
+          }
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "single_straight",
+          "outer": "double_straight"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 17,
+              "children": 13
+            }
+          }
+        },
+        "sdh": {
+          "label_case": "lowercase_except_proper_nouns",
+          "label_delimiter": "square_brackets",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "music_descriptor": "diegetic_or_extradiegetic_when_relevant"
+        }
+      },
+      "id": "it",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215349898-Italian-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "it",
+  "schema": "said.locale.research.v1"
+}

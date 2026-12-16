@@ -1,0 +1,370 @@
+{
+  "assets": {
+    "audio_voice": {
+      "codec": "mp3 for the listed loose MP3 examples",
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "vtmb-base",
+          "vtmb-sdk-lip"
+        ]
+      },
+      "locales": {
+        "en": {
+          "additional_waveform_format": "WAV supported by the SDK editor",
+          "container": "loose-mp3",
+          "evidence": {
+            "claim": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "vtmb-base",
+              "vtmb-gog",
+              "vtmb-sdk-lip"
+            ]
+          },
+          "note": "MP3 dialogue paths are visible in the Steam depot. English edition coverage is corroborated by GOG and remains unverified on a running Steam install.",
+          "paths": [
+            "Vampire/sound/character/dlg/"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "cinematic_gesture_format": "VCD",
+      "containers": [
+        {
+          "format": "bloodlines-lip"
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "vtmb-sdk",
+          "vtmb-sdk-lip",
+          "vtmb-base"
+        ]
+      },
+      "logical_audio_root": "Vampire/sound/character/dlg/",
+      "note": "The SDK editor pairs a LIP file with a WAV or MP3 voice file and has limited VCD editing."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "bloodlines-lip-with-caption"
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "vtmb-sdk-lip",
+          "vtmb-base"
+        ]
+      },
+      "logical_audio_root": "Vampire/sound/character/dlg/",
+      "note": "The SDK editor supports captions stored in LIP alongside timing. Dialogue-tree strings are handled by the DLG tool."
+    },
+    "text": {
+      "archive_family": "bloodlines-vpk",
+      "containers": [
+        {
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "vtmb-dirs"
+            ]
+          },
+          "format": "bloodlines-dialogue-dlg",
+          "logical_root": "Vampire/dlg/"
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "vtmb-dialog",
+          "vtmb-sdk",
+          "vtmb-vpk"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-video",
+          "paths": [
+            "Vampire/media/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "vtmb-base",
+          "bink-doc"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      2601,
+      2602,
+      2603
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "vtmb-app",
+        "vtmb-base",
+        "vtmb-pack-1"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Vampire/pack000.vpk",
+      "Vampire/sound/character/dlg/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2600"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "GOG lists English audio and English, German and French text. The GOG build identity and switching behavior remain unresolved."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "vtmb-gog"
+        ]
+      },
+      "id": "gog-pc",
+      "locales": {
+        "subtitles": null,
+        "switching": null,
+        "text": [
+          "de",
+          "en",
+          "fr"
+        ],
+        "voice": [
+          "en"
+        ]
+      },
+      "store": "gog"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+      },
+      {
+        "url": "https://steamdb.info/app/2600/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2601/apps/"
+      },
+      {
+        "url": "https://www.moddb.com/downloads/bloodlines-dialogue-editor"
+      },
+      {
+        "url": "https://www.moddb.com/tutorials/basics-of-bloodlines-moding"
+      },
+      {
+        "url": "https://www.gog.com/en/game/vampire_the_masquerade_bloodlines"
+      },
+      {
+        "url": "https://steamdb.info/depot/2602/apps/"
+      },
+      {
+        "url": "https://www.moddb.com/mods/vtmb-unofficial-patch/downloads/bloodlines-sdk"
+      },
+      {
+        "url": "https://www.moddb.com/downloads/bloodlines-sdk"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2600/?l=english"
+      },
+      {
+        "url": "https://github.com/craftablescience/sourcepp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "vtmb-sdk",
+          "vtmb-vpk"
+        ]
+      },
+      "id": "distinct-vpk-layout",
+      "summary": "Bloodlines has its own VPK parser and writer in SourcePP."
+    },
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "vtmb-sdk-lip"
+        ]
+      },
+      "id": "lip-has-caption",
+      "summary": "LIP can contain both facial timing and caption data."
+    }
+  ],
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "vtmb-store"
+      ]
+    },
+    "text": [
+      "de",
+      "en",
+      "fr"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "source-supported",
+      "source_refs": [
+        "vtmb-sdk",
+        "vtmb-vpk"
+      ]
+    },
+    "optional_pack_format": "bloodlines-vpk",
+    "requires_repack": false,
+    "strategy": "isolated_bloodlines_sdk_mod_project"
+  },
+  "profile_id": "vampire-the-masquerade-bloodlines-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink-doc",
+      "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+    },
+    {
+      "id": "vtmb-app",
+      "url": "https://steamdb.info/app/2600/depots/"
+    },
+    {
+      "id": "vtmb-base",
+      "url": "https://steamdb.info/depot/2601/apps/"
+    },
+    {
+      "id": "vtmb-dialog",
+      "url": "https://www.moddb.com/downloads/bloodlines-dialogue-editor"
+    },
+    {
+      "id": "vtmb-dirs",
+      "url": "https://www.moddb.com/tutorials/basics-of-bloodlines-moding"
+    },
+    {
+      "id": "vtmb-gog",
+      "url": "https://www.gog.com/en/game/vampire_the_masquerade_bloodlines"
+    },
+    {
+      "id": "vtmb-pack-1",
+      "url": "https://steamdb.info/depot/2602/apps/"
+    },
+    {
+      "id": "vtmb-sdk",
+      "url": "https://www.moddb.com/mods/vtmb-unofficial-patch/downloads/bloodlines-sdk"
+    },
+    {
+      "id": "vtmb-sdk-lip",
+      "url": "https://www.moddb.com/downloads/bloodlines-sdk"
+    },
+    {
+      "id": "vtmb-store",
+      "url": "https://store.steampowered.com/app/2600/?l=english"
+    },
+    {
+      "id": "vtmb-vpk",
+      "url": "https://github.com/craftablescience/sourcepp"
+    }
+  ],
+  "title": {
+    "display_name": "Vampire: The Masquerade - Bloodlines",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "vtmb-store"
+      ]
+    },
+    "game_id": "vampire-the-masquerade-bloodlines",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2004,
+    "stores": [
+      "steam"
+    ]
+  }
+}

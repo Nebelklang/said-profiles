@@ -1,0 +1,308 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "edition-voice-palpatine-clive-revill-original-screen-empire-strikes-back-theatrical",
+      "kind": "voice_edition",
+      "scope": {
+        "editions": [
+          "empire-strikes-back-theatrical"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/1602"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:palpatine",
+        "type": "character"
+      },
+      "voice_cast": "voice-palpatine-clive-revill-original-screen-empire-strikes-back-theatrical"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "edition-voice-vader-reiner-schone-screen-dub-empire-strikes-back-dvd-2004-empire-strikes-back-bluray-2011",
+      "kind": "voice_edition",
+      "scope": {
+        "editions": [
+          "empire-strikes-back-dvd-2004",
+          "empire-strikes-back-bluray-2011"
+        ]
+      },
+      "segment": "added_scenes",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/1602"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:vader",
+        "type": "character"
+      },
+      "voice_cast": "voice-vader-reiner-schone-screen-dub-empire-strikes-back-dvd-2004-empire-strikes-back-bluray-2011"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "edition-voice-palpatine-edgar-ott-screen-dub-empire-strikes-back-theatrical",
+      "kind": "voice_edition",
+      "scope": {
+        "editions": [
+          "empire-strikes-back-theatrical"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/1602"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:palpatine",
+        "type": "character"
+      },
+      "voice_cast": "voice-palpatine-edgar-ott-screen-dub-empire-strikes-back-theatrical"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "edition-voice-palpatine-friedhelm-ptok-screen-dub-empire-strikes-back-dvd-2004",
+      "kind": "voice_edition",
+      "scope": {
+        "editions": [
+          "empire-strikes-back-dvd-2004"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/1602"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:palpatine",
+        "type": "character"
+      },
+      "voice_cast": "voice-palpatine-friedhelm-ptok-screen-dub-empire-strikes-back-dvd-2004"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "edition-voice-vader-jan-spitzer-screen-dub-empire-strikes-back-special-edition",
+      "kind": "voice_edition",
+      "scope": {
+        "editions": [
+          "empire-strikes-back-special-edition"
+        ]
+      },
+      "segment": "added_scenes",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/1602"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:vader",
+        "type": "character"
+      },
+      "voice_cast": "voice-vader-jan-spitzer-screen-dub-empire-strikes-back-special-edition"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "reveal-vader-parent",
+      "kind": "world_fact",
+      "predicate": "parent_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "empire-strikes-back"
+      },
+      "scope": {
+        "continuities": [
+          "canon",
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.starwars.com/databank/darth-vader/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:vader",
+        "type": "character"
+      },
+      "value": "character:luke"
+    },
+    {
+      "evidence": "inference",
+      "id": "palpatine-cut",
+      "kind": "conflict",
+      "review_status": "open",
+      "scope": {
+        "continuities": [
+          "canon",
+          "legends"
+        ],
+        "works": [
+          "empire-strikes-back"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/1602"
+      },
+      "status": "candidate",
+      "subject": {
+        "category": "edition_cast",
+        "id": "palpatine-cut",
+        "type": "continuity_issue"
+      },
+      "text_en": "The theatrical and DVD Emperor scenes use different original and German performances."
+    },
+    {
+      "evidence": "inference",
+      "id": "vader-added-scenes",
+      "kind": "conflict",
+      "review_status": "open",
+      "scope": {
+        "continuities": [
+          "canon",
+          "legends"
+        ],
+        "works": [
+          "empire-strikes-back"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/1602"
+      },
+      "status": "candidate",
+      "subject": {
+        "category": "edition_cast",
+        "id": "vader-added-scenes",
+        "type": "continuity_issue"
+      },
+      "text_en": "The German cast archive credits a separate performer for selected DVD and Blu-ray additions."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "empire-strikes-back",
+    "level": "work",
+    "parents": [
+      "skywalker",
+      "original-trilogy",
+      "canon",
+      "legends"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "canon": {
+        "guide_order": 14,
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+        }
+      }
+    },
+    "continuities": [
+      "canon",
+      "legends"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+      },
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "empire-strikes-back-theatrical",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+        },
+        "sources": [
+          {
+            "url": "https://www.synchronkartei.de/film/1602"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Original theatrical cut",
+        "year": 1980
+      },
+      {
+        "evidence": "source_backed",
+        "id": "empire-strikes-back-special-edition",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-insider-200-cover-retrospective"
+        },
+        "status": "confirmed",
+        "title_en": "Theatrical Special Edition",
+        "year": 1997
+      },
+      {
+        "evidence": "source_backed",
+        "id": "empire-strikes-back-dvd-2004",
+        "source": {
+          "url": "https://www.synchronkartei.de/film/1602"
+        },
+        "status": "candidate",
+        "title_en": "DVD revision",
+        "year": 2004
+      },
+      {
+        "evidence": "source_backed",
+        "id": "empire-strikes-back-bluray-2011",
+        "source": {
+          "url": "https://www.starwars.com/video/the-complete-saga-on-blu-ray"
+        },
+        "status": "confirmed",
+        "title_en": "The Complete Saga Blu-ray",
+        "year": 2011
+      },
+      {
+        "evidence": "source_backed",
+        "id": "empire-strikes-back-digital-2015",
+        "source": {
+          "url": "https://www.starwars.com/news/the-star-wars-digital-movie-collection-coming-april-10"
+        },
+        "status": "confirmed",
+        "title_en": "Digital Movie Collection release",
+        "year": 2015
+      },
+      {
+        "evidence": "source_backed",
+        "id": "empire-strikes-back-uhd-2020",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-the-rise-of-skywalker-home-entertainment-announce"
+        },
+        "status": "confirmed",
+        "title_en": "4K UHD release",
+        "year": 2020
+      }
+    ],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "empire-strikes-back",
+    "lines": [
+      "skywalker",
+      "original-trilogy"
+    ],
+    "medium": "film",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "original_audio",
+        "source": {
+          "field": "Original Audio",
+          "observed_date": "2026-12-12",
+          "type": "distributor_catalogue",
+          "url": "https://tv.apple.com/us/movie/star-wars-the-empire-strikes-back/umc.cmc.3vabzkcmuoxxm3r3ng9q4rgh9"
+        }
+      }
+    ],
+    "release_order": 3,
+    "title_en": "Star Wars: The Empire Strikes Back (Episode V)",
+    "year": 1980
+  }
+}

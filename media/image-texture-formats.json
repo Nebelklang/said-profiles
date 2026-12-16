@@ -1,0 +1,578 @@
+{
+  "category": "image_localization_tools",
+  "facts": {
+    "tools": [
+      {
+        "category": "codec_library_and_cli",
+        "id": "directxtex",
+        "inputs": [
+          "DDS",
+          "TGA",
+          "PNG via WIC on Windows",
+          "other documented rasters"
+        ],
+        "local_runnable": true,
+        "name": "DirectXTex and texconv",
+        "outputs": [
+          "DDS (including documented BC1–BC7 options)",
+          "TGA",
+          "PNG via WIC on Windows",
+          "decoded images"
+        ],
+        "source_indexes": [
+          44,
+          45,
+          47
+        ]
+      },
+      {
+        "category": "texture_assembly_cli",
+        "id": "texassemble",
+        "inputs": [
+          "DDS",
+          "documented raster images"
+        ],
+        "local_runnable": true,
+        "name": "DirectXTex texassemble",
+        "outputs": [
+          "DDS cubemaps",
+          "DDS arrays",
+          "DDS volume maps",
+          "documented raster layouts"
+        ],
+        "source_indexes": [
+          44,
+          46,
+          59
+        ]
+      },
+      {
+        "category": "container_library_and_cli",
+        "id": "ktx-software",
+        "inputs": [
+          "KTX 1",
+          "KTX 2",
+          "documented raster inputs for creation"
+        ],
+        "local_runnable": true,
+        "name": "KTX-Software (libktx and ktx)",
+        "outputs": [
+          "KTX 2",
+          "KTX 1 via the documented library path",
+          "decoded or transcoded data",
+          "validation reports"
+        ],
+        "source_indexes": [
+          22,
+          56,
+          60,
+          61
+        ]
+      },
+      {
+        "category": "transcodable_texture_codec",
+        "id": "basis-universal",
+        "inputs": [
+          "supported raster inputs",
+          "Basis",
+          "supported KTX 2"
+        ],
+        "local_runnable": true,
+        "name": "Basis Universal (basisu)",
+        "outputs": [
+          "Basis",
+          "KTX 2",
+          "decoded images or supported GPU-format data"
+        ],
+        "source_indexes": [
+          15,
+          16,
+          61
+        ]
+      },
+      {
+        "category": "gpu_codec_cli_and_library",
+        "id": "astcenc",
+        "inputs": [
+          "PNG",
+          "TGA",
+          "HDR/EXR",
+          "supported DDS/KTX",
+          "raw ASTC"
+        ],
+        "local_runnable": true,
+        "name": "Arm astcenc",
+        "outputs": [
+          "raw ASTC",
+          "supported KTX",
+          "decoded images"
+        ],
+        "source_indexes": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "category": "raster_cli",
+        "id": "imagemagick",
+        "inputs": [
+          "PNG",
+          "TGA"
+        ],
+        "local_runnable": true,
+        "name": "ImageMagick",
+        "outputs": [
+          "PNG",
+          "TGA"
+        ],
+        "source_indexes": [
+          57,
+          58,
+          63,
+          65
+        ]
+      },
+      {
+        "category": "engine_import_and_cook",
+        "id": "unreal-editor",
+        "inputs": [
+          "editable Unreal project",
+          "supported texture sources"
+        ],
+        "local_runnable": true,
+        "name": "Unreal Editor and cooker",
+        "outputs": [
+          "UTexture2D in an editable Unreal project",
+          "target-cooked texture/package data"
+        ],
+        "source_indexes": [
+          2,
+          3,
+          5,
+          64
+        ]
+      },
+      {
+        "category": "engine_asset_reader",
+        "id": "cue4parse",
+        "inputs": [
+          "supported Unreal Engine 4/5 packages or containers"
+        ],
+        "local_runnable": true,
+        "name": "CUE4Parse",
+        "outputs": [
+          "parsed UObject/Texture2D",
+          "decoded textures through conversion support"
+        ],
+        "source_indexes": [
+          4,
+          18
+        ]
+      },
+      {
+        "category": "engine_asset_library",
+        "id": "uassetapi",
+        "inputs": [
+          "supported Unreal .uasset/.umap and companion data"
+        ],
+        "local_runnable": true,
+        "name": "UAssetAPI",
+        "outputs": [
+          "serialized supported Unreal asset files",
+          "structured representations"
+        ],
+        "source_indexes": [
+          3,
+          33
+        ]
+      },
+      {
+        "category": "engine_texture_editor",
+        "id": "ue4-dds-tools",
+        "inputs": [
+          "supported cooked Unreal assets",
+          "DDS",
+          "other documented input rasters via converter"
+        ],
+        "local_runnable": true,
+        "name": "UE4-DDS-Tools",
+        "outputs": [
+          "DDS texture exports",
+          "modified supported Unreal assets"
+        ],
+        "source_indexes": [
+          3,
+          43
+        ]
+      },
+      {
+        "category": "engine_import_and_build",
+        "id": "unity-editor",
+        "inputs": [
+          "editable Unity project",
+          "supported Texture2D/sprite source images"
+        ],
+        "local_runnable": true,
+        "name": "Unity Editor",
+        "outputs": [
+          "imported Texture2D",
+          "packed Sprite Atlas",
+          "target AssetBundles via engine build pipeline"
+        ],
+        "source_indexes": [
+          8,
+          9,
+          10,
+          62
+        ]
+      },
+      {
+        "category": "engine_asset_library",
+        "id": "unitypy",
+        "inputs": [
+          "supported Unity serialized files or bundles",
+          "input images for Texture2D replacement"
+        ],
+        "local_runnable": true,
+        "name": "UnityPy",
+        "outputs": [
+          "Texture2D and sprite images",
+          "modified serialized files or bundles for supported paths"
+        ],
+        "source_indexes": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "category": "engine_asset_library",
+        "id": "assetstools-net",
+        "inputs": [
+          "supported Unity serialized assets",
+          "supported AssetBundles"
+        ],
+        "local_runnable": true,
+        "name": "AssetsTools.NET",
+        "outputs": [
+          "modified supported Unity assets",
+          "modified supported AssetBundles"
+        ],
+        "source_indexes": [
+          8,
+          48
+        ]
+      },
+      {
+        "category": "engine_asset_extractor",
+        "id": "assetripper",
+        "inputs": [
+          "supported Unity serialized assets",
+          "supported AssetBundles"
+        ],
+        "local_runnable": true,
+        "name": "AssetRipper",
+        "outputs": [
+          "exported assets in Unity engine formats"
+        ],
+        "source_indexes": [
+          14
+        ]
+      },
+      {
+        "category": "engine_texture_converter",
+        "id": "re-mesh-editor",
+        "inputs": [
+          "supported RE Engine TEX",
+          "DDS",
+          "documented images via conversion workflow"
+        ],
+        "local_runnable": true,
+        "name": "RE Mesh Editor",
+        "outputs": [
+          "DDS from supported TEX",
+          "supported RE Engine TEX",
+          "preview images where supported"
+        ],
+        "source_indexes": [
+          23,
+          24,
+          25
+        ]
+      },
+      {
+        "category": "engine_texture_editor",
+        "id": "reasy",
+        "inputs": [
+          "supported RE Engine TEX",
+          "DDS",
+          "PNG",
+          "TGA"
+        ],
+        "local_runnable": true,
+        "name": "REasy",
+        "outputs": [
+          "modified/new supported TEX",
+          "documented image exports per lane"
+        ],
+        "source_indexes": [
+          49,
+          50
+        ]
+      },
+      {
+        "category": "engine_texture_dictionary_editor",
+        "id": "codewalker",
+        "inputs": [
+          "supported GTA V YTD",
+          "DDS replacements"
+        ],
+        "local_runnable": true,
+        "name": "CodeWalker YTD editor",
+        "outputs": [
+          "DDS texture exports",
+          "saved YTD"
+        ],
+        "source_indexes": [
+          37,
+          38,
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "category": "engine_texture_dictionary_authoring",
+        "id": "sollumz",
+        "inputs": [
+          "Blender image sources",
+          "DDS",
+          "supported YTD workflow inputs"
+        ],
+        "local_runnable": true,
+        "name": "Sollumz",
+        "outputs": [
+          "GTA V texture dictionary export through supported workflow"
+        ],
+        "source_indexes": [
+          28,
+          29
+        ]
+      },
+      {
+        "category": "engine_texture_library",
+        "id": "sourcepp-vtfpp",
+        "inputs": [
+          "supported Source VTF",
+          "supported source images"
+        ],
+        "local_runnable": true,
+        "name": "SourcePP vtfpp",
+        "outputs": [
+          "decoded VTF images",
+          "serialized VTF"
+        ],
+        "source_indexes": [
+          32,
+          35,
+          36
+        ]
+      },
+      {
+        "category": "engine_texture_editor",
+        "id": "maretf",
+        "inputs": [
+          "supported VTF",
+          "documented source image formats"
+        ],
+        "local_runnable": true,
+        "name": "MareTF",
+        "outputs": [
+          "VTF creations/edits",
+          "exported images and subresources"
+        ],
+        "source_indexes": [
+          34,
+          36
+        ]
+      },
+      {
+        "category": "archive_library",
+        "id": "dream-archive",
+        "inputs": [
+          "supported BA2 DX10 archives",
+          "DDS or texture metadata and payloads"
+        ],
+        "local_runnable": true,
+        "name": "dream_archive",
+        "outputs": [
+          "extracted DDS",
+          "supported BA2 DX10 archives"
+        ],
+        "source_indexes": [
+          1,
+          7,
+          17,
+          42
+        ]
+      },
+      {
+        "category": "archive_library",
+        "id": "ba2-rust",
+        "inputs": [
+          "supported Creation Engine BA2 archives",
+          "supported source textures/bytes"
+        ],
+        "local_runnable": true,
+        "name": "ba2 (bsa-rs)",
+        "outputs": [
+          "extracted DDS",
+          "serialized supported BA2 archives"
+        ],
+        "source_indexes": [
+          0,
+          6,
+          26
+        ]
+      },
+      {
+        "category": "archive_cli",
+        "id": "bsarch",
+        "inputs": [
+          "supported BA2 archives",
+          "DDS texture input trees"
+        ],
+        "local_runnable": true,
+        "name": "BSArch (xEdit)",
+        "outputs": [
+          "extracted files/DDS",
+          "supported BA2 DX10 archives"
+        ],
+        "source_indexes": [
+          30,
+          31
+        ]
+      },
+      {
+        "category": "console_layout_reference",
+        "id": "xenia-texture-layout",
+        "inputs": [
+          "Xbox 360 texture layout metadata and guest texture data"
+        ],
+        "local_runnable": true,
+        "name": "Xenia texture addressing",
+        "outputs": [
+          "GPU texture addressing and layout behavior within Xenia"
+        ],
+        "source_indexes": [
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "category": "console_layout_reference",
+        "id": "tegra-swizzle",
+        "inputs": [
+          "linear or block-linear texture data and geometry/layout metadata"
+        ],
+        "local_runnable": true,
+        "name": "tegra_swizzle",
+        "outputs": [
+          "transformed texture layout buffers"
+        ],
+        "source_indexes": [
+          27
+        ]
+      },
+      {
+        "category": "console_layout_reference",
+        "id": "shadps4-texture-layout",
+        "inputs": [
+          "emulated PS4 image resource descriptors"
+        ],
+        "local_runnable": true,
+        "name": "shadPS4 image resource layout",
+        "outputs": [
+          "GPU texture addressing and layout behavior within shadPS4"
+        ],
+        "source_indexes": [
+          51,
+          52
+        ]
+      }
+    ]
+  },
+  "format_id": "image-texture-formats",
+  "name": "Texture formats",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://crates.io/api/v1/crates/ba2",
+    "https://crates.io/api/v1/crates/dream_archive",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/cooking-content-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/working-with-cooked-content-in-the-editor?application_version=4.27",
+    "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UTexture2D?application_version=5.8",
+    "https://dev.epicgames.com/documentation/unreal-engine/texture-asset-editor-in-unreal-engine",
+    "https://docs.rs/ba2/latest/ba2/fo4/index.html",
+    "https://docs.rs/dream_archive/latest/dream_archive/",
+    "https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/atlas/sprite-atlas-reference",
+    "https://docs.unity.com/en-us/engine/7000.0/manual/assets-and-media/assets-managing-runtime/assetbundles-section/creating/compression-format",
+    "https://docs.unity3d.com/6000.0/Documentation/Manual/class-TextureImporter.html",
+    "https://github.com/ARM-software/astc-encoder/blob/main/Docs/Encoding.md",
+    "https://github.com/ARM-software/astc-encoder/blob/main/Docs/FileFormat.md",
+    "https://github.com/ARM-software/astc-encoder/blob/main/README.md",
+    "https://github.com/AssetRipper/AssetRipper",
+    "https://github.com/BinomialLLC/basis_universal/blob/master/README.md",
+    "https://github.com/BinomialLLC/basis_universal/wiki/.basis-file-format-overview",
+    "https://github.com/DreamWeave-MP/dream_archive",
+    "https://github.com/FabianFG/CUE4Parse",
+    "https://github.com/K0lb3/UnityPy",
+    "https://github.com/K0lb3/UnityPy/blob/master/UnityPy/classes/legacy_patch/Texture2D.py",
+    "https://github.com/K0lb3/UnityPy/blob/master/UnityPy/export/SpriteHelper.py",
+    "https://github.com/KhronosGroup/KTX-Software/blob/main/LICENSE.md",
+    "https://github.com/NSACloud/RE-Mesh-Editor",
+    "https://github.com/NSACloud/RE-Mesh-Editor/blob/main/modules/tex/file_re_tex.py",
+    "https://github.com/NSACloud/RE-Mesh-Editor/blob/main/modules/tex/re_tex_utils.py",
+    "https://github.com/Ryan-rsm-McKenzie/bsa-rs",
+    "https://github.com/ScanMountGoat/tegra_swizzle",
+    "https://github.com/Sollumz/Sollumz",
+    "https://github.com/Sollumz/wiki/blob/main/documentation/texture-dictionaries.md",
+    "https://github.com/TES5Edit/TES5Edit",
+    "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/BSArch.dpr",
+    "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/public/vtf/vtf.h",
+    "https://github.com/atenfyr/UAssetAPI",
+    "https://github.com/craftablescience/MareTF",
+    "https://github.com/craftablescience/sourcepp",
+    "https://github.com/craftablescience/sourcepp/blob/main/src/vtfpp/VTF.cpp",
+    "https://github.com/dexyfex/CodeWalker",
+    "https://github.com/dexyfex/CodeWalker/blob/master/CodeWalker.Core/GameFiles/FileTypes/YtdFile.cs",
+    "https://github.com/dexyfex/CodeWalker/blob/master/CodeWalker.Core/GameFiles/Resources/Texture.cs",
+    "https://github.com/dexyfex/CodeWalker/blob/master/CodeWalker/Forms/YtdForm.cs",
+    "https://github.com/dexyfex/CodeWalker/blob/master/Notice.txt",
+    "https://github.com/matiaszanolli/ByroRedux/blob/main/crates/bsa/src/ba2.rs",
+    "https://github.com/matyalatte/UE4-DDS-Tools",
+    "https://github.com/microsoft/DirectXTex",
+    "https://github.com/microsoft/DirectXTex/wiki/TGA-I-O-Functions",
+    "https://github.com/microsoft/DirectXTex/wiki/Texassemble",
+    "https://github.com/microsoft/DirectXTex/wiki/Texconv",
+    "https://github.com/nesrak1/AssetsTools.NET",
+    "https://github.com/seifhassine/REasy",
+    "https://github.com/seifhassine/REasy/releases",
+    "https://github.com/shadps4-emu/shadPS4",
+    "https://github.com/shadps4-emu/shadPS4/blob/main/src/video_core/amdgpu/resource.h",
+    "https://github.com/xenia-project/xenia/blob/master/LICENSE",
+    "https://github.com/xenia-project/xenia/blob/master/src/xenia/gpu/texture_address.h",
+    "https://github.com/xenia-project/xenia/blob/master/src/xenia/gpu/texture_info.h",
+    "https://github.khronos.org/KTX-Software/ktxtools/",
+    "https://imagemagick.org/formats/",
+    "https://imagemagick.org/license/",
+    "https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dds-header",
+    "https://registry.khronos.org/KTX/specs/1.0/ktxspec.v1.html",
+    "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+    "https://unity.com/legal/editor-terms-of-service/software",
+    "https://www.ludorg.net/amnesia/TGA_File_Format_Spec.html",
+    "https://www.unrealengine.com/eula/unreal",
+    "https://www.w3.org/TR/png-3/"
+  ]
+}

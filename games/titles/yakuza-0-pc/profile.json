@@ -1,0 +1,425 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-y0"
+        ]
+      },
+      "observed_non_dialogue_audio": {
+        "codec": "HCA",
+        "container": "CRI CPK",
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "community_reported",
+          "source_refs": [
+            "y0Guide"
+          ]
+        },
+        "paths": [
+          "media/data/soundcpk/"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Title-specific BIN and DAT strings in PAR",
+          "note": "Published community example covers a subset of scenario help text.",
+          "paths": [
+            "media/data/bootpar/boot.par"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "y0Guide",
+          "y0Tool"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "format": "CRI USM",
+          "paths": [
+            "media/data/movie_w64/*.usm"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "y0Guide"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-y0",
+        "y0Dep",
+        "launch-y0"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "media/Yakuza0.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "638970"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "asset_overrides": null,
+      "build_identity": {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "steam-y0dc",
+            "launch-y0dc"
+          ]
+        },
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "negative_guards": null,
+        "required_relative_paths": [
+          "runtime/media/startup.exe"
+        ],
+        "structure_hashes": null,
+        "version_markers": [
+          {
+            "source": "steam-app-id",
+            "value": "2988580"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Separate commercial Windows app with additional voice languages, new scenes and online Red Light Raid. Original edition paths and compatibility do not carry over."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-y0dc",
+          "y0DC"
+        ]
+      },
+      "id": "directors-cut-steam",
+      "locales": {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "steam-y0dc"
+          ]
+        },
+        "storefront_subtitle_labels": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "ja",
+          "ko",
+          "pt-BR",
+          "ru",
+          "zh-Hans",
+          "es-419",
+          "zh-Hant"
+        ],
+        "switching": null,
+        "text": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "ja",
+          "ko",
+          "pt-BR",
+          "ru",
+          "zh-Hans",
+          "es-419",
+          "zh-Hant"
+        ],
+        "voice": [
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      },
+      "mod_injection": {
+        "encryption_or_drm": {
+          "encrypted": null,
+          "signature_checked": null
+        },
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "steam-y0dc",
+            "y0DC"
+          ]
+        },
+        "non_destructive": null,
+        "requires_repack": null,
+        "scope": "offline localization structure only",
+        "strategy": "not_recommended"
+      },
+      "release_year": 2025
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "rggHistory",
+        "y0Tool",
+        "steam-y0"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/638970/?l=english"
+      },
+      {
+        "url": "https://www.segasammy.co.jp/en/ir/individual/interviews/archive/archive_20241105/"
+      },
+      {
+        "url": "https://github.com/gibbed/Gibbed.Yakuza0/blob/master/README.md"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1464174627"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2988580/?l=english"
+      },
+      {
+        "url": "https://ryu-ga-gotoku.com/zero-directorscut/asia_en/"
+      },
+      {
+        "url": "https://steamdb.info/depot/638971/"
+      },
+      {
+        "url": "https://github.com/SRMM-Studio/ShinRyuModManager"
+      },
+      {
+        "url": "https://github.com/SRMM-Studio/ShinRyuModManager/blob/main/ShinRyuModManager/Program.cs"
+      },
+      {
+        "url": "https://steamdb.info/app/638970/config/"
+      },
+      {
+        "url": "https://steamdb.info/app/2988580/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "y0Tool"
+        ]
+      },
+      "id": "legacy-par-budget",
+      "severity": "medium",
+      "summary": "The Yakuza 0 archive tool documents size limits for some PAR entries or archives."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-y0"
+      ]
+    },
+    "independent_text_voice": false
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-y0"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "ja"
+    ],
+    "voice": [
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "rggMods",
+        "rggModsSource"
+      ]
+    },
+    "non_destructive": true,
+    "strategy": "Shin Ryu Mod Manager overlay for the original PC build"
+  },
+  "profile_id": "yakuza-0-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-y0",
+      "url": "https://steamdb.info/app/638970/config/"
+    },
+    {
+      "id": "launch-y0dc",
+      "url": "https://steamdb.info/app/2988580/config/"
+    },
+    {
+      "id": "rggHistory",
+      "url": "https://www.segasammy.co.jp/en/ir/individual/interviews/archive/archive_20241105/"
+    },
+    {
+      "id": "rggMods",
+      "url": "https://github.com/SRMM-Studio/ShinRyuModManager"
+    },
+    {
+      "id": "rggModsSource",
+      "url": "https://github.com/SRMM-Studio/ShinRyuModManager/blob/main/ShinRyuModManager/Program.cs"
+    },
+    {
+      "id": "steam-y0",
+      "url": "https://store.steampowered.com/app/638970/?l=english"
+    },
+    {
+      "id": "steam-y0dc",
+      "url": "https://store.steampowered.com/app/2988580/?l=english"
+    },
+    {
+      "id": "y0DC",
+      "url": "https://ryu-ga-gotoku.com/zero-directorscut/asia_en/"
+    },
+    {
+      "id": "y0Dep",
+      "url": "https://steamdb.info/depot/638971/"
+    },
+    {
+      "id": "y0Guide",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1464174627"
+    },
+    {
+      "id": "y0Tool",
+      "url": "https://github.com/gibbed/Gibbed.Yakuza0/blob/master/README.md"
+    }
+  ],
+  "title": {
+    "display_name": "Yakuza 0",
+    "game_id": "yakuza-0",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

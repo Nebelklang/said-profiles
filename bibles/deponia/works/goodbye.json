@@ -1,0 +1,178 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "goodbye-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "241910",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-goodbye-steam-241910",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "goodbye"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/241910/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-goodbye-steam-241910",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "goodbye-fact-threat",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "goodbye"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/241910/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "threat",
+        "type": "term"
+      },
+      "text_en": "The Organon plans to destroy Deponia."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "goodbye-fact-disguise",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "goodbye"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/241910/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "disguise",
+        "type": "term"
+      },
+      "text_en": "Rufus encounters Organon officials while disguised."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "goodbye-fact-copies",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "goodbye"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/241910/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "copies",
+        "type": "term"
+      },
+      "text_en": "A cloning mishap leaves three versions of Rufus."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "goodbye-fact-destination",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "goodbye"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/241910/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "destination",
+        "type": "term"
+      },
+      "text_en": "Rufus wants to settle aboard Elysium with Goal."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "goodbye",
+    "level": "work",
+    "parents": [
+      "goodbye-setting",
+      "goodbye-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/241910/?l=german"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "goodbye-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "goodbye-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/241910/"
+        },
+        "status": "confirmed",
+        "title_en": "Goodbye Deponia (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "deponia"
+    ],
+    "id": "goodbye",
+    "lines": [
+      "goodbye-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/241910/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/241910/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Goodbye Deponia",
+    "year": 2013
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "speech filename and wave-bank entry",
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "y7Dep",
+          "rggAudio",
+          "y7Lang"
+        ]
+      },
+      "locales": {
+        "ja": {
+          "container": "CRI AWB",
+          "paths": [
+            "runtime/media/data/stream/speech_*.awb"
+          ]
+        }
+      },
+      "note": "The unqualified stream path is associated with the Japanese set. The exact English prefix and matching cue-sheet paths remain open."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Localized Dragon Engine database/UI PAR",
+          "note": "The localization project also names matching ui.yazawa.en.par and font.yazawa.en.par. reARMP documents support for the title's ARMP BIN database family. Inner coverage and encoding remain unverified.",
+          "paths": [
+            "runtime/media/data/db.yazawa.en.par"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "y7Dep",
+          "rggLoc",
+          "rggArmp"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "CRI USM"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "rggFiles"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-y7",
+        "y7Exe",
+        "y7Dep"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "runtime/media/Yakuza7.exe",
+      "runtime/media/data/db.yazawa.en.par"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1235140"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "rggHistory",
+        "rggAudio"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1235140/?l=english"
+      },
+      {
+        "url": "https://www.segasammy.co.jp/en/ir/individual/interviews/archive/archive_20241105/"
+      },
+      {
+        "url": "https://www.theseus.fi/bitstream/10024/901228/2/Yli-Paavalniemi_Alex.pdf#page=3"
+      },
+      {
+        "url": "https://steamdb.info/depot/1235141/"
+      },
+      {
+        "url": "https://www.nexusmods.com/yakuzalikeadragon/mods/172?tab=description"
+      },
+      {
+        "url": "https://www.siliconera.com/yakuza-like-a-dragon-interview-scott-strichart-on-jrpgs-puns-and-ambitious-localization/"
+      },
+      {
+        "url": "https://github.com/mosamadeeb/RyuModManager/wiki/Supported-Game-Files"
+      },
+      {
+        "url": "https://github.com/SRMM-Studio/ShinRyuModManager"
+      },
+      {
+        "url": "https://steamdb.info/app/1235140/config/"
+      },
+      {
+        "url": "https://github.com/SRMM-Studio/ShinRyuModManager/blob/main/ShinRyuModManager/Program.cs"
+      },
+      {
+        "url": "https://steamcommunity.com/app/1235140/discussions/0/603017946556552759/"
+      },
+      {
+        "url": "https://github.com/Ret-HZ/reARMP"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:dragon-engine",
+    "middleware:cri-adx2",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "rggFiles",
+          "rggMods"
+        ]
+      },
+      "id": "packed-par-loader",
+      "severity": "medium",
+      "summary": "The older Ryu Mod Manager lists a packed-PAR limitation for this title."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "y7Switch"
+      ]
+    },
+    "independent_text_voice": true,
+    "mechanism": "Game Settings > Audio Language in the title menu"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-y7"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "ja",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": "Game Settings > Audio Language in the title menu",
+    "text": [
+      "en",
+      "ja",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "rggMods",
+        "rggModsSource",
+        "rggLoc"
+      ]
+    },
+    "non_destructive": true,
+    "strategy": "Shin Ryu Mod Manager override set for the Yazawa build"
+  },
+  "profile_id": "yakuza-like-a-dragon-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "rggArmp",
+      "url": "https://github.com/Ret-HZ/reARMP"
+    },
+    {
+      "id": "rggAudio",
+      "url": "https://www.theseus.fi/bitstream/10024/901228/2/Yli-Paavalniemi_Alex.pdf#page=3"
+    },
+    {
+      "id": "rggFiles",
+      "url": "https://github.com/mosamadeeb/RyuModManager/wiki/Supported-Game-Files"
+    },
+    {
+      "id": "rggHistory",
+      "url": "https://www.segasammy.co.jp/en/ir/individual/interviews/archive/archive_20241105/"
+    },
+    {
+      "id": "rggLoc",
+      "url": "https://www.nexusmods.com/yakuzalikeadragon/mods/172?tab=description"
+    },
+    {
+      "id": "rggMods",
+      "url": "https://github.com/SRMM-Studio/ShinRyuModManager"
+    },
+    {
+      "id": "rggModsSource",
+      "url": "https://github.com/SRMM-Studio/ShinRyuModManager/blob/main/ShinRyuModManager/Program.cs"
+    },
+    {
+      "id": "steam-y7",
+      "url": "https://store.steampowered.com/app/1235140/?l=english"
+    },
+    {
+      "id": "y7Dep",
+      "url": "https://steamdb.info/depot/1235141/"
+    },
+    {
+      "id": "y7Exe",
+      "url": "https://steamdb.info/app/1235140/config/"
+    },
+    {
+      "id": "y7Lang",
+      "url": "https://www.siliconera.com/yakuza-like-a-dragon-interview-scott-strichart-on-jrpgs-puns-and-ambitious-localization/"
+    },
+    {
+      "id": "y7Switch",
+      "url": "https://steamcommunity.com/app/1235140/discussions/0/603017946556552759/"
+    }
+  ],
+  "title": {
+    "display_name": "Yakuza: Like a Dragon",
+    "game_id": "yakuza-like-a-dragon",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

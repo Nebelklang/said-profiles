@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "broken-age-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "232790",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-broken-age-steam-232790",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "broken-age"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/232790/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-broken-age-steam-232790",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "broken-age-fact-vella",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "broken-age"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/p/BRT1K9FV4LRR"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "vella",
+        "type": "term"
+      },
+      "text_en": "Vella and Shay face surprisingly similar problems in separate worlds."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "broken-age-fact-shay",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "broken-age"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/p/BRT1K9FV4LRR"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "shay",
+        "type": "term"
+      },
+      "text_en": "The player can switch between the two teenagers’ stories at will."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "broken-age",
+    "level": "work",
+    "parents": [
+      "broken-age-setting",
+      "broken-age-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/232790/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "broken-age-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "broken-age-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/232790/"
+        },
+        "status": "confirmed",
+        "title_en": "Broken Age (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "broken-age"
+    ],
+    "id": "broken-age",
+    "lines": [
+      "broken-age-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/232790/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/232790/"
+    },
+    "status": "confirmed",
+    "title_en": "Broken Age",
+    "year": 2014
+  }
+}

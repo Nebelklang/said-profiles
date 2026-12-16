@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "striker-kimimaro-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3601260",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-striker-kimimaro-steam-3601260",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "striker-kimimaro"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3601260/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-striker-kimimaro-steam-3601260",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "striker-kimimaro-fact-training",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "striker-kimimaro"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3601260/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "training",
+        "type": "term"
+      },
+      "text_en": "Kimimaro pairs two attack dances with a third dance as a secret technique."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "striker-kimimaro",
+    "level": "work",
+    "parents": [
+      "striker-kimimaro-setting",
+      "striker-kimimaro-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3601260/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "striker-kimimaro-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "striker-kimimaro-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3601260/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NTBSS: Master Character Training Pack - Kimimaro (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "shinobi-striker",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "striker-kimimaro",
+    "lines": [
+      "striker-kimimaro-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3601260/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3601260/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NTBSS: Master Character Training Pack - Kimimaro",
+    "year": 2026
+  }
+}

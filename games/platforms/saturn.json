@@ -1,0 +1,186 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "codec": "PCM",
+          "format": "AIFF"
+        },
+        {
+          "codec": "XA ADPCM",
+          "format": "CD-ROM XA Audio",
+          "sector_mode": "Mode 2 Form 2"
+        }
+      ],
+      "evidence": {
+        "source": [
+          "saturn-pcm"
+        ]
+      },
+      "library": "Sega PCM/ADPCM Playback Library"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codecs": [
+            "PCM",
+            "ADX"
+          ],
+          "extensions": [
+            ".cpk"
+          ],
+          "format": "Sega FILM",
+          "video_codec": "Cinepak"
+        }
+      ],
+      "evidence": {
+        "source": [
+          "saturn-cpk",
+          "saturn-film-tool"
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "saturn-disc",
+        "url": "https://antime.kapsi.fi/sega/files/ST-040-R4-051795.pdf#page=7"
+      },
+      {
+        "ref": "saturn-pcm",
+        "url": "https://docs.exodusemulator.com/Archives/SSDDV1R1E/c/c07/hon/p107.htm"
+      },
+      {
+        "ref": "saturn-cpk",
+        "url": "https://www.infochunk.com/saturn/segahtml_en/movi/cine/hon/p02_10.htm"
+      },
+      {
+        "ref": "saturn-film-tool",
+        "url": "https://github.com/TrekkiesUnite118/SegaSaturnFilmMuxer"
+      },
+      {
+        "ref": "mednafen-saturn",
+        "url": "https://mednafen.github.io/documentation/ss.html"
+      },
+      {
+        "ref": "mednafen-disc",
+        "url": "https://mednafen.github.io/documentation/mednafen.html"
+      },
+      {
+        "ref": "saturn-ssp",
+        "url": "https://segaxtreme.net/resources/sega-saturn-patcher.73/"
+      },
+      {
+        "ref": "saturn-ssp-io",
+        "url": "https://segaxtreme.net/threads/sega-saturn-patcher-discussion-thread.24721/"
+      }
+    ]
+  },
+  "kind": "platform",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "source": [
+          "saturn-disc"
+        ]
+      },
+      "id": "xa-form2-payload",
+      "severity": "high",
+      "summary": "2324-byte Mode 2 Form 2 payload in a 2352-byte raw sector."
+    }
+  ],
+  "mod_injection": {
+    "routes": [
+      {
+        "evidence": {
+          "source": [
+            "mednafen-saturn",
+            "mednafen-disc"
+          ]
+        },
+        "inputs": [
+          "CUE/BIN",
+          "CCD/IMG/SUB",
+          "cdrdao TOC subset"
+        ],
+        "strategy": "launch_disc_image",
+        "tool": "mednafen"
+      },
+      {
+        "evidence": {
+          "source": [
+            "saturn-ssp",
+            "saturn-ssp-io"
+          ]
+        },
+        "patch_extension": ".ssp",
+        "strategy": "apply_ssp_to_disc_image",
+        "tool": "sega-saturn-patcher"
+      }
+    ]
+  },
+  "packaging": {
+    "containers": [
+      {
+        "area_order": [
+          "CD-ROM",
+          "CD-DA"
+        ],
+        "data_sector_modes": [
+          "Mode 1",
+          "Mode 2 Form 1",
+          "Mode 2 Form 2"
+        ],
+        "evidence": {
+          "source": [
+            "saturn-disc"
+          ]
+        },
+        "filesystem": "ISO 9660",
+        "format": "Semi CD-ROM XA"
+      }
+    ]
+  },
+  "platform": {
+    "display_name": "Sega Saturn"
+  },
+  "profile_id": "saturn",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mednafen-disc",
+      "url": "https://mednafen.github.io/documentation/mednafen.html"
+    },
+    {
+      "id": "mednafen-saturn",
+      "url": "https://mednafen.github.io/documentation/ss.html"
+    },
+    {
+      "id": "saturn-cpk",
+      "url": "https://www.infochunk.com/saturn/segahtml_en/movi/cine/hon/p02_10.htm"
+    },
+    {
+      "id": "saturn-disc",
+      "url": "https://antime.kapsi.fi/sega/files/ST-040-R4-051795.pdf#page=7"
+    },
+    {
+      "id": "saturn-film-tool",
+      "url": "https://github.com/TrekkiesUnite118/SegaSaturnFilmMuxer"
+    },
+    {
+      "id": "saturn-pcm",
+      "url": "https://docs.exodusemulator.com/Archives/SSDDV1R1E/c/c07/hon/p107.htm"
+    },
+    {
+      "id": "saturn-ssp",
+      "url": "https://segaxtreme.net/resources/sega-saturn-patcher.73/"
+    },
+    {
+      "id": "saturn-ssp-io",
+      "url": "https://segaxtreme.net/threads/sega-saturn-patcher-discussion-thread.24721/"
+    }
+  ]
+}

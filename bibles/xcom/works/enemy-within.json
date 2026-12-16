@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "enemy-within-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "225340",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-enemy-within-steam-225340",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "enemy-within"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/225340/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-enemy-within-steam-225340",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "enemy-within-fact-base",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "enemy-within"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/225340/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "base",
+        "type": "term"
+      },
+      "text_en": "Enemy Within expands Enemy Unknown."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "enemy-within-fact-enemy",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "enemy-within"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/225340/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "enemy",
+        "type": "term"
+      },
+      "text_en": "EXALT is a new hostile organization."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "enemy-within-fact-material",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "enemy-within"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/225340/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "material",
+        "type": "term"
+      },
+      "text_en": "MELD is an extraterrestrial resource in the expansion."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "enemy-within",
+    "level": "work",
+    "parents": [
+      "enemy-within-setting",
+      "enemy-within-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/225340/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "enemy-within-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "enemy-within-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/225340/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "XCOM: Enemy Within (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "enemy-unknown",
+    "franchises": [
+      "xcom"
+    ],
+    "id": "enemy-within",
+    "lines": [
+      "enemy-within-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/225340/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/225340/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "XCOM: Enemy Within",
+    "work_type": "story_expansion",
+    "year": 2013
+  }
+}

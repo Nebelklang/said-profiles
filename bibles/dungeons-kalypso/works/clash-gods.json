@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "clash-gods-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "824610",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-clash-gods-steam-824610",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "clash-gods"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/824610/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-clash-gods-steam-824610",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "clash-gods-fact-sequence",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "clash-gods"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/824610/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sequence",
+        "type": "term"
+      },
+      "text_en": "The story follows the victory over Tanos."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "clash-gods-fact-foe",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "clash-gods"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/824610/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "foe",
+        "type": "term"
+      },
+      "text_en": "The Goddess of Light stands between Evil and sole rule of the world."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "clash-gods",
+    "level": "work",
+    "parents": [
+      "clash-gods-setting",
+      "clash-gods-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/824610/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "clash-gods-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "clash-gods-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/824610/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeons 3 - Clash of Gods (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "dungeons-3",
+    "franchises": [
+      "dungeons-kalypso"
+    ],
+    "id": "clash-gods",
+    "lines": [
+      "clash-gods-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/824610/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/824610/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeons 3 - Clash of Gods",
+    "work_type": "story_expansion",
+    "year": 2018
+  }
+}

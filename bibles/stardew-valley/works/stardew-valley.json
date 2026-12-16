@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "stardew-valley-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "413150",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-stardew-valley-steam-413150",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "stardew-valley"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/413150/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-stardew-valley-steam-413150",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stardew-valley-fact-inheritance",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stardew-valley"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/stardew-valley/9mwr1nc6vq6l"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "inheritance",
+        "type": "term"
+      },
+      "text_en": "The player inherits the farm from a grandfather."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stardew-valley-fact-joja",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stardew-valley"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/stardew-valley/9mwr1nc6vq6l"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "joja",
+        "type": "term"
+      },
+      "text_en": "Local traditions decline after Joja arrives."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stardew-valley-fact-valley",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stardew-valley"
+        ]
+      },
+      "source": {
+        "url": "https://www.stardewvalley.net/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "valley",
+        "type": "term"
+      },
+      "text_en": "Pelican Town is home to more than thirty potential friends."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "stardew-valley",
+    "level": "work",
+    "parents": [
+      "stardew-valley-setting",
+      "stardew-valley-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.stardewvalley.net/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "stardew-valley-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "stardew-valley-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/413150/"
+        },
+        "status": "confirmed",
+        "title_en": "Stardew Valley (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "stardew-valley"
+    ],
+    "id": "stardew-valley",
+    "lines": [
+      "stardew-valley-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.stardewvalley.net/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.stardewvalley.net/"
+    },
+    "status": "confirmed",
+    "title_en": "Stardew Valley",
+    "year": 2016
+  }
+}

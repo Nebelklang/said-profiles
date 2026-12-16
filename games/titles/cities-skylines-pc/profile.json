@@ -1,0 +1,301 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "cs_depot",
+          "cs_dlc"
+        ]
+      },
+      "format": "Loose .ogg radio/broadcast audio",
+      "note": "Manifest rows cover broadcasts and commercials. Per-clip spoken language, codec within Ogg and base versus optional radio scope are unestablished.",
+      "paths": [
+        "Files/Radio/Broadcast",
+        "Files/Radio/Commercial"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": {
+      "addressing": "Binary table keyed by entry name, key and index in the reference tool.",
+      "containers": [
+        {
+          "format": "Colossal Order binary .locale",
+          "paths": [
+            "Files/Locale/en.locale",
+            "Files/Locale/fr.locale",
+            "Files/Locale/de.locale",
+            "Files/Locale/es.locale",
+            "Files/Locale/pl.locale",
+            "Files/Locale/pt.locale",
+            "Files/Locale/ru.locale",
+            "Files/Locale/zh.locale",
+            "Files/Locale/ko.locale"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "cs_depot",
+          "cs_parser"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cs_depot",
+        "store_255710"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Cities.exe",
+      "Files/Locale/en.locale"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "255710"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "255711"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Paradox documents a disaster alert/radio feature in this PC add-on."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cs_dlc"
+        ]
+      },
+      "id": "natural-disasters"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cs_depot",
+        "cs_mod"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/255711/"
+      },
+      {
+        "url": "https://www.paradoxinteractive.com/games/cities-skylines/add-ons/cities-skylines-natural-disasters"
+      },
+      {
+        "url": "https://steamcommunity.com/app/255710/discussions/0/451850849190864832/"
+      },
+      {
+        "url": "https://steamcommunity.com/workshop/filedetails/?id=427164957"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mzch/CSL_packunpack/master/packunpack.rb"
+      },
+      {
+        "url": "https://store.steampowered.com/app/255710/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "cs_menu"
+      ]
+    },
+    "mechanism": "In-game Options language selector (reported)."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_255710"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_255710"
+        ]
+      },
+      "voice": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "store_full_audio": [],
+    "switching": "In-game Options language selector (reported).",
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "ko",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "cs_mod",
+        "cs_parser"
+      ]
+    },
+    "strategy": "A title-specific Workshop localization mod and a binary .locale packing tool are documented. Current-build load order and activation require a retail check."
+  },
+  "profile_id": "cities-skylines-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cs_depot",
+      "url": "https://steamdb.info/depot/255711/"
+    },
+    {
+      "id": "cs_dlc",
+      "url": "https://www.paradoxinteractive.com/games/cities-skylines/add-ons/cities-skylines-natural-disasters"
+    },
+    {
+      "id": "cs_menu",
+      "url": "https://steamcommunity.com/app/255710/discussions/0/451850849190864832/"
+    },
+    {
+      "id": "cs_mod",
+      "url": "https://steamcommunity.com/workshop/filedetails/?id=427164957"
+    },
+    {
+      "id": "cs_parser",
+      "url": "https://raw.githubusercontent.com/mzch/CSL_packunpack/master/packunpack.rb"
+    },
+    {
+      "id": "store_255710",
+      "url": "https://store.steampowered.com/app/255710/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Cities: Skylines",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cs_depot",
+        "store_255710"
+      ]
+    },
+    "game_id": "cities-skylines",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Die Legende von Zelda"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-series-title",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "note_en": "Localized German title of the 1989 animated series (games keep English 'The Legend of Zelda').",
+      "source": {
+        "url": "https://www.fernsehserien.de/die-legende-von-zelda"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:animated-series-1989",
+        "type": "work_title"
+      },
+      "target": "Die Legende von Zelda"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Sprite"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-spryte",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "note_en": "German dub spelling/rendering of Spryte.",
+      "source": {
+        "url": "https://www.fernsehserien.de/die-legende-von-zelda"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:spryte",
+        "type": "character"
+      },
+      "target": "Sprite"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "König Harkinian"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-harkinian",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:king-harkinian",
+        "type": "character"
+      },
+      "target": "König Harkinian"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Triforce der Macht"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-triforce-power",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "note_en": "1989 TV dub translates Power as 'Macht' alongside 'Kraft', diverging from modern game 'Triforce der Kraft'.",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-de-game-triforce-power"
+        }
+      ],
+      "source": {
+        "url": "https://www.fernsehserien.de/die-legende-von-zelda"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:triforce-of-power",
+        "type": "term"
+      },
+      "target": "Triforce der Macht"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Triforce der Weisheit"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-triforce-wisdom",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.fernsehserien.de/die-legende-von-zelda"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:triforce-of-wisdom",
+        "type": "term"
+      },
+      "target": "Triforce der Weisheit"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Unterwelt"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-underworld",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "note_en": "Ganon's subterranean realm in the 1989 series (ep. 8 'Verbindungen zur Unterwelt'), distinct from ALttP's 'Schattenwelt'.",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-de-game-dark-world"
+        }
+      ],
+      "source": {
+        "url": "https://www.zeichentrickserien.de/zelda.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:dark-world",
+        "type": "term"
+      },
+      "target": "Unterwelt"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Hyrule"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-hyrule",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.fernsehserien.de/die-legende-von-zelda"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:hyrule",
+        "type": "term"
+      },
+      "target": "Hyrule"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Moblin"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-moblin",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.fernsehserien.de/die-legende-von-zelda"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "species:moblin",
+        "type": "term"
+      },
+      "target": "Moblin"
+    }
+  ],
+  "layer": {
+    "id": "loc-de-DE-screen-dub",
+    "level": "localization_line",
+    "parents": [
+      "franchise-the-legend-of-zelda"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "the-legend-of-zelda",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

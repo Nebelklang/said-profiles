@@ -1,0 +1,281 @@
+{
+  "assets": {
+    "archives": {
+      "containers": [
+        {
+          "evidence": [
+            "gclib-rarc"
+          ],
+          "format": "rarc",
+          "magic": "RARC",
+          "tables": [
+            "directory_nodes",
+            "file_entries",
+            "strings"
+          ]
+        }
+      ]
+    },
+    "audio_voice": {
+      "containers": [
+        {
+          "codec": "dsp-adpcm",
+          "evidence": [
+            "dsp",
+            "dsp-file",
+            "vgaudio"
+          ],
+          "extension": ".dsp",
+          "format": "dsp",
+          "frame_bytes": 8,
+          "frame_samples": 14,
+          "state": [
+            "coefficients",
+            "initial_predictor_scale",
+            "initial_history",
+            "loop_predictor_scale",
+            "loop_history"
+          ]
+        }
+      ]
+    },
+    "disc_image": {
+      "containers": [
+        {
+          "evidence": [
+            "gclib",
+            "dolphin-offsets",
+            "dolphin-dir",
+            "gcm-code"
+          ],
+          "extensions": [
+            ".gcm",
+            ".iso"
+          ],
+          "format": "gcm",
+          "header_offsets": {
+            "dol": "0x420",
+            "fst": "0x424",
+            "fst_size": "0x428"
+          },
+          "layout": [
+            "disc_header",
+            "apploader",
+            "dol",
+            "fst",
+            "file_data"
+          ]
+        },
+        {
+          "chunked": true,
+          "compression_includes": [
+            "zstandard"
+          ],
+          "design": "wia_derived",
+          "evidence": [
+            "dolphin-rvz"
+          ],
+          "extension": ".rvz",
+          "format": "rvz",
+          "layer": "disc_image",
+          "minimum_chunk_bytes": 32768
+        }
+      ]
+    },
+    "filesystem": {
+      "byte_order": "big",
+      "entry_size_bytes": 12,
+      "evidence": [
+        "dolphin-fst"
+      ],
+      "format": "gc-wii-fst",
+      "offset_unit_bytes": 1
+    },
+    "fonts": {
+      "containers": [
+        {
+          "evidence": [
+            "gclib"
+          ],
+          "format": "bfn"
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": [
+            "gclib-bmg"
+          ],
+          "format": "bmg",
+          "magic": "MESGbmg1",
+          "sections": {
+            "entries": "INF1",
+            "strings": "DAT1"
+          }
+        }
+      ]
+    }
+  },
+  "display_name": "Nintendo GameCube",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "dolphin-dir",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/DirectoryBlob.cpp"
+      },
+      {
+        "ref": "dolphin-fst",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/FileSystemGCWii.cpp"
+      },
+      {
+        "ref": "dolphin-menu",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DolphinQt/GameList/GameList.cpp"
+      },
+      {
+        "ref": "dolphin-offsets",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/DiscUtils.cpp"
+      },
+      {
+        "ref": "dolphin-rvz",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/docs/WiaAndRvz.md"
+      },
+      {
+        "ref": "dsp",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/coding/ngc_dsp_decoder.c"
+      },
+      {
+        "ref": "dsp-file",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ngc_dsp_std.c"
+      },
+      {
+        "ref": "gclib",
+        "url": "https://github.com/LagoLunatic/gclib"
+      },
+      {
+        "ref": "gclib-bmg",
+        "url": "https://github.com/LagoLunatic/gclib/blob/master/gclib/bmg.py"
+      },
+      {
+        "ref": "gclib-rarc",
+        "url": "https://github.com/LagoLunatic/gclib/blob/master/gclib/rarc.py"
+      },
+      {
+        "ref": "gcm-code",
+        "url": "https://github.com/LagoLunatic/gclib/blob/master/gclib/gcm.py"
+      },
+      {
+        "ref": "riivolution-boot",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/Boot/Boot.cpp"
+      },
+      {
+        "ref": "riivolution-patcher",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/RiivolutionPatcher.cpp"
+      },
+      {
+        "ref": "riivolution-xml",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/RiivolutionParser.cpp"
+      },
+      {
+        "ref": "vgaudio",
+        "url": "https://github.com/Thealexbarney/VGAudio"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "alternatives": [
+      {
+        "entry_action": "Start with Riivolution Patches...",
+        "evidence": [
+          "dolphin-menu",
+          "riivolution-xml",
+          "riivolution-patcher",
+          "riivolution-boot"
+        ],
+        "path_attributes": {
+          "source": "external",
+          "target": "disc"
+        },
+        "replacement_units": [
+          "file",
+          "folder"
+        ],
+        "strategy": "riivolution_xml_overlay"
+      }
+    ],
+    "asset_root": "files/",
+    "emulator": "Dolphin",
+    "entry_path": "sys/main.dol",
+    "evidence": [
+      "dolphin-dir"
+    ],
+    "strategy": "boot_extracted_disc"
+  },
+  "profile_id": "gamecube",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dolphin-dir",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/DirectoryBlob.cpp"
+    },
+    {
+      "id": "dolphin-fst",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/FileSystemGCWii.cpp"
+    },
+    {
+      "id": "dolphin-menu",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DolphinQt/GameList/GameList.cpp"
+    },
+    {
+      "id": "dolphin-offsets",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/DiscUtils.cpp"
+    },
+    {
+      "id": "dolphin-rvz",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/docs/WiaAndRvz.md"
+    },
+    {
+      "id": "dsp",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/coding/ngc_dsp_decoder.c"
+    },
+    {
+      "id": "dsp-file",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ngc_dsp_std.c"
+    },
+    {
+      "id": "gclib",
+      "url": "https://github.com/LagoLunatic/gclib"
+    },
+    {
+      "id": "gclib-bmg",
+      "url": "https://github.com/LagoLunatic/gclib/blob/master/gclib/bmg.py"
+    },
+    {
+      "id": "gclib-rarc",
+      "url": "https://github.com/LagoLunatic/gclib/blob/master/gclib/rarc.py"
+    },
+    {
+      "id": "gcm-code",
+      "url": "https://github.com/LagoLunatic/gclib/blob/master/gclib/gcm.py"
+    },
+    {
+      "id": "riivolution-boot",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/Boot/Boot.cpp"
+    },
+    {
+      "id": "riivolution-patcher",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/RiivolutionPatcher.cpp"
+    },
+    {
+      "id": "riivolution-xml",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/RiivolutionParser.cpp"
+    },
+    {
+      "id": "vgaudio",
+      "url": "https://github.com/Thealexbarney/VGAudio"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "language",
+          "dialect",
+          "emotion",
+          "speaking_rate",
+          "volume",
+          "text_in_audio_out_streaming"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "pt",
+            "onnx"
+          ],
+          "output": "waveform",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/blob/main/cosyvoice3.yaml"
+        },
+        {
+          "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/tree/main"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "chinese_dialects_at_least": 18,
+          "codes": [
+            "de",
+            "en",
+            "es",
+            "fr",
+            "it",
+            "ja",
+            "ko",
+            "ru",
+            "zh"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "CosyVoice",
+          "PyTorch"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "latency_ms_low_as": 150,
+            "mode": "bi_streaming"
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "cross_lingual": true,
+          "mode": "reference_audio",
+          "reference_transcript": "depends_on_inference_mode"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "fun-cosyvoice3-0-5b-2512",
+  "schema": "said.model.registry.v1"
+}

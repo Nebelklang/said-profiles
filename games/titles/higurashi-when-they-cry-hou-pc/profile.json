@@ -1,0 +1,252 @@
+{
+  "assets": {
+    "audio_voice": {
+      "scope": "unvoiced_retail"
+    },
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "by_depot": {
+        "310361": {
+          "containers": [
+            {
+              "format": "higurashi-script-txt",
+              "paths": [
+                "HigurashiEp01_Data/StreamingAssets/Scripts/*.txt"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "HigurashiEp01.exe",
+      "HigurashiEp01_Data/StreamingAssets/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "310360"
+      },
+      {
+        "source": "steam-depot",
+        "value": "310361"
+      },
+      {
+        "source": "steam-depot-zh-Hans",
+        "value": "310364"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Community Russian port by -07-; official PC release unestablished."
+      },
+      "id": "renpy-07"
+    },
+    {
+      "differences": {
+        "note": "MangaGamer Unity base with Japanese voices, PS3 sprite lip sync and console openings."
+      },
+      "id": "07th-mod-ch1"
+    },
+    {
+      "differences": {
+        "note": "Separate MangaGamer chapter releases; file and locale coverage unreviewed."
+      },
+      "id": "ch2-ch8"
+    }
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text"
+        ],
+        "refs": [
+          "store"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "build_identity",
+          "assets.text",
+          "known_pitfalls"
+        ],
+        "refs": [
+          "depots",
+          "standard",
+          "chinese"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "locales.voice",
+          "assets.audio_voice",
+          "assets.subtitles.in_engine_dialogue"
+        ],
+        "refs": [
+          "store",
+          "standard",
+          "mod-features"
+        ],
+        "status": "inference"
+      },
+      {
+        "fields": [
+          "locales.switching.text.zh-Hans"
+        ],
+        "refs": [
+          "mg-update"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "locales.switching.text.en-US",
+          "locales.switching.text.ja-JP"
+        ],
+        "refs": [
+          "hotkey"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "editions.renpy-07"
+        ],
+        "refs": [
+          "renpy-port",
+          "renpy-port-report"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "editions.07th-mod-ch1",
+          "editions.ch2-ch8",
+          "mod_injection"
+        ],
+        "refs": [
+          "mod-features",
+          "manual",
+          "voice-details"
+        ],
+        "status": "source_supported"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/310360/?l=english"
+      },
+      {
+        "ref": "depots",
+        "url": "https://steamdb.info/app/310360/depots/"
+      },
+      {
+        "ref": "standard",
+        "url": "https://steamdb.info/depot/310361/"
+      },
+      {
+        "ref": "chinese",
+        "url": "https://steamdb.info/depot/310364/"
+      },
+      {
+        "ref": "mg-update",
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=Higurashi+When+They+Cry+Hou+-+Ch.1+Onikakushi&appids=310360&feed=steam_community_announcements&headlines=0"
+      },
+      {
+        "ref": "hotkey",
+        "url": "https://steamcommunity.com/app/310360/discussions/0/620713633853753150/"
+      },
+      {
+        "ref": "mod-features",
+        "url": "https://wiki.07th-mod.com/Higurashi/Higurashi-Getting-started/"
+      },
+      {
+        "ref": "manual",
+        "url": "https://wiki.07th-mod.com/Higurashi/Manual-Installation/"
+      },
+      {
+        "ref": "voice-details",
+        "url": "https://wiki.07th-mod.com/developer/voice/voice-details/"
+      },
+      {
+        "ref": "renpy-port",
+        "url": "https://visnovel.moe/novels/higurashi-no-naku-koro-ni"
+      },
+      {
+        "ref": "renpy-port-report",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1841205309"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "separate-cn-data-layout",
+      "summary": "The Simplified Chinese depot has no loose Scripts files beyond .keep."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "text": {
+        "en-US": "in_game_language_or_l_key",
+        "ja-JP": "in_game_language_or_l_key",
+        "zh-Hans": "steam_game_language"
+      }
+    },
+    "text": [
+      "en-US",
+      "ja-JP",
+      "zh-Hans"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "non_destructive": false,
+    "root": "HigurashiEp01_Data/StreamingAssets/",
+    "script_override_directory": "HigurashiEp01_Data/StreamingAssets/Update/",
+    "strategy": "07th_mod_chapter_patch",
+    "variant_audio": {
+      "addressing": "ModPlayVoiceLS_filename",
+      "locale": "ja-JP",
+      "member_format": "ogg"
+    },
+    "variant_lip_face_data": {
+      "binding": "ModPlayVoiceLS_character_and_enable_flag",
+      "mode": "ps3_sprite_lip_sync"
+    },
+    "variant_video": {
+      "scope": "console_openings"
+    }
+  },
+  "profile_id": "higurashi-when-they-cry-hou-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Higurashi When They Cry Hou - Ch.1 Onikakushi",
+    "game_id": "higurashi-when-they-cry-hou",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

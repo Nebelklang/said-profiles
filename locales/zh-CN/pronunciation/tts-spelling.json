@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "resolved_initialism_in_code_switched_dialogue",
+        "example_self_made": [
+          {
+            "spoken": "U S B",
+            "written": "USB"
+          },
+          {
+            "spoken": "N P C",
+            "written": "NPC"
+          }
+        ],
+        "operation": "alias",
+        "rule": "Space letters in the render variant and preserve case in the display text."
+      },
+      "id": "zh-tts-letter-names",
+      "source": {
+        "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/97921/1/ding17_interspeech.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "resolved_mixed_term",
+        "example_self_made": [
+          {
+            "spoken": "P S 五",
+            "written": "PS5"
+          },
+          {
+            "spoken": "四 K",
+            "written": "4K"
+          }
+        ],
+        "operation": "alias",
+        "rule": "Expand only the spoken components declared by the lexicon."
+      },
+      "id": "zh-tts-mixed-token",
+      "source": {
+        "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/97921/1/ding17_interspeech.pdf"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "resolved_mandarin_polyphone",
+        "example_self_made": [
+          {
+            "spoken": "<|phoneme_start|>tiao2<|phoneme_end|>试。",
+            "written": "调试。"
+          }
+        ],
+        "operation": "inline_phoneme",
+        "rule": "One lowercase pinyin syllable with tone digit 1–5 per tag. A tagged syllable replaces the corresponding Han text."
+      },
+      "id": "zh-tts-polyphone",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/chinese"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "resolved_mandarin_name_or_term",
+        "example_self_made": [
+          {
+            "spoken": "<|phoneme_start|>qing1<|phoneme_end|><|phoneme_start|>jiu3<|phoneme_end|>",
+            "written": "清酒"
+          }
+        ],
+        "operation": "inline_phoneme",
+        "rule": "Place one adjacent tag per replacement syllable in spoken order."
+      },
+      "id": "zh-tts-adjacent-mandarin-phonemes",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/chinese"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "drama_3_inline_pronunciation",
+        "example_self_made": [
+          {
+            "spoken": "<|phoneme_start|>chong2<|phoneme_end|>来。",
+            "written": "重来。"
+          }
+        ],
+        "operation": "inline_phoneme",
+        "rule": "Drama 3 documents pinyin for Chinese phoneme tags. Resolve the intended syllable before tagging. For retained English pronunciations use the documented English inventory."
+      },
+      "id": "zh-tts-drama3-inline",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3.md#pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "ambiguous_numeric_or_lexical_sense",
+        "example_self_made": [
+          {
+            "written": "3:01"
+          }
+        ],
+        "operation": "review",
+        "rule": "Leave unresolved values null."
+      },
+      "id": "zh-tts-checker-unresolved",
+      "source": {
+        "url": "https://arxiv.org/abs/1911.04128"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "fish_audio_hosted_alias_dictionary",
+        "example_self_made": [
+          {
+            "spoken": "剩余生命值",
+            "written": "剩余HP"
+          }
+        ],
+        "operation": "api_alias",
+        "rule": "Use phrase-scoped alias keys. The hosted API matches substrings leftmost-longest. Boundary-aware replacements belong in the render text before submission."
+      },
+      "id": "zh-tts-hosted-dictionary-alias",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech.md"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "zh-CN",
+  "schema": "said.locale.pronunciation.v1"
+}

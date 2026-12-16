@@ -1,0 +1,83 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "-",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false
+        },
+        "language": "Chinese (Simplified)",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "max_chars_per_line": 16,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "avoid_financial_glyphs_for_round_values": true,
+          "digit_width": "half",
+          "mixed_word_digit_number": false,
+          "numerals_for": [
+            "addresses",
+            "identifiers",
+            "measurements",
+            "dates",
+            "exact_times"
+          ],
+          "spell_out_if_space": true,
+          "spell_out_range": [
+            1,
+            10
+          ],
+          "suppress_grouping_at_digits": 4
+        },
+        "open": {
+          "numbers.numerals_above": {
+            "evidence": "unverified",
+            "id": "ZH-HANS-NUM"
+          }
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "single_curly",
+          "outer": "double_curly",
+          "punctuation": "inside_full_sentence"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 9,
+              "children": 7
+            },
+            "sdh": {
+              "adult": 11,
+              "children": 9
+            }
+          }
+        },
+        "sdh": {
+          "dub_basis": "dub_audio_or_script",
+          "label_case": "lowercase_except_proper_nouns",
+          "label_delimiter": "square_brackets",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "max_chars_per_line": 18,
+          "plot_significant_sound": "caption_unless_clear_from_visuals",
+          "speaker_id_with_dialogue": "same_line_preferred"
+        }
+      },
+      "id": "zh-Hans",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215986007-Chinese-Simplified-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "zh-Hans",
+  "schema": "said.locale.research.v1"
+}

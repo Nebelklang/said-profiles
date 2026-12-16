@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "seventh-guest-original-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "255920",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-seventh-guest-original-steam-255920",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "seventh-guest-original"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/255920/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-seventh-guest-original-steam-255920",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "seventh-guest-original-fact-count",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "seventh-guest-original"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/255920/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "count",
+        "type": "term"
+      },
+      "text_en": "The six publicly known guests were joined by one other person."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "seventh-guest-original-fact-house",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "seventh-guest-original"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/255920/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "house",
+        "type": "term"
+      },
+      "text_en": "Stauf made toys and puzzles before his house became deserted."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "seventh-guest-original",
+    "level": "work",
+    "parents": [
+      "seventh-guest-original-setting",
+      "seventh-guest-original-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/255920/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "seventh-guest-original-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "seventh-guest-original-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/255920/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The 7th Guest (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "seventh-guest"
+    ],
+    "id": "seventh-guest-original",
+    "lines": [
+      "seventh-guest-original-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/255920/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/255920/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The 7th Guest",
+    "year": 1993
+  }
+}

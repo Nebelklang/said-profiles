@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "machine-for-pigs-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "239200",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-machine-for-pigs-steam-239200",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "machine-for-pigs"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/239200/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-machine-for-pigs-steam-239200",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "machine-for-pigs-fact-country",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "machine-for-pigs"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/amnesia_a_machine_for_pigs"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "country",
+        "type": "term"
+      },
+      "text_en": "Mandus is haunted by visions of a disastrous expedition to Mexico."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "machine-for-pigs-fact-children",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "machine-for-pigs"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP1188-CUSA05457_00-AMNESIACOLECTION"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "children",
+        "type": "term"
+      },
+      "text_en": "Despite his fever, Mandus remembers that he must save his children."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "machine-for-pigs-fact-device",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "machine-for-pigs"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/amnesia_a_machine_for_pigs"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "device",
+        "type": "term"
+      },
+      "text_en": "A machine shakes the floor of his otherwise quiet house."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "machine-for-pigs",
+    "level": "work",
+    "parents": [
+      "machine-for-pigs-setting",
+      "machine-for-pigs-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/239200/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "machine-for-pigs-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "machine-for-pigs-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/239200/"
+        },
+        "status": "confirmed",
+        "title_en": "Amnesia: A Machine for Pigs (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "amnesia"
+    ],
+    "id": "machine-for-pigs",
+    "lines": [
+      "machine-for-pigs-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/239200/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/239200/"
+    },
+    "status": "confirmed",
+    "title_en": "Amnesia: A Machine for Pigs",
+    "year": 2013
+  }
+}

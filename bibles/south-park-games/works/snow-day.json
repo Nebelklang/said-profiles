@@ -1,0 +1,304 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "fact-snow-premise",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=t1fNybeGKFs"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:snow-day",
+        "type": "work"
+      },
+      "text_en": "A blizzard closes school and starts a new adventure for the New Kid."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-home-brew-mode",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://southpark.thqnordic.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:home-brew",
+        "type": "term"
+      },
+      "text_en": "Nichole’s add-on introduces new challenge rules."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "audio-snow-pc",
+      "kind": "voice_edition",
+      "localization_line": "de-DE:game-l10n",
+      "qualifier": "steam_windows",
+      "source": {
+        "url": "https://store.steampowered.com/app/1214650/SOUTH_PARK_SNOW_DAY/?l=german&packageid=976993"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:snow-day",
+        "type": "work"
+      },
+      "text": {
+        "interface": true,
+        "locale": "de-DE",
+        "subtitles": true
+      },
+      "voice_locales_in_scope": [
+        "en-US",
+        "de-DE"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "audio-snow-ps5-listing",
+      "kind": "voice_edition",
+      "listed_voice_locales": [
+        "en-US"
+      ],
+      "localization_line": "de-DE:game-l10n",
+      "qualifier": "playstation_store_de",
+      "source": {
+        "url": "https://store.playstation.com/de-de/concept/10008055"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:snow-day",
+        "type": "work"
+      },
+      "text": {
+        "interface": true,
+        "locale": "de-DE"
+      }
+    },
+    {
+      "distribution": "day_one_patch_report",
+      "evidence": "source_backed",
+      "id": "audio-snow-ps5-disc",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "qualifier": "german_austrian_swiss_ps5_retail",
+      "regions": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "source": {
+        "url": "https://ogdb.eu/index.php?gameid=159701&section=game"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:snow-day",
+        "type": "work"
+      }
+    },
+    {
+      "distribution": "voice_over_language_pack",
+      "evidence": "source_backed",
+      "id": "audio-snow-switch-pack",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "qualifier": "nintendo_switch",
+      "source": {
+        "url": "https://www.nintendo.com/de-de/DLC/SOUTH-PARK-SNOW-DAY-Voice-Over-Language-Pack-2550069.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:snow-day",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "full_voice_available": false,
+      "id": "fact-japanese-text",
+      "kind": "world_fact",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://southpark.thqnordic.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:snow-day",
+        "type": "work"
+      },
+      "text_available": true,
+      "text_en": "Japanese is listed for text on the published language matrix."
+    },
+    {
+      "category": "edition_audio",
+      "evidence": "source_backed",
+      "id": "conflict-snow-ps5-voice",
+      "kind": "conflict",
+      "related_ids": [
+        "audio-snow-ps5-listing",
+        "audio-snow-ps5-disc"
+      ],
+      "review_status": "open",
+      "source": {
+        "url": "https://store.playstation.com/de-de/concept/10008055"
+      },
+      "sources": [
+        {
+          "url": "https://southpark.thqnordic.com/"
+        },
+        {
+          "url": "https://ogdb.eu/index.php?gameid=159701&section=game"
+        },
+        {
+          "url": "https://www.nintendo.com/de-de/DLC/SOUTH-PARK-SNOW-DAY-Voice-Over-Language-Pack-2550069.html"
+        }
+      ],
+      "status": "confirmed",
+      "text_en": "The German PS5 storefront lists English voice. The publisher lists German voice, and a retail PS5 report describes a launch patch."
+    },
+    {
+      "character_id": "char-kenny",
+      "evidence": "source_backed",
+      "id": "fact-alias-n-princess-kenny",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "relation": "alias_of",
+      "revealed_in": {
+        "work": "snow-day"
+      },
+      "source": {
+        "url": "https://steamcommunity.com/achievements/1214650?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:princess-kenny",
+        "label_en": "Princess Kenny",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-stan-marshwalkers",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Near Main Street",
+        "work": "snow-day"
+      },
+      "source": {
+        "url": "https://southpark.wiki.gg/wiki/South_Park%3A_Snow_Day%21/Chapters"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:marshwalker",
+        "type": "term"
+      },
+      "text_en": "Stan leads the Marshwalkers."
+    },
+    {
+      "episode": "S22E03",
+      "evidence": "source_backed",
+      "id": "fact-hankey-tv-callback",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "related_work": "south-park-tv-series",
+      "revealed_in": {
+        "chapter": "The Test of Strength",
+        "work": "snow-day"
+      },
+      "source": {
+        "url": "https://southpark.wiki.gg/wiki/Mr._Hankey"
+      },
+      "sources": [
+        {
+          "url": "https://southpark.cc.com/w/index.php?title=The_Problem_With_a_Poo"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:hankey",
+        "type": "character"
+      },
+      "text_en": "The game refers to the exile portrayed in the TV series."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "snow-day",
+    "level": "work",
+    "parents": [
+      "new-kid-games",
+      "new-kid-games-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://thqnordic.com/news/south-park-snow-day-to-launch-tuesday-march-26th-2024"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "new-kid-games"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "snow-day-standard",
+        "platforms": [
+          "Windows",
+          "PlayStation 5",
+          "Xbox Series X|S",
+          "Nintendo Switch"
+        ],
+        "source": {
+          "url": "https://thqnordic.com/news/south-park-snow-day-to-launch-tuesday-march-26th-2024"
+        },
+        "status": "confirmed",
+        "title_en": "Standard Edition",
+        "type": "original",
+        "year": 2024
+      },
+      {
+        "evidence": "source_backed",
+        "id": "snow-day-digital-deluxe",
+        "source": {
+          "url": "https://thqnordic.com/news/south-park-snow-day-to-launch-tuesday-march-26th-2024"
+        },
+        "status": "confirmed",
+        "title_en": "Digital Deluxe Edition",
+        "type": "bundle",
+        "year": 2024
+      },
+      {
+        "evidence": "source_backed",
+        "id": "snow-day-collectors",
+        "source": {
+          "url": "https://thqnordic.com/news/south-park-snow-day-to-launch-tuesday-march-26th-2024"
+        },
+        "status": "confirmed",
+        "title_en": "Collector's Edition",
+        "type": "collector",
+        "year": 2024
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "south-park-games"
+    ],
+    "id": "snow-day",
+    "lines": [
+      "new-kid-games-line"
+    ],
+    "medium": "game",
+    "release_date": "2024-03-26",
+    "release_order": 4,
+    "source": {
+      "url": "https://thqnordic.com/news/south-park-snow-day-to-launch-tuesday-march-26th-2024"
+    },
+    "status": "confirmed",
+    "title_en": "South Park: Snow Day!",
+    "year": 2024
+  }
+}

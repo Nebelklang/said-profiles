@@ -1,0 +1,232 @@
+{
+  "assets": {
+    "text": {
+      "editor": "Frosty Localized String Editor",
+      "editor_evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "gw-text"
+      },
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "gw-steam"
+        ],
+        "source": "gw-content"
+      },
+      "locale_codes": {
+        "de": "de",
+        "en": "en",
+        "es-ES": "es",
+        "fr": "fr",
+        "it": "it",
+        "pl": "pl",
+        "pt-BR": "br",
+        "zh-Hant": "zh"
+      },
+      "paths": [
+        "Data/Win32/loc/<lang>.sb",
+        "Data/Win32/loc/<lang>.toc",
+        "Update/Patch/Data/Win32/loc/<lang>.sb",
+        "Update/Patch/Data/Win32/loc/<lang>.toc"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "gw-steam"
+      ],
+      "source": "gw-content"
+    },
+    "required_relative_paths": [
+      "GW2.Main_Win64_Retail.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1922560"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1922561"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "6635172845499948619"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "display_name": "Deluxe Edition",
+        "store": "steam"
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "gw-steam"
+      },
+      "id": "deluxe"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "xbox-one"
+        ]
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "gw-ea"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "dai-engine",
+    "sources": [
+      {
+        "ref": "gw-steam",
+        "url": "https://store.steampowered.com/app/1922560/"
+      },
+      {
+        "ref": "gw-content",
+        "url": "https://steamdb.info/depot/1922561/"
+      },
+      {
+        "ref": "dai-engine",
+        "url": "https://gulu-dev.com/post/2018-01-25-ea-dice-tech-overview/2018-dice.pdf#page=2"
+      },
+      {
+        "ref": "gw-anticheat",
+        "url": "https://www.ea.com/games/battlefield/news/pvzgw2-anticheat-update"
+      },
+      {
+        "ref": "gw-ea",
+        "url": "https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-garden-warfare-2"
+      },
+      {
+        "ref": "gw-switch",
+        "url": "https://steamcommunity.com/app/1922560/discussions/0/3826424631150535094/"
+      },
+      {
+        "ref": "gw-en",
+        "url": "https://steamdb.info/depot/1922562/"
+      },
+      {
+        "ref": "gw-text",
+        "url": "https://www.youtube.com/watch?v=GMtuHtvUMdU"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "gw-steam"
+    },
+    "switching": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "community_reported",
+        "corroborating_sources": [
+          "steam-language",
+          "gw-en"
+        ],
+        "source": "gw-switch"
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "anti_cheat": "EA Javelin Anticheat",
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "gw-anticheat"
+      ],
+      "source": "gw-steam"
+    },
+    "scope": "offline_localization_structure",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "plants-vs-zombies-garden-warfare-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dai-engine",
+      "url": "https://gulu-dev.com/post/2018-01-25-ea-dice-tech-overview/2018-dice.pdf#page=2"
+    },
+    {
+      "id": "gw-anticheat",
+      "url": "https://www.ea.com/games/battlefield/news/pvzgw2-anticheat-update"
+    },
+    {
+      "id": "gw-content",
+      "url": "https://steamdb.info/depot/1922561/"
+    },
+    {
+      "id": "gw-ea",
+      "url": "https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-garden-warfare-2"
+    },
+    {
+      "id": "gw-en",
+      "url": "https://steamdb.info/depot/1922562/"
+    },
+    {
+      "id": "gw-steam",
+      "url": "https://store.steampowered.com/app/1922560/"
+    },
+    {
+      "id": "gw-switch",
+      "url": "https://steamcommunity.com/app/1922560/discussions/0/3826424631150535094/"
+    },
+    {
+      "id": "gw-text",
+      "url": "https://www.youtube.com/watch?v=GMtuHtvUMdU"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Plants vs. Zombies: Garden Warfare 2",
+    "game_id": "plants-vs-zombies-garden-warfare-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "release_year_evidence": {
+      "confidence": "documented_unverified",
+      "source": "gw-ea"
+    },
+    "stores": [
+      "steam"
+    ]
+  }
+}

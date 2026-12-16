@@ -1,0 +1,193 @@
+{
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "de.depot"
+      ]
+    },
+    "packaging": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "de.depot"
+        ]
+      },
+      "format": "unreal-iostore-and-pak",
+      "paths": [
+        "Chronos/Content/Paks/pakchunk*-Windows.pak",
+        "Chronos/Content/Paks/pakchunk*-Windows.{utoc,ucas}"
+      ]
+    },
+    "required_relative_paths": [
+      "Chronos/Content/Paks/pakchunk0-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "de.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 1874000
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "de.tech",
+        "de.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "de.depot",
+        "url": "https://steamdb.info/depot/1874001/"
+      },
+      {
+        "ref": "de.languages",
+        "url": "https://support.square-enix-games.com/hc/en-gb/articles/5673102051231-Which-languages-is-Life-is-Strange-Double-Exposure-available-in"
+      },
+      {
+        "ref": "de.patch",
+        "url": "https://dykugierkuje.pl/spolszczenie/life-is-strange-double-exposure"
+      },
+      {
+        "ref": "de.store",
+        "url": "https://store.steampowered.com/app/1874000/?l=english"
+      },
+      {
+        "ref": "de.tech",
+        "url": "https://steamdb.info/app/1874000/info/#technologies"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "de.store",
+        "de.languages"
+      ]
+    },
+    "german_voice": "full",
+    "subtitles": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "review_status": "source_supported",
+        "source_refs": [
+          "de.patch"
+        ]
+      },
+      "independent_text_voice": true,
+      "mechanism": "Settings / Interface / Text Language"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "fr",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "review_status": "source_supported",
+      "source_refs": [
+        "de.patch"
+      ]
+    },
+    "paths": [
+      "Chronos/Content/Paks/~mods/"
+    ],
+    "strategy": "additive_localization_pak_utoc_ucas"
+  },
+  "profile_id": "life-is-strange-double-exposure-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "de.depot",
+      "url": "https://steamdb.info/depot/1874001/"
+    },
+    {
+      "id": "de.languages",
+      "url": "https://support.square-enix-games.com/hc/en-gb/articles/5673102051231-Which-languages-is-Life-is-Strange-Double-Exposure-available-in"
+    },
+    {
+      "id": "de.patch",
+      "url": "https://dykugierkuje.pl/spolszczenie/life-is-strange-double-exposure"
+    },
+    {
+      "id": "de.store",
+      "url": "https://store.steampowered.com/app/1874000/?l=english"
+    },
+    {
+      "id": "de.tech",
+      "url": "https://steamdb.info/app/1874000/info/#technologies"
+    }
+  ],
+  "title": {
+    "display_name": "Life is Strange: Double Exposure",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "de.store"
+      ]
+    },
+    "game_id": "life-is-strange-double-exposure",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

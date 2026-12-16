@@ -1,0 +1,190 @@
+{
+  "entries": [
+    {
+      "actor_id": "actor:kevin-sisk",
+      "evidence": "source_backed",
+      "id": "cast-black-mesa-g-man-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://podcasts.apple.com/pa/podcast/v%C5%8Dc-interview-with-kevin-sisk-security-guards-dr-rosenberg/id1623797389?i=1000787424871&l=en-GB"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:g-man",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:kevin-sisk",
+      "evidence": "source_backed",
+      "id": "cast-black-mesa-eli-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://podcasts.apple.com/pa/podcast/v%C5%8Dc-interview-with-kevin-sisk-security-guards-dr-rosenberg/id1623797389?i=1000787424871&l=en-GB"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:eli",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:kevin-sisk",
+      "evidence": "source_backed",
+      "id": "cast-black-mesa-vortigaunt-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://podcasts.apple.com/pa/podcast/v%C5%8Dc-interview-with-kevin-sisk-security-guards-dr-rosenberg/id1623797389?i=1000787424871&l=en-GB"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:vortigaunt",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-remake-continuity",
+      "kind": "conflict",
+      "scope": {
+        "works": [
+          "half-life",
+          "black-mesa"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/362890/Black_Mesa/?cc=us&l=english"
+      },
+      "status": "candidate",
+      "supporting_sources": [
+        {
+          "url": "https://www.half-life.com/en/halflife"
+        }
+      ],
+      "text_en": "Crowbar Collective retells Half-Life in its own remake. Its revised Xen campaign belongs to the remake scope.",
+      "type": "canon_status"
+    },
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 6739
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "scope": {
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "362890",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-black-mesa-steam-362890",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "black-mesa"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/362890/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-black-mesa-steam-362890",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-black-mesa",
+    "level": "work",
+    "parents": [
+      "continuity-black-mesa-remake",
+      "line-crowbar-remake"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://store.steampowered.com/app/362890/Black_Mesa/?cc=us&l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "black-mesa-remake": {
+        "evidence": "source_backed",
+        "relation": "retells",
+        "source": {
+          "url": "https://store.steampowered.com/app/362890/Black_Mesa/?cc=us&l=english"
+        },
+        "status": "confirmed",
+        "works": [
+          "half-life"
+        ]
+      }
+    },
+    "continuities": [
+      "black-mesa-remake"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "bm-legacy",
+        "source": {
+          "url": "https://www.mobygames.com/game/57824/black-mesa/credits/windows/"
+        },
+        "status": "candidate",
+        "title_en": "Black Mesa (2012 release)",
+        "type": "original_mod_release",
+        "year": 2012
+      },
+      {
+        "evidence": "source_backed",
+        "id": "bm-definitive",
+        "source": {
+          "url": "https://www.crowbarcollective.com/games/black-mesa/updates"
+        },
+        "status": "confirmed",
+        "title_en": "Black Mesa: Definitive Edition",
+        "type": "definitive_edition",
+        "year": 2020
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "half-life-portal"
+    ],
+    "id": "black-mesa",
+    "lines": [
+      "crowbar-remake"
+    ],
+    "medium": "game",
+    "release_order": 26,
+    "release_order_basis": "first_complete_release",
+    "source": {
+      "url": "https://store.steampowered.com/app/362890/Black_Mesa/?cc=us&l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Black Mesa",
+    "year": 2020
+  }
+}

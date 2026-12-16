@@ -1,0 +1,199 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "unreal-pak",
+      "evidence": {
+        "review_status": "inference",
+        "source_refs": [
+          "captain.depot",
+          "captain.store"
+        ]
+      },
+      "paths": [
+        "CaptainSpirit/Content/Paks/CaptainSpirit-WindowsNoEditor-Audio.pak"
+      ]
+    },
+    "subtitles": {
+      "evidence": {
+        "review_status": "inference",
+        "source_refs": [
+          "captain.depot"
+        ]
+      },
+      "text_container_ref": "assets.text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "unreal-pak",
+          "paths": [
+            "CaptainSpirit/Content/Paks/CaptainSpirit-WindowsNoEditor-Localization.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "captain.depot"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "paths": [
+            "CaptainSpirit/Content/Criware/PT/*.usm"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "captain.depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "captain.depot"
+      ]
+    },
+    "packaging": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "captain.depot"
+        ]
+      },
+      "format": "unreal-pak",
+      "paths": [
+        "CaptainSpirit/Content/Paks/CaptainSpirit-WindowsNoEditor-*.pak"
+      ]
+    },
+    "required_relative_paths": [
+      "CaptainSpirit/Content/Paks/CaptainSpirit-WindowsNoEditor-Localization.pak"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "captain.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 845070
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "captain.tech",
+        "captain.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "captain.depot",
+        "url": "https://steamdb.info/depot/845071/"
+      },
+      {
+        "ref": "captain.store",
+        "url": "https://store.steampowered.com/app/845070/?l=english"
+      },
+      {
+        "ref": "captain.tech",
+        "url": "https://steamdb.info/app/845070/info/#technologies"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "captain.store"
+      ]
+    },
+    "german_voice": "none_listed",
+    "subtitles": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "pt-BR",
+      "ru",
+      "zh-Hans"
+    ],
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "pt-BR",
+      "ru",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "the-awesome-adventures-of-captain-spirit-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "captain.depot",
+      "url": "https://steamdb.info/depot/845071/"
+    },
+    {
+      "id": "captain.store",
+      "url": "https://store.steampowered.com/app/845070/?l=english"
+    },
+    {
+      "id": "captain.tech",
+      "url": "https://steamdb.info/app/845070/info/#technologies"
+    }
+  ],
+  "title": {
+    "display_name": "The Awesome Adventures of Captain Spirit",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "captain.store"
+      ]
+    },
+    "game_id": "the-awesome-adventures-of-captain-spirit",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "tsp-store",
+          "tsp-base"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "tsp-audio-report",
+              "tsp-base"
+            ]
+          },
+          "paths": [
+            "thestanleyparable/sound/narrator/"
+          ]
+        }
+      }
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "format": "source-caption-dat",
+          "paths": [
+            "thestanleyparable/resource/subtitles_english.dat"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "tsp-sub-report",
+          "tsp-tea"
+        ]
+      }
+    },
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "ivf-video",
+          "paths": [
+            "thestanleyparable/media/*.ivf"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "tsp-base"
+        ]
+      },
+      "note": "The main content depot lists IVF files. The audio pairing remains unresolved."
+    }
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      221911
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "tsp-base"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "thestanleyparable/gameinfo.txt"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "221910"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "subtitles": {
+          "containers": [
+            {
+              "format": "source-caption-dat",
+              "paths": [
+                "thestanleyparable/resource/subtitles_english.dat"
+              ]
+            }
+          ],
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tsp-tea"
+            ]
+          }
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "vgui-localization-tokens",
+              "paths": [
+                "thestanleyparable/resource/gameui_german.txt"
+              ]
+            }
+          ],
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tsp-tea"
+            ]
+          }
+        }
+      },
+      "differences": {
+        "note": "Depot 221914 exposes a separate file listing. Use only its own resource evidence."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tsp-tea"
+        ]
+      },
+      "id": "tea-edition"
+    },
+    {
+      "applies_profile": false,
+      "differences": {
+        "note": "Separate 2022 release offered on PC and consoles. This profile covers the 2013 PC release."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tsp-deluxe"
+        ]
+      },
+      "id": "ultra-deluxe"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamcommunity.com/app/221910/discussions/0/648811126595565849/"
+      },
+      {
+        "url": "https://steamdb.info/depot/221911/"
+      },
+      {
+        "url": "https://stanleyparable.com/press/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/221910/?l=english"
+      },
+      {
+        "url": "https://w.atwiki.jp/thestanleyparable/pages/17.html"
+      },
+      {
+        "url": "https://steamdb.info/depot/221914/manifests/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tsp-base",
+          "tsp-tea",
+          "tsp-deluxe"
+        ]
+      },
+      "id": "do-not-mix-editions",
+      "summary": "Tea Edition and Ultra Deluxe have distinct provenance."
+    }
+  ],
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "tsp-store"
+      ]
+    },
+    "subtitles": [
+      "da",
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt-PT",
+      "ru",
+      "tr",
+      "uk"
+    ],
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "da",
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "nl",
+      "pl",
+      "pt-PT",
+      "ru",
+      "tr",
+      "uk"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "tsp-base",
+        "tsp-sub-report"
+      ]
+    },
+    "strategy": "isolated_copy_for_retail_localization_test"
+  },
+  "profile_id": "the-stanley-parable-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "tsp-audio-report",
+      "url": "https://steamcommunity.com/app/221910/discussions/0/648811126595565849/"
+    },
+    {
+      "id": "tsp-base",
+      "url": "https://steamdb.info/depot/221911/"
+    },
+    {
+      "id": "tsp-deluxe",
+      "url": "https://stanleyparable.com/press/"
+    },
+    {
+      "id": "tsp-store",
+      "url": "https://store.steampowered.com/app/221910/?l=english"
+    },
+    {
+      "id": "tsp-sub-report",
+      "url": "https://w.atwiki.jp/thestanleyparable/pages/17.html"
+    },
+    {
+      "id": "tsp-tea",
+      "url": "https://steamdb.info/depot/221914/manifests/"
+    }
+  ],
+  "title": {
+    "display_name": "The Stanley Parable (2013)",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "tsp-store"
+      ]
+    },
+    "game_id": "the-stanley-parable",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

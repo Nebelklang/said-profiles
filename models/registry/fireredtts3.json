@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": {
+          "base": [
+            "reference_style",
+            "language_tag"
+          ],
+          "instruct": [
+            "natural_language_voice_design",
+            "semantic_editing",
+            "acoustic_editing"
+          ]
+        }
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3"
+        },
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3-Instruct-HF"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3"
+        },
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3-Instruct-HF"
+        },
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3/raw/main/redae/config.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "base_chinese_dialects": 21,
+          "codes": [
+            "ar",
+            "cs",
+            "de",
+            "el",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "hi",
+            "id",
+            "it",
+            "ja",
+            "ko",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "th",
+            "tr",
+            "uk",
+            "vi",
+            "yue",
+            "zh"
+          ],
+          "scope": "base_publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3"
+        },
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3-Instruct-HF"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "fireredtts3",
+          "PyTorch",
+          "SGLang-Omni_Instruct"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3"
+        },
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3-Instruct-HF"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "variants": {
+          "base": {
+            "mode": "reference_clone"
+          },
+          "instruct": {
+            "mode": "reference_clone_design_edit"
+          }
+        }
+      },
+      "id": "variants",
+      "source": [
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3"
+        },
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3-Instruct-HF"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "not_required_in_example"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3"
+        },
+        {
+          "url": "https://huggingface.co/FireRedTeam/FireRedTTS3-Instruct-HF"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "fireredtts3",
+  "schema": "said.model.registry.v1"
+}

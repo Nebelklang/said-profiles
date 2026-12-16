@@ -1,0 +1,191 @@
+{
+  "entries": [
+    {
+      "actor": "actor:sean-connery",
+      "character": "character:james-bond",
+      "evidence": "source_backed",
+      "id": "def-screen-cast-never-say-never-again-bond",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://tv.apple.com/de/movie/never-say-never-again/umc.cmc.sj15hj1thtal8sp6jtmrs0f?l=en"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "screen-cast:never-say-never-again-bond",
+        "type": "screen_cast"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "def-voice-edition-never-say-never-again-de-original-dub",
+      "kind": "world_fact",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/2792"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition:never-say-never-again-de-original-dub",
+        "label_en": "original dub",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "def-voice-edition-never-say-never-again-de-additional-scenes",
+      "kind": "world_fact",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/2792"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition:never-say-never-again-de-additional-scenes",
+        "label_en": "additional scenes",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:gert-gunther-hoffmann",
+      "character": "character:james-bond",
+      "evidence": "source_backed",
+      "id": "def-voice-cast-de-character-james-bond-gert-gunther-hoffmann-never-say-never-again-original-dub",
+      "kind": "world_fact",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "recording_channel": "channel:dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/2792"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-cast:de-character-james-bond-gert-gunther-hoffmann-never-say-never-again-original-dub",
+        "type": "voice_cast"
+      },
+      "voice_edition": "voice-edition:never-say-never-again-de-original-dub"
+    },
+    {
+      "actor": "actor:engelbert-von-nordhausen",
+      "character": "character:james-bond",
+      "evidence": "source_backed",
+      "id": "def-voice-cast-de-character-james-bond-engelbert-von-nordhausen-never-say-never-again-additional-scenes",
+      "kind": "world_fact",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "recording_channel": "channel:dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/2792"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-cast:de-character-james-bond-engelbert-von-nordhausen-never-say-never-again-additional-scenes",
+        "type": "voice_cast"
+      },
+      "voice_edition": "voice-edition:never-say-never-again-de-additional-scenes"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "def-actor-engelbert-von-nordhausen",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/2792"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:engelbert-von-nordhausen",
+        "label_en": "Engelbert von Nordhausen",
+        "type": "actor"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-never-say-never-again",
+    "level": "work",
+    "parents": [
+      "continuity-never-say-never-again",
+      "line-non-eon-films"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "never-say-never-again"
+      ]
+    },
+    "source": {
+      "url": "https://tv.apple.com/de/movie/never-say-never-again/umc.cmc.sj15hj1thtal8sp6jtmrs0f?l=en"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "never-say-never-again"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "format": "DCP",
+        "id": "never-say-never-again-4k-dcp-2014",
+        "label_en": "4K DCP",
+        "source": {
+          "url": "https://parkcircus.com/latest/P1737-Bond%20restored%20in%204K"
+        },
+        "status": "confirmed",
+        "year": 2014
+      },
+      {
+        "cut_status": "cut",
+        "evidence": "source_backed",
+        "id": "never-say-never-again-uk-theatrical-1983",
+        "label_en": "UK theatrical cut",
+        "market": "GB",
+        "source": {
+          "url": "https://www.bbfc.co.uk/release/never-say-never-again-q29sbgvjdglvbjpwwc0zmtm1nzq"
+        },
+        "status": "confirmed",
+        "year": 1983
+      },
+      {
+        "cut_status": "cut",
+        "evidence": "source_backed",
+        "id": "never-say-never-again-uk-home-2001",
+        "label_en": "UK home entertainment cut",
+        "market": "GB",
+        "source": {
+          "url": "https://www.bbfc.co.uk/release/never-say-never-again-q29sbgvjdglvbjpwwc0zmtm1nzq"
+        },
+        "status": "confirmed",
+        "year": 2001
+      },
+      {
+        "evidence": "source_backed",
+        "id": "never-say-never-again-uk-home-2013",
+        "label_en": "UK home entertainment",
+        "market": "GB",
+        "source": {
+          "url": "https://www.bbfc.co.uk/release/never-say-never-again-q29sbgvjdglvbjpwwc0zmtm1nzq"
+        },
+        "status": "confirmed",
+        "year": 2013
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "james-bond"
+    ],
+    "id": "never-say-never-again",
+    "lines": [
+      "non-eon-films"
+    ],
+    "medium": "film",
+    "release_order": 2,
+    "release_order_scope": "non-eon-films",
+    "source": {
+      "url": "https://tv.apple.com/de/movie/never-say-never-again/umc.cmc.sj15hj1thtal8sp6jtmrs0f?l=en"
+    },
+    "status": "confirmed",
+    "title_en": "Never Say Never Again",
+    "year": 1983
+  }
+}

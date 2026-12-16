@@ -1,0 +1,3743 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-klaasje-names",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "reason": "Testimony and passport supply different identities.",
+      "revealed_in": {
+        "chapter": "Island, optional passport examination",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki/lore/evidence-klaasje-s-passport"
+      },
+      "status": "candidate",
+      "subjects": [
+        "alias-klaasje-stated",
+        "alias-klaasje-document",
+        "belief-passport-identity"
+      ]
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-collage-events",
+      "kind": "conflict",
+      "reason": "Collage Mode supports player-authored scenes and dialogue. These scenes have no assigned narrative chronology.",
+      "source": {
+        "url": "https://collage.discoelysium.com/"
+      },
+      "status": "candidate",
+      "subjects": [
+        "update-de-collage"
+      ]
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-ending-branches",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "reason": "The detective's partner and outcomes vary by branch. A franchise-wide default ending remains open.",
+      "revealed_in": {
+        "chapter": "Conditional endings",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subjects": [
+        "disco-elysium-game"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-jean-cast-spelling",
+      "kind": "conflict",
+      "reason": "Public cast listings disagree on the performer's surname spelling.",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subjects": [
+        "cast-jean-final-cut"
+      ],
+      "variants": [
+        {
+          "source": {
+            "url": "https://pro.imdb.com/title/tt14671216/"
+          },
+          "value": "David Meyrat"
+        },
+        {
+          "source": {
+            "url": "https://discoelysium.wiki.gg/wiki/Jean_Vicquemare"
+          },
+          "value": "David Mayrat"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-revachol-pronunciation",
+      "kind": "conflict",
+      "reason": "The reported loading-screen pronunciation and Gary's Vespertine form have different consonants.",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Gary"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.wiki.gg/wiki/Revachol"
+        }
+      ],
+      "status": "candidate",
+      "subjects": [
+        "pron-revachol-en",
+        "pron-revachol-vespertine-en"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "term-intellect",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "attribute:intellect",
+        "label_en": "Intellect",
+        "type": "attribute"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-psyche",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/03/13/meet-the-skills-psyche"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "attribute:psyche",
+        "label_en": "Psyche",
+        "type": "attribute"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-physique",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/04/11/meet-the-skills-physique"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "attribute:physique",
+        "label_en": "Physique",
+        "type": "attribute"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-motorics",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/05/29/meet-the-skills-motorics"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "attribute:motorics",
+        "label_en": "Motorics",
+        "type": "attribute"
+      }
+    },
+    {
+      "attribute": "attribute:intellect",
+      "evidence": "source_backed",
+      "id": "term-logic",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/03/13/meet-the-skills-psyche"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:logic",
+        "label_en": "Logic",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:intellect",
+      "evidence": "source_backed",
+      "id": "term-encyclopedia",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki/locations"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "skill:encyclopedia",
+        "label_en": "Encyclopedia",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:intellect",
+      "evidence": "source_backed",
+      "id": "term-rhetoric",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki/locations"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "skill:rhetoric",
+        "label_en": "Rhetoric",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:intellect",
+      "evidence": "source_backed",
+      "id": "term-drama",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/17/how-to-become-a-superstar-detective-in-disco-elysium---the-final-cut-out-march-30/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:drama",
+        "label_en": "Drama",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:intellect",
+      "evidence": "source_backed",
+      "id": "term-conceptualization",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/03/13/meet-the-skills-psyche"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:conceptualization",
+        "label_en": "Conceptualization",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:intellect",
+      "evidence": "source_backed",
+      "id": "term-visual-calculus",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:visual-calculus",
+        "label_en": "Visual Calculus",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:psyche",
+      "evidence": "source_backed",
+      "id": "term-volition",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/03/13/meet-the-skills-psyche"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:volition",
+        "label_en": "Volition",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:psyche",
+      "evidence": "source_backed",
+      "id": "term-inland-empire",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/03/13/meet-the-skills-psyche"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:inland-empire",
+        "label_en": "Inland Empire",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:psyche",
+      "evidence": "source_backed",
+      "id": "term-empathy",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:empathy",
+        "label_en": "Empathy",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:psyche",
+      "evidence": "source_backed",
+      "id": "term-authority",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/03/13/meet-the-skills-psyche"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:authority",
+        "label_en": "Authority",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:psyche",
+      "evidence": "source_backed",
+      "id": "term-esprit-de-corps",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/03/13/meet-the-skills-psyche"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:esprit-de-corps",
+        "label_en": "Esprit de Corps",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:psyche",
+      "evidence": "source_backed",
+      "id": "term-suggestion",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:suggestion",
+        "label_en": "Suggestion",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:physique",
+      "evidence": "source_backed",
+      "id": "term-endurance",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/04/11/meet-the-skills-physique"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:endurance",
+        "label_en": "Endurance",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:physique",
+      "evidence": "source_backed",
+      "id": "term-pain-threshold",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/04/11/meet-the-skills-physique"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:pain-threshold",
+        "label_en": "Pain Threshold",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:physique",
+      "evidence": "source_backed",
+      "id": "term-physical-instrument",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:physical-instrument",
+        "label_en": "Physical Instrument",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:physique",
+      "evidence": "source_backed",
+      "id": "term-electrochemistry",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/04/11/meet-the-skills-physique"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:electrochemistry",
+        "label_en": "Electrochemistry",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:physique",
+      "evidence": "source_backed",
+      "id": "term-shivers",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/04/11/meet-the-skills-physique"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:shivers",
+        "label_en": "Shivers",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:physique",
+      "evidence": "source_backed",
+      "id": "term-half-light",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/04/11/meet-the-skills-physique"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:half-light",
+        "label_en": "Half Light",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:motorics",
+      "evidence": "source_backed",
+      "id": "term-hand-eye-coordination",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/05/29/meet-the-skills-motorics"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.wiki/locations"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:hand-eye-coordination",
+        "label_en": "Hand/Eye Coordination",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:motorics",
+      "evidence": "source_backed",
+      "id": "term-perception",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/05/29/meet-the-skills-motorics"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:perception",
+        "label_en": "Perception",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:motorics",
+      "evidence": "source_backed",
+      "id": "term-reaction-speed",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/05/29/meet-the-skills-motorics"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:reaction-speed",
+        "label_en": "Reaction Speed",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:motorics",
+      "evidence": "source_backed",
+      "id": "term-savoir-faire",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/05/29/meet-the-skills-motorics"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:savoir-faire",
+        "label_en": "Savoir Faire",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:motorics",
+      "evidence": "source_backed",
+      "id": "term-interfacing",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/05/29/meet-the-skills-motorics"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:interfacing",
+        "label_en": "Interfacing",
+        "type": "skill"
+      }
+    },
+    {
+      "attribute": "attribute:motorics",
+      "evidence": "source_backed",
+      "id": "term-composure",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2018/05/29/meet-the-skills-motorics"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "skill:composure",
+        "label_en": "Composure",
+        "type": "skill"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-martinaise",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.articy.com/en/showcase/disco-elysium/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place:martinaise",
+        "label_en": "Martinaise",
+        "type": "place"
+      },
+      "text_en": "Coastal district of Revachol."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-whirling-in-rags",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "sources": [
+        {
+          "url": "https://media.gdcvault.com/gdc2023/GNR/Sandoval-Clark_GDCPaper.pdf#page=4"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "place:whirling-in-rags",
+        "label_en": "Whirling-in-Rags",
+        "type": "place"
+      },
+      "text_en": "Hostel and cafeteria where the investigation begins."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-doomed-commercial-area",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place:doomed-commercial-area",
+        "label_en": "Doomed Commercial Area",
+        "type": "place"
+      },
+      "text_en": "Commercial complex accessible through the bookstore."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-jamrock",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:jamrock",
+        "label_en": "Jamrock",
+        "type": "place"
+      },
+      "text_en": "District associated with the detective's precinct."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-insulinde",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Insulinde"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:insulinde",
+        "label_en": "Insulinde",
+        "type": "place"
+      },
+      "text_en": "Isola containing Revachol."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-oranje",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki/lore/evidence-klaasje-s-passport"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:oranje",
+        "label_en": "Oranje",
+        "type": "place"
+      },
+      "text_en": "Sovereign republic."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-seol",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Isola"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:seol",
+        "label_en": "Seol",
+        "type": "place"
+      },
+      "text_en": "One of the isolas."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-mundi",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Isola"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:mundi",
+        "label_en": "Mundi",
+        "type": "place"
+      },
+      "text_en": "One of the isolas."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-graad",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Isola"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:graad",
+        "label_en": "Graad",
+        "type": "place"
+      },
+      "text_en": "One of the isolas."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-samara",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Isola"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:samara",
+        "label_en": "Samara",
+        "type": "place"
+      },
+      "text_en": "One of the isolas."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-pale",
+      "kind": "world_fact",
+      "revealed_in": {
+        "chapter": "Joyce's reality briefing",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Isola"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:pale",
+        "label_en": "Pale",
+        "type": "concept"
+      },
+      "text_en": "Expanse separating the isolas."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-isola",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Isola"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:isola",
+        "label_en": "Isola",
+        "type": "concept"
+      },
+      "text_en": "Region of matter surrounded by the Pale."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-capeside-apartments",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki/locations"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:capeside-apartments",
+        "label_en": "Capeside Apartments",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-feld-building",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Trant_Heidelstam"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:feld-building",
+        "label_en": "Feld Building",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-frittte-kiosk",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Tools"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:frittte-kiosk",
+        "label_en": "Frittte Kiosk",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-fishing-village",
+      "kind": "world_fact",
+      "revealed_in": {
+        "chapter": "Day 3, coast opens",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Idiot_Doom_Spiral"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:fishing-village",
+        "label_en": "Fishing Village",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-sea-fortress",
+      "kind": "world_fact",
+      "revealed_in": {
+        "chapter": "Island approach",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:sea-fortress",
+        "label_en": "Sea Fortress",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-pawnshop",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Harry_Du_Bois"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "place:pawnshop",
+        "label_en": "Pawnshop",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-rcm",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "organization:rcm",
+        "label_en": "Revachol Citizens Militia",
+        "type": "organization"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-rcm-initialism",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Krenel"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "organization:rcm-initialism",
+        "label_en": "RCM",
+        "type": "organization"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-precinct-41",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Jean_Vicquemare"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "organization:precinct-41",
+        "label_en": "Precinct 41",
+        "type": "organization"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-precinct-57",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "organization:precinct-57",
+        "label_en": "Precinct 57",
+        "type": "organization"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-wild-pines",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/03/05/faces-of-revachol-meet-joyce-l-messier"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "organization:wild-pines",
+        "label_en": "Wild Pines Group",
+        "type": "organization"
+      },
+      "text_en": "Logistics conglomerate that owns the harbour."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-dockworkers-union",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/02/12/faces-of-revachol-meet-evrart-claire"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "organization:dockworkers-union",
+        "label_en": "Dockworkers' Union",
+        "type": "organization"
+      },
+      "text_en": "Martinaise dockworkers' union under the Claire brothers."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-hardie-boys",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Characters"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "organization:hardie-boys",
+        "label_en": "Hardie Boys",
+        "type": "organization"
+      },
+      "text_en": "Union-aligned enforcers."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-krenel",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Krenel"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "organization:krenel",
+        "label_en": "Krenel",
+        "type": "organization"
+      },
+      "text_en": "Private military company."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-moralintern",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Isola"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "organization:moralintern",
+        "label_en": "Moralintern",
+        "type": "organization"
+      },
+      "text_en": "International political organization."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-thought-cabinet",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/09/30/introducing-the-thought-cabinet"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mechanic:thought-cabinet",
+        "label_en": "Thought Cabinet",
+        "type": "mechanic"
+      },
+      "text_en": "Interface for developing Thoughts."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-thought",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/09/30/introducing-the-thought-cabinet"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mechanic:thought",
+        "label_en": "Thought",
+        "type": "mechanic"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-real",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Money"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "currency:real",
+        "label_en": "Reál",
+        "type": "currency"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-horrific-necktie",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://shop.discoelysium.com/products/horrific-necktie-dis?_fd=0"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "item:horrific-necktie",
+        "label_en": "Horrific Necktie",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-coupris-kineema",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Jean_Vicquemare"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "vehicle:coupris-kineema",
+        "label_en": "Coupris Kineema",
+        "type": "vehicle"
+      },
+      "text_en": "Kim's motor carriage."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-fairweather-t500-gauntlets",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Interfacing"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:fairweather-t500-gauntlets",
+        "label_en": "Fairweather T-500 Gauntlets",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-oranjese-passport",
+      "kind": "world_fact",
+      "revealed_in": {
+        "chapter": "Island, passport examination",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki/lore/evidence-klaasje-s-passport"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:oranjese-passport",
+        "label_en": "Oranjese Passport",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-police-badge",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "item:police-badge",
+        "label_en": "Police Badge",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-insulindian-phasmid",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Deserter"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "creature:insulindian-phasmid",
+        "label_en": "Insulindian Phasmid",
+        "type": "creature"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-prybar",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Tools"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:prybar",
+        "label_en": "Prybar",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-chaincutters",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Tools"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:chaincutters",
+        "label_en": "Chaincutters",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-flashlight",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Tools"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:flashlight",
+        "label_en": "Flashlight",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-boombox",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/632470/Disco_Elysium/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "item:boombox",
+        "label_en": "Boombox",
+        "type": "item"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-tare",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Bullet"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:tare",
+        "label_en": "Tare",
+        "type": "item"
+      },
+      "text_en": "Recyclable beverage containers."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-detective",
+      "kind": "character",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/17/how-to-become-a-superstar-detective-in-disco-elysium---the-final-cut-out-march-30/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:detective",
+        "label_en": "Amnesiac Detective",
+        "type": "character"
+      },
+      "text_en": "Player character investigating the hanging in Martinaise."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-kim",
+      "kind": "character",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:kim",
+        "label_en": "Kim Kitsuragi",
+        "type": "character"
+      },
+      "text_en": "Police lieutenant and the detective's investigative partner."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-garte",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Characters"
+      },
+      "sources": [
+        {
+          "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:garte",
+        "label_en": "Lawrence Garte",
+        "type": "character"
+      },
+      "text_en": "Cafeteria manager at the Whirling-in-Rags."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-klaasje",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2016/09/07/world-creation"
+      },
+      "sources": [
+        {
+          "url": "https://pro.imdb.com/title/tt14671216/"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:klaasje",
+        "label_en": "Klaasje",
+        "type": "character"
+      },
+      "text_en": "Guest at the Whirling-in-Rags."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-cuno",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/10/22/disco-elysium-substances-and-you"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.fandom.com/wiki/Cuno"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:cuno",
+        "label_en": "Cuno",
+        "type": "character"
+      },
+      "text_en": "Local child encountered during the hanging investigation."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-cunoesse",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:cunoesse",
+        "label_en": "Cunoesse",
+        "type": "character"
+      },
+      "text_en": "Cuno's companion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-joyce",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/03/05/faces-of-revachol-meet-joyce-l-messier"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:joyce",
+        "label_en": "Joyce L. Messier",
+        "type": "character"
+      },
+      "text_en": "Wild Pines labour negotiator."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-evrart",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/02/12/faces-of-revachol-meet-evrart-claire"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:evrart",
+        "label_en": "Evrart Claire",
+        "type": "character"
+      },
+      "text_en": "Foreman of the Dockworkers' Union."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-edgar",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2019/02/12/faces-of-revachol-meet-evrart-claire"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:edgar",
+        "label_en": "Edgar Claire",
+        "type": "character"
+      },
+      "text_en": "Evrart's identical twin and a former union foreman."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-measurehead",
+      "kind": "character",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.fandom.com/wiki/Measurehead"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:measurehead",
+        "label_en": "Measurehead",
+        "type": "character"
+      },
+      "text_en": "Dockworkers' Union gate guard."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-titus",
+      "kind": "character",
+      "source": {
+        "url": "https://media.gdcvault.com/gdc2023/GNR/Sandoval-Clark_GDCPaper.pdf#page=4"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:titus",
+        "label_en": "Titus Hardie",
+        "type": "character"
+      },
+      "text_en": "Leader of the Hardie Boys."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-elizabeth",
+      "kind": "character",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Hardie Boys interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Elizabeth_Beaufort"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:elizabeth",
+        "label_en": "Elizabeth Beaufort",
+        "type": "character"
+      },
+      "text_en": "Legal counsel for the Dockworkers' Union."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-ruby",
+      "kind": "character",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Ruby investigation",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://media.gdcvault.com/gdc2023/GNR/Sandoval-Clark_GDCPaper.pdf#page=4"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.wiki.gg/wiki/Characters"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:ruby",
+        "label_en": "Ruby",
+        "type": "character"
+      },
+      "text_en": "Lorry driver sought as a witness to the staging of the hanging."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-hanged-man",
+      "kind": "character",
+      "source": {
+        "url": "https://blog.playstation.com/2021/03/29/what-kind-of-detective-to-become-in-disco-elysium-the-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:hanged-man",
+        "label_en": "Hanged Man",
+        "type": "character"
+      },
+      "text_en": "Victim at the centre of the investigation."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-deserter",
+      "kind": "character",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Island interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Deserter"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:deserter",
+        "label_en": "The Deserter",
+        "type": "character"
+      },
+      "text_en": "Former communist soldier encountered on the island."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-jean",
+      "kind": "character",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Precinct 41 contact",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Jean_Vicquemare"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:jean",
+        "label_en": "Jean Vicquemare",
+        "type": "character"
+      },
+      "text_en": "Satellite officer of Precinct 41."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-judit",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Characters"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:judit",
+        "label_en": "Judit Minot",
+        "type": "character"
+      },
+      "text_en": "Member of the Revachol Citizens Militia."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-trant",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Trant_Heidelstam"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:trant",
+        "label_en": "Trant Heidelstam",
+        "type": "character"
+      },
+      "text_en": "Civilian consultant to the Revachol Citizens Militia."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-lena",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Characters"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lena",
+        "label_en": "Lena",
+        "type": "character"
+      },
+      "text_en": "Morell's wife and a source on cryptozoology."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-morell",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Characters"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:morell",
+        "label_en": "Morell",
+        "type": "character"
+      },
+      "text_en": "Cryptozoologist."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-lilienne",
+      "kind": "character",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Day 3, coast opens",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lilienne",
+        "label_en": "Lilienne Carter",
+        "type": "character"
+      },
+      "text_en": "Net picker in the Fishing Village."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-soona",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Soona"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:soona",
+        "label_en": "Soona Luukanen-Kilde",
+        "type": "character"
+      },
+      "text_en": "Programmer carrying out research in the church."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-dora",
+      "kind": "character",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Optional phone call or final dream",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Harry_Du_Bois"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:dora",
+        "label_en": "Dora Ingerlund",
+        "type": "character"
+      },
+      "text_en": "The detective's former fiancée."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-dolores",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Elysium"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:dolores",
+        "label_en": "Dolores Dei",
+        "type": "character"
+      },
+      "text_en": "Historical Innocence associated with the discovery of Insulinde."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-cindy",
+      "kind": "character",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Cindy"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:cindy",
+        "label_en": "Cindy the SKULL",
+        "type": "character"
+      },
+      "text_en": "Martinaise street artist."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-narrator",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.articy.com/en/showcase/disco-elysium/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_role:narrator",
+        "label_en": "Narrator",
+        "type": "voice_role"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-reptilian",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_role:reptilian",
+        "label_en": "Ancient Reptilian Brain",
+        "type": "voice_role"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-limbic",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_role:limbic",
+        "label_en": "Limbic System",
+        "type": "voice_role"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-spinal",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_role:spinal",
+        "label_en": "Spinal Cord",
+        "type": "voice_role"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-inner-skills",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.articy.com/en/showcase/disco-elysium/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_role:inner-skills",
+        "label_en": "Skills",
+        "type": "voice_role"
+      }
+    },
+    {
+      "character": "character:detective",
+      "evidence": "source_backed",
+      "id": "alias-detective-identity",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Badge recovery, Day 3 or later",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Badge"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:detective-identity",
+        "label_en": "Harrier Du Bois",
+        "type": "alias"
+      },
+      "text_en": "Name on the detective's recovered police badge."
+    },
+    {
+      "character": "character:detective",
+      "evidence": "source_backed",
+      "id": "alias-detective-nickname",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Evrart interview or later identity disclosures",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Harry_Du_Bois"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:detective-nickname",
+        "label_en": "Harry Du Bois",
+        "type": "alias"
+      },
+      "text_en": "Harry is the familiar form of Harrier."
+    },
+    {
+      "character": "character:detective",
+      "evidence": "source_backed",
+      "id": "alias-detective-self-name",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Optional early name exchange with Kim",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Detective_Costeau"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:detective-self-name",
+        "label_en": "Raphaël Ambrosius Costeau",
+        "type": "alias"
+      },
+      "text_en": "An invented name available as a player response."
+    },
+    {
+      "character": "character:detective",
+      "evidence": "source_backed",
+      "id": "alias-detective-coastal-name",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Day 3 or later, optional Fishing Village encounter",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Idiot_Doom_Spiral"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:detective-coastal-name",
+        "label_en": "Tequila Sunset",
+        "type": "alias"
+      },
+      "text_en": "A nickname used by the local drinkers."
+    },
+    {
+      "character": "character:klaasje",
+      "evidence": "source_backed",
+      "id": "alias-klaasje-intro",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Opening hallway encounter",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Miss_Oranje_Disco_Dancer"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:klaasje-intro",
+        "label_en": "Miss Oranje Disco Dancer",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:klaasje",
+      "evidence": "source_backed",
+      "id": "alias-klaasje-public",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Whirling-in-Rags questioning",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Miss_Oranje_Disco_Dancer"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:klaasje-public",
+        "label_en": "Klaasje Amandou",
+        "type": "alias"
+      },
+      "text_en": "A name she goes by during the investigation."
+    },
+    {
+      "character": "character:klaasje",
+      "evidence": "source_backed",
+      "id": "alias-klaasje-stated",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Rooftop questioning, optional disclosure",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki/lore/evidence-klaasje-s-passport"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:klaasje-stated",
+        "label_en": "Annouk Meijer-Smit",
+        "type": "alias"
+      },
+      "text_en": "A name supplied by the witness and recalled by Kim at the passport examination."
+    },
+    {
+      "character": "character:klaasje",
+      "evidence": "source_backed",
+      "id": "alias-klaasje-document",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Island, optional passport examination",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki/lore/evidence-klaasje-s-passport"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:klaasje-document",
+        "label_en": "Katarzine Alasije",
+        "type": "alias"
+      },
+      "text_en": "The passport carries this name. The witness's legal identity remains unresolved."
+    },
+    {
+      "character": "character:cuno",
+      "evidence": "source_backed",
+      "id": "alias-cuno-full",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Conditional recruitment ending",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:cuno-full",
+        "label_en": "Kuuno de Ruyter",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:cunoesse",
+      "evidence": "source_backed",
+      "id": "alias-cunoesse-full",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Conditional newspaper ending",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Endings"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:cunoesse-full",
+        "label_en": "Cunoesse Vittulainen",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:measurehead",
+      "evidence": "source_backed",
+      "id": "alias-measurehead-given",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Measurehead conversation; earliest branch unverified",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Measurehead"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:measurehead-given",
+        "label_en": "Jean-Luc",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:elizabeth",
+      "evidence": "source_backed",
+      "id": "alias-elizabeth-cover",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Early garden encounter; link exposed in the Hardie Boys interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Elizabeth_Beaufort"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:elizabeth-cover",
+        "label_en": "The Gardener",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:hanged-man",
+      "evidence": "source_backed",
+      "id": "alias-victim-identity",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Armour serial-number enquiry",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Lely"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:victim-identity",
+        "label_en": "Ellis Kortenaer",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:hanged-man",
+      "evidence": "source_backed",
+      "id": "alias-victim-nickname",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Witness accounts of the victim; earliest branch unverified",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Lely"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:victim-nickname",
+        "label_en": "Lely",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:deserter",
+      "evidence": "source_backed",
+      "id": "alias-deserter-full",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Island interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Deserter"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:deserter-full",
+        "label_en": "Iosef Lilianovich Dros",
+        "type": "alias"
+      }
+    },
+    {
+      "character": "character:jean",
+      "evidence": "source_backed",
+      "id": "alias-jean-disguise",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Late comparison of the disguise and Precinct 41 officer",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Jean_Vicquemare"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:jean-disguise",
+        "label_en": "Man with Sunglasses",
+        "type": "alias"
+      }
+    },
+    {
+      "about": "character:klaasje",
+      "evidence": "source_backed",
+      "id": "belief-passport-identity",
+      "kind": "character_belief",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Island, optional passport examination",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki/lore/evidence-klaasje-s-passport"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:kim",
+        "type": "character"
+      },
+      "text_en": "Kim doubts that any of the names considered in the passport conversation is her real name."
+    },
+    {
+      "about": "character:hanged-man",
+      "evidence": "source_backed",
+      "id": "claim-hanging-account",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Hardie Boys interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://media.gdcvault.com/gdc2023/GNR/Sandoval-Clark_GDCPaper.pdf#page=4"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:titus",
+        "type": "character"
+      },
+      "text_en": "Titus's group claims responsibility for the hanging. The subsequent investigation treats the account as a cover story."
+    },
+    {
+      "editions": [
+        "edition-de-original-windows",
+        "edition-de-original-macos"
+      ],
+      "evidence": "source_backed",
+      "id": "voice-edition-original",
+      "kind": "voice_edition",
+      "locale": "en",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_edition:de-original",
+        "label_en": "Original partial voice-over",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "editions": [
+        "edition-de-final-cut"
+      ],
+      "evidence": "source_backed",
+      "id": "voice-edition-final-cut",
+      "kind": "voice_edition",
+      "locale": "en",
+      "source": {
+        "url": "https://www.articy.com/en/showcase/disco-elysium/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_edition:de-final",
+        "label_en": "Final Cut voice-over",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "channel-dialogue",
+      "kind": "recording_channel",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "recording_channel:dialogue",
+        "label_en": "Character dialogue",
+        "type": "recording_channel"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "channel-inner-voice",
+      "kind": "recording_channel",
+      "source": {
+        "url": "https://www.articy.com/en/showcase/disco-elysium/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "recording_channel:inner-voice",
+        "label_en": "Internal voices",
+        "type": "recording_channel"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "channel-narration",
+      "kind": "recording_channel",
+      "source": {
+        "url": "https://thevoiceelysium.com/talent/lenval/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "recording_channel:narration",
+        "label_en": "Narration",
+        "type": "recording_channel"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "channel-dream",
+      "kind": "recording_channel",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "recording_channel:dream",
+        "label_en": "Dream performance",
+        "type": "recording_channel"
+      }
+    },
+    {
+      "actor": "actor:jullian-champenois",
+      "evidence": "source_backed",
+      "id": "cast-kim-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:kim",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:jullian-champenois",
+      "evidence": "source_backed",
+      "id": "cast-kim-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.jullianstudio.com/"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+        },
+        {
+          "url": "https://pro.imdb.com/title/tt14671216/"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:kim",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:adam-lawton-stanley",
+      "evidence": "source_backed",
+      "id": "cast-garte-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:garte",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:adam-lawton-stanley",
+      "evidence": "source_backed",
+      "id": "cast-garte-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:garte",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:dasha-nekrasova",
+      "evidence": "source_backed",
+      "id": "cast-klaasje-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:klaasje",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:marine-d-aure",
+      "evidence": "source_backed",
+      "id": "cast-klaasje-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:klaasje",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:dot-major",
+      "evidence": "source_backed",
+      "id": "cast-cuno-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:cuno",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:oliver-dabiri",
+      "evidence": "source_backed",
+      "id": "cast-cuno-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:cuno",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:annie-warburton",
+      "credited_as": "Anneka Warburton",
+      "evidence": "source_backed",
+      "id": "cast-cunoesse-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:cunoesse",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:annie-warburton",
+      "evidence": "source_backed",
+      "id": "cast-cunoesse-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:cunoesse",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:tegen-hitchens",
+      "evidence": "source_backed",
+      "id": "cast-joyce-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:joyce",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:tegen-hitchens",
+      "evidence": "source_backed",
+      "id": "cast-joyce-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:joyce",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:tariq-khan",
+      "evidence": "source_backed",
+      "id": "cast-evrart-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:evrart",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:tariq-khan",
+      "evidence": "source_backed",
+      "id": "cast-evrart-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:evrart",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:dizzy-dros",
+      "evidence": "source_backed",
+      "id": "cast-measurehead-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:measurehead",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:dizzy-dros",
+      "evidence": "source_backed",
+      "id": "cast-measurehead-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:measurehead",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:matt-christman",
+      "evidence": "source_backed",
+      "id": "cast-titus-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:titus",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:mack-mcguire",
+      "evidence": "source_backed",
+      "id": "cast-titus-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:titus",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:rebecca-korang",
+      "evidence": "source_backed",
+      "id": "cast-elizabeth-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Hardie Boys interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:elizabeth",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:adi-alfa",
+      "evidence": "source_backed",
+      "id": "cast-elizabeth-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Hardie Boys interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Elizabeth_Beaufort"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:elizabeth",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:amber-janelle-putnam",
+      "evidence": "source_backed",
+      "id": "cast-ruby-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Ruby investigation",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:ruby",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:amber-janelle-putnam",
+      "evidence": "source_backed",
+      "id": "cast-ruby-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Ruby investigation",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:ruby",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-hanged-man-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Optional subjective encounters with the victim",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:hanged-man",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-deserter-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Island interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:deserter",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:chris-lines",
+      "evidence": "source_backed",
+      "id": "cast-deserter-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Island interview",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:deserter",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:dot-major",
+      "evidence": "source_backed",
+      "id": "cast-jean-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Precinct 41 contact",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:jean",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:david-meyrat",
+      "evidence": "source_backed",
+      "id": "cast-jean-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Precinct 41 contact",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:jean",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:annie-warburton",
+      "credited_as": "Anneka Warburton",
+      "evidence": "source_backed",
+      "id": "cast-judit-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:judit",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:annie-warburton",
+      "evidence": "source_backed",
+      "id": "cast-judit-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:judit",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:amit-sharma",
+      "evidence": "source_backed",
+      "id": "cast-trant-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:trant",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:peter-svatik",
+      "evidence": "source_backed",
+      "id": "cast-trant-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Trant_Heidelstam"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:trant",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:ev-ryan",
+      "evidence": "source_backed",
+      "id": "cast-lena-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lena",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:tegen-hitchens",
+      "evidence": "source_backed",
+      "id": "cast-lena-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lena",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:kyle-simmons",
+      "evidence": "source_backed",
+      "id": "cast-morell-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:morell",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:paul-delaross",
+      "evidence": "source_backed",
+      "id": "cast-morell-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:morell",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:tegen-hitchens",
+      "evidence": "source_backed",
+      "id": "cast-lilienne-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Day 3, coast opens",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lilienne",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:tegen-hitchens",
+      "evidence": "source_backed",
+      "id": "cast-lilienne-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "revealed_in": {
+        "chapter": "Day 3, coast opens",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lilienne",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:ida-may",
+      "evidence": "source_backed",
+      "id": "cast-soona-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:soona",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:elina-hietala",
+      "evidence": "source_backed",
+      "id": "cast-soona-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:soona",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:annie-warburton",
+      "credited_as": "Anneka Warburton",
+      "evidence": "source_backed",
+      "id": "cast-dolores-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dream",
+      "revealed_in": {
+        "chapter": "Final dream",
+        "work": "disco-elysium-game"
+      },
+      "role_en": "Dolores Dei (dream apparition)",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:dolores",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:annie-warburton",
+      "evidence": "source_backed",
+      "id": "cast-dolores-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dream",
+      "revealed_in": {
+        "chapter": "Final dream",
+        "work": "disco-elysium-game"
+      },
+      "role_en": "Dolores Dei (dream apparition)",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:dolores",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:xiyah-st-ruth",
+      "evidence": "source_backed",
+      "id": "cast-cindy-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:cindy",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:xiyah-st-ruth",
+      "evidence": "source_backed",
+      "id": "cast-cindy-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-dialogue",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:cindy",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:lenval-brown",
+      "evidence": "source_backed",
+      "id": "cast-narrator-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-narration",
+      "source": {
+        "url": "https://thevoiceelysium.com/talent/lenval/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_role:narrator",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:lenval-brown",
+      "evidence": "source_backed",
+      "id": "cast-inner-skills-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-inner-voice",
+      "source": {
+        "url": "https://www.articy.com/en/showcase/disco-elysium/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_role:inner-skills",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-reptilian-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-inner-voice",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_role:reptilian",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-reptilian-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-inner-voice",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_role:reptilian",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-limbic-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-inner-voice",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_role:limbic",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-limbic-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-inner-voice",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_role:limbic",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-spinal-original",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-inner-voice",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_role:spinal",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-original"
+    },
+    {
+      "actor": "actor:mikee-w-goodman",
+      "evidence": "source_backed",
+      "id": "cast-spinal-final-cut",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "recording_channel": "channel-inner-voice",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_role:spinal",
+        "type": "voice_role"
+      },
+      "voice_edition": "voice-edition-final-cut"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-adam-lawton-stanley",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:adam-lawton-stanley",
+        "label_en": "Adam Lawton Stanley",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-adi-alfa",
+      "kind": "actor",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Elizabeth_Beaufort"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:adi-alfa",
+        "label_en": "Adi Alfa",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-amber-janelle-putnam",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:amber-janelle-putnam",
+        "label_en": "Amber Janelle Putnam",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-amit-sharma",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:amit-sharma",
+        "label_en": "Amit Sharma",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-annie-warburton",
+      "kind": "actor",
+      "source": {
+        "url": "https://static1.squarespace.com/static/5fb5345261fb5c1dc78175a2/t/689362d7f847434f45eb26b1/1754489559512/Annie%2BWarburton%2BResume%2B-%2BAugust%2B2025.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:annie-warburton",
+        "label_en": "Annie Warburton",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-chris-lines",
+      "kind": "actor",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:chris-lines",
+        "label_en": "Chris Lines",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-dasha-nekrasova",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:dasha-nekrasova",
+        "label_en": "Dasha Nekrasova",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-david-meyrat",
+      "kind": "actor",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:david-meyrat",
+        "label_en": "David Meyrat",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-dizzy-dros",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:dizzy-dros",
+        "label_en": "Dizzy DROS",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-dot-major",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:dot-major",
+        "label_en": "Dot Major",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-elina-hietala",
+      "kind": "actor",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:elina-hietala",
+        "label_en": "Elina Hietala",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-ev-ryan",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:ev-ryan",
+        "label_en": "Ev Ryan",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-ida-may",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:ida-may",
+        "label_en": "Ida May",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-jullian-champenois",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:jullian-champenois",
+        "label_en": "Jullian Champenois",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-kyle-simmons",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:kyle-simmons",
+        "label_en": "Kyle Simmons",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-lenval-brown",
+      "kind": "actor",
+      "source": {
+        "url": "https://thevoiceelysium.com/talent/lenval/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:lenval-brown",
+        "label_en": "Lenval Brown",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-mack-mcguire",
+      "kind": "actor",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:mack-mcguire",
+        "label_en": "Mack McGuire",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-marine-d-aure",
+      "kind": "actor",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:marine-d-aure",
+        "label_en": "Marine d'Aure",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-matt-christman",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:matt-christman",
+        "label_en": "Matt Christman",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-mikee-w-goodman",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.voquent.com/blog/interview-disco-elysium-creator-talks-voice-actor-casting/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:mikee-w-goodman",
+        "label_en": "Mikee W. Goodman",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-oliver-dabiri",
+      "kind": "actor",
+      "source": {
+        "url": "https://pro.imdb.com/title/tt14671216/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:oliver-dabiri",
+        "label_en": "Oliver Dabiri",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-paul-delaross",
+      "kind": "actor",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:paul-delaross",
+        "label_en": "Paul Delaross",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-peter-svatik",
+      "kind": "actor",
+      "source": {
+        "url": "https://discoelysium.fandom.com/wiki/Trant_Heidelstam"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:peter-svatik",
+        "label_en": "Peter Svatik",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-rebecca-korang",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:rebecca-korang",
+        "label_en": "Rebecca Korang",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-tariq-khan",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.mobygames.com/game/136046/disco-elysium/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:tariq-khan",
+        "label_en": "Tariq Khan",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-tegen-hitchens",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:tegen-hitchens",
+        "label_en": "Tegen Hitchens",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-xiyah-st-ruth",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.shacknews.com/article/115044/disco-elysium-voice-actors-and-cast"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:xiyah-st-ruth",
+        "label_en": "Xiyah St. Ruth",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "format": "respelling",
+      "id": "pron-revachol-en",
+      "kind": "pronunciation",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Revachol"
+      },
+      "source_locator": "Reported loading-screen tip",
+      "status": "candidate",
+      "subject": {
+        "id": "place:revachol",
+        "type": "place"
+      },
+      "value": "RE-va-shol"
+    },
+    {
+      "evidence": "source_backed",
+      "format": "respelling",
+      "id": "pron-oranje-en",
+      "kind": "pronunciation",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Page_quotes"
+      },
+      "source_locator": "Reported loading-screen tip",
+      "status": "candidate",
+      "subject": {
+        "id": "place:oranje",
+        "type": "place"
+      },
+      "value": "O-RAN-yeh"
+    },
+    {
+      "evidence": "source_backed",
+      "format": "respelling",
+      "id": "pron-klaasje-en",
+      "kind": "pronunciation",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Page_quotes"
+      },
+      "source_locator": "Reported loading-screen tip",
+      "status": "candidate",
+      "subject": {
+        "id": "character:klaasje",
+        "type": "character"
+      },
+      "value": "KLAAS-yeh"
+    },
+    {
+      "evidence": "source_backed",
+      "format": "phoneme_note",
+      "id": "pron-revachol-vespertine-en",
+      "kind": "pronunciation",
+      "locale": "en",
+      "localization_line": "en:game-vo",
+      "revealed_in": {
+        "chapter": "Coastal cryptozoologist encounter",
+        "work": "disco-elysium-game"
+      },
+      "source": {
+        "url": "https://discoelysium.wiki.gg/wiki/Gary"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.wiki.gg/wiki/Revachol"
+        }
+      ],
+      "speaker_label_en": "Gary",
+      "status": "candidate",
+      "subject": {
+        "id": "place:revachol",
+        "type": "place"
+      },
+      "value": "ch is /k/",
+      "variant": "Vespertine, speaker-specific"
+    }
+  ],
+  "layer": {
+    "id": "work-disco-elysium-game",
+    "level": "work",
+    "parents": [
+      "elysium-main",
+      "mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "disco-elysium-game"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "elysium-main"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "edition-de-original-windows",
+        "platforms": [
+          "Windows"
+        ],
+        "release_date": "2019-10-15",
+        "source": {
+          "url": "https://store.steampowered.com/app/632470/Disco_Elysium/"
+        },
+        "status": "confirmed",
+        "title_en": "Original Windows release"
+      },
+      {
+        "base_edition": "edition-de-original-windows",
+        "evidence": "source_backed",
+        "id": "edition-de-original-macos",
+        "platforms": [
+          "macOS"
+        ],
+        "release_date": "2020-04-27",
+        "source": {
+          "url": "https://store.steampowered.com/news/posts/?appids=632470&enddate=1611598076&feed=steam_community_announcements"
+        },
+        "status": "confirmed",
+        "title_en": "Original macOS release"
+      },
+      {
+        "additions": [
+          "full English voice-over",
+          "Political Vision Quests"
+        ],
+        "base_edition": "edition-de-original-windows",
+        "evidence": "source_backed",
+        "id": "edition-de-final-cut",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "PlayStation 4",
+          "PlayStation 5",
+          "Stadia"
+        ],
+        "release_date": "2021-03-30",
+        "source": {
+          "url": "https://thegg.net/press-releases/za-ums-disco-elysium-the-final-cut-is-now-available-on-windows-pc-ps5-ps4-stadia-and-mac/"
+        },
+        "sources": [
+          {
+            "url": "https://www.articy.com/en/showcase/disco-elysium/"
+          },
+          {
+            "url": "https://store.steampowered.com/app/632470/Disco_Elysium/?l=german"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Disco Elysium: The Final Cut"
+      },
+      {
+        "base_edition": "edition-de-final-cut",
+        "evidence": "source_backed",
+        "id": "edition-de-final-cut-xbox",
+        "platforms": [
+          "Xbox One",
+          "Xbox Series X|S"
+        ],
+        "release_date": "2021-10-12",
+        "source": {
+          "url": "https://news.xbox.com/en-us/2021/10/12/disco-elysium-the-final-cut-available-now/"
+        },
+        "status": "confirmed",
+        "title_en": "The Final Cut, Xbox"
+      },
+      {
+        "base_edition": "edition-de-final-cut",
+        "evidence": "source_backed",
+        "id": "edition-de-final-cut-switch",
+        "platforms": [
+          "Nintendo Switch"
+        ],
+        "release_date": "2021-10-12",
+        "source": {
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Disco-Elysium-The-Final-Cut-2045652.html?nsuid=70010000044923"
+        },
+        "status": "confirmed",
+        "title_en": "The Final Cut, Switch"
+      },
+      {
+        "base_edition": "edition-de-final-cut",
+        "evidence": "source_backed",
+        "id": "edition-de-final-cut-disc",
+        "platforms": [
+          "PlayStation 4",
+          "Xbox One"
+        ],
+        "release_date": "2021-11",
+        "source": {
+          "url": "https://www.cgmagonline.com/newswire/award-winning-disco-elysium-the-final-cut-physical-editions-now-available-for-xbox-one-and-playstation-4/"
+        },
+        "status": "confirmed",
+        "title_en": "The Final Cut, retail disc"
+      },
+      {
+        "base_edition": "edition-de-final-cut-switch",
+        "evidence": "source_backed",
+        "id": "edition-de-final-cut-switch-card",
+        "platforms": [
+          "Nintendo Switch"
+        ],
+        "release_date": "2022-03-15",
+        "source": {
+          "url": "https://www.gamespress.com/en-US/AWARD-WINNING-DISCO-ELYSIUM-THE-FINAL-CUT-NINTENDO-SWITCH-PHYSICAL-EDI"
+        },
+        "status": "confirmed",
+        "title_en": "The Final Cut, retail Switch card"
+      },
+      {
+        "base_edition": "edition-de-final-cut",
+        "evidence": "source_backed",
+        "id": "edition-de-final-cut-japan",
+        "platforms": [
+          "Nintendo Switch",
+          "PlayStation 4",
+          "PlayStation 5"
+        ],
+        "release_date": "2022-08-25",
+        "source": {
+          "url": "https://www.spike-chunsoft.co.jp/pages/discoelysium/"
+        },
+        "status": "confirmed",
+        "title_en": "The Final Cut, Japan"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "disco-elysium"
+    ],
+    "id": "disco-elysium-game",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "original_audio_locale": "en",
+    "release_order": 2,
+    "source": {
+      "url": "https://store.steampowered.com/app/632470/Disco_Elysium/"
+    },
+    "status": "confirmed",
+    "title_en": "Disco Elysium",
+    "updates": [
+      {
+        "base_edition": "edition-de-final-cut",
+        "evidence": "source_backed",
+        "id": "update-de-jamais-vu",
+        "source": {
+          "url": "https://discoelysium.com/devblog/2022/02/07/jamais-vu-update-huge-thanks-for-2021"
+        },
+        "status": "confirmed",
+        "title_en": "Jamais Vu"
+      },
+      {
+        "base_edition": "edition-de-final-cut",
+        "evidence": "source_backed",
+        "id": "update-de-collage",
+        "release_date": "2023-03-16",
+        "source": {
+          "url": "https://steamcommunity.com/app/632470/eventcomments/3820780544818358019/"
+        },
+        "status": "confirmed",
+        "title_en": "Collage Mode"
+      }
+    ],
+    "working_title": {
+      "evidence": "source_backed",
+      "source": {
+        "url": "https://discoelysium.com/devblog/2016/06/09/frequently-asked-questions"
+      },
+      "status": "confirmed",
+      "value": "No Truce with the Furies"
+    },
+    "year": 2019
+  }
+}

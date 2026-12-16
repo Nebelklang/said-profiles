@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "striker-hidan-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3601230",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-striker-hidan-steam-3601230",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "striker-hidan"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3601230/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-striker-hidan-steam-3601230",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "striker-hidan-fact-training",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "striker-hidan"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3601230/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "training",
+        "type": "term"
+      },
+      "text_en": "Hidan teaches a defensive curse technique alongside Soulreaper."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "striker-hidan",
+    "level": "work",
+    "parents": [
+      "striker-hidan-setting",
+      "striker-hidan-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3601230/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "striker-hidan-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "striker-hidan-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3601230/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NTBSS: Master Character Training Pack - Hidan (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "shinobi-striker",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "striker-hidan",
+    "lines": [
+      "striker-hidan-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3601230/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3601230/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NTBSS: Master Character Training Pack - Hidan",
+    "year": 2025
+  }
+}

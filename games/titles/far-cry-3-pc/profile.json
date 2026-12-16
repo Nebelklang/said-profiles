@@ -1,0 +1,195 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_scope": "localized campaign world",
+      "audio_finding": "dunia-bao",
+      "install_root": "data_win32/worlds/fc3_main",
+      "locale_ids": {
+        "de": "german",
+        "en": "english",
+        "es-ES": "spanish",
+        "fr": "french",
+        "it": "italian",
+        "ja": "japanese",
+        "ru": "russian"
+      },
+      "path_pattern": "fc3_main_{locale_id}.{fat,dat}"
+    },
+    "lip_face_data": {
+      "face_asset_members": [
+        "generated/databases/generic/facialposedefinition.lib"
+      ]
+    },
+    "subtitles": {
+      "video_finding": "dunia-oasis"
+    },
+    "text": {
+      "finding": "dunia-oasis"
+    },
+    "video_with_audio": {
+      "archive_member_patterns": [
+        "graphics/characters/_common/animations/narrative/fullscreen_binks/*.bik"
+      ],
+      "format": "Bink"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bin/farcry3.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "220240"
+      }
+    ]
+  },
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "fc3-steam",
+        "url": "https://store.steampowered.com/app/220240/?l=english&cc=us"
+      },
+      {
+        "ref": "fc3-main",
+        "url": "https://steamdb.info/depot/220241/"
+      },
+      {
+        "ref": "fc3-settings",
+        "url": "https://www.pcgamingwiki.com/wiki/Far_Cry_3"
+      },
+      {
+        "ref": "fc3-files",
+        "url": "https://github.com/Open-Source-Modding/FarCry3-File-Lists"
+      },
+      {
+        "ref": "fc3-readme",
+        "url": "https://mods.farcry.info/fc3"
+      },
+      {
+        "ref": "fc3-online",
+        "url": "https://www.ubisoft.com/en-us/help/purchases-and-rewards/article/decommissioning-of-online-services-for-older-legacy-ubisoft-games-a-m/000064576"
+      },
+      {
+        "ref": "fc3-installer",
+        "url": "https://downloads.fcmodding.com/faq/adding/"
+      },
+      {
+        "ref": "dunia-tools",
+        "url": "https://www.nexusmods.com/farcryprimal/mods/5"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:dunia",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "fc3-main",
+      "id": "root-sound-placeholders",
+      "summary": "Common depot root sound_<language>.dat files are empty. Campaign world pairs are populated."
+    }
+  ],
+  "locales": {
+    "subtitles": [
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "text": "Windows launch argument: -language <lowercase English language name>"
+    },
+    "text": [
+      "en",
+      "de",
+      "fr",
+      "it",
+      "es-ES",
+      "pt-PT",
+      "pl",
+      "da",
+      "nl",
+      "no",
+      "sv",
+      "cs",
+      "ru",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "de",
+      "fr",
+      "it",
+      "es-ES",
+      "ru",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "package_directory": "ModifiedFiles",
+    "package_extension": ".a3",
+    "scope": "campaign",
+    "strategy": "far_cry_mod_installer"
+  },
+  "profile_id": "far-cry-3-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dunia-bao",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ubi_bao.c"
+    },
+    {
+      "id": "dunia-tools",
+      "url": "https://www.nexusmods.com/farcryprimal/mods/5"
+    },
+    {
+      "id": "fc3-files",
+      "url": "https://github.com/Open-Source-Modding/FarCry3-File-Lists"
+    },
+    {
+      "id": "fc3-installer",
+      "url": "https://downloads.fcmodding.com/faq/adding/"
+    },
+    {
+      "id": "fc3-main",
+      "url": "https://steamdb.info/depot/220241/"
+    },
+    {
+      "id": "fc3-online",
+      "url": "https://www.ubisoft.com/en-us/help/purchases-and-rewards/article/decommissioning-of-online-services-for-older-legacy-ubisoft-games-a-m/000064576"
+    },
+    {
+      "id": "fc3-readme",
+      "url": "https://mods.farcry.info/fc3"
+    },
+    {
+      "id": "fc3-settings",
+      "url": "https://www.pcgamingwiki.com/wiki/Far_Cry_3"
+    },
+    {
+      "id": "fc3-steam",
+      "url": "https://store.steampowered.com/app/220240/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Far Cry 3",
+    "game_id": "far-cry-3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2012,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "entries": [
+    {
+      "category": "collectible",
+      "evidence": "source_backed",
+      "id": "term-maxs-head",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Cricket%27s_Head"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:maxs-head",
+        "label_en": "Max's Head",
+        "type": "term"
+      }
+    },
+    {
+      "category": "collectible",
+      "evidence": "source_backed",
+      "id": "term-the-dice",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://bindingofisaac.fandom.com/wiki/Version_History"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:the-dice",
+        "label_en": "The Dice",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition-isaac-original-en",
+      "kind": "voice_edition",
+      "line": "mainline-games",
+      "locale": "en",
+      "source": {
+        "url": "https://store.steampowered.com/app/113200/The_Binding_of_Isaac/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_edition:isaac-original-en",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "channel": "prologue-narration",
+      "evidence": "source_backed",
+      "id": "recording-channel-isaac-original-prologue-narration",
+      "kind": "recording_channel",
+      "locale": "en",
+      "source": {
+        "url": "https://store.steampowered.com/news/posts/?appids=250900&enddate=1606590400&feed=steam_community_announcements"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "recording_channel:isaac-original-prologue-narration",
+        "type": "recording_channel"
+      }
+    },
+    {
+      "actor": "actor:matthias-bossi",
+      "evidence": "source_backed",
+      "id": "voice-isaac-original-narrator",
+      "kind": "voice_cast",
+      "line": "mainline-games",
+      "locale": "en",
+      "recording_channel": "recording_channel:isaac-original-prologue-narration",
+      "source": {
+        "url": "https://store.steampowered.com/news/posts/?appids=250900&enddate=1606590400&feed=steam_community_announcements"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:narrator",
+        "type": "character"
+      },
+      "voice_edition": "voice_edition:isaac-original-en"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "premise",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/113200/The_Binding_of_Isaac/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:isaac",
+        "type": "character"
+      },
+      "text_en": "Isaac enters the basement when his mother threatens him."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-belief",
+      "kind": "character_belief",
+      "source": {
+        "url": "https://store.steampowered.com/app/113200/The_Binding_of_Isaac/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:mom",
+        "type": "character"
+      },
+      "text_en": "Mom believes the voice she hears is God."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-sacrifice",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "source": {
+        "url": "https://store.steampowered.com/app/113200/The_Binding_of_Isaac/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:narrator",
+        "type": "character"
+      },
+      "text_en": "The prologue presents the voice as demanding a sacrifice to prove Mom's faith."
+    }
+  ],
+  "layer": {
+    "id": "work-isaac-original",
+    "level": "work",
+    "parents": [
+      "continuity-flash",
+      "mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "isaac-original"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "continuity-flash"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "commercial-flash",
+        "platforms": [
+          "Windows",
+          "macOS"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/113200/The_Binding_of_Isaac/"
+        },
+        "status": "confirmed",
+        "title_en": "Steam Flash release",
+        "year": 2011
+      },
+      {
+        "evidence": "source_backed",
+        "id": "newgrounds-demo",
+        "platforms": [
+          "Web"
+        ],
+        "source": {
+          "url": "https://www.newgrounds.com/portal/view/581168"
+        },
+        "status": "confirmed",
+        "title_en": "Binding of Isaac DEMO",
+        "year": 2011
+      },
+      {
+        "evidence": "source_backed",
+        "id": "halloween-update",
+        "platforms": [
+          "Steam"
+        ],
+        "source": {
+          "url": "https://bindingofisaac.fandom.com/wiki/Version_History"
+        },
+        "status": "candidate",
+        "title_en": "Halloween Update",
+        "year": 2011
+      }
+    ],
+    "evidence": "source_backed",
+    "form": "base_game",
+    "franchises": [
+      "binding-of-isaac"
+    ],
+    "id": "isaac-original",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_date": "2011-09-28",
+    "release_order": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/113200/The_Binding_of_Isaac/"
+    },
+    "status": "confirmed",
+    "title_en": "The Binding of Isaac",
+    "year": 2011
+  }
+}

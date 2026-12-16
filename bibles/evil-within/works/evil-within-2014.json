@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "evil-within-2014-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "268050",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-evil-within-2014-steam-268050",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "evil-within-2014"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/268050/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-evil-within-2014-steam-268050",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-within-2014-fact-scene",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-within-2014"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/268050/The_Evil?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "scene",
+        "type": "term"
+      },
+      "text_en": "Sebastian and his partners arrive at the scene of a mass killing."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-within-2014-fact-sebastian",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-within-2014"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/268050/The_Evil?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sebastian",
+        "type": "term"
+      },
+      "text_en": "Sebastian loses consciousness and wakes in a strange world."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "evil-within-2014",
+    "level": "work",
+    "parents": [
+      "evil-within-2014-setting",
+      "evil-within-2014-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/268050/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "evil-within-2014-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "evil-within-2014-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/268050/"
+        },
+        "status": "confirmed",
+        "title_en": "The Evil Within (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "evil-within"
+    ],
+    "id": "evil-within-2014",
+    "lines": [
+      "evil-within-2014-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/268050/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/268050/"
+    },
+    "status": "confirmed",
+    "title_en": "The Evil Within",
+    "year": 2014
+  }
+}

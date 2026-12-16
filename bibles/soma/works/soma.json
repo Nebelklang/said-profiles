@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "soma-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "282140",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-soma-steam-282140",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "soma"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/282140/SOMA/?curator_clanid=30162115&l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-soma-steam-282140",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "soma-fact-station",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "soma"
+        ]
+      },
+      "source": {
+        "url": "https://www.somagame.com/info.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "station",
+        "type": "term"
+      },
+      "text_en": "The underwater facility PATHOS-II has lost radio contact."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "soma-fact-robots",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "soma"
+        ]
+      },
+      "source": {
+        "url": "https://www.somagame.com/info.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "robots",
+        "type": "term"
+      },
+      "text_en": "Some machines have begun to believe they are human."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "soma-fact-people",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "soma"
+        ]
+      },
+      "source": {
+        "url": "https://www.somagame.com/info.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "people",
+        "type": "term"
+      },
+      "text_en": "Remaining inhabitants face dwindling food supplies."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "soma-fact-terminals",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "soma"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/soma/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "terminals",
+        "type": "term"
+      },
+      "text_en": "Terminals and documents help reconstruct events at the station."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "soma",
+    "level": "work",
+    "parents": [
+      "soma-setting",
+      "soma-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.somagame.com/info.html"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "soma-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "soma-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/282140/SOMA/?curator_clanid=30162115&l=english"
+        },
+        "status": "confirmed",
+        "title_en": "SOMA (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "soma"
+    ],
+    "id": "soma",
+    "lines": [
+      "soma-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.somagame.com/info.html"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.somagame.com/info.html"
+    },
+    "status": "confirmed",
+    "title_en": "SOMA",
+    "year": 2015
+  }
+}

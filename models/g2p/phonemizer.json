@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "espeak": {
+          "coverage_from": "espeak-ng",
+          "format": "ipa",
+          "stress": true,
+          "word_tokens": true
+        },
+        "espeak-mbrola": {
+          "format": "sampa",
+          "reported_languages": 35,
+          "word_tokens": false
+        },
+        "festival": {
+          "coverage": [
+            "en-US"
+          ],
+          "format": "festival_custom",
+          "syllable_tokens": true,
+          "word_tokens": true
+        },
+        "segments": {
+          "coverage": "mapping_file",
+          "format": "mapping_defined",
+          "word_tokens": true
+        }
+      },
+      "id": "backends",
+      "source": [
+        {
+          "url": "https://pypi.org/project/phonemizer/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "evaluation": "backend_dependent"
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://pypi.org/project/phonemizer/"
+        }
+      ]
+    }
+  ],
+  "family": "g2p",
+  "id": "phonemizer",
+  "schema": "said.model.registry.v1"
+}

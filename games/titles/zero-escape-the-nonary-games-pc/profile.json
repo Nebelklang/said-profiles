@@ -1,0 +1,221 @@
+{
+  "assets": {
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "components": {
+        "999": {
+          "container": "bin",
+          "format": "sir",
+          "paths": [
+            "ze1_data.bin"
+          ]
+        },
+        "virtues-last-reward": {
+          "container": "bin",
+          "paths": [
+            "ze2_data_en_us.bin",
+            "ze2_data_jp.bin"
+          ]
+        }
+      }
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "ze1.exe",
+      "ze2.exe",
+      "ze1_data.bin",
+      "ze2_data_en_us.bin",
+      "ze2_data_jp.bin"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "477740"
+      },
+      {
+        "source": "steam-build-id",
+        "value": "1784664"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Original 999; Steam remaster adds English and Japanese voices."
+      },
+      "id": "999-nintendo-ds"
+    },
+    {
+      "differences": {
+        "note": "Console port"
+      },
+      "id": "ps4"
+    }
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text",
+          "locales.voice",
+          "editions"
+        ],
+        "refs": [
+          "store",
+          "spike"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "build_identity"
+        ],
+        "refs": [
+          "data-depot",
+          "en-depot",
+          "jp-depot"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "locales.switching"
+        ],
+        "refs": [
+          "depots",
+          "switch-thread"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "assets.text.components.999.format",
+          "known_pitfalls"
+        ],
+        "refs": [
+          "sir-thread"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "assets.text",
+          "mod_injection"
+        ],
+        "refs": [
+          "data-depot",
+          "dreamtrad",
+          "to-meo-cam"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "assets.subtitles.in_engine_dialogue"
+        ],
+        "refs": [
+          "dreamtrad",
+          "sir-thread"
+        ],
+        "status": "inference"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/477740/?l=english"
+      },
+      {
+        "ref": "depots",
+        "url": "https://steamdb.info/app/477740/depots/"
+      },
+      {
+        "ref": "data-depot",
+        "url": "https://steamdb.info/depot/477741/"
+      },
+      {
+        "ref": "en-depot",
+        "url": "https://steamdb.info/depot/477742/"
+      },
+      {
+        "ref": "jp-depot",
+        "url": "https://steamdb.info/depot/477743/"
+      },
+      {
+        "ref": "spike",
+        "url": "https://www.spike-chunsoft.com/games/zero-escape-nonary-games/"
+      },
+      {
+        "ref": "switch-thread",
+        "url": "https://steamcommunity.com/app/477740/discussions/0/2791563692149795066/?l=italian"
+      },
+      {
+        "ref": "sir-thread",
+        "url": "https://zenhax.com/viewtopic.php@t=13719.html"
+      },
+      {
+        "ref": "dreamtrad",
+        "url": "https://dreamtrad.fr/jeux/vlr/patchfr/telechargement"
+      },
+      {
+        "ref": "to-meo-cam",
+        "url": "https://tomeocam.vn/game/zero-escape-nonary-games/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "999-record-size",
+      "summary": "One community test reports errors after resizing .sir data."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "independent_text_voice": true,
+      "text": "steam_game_language",
+      "voice": "in_game_voice_option"
+    },
+    "text": [
+      "en-US",
+      "ja-JP"
+    ],
+    "voice": [
+      "en-US",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "paths": [
+      "ze1_data.bin",
+      "ze2_data_en_us.bin",
+      "ze2_data_jp.bin"
+    ],
+    "project": "DreamTrad / To Meo Cam",
+    "strategy": "localized_bin_archive_patch"
+  },
+  "profile_id": "zero-escape-the-nonary-games-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Zero Escape: The Nonary Games",
+    "game_id": "zero-escape-the-nonary-games",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

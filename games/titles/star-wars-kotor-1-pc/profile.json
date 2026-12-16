@@ -1,0 +1,313 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k1-depot",
+          "kotor-k1"
+        ]
+      },
+      "format_ref": "odyssey-voice",
+      "locales": {
+        "en": {
+          "depot": 32371
+        }
+      },
+      "path_kind": "glob",
+      "paths": [
+        "streamwaves/**/*.wav"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k1-depot",
+          "kotor-k1",
+          "kotor-formats"
+        ]
+      },
+      "format_ref": "odyssey-lip",
+      "path_kind": "glob",
+      "paths": [
+        "lips/*_loc.mod"
+      ]
+    },
+    "subtitles": {
+      "inherited_from": "odyssey-tlk-dlg"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "odyssey-tlk",
+          "paths": [
+            "dialog.tlk"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k1-depot",
+          "kotor-formats"
+        ]
+      },
+      "format_ref": "odyssey-tlk-dlg"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k1-depot",
+          "bink"
+        ]
+      },
+      "format_ref": "bink-audio-tracks",
+      "path_kind": "glob"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "k1-depot",
+        "kotor-k1",
+        "kotor-holo-install"
+      ]
+    },
+    "executable_hint": "swkotor.exe",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "chitin.key",
+      "streamwaves/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "32370"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "32371"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Windows Steam release. Layout uses the storefront depot's casing."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k1-depot",
+          "k1-steam"
+        ]
+      },
+      "id": "steam-pc"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "k1-steam",
+      "k1-depot",
+      "kotor-k1"
+    ],
+    "sources": [
+      {
+        "url": "https://www.radgametools.com/binkhmab.htm"
+      },
+      {
+        "url": "https://steamdb.info/depot/32371/"
+      },
+      {
+        "url": "https://steamdb.info/app/32370/depots/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/32370/?l=english"
+      },
+      {
+        "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/Audio-and-Localization-Formats.md"
+      },
+      {
+        "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/HoloPatcher.md"
+      },
+      {
+        "url": "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/Installing-Mods-with-HoloPatcher"
+      },
+      {
+        "url": "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor/kotor.cpp"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "bink",
+        "url": "https://www.radgametools.com/binkhmab.htm"
+      },
+      {
+        "ref": "k1-depot",
+        "url": "https://steamdb.info/depot/32371/"
+      },
+      {
+        "ref": "k1-depots",
+        "url": "https://steamdb.info/app/32370/depots/"
+      },
+      {
+        "ref": "k1-steam",
+        "url": "https://store.steampowered.com/app/32370/?l=english"
+      },
+      {
+        "ref": "kotor-formats",
+        "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/Audio-and-Localization-Formats.md"
+      },
+      {
+        "ref": "kotor-holo",
+        "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/HoloPatcher.md"
+      },
+      {
+        "ref": "kotor-holo-install",
+        "url": "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/Installing-Mods-with-HoloPatcher"
+      },
+      {
+        "ref": "kotor-k1",
+        "url": "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor/kotor.cpp"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:odyssey-aurora",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "basis": "Steam interface and Full Audio fields. Localized depots can include shared or fallback audio even when Full Audio is blank.",
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "k1-steam",
+        "k1-depots",
+        "steam-language"
+      ]
+    },
+    "switching": "Select a Steam per-game language for the matching localized payload.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "kotor-holo",
+        "k1-steam"
+      ]
+    },
+    "inherited_from": "odyssey-mod-patching",
+    "scope": "offline_single_player"
+  },
+  "profile_id": "star-wars-kotor-1-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink",
+      "url": "https://www.radgametools.com/binkhmab.htm"
+    },
+    {
+      "id": "k1-depot",
+      "url": "https://steamdb.info/depot/32371/"
+    },
+    {
+      "id": "k1-depots",
+      "url": "https://steamdb.info/app/32370/depots/"
+    },
+    {
+      "id": "k1-steam",
+      "url": "https://store.steampowered.com/app/32370/?l=english"
+    },
+    {
+      "id": "kotor-formats",
+      "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/Audio-and-Localization-Formats.md"
+    },
+    {
+      "id": "kotor-holo",
+      "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/HoloPatcher.md"
+    },
+    {
+      "id": "kotor-holo-install",
+      "url": "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/Installing-Mods-with-HoloPatcher"
+    },
+    {
+      "id": "kotor-k1",
+      "url": "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor/kotor.cpp"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Star Wars: Knights of the Old Republic",
+    "game_id": "star-wars-kotor-1",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2003,
+    "stores": [
+      "steam"
+    ]
+  }
+}

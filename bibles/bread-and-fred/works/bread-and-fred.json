@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "bread-and-fred-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1607680",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-bread-and-fred-steam-1607680",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "bread-and-fred"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1607680/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-bread-and-fred-steam-1607680",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bread-and-fred-fact-bread",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "bread-and-fred"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/bread-fred/9P0MT9154XF4"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "bread",
+        "type": "term"
+      },
+      "text_en": "Bread and Fred climb a snow-covered mountain together."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bread-and-fred-fact-rope",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "bread-and-fred"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/bread-fred/9P0MT9154XF4"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rope",
+        "type": "term"
+      },
+      "text_en": "The link between the penguins means they can fall together."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bread-and-fred-fact-jeff",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "bread-and-fred"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/bread-fred/9P0MT9154XF4"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "jeff",
+        "type": "term"
+      },
+      "text_en": "In solo play a rock named Jeff replaces the other penguin."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "bread-and-fred",
+    "level": "work",
+    "parents": [
+      "bread-and-fred-setting",
+      "bread-and-fred-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1607680/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "bread-and-fred-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "bread-and-fred-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1607680/"
+        },
+        "status": "confirmed",
+        "title_en": "Bread & Fred (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "bread-and-fred"
+    ],
+    "id": "bread-and-fred",
+    "lines": [
+      "bread-and-fred-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1607680/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1607680/"
+    },
+    "status": "confirmed",
+    "title_en": "Bread & Fred",
+    "year": 2023
+  }
+}

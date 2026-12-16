@@ -1,0 +1,185 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-info-op-game-odyssey-2023",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://de.bandainamcoent.eu/one-piece/one-piece-odyssey"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:op-game-odyssey-2023",
+        "label_en": "One Piece Odyssey",
+        "type": "work"
+      },
+      "text_en": "2023 25th-anniversary turn-based JRPG on Waford with Oda-designed characters Lim and Adio; Switch Deluxe Edition Jul 2024."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "work-note-odyssey-de-l10n",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://de.bandainamcoent.eu/one-piece/one-piece-odyssey"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:op-game-odyssey-2023",
+        "label_en": "German Text Localization",
+        "type": "work"
+      },
+      "text_en": "Bandai Namco localized One Piece Odyssey into German UI/subtitles (Japanese audio) using classic German names Ruffy, Lorenor Zorro, Lysop, and Jimbei."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "op-game-odyssey-2023-fact-shanks",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "op-game-odyssey-2023"
+        ]
+      },
+      "source": {
+        "url": "https://de.bandainamcoent.eu/one-piece/one-piece-odyssey"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "shanks",
+        "type": "term"
+      },
+      "text_en": "Shanks gave Ruffy the straw hat as a child as part of a promise to meet again."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "op-game-odyssey-2023-fact-roger",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "op-game-odyssey-2023"
+        ]
+      },
+      "source": {
+        "url": "https://de.bandainamcoent.eu/one-piece/one-piece-odyssey"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "roger",
+        "type": "term"
+      },
+      "text_en": "Ruffy hopes to find the treasure left by Gol D. Roger and become king of the pirates."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "op-game-odyssey-2023-fact-world",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "op-game-odyssey-2023"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/814000/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "world",
+        "type": "term"
+      },
+      "text_en": "A storm separates Ruffy from his companions during their voyage through the New World."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "op-game-odyssey-2023-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "814000",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-op-game-odyssey-2023-steam-814000",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "op-game-odyssey-2023"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/814000/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-op-game-odyssey-2023-steam-814000",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "work-op-game-odyssey-2023",
+    "level": "work",
+    "parents": [
+      "continuity-games-original",
+      "line-console-pc-games"
+    ],
+    "revision": 3,
+    "scope_defaults": {
+      "franchise": "one-piece",
+      "work": "op-game-odyssey-2023"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "games-original"
+    ],
+    "editions": [
+      "standard-2023",
+      "deluxe-edition-switch-2024",
+      {
+        "evidence": "source_backed",
+        "id": "op-game-odyssey-2023-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/814000/"
+        },
+        "status": "confirmed",
+        "title_en": "One Piece Odyssey (Steam)"
+      }
+    ],
+    "franchises": [
+      "one-piece"
+    ],
+    "id": "op-game-odyssey-2023",
+    "lines": [
+      "console-pc-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/814000/ONE_PIECE_ODYSSEY/"
+        }
+      }
+    ],
+    "release_order": 85,
+    "title_en": "One Piece Odyssey",
+    "year": 2023
+  }
+}

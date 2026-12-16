@@ -1,0 +1,331 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "cle",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "dott-depot",
+          "df-dott-bank",
+          "df-soundbank",
+          "dott-steam",
+          "scumm-remaster-sound"
+        ]
+      },
+      "format_ref": "double-fine-remaster-fsb5",
+      "locales": {
+        "de": {
+          "paths": [
+            "tenta.cle"
+          ]
+        },
+        "en": {
+          "member": "audio/iMUSEClient_VO.fsb",
+          "paths": [
+            "tenta.cle"
+          ],
+          "sample_prefix": "EN_"
+        }
+      }
+    },
+    "subtitles": {
+      "advertised_locales": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES"
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "dott-steam"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "double-fine-pak",
+          "paths": [
+            "tenta.cle"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "dott-depot",
+          "dott-tool",
+          "df-tool"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "dott-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Dott.exe",
+      "tenta.cle"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "388210"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "388211"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Windows remaster with classic and remastered presentation."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "dott-steam"
+        ]
+      },
+      "id": "steam-remastered"
+    },
+    {
+      "differences": {
+        "note": "ScummVM recognizes tenta.cle with a remastered audio option. The documented separate conversion is another playback route."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "dott-native-rom",
+          "remonster"
+        ]
+      },
+      "id": "scummvm-remastered-audio"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "dott-steam",
+      "dott-depot",
+      "df-tool"
+    ],
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/dott/stream.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/soundbank.py"
+      },
+      {
+        "url": "https://github.com/bgbennyboy/DoubleFine-Explorer"
+      },
+      {
+        "url": "https://steamdb.info/depot/388211/"
+      },
+      {
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/scumm/detection_tables.h"
+      },
+      {
+        "url": "https://store.steampowered.com/app/388210/?l=english"
+      },
+      {
+        "url": "https://quickandeasysoftware.net/doublefine-explorer-now-supports-dott-remastered"
+      },
+      {
+        "url": "https://www.pcgamingwiki.com/wiki/Day_of_the_Tentacle_Remastered"
+      },
+      {
+        "url": "https://github.com/BLooperZ/remonstered"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+      },
+      {
+        "ref": "df-dott-bank",
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/dott/stream.json"
+      },
+      {
+        "ref": "df-soundbank",
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/soundbank.py"
+      },
+      {
+        "ref": "df-tool",
+        "url": "https://github.com/bgbennyboy/DoubleFine-Explorer"
+      },
+      {
+        "ref": "dott-depot",
+        "url": "https://steamdb.info/depot/388211/"
+      },
+      {
+        "ref": "dott-native-rom",
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/scumm/detection_tables.h"
+      },
+      {
+        "ref": "dott-steam",
+        "url": "https://store.steampowered.com/app/388210/?l=english"
+      },
+      {
+        "ref": "dott-tool",
+        "url": "https://quickandeasysoftware.net/doublefine-explorer-now-supports-dott-remastered"
+      },
+      {
+        "ref": "dott-wiki",
+        "url": "https://www.pcgamingwiki.com/wiki/Day_of_the_Tentacle_Remastered"
+      },
+      {
+        "ref": "remonster",
+        "url": "https://github.com/BLooperZ/remonstered"
+      },
+      {
+        "ref": "scumm-remaster-sound",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:scumm",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "dott-depot",
+          "remonster",
+          "dott-wiki"
+        ]
+      },
+      "id": "generated-classic-assets",
+      "summary": "The reMONSTERed workflow generates classic-runtime resources such as monster.so3. Use the clean depot to identify the native remaster layout."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "dott-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ],
+    "voice": [
+      "en",
+      "de"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "remonster",
+        "dott-wiki"
+      ]
+    },
+    "non_destructive": true,
+    "note": "Convert assets from the player's copy for a separate ScummVM target. Native remaster write support remains unknown.",
+    "strategy": "separate_scummvm_conversion"
+  },
+  "profile_id": "day-of-the-tentacle-remastered-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "df-dott-bank",
+      "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/dott/stream.json"
+    },
+    {
+      "id": "df-soundbank",
+      "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/soundbank.py"
+    },
+    {
+      "id": "df-tool",
+      "url": "https://github.com/bgbennyboy/DoubleFine-Explorer"
+    },
+    {
+      "id": "dott-depot",
+      "url": "https://steamdb.info/depot/388211/"
+    },
+    {
+      "id": "dott-native-rom",
+      "url": "https://github.com/scummvm/scummvm/blob/master/engines/scumm/detection_tables.h"
+    },
+    {
+      "id": "dott-steam",
+      "url": "https://store.steampowered.com/app/388210/?l=english"
+    },
+    {
+      "id": "dott-tool",
+      "url": "https://quickandeasysoftware.net/doublefine-explorer-now-supports-dott-remastered"
+    },
+    {
+      "id": "dott-wiki",
+      "url": "https://www.pcgamingwiki.com/wiki/Day_of_the_Tentacle_Remastered"
+    },
+    {
+      "id": "remonster",
+      "url": "https://github.com/BLooperZ/remonstered"
+    },
+    {
+      "id": "scumm-remaster-sound",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+    }
+  ],
+  "title": {
+    "display_name": "Day of the Tentacle Remastered",
+    "game_id": "day-of-the-tentacle-remastered",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

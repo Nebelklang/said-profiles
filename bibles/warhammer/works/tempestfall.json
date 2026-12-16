@@ -1,0 +1,113 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-tempestfall",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja": {
+          "full_audio": false
+        }
+      },
+      "platform": "Steam",
+      "source": {
+        "url": "https://store.steampowered.com/app/1337100/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tempestfall",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-castor-stormscryer",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "tempestfall"
+        ]
+      },
+      "source": {
+        "url": "https://www.gamespress.com/Warhammer-Age-of-Sigmar-Tempestfall-"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:castor-stormscryer",
+        "label_en": "Castor Stormscryer",
+        "type": "character"
+      },
+      "text_en": "Lord-Arcanum leading the Stormcast force in Shyish."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-tempestfall-after-necroquake",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.gamespress.com/Warhammer-Age-of-Sigmar-Tempestfall-"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:aos-realm-of-death",
+        "label_en": "Realm of Death",
+        "type": "term"
+      },
+      "text_en": "The campaign takes place in Shyish following the Necroquake."
+    }
+  ],
+  "layer": {
+    "id": "work-tempestfall",
+    "level": "work",
+    "parents": [
+      "continuity-mortal-realms",
+      "line-age-of-sigmar-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "tempestfall"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mortal-realms"
+    ],
+    "editions": [
+      {
+        "edition_kind": "port",
+        "evidence": "source_backed",
+        "id": "edition-tempestfall-quest",
+        "platform": "Meta Quest 2",
+        "source": {
+          "url": "https://carbonstudio.pl/en/warhammer-tempestfall-en/"
+        },
+        "status": "confirmed",
+        "title_en": "Quest Edition",
+        "year": 2022
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "warhammer"
+    ],
+    "id": "tempestfall",
+    "lines": [
+      "age-of-sigmar-games"
+    ],
+    "medium": "game",
+    "release_date": "2021-11-17",
+    "release_order": 18,
+    "source": {
+      "url": "https://carbonstudio.pl/en/warhammer-tempestfall-en/"
+    },
+    "status": "confirmed",
+    "title_en": "Warhammer Age of Sigmar: Tempestfall",
+    "year": 2021
+  }
+}

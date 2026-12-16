@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "doctor-dekker-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "545540",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-doctor-dekker-steam-545540",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "doctor-dekker"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/545540/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-doctor-dekker-steam-545540",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "doctor-dekker-fact-role",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "doctor-dekker"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/The-Infectious-Madness-of-Doctor-Dekker-1385890.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "role",
+        "type": "term"
+      },
+      "text_en": "A psychiatrist treats the patients of the recently deceased Doctor Dekker."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "doctor-dekker-fact-patients",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "doctor-dekker"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/The-Infectious-Madness-of-Doctor-Dekker-1385890.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "patients",
+        "type": "term"
+      },
+      "text_en": "Patients also question the psychiatrist and the answers affect both sides."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "doctor-dekker-fact-selection",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "doctor-dekker"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/The-Infectious-Madness-of-Doctor-Dekker-1385890.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "selection",
+        "type": "term"
+      },
+      "text_en": "The culprit is selected randomly at the start."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "doctor-dekker",
+    "level": "work",
+    "parents": [
+      "doctor-dekker-setting",
+      "doctor-dekker-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/545540/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "doctor-dekker-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "doctor-dekker-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/545540/"
+        },
+        "status": "confirmed",
+        "title_en": "The Infectious Madness of Doctor Dekker (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "doctor-dekker"
+    ],
+    "id": "doctor-dekker",
+    "lines": [
+      "doctor-dekker-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/545540/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/545540/"
+    },
+    "status": "confirmed",
+    "title_en": "The Infectious Madness of Doctor Dekker",
+    "year": 2017
+  }
+}

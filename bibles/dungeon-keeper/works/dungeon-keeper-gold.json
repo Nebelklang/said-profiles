@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dungeon-keeper-gold-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1996630",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dungeon-keeper-gold-steam-1996630",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dungeon-keeper-gold"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1996630/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dungeon-keeper-gold-steam-1996630",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dungeon-keeper-gold-fact-home",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dungeon-keeper-gold"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1996630/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "home",
+        "type": "term"
+      },
+      "text_en": "The Keeper attracts creatures by offering food and sleeping quarters."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dungeon-keeper-gold-fact-foes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dungeon-keeper-gold"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1996630/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "foes",
+        "type": "term"
+      },
+      "text_en": "The creatures face heroes sent by the Forces of Good."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dungeon-keeper-gold",
+    "level": "work",
+    "parents": [
+      "dungeon-keeper-gold-setting",
+      "dungeon-keeper-gold-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.gog.com/en/game/dungeon_keeper"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dungeon-keeper-gold-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dungeon-keeper-gold-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1996630/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeon Keeper Gold (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dungeon-keeper"
+    ],
+    "id": "dungeon-keeper-gold",
+    "lines": [
+      "dungeon-keeper-gold-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1996630/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.gog.com/en/game/dungeon_keeper"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeon Keeper Gold",
+    "year": 1997
+  }
+}

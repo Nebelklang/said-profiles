@@ -1,0 +1,236 @@
+{
+  "assets": {
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "refs": [
+              "quake-30",
+              "depot-2311"
+            ],
+            "review_status": "source_supported"
+          },
+          "format": "localization_txt",
+          "paths": [
+            "rerelease/*/pak0.pak"
+          ],
+          "scope": "30th_anniversary_update"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "quake-30",
+          "depot-2311"
+        ],
+        "review_status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "depot-2311",
+        "app-2310"
+      ],
+      "review_status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "rerelease/quake_x64_steam.exe",
+      "rerelease/id1/pak0.pak"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 2310
+      },
+      {
+        "source": "steam_build_id",
+        "value": 25148042
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "text": {
+            "containers": [
+              {
+                "format": "localization_txt",
+                "paths": [
+                  "rerelease/QuakeEX.kpf"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "quake-30",
+          "depot-2311"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "enhanced-pre-30th-anniversary"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-2310"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "kex"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-2310",
+        "url": "https://steamdb.info/app/2310/depots/"
+      },
+      {
+        "ref": "depot-2311",
+        "url": "https://steamdb.info/depot/2311/subs/"
+      },
+      {
+        "ref": "quake-30",
+        "url": "https://slayersclub.bethesda.net/en-US/news/quake-30th-anniversary-update"
+      },
+      {
+        "ref": "quake-cvar",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2625905863"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:kex"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "quake-30",
+          "depot-2311"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "pak-kpf-precedence",
+      "summary": "30th Anniversary moved game strings from KPF to PAK. KPF still appears in the PC install."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-2310"
+      ],
+      "review_status": "source_supported"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "refs": [
+          "quake-cvar"
+        ],
+        "review_status": "source_supported"
+      },
+      "mechanism": "runtime_cvar",
+      "text_cvar": "g_language"
+    },
+    "text": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ru-RU"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-2310"
+      ],
+      "review_status": "source_supported"
+    },
+    "offline_tooling": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "quake-30"
+        ],
+        "review_status": "source_supported"
+      },
+      "member_path_template": "localization/loc_{language}_mod.txt",
+      "non_destructive": true,
+      "strategy": "mod_pak_localization_member"
+    },
+    "recommendation": "not_recommended",
+    "scope": "offline_campaign"
+  },
+  "profile_id": "quake-2021-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-2310",
+      "url": "https://steamdb.info/app/2310/depots/"
+    },
+    {
+      "id": "depot-2311",
+      "url": "https://steamdb.info/depot/2311/subs/"
+    },
+    {
+      "id": "quake-30",
+      "url": "https://slayersclub.bethesda.net/en-US/news/quake-30th-anniversary-update"
+    },
+    {
+      "id": "quake-cvar",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2625905863"
+    }
+  ],
+  "title": {
+    "display_name": "Quake (2021 Enhanced)",
+    "game_id": "quake-2021",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

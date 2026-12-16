@@ -1,0 +1,163 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "dqb-steam"
+        ]
+      },
+      "full_audio_locales": []
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "linkdata IDX/BIN",
+          "item_message_entry_ids": {
+            "en": 91,
+            "ja": 90
+          },
+          "paths": [
+            "LINKDATA.IDX",
+            "LINKDATA.BIN"
+          ],
+          "related_patch_archives": [
+            "LINKDATA_PATCH.IDX",
+            "LINKDATA_PATCH.BIN"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "dqb-depot",
+          "dqb-link"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "dqb-depot",
+        "dqb-steam"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "LINKDATA.IDX",
+      "LINKDATA.BIN"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1072420"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "1072421"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "community_reported",
+        "ref": "dqb-config",
+        "url": "https://steamcommunity.com/app/1072420/discussions/0/4415298540303692322/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "dqb-depot",
+        "url": "https://steamdb.info/depot/1072421/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "dqb-link",
+        "url": "https://github.com/turtle-insect/DQB2"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "dqb-steam",
+        "url": "https://store.steampowered.com/app/1072420/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "locales": {
+    "config_setting_reported": {
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "dqb-config"
+        ]
+      },
+      "key": "Language"
+    },
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "dqb-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "dqb-steam"
+      ]
+    },
+    "reason": "online_co_op",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dragon-quest-builders-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dqb-config",
+      "url": "https://steamcommunity.com/app/1072420/discussions/0/4415298540303692322/"
+    },
+    {
+      "id": "dqb-depot",
+      "url": "https://steamdb.info/depot/1072421/"
+    },
+    {
+      "id": "dqb-link",
+      "url": "https://github.com/turtle-insect/DQB2"
+    },
+    {
+      "id": "dqb-steam",
+      "url": "https://store.steampowered.com/app/1072420/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Dragon Quest Builders 2",
+    "game_id": "dragon-quest-builders-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "engine": {
+    "family": "unreal-5",
+    "runtime": "Unreal Engine 5"
+  },
+  "evidence": {
+    "scope": "The inherited family reference identifies where UE5 packaging and localization differ."
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/text-localization-in-unreal-engine"
+        ]
+      },
+      "id": "locres",
+      "summary": "LocRes is the compiled runtime text resource."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/zen-loader-in-unreal-engine?lang=en-US"
+        ]
+      },
+      "id": "iostore",
+      "summary": "IoStore pairs UTOC metadata with UCAS payloads. PAK can coexist and participate in mounting."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/localization-overview-for-unreal-engine"
+        ]
+      },
+      "id": "ue5-compiled-locres",
+      "summary": "The engine stages compiled LocRes resources by localization target and culture."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/asset-localization-in-unreal-engine"
+        ]
+      },
+      "id": "ue5-localized-assets",
+      "summary": "Unreal can substitute cooked assets via Content/L10N/<culture> and select asset-group culture independently. Project settings determine whether this feature applies and whether a restart is needed."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/zen-loader-in-unreal-engine"
+        ]
+      },
+      "id": "ue5-iostore",
+      "summary": "Zen Loader stores package data in .ucas and its index in .utoc. A companion .pak can hold data outside the IoStore package store."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Engine/ESoundAssetCompressionType"
+        ]
+      },
+      "id": "ue5-native-soundwave",
+      "summary": "Native SoundWave payloads use project or asset compression settings."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/cinematic-audio-track-in-unreal-engine"
+        ]
+      },
+      "id": "ue5-sequencer-audio",
+      "summary": "A Sequencer Audio Track schedules sound separately from video. Track inventory and runtime references are needed when locating cinematic dialogue."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/asset-localization-in-unreal-engine?lang=en-US"
+        ]
+      },
+      "id": "ue5-asset-culture",
+      "scope": "engine feature",
+      "summary": "/Game/L10N/{culture}/ holds per-culture cooked asset variants."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/localization-overview-for-unreal-engine?lang=en-US"
+        ]
+      },
+      "id": "ue5-locres",
+      "scope": "engine feature",
+      "summary": "Content/Localization/{target}/{culture}/{target}.locres contains compiled text. .locmeta stores target metadata."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/project-section-of-the-unreal-engine-project-settings?lang=en-US"
+        ]
+      },
+      "id": "ue5-package-types",
+      "scope": "packaging settings",
+      "summary": "Pak archive .pak and optional IoStore .utoc/.ucas containers."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/unreal-engine/zen-loader-in-unreal-engine?lang=en-US"
+        ]
+      },
+      "id": "unreal-iostore",
+      "parents": [
+        "engine:unreal-5"
+      ],
+      "summary": "IoStore uses UTOC indexes and UCAS payloads. PAK can coexist for loose files."
+    }
+  ],
+  "inherits": [
+    "engine:unreal-4"
+  ],
+  "kind": "engine",
+  "profile_id": "unreal-5",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

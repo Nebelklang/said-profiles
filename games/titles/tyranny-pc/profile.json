@@ -1,0 +1,320 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "XML .stringtable (conversation text)",
+          "paths": [
+            "Data/data/exported/localized/en/text/conversations",
+            "Data/data/exported/localized/de/text/conversations"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "ty_depot",
+          "ty_parser"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "Locale plus table-local entry ID. Conversation flow lives in separate .conversation files.",
+      "containers": [
+        {
+          "format": "XML .stringtable",
+          "paths": [
+            "Data/data/exported/localized/en/text",
+            "Data/data/exported/localized/de/text"
+          ]
+        }
+      ],
+      "detail_evidence": [
+        {
+          "claim": "The reported DLC example uses separate conversation data for structure.",
+          "confidence": "community_reported",
+          "source_refs": [
+            "ty_dlc"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "ty_depot",
+          "ty_dlc",
+          "ty_parser"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store_362960",
+        "ty_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/data/exported/localized/en/text/conversations"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "362960"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "362961"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The DLC reports a separate Data/data_vx1/exported/localized subtree; verified stock scope is the base depot."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "ty_dlc"
+        ]
+      },
+      "id": "windows-dlc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ty_depot",
+        "ty_engine"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/362960/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/362961/"
+      },
+      {
+        "url": "https://www.reddit.com/r/TyrannyGame/comments/1baoht2/"
+      },
+      {
+        "url": "https://steamdb.info/app/362960/depots/"
+      },
+      {
+        "url": "https://github.com/alfxp/Tyranny_Translate"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/miles-igd/PoE-Tyranny-Language-Merger/master/textmerger.py"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "ty_dlc"
+        ]
+      },
+      "id": "dialogue-joins",
+      "summary": "A DLC example pairs a localized string table with a separately stored conversation structure."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "unverified",
+      "confidence": "unknown",
+      "source_refs": []
+    },
+    "mechanism": null
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_362960"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_362960"
+        ]
+      },
+      "voice": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_362960"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "pl",
+      "ru"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "ty_mod",
+        "ty_parser"
+      ]
+    },
+    "non_destructive": false,
+    "strategy": "Community translation and merger projects show a file-replacement workflow under Data/. A native load-as-overlay mechanism is unconfirmed."
+  },
+  "profile_id": "tyranny-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store_362960",
+      "url": "https://store.steampowered.com/app/362960/?l=english"
+    },
+    {
+      "id": "ty_depot",
+      "url": "https://steamdb.info/depot/362961/"
+    },
+    {
+      "id": "ty_dlc",
+      "url": "https://www.reddit.com/r/TyrannyGame/comments/1baoht2/"
+    },
+    {
+      "id": "ty_engine",
+      "url": "https://steamdb.info/app/362960/depots/"
+    },
+    {
+      "id": "ty_mod",
+      "url": "https://github.com/alfxp/Tyranny_Translate"
+    },
+    {
+      "id": "ty_parser",
+      "url": "https://raw.githubusercontent.com/miles-igd/PoE-Tyranny-Language-Merger/master/textmerger.py"
+    }
+  ],
+  "title": {
+    "display_name": "Tyranny",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store_362960",
+        "ty_depot"
+      ]
+    },
+    "game_id": "tyranny",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

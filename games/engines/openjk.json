@@ -1,0 +1,32 @@
+{
+  "engine": {
+    "display_name": "Raven Jedi Knight engine / OpenJK",
+    "scope": "Jedi Academy and Jedi Outcast single-player as documented by OpenJK"
+  },
+  "evidence": "source_backed",
+  "formats": {
+    "packages": [
+      {
+        "container": "pk3",
+        "paths": [
+          "GameData/base/*.pk3"
+        ],
+        "source": "openjk-install"
+      }
+    ]
+  },
+  "kind": "engine",
+  "profile_id": "openjk",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "openjk-project",
+      "url": "https://github.com/JACoders/OpenJK"
+    },
+    {
+      "id": "openjk-install",
+      "url": "https://github.com/JACoders/OpenJK/wiki/Installing-OpenJK"
+    }
+  ]
+}

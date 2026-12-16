@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "spacebase-startopia-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "840390",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-spacebase-startopia-steam-840390",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "spacebase-startopia"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/840390/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-spacebase-startopia-steam-840390",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "spacebase-startopia-fact-absence",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "spacebase-startopia"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/840390/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "absence",
+        "type": "term"
+      },
+      "text_en": "VAL reports that the station has stood unused for seventeen years."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "spacebase-startopia-fact-appointment",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "spacebase-startopia"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/840390/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "appointment",
+        "type": "term"
+      },
+      "text_en": "VAL appoints the player as commander."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "spacebase-startopia-fact-duties",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "spacebase-startopia"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/840390/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "duties",
+        "type": "term"
+      },
+      "text_en": "The commander manages three main decks serving eight alien groups."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "spacebase-startopia",
+    "level": "work",
+    "parents": [
+      "spacebase-startopia-setting",
+      "spacebase-startopia-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/840390/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "spacebase-startopia-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "spacebase-startopia-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/840390/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Spacebase Startopia (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "startopia"
+    ],
+    "id": "spacebase-startopia",
+    "lines": [
+      "spacebase-startopia-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/840390/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/840390/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Spacebase Startopia",
+    "year": 2021
+  }
+}

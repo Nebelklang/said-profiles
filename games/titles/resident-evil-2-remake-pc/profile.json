@@ -1,0 +1,488 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re2_rt"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re2_rt"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "de": {
+          "path_suffix_token": "de"
+        },
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "es-ES": {
+          "path_suffix_token": "es"
+        },
+        "fr": {
+          "path_suffix_token": "fr"
+        },
+        "it": {
+          "path_suffix_token": "it"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        },
+        "zh-Hans": {
+          "path_suffix_token": "zhcn"
+        }
+      },
+      "path_groups": [
+        {
+          "directory": "natives/stm/sectionroot/sound/wwise",
+          "filename_suffix": ".bnk.2.stm.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/sectionroot/sound/wwise",
+          "filename_suffix": ".pck.3.stm.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/sectionroot/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/sectionroot/sound/wwise",
+          "filename_suffix": ".pck.3.stm.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/sectionroot/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/sectionroot/animation/enemy/em0000/list/em0000_71_event_cf095_s00_face.motlist.524"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re2_rt"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/sectionroot/message/mes_ev/mes_ev_011.msg.50397457",
+            "natives/stm/sectionroot/message/mes_ev/mes_ev_011.msg.17"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-re2_rt"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            50397457,
+            17
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/sectionroot/message/**/*.msg.50397457",
+            "natives/stm/sectionroot/message/**/*.msg.17"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re2_rt"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "paths": [
+            "natives/stm/movie/cf082_into_rpd.mov.1",
+            "natives/stm/sectionroot/cutscene/**/*.mov.1*",
+            "natives/stm/streaming/movie/**/*.mov.1*"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re2_rt"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-883710",
+        "paths-re2_rt"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-re2_rt",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "883710"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "RE2_RT_STM_Release"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Public legacy DirectX 11 branch. Capcom ended technical support on July 12, 2023."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "capcom-dx11-support",
+          "capcom-dx11-restore",
+          "paths-re2"
+        ],
+        "status": "source_supported"
+      },
+      "id": "steam-dx11-non-rt",
+      "platform": "pc-windows",
+      "resource_overrides": {
+        "branch_locator": "natives/x64/sectionroot/message/mes_ev/mes_ev_011.msg.14",
+        "facial_motlist_version": 85,
+        "natives_platform_directory": "natives/x64",
+        "text_filename_versions": [
+          14
+        ],
+        "voice_platform_suffix": "x64"
+      }
+    },
+    {
+      "differences": {
+        "note": "Xbox Play Anywhere includes a Windows PC edition."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "microsoft-re2"
+        ],
+        "status": "source_supported"
+      },
+      "id": "microsoft-store-windows",
+      "platform": "pc-windows",
+      "resource_overrides": null,
+      "store": "microsoft-store",
+      "store_product_id": "BWMH951M3G3P"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamcommunity.com/games/883710/announcements/detail/3680045594774528911?l=english"
+      },
+      {
+        "url": "https://steamcommunity.com/games/418370/announcements/detail/5148191896085662008"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE2_STM_Release.list"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/resident-evil-2/BWMH951M3G3P"
+      },
+      {
+        "url": "https://store.steampowered.com/app/883710/?l=english&cc=us"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE2_RT_STM_Release.list"
+      },
+      {
+        "url": "https://steamcommunity.com/app/883710/discussions/0/1743358239835611368/?l=english"
+      },
+      {
+        "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+      },
+      {
+        "url": "https://github.com/kagenocookie/REE-Content-Editor"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re2_rt"
+        ],
+        "status": "inference"
+      },
+      "id": "rt-catalog-msg-versions",
+      "severity": "medium",
+      "summary": "The RT catalog resolves the same scenario stem with MSG 17 and MSG 50397457. Identify which is present and active on the installed build."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "source_refs": [
+        "re2-capcom-faq"
+      ],
+      "status": "inference"
+    },
+    "independent_text_voice": true,
+    "mechanism": "in_game_display_and_voice_languages"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-883710"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ar",
+      "th",
+      "es-419"
+    ],
+    "switching": "in_game_display_and_voice_languages",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ar",
+      "th",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "zh-Hans",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fluffy-manager",
+        "fluffy-re-guide",
+        "ree-content-editor"
+      ],
+      "status": "source_supported"
+    },
+    "strategy": "inherit:re-offline-overrides"
+  },
+  "profile_id": "resident-evil-2-remake-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "capcom-dx11-restore",
+      "url": "https://steamcommunity.com/games/418370/announcements/detail/5148191896085662008"
+    },
+    {
+      "id": "capcom-dx11-support",
+      "url": "https://steamcommunity.com/games/883710/announcements/detail/3680045594774528911?l=english"
+    },
+    {
+      "id": "fluffy-manager",
+      "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+    },
+    {
+      "id": "fluffy-re-guide",
+      "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+    },
+    {
+      "id": "microsoft-re2",
+      "url": "https://www.xbox.com/en-us/games/store/resident-evil-2/BWMH951M3G3P"
+    },
+    {
+      "id": "paths-re2",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE2_STM_Release.list"
+    },
+    {
+      "id": "paths-re2_rt",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE2_RT_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "re2-capcom-faq",
+      "url": "https://steamcommunity.com/app/883710/discussions/0/1743358239835611368/?l=english"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "ree-content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "steam-883710",
+      "url": "https://store.steampowered.com/app/883710/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil 2 (2019)",
+    "game_id": "resident-evil-2-remake",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam",
+      "microsoft-store"
+    ]
+  }
+}

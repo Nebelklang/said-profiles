@@ -1,0 +1,191 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "format": "midi",
+          "paths": [
+            "yumenikki/Music/*.[mM][iI][dD]"
+          ]
+        },
+        {
+          "format": "mp3",
+          "paths": [
+            "yumenikki/Music/*.mp3"
+          ]
+        },
+        {
+          "format": "wav",
+          "paths": [
+            "yumenikki/Music/*.[wW][aA][vV]",
+            "yumenikki/Sound/*.[wW][aA][vV]"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "yume-en"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "path_base_for": "rpg-maker:2000-2003:lcf",
+          "paths": [
+            "yumenikki/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "yume-en"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "yume-depots"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "yumenikki/RPG_RT.exe",
+      "yumenikki/RPG_RT.ldb"
+    ],
+    "version_markers": [
+      {
+        "source": "yume-store",
+        "value": "650700"
+      },
+      {
+        "source": "yume-en",
+        "value": "depot:650702"
+      },
+      {
+        "source": "yume-ja",
+        "value": "depot:650703"
+      }
+    ]
+  },
+  "engine": {
+    "variant": "2003"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "yume-store",
+        "url": "https://store.steampowered.com/app/650700/"
+      },
+      {
+        "ref": "yume-en",
+        "url": "https://steamdb.info/depot/650702/"
+      },
+      {
+        "ref": "yume-ja",
+        "url": "https://steamdb.info/depot/650703/"
+      },
+      {
+        "ref": "yume-depots",
+        "url": "https://steamdb.info/app/650700/depots/"
+      },
+      {
+        "ref": "yume-original",
+        "url": "https://playism.com/en/news/2019/0214/yumenikki-dream-diary-available-for-pre-purchase-on-the-switch-now/"
+      },
+      {
+        "ref": "yume-wiki",
+        "url": "https://yume.wiki/yume/Yume_Nikki"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "yume-store"
+      },
+      "id": "japanese-system-locale",
+      "summary": "Japanese RPG_RT build requires Japanese system locale."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "yume-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source": "yume-depots"
+      },
+      "mechanism": "steam_per_game_language_depot"
+    },
+    "text": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "base_locale": "en",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "yume-wiki"
+    },
+    "requires_repack": false,
+    "strategy": "easyrpg_player_translation_overlay"
+  },
+  "profile_id": "yume-nikki-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "yume-depots",
+      "url": "https://steamdb.info/app/650700/depots/"
+    },
+    {
+      "id": "yume-en",
+      "url": "https://steamdb.info/depot/650702/"
+    },
+    {
+      "id": "yume-ja",
+      "url": "https://steamdb.info/depot/650703/"
+    },
+    {
+      "id": "yume-original",
+      "url": "https://playism.com/en/news/2019/0214/yumenikki-dream-diary-available-for-pre-purchase-on-the-switch-now/"
+    },
+    {
+      "id": "yume-store",
+      "url": "https://store.steampowered.com/app/650700/"
+    },
+    {
+      "id": "yume-wiki",
+      "url": "https://yume.wiki/yume/Yume_Nikki"
+    }
+  ],
+  "title": {
+    "display_name": "Yume Nikki",
+    "edition": "2018 Steam release",
+    "game_id": "yume-nikki",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2004,
+    "stores": [
+      "steam"
+    ]
+  }
+}

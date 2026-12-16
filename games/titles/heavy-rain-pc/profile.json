@@ -1,0 +1,253 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing_ref": "engine:quantic-dream#flowdialog",
+      "archive_ref": "engine_binding.language_archive_indexes",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "hr-reader"
+        ]
+      }
+    },
+    "subtitles": {
+      "cue_addressing_ref": "engine:quantic-dream#flowdialog",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "hr-reader"
+        ]
+      },
+      "location_ref": "assets.text"
+    },
+    "text": {
+      "archive_refs": [
+        "engine_binding.archive_indexes",
+        "engine_binding.language_archive_indexes"
+      ],
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "hr-reader"
+        ]
+      },
+      "format": "typed-localization-resources"
+    },
+    "video_with_audio": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "hr-depot",
+          "hr-language"
+        ]
+      },
+      "paths": [
+        "Videos/*.bik",
+        "Videos/*.BIK"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hr-steam",
+        "hr-depot",
+        "hr-language"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "HeavyRain.exe",
+      "Resources/BigFile_WIN.idx",
+      "Resources/LanguageData/LanguageData_WIN.idx"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "960910"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "960911"
+      },
+      {
+        "evidence": {
+          "basis": "source_backed",
+          "confidence": "documented_unverified",
+          "sources": [
+            "hr-language"
+          ]
+        },
+        "source": "steam-windows-language-depot-id",
+        "value": "960912"
+      }
+    ]
+  },
+  "engine_binding": {
+    "archive_indexes": [
+      "Resources/BigFile_WIN.idx",
+      "Resources/GameData/GameData_WIN.idx"
+    ],
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hr-depot",
+        "hr-language",
+        "qd-tool"
+      ]
+    },
+    "language_archive_indexes": [
+      "Resources/LanguageData/LanguageData_WIN.idx",
+      "Resources/LanguageData/O-LanguageData_WIN.idx"
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "hr-depot",
+        "url": "https://steamdb.info/depot/960911/"
+      },
+      {
+        "ref": "hr-language",
+        "url": "https://steamdb.info/depot/960912/"
+      },
+      {
+        "ref": "hr-reader",
+        "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/docs/heavy-rain-support.md"
+      },
+      {
+        "ref": "hr-steam",
+        "url": "https://store.steampowered.com/app/960910/?l=english"
+      },
+      {
+        "ref": "qd-epic",
+        "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/bb67465281d790f910243757f1a900c8.pdf#page=1"
+      },
+      {
+        "ref": "qd-steam",
+        "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/a63cdb38342d3a5dea94ad8bcdbcd9a0.pdf#page=1"
+      },
+      {
+        "ref": "qd-tool",
+        "url": "https://github.com/Ekey/QD.BIG.Tool/blob/main/README.md"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:quantic-dream",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hr-steam"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "hr-reader"
+        ]
+      },
+      "voice": "in_game"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "da",
+      "nl",
+      "fi",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "sv",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "nl",
+      "ja",
+      "pl",
+      "pt-PT",
+      "ru"
+    ]
+  },
+  "profile_id": "heavy-rain-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "hr-depot",
+      "url": "https://steamdb.info/depot/960911/"
+    },
+    {
+      "id": "hr-language",
+      "url": "https://steamdb.info/depot/960912/"
+    },
+    {
+      "id": "hr-reader",
+      "url": "https://github.com/Firebird55/Game-immersion-toolkit/blob/main/docs/heavy-rain-support.md"
+    },
+    {
+      "id": "hr-steam",
+      "url": "https://store.steampowered.com/app/960910/?l=english"
+    },
+    {
+      "id": "qd-epic",
+      "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/bb67465281d790f910243757f1a900c8.pdf#page=1"
+    },
+    {
+      "id": "qd-steam",
+      "url": "https://www.quanticdream.com/img/uploads/corporate/page_70/a63cdb38342d3a5dea94ad8bcdbcd9a0.pdf#page=1"
+    },
+    {
+      "id": "qd-tool",
+      "url": "https://github.com/Ekey/QD.BIG.Tool/blob/main/README.md"
+    }
+  ],
+  "title": {
+    "display_name": "Heavy Rain",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hr-steam",
+        "qd-steam",
+        "qd-epic"
+      ]
+    },
+    "game_id": "heavy-rain",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "category": "image_localization_tools",
+  "facts": {
+    "tools": [
+      {
+        "category": "engine_localization",
+        "id": "unreal-localization-dashboard",
+        "inputs": [
+          "Unreal project and localization targets",
+          "Source text and PO translations"
+        ],
+        "local_runnable": true,
+        "name": "Unreal Localization Dashboard",
+        "outputs": [
+          "Gathered targets",
+          "PO exchange",
+          "Compiled LocRes"
+        ],
+        "source_indexes": [
+          3,
+          5,
+          6,
+          68
+        ]
+      },
+      {
+        "category": "layout_inspection",
+        "id": "unreal-widget-reflector",
+        "inputs": [
+          "Live or captured Slate widget hierarchy"
+        ],
+        "local_runnable": true,
+        "name": "Slate Widget Reflector",
+        "outputs": [
+          "Widget tree",
+          "Clipping diagnostics",
+          "Widget snapshots"
+        ],
+        "source_indexes": [
+          1,
+          4,
+          68
+        ]
+      },
+      {
+        "category": "visual_regression",
+        "id": "unreal-screenshot-comparison",
+        "inputs": [
+          "Unreal functional test",
+          "Reference screenshots"
+        ],
+        "local_runnable": true,
+        "name": "Unreal Screenshot Comparison Tool",
+        "outputs": [
+          "Captured screenshots",
+          "Comparison results"
+        ],
+        "source_indexes": [
+          2,
+          68
+        ]
+      },
+      {
+        "category": "engine_localization",
+        "id": "unity-localization",
+        "inputs": [
+          "Unity project",
+          "Locales",
+          "String Table and Asset Table entries",
+          "Widget bindings"
+        ],
+        "local_runnable": true,
+        "name": "Unity Localization",
+        "outputs": [
+          "Localized strings and asset references",
+          "Pseudo-locale text"
+        ],
+        "source_indexes": [
+          14,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "category": "atlas",
+        "id": "unity-sprite-atlas",
+        "inputs": [
+          "Unity sprite assets",
+          "Packing and texture import settings"
+        ],
+        "local_runnable": true,
+        "name": "Unity Sprite Atlas",
+        "outputs": [
+          "Engine-packed atlas textures",
+          "Sprite mappings"
+        ],
+        "source_indexes": [
+          17,
+          64
+        ]
+      },
+      {
+        "category": "layout_inspection",
+        "id": "unity-ui-toolkit-debugger",
+        "inputs": [
+          "Live UI Toolkit visual tree"
+        ],
+        "local_runnable": true,
+        "name": "Unity UI Toolkit Debugger",
+        "outputs": [
+          "Element hierarchy",
+          "Styles and layout inspection"
+        ],
+        "source_indexes": [
+          15,
+          16,
+          64
+        ]
+      },
+      {
+        "category": "visual_regression",
+        "id": "unity-graphics-test-framework",
+        "inputs": [
+          "Unity render test",
+          "Reference image"
+        ],
+        "local_runnable": true,
+        "name": "Unity Graphics Test Framework",
+        "outputs": [
+          "Render comparison assertions"
+        ],
+        "source_indexes": [
+          25,
+          26
+        ]
+      },
+      {
+        "category": "movie_export",
+        "id": "gfxexport",
+        "inputs": [
+          "Authored SWF",
+          "Export options and resources"
+        ],
+        "local_runnable": true,
+        "name": "Autodesk Scaleform GFxExport",
+        "outputs": [
+          "GFx movie",
+          "External images or packed textures",
+          "Optional font data"
+        ],
+        "source_indexes": [
+          55,
+          56,
+          65
+        ]
+      },
+      {
+        "category": "movie_export",
+        "id": "gfxexport2",
+        "inputs": [
+          "Authored SWF",
+          "JSON export configuration and resources"
+        ],
+        "local_runnable": true,
+        "name": "Autodesk Scaleform GFxExport2",
+        "outputs": [
+          "GFx movie and external images",
+          "Optional atlases",
+          "Optional .fnt, .det or .ddt inventories"
+        ],
+        "source_indexes": [
+          53,
+          54,
+          65
+        ]
+      },
+      {
+        "category": "engine_localization",
+        "id": "scaleform-translator",
+        "inputs": [
+          "Dynamic text keys",
+          "Locale translation tables",
+          "Font library and maps",
+          "Licensed host integration"
+        ],
+        "local_runnable": true,
+        "name": "Autodesk Scaleform GFx Translator and FontLib",
+        "outputs": [
+          "Translated dynamic fields",
+          "Mapped font usage"
+        ],
+        "source_indexes": [
+          50,
+          51,
+          52,
+          65
+        ]
+      },
+      {
+        "category": "movie_inspection",
+        "id": "jpexs-ffdec",
+        "inputs": [
+          "SWF",
+          "Recognized GFx structures",
+          "Available sidecar assets"
+        ],
+        "local_runnable": true,
+        "name": "JPEXS Free Flash Decompiler",
+        "outputs": [
+          "Tag and script inspection",
+          "Text, image and font exports",
+          "Edited movie where supported"
+        ],
+        "source_indexes": [
+          29,
+          30,
+          32,
+          33
+        ]
+      },
+      {
+        "category": "movie_inspection",
+        "id": "jpexs-ffdec-lib",
+        "inputs": [
+          "SWF or recognized GFx tag data"
+        ],
+        "local_runnable": true,
+        "name": "FFDec Library",
+        "outputs": [
+          "Parsed movie and tag data"
+        ],
+        "source_indexes": [
+          29,
+          30,
+          31,
+          34
+        ]
+      },
+      {
+        "category": "movie_preview",
+        "id": "ruffle",
+        "inputs": [
+          "Standard SWF"
+        ],
+        "local_runnable": true,
+        "name": "Ruffle Desktop",
+        "outputs": [
+          "Local Flash playback"
+        ],
+        "source_indexes": [
+          47,
+          48,
+          62
+        ]
+      },
+      {
+        "category": "engine_localization",
+        "id": "coherent-gameface",
+        "inputs": [
+          "Gameface HTML, CSS and JavaScript",
+          "Native or engine localization dictionaries",
+          "Fonts and image assets"
+        ],
+        "local_runnable": true,
+        "name": "Coherent Gameface SDK and localization APIs",
+        "outputs": [
+          "Localized Gameface UI"
+        ],
+        "source_indexes": [
+          0,
+          9,
+          10,
+          12,
+          13
+        ]
+      },
+      {
+        "category": "layout_inspection",
+        "id": "gameface-player-devtools",
+        "inputs": [
+          "Local Gameface UI page",
+          "Runtime assets and optionally host integration"
+        ],
+        "local_runnable": true,
+        "name": "Gameface Player and DevTools",
+        "outputs": [
+          "Rendered UI preview",
+          "DOM and style inspection"
+        ],
+        "source_indexes": [
+          0,
+          8,
+          10,
+          11
+        ]
+      },
+      {
+        "category": "ui_runtime",
+        "id": "dear-imgui",
+        "inputs": [
+          "C++ UI calls",
+          "Application-supplied strings, textures and fonts"
+        ],
+        "local_runnable": true,
+        "name": "Dear ImGui",
+        "outputs": [
+          "Draw data for the rendering backend"
+        ],
+        "source_indexes": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "category": "ui_automation",
+        "id": "imgui-test-engine",
+        "inputs": [
+          "Integrated Dear ImGui app",
+          "UI test definitions"
+        ],
+        "local_runnable": true,
+        "name": "Dear ImGui Test Engine",
+        "outputs": [
+          "Local UI automation results",
+          "Screenshot or video capture with integration"
+        ],
+        "source_indexes": [
+          45,
+          46
+        ]
+      },
+      {
+        "category": "pseudolocalization",
+        "id": "android-pseudolocales",
+        "inputs": [
+          "Android debug build and localized resources",
+          "Locale selection"
+        ],
+        "local_runnable": true,
+        "name": "Android pseudolocales",
+        "outputs": [
+          "Accent-expanded and RTL pseudo UI"
+        ],
+        "source_indexes": [
+          7
+        ]
+      },
+      {
+        "category": "atlas",
+        "id": "libgdx-texture-packer",
+        "inputs": [
+          "Source sprite images",
+          "Packing settings"
+        ],
+        "local_runnable": true,
+        "name": "libGDX Texture Packer",
+        "outputs": [
+          "Packed image page files",
+          "libGDX atlas metadata"
+        ],
+        "source_indexes": [
+          35,
+          59
+        ]
+      },
+      {
+        "category": "texture_conversion",
+        "id": "directxtex-texconv",
+        "inputs": [
+          "DDS or supported source image",
+          "Target texture format and mip policy"
+        ],
+        "local_runnable": true,
+        "name": "DirectXTex texconv",
+        "outputs": [
+          "Converted DDS or another supported image"
+        ],
+        "source_indexes": [
+          38,
+          39
+        ]
+      },
+      {
+        "category": "text_shaping",
+        "id": "harfbuzz",
+        "inputs": [
+          "Unicode runs",
+          "Font",
+          "Direction, script, language and features"
+        ],
+        "local_runnable": true,
+        "name": "HarfBuzz",
+        "outputs": [
+          "Shaped glyph IDs, clusters and positions"
+        ],
+        "source_indexes": [
+          27,
+          28,
+          66,
+          67
+        ]
+      },
+      {
+        "category": "glyph_rasterization",
+        "id": "freetype",
+        "inputs": [
+          "Supported font data",
+          "Glyph index and render settings"
+        ],
+        "local_runnable": true,
+        "name": "FreeType",
+        "outputs": [
+          "Glyph outline, metrics or bitmap"
+        ],
+        "source_indexes": [
+          23,
+          24
+        ]
+      },
+      {
+        "category": "ocr",
+        "id": "tesseract",
+        "inputs": [
+          "Raster captures or crops",
+          "Local trained language data"
+        ],
+        "local_runnable": true,
+        "name": "Tesseract OCR",
+        "outputs": [
+          "Recognized text",
+          "TSV or hOCR with spatial data"
+        ],
+        "source_indexes": [
+          49,
+          63
+        ]
+      },
+      {
+        "category": "browser_qa",
+        "id": "playwright",
+        "inputs": [
+          "Local web UI",
+          "Scripted states and assertions",
+          "Supported browser runtime"
+        ],
+        "local_runnable": true,
+        "name": "Playwright Test",
+        "outputs": [
+          "Geometry observations",
+          "Screenshot and diff outputs"
+        ],
+        "source_indexes": [
+          12,
+          40,
+          60,
+          61,
+          69
+        ]
+      },
+      {
+        "category": "image_diff",
+        "id": "imagemagick-compare",
+        "inputs": [
+          "Reference image",
+          "Comparable actual image",
+          "Metric and tolerance policy"
+        ],
+        "local_runnable": true,
+        "name": "ImageMagick compare",
+        "outputs": [
+          "Difference image and metric"
+        ],
+        "source_indexes": [
+          57,
+          58
+        ]
+      },
+      {
+        "category": "image_diff",
+        "id": "pixelmatch",
+        "inputs": [
+          "Equal-size images or raw pixel arrays",
+          "Comparison options"
+        ],
+        "local_runnable": true,
+        "name": "pixelmatch",
+        "outputs": [
+          "Pixel mismatch count and optional diff image"
+        ],
+        "source_indexes": [
+          36,
+          37
+        ]
+      }
+    ]
+  },
+  "format_id": "image-ui-localization",
+  "name": "Ui localization",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://assets.coherent-labs.com/pricing/",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/clipping-for-umg-widgets-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/screenshot-comparison-tool-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/text-localization-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-slate-widget-reflector-in-unreal-engine?lang=en-US",
+    "https://dev.epicgames.com/documentation/unreal-engine/localization-overview-for-unreal-engine",
+    "https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine",
+    "https://developer.android.com/guide/topics/resources/pseudolocales?hl=en",
+    "https://docs.coherent-labs.com/cpp-gameface/content_development/devtools_js/",
+    "https://docs.coherent-labs.com/cpp-gameface/content_development/supported_features_tables/cssproperties/",
+    "https://docs.coherent-labs.com/cpp-gameface/integration/optional_features/localization_native/",
+    "https://docs.coherent-labs.com/cpp-gameface/quick_start/player/player/",
+    "https://docs.coherent-labs.com/cpp-gameface/what_is_gfp/htmlfeaturesupport/",
+    "https://docs.coherent-labs.com/unreal-gameface/tutorials/ue_localization_guide/",
+    "https://docs.unity.cn/Packages/com.unity.localization%401.4/manual/Pseudo-Localization.html",
+    "https://docs.unity.com/en-us/engine/6000.0/manual/uitoolkits/uielements/uie-test-ui",
+    "https://docs.unity.com/en-us/engine/6000.6/manual/uitoolkits/uielements/introduction-ui-toolkit",
+    "https://docs.unity.com/en-us/engine/6000.6/manual/unity2d/sprite/atlas/sprite-atlas-reference",
+    "https://docs.unity3d.com/Packages/com.unity.localization@1.5/license/LICENSE.html",
+    "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/AssetTables.html",
+    "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/ComponentLocalizers.html",
+    "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/StringTables.html",
+    "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/UIToolkit.html",
+    "https://freetype.org/",
+    "https://freetype.org/license.html",
+    "https://github.com/Unity-Technologies/com.unity.testframework.graphics",
+    "https://github.com/Unity-Technologies/com.unity.testframework.graphics/blob/master/LICENSE.md",
+    "https://github.com/harfbuzz/harfbuzz",
+    "https://github.com/harfbuzz/harfbuzz/blob/main/COPYING",
+    "https://github.com/jindrapetrik/jpexs-decompiler",
+    "https://github.com/jindrapetrik/jpexs-decompiler/blob/master/libsrc/ffdec_lib/src/com/jpexs/decompiler/flash/SWF.java",
+    "https://github.com/jindrapetrik/jpexs-decompiler/blob/master/libsrc/ffdec_lib/src/com/jpexs/decompiler/flash/SWFInputStream.java",
+    "https://github.com/jindrapetrik/jpexs-decompiler/wiki/Commandline-arguments",
+    "https://github.com/jindrapetrik/jpexs-decompiler/wiki/Features",
+    "https://github.com/jindrapetrik/jpexs-decompiler/wiki/Library",
+    "https://github.com/libgdx/libgdx",
+    "https://github.com/mapbox/pixelmatch/blob/main/LICENSE",
+    "https://github.com/mapbox/pixelmatch/blob/main/README.md",
+    "https://github.com/microsoft/DirectXTex",
+    "https://github.com/microsoft/DirectXTex/wiki/texconv",
+    "https://github.com/microsoft/playwright",
+    "https://github.com/ocornut/imgui",
+    "https://github.com/ocornut/imgui/blob/master/docs/FAQ.md",
+    "https://github.com/ocornut/imgui/blob/master/docs/FONTS.md",
+    "https://github.com/ocornut/imgui/blob/master/docs/README.md",
+    "https://github.com/ocornut/imgui_test_engine",
+    "https://github.com/ocornut/imgui_test_engine/blob/main/imgui_test_engine/LICENSE.txt",
+    "https://github.com/ruffle-rs/ruffle",
+    "https://github.com/ruffle-rs/ruffle/blob/master/swf/src/read.rs",
+    "https://github.com/tesseract-ocr/tesseract",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/clik/clik_as3_user_guide/art_details/fonts.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/font/part_3.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/font/translator.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/gfxexport2_reference.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/gfxexport2_reference/usage.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/gfxexport_reference.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/gfxexport_reference/usage.html",
+    "https://imagemagick.org/compare/",
+    "https://imagemagick.org/license/",
+    "https://libgdx.com/wiki/tools/texture-packer",
+    "https://playwright.dev/docs/api/class-locator#locator-bounding-box",
+    "https://playwright.dev/docs/test-snapshots",
+    "https://ruffle.rs/compatibility",
+    "https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html",
+    "https://unity.com/legal/terms-of-service/software-legacy",
+    "https://www.autodesk.com/products/scaleform",
+    "https://www.unicode.org/reports/tr14/",
+    "https://www.unicode.org/reports/tr9/",
+    "https://www.unrealengine.com/eula/unreal",
+    "https://www.w3.org/TR/cssom-view/"
+  ]
+}

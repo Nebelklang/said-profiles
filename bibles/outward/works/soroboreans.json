@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "soroboreans-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1194010",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-soroboreans-steam-1194010",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "soroboreans"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1194010/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-soroboreans-steam-1194010",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "soroboreans-fact-condition",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "soroboreans"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/outward-die-soroboreaner/9nl58tzj0z7l"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "condition",
+        "type": "term"
+      },
+      "text_en": "Leaving corruption untreated can be fatal."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "soroboreans-fact-classes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "soroboreans"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1194010/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "classes",
+        "type": "term"
+      },
+      "text_en": "The expansion adds the Hex Mage and Speedster specialisations."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "soroboreans-fact-locations",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "soroboreans"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/outward-die-soroboreaner/9nl58tzj0z7l"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "locations",
+        "type": "term"
+      },
+      "text_en": "The dungeons form an interconnected set of locations."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "soroboreans",
+    "level": "work",
+    "parents": [
+      "soroboreans-setting",
+      "soroboreans-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1194010/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "soroboreans-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "soroboreans-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1194010/"
+        },
+        "status": "confirmed",
+        "title_en": "Outward - The Soroboreans (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "outward",
+    "franchises": [
+      "outward"
+    ],
+    "id": "soroboreans",
+    "lines": [
+      "soroboreans-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1194010/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1194010/"
+    },
+    "status": "confirmed",
+    "title_en": "Outward - The Soroboreans",
+    "work_type": "story_expansion",
+    "year": 2020
+  }
+}

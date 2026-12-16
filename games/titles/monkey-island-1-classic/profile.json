@@ -1,0 +1,267 @@
+{
+  "assets": {
+    "audio_voice": {
+      "confidence": "documented_unverified",
+      "containers": [],
+      "evidence": "source_backed",
+      "note": "The original retail version is not a full-voice talkie. SE speech and fan conversions belong to distinct targets.",
+      "present": false,
+      "source_ids": [
+        "SC-001",
+        "SC-007"
+      ]
+    },
+    "lip_face_data": {
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "note": "No separate phoneme/facial track inventory established for the non-talkie retail target.",
+      "source_ids": []
+    },
+    "subtitles": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "format": "engine-rendered dialogue text",
+          "same_resources_as": "text"
+        }
+      ],
+      "evidence": "source_backed",
+      "source_ids": [
+        "SC-003"
+      ]
+    },
+    "text": {
+      "addressing": "Room/script/resource identity; interpretation is version-specific.",
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "format": "SCUMM resource blocks",
+          "path_patterns": [
+            "*.LFL",
+            "monkey.000",
+            "monkey.001",
+            "monkey1.000",
+            "monkey1.001"
+          ]
+        }
+      ],
+      "evidence": "source_backed",
+      "source_ids": [
+        "SC-001",
+        "SC-002"
+      ]
+    },
+    "video_with_audio": {
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "note": "No separate movie-with-audio layout established for this original PC profile.",
+      "source_ids": []
+    }
+  },
+  "build_identity": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented candidate selector only; not a measured retail-build fingerprint. Store depot, region, patch level, exact sizes, and runtime version remain unverified.",
+    "profile_selector_not_unique_build": true,
+    "required_relative_paths": [],
+    "selector_variants": [
+      {
+        "id": "dos-floppy-v4",
+        "note": "The index selector is insufficient to identify a complete installation.",
+        "required_relative_paths": [
+          "000.LFL"
+        ]
+      },
+      {
+        "id": "dos-cd-v5",
+        "required_relative_paths_any_of": [
+          [
+            "monkey.000",
+            "monkey.001"
+          ],
+          [
+            "monkey1.000",
+            "monkey1.001"
+          ]
+        ]
+      }
+    ],
+    "source_ids": [
+      "SC-001"
+    ],
+    "structure_hashes": [
+      {
+        "kind": "relative_tree_manifest_sha256",
+        "note": "Not measured; would cover relative paths and file sizes only."
+      }
+    ],
+    "version_markers": [
+      {
+        "note": "Runtime identifier, not a file version string.",
+        "source": "scummvm-game-id",
+        "value": "monkey"
+      }
+    ]
+  },
+  "engine": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "runtime": "original-dos-interpreter-or-scummvm",
+    "source_ids": [
+      "SC-001"
+    ],
+    "versions": [
+      4,
+      5
+    ]
+  },
+  "inherits": [
+    "engine:scumm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "classic-not-se",
+      "severity": "high",
+      "source_ids": [
+        "SC-001"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "text-import-contract",
+      "severity": "high",
+      "source_ids": [
+        "SC-003"
+      ]
+    }
+  ],
+  "language_switching": {
+    "confidence": "documented_unverified",
+    "evidence": "inference",
+    "mechanism": "localized-edition-resource-selection",
+    "note": "No runtime language switch is asserted for an arbitrary original retail build.",
+    "source_ids": [
+      "SC-001",
+      "SC-003"
+    ]
+  },
+  "mod_injection": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "precedence_note": "No universal mod-directory or patch-order contract established for this profile.",
+    "requires_repack": true,
+    "source_ids": [
+      "SC-003"
+    ],
+    "strategy": "ScummTR-text-import-into-a-separate-working-copy"
+  },
+  "profile_id": "monkey-island-1-classic",
+  "profile_notes": "../PROFILE_NOTES.md",
+  "profile_version": "0.1.0",
+  "research_date": "2026-12-08",
+  "roundtrip_status": {
+    "localization_assets": {
+      "R0_byte_identical": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source_ids": [
+          "SC-003"
+        ],
+        "source_role": "References document formats or authoring capabilities, not a passed roundtrip.",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source_ids": [
+          "SC-003"
+        ],
+        "source_role": "References document formats or authoring capabilities, not a passed roundtrip.",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source_ids": [
+          "SC-003"
+        ],
+        "source_role": "References document formats or authoring capabilities, not a passed roundtrip.",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source_ids": [
+          "SC-003"
+        ],
+        "source_role": "References document formats or authoring capabilities, not a passed roundtrip.",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source_ids": [
+          "SC-003"
+        ],
+        "source_role": "References document formats or authoring capabilities, not a passed roundtrip.",
+        "status": "unverified"
+      },
+      "applies_to": [
+        "text",
+        "subtitles"
+      ]
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "scummvm_support": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "game_id": "monkey",
+    "source_ids": [
+      "SC-001"
+    ],
+    "supported": true
+  },
+  "source_catalog": "../sources/scumm.json",
+  "source_references": [
+    {
+      "id": "SC-001",
+      "url": "https://github.com/scummvm/scummvm/blob/master/engines/scumm/detection_tables.h"
+    },
+    {
+      "id": "SC-003",
+      "url": "https://github.com/dwatteau/scummtr/blob/main/FAQ.md"
+    },
+    {
+      "id": "SC-007",
+      "url": "https://docs.scummvm.org/en/v2026.4.0/help/release.html"
+    }
+  ],
+  "title": {
+    "confidence": "documented_unverified",
+    "display_name": "The Secret of Monkey Island",
+    "edition": "Original DOS retail editions; floppy/CD variants kept separate",
+    "evidence": "source_backed",
+    "game_id": "monkey-island-1",
+    "platform": "pc-dos",
+    "release_year": 1990,
+    "source_ids": [
+      "SC-001",
+      "SC-012"
+    ]
+  },
+  "verification": {
+    "community_tools_downloaded": false,
+    "community_tools_executed": false,
+    "confidence": "unknown",
+    "evidence": "unverified",
+    "note": "Research profile; no game installation or roundtrip receipt was supplied.",
+    "public_install_inspected": false,
+    "runtime_tested": false
+  }
+}

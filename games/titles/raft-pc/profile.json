@@ -1,0 +1,178 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "story_note",
+      "evidence": {
+        "source": "raft-voice"
+      },
+      "playback": [
+        "pickup",
+        "notebook"
+      ]
+    },
+    "subtitles": {
+      "coverage": "same_as_text",
+      "evidence": {
+        "source": "raft-store"
+      }
+    },
+    "text": {
+      "evidence": {
+        "source": "raft-translation"
+      },
+      "runtime_export": {
+        "format": "csv",
+        "key_column": "Key",
+        "path": "mods/ModData/Renamer/{filename}.csv"
+      }
+    }
+  },
+  "build_identity": {
+    "engine_marker": "UnityPlayer.dll",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "raft-depot"
+    },
+    "required_relative_paths": [
+      "Raft.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "648800"
+      },
+      {
+        "depot_id": "648801",
+        "source": "steam_depot_manifest",
+        "value": "4830832075480360897"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps5",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "raft-console"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "raft-console",
+        "url": "https://www.youtube.com/watch?v=nxigPc74aIc"
+      },
+      {
+        "ref": "raft-depot",
+        "url": "https://steamdb.info/depot/648801/"
+      },
+      {
+        "ref": "raft-store",
+        "url": "https://store.steampowered.com/app/648800/"
+      },
+      {
+        "ref": "raft-translation",
+        "url": "https://www.raftmodding.com/mods/translation-template"
+      },
+      {
+        "ref": "raft-voice",
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Raft&appids=648800&enddate=1655819276&feed=steam_community_announcements"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "raft-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "raft-translation"
+      },
+      "text": "In-game language menu"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "sv",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en"
+    ],
+    "voice_evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "inference",
+      "source": "raft-store",
+      "supporting_sources": [
+        "raft-voice"
+      ]
+    }
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": "raft-translation"
+    },
+    "language_header": "{name} [{language_code}]",
+    "package": ".rmod",
+    "strategy": "rml_translation_template",
+    "translation_file": "Loc.csv"
+  },
+  "profile_id": "raft-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "raft-console",
+      "url": "https://www.youtube.com/watch?v=nxigPc74aIc"
+    },
+    {
+      "id": "raft-depot",
+      "url": "https://steamdb.info/depot/648801/"
+    },
+    {
+      "id": "raft-store",
+      "url": "https://store.steampowered.com/app/648800/"
+    },
+    {
+      "id": "raft-translation",
+      "url": "https://www.raftmodding.com/mods/translation-template"
+    },
+    {
+      "id": "raft-voice",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Raft&appids=648800&enddate=1655819276&feed=steam_community_announcements"
+    }
+  ],
+  "title": {
+    "display_name": "Raft",
+    "game_id": "raft",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

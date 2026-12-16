@@ -1,0 +1,50 @@
+{
+  "category": "timeline_exchange",
+  "facts": {
+    "fields": {
+      "columns": [
+        "event number",
+        "reel",
+        "channel",
+        "transition",
+        "transition duration (frames, where present)",
+        "source in",
+        "source out",
+        "record in",
+        "record out"
+      ],
+      "header_tags": [
+        "TITLE",
+        "FCM"
+      ]
+    },
+    "time_base": {
+      "count_modes": [
+        "DF",
+        "NDF"
+      ],
+      "fps": "External input",
+      "positions": [
+        "source",
+        "record"
+      ],
+      "syntax": [
+        "HH:MM:SS:FF",
+        "HH:MM:SS;FF"
+      ]
+    }
+  },
+  "file_extensions": [
+    ".edl"
+  ],
+  "format_id": "cmx3600-edl",
+  "name": "CMX 3600 Edit Decision List",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/AcademySoftwareFoundation/OpenTimelineIO/issues/895",
+    "https://github.com/OpenTimelineIO/otio-cmx3600-adapter",
+    "https://pub.smpte.org/latest/st258/st0258-2004_stable2011.pdf",
+    "https://raw.githubusercontent.com/OpenTimelineIO/otio-cmx3600-adapter/main/src/otio_cmx3600_adapter/cmx_3600.py",
+    "https://resources.avid.com/SupportFiles/attach/EDLManagerGuide.pdf"
+  ]
+}

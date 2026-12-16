@@ -1,0 +1,252 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "codec_header_chunk_variants": [
+            "fmt ",
+            "XMA2"
+          ],
+          "codecs": [
+            "XMA1",
+            "XMA2"
+          ],
+          "evidence": {
+            "source": [
+              "360-audio",
+              "xma-riff",
+              "vgmstream"
+            ]
+          },
+          "extensions": [
+            ".xma",
+            ".xma2",
+            ".wav"
+          ],
+          "format": "RIFF XMA"
+        },
+        {
+          "dpds_on_load": "byte_swap_uint32",
+          "evidence": {
+            "source": [
+              "xwma-packets"
+            ]
+          },
+          "format": "RIFF XWMA"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "360-xex"
+      ]
+    },
+    "marker_fields": [
+      "title_id",
+      "media_id",
+      "version",
+      "base_version",
+      "disc_number",
+      "disc_count"
+    ],
+    "source_format": "XEX2 execution info"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "360-xex",
+        "url": "https://raw.githubusercontent.com/xenia-project/xenia/master/src/xenia/kernel/util/xex2_info.h"
+      },
+      {
+        "ref": "360-disc",
+        "url": "https://github.com/xenia-project/xenia/blob/master/src/xenia/vfs/devices/disc_image_device.cc"
+      },
+      {
+        "ref": "360-xcontent",
+        "url": "https://raw.githubusercontent.com/xenia-project/xenia/master/src/xenia/vfs/devices/stfs_container_device.cc"
+      },
+      {
+        "ref": "xbla-extract",
+        "url": "https://github.com/ryzendew/XBLA-Extract/blob/main/README.md"
+      },
+      {
+        "ref": "xenia",
+        "url": "https://github.com/xenia-project/xenia/wiki/quickstart"
+      },
+      {
+        "ref": "360-audio",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/TXTH.md"
+      },
+      {
+        "ref": "xma-riff",
+        "url": "https://raw.githubusercontent.com/vgmstream/vgmstream/master/src/meta/xma.c"
+      },
+      {
+        "ref": "vgmstream",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/FORMATS.md"
+      },
+      {
+        "ref": "xwma-packets",
+        "url": "https://learn.microsoft.com/en-us/windows/win32/api/xaudio2/ns-xaudio2-xaudio2_buffer_wma"
+      },
+      {
+        "ref": "canary-options",
+        "url": "https://github.com/xenia-canary/xenia-canary/wiki/Options#game-language"
+      },
+      {
+        "ref": "canary-patches",
+        "url": "https://github.com/xenia-canary/game-patches"
+      }
+    ]
+  },
+  "kind": "platform",
+  "language_switching": {
+    "emulator_option": "user_language",
+    "evidence": {
+      "source": [
+        "canary-options"
+      ]
+    },
+    "german_value": 3
+  },
+  "mod_injection": {
+    "routes": [
+      {
+        "evidence": {
+          "source": [
+            "xenia"
+          ]
+        },
+        "strategy": "launch_extracted_title",
+        "tool": "xenia"
+      },
+      {
+        "config": "apply_patches",
+        "evidence": {
+          "source": [
+            "canary-patches"
+          ]
+        },
+        "match": [
+          "title_id",
+          "module_hash"
+        ],
+        "patch_switch": "is_enabled",
+        "path": "patches/*.patch.toml",
+        "requires_repack": false,
+        "strategy": "runtime_memory_patch",
+        "tool": "xenia-canary"
+      }
+    ]
+  },
+  "packaging": {
+    "containers": [
+      {
+        "evidence": {
+          "source": [
+            "360-disc"
+          ]
+        },
+        "extensions": [
+          ".iso"
+        ],
+        "format": "XDVDFS",
+        "header_sector": 32,
+        "volume_magic": "MICROSOFT*XBOX*MEDIA"
+      },
+      {
+        "evidence": {
+          "source": [
+            "360-xcontent",
+            "xbla-extract"
+          ]
+        },
+        "format": "STFS",
+        "package_types": [
+          "CON",
+          "LIVE",
+          "PIRS"
+        ]
+      },
+      {
+        "distribution": "Games on Demand",
+        "evidence": {
+          "source": [
+            "360-xcontent",
+            "xenia"
+          ]
+        },
+        "format": "SVOD",
+        "layout": [
+          "<package>",
+          "<package>.data/<fragment>"
+        ]
+      }
+    ],
+    "executables": {
+      "evidence": {
+        "source": [
+          "360-xex",
+          "xenia"
+        ]
+      },
+      "format": "XEX2",
+      "typical_entrypoint": "default.xex"
+    }
+  },
+  "platform": {
+    "display_name": "Xbox 360"
+  },
+  "profile_id": "xbox360",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "360-audio",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/TXTH.md"
+    },
+    {
+      "id": "360-disc",
+      "url": "https://github.com/xenia-project/xenia/blob/master/src/xenia/vfs/devices/disc_image_device.cc"
+    },
+    {
+      "id": "360-xcontent",
+      "url": "https://raw.githubusercontent.com/xenia-project/xenia/master/src/xenia/vfs/devices/stfs_container_device.cc"
+    },
+    {
+      "id": "360-xex",
+      "url": "https://raw.githubusercontent.com/xenia-project/xenia/master/src/xenia/kernel/util/xex2_info.h"
+    },
+    {
+      "id": "canary-options",
+      "url": "https://github.com/xenia-canary/xenia-canary/wiki/Options#game-language"
+    },
+    {
+      "id": "canary-patches",
+      "url": "https://github.com/xenia-canary/game-patches"
+    },
+    {
+      "id": "vgmstream",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/FORMATS.md"
+    },
+    {
+      "id": "xbla-extract",
+      "url": "https://github.com/ryzendew/XBLA-Extract/blob/main/README.md"
+    },
+    {
+      "id": "xenia",
+      "url": "https://github.com/xenia-project/xenia/wiki/quickstart"
+    },
+    {
+      "id": "xma-riff",
+      "url": "https://raw.githubusercontent.com/vgmstream/vgmstream/master/src/meta/xma.c"
+    },
+    {
+      "id": "xwma-packets",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/xaudio2/ns-xaudio2-xaudio2_buffer_wma"
+    }
+  ]
+}

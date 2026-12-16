@@ -1,0 +1,252 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "cas",
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source": "dav-content"
+      },
+      "locales": {
+        "de": {
+          "code": "de"
+        },
+        "en": {
+          "code": "en"
+        },
+        "fr": {
+          "code": "fr"
+        }
+      },
+      "paths": [
+        "Data/Win32/loc/<lang>.toc",
+        "Data/Win32/streaminginstall/morrisonfinalinstallpackage/<lang>/loc/<lang>.toc",
+        "Data/Win32/streaminginstall/morrisonfinalinstallpackage/<lang>/cas_*.cas",
+        "Data/Win32/streaminginstall/morrisondefaultinstallpackage/<lang>/loc/<lang>.toc",
+        "Data/Win32/streaminginstall/morrisondefaultinstallpackage/<lang>/cas_*.cas"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source": "dav-content"
+      },
+      "index_paths": [
+        "Data/Win32/locface/<lang>.toc"
+      ],
+      "locale_codes_from": "assets.audio_voice"
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "dav-steam"
+      },
+      "supported": true
+    },
+    "text": {
+      "editor": "Frosty Localized String Editor",
+      "editor_evidence": {
+        "claim_status": "source_backed",
+        "confidence": "community_reported",
+        "source": "dav-text-tool"
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "dav-content"
+      },
+      "index_paths": [
+        "Data/Win32/gameloctext/<lang>.toc",
+        "Data/Win32/loctext/<lang>.toc"
+      ],
+      "locale_codes": {
+        "de": "de",
+        "en": "en",
+        "es-ES": "es",
+        "fr": "fr",
+        "it": "it",
+        "ja": "ja",
+        "ko": "ko",
+        "pl": "pl",
+        "pt-BR": "br",
+        "ru": "ru",
+        "zh-Hans": "cn",
+        "zh-Hant": "tw"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "dav-steam"
+      ],
+      "source": "dav-content"
+    },
+    "required_relative_paths": [
+      "Dragon Age The Veilguard.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1845910"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1845911"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "8578981213106821280"
+      }
+    ]
+  },
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "dav-engine",
+    "sources": [
+      {
+        "ref": "dav-steam",
+        "url": "https://store.steampowered.com/app/1845910/2/"
+      },
+      {
+        "ref": "dav-content",
+        "url": "https://steamdb.info/depot/1845911/"
+      },
+      {
+        "ref": "dav-engine",
+        "url": "https://enginearchitecture.org/downloads/REAC_2025_Bioware.pdf#page=4"
+      },
+      {
+        "ref": "dav-menu",
+        "url": "https://www.game-lover.org/en/dragon-age-the-veilguard-accessibility-review/"
+      },
+      {
+        "ref": "dav-text-tool",
+        "url": "https://www.nexusmods.com/dragonagetheveilguard/mods/2105?tab=posts"
+      },
+      {
+        "ref": "dav-loader",
+        "url": "https://www.nexusmods.com/dragonageinquisition/mods/4697"
+      },
+      {
+        "ref": "dav-frosty",
+        "url": "https://github.com/J-Lyt/FrostyToolsuite"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "dav-steam"
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant",
+      "ru"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "dav-menu"
+      },
+      "independent_text_voice": true,
+      "mechanism": "in_game_text_and_audio_options"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant",
+      "ru"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "dav-frosty"
+      ],
+      "source": "dav-loader"
+    },
+    "scope": "single_player",
+    "strategy": "frosty_mod_manager",
+    "tool_profile": "dragon-age-the-veilguard"
+  },
+  "profile_id": "dragon-age-the-veilguard-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dav-content",
+      "url": "https://steamdb.info/depot/1845911/"
+    },
+    {
+      "id": "dav-engine",
+      "url": "https://enginearchitecture.org/downloads/REAC_2025_Bioware.pdf#page=4"
+    },
+    {
+      "id": "dav-frosty",
+      "url": "https://github.com/J-Lyt/FrostyToolsuite"
+    },
+    {
+      "id": "dav-loader",
+      "url": "https://www.nexusmods.com/dragonageinquisition/mods/4697"
+    },
+    {
+      "id": "dav-menu",
+      "url": "https://www.game-lover.org/en/dragon-age-the-veilguard-accessibility-review/"
+    },
+    {
+      "id": "dav-steam",
+      "url": "https://store.steampowered.com/app/1845910/2/"
+    },
+    {
+      "id": "dav-text-tool",
+      "url": "https://www.nexusmods.com/dragonagetheveilguard/mods/2105?tab=posts"
+    }
+  ],
+  "title": {
+    "display_name": "Dragon Age: The Veilguard",
+    "game_id": "dragon-age-the-veilguard",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

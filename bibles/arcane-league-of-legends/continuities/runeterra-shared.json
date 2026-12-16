@@ -1,0 +1,196 @@
+{
+  "conflicts": [
+    {
+      "evidence": "inference",
+      "id": "conflict-hextech-origins",
+      "source": {
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/tl-dw-champs-lore-more-dev-update/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:hextech",
+        "type": "term"
+      },
+      "variants": [
+        {
+          "claims": {
+            "crystal_harvester": "Clan Ferros",
+            "crystal_origin": "brackern",
+            "synthetic_crystals": "Clan Ferros"
+          },
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://universe.leagueoflegends.com/en_US/story/champion/camille/"
+          },
+          "status": "confirmed"
+        },
+        {
+          "claims": {
+            "early_hextech_discoverers": [
+              "Jayce Talis",
+              "Viktor"
+            ]
+          },
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.leagueoflegends.com/en-us/champions/jayce/"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-brackern-version",
+      "source": {
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/tl-dw-champs-lore-more-dev-update/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "species:brackern",
+        "type": "species"
+      },
+      "variants": [
+        {
+          "claims": {
+            "hextech_crystals": "contain brackern souls"
+          },
+          "evidence": "source_backed",
+          "published": "2020-10-12",
+          "source": {
+            "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+          },
+          "status": "confirmed"
+        },
+        {
+          "claims": {
+            "new_region": "Ixtal",
+            "rework_direction": "first earth elementalists"
+          },
+          "evidence": "source_backed",
+          "published": "2023-03-17",
+          "source": {
+            "url": "https://www.leagueoflegends.com/en-gb/news/dev/dev-searching-for-skarner-s-sting/"
+          },
+          "status": "confirmed"
+        },
+        {
+          "claims": {
+            "Skarner": "ancient brackern; founding Yun Tal member",
+            "region": "Ixtal"
+          },
+          "evidence": "source_backed",
+          "snapshot_date": "2026-12-08",
+          "source": {
+            "url": "https://www.leagueoflegends.com/en-us/champions/skarner/"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-viktor-title-version",
+      "scope": {
+        "works": [
+          "league-of-legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-24-notes/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:viktor",
+        "type": "character"
+      },
+      "variants": [
+        {
+          "evidence": "source_backed",
+          "label_en": "the Machine Herald",
+          "published": "2011-12-28",
+          "source": {
+            "url": "https://www.youtube.com/watch?v=cHD781_Je7Q"
+          },
+          "status": "confirmed"
+        },
+        {
+          "evidence": "source_backed",
+          "label_en": "the Herald of the Arcane",
+          "snapshot_date": "2026-12-08",
+          "source": {
+            "url": "https://www.leagueoflegends.com/en-us/champions/viktor/"
+          },
+          "status": "confirmed"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "effective_date": "2023-10-12",
+      "evidence": "source_backed",
+      "id": "canon-new-storytelling-2023",
+      "kind": "world_fact",
+      "legacy_reconciliation": "gradual",
+      "new_storytelling": "shared_canon",
+      "source": {
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/tl-dw-champs-lore-more-dev-update/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "policy:shared-canon",
+        "type": "canon_policy"
+      }
+    },
+    {
+      "core_narratives": "canon",
+      "evidence": "source_backed",
+      "game_specific_expressions": true,
+      "id": "canon-forge-core-narratives",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-all-about-riot-forge/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "policy:riot-forge-core",
+        "type": "canon_policy"
+      }
+    },
+    {
+      "canon": "shared_canon",
+      "evidence": "source_backed",
+      "id": "canon-song-of-nunu",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/tl-dw-champs-lore-more-dev-update/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "song-of-nunu",
+        "type": "work"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "continuity-runeterra-shared",
+    "label_en": "Runeterra shared canon",
+    "level": "continuity",
+    "parents": [
+      "franchise-arcane-league-of-legends"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "runeterra-shared"
+      ]
+    },
+    "source": {
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/tl-dw-champs-lore-more-dev-update/"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

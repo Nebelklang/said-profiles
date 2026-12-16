@@ -1,0 +1,77 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "boundary-alan-control",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://news.xbox.com/en-us/2023/10/27/alan-wake-2-sam-lake-interview/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "world_fact:boundary-alan-control",
+        "label_en": "Connected franchise membership",
+        "type": "world_fact"
+      },
+      "text_en": "Alan Wake and Control share the official Remedy Connected Universe."
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://news.xbox.com/en-us/2023/10/27/alan-wake-2-sam-lake-interview/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "boundary-max-quantum",
+      "kind": "conflict",
+      "scope": {
+        "continuities": [
+          "mp-game",
+          "qb-game",
+          "rcu"
+        ]
+      },
+      "source": {
+        "url": "https://www.gamespot.com/articles/quantum-break-is-not-part-of-the-remedy-connected-universe/1100-6517190/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "conflict:boundary-max-quantum",
+        "label_en": "Franchise echoes and canon membership",
+        "type": "conflict"
+      },
+      "text_en": "Lake places Max Payne and Quantum Break outside the official Remedy Connected Universe. Character and actor echoes alone leave internal identities unresolved."
+    }
+  ],
+  "layer": {
+    "id": "remedy-connected-universe",
+    "level": "universe",
+    "parents": [
+      "max-payne-alan-wake-remedy"
+    ],
+    "revision": 1
+  },
+  "schema": "said.bible.layer.v1",
+  "universe": {
+    "additional_sources": [
+      {
+        "url": "https://www.gamespot.com/articles/quantum-break-is-not-part-of-the-remedy-connected-universe/1100-6517190/"
+      }
+    ],
+    "adjacent_franchises": [
+      "franchise-max-payne",
+      "franchise-quantum-break"
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "franchise-alan-wake",
+      "franchise-control"
+    ],
+    "id": "remedy-connected-universe",
+    "source": {
+      "url": "https://news.xbox.com/en-us/2023/10/27/alan-wake-2-sam-lake-interview/"
+    },
+    "status": "confirmed",
+    "title_en": "Remedy Connected Universe"
+  }
+}

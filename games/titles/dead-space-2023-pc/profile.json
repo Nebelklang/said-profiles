@@ -1,0 +1,295 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "cas",
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "ds-steam"
+        ],
+        "source": "ds-content"
+      },
+      "locales": {
+        "de": {
+          "code": "de"
+        },
+        "en": {
+          "code": "en"
+        },
+        "es-ES": {
+          "code": "es"
+        },
+        "fr": {
+          "code": "fr"
+        },
+        "it": {
+          "code": "it"
+        },
+        "pl": {
+          "code": "pl"
+        },
+        "zh-Hans": {
+          "code": "cn"
+        }
+      },
+      "paths": [
+        "Data/Win32/loc/<lang>.toc",
+        "Data/Win32/streaminginstall/beyonddefaultinstallpackage/<lang>/loc/<lang>.toc",
+        "Data/Win32/streaminginstall/beyonddefaultinstallpackage/<lang>/cas_*.cas",
+        "Data/Win32/streaminginstall/beyonddefaultinstallpackageextra1/<lang>/loc/<lang>.toc",
+        "Data/Win32/streaminginstall/beyonddefaultinstallpackageextra1/<lang>/cas_*.cas",
+        "Data/Win32/streaminginstall/beyondfinalinstallpackage/<lang>/loc/<lang>.toc",
+        "Data/Win32/streaminginstall/beyondfinalinstallpackage/<lang>/cas_*.cas"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source": "ds-content"
+      },
+      "index_paths": [
+        "Data/Win32/locface/<lang>.toc"
+      ],
+      "locale_codes": {
+        "de": "de",
+        "es-ES": "es",
+        "fr": "fr",
+        "it": "it",
+        "pl": "pl",
+        "zh-Hans": "cn"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "ds-menu"
+      },
+      "supported": true
+    },
+    "text": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "ds-content"
+      },
+      "index_paths": [
+        "Data/Win32/loctext/<lang>.toc"
+      ],
+      "locale_codes": {
+        "de": "de",
+        "en": "en",
+        "es-419": "mx",
+        "es-ES": "es",
+        "fr": "fr",
+        "it": "it",
+        "ja": "ja",
+        "ko": "ko",
+        "pl": "pl",
+        "pt-BR": "br",
+        "zh-Hans": "cn",
+        "zh-Hant": "tw"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "ds-steam"
+      ],
+      "source": "ds-content"
+    },
+    "required_relative_paths": [
+      "Dead Space.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1693980"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1693981"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "1038276949129655019"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps5",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "ds-ea"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "ds-engine",
+    "sources": [
+      {
+        "ref": "ds-steam",
+        "url": "https://store.steampowered.com/app/1693980/Dead_Space/"
+      },
+      {
+        "ref": "ds-content",
+        "url": "https://steamdb.info/depot/1693981/"
+      },
+      {
+        "ref": "ds-engine",
+        "url": "https://www.ea.com/ea-studios/motive/news/inside-dead-space-1-remaking-a-classic"
+      },
+      {
+        "ref": "ds-ea",
+        "url": "https://www.ea.com/games/dead-space/dead-space?isLocalized=true"
+      },
+      {
+        "ref": "ds-menu",
+        "url": "https://www.ea.com/able/resources/dead-space/dead-space/pc/language-subtitles"
+      },
+      {
+        "ref": "ds-mod-form",
+        "url": "https://www.nexusmods.com/deadspace2023/mods/25?tab=description"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "ds-content"
+        ],
+        "source": "ds-steam"
+      },
+      "id": "unmapped-steam-audio-locales",
+      "severity": "medium",
+      "summary": "Japanese and Korean have Steam full-audio flags and unresolved voice package mappings."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "ds-steam"
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant",
+      "pt-BR"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "ds-menu"
+      },
+      "independent_text_voice": true,
+      "mechanism": "in_game_voice_language",
+      "voice_menu": "Language & Subtitles > Voice Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant",
+      "pt-BR"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "ds-mod-form"
+    },
+    "reported_format": ".fbmod",
+    "reported_tool": "Frosty Mod Manager"
+  },
+  "profile_id": "dead-space-2023-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ds-content",
+      "url": "https://steamdb.info/depot/1693981/"
+    },
+    {
+      "id": "ds-ea",
+      "url": "https://www.ea.com/games/dead-space/dead-space?isLocalized=true"
+    },
+    {
+      "id": "ds-engine",
+      "url": "https://www.ea.com/ea-studios/motive/news/inside-dead-space-1-remaking-a-classic"
+    },
+    {
+      "id": "ds-menu",
+      "url": "https://www.ea.com/able/resources/dead-space/dead-space/pc/language-subtitles"
+    },
+    {
+      "id": "ds-mod-form",
+      "url": "https://www.nexusmods.com/deadspace2023/mods/25?tab=description"
+    },
+    {
+      "id": "ds-steam",
+      "url": "https://store.steampowered.com/app/1693980/Dead_Space/"
+    }
+  ],
+  "title": {
+    "display_name": "Dead Space (2023)",
+    "game_id": "dead-space-2023",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

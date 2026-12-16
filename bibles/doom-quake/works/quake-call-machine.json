@@ -1,0 +1,85 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "fact-call-machine-sequel",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://bethesda.net/en-US/news/quake-ii-release-notes-and-faq"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:quake-call-machine",
+        "type": "work"
+      },
+      "text_en": "MachineGames continues Dimension of the Machine in a Quake II campaign."
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://bethesda.net/en-AU/news/quake-release-notes-and-faq"
+        },
+        {
+          "url": "https://www.machinegames.com/news/behind-the-scenes-making-dawn-of-the-machine-for-quake-tm"
+        }
+      ],
+      "evidence": "inference",
+      "id": "conflict-quake-machine-setting",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "resolution": "open",
+      "revealed_in": {
+        "work": "quake-call-machine"
+      },
+      "source": {
+        "url": "https://bethesda.net/en-US/news/quake-ii-release-notes-and-faq"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "topic:quake-machine-setting",
+        "label_en": "Quake campaign continuity",
+        "type": "topic"
+      },
+      "text_en": "The official expansion links Dimension of the Machine to a Strogg campaign. The relationship between the complete original campaign timelines remains open."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-quake-call-machine",
+    "level": "work",
+    "parents": [
+      "continuity-quake-strogg",
+      "line-quake-strogg-games",
+      "line-quake-machine-episodes"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://bethesda.net/en-US/news/quake-ii-release-notes-and-faq"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "quake-strogg"
+    ],
+    "editions": [],
+    "franchises": [
+      "doom-quake"
+    ],
+    "id": "quake-call-machine",
+    "lines": [
+      "quake-strogg-games",
+      "quake-machine-episodes"
+    ],
+    "medium": "game",
+    "related_works": [
+      "quake-ii",
+      "quake-dimension-machine"
+    ],
+    "release_order": 52,
+    "title_en": "Call of the Machine",
+    "work_type": "expansion",
+    "year": 2023
+  }
+}

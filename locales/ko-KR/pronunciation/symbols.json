@@ -1,0 +1,392 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "에이와 비",
+            "written": "A & B"
+          },
+          {
+            "spoken": "연구 개발",
+            "written": "R&D"
+          }
+        ],
+        "operation": "Realize the conjunction for the phrase. Protected names resolve before symbols.",
+        "scope": "prose_conjunction",
+        "symbol": "&"
+      },
+      "id": "ko-ampersand-conjunction",
+      "source": {
+        "url": "https://korean.go.kr/front/page/pageView.do?page_id=P000172"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "에이 앰퍼샌드 비",
+            "written": "A&B [literal]"
+          }
+        ],
+        "operation": "Say the symbol name in character dictation.",
+        "scope": "character_dictation",
+        "symbol": "&"
+      },
+      "id": "ko-ampersand-literal",
+      "source": {
+        "url": "https://korean.go.kr/front/page/pageView.do?page_id=P000172"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "에이 골뱅이 이그잼플 점 컴",
+            "written": "a@example.com"
+          },
+          {
+            "spoken": "앳 미나",
+            "written": "@Mina"
+          }
+        ],
+        "operation": "Use the Korean nickname for the email delimiter. Use the borrowed form for a social handle if the prefix is spoken.",
+        "scope": "email_or_handle_dictation",
+        "symbol": "@"
+      },
+      "id": "ko-at-address",
+      "source": {
+        "url": "https://www.korean.go.kr/common/download.do?c_file_name=computer_finger_alphabet.pdf&file_path=about&o_file_name=%EC%BB%B4%ED%93%A8%ED%84%B0+%EC%A0%90%EC%9E%90+%EA%B7%9C%EC%A0%95+%ED%95%B4%EC%84%A4%EC%84%9C.pdf#page=16"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "개당 오백 원씩 세 개",
+            "written": "3 @ ₩500"
+          }
+        ],
+        "operation": "Resolve the relationship from context.",
+        "scope": "rate_or_location",
+        "symbol": "@"
+      },
+      "id": "ko-at-expression",
+      "source": {
+        "url": "https://korean.go.kr/front/page/pageView.do?page_id=P000172"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "해시태그 게임",
+            "written": "#게임"
+          }
+        ],
+        "operation": "Introduce the tag only in spoken tag dictation.",
+        "scope": "social_hashtag",
+        "symbol": "#"
+      },
+      "id": "ko-hash-tag",
+      "source": {
+        "url": "https://korean.go.kr/front/page/pageView.do?page_id=P000172"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "칠 번",
+            "written": "#7"
+          }
+        ],
+        "operation": "Render as a numbered label.",
+        "scope": "label_number",
+        "symbol": "#"
+      },
+      "id": "ko-hash-number",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "해시",
+            "written": "#"
+          },
+          {
+            "spoken": "시 샤프",
+            "written": "C♯"
+          }
+        ],
+        "operation": "Use the literal symbol name. In music, resolve the distinct sharp character by function.",
+        "scope": "character_dictation",
+        "symbol": "#"
+      },
+      "id": "ko-hash-literal",
+      "source": {
+        "url": "https://korean.go.kr/front/page/pageView.do?page_id=P000172"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "십이 퍼센트",
+            "written": "12%"
+          }
+        ],
+        "operation": "Apply the matching percentage rule in numbers.json.",
+        "scope": "numeric_rate",
+        "symbol": "%"
+      },
+      "id": "ko-percentage",
+      "source": {
+        "url": "https://mods.go.kr/gallery.es?act=view&bid=1901&list_no=377261&mid=a10603050000"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "이 더하기 삼",
+            "written": "2+3"
+          },
+          {
+            "spoken": "플러스 오",
+            "written": "+5"
+          }
+        ],
+        "operation": "Distinguish binary addition from a signed operand.",
+        "scope": "addition_or_positive_sign",
+        "symbol": "+"
+      },
+      "id": "ko-plus-math",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ko.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "디즈니 플러스",
+            "written": "Disney+"
+          }
+        ],
+        "operation": "Read the suffix selected by the name or game-mode entry.",
+        "scope": "protected_name_or_game_mode",
+        "symbol": "+"
+      },
+      "id": "ko-plus-name",
+      "source": {
+        "url": "https://korean.go.kr/front/page/pageView.do?page_id=P000172"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "육 나누기 이",
+            "written": "6 / 2 [division]"
+          },
+          {
+            "spoken": "사분의 삼",
+            "written": "3/4 [fraction]"
+          }
+        ],
+        "operation": "Resolve the numeric type before reading. Fractions use the denominator-first rule.",
+        "scope": "division_or_fraction_or_unit_rate",
+        "symbol": "/"
+      },
+      "id": "ko-slash-math",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=310058"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "에이 슬래시 비",
+            "written": "A/B [literal]"
+          },
+          {
+            "spoken": "예 또는 아니요",
+            "written": "yes/no [choice]"
+          }
+        ],
+        "operation": "Say the borrowed symbol name in dictation. Use the intended conjunction in prose.",
+        "scope": "character_dictation_or_alternative",
+        "symbol": "/"
+      },
+      "id": "ko-slash-literal",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=310058"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "마이너스 삼",
+            "written": "-3"
+          },
+          {
+            "spoken": "팔 빼기 이",
+            "written": "8−2"
+          }
+        ],
+        "operation": "Use polarity for unary minus and subtraction for the binary operator. Accept U+2212 and contextual ASCII hyphen-minus.",
+        "scope": "negative_sign_or_subtraction",
+        "symbol": "-"
+      },
+      "id": "ko-minus-math",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ko.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "유에스비 시",
+            "written": "USB-C [product]"
+          },
+          {
+            "spoken": "에이 하이픈 이",
+            "written": "A-2 [literal]"
+          }
+        ],
+        "operation": "Keep a phonological boundary where needed. Say the character name during literal dictation. Dates, ranges and fixed names have their own rules.",
+        "scope": "punctuation_or_fixed_code",
+        "symbol": "-"
+      },
+      "id": "ko-hyphen",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=310058"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "삼 곱하기 사",
+            "written": "3×4"
+          },
+          {
+            "spoken": "가로 사 센티미터, 세로 육 센티미터",
+            "written": "4×6 cm [dimensions]"
+          }
+        ],
+        "operation": "Read the multiplication operator. Resolve a dimension as width by height.",
+        "scope": "multiplication",
+        "symbol": "×"
+      },
+      "id": "ko-times-math",
+      "source": {
+        "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=18657"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "세 개",
+            "written": "×3 [items]"
+          },
+          {
+            "spoken": "세 배",
+            "written": "×3 [factor]"
+          }
+        ],
+        "operation": "Treat an inventory count and a multiplicative factor as separate types.",
+        "scope": "quantity_badge_or_multiplier",
+        "symbol": "×"
+      },
+      "id": "ko-times-game",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "고마워",
+            "written": "고마워 😊"
+          }
+        ],
+        "operation": "Keep the full sequence together. Omit its literal name from dialogue and carry expressive intent in the performance layer.",
+        "scope": "expressive_dialogue",
+        "symbol": "emoji_sequence"
+      },
+      "id": "ko-emoji-expression",
+      "source": {
+        "url": "https://unicode.org/reports/tr51/index.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "활짝 웃는 얼굴",
+            "written": "😀"
+          },
+          {
+            "spoken": "빨간색 하트",
+            "written": "❤"
+          }
+        ],
+        "operation": "Read the Korean CLDR short name only in a literal reading context. Treat sequences as units.",
+        "scope": "explicit_accessibility_or_dictation",
+        "symbol": "emoji_sequence"
+      },
+      "id": "ko-emoji-literal",
+      "source": {
+        "url": "https://unicode.org/reports/tr51/index.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "[unmapped emoji sequence]"
+          }
+        ],
+        "operation": "Hold the spoken label until an annotation or scene value resolves it.",
+        "scope": "unresolved_literal_name",
+        "symbol": "emoji_sequence"
+      },
+      "id": "ko-emoji-unknown",
+      "source": {
+        "url": "https://unicode.org/reports/tr51/index.html"
+      }
+    }
+  ],
+  "id": "symbols",
+  "locale": "ko-KR",
+  "schema": "said.locale.pronunciation.v1"
+}

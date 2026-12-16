@@ -1,0 +1,312 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ttm-store"
+        ]
+      },
+      "scope": "no_full_dialogue_voice_listed"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ttm-store"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "inference",
+            "confidence": "unknown",
+            "sources": []
+          },
+          "format": "rgssad",
+          "member_format": "ruby-marshal-rxdata",
+          "paths": [
+            "To the Moon/To the Moon.rgssad"
+          ]
+        },
+        {
+          "paths": [
+            "To the Moon/lang.dat"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ttm-depot",
+          "ttm-engine",
+          "rgss",
+          "ttm-launch"
+        ]
+      },
+      "note": "The original Windows launcher sets To the Moon/ as its working directory. The role and serialization of lang.dat require confirmation."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ttm-depot",
+        "ttm-engine",
+        "ttm-launch"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "To the Moon/mkxp.conf",
+      "To the Moon/To the Moon.rgssad",
+      "To the Moon/lang.dat"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "ttm-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "206440"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Older Steam builds use a different runtime. The mkxp announcement initially applied to the English default build."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ttm-engine"
+        ]
+      },
+      "id": "steam-windows-legacy-rgss"
+    },
+    {
+      "build_identity": {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "ttm-launch"
+          ]
+        },
+        "required_relative_paths": [
+          "To the Moon (SerenityForge)/To the Moon.exe"
+        ]
+      },
+      "differences": {
+        "note": "PlayStation/Xbox remaster later released on Steam. Its layout is separate from the mkxp depot."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ttm-remaster"
+        ]
+      },
+      "id": "remaster-16-9"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ttm-engine",
+        "mkxp"
+      ]
+    },
+    "runtime": "RPG Maker XP data on mkxp"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/Ancurio/mkxp"
+      },
+      {
+        "url": "https://www.rpg-maker.fr/dl/monos/aide/xp/source/rgss/rgss.html"
+      },
+      {
+        "url": "https://steamdb.info/depot/206441/"
+      },
+      {
+        "url": "https://steamdb.info/app/206440/depots/"
+      },
+      {
+        "url": "https://store.steampowered.com/news/app/206440/view/3720575537128814926"
+      },
+      {
+        "url": "https://steamdb.info/app/206440/config/"
+      },
+      {
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=To+The+Moon&appids=206440&enddate=1780297200&feed=steam_community_announcements"
+      },
+      {
+        "url": "https://store.steampowered.com/app/206440/?l=english"
+      },
+      {
+        "url": "https://steamcommunity.com/app/206440/discussions/0/594820656461993176/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ttm-store"
+      ]
+    },
+    "switching": "steam_game_language",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "ttm-switch",
+          "ttm-depots"
+        ]
+      },
+      "mechanism": "steam_game_language",
+      "note": "Windows depot selection is supported by depot metadata. The player setting is community-reported."
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "it",
+      "ru",
+      "ko",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "tr",
+      "zh-Hans",
+      "uk",
+      "ja"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "encrypted": true
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ttm-depot",
+        "rgss"
+      ]
+    },
+    "note": "The RGSSAD format is documented as protected. A permitted retail text overlay is unverified."
+  },
+  "profile_id": "to-the-moon-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mkxp",
+      "url": "https://github.com/Ancurio/mkxp"
+    },
+    {
+      "id": "rgss",
+      "url": "https://www.rpg-maker.fr/dl/monos/aide/xp/source/rgss/rgss.html"
+    },
+    {
+      "id": "ttm-depot",
+      "url": "https://steamdb.info/depot/206441/"
+    },
+    {
+      "id": "ttm-depots",
+      "url": "https://steamdb.info/app/206440/depots/"
+    },
+    {
+      "id": "ttm-engine",
+      "url": "https://store.steampowered.com/news/app/206440/view/3720575537128814926"
+    },
+    {
+      "id": "ttm-launch",
+      "url": "https://steamdb.info/app/206440/config/"
+    },
+    {
+      "id": "ttm-remaster",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=To+The+Moon&appids=206440&enddate=1780297200&feed=steam_community_announcements"
+    },
+    {
+      "id": "ttm-store",
+      "url": "https://store.steampowered.com/app/206440/?l=english"
+    },
+    {
+      "id": "ttm-switch",
+      "url": "https://steamcommunity.com/app/206440/discussions/0/594820656461993176/"
+    }
+  ],
+  "title": {
+    "display_name": "To the Moon",
+    "edition": "Original Windows PC release, English Steam mkxp depot",
+    "game_id": "to-the-moon",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2011,
+    "stores": [
+      "steam"
+    ]
+  }
+}

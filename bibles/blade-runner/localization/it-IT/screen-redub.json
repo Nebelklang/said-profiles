@@ -1,0 +1,155 @@
+{
+  "conflicts": [
+    {
+      "credited_actor": "Cesare Barbetti",
+      "decisions": [
+        "voice-it-it-screen-dub-1982-roy-batty",
+        "voice-it-it-screen-redub-1982-roy-batty"
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-it-it-roy-credit",
+      "resolution": "catalog_correction_pending_credit_review",
+      "scope": {
+        "works": [
+          "br-1982"
+        ]
+      },
+      "source": {
+        "url": "https://www.antoniogenna.net/doppiaggio/film/bladerunner.htm"
+      },
+      "status": "candidate",
+      "topic": "voice_credit"
+    }
+  ],
+  "entries": [
+    {
+      "attestation": "release_title",
+      "evidence": "source_backed",
+      "id": "loc-it-it-screen-redub-1982-br-1982",
+      "kind": "localization_decision",
+      "locale": "it-IT",
+      "localization_line": "it-IT:screen-redub",
+      "overrides": [
+        {
+          "reason": "edition_title",
+          "target_id": "loc-it-it-screen-dub-1982-br-1982"
+        }
+      ],
+      "scope": {
+        "editions": [
+          "br82-final-cut"
+        ],
+        "works": [
+          "br-1982"
+        ]
+      },
+      "source": {
+        "url": "https://www.warnerbros.it/scheda-film/genere-fantascienza/blade-runner-final-cut/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "br-1982",
+        "type": "work"
+      },
+      "target": "Blade Runner – Final Cut"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-it-it-screen-redub-1982-bryant",
+      "kind": "voice_cast",
+      "overrides": [
+        {
+          "reason": "partial_recast",
+          "target_id": "voice-it-it-screen-dub-1982-bryant"
+        }
+      ],
+      "scope": {
+        "editions": [
+          "br82-final-cut"
+        ],
+        "works": [
+          "br-1982"
+        ]
+      },
+      "source": {
+        "url": "https://www.antoniogenna.net/doppiaggio/film/bladerunner.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:bryant",
+        "type": "voice_cast"
+      },
+      "voice_cast": {
+        "actor": "Franco Zucca",
+        "locale": "it-IT",
+        "localization_line": "it-IT:screen-redub",
+        "recording_channel": "dub",
+        "voice_edition": "br82-it-final-additions"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-it-it-screen-redub-1982-roy-batty",
+      "kind": "voice_cast",
+      "scope": {
+        "editions": [
+          "br82-final-cut"
+        ],
+        "works": [
+          "br-1982"
+        ]
+      },
+      "source": {
+        "url": "https://www.antoniogenna.net/doppiaggio/film/bladerunner.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:roy-batty",
+        "type": "voice_cast"
+      },
+      "voice_cast": {
+        "actor": "Sandro Iovino",
+        "locale": "it-IT",
+        "localization_line": "it-IT:screen-redub",
+        "recording_channel": "dub",
+        "voice_edition": "br82-it-final-additions"
+      }
+    }
+  ],
+  "layer": {
+    "channel": "dub",
+    "evidence": "source_backed",
+    "id": "it-IT:screen-redub",
+    "level": "localization_line",
+    "parents": [
+      "it-IT:screen-dub"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.warnerbros.it/scheda-film/genere-fantascienza/blade-runner-final-cut/"
+    },
+    "status": "confirmed",
+    "voice_editions": [
+      {
+        "coverage": "added_lines",
+        "editions": [
+          "br82-final-cut"
+        ],
+        "evidence": "source_backed",
+        "id": "br82-it-final-additions",
+        "locale": "it-IT",
+        "localization_line": "it-IT:screen-redub",
+        "recording_channel": "dub",
+        "source": {
+          "url": "https://www.antoniogenna.net/doppiaggio/film/bladerunner.htm"
+        },
+        "status": "candidate",
+        "work": "br-1982"
+      }
+    ],
+    "works": [
+      "br-1982"
+    ]
+  },
+  "schema": "said.bible.layer.v1"
+}

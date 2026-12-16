@@ -1,0 +1,30 @@
+{
+  "category": "timed_text_sidecar",
+  "facts": {
+    "fields": {
+      "cue_order": [
+        "index",
+        "start --> end",
+        "text",
+        "blank separator"
+      ],
+      "host": "Unreal Engine Bink Media Player",
+      "language_example": "en",
+      "path": "<video directory>/<video stem>_<language>.srt",
+      "video_extension": ".bk2"
+    },
+    "time_base": {
+      "frame_rate_dependency": false,
+      "timestamp": "HH:MM:SS,mmm",
+      "unit": "millisecond"
+    }
+  },
+  "format_id": "bink2-srt-sidecar",
+  "name": "Unreal Bink 2 SubRip sidecar",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine",
+    "https://ffmpeg.org/doxygen/trunk/libavformat_2srtdec_8c_source.html",
+    "https://github.com/FFmpeg/FFmpeg/blob/master/libavformat/srtenc.c"
+  ]
+}

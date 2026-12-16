@@ -1,0 +1,780 @@
+{
+  "assets": {
+    "audio_voice": {
+      "codec_by_extension": {
+        ".mp3": "MP3"
+      },
+      "evidence": "source_backed",
+      "locale_resolution": "selected depot writes the same Sounds/ directory; English paths inspected",
+      "packaging": "loose sound files; directory includes voice and non-voice",
+      "paths": [
+        "Sounds/*.mp3",
+        "Sounds/*.wav"
+      ],
+      "sources": [
+        "SD",
+        "SS",
+        "SM"
+      ]
+    },
+    "lip_face_data": {
+      "animation_paths": [
+        "Cmo/*.cmo",
+        "Data/Animations/*/*.nmo"
+      ],
+      "sources": [
+        "SD"
+      ]
+    },
+    "subtitles": {
+      "evidence": "inference",
+      "paths": [
+        "Data/subtitle.dat",
+        "Data/string.dat",
+        "Data/Dialogs/*.dlg"
+      ],
+      "sources": [
+        "SD",
+        "SG",
+        "SM"
+      ]
+    },
+    "text": {
+      "paths": [
+        "Data/string.dat",
+        "Data/Dialogs/*.dlg"
+      ],
+      "sources": [
+        "SD",
+        "SG",
+        "SM"
+      ]
+    },
+    "video_with_audio": {
+      "audio_streams": "embedded for dialogue-bearing FMVs by player replacement report",
+      "evidence": "source_backed",
+      "format": "Bink",
+      "localized_spoken_cutscene_paths": {
+        "de-DE": "Video/",
+        "en": "Video/AN/",
+        "es-ES": "Video/AN/",
+        "fr-FR": "Video/"
+      },
+      "paths": [
+        "Video/*.syb",
+        "Video/AN/*.syb",
+        "Video/Pack*/*.syb"
+      ],
+      "sources": [
+        "SD",
+        "SG",
+        "SM",
+        "SB"
+      ],
+      "video_codec": "Bink"
+    }
+  },
+  "build_identity": {
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Syberia.exe",
+      "CK2.dll",
+      "Dlls/VirtoolsLoaderR.dll",
+      "Data/string.dat",
+      "Cmo/"
+    ],
+    "sources": [
+      "SD",
+      "SS",
+      "SI"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": 46500
+      },
+      {
+        "source": "steam-build-id",
+        "value": 19812438
+      },
+      {
+        "source": "english-depot-manifest-id",
+        "value": "1709862240217498861"
+      }
+    ]
+  },
+  "community_tools": [
+    {
+      "evidence": "source_backed",
+      "name": "RAD Video Tools",
+      "read": [
+        "Bink audio/video"
+      ],
+      "sources": [
+        "RAD"
+      ],
+      "status": "vendor tooling",
+      "url": "https://www.radgametools.com/binkhlp2.htm",
+      "write": [
+        "Bink encoded video",
+        "Bink audio tracks"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "CTPAX-X Syberia SYJ converter",
+      "read": [
+        "SYJ"
+      ],
+      "sources": [
+        "SB"
+      ],
+      "status": "legacy converter",
+      "url": "https://www.ctpax-x.org/?goto=files&softpage=17",
+      "write": [
+        "JPEG"
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "container": "FMOD Studio bank",
+            "evidence": "inference",
+            "paths": [
+              "SyberiaHD_Data/StreamingAssets/VOICE_*.bank"
+            ],
+            "sources": [
+              "SF",
+              "SL"
+            ]
+          },
+          "lip_face_data": {
+            "evidence": "unverified",
+            "sources": [
+              "SR",
+              "ST"
+            ]
+          },
+          "subtitles": {
+            "sources": [
+              "ST",
+              "SL"
+            ],
+            "unity_object": "LocalizationModule"
+          },
+          "text": {
+            "evidence": "source_backed",
+            "paths": [
+              "SyberiaHD_Data/sharedassets0.assets"
+            ],
+            "sources": [
+              "ST",
+              "SF"
+            ],
+            "unity_object": "LocalizationModule"
+          },
+          "video_with_audio": {
+            "evidence": "unverified",
+            "paths": null,
+            "sources": [
+              "SR",
+              "ST"
+            ]
+          }
+        },
+        "build_identity": {
+          "negative_guards": [
+            "CK2.dll",
+            "Dlls/VirtoolsLoaderR.dll"
+          ],
+          "required_relative_paths": [
+            "SyberiaHD.exe",
+            "UnityPlayer.dll",
+            "SyberiaHD_Data/sharedassets0.assets",
+            "SyberiaHD_Data/StreamingAssets/Master.bank"
+          ],
+          "sources": [
+            "SR",
+            "ST",
+            "SF"
+          ],
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": 3660220
+            },
+            {
+              "source": "localization-tool-tested-steam-build-id",
+              "value": 20969727
+            },
+            {
+              "source": "steam-depot-id",
+              "value": 3660221
+            }
+          ]
+        },
+        "community_tools": [
+          {
+            "evidence": "source_backed",
+            "name": "Syberia Remastered Localization Tool 1.0",
+            "read": [
+              "LocalizationModule raw export"
+            ],
+            "sources": [
+              "ST"
+            ],
+            "status": "author-reported Steam build 20969727 support",
+            "url": "https://reshax.com/files/file/2781-syberia-remastered-localization-tool-2025/",
+            "write": [
+              "LocalizationModule raw replacement via TSV import"
+            ]
+          },
+          {
+            "evidence": "source_backed",
+            "name": "fmod_bank_decoder",
+            "read": [
+              "FMOD Studio banks with FSB5"
+            ],
+            "sources": [
+              "FD"
+            ],
+            "status": "author-tested on Noita; Syberia Remastered compatibility unresolved",
+            "url": "https://github.com/dest4590/fmod_bank_decoder",
+            "write": [
+              "WAV export"
+            ]
+          }
+        ],
+        "engine": {
+          "evidence": "source_backed",
+          "family": "unity",
+          "middleware": [
+            "fmod"
+          ],
+          "sources": [
+            "SU",
+            "SF"
+          ]
+        },
+        "language_switching": {
+          "evidence": "unverified",
+          "mechanism": null,
+          "sources": [
+            "SL"
+          ]
+        },
+        "locales": {
+          "sources": [
+            "SL"
+          ],
+          "text": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "es-ES",
+            "it-IT",
+            "ru-RU",
+            "pl-PL"
+          ],
+          "voice": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "es-ES",
+            "it-IT",
+            "ru-RU",
+            "pl-PL"
+          ]
+        },
+        "mod_injection": {
+          "evidence": "unverified",
+          "sources": [
+            "ST"
+          ],
+          "strategy": null
+        },
+        "roundtrip_status": {
+          "audio_voice": {
+            "R0_byte_identical": {
+              "sources": [
+                "SL",
+                "ST"
+              ]
+            },
+            "R1_same_length": {
+              "sources": [
+                "SL",
+                "ST"
+              ]
+            },
+            "R2a_shorter": {
+              "sources": [
+                "SL",
+                "ST"
+              ]
+            },
+            "R2b_equal_struct": {
+              "sources": [
+                "SL",
+                "ST"
+              ]
+            },
+            "R2c_longer": {
+              "sources": [
+                "SL",
+                "ST"
+              ]
+            },
+            "scope": "Remaster FMOD voice banks"
+          },
+          "text": {
+            "R0_byte_identical": {
+              "sources": [
+                "ST"
+              ]
+            },
+            "R1_same_length": {
+              "sources": [
+                "ST"
+              ]
+            },
+            "R2a_shorter": {
+              "sources": [
+                "ST"
+              ]
+            },
+            "R2b_equal_struct": {
+              "sources": [
+                "ST"
+              ]
+            },
+            "R2c_longer": {
+              "sources": [
+                "ST"
+              ]
+            },
+            "scope": "Unity LocalizationModule and sharedassets0.assets"
+          }
+        }
+      },
+      "id": "remastered-2025"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "FD",
+        "url": "https://github.com/dest4590/fmod_bank_decoder"
+      },
+      {
+        "ref": "RAD",
+        "url": "https://www.radgametools.com/binkhlp2.htm"
+      },
+      {
+        "ref": "SB",
+        "url": "https://www.ctpax-x.org/?goto=files&softpage=17"
+      },
+      {
+        "ref": "SD",
+        "url": "https://steamdb.info/depot/46502/"
+      },
+      {
+        "ref": "SF",
+        "url": "https://steamdb.info/depot/3660221/history/"
+      },
+      {
+        "ref": "SG",
+        "url": "https://steamdb.info/depot/46504/manifests/"
+      },
+      {
+        "ref": "SI",
+        "url": "https://store.steampowered.com/app/46500/Syberia/?l=english"
+      },
+      {
+        "ref": "SL",
+        "url": "https://steamcommunity.com/app/3660220/discussions/0/599656378433382760/"
+      },
+      {
+        "ref": "SM",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=249515698"
+      },
+      {
+        "ref": "SR",
+        "url": "https://www.microids.com/syberia-remastered-is-now-available/"
+      },
+      {
+        "ref": "SS",
+        "url": "https://steamdb.info/app/46500/depots/"
+      },
+      {
+        "ref": "ST",
+        "url": "https://reshax.com/files/file/2781-syberia-remastered-localization-tool-2025/"
+      },
+      {
+        "ref": "SU",
+        "url": "https://news.xbox.com/en-us/2025/10/09/syberia-remastered-modernizing-without-altering-the-original/"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "syb-depots",
+        "url": "https://steamdb.info/app/46500/depots/"
+      },
+      {
+        "ref": "syb-dev",
+        "url": "https://www.ggmania.com/?smsid=syberia-interview-11201"
+      },
+      {
+        "ref": "syb-en",
+        "url": "https://steamdb.info/depot/46502/"
+      },
+      {
+        "ref": "syb-engine",
+        "url": "https://www.pcgamingwiki.com/wiki/Syberia"
+      },
+      {
+        "ref": "syb-gog",
+        "url": "https://www.gog.com/en/game/syberia"
+      },
+      {
+        "ref": "syb-it",
+        "url": "https://steamdb.info/depot/46506/"
+      },
+      {
+        "ref": "syb-mix",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=249515698"
+      },
+      {
+        "ref": "syb-remaster",
+        "url": "https://www.microids.com/syberia-remastered-en/"
+      },
+      {
+        "ref": "syb-steam",
+        "url": "https://store.steampowered.com/app/46500/Syberia/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:virtools"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "syberia-locale-overlay",
+      "sources": [
+        "SM",
+        "SS"
+      ],
+      "summary": "Steam language installation can replace localized loose assets; localized movie directories vary by language."
+    }
+  ],
+  "language_switching": {
+    "evidence": "source_backed",
+    "mechanism": "Steam per-game language selects localized depot",
+    "mixed_text_voice": "loose Sounds/ and selected movie substitution, player report",
+    "sources": [
+      "SS",
+      "SM"
+    ]
+  },
+  "locales": {
+    "evidence": "source_backed",
+    "sources": [
+      "SI",
+      "SS"
+    ],
+    "steam_windows_locale_depots": {
+      "de-DE": 46504,
+      "en": 46502,
+      "es-ES": 46505,
+      "fr-FR": 46503,
+      "it-IT": 46506,
+      "ja-JP": 46507,
+      "pl-PL": 46509,
+      "ru-RU": 46508
+    },
+    "text": [
+      "en",
+      "fr-FR",
+      "de-DE",
+      "es-ES",
+      "it-IT",
+      "ja-JP",
+      "ru-RU",
+      "pl-PL"
+    ],
+    "voice": [
+      "en",
+      "fr-FR",
+      "de-DE",
+      "es-ES",
+      "it-IT",
+      "ja-JP",
+      "ru-RU",
+      "pl-PL"
+    ]
+  },
+  "mod_injection": {
+    "evidence": "source_backed",
+    "sources": [
+      "SM"
+    ],
+    "strategy": "same-path loose sound and video substitution"
+  },
+  "profile_id": "syberia-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic loose speech"
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SG"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SG"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SG"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SG"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "SD",
+          "SG"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic DAT and DLG"
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "SB",
+          "RAD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "SB",
+          "RAD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "SB",
+          "RAD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "SB",
+          "RAD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "SB",
+          "RAD",
+          "SM"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Classic Bink .syb"
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "FD",
+      "url": "https://github.com/dest4590/fmod_bank_decoder"
+    },
+    {
+      "id": "RAD",
+      "url": "https://www.radgametools.com/binkhlp2.htm"
+    },
+    {
+      "id": "SB",
+      "url": "https://www.ctpax-x.org/?goto=files&softpage=17"
+    },
+    {
+      "id": "SD",
+      "url": "https://steamdb.info/depot/46502/"
+    },
+    {
+      "id": "SF",
+      "url": "https://steamdb.info/depot/3660221/history/"
+    },
+    {
+      "id": "SG",
+      "url": "https://steamdb.info/depot/46504/manifests/"
+    },
+    {
+      "id": "SI",
+      "url": "https://store.steampowered.com/app/46500/Syberia/?l=english"
+    },
+    {
+      "id": "SL",
+      "url": "https://steamcommunity.com/app/3660220/discussions/0/599656378433382760/"
+    },
+    {
+      "id": "SM",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=249515698"
+    },
+    {
+      "id": "SR",
+      "url": "https://www.microids.com/syberia-remastered-is-now-available/"
+    },
+    {
+      "id": "SS",
+      "url": "https://steamdb.info/app/46500/depots/"
+    },
+    {
+      "id": "ST",
+      "url": "https://reshax.com/files/file/2781-syberia-remastered-localization-tool-2025/"
+    },
+    {
+      "id": "SU",
+      "url": "https://news.xbox.com/en-us/2025/10/09/syberia-remastered-modernizing-without-altering-the-original/"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "syb-depots",
+      "url": "https://steamdb.info/app/46500/depots/"
+    },
+    {
+      "id": "syb-dev",
+      "url": "https://www.ggmania.com/?smsid=syberia-interview-11201"
+    },
+    {
+      "id": "syb-en",
+      "url": "https://steamdb.info/depot/46502/"
+    },
+    {
+      "id": "syb-engine",
+      "url": "https://www.pcgamingwiki.com/wiki/Syberia"
+    },
+    {
+      "id": "syb-gog",
+      "url": "https://www.gog.com/en/game/syberia"
+    },
+    {
+      "id": "syb-it",
+      "url": "https://steamdb.info/depot/46506/"
+    },
+    {
+      "id": "syb-mix",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=249515698"
+    },
+    {
+      "id": "syb-remaster",
+      "url": "https://www.microids.com/syberia-remastered-en/"
+    },
+    {
+      "id": "syb-steam",
+      "url": "https://store.steampowered.com/app/46500/Syberia/"
+    }
+  ],
+  "title": {
+    "display_name": "Syberia",
+    "evidence": "source_backed",
+    "game_id": "syberia",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2002,
+    "sources": [
+      "SI"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

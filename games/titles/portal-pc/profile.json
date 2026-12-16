@@ -1,0 +1,438 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "portal-base",
+          "portal-vpk",
+          "portal-app"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "source-vpk",
+          "depot_id": 408,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "portal-408",
+              "portal-tool"
+            ]
+          },
+          "paths": [
+            "portal/portal_sound_vo_german_dir.vpk"
+          ]
+        },
+        "en": {
+          "container": "source-vpk",
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "portal-base",
+              "portal-vpk"
+            ]
+          },
+          "member_roots": [
+            "sound/vo/"
+          ],
+          "paths": [
+            "portal/portal_pak_dir.vpk"
+          ]
+        },
+        "es-ES": {
+          "container": "source-vpk",
+          "depot_id": 406,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "portal-406",
+              "portal-tool"
+            ]
+          },
+          "paths": [
+            "portal/portal_sound_vo_spanish_dir.vpk"
+          ]
+        },
+        "fr": {
+          "container": "source-vpk",
+          "depot_id": 407,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "portal-407",
+              "portal-tool"
+            ]
+          },
+          "paths": [
+            "portal/portal_sound_vo_french_dir.vpk"
+          ]
+        },
+        "ru": {
+          "container": "source-vpk",
+          "depot_id": 405,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "portal-405",
+              "portal-tool"
+            ]
+          },
+          "paths": [
+            "portal/portal_sound_vo_russian_dir.vpk"
+          ]
+        }
+      },
+      "waveform_format": "WAV members in the base archive"
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "source-compiled-choreography",
+          "member_paths": [
+            "scenes/scenes.image"
+          ],
+          "paths": [
+            "portal/portal_pak_dir.vpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "portal-vpk"
+        ]
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "source-caption-txt-dat",
+          "paths": [
+            "portal/resource/closecaption_english.txt",
+            "portal/resource/closecaption_english.dat"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "portal-base",
+          "portal-tool"
+        ]
+      },
+      "language_path_template": "portal/resource/closecaption_<steam_language>.{txt,dat}"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "vgui-localization-tokens",
+          "paths": [
+            "portal/resource/portal_english.txt"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "portal-base",
+          "portal-tool"
+        ]
+      }
+    },
+    "video_with_audio": null
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      401
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "portal-base",
+        "portal-app"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "portal/gameinfo.txt",
+      "portal/portal_pak_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "400"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/405/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/406/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/407/"
+      },
+      {
+        "url": "https://steamdb.info/depot/408/apps/"
+      },
+      {
+        "url": "https://steamdb.info/app/400/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/401/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/400/?l=english"
+      },
+      {
+        "url": "https://github.com/neworion/portal64/blob/master/vpk/add_vpk_here.md"
+      },
+      {
+        "url": "https://steamdb.info/depot/401/?vpk=123"
+      },
+      {
+        "url": "https://github.com/ValveSoftware/source-sdk-2013"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "portal-base",
+          "portal-tool"
+        ]
+      },
+      "id": "portal-shared-hl2",
+      "summary": "The installation contains inherited Half-Life 2 caption resources under hl2/resource/ alongside Portal's own resources."
+    },
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "portal-store",
+          "portal-app"
+        ]
+      },
+      "id": "store-zh-hant-coverage",
+      "summary": "The Steam store marks Traditional Chinese as full audio. The public depot configuration does not identify a dedicated Traditional Chinese Portal voice depot."
+    }
+  ],
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "portal-store"
+      ]
+    },
+    "subtitles": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "ru",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "base_game": "portal",
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "sdk13",
+        "portal-base"
+      ]
+    },
+    "strategy": "isolated_source_mod_with_portal_content_mounted"
+  },
+  "profile_id": "portal-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "portal-405",
+      "url": "https://steamdb.info/depot/405/apps/"
+    },
+    {
+      "id": "portal-406",
+      "url": "https://steamdb.info/depot/406/apps/"
+    },
+    {
+      "id": "portal-407",
+      "url": "https://steamdb.info/depot/407/"
+    },
+    {
+      "id": "portal-408",
+      "url": "https://steamdb.info/depot/408/apps/"
+    },
+    {
+      "id": "portal-app",
+      "url": "https://steamdb.info/app/400/depots/"
+    },
+    {
+      "id": "portal-base",
+      "url": "https://steamdb.info/depot/401/"
+    },
+    {
+      "id": "portal-store",
+      "url": "https://store.steampowered.com/app/400/?l=english"
+    },
+    {
+      "id": "portal-tool",
+      "url": "https://github.com/neworion/portal64/blob/master/vpk/add_vpk_here.md"
+    },
+    {
+      "id": "portal-vpk",
+      "url": "https://steamdb.info/depot/401/?vpk=123"
+    },
+    {
+      "id": "sdk13",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013"
+    }
+  ],
+  "title": {
+    "display_name": "Portal",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "portal-store"
+      ]
+    },
+    "game_id": "portal",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2007,
+    "stores": [
+      "steam"
+    ]
+  }
+}

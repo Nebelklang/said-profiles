@@ -1,0 +1,1339 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "AWC stream in the selected RPF, with speech and sound metadata under x64/audio/audio_rel.rpf/config.",
+      "archive_format": "rpf7",
+      "codec": "pcm-or-ima-adpcm",
+      "engine_finding_ref": "rage-awc-codec-selection",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "community_reported",
+        "corroborating_sources": [
+          "cw-awc",
+          "grand-theft-auto-dialogue-study"
+        ],
+        "source": "or-viewers",
+        "source_refs": [
+          "gta_legacy_audio",
+          "gta_openrage",
+          "rage_view",
+          "rage_awc"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "source": "or-grand-theft-auto"
+          },
+          "note": "Bank search patterns cover mixed assets. Confirm stream role, codec and layout per cue.",
+          "paths": [
+            "x64/audio/sfx/CUTSCENE_MASTERED_ONLY.rpf/*.awc",
+            "x64/audio/sfx/*.rpf/**/*.awc"
+          ]
+        },
+        "en-US": {
+          "paths": [
+            "x64/audio/sfx/CUTSCENE_MASTERED_ONLY.rpf",
+            "x64/audio/sfx/S_FULL_SER.rpf",
+            "x64/audio/sfx/S_MINI_SER.rpf",
+            "x64/audio/sfx/SCRIPT.rpf"
+          ]
+        }
+      },
+      "metadata_paths": [
+        "x64/audio/audio_rel.rpf/config/"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "ycd",
+          "role": "Hashed clip and animation dictionaries. Research on a Legacy build records facial dictionaries."
+        },
+        {
+          "format": "awc-animation-chunk",
+          "role": "CodeWalker recognizes animation and gesture metadata in AWC."
+        }
+      ],
+      "evidence": {
+        "claim_type": "source_supported",
+        "corroborating_sources": [
+          "cw-awc",
+          "grand-theft-auto-animation-study",
+          "or-grand-theft-auto"
+        ],
+        "source_refs": [
+          "gta_yed",
+          "gta_openrage",
+          "rage_view"
+        ]
+      },
+      "formats": [
+        ".yed",
+        ".ycd",
+        ".cut"
+      ],
+      "note": "YED contains expression dictionaries. YCD contains animation clips and CUT describes cutscene composition. Per-dialogue facial track binding remains unresolved."
+    },
+    "packaging": {
+      "addressing": "Archive chain and nested member paths. The reference parser expresses file offsets in 512-byte blocks relative to the containing archive.",
+      "evidence": {
+        "source": "or-grand-theft-auto"
+      }
+    },
+    "subtitles": {
+      "addressing": "Locale archive, GXT2 table and 32-bit text key. Keep the scene occurrence and resolved sound stream as separate links.",
+      "evidence": {
+        "claim_type": "source_supported",
+        "source": "cw-gxt2",
+        "source_refs": [
+          "gta_locale",
+          "rage_text"
+        ]
+      },
+      "localized_locales": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES",
+        "ja",
+        "ko",
+        "pl",
+        "pt-BR",
+        "ru",
+        "zh-Hans",
+        "es-419",
+        "zh-Hant"
+      ],
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "gxt2",
+          "path_kind": "nested_archive_pattern",
+          "paths": [
+            "x64b.rpf/data/lang/<language>_rel.rpf/*.gxt2",
+            "update/update.rpf/x64/data/lang/<language>_rel.rpf/*.gxt2",
+            "update/update2.rpf/x64/data/lang/<language>_rel.rpf/*.gxt2"
+          ]
+        }
+      ],
+      "engine_finding_ref": "rage-hashed-labels",
+      "evidence": {
+        "claim_type": "source_supported",
+        "corroborating_sources": [
+          "cw-gxt2",
+          "or-grand-theft-auto"
+        ],
+        "source_refs": [
+          "rage_text",
+          "gta_text_example"
+        ]
+      },
+      "interface_locales": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES",
+        "ja",
+        "ko",
+        "pl",
+        "pt-BR",
+        "ru",
+        "zh-Hans",
+        "es-419",
+        "zh-Hant"
+      ],
+      "locale_archive_keys": {
+        "de-DE": "german",
+        "en-US": "american",
+        "es-419": "mexican",
+        "es-ES": "spanish",
+        "fr-FR": "french",
+        "it-IT": "italian",
+        "ja-JP": "japanese",
+        "ko-KR": "korean",
+        "pl-PL": "polish",
+        "pt-BR": "portuguese",
+        "ru-RU": "russian",
+        "zh-Hans": "chinesesimp",
+        "zh-Hant": "chinese"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "extension": ".bik",
+          "format": "bink"
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "classification": "source_backed",
+        "confidence": "community_reported",
+        "source": "or-viewers",
+        "source_refs": [
+          "gta_openrage",
+          "rage_view"
+        ]
+      },
+      "note": "The documented Bink viewer reports audio tracks per movie. Retail movie paths and track layout are unresolved."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gta_legacy",
+        "gta_legacy_files",
+        "rage_text"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "negative_guards": [
+      "GTA5_Enhanced.exe"
+    ],
+    "required_relative_paths": [
+      "GTA5.exe",
+      "x64b.rpf"
+    ],
+    "scope": "Documented Steam edition structure. The opposite executable flags an ambiguous root.",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "271590"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "locales": {
+              "en": {
+                "documented_codec_families": [
+                  "pcm",
+                  "ima-adpcm"
+                ],
+                "evidence": {
+                  "corroborating_sources": [
+                    "depot-legacy-audio",
+                    "steam-legacy"
+                  ]
+                }
+              }
+            }
+          },
+          "packaging": {
+            "containers": [
+              {
+                "format": "rpf7",
+                "paths": [
+                  "update/update.rpf",
+                  "update/update2.rpf",
+                  "x64/audio/sfx/*.rpf",
+                  "update/x64/dlcpacks/<pack>/dlc.rpf",
+                  "x64b.rpf"
+                ]
+              }
+            ],
+            "evidence": {
+              "corroborating_sources": [
+                "cw-rpf",
+                "depot-legacy-update",
+                "depot-legacy-audio",
+                "depot-legacy-base"
+              ]
+            }
+          },
+          "subtitles": {
+            "containers": [
+              {
+                "encoding": "utf-8",
+                "evidence": {
+                  "classification": "inference",
+                  "confidence": "documented_unverified",
+                  "corroborating_sources": [
+                    "or-grand-theft-auto"
+                  ],
+                  "source": "cw-cache"
+                },
+                "format": "gxt2",
+                "note": "Discovery pattern. Confirm the active archive and locale folder on the exact build.",
+                "paths": [
+                  "**/data/lang/<locale>_rel.rpf/*.gxt2"
+                ]
+              },
+              {
+                "evidence": {
+                  "classification": "source_backed",
+                  "confidence": "community_reported",
+                  "source": "openiv-moviesubs"
+                },
+                "format": "moviesubs-ymt",
+                "note": "OpenIV records a separate movie subtitle resource family on Legacy.",
+                "paths": [
+                  "**/moviesubs.rpf/*.ymt"
+                ]
+              }
+            ],
+            "evidence": {
+              "corroborating_sources": [
+                "grand-theft-auto-dialogue-study",
+                "steam-legacy",
+                "openiv-moviesubs"
+              ]
+            }
+          },
+          "text": {
+            "containers": [
+              {
+                "encoding": "utf-8",
+                "evidence": {
+                  "classification": "source_backed",
+                  "confidence": "documented_unverified",
+                  "corroborating_sources": [
+                    "cw-gxt2"
+                  ],
+                  "source": "cw-cache"
+                },
+                "format": "gxt2",
+                "note": "English base global table example.",
+                "paths": []
+              },
+              {
+                "encoding": "utf-8",
+                "evidence": {
+                  "classification": "inference",
+                  "confidence": "documented_unverified",
+                  "corroborating_sources": [
+                    "or-grand-theft-auto"
+                  ],
+                  "source": "cw-cache"
+                },
+                "format": "gxt2",
+                "note": "Discovery pattern. Confirm the active archive and locale folder on the exact build.",
+                "paths": [
+                  "**/data/lang/<locale>_rel.rpf/*.gxt2"
+                ]
+              }
+            ],
+            "evidence": {
+              "source": "steam-legacy"
+            }
+          },
+          "video_with_audio": {
+            "containers": [
+              {
+                "addressing": "Movie member plus embedded audio track ID, if present.",
+                "evidence": {
+                  "classification": "source_backed",
+                  "confidence": "community_reported",
+                  "corroborating_sources": [
+                    "rad-tracks"
+                  ],
+                  "source": "grand-theft-auto-intros"
+                },
+                "file_extension": ".bik",
+                "format": "bink",
+                "paths": [
+                  "update/update.rpf/x64/movies/*.bik"
+                ]
+              }
+            ]
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "corroborating_sources": [
+              "depot-legacy-update",
+              "depot-legacy-base"
+            ],
+            "source": "depot-legacy-exe"
+          },
+          "observed_relative_sizes": [
+            {
+              "displayed_size": "45.27 MiB",
+              "evidence": {
+                "classification": "source_backed",
+                "confidence": "documented_unverified",
+                "source": "depot-legacy-exe"
+              },
+              "note": "Rounded value from the cited public Steam depot listing. Inventory hint only."
+            }
+          ],
+          "required_relative_paths": [
+            "update/update.rpf",
+            "x64b.rpf"
+          ]
+        },
+        "engine": {
+          "evidence": {
+            "source": "or-grand-theft-auto"
+          },
+          "runtime": "rage-gen8"
+        },
+        "language_switching": {
+          "evidence": {
+            "corroborating_sources": [
+              "steam-legacy",
+              "rg-grand-theft-auto-languages"
+            ]
+          },
+          "routes": {
+            "steam": {
+              "evidence": {
+                "classification": "source_backed",
+                "confidence": "documented_unverified",
+                "corroborating_sources": [
+                  "depot-legacy-exe"
+                ]
+              }
+            }
+          }
+        },
+        "mod_injection": {
+          "precedence": {
+            "evidence": {
+              "confidence": "documented_unverified",
+              "source": "openiv-mods"
+            }
+          },
+          "strategy": "openiv_asi_mirrored_archive"
+        },
+        "roundtrip_status": {
+          "audio_voice": {
+            "R0_byte_identical": {
+              "source": "cw-awc"
+            },
+            "R1_same_length": {
+              "source": "cw-awc"
+            },
+            "R2a_shorter": {
+              "source": "cw-awc"
+            },
+            "R2b_equal_struct": {
+              "source": "cw-awc"
+            },
+            "R2c_longer": {
+              "source": "cw-awc"
+            }
+          },
+          "packaging": {
+            "R0_byte_identical": {
+              "source": "openiv-mods"
+            },
+            "R1_same_length": {
+              "source": "openiv-mods"
+            },
+            "R2a_shorter": {
+              "source": "openiv-mods"
+            },
+            "R2b_equal_struct": {
+              "source": "openiv-mods"
+            },
+            "R2c_longer": {
+              "source": "openiv-mods"
+            }
+          },
+          "video_with_audio": {
+            "R0_byte_identical": {
+              "source": "grand-theft-auto-intros"
+            },
+            "R1_same_length": {
+              "source": "grand-theft-auto-intros"
+            },
+            "R2a_shorter": {
+              "source": "grand-theft-auto-intros"
+            },
+            "R2b_equal_struct": {
+              "source": "grand-theft-auto-intros"
+            },
+            "R2c_longer": {
+              "source": "grand-theft-auto-intros"
+            }
+          }
+        },
+        "source_references": [
+          {
+            "id": "cw-awc",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/AwcFile.cs"
+          },
+          {
+            "id": "cw-cache",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/GameFileCache.cs"
+          },
+          {
+            "id": "cw-gxt2",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/Gxt2File.cs"
+          },
+          {
+            "id": "cw-rpf",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/RpfFile.cs"
+          },
+          {
+            "id": "cw-ycd",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/YcdFile.cs"
+          },
+          {
+            "id": "depot-legacy-audio",
+            "url": "https://steamdb.info/depot/271593/"
+          },
+          {
+            "id": "depot-legacy-base",
+            "url": "https://steamdb.info/depot/271595/"
+          },
+          {
+            "id": "depot-legacy-exe",
+            "url": "https://steamdb.info/depot/271591/"
+          },
+          {
+            "id": "depot-legacy-update",
+            "url": "https://steamdb.info/depot/271594/"
+          },
+          {
+            "id": "grand-theft-auto-dialogue-study",
+            "url": "https://icaiit.org/proceedings/13th_ICAIIT_5/3-9-ICAIIT_2025_13%285%29.pdf"
+          },
+          {
+            "id": "openiv-mods",
+            "url": "https://openiv.com/?p=1132"
+          },
+          {
+            "id": "openiv-moviesubs",
+            "url": "https://openiv.com/?cat=5%5C"
+          },
+          {
+            "id": "or-modding",
+            "url": "https://openrage.dev/modding/"
+          },
+          {
+            "id": "or-verify",
+            "url": "https://openrage.dev/cli/"
+          },
+          {
+            "id": "or-viewers",
+            "url": "https://openrage.dev/viewers/"
+          },
+          {
+            "id": "rad-tracks",
+            "url": "https://www.radgametools.com/binkhmab.htm"
+          },
+          {
+            "id": "rg-grand-theft-auto-languages",
+            "url": "https://support.rockstargames.com/articles/7CS7PpuQOXQwUfFLigucZw/grand-theft-auto-v-supported-languages"
+          },
+          {
+            "id": "rg-grand-theft-auto-switch",
+            "url": "https://support.rockstargames.com/articles/7iQugdk1wY2PT4x41WwkRL/how-to-change-the-language-in-grand-theft-auto-v"
+          },
+          {
+            "id": "steam-legacy",
+            "url": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/"
+          }
+        ],
+        "title": {
+          "edition": "Legacy",
+          "evidence": {
+            "source": "steam-legacy"
+          },
+          "release_date": "2015-04-14"
+        }
+      },
+      "id": "legacy"
+    },
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "locales": {
+              "en": {
+                "documented_codec_families": [
+                  "mpeg-audio"
+                ],
+                "evidence": {
+                  "corroborating_sources": [
+                    "depot-enhanced-audio",
+                    "steam-enhanced"
+                  ]
+                }
+              }
+            }
+          },
+          "packaging": {
+            "containers": [
+              {
+                "format": "rpf7",
+                "paths": [
+                  "update/update.rpf",
+                  "update/update2.rpf",
+                  "x64/audio/sfx/*.rpf",
+                  "update/x64/dlcpacks/<pack>/dlc.rpf"
+                ]
+              }
+            ],
+            "evidence": {
+              "corroborating_sources": [
+                "cw-rpf",
+                "depot-enhanced-main",
+                "depot-enhanced-audio",
+                "depot-enhanced-dlc"
+              ]
+            }
+          },
+          "subtitles": {
+            "containers": [
+              {
+                "encoding": "utf-8",
+                "evidence": {
+                  "classification": "inference",
+                  "confidence": "documented_unverified",
+                  "corroborating_sources": [
+                    "or-grand-theft-auto"
+                  ],
+                  "source": "cw-cache"
+                },
+                "format": "gxt2",
+                "note": "Discovery pattern. Confirm the active archive and locale folder on the exact build.",
+                "paths": [
+                  "**/data/lang/<locale>_rel.rpf/*.gxt2"
+                ]
+              }
+            ],
+            "evidence": {
+              "corroborating_sources": [
+                "grand-theft-auto-dialogue-study",
+                "steam-enhanced"
+              ]
+            }
+          },
+          "text": {
+            "containers": [
+              {
+                "encoding": "utf-8",
+                "evidence": {
+                  "classification": "inference",
+                  "confidence": "documented_unverified",
+                  "corroborating_sources": [
+                    "or-grand-theft-auto"
+                  ],
+                  "source": "or-verify"
+                },
+                "format": "gxt2",
+                "note": "A documented tooling example for locating the English update table. Confirm that the target Enhanced build uses this copy.",
+                "paths": []
+              },
+              {
+                "encoding": "utf-8",
+                "evidence": {
+                  "classification": "inference",
+                  "confidence": "documented_unverified",
+                  "corroborating_sources": [
+                    "or-grand-theft-auto"
+                  ],
+                  "source": "cw-cache"
+                },
+                "format": "gxt2",
+                "note": "Discovery pattern. Confirm the active archive and locale folder on the exact build.",
+                "paths": [
+                  "**/data/lang/<locale>_rel.rpf/*.gxt2"
+                ]
+              }
+            ],
+            "evidence": {
+              "source": "steam-enhanced"
+            }
+          },
+          "video_with_audio": {
+            "containers": [
+              {
+                "addressing": "Movie member plus embedded audio track ID, if present.",
+                "evidence": {
+                  "classification": "source_backed",
+                  "confidence": "community_reported",
+                  "corroborating_sources": [
+                    "or-grand-theft-auto",
+                    "rad-tracks"
+                  ],
+                  "source": "grand-theft-auto-enhanced-intro"
+                },
+                "file_extension": ".bik",
+                "format": "bink",
+                "note": "A community author reports this startup movie directory for both Grand Theft Auto V editions. Other movie paths and exact Bink revisions remain open.",
+                "paths": [
+                  "update/update.rpf/x64/movies/*.bik"
+                ]
+              }
+            ]
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "corroborating_sources": [
+              "depot-enhanced-main"
+            ],
+            "source": "depot-enhanced-main"
+          },
+          "observed_relative_sizes": [
+            {
+              "displayed_size": "53.23 MiB",
+              "evidence": {
+                "classification": "source_backed",
+                "confidence": "documented_unverified",
+                "source": "depot-enhanced-main"
+              },
+              "note": "Rounded value from the cited public Steam depot listing. Inventory hint only."
+            }
+          ],
+          "required_relative_paths": [
+            "update/update.rpf"
+          ]
+        },
+        "engine": {
+          "evidence": {
+            "source": "openrpf"
+          },
+          "runtime": "rage-gen9"
+        },
+        "language_switching": {
+          "evidence": {
+            "corroborating_sources": [
+              "steam-enhanced",
+              "rg-grand-theft-auto-languages"
+            ]
+          },
+          "routes": {
+            "steam": {
+              "evidence": {
+                "classification": "unverified",
+                "confidence": "unknown"
+              }
+            }
+          }
+        },
+        "mod_injection": {
+          "evidence": {
+            "confidence": "community_reported",
+            "source": "openrpf"
+          },
+          "precedence": {
+            "evidence": {
+              "confidence": "community_reported",
+              "source": "openrpf"
+            }
+          },
+          "strategy": "openrpf_mirrored_archive"
+        },
+        "roundtrip_status": {
+          "audio_voice": {
+            "R0_byte_identical": {
+              "source": "or-viewers"
+            },
+            "R1_same_length": {
+              "source": "or-viewers"
+            },
+            "R2a_shorter": {
+              "source": "or-viewers"
+            },
+            "R2b_equal_struct": {
+              "source": "or-viewers"
+            },
+            "R2c_longer": {
+              "source": "or-viewers"
+            }
+          },
+          "packaging": {
+            "R0_byte_identical": {
+              "source": "openrpf"
+            },
+            "R1_same_length": {
+              "source": "openrpf"
+            },
+            "R2a_shorter": {
+              "source": "openrpf"
+            },
+            "R2b_equal_struct": {
+              "source": "openrpf"
+            },
+            "R2c_longer": {
+              "source": "openrpf"
+            }
+          },
+          "video_with_audio": {
+            "R0_byte_identical": {
+              "source": "or-viewers"
+            },
+            "R1_same_length": {
+              "source": "grand-theft-auto-enhanced-intro"
+            },
+            "R2a_shorter": {
+              "source": "or-viewers"
+            },
+            "R2b_equal_struct": {
+              "source": "or-viewers"
+            },
+            "R2c_longer": {
+              "source": "or-viewers"
+            }
+          }
+        },
+        "source_references": [
+          {
+            "id": "cw-awc",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/AwcFile.cs"
+          },
+          {
+            "id": "cw-cache",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/GameFileCache.cs"
+          },
+          {
+            "id": "cw-gxt2",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/Gxt2File.cs"
+          },
+          {
+            "id": "cw-rpf",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/RpfFile.cs"
+          },
+          {
+            "id": "cw-ycd",
+            "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/YcdFile.cs"
+          },
+          {
+            "id": "depot-enhanced-audio",
+            "url": "https://steamdb.info/depot/3240223/"
+          },
+          {
+            "id": "depot-enhanced-dlc",
+            "url": "https://steamdb.info/depot/3240224/"
+          },
+          {
+            "id": "depot-enhanced-main",
+            "url": "https://steamdb.info/depot/3240225/"
+          },
+          {
+            "id": "grand-theft-auto-dialogue-study",
+            "url": "https://icaiit.org/proceedings/13th_ICAIIT_5/3-9-ICAIIT_2025_13%285%29.pdf"
+          },
+          {
+            "id": "or-modding",
+            "url": "https://openrage.dev/modding/"
+          },
+          {
+            "id": "or-verify",
+            "url": "https://openrage.dev/cli/"
+          },
+          {
+            "id": "or-viewers",
+            "url": "https://openrage.dev/viewers/"
+          },
+          {
+            "id": "rad-tracks",
+            "url": "https://www.radgametools.com/binkhmab.htm"
+          },
+          {
+            "id": "rg-grand-theft-auto-languages",
+            "url": "https://support.rockstargames.com/articles/7CS7PpuQOXQwUfFLigucZw/grand-theft-auto-v-supported-languages"
+          },
+          {
+            "id": "rg-grand-theft-auto-switch",
+            "url": "https://support.rockstargames.com/articles/7iQugdk1wY2PT4x41WwkRL/how-to-change-the-language-in-grand-theft-auto-v"
+          },
+          {
+            "id": "steam-enhanced",
+            "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/?l=english"
+          }
+        ],
+        "title": {
+          "edition": "Enhanced",
+          "evidence": {
+            "source": "steam-enhanced"
+          },
+          "release_date": "2025-03-04"
+        }
+      },
+      "id": "enhanced"
+    },
+    {
+      "assets": {
+        "audio_voice": {
+          "codec": "mpeg-audio",
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "gta_openrage",
+              "gta_enhanced_audio"
+            ]
+          },
+          "locale_path_evidence": [
+            "gta_enhanced_audio"
+          ]
+        }
+      },
+      "build_identity": {
+        "evidence": {
+          "claim_type": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "gta_enhanced_files"
+          ]
+        },
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "negative_guards": [
+          "GTA5.exe"
+        ],
+        "required_relative_paths": [
+          "GTA5_Enhanced.exe",
+          "update/update.rpf"
+        ],
+        "structure_hashes": null,
+        "version_markers": [
+          {
+            "source": "steam-app-id",
+            "value": "3240220"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Separate PC edition released in 2025. RPF7 and release language coverage carry over. Its AWC audio can use MPEG audio."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gta_enhanced",
+          "gta_enhanced_files",
+          "gta_enhanced_audio",
+          "gta_openrage"
+        ]
+      },
+      "id": "pc-enhanced",
+      "stores": [
+        "steam",
+        "rockstar-games-launcher"
+      ]
+    },
+    {
+      "differences": {
+        "note": "Console language settings are the documented entry point. PC paths apply to Windows editions."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gta_switch",
+          "gta_locale"
+        ]
+      },
+      "id": "console-ports"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://support.rockstargames.com/articles/ocorZr1KpQE8WvoHE3gBG/battleye-troubleshooting-for-grand-theft-auto-v"
+      },
+      {
+        "url": "https://store.steampowered.com/app/3240220/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/3240223/apps/"
+      },
+      {
+        "url": "https://steamdb.info/patchnotes/25261616/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/271590/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/271593/"
+      },
+      {
+        "url": "https://steamdb.info/depot/271591/subs/"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/7CS7PpuQOXQwUfFLigucZw/grand-theft-auto-v-supported-languages"
+      },
+      {
+        "url": "https://openrage.dev/gta-v/"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/7iQugdk1wY2PT4x41WwkRL/how-to-change-the-language-in-grand-theft-auto-v"
+      },
+      {
+        "url": "https://openrage.dev/plugins/"
+      },
+      {
+        "url": "https://github.com/dexyfex/CodeWalker/blob/master/CodeWalker.Core/GameFiles/FileTypes/YedFile.cs"
+      },
+      {
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/awc.c"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+      },
+      {
+        "url": "https://rpfview.app/cli"
+      },
+      {
+        "url": "https://openrage.dev/viewers/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rockstar-rage",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": "cw-cache"
+      },
+      "id": "active-archive",
+      "severity": "high",
+      "summary": "Base and patch tables can share a logical name."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": "or-grand-theft-auto"
+      },
+      "id": "edition-mixing",
+      "severity": "high",
+      "summary": "RPF7 identifies the archive family across editions with different resource generations and audio codecs."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": "grand-theft-auto-dialogue-study"
+      },
+      "id": "speech-identity",
+      "severity": "high",
+      "summary": "Text keys, stream IDs and dialogue occurrences can differ."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "source": "rg-grand-theft-auto-switch"
+    },
+    "mechanism": "launcher_or_game_language_utility",
+    "note": "Rockstar's article describes Grand Theft Auto V general. The edition-specific Steam listing identifies English as the sole full-audio language.",
+    "routes": {
+      "epic_games_store": {
+        "control": "Epic Games Launcher Library > Settings > language, then launch."
+      },
+      "rockstar_games_launcher": {
+        "control": "Settings > General > Language, then launch from Games."
+      },
+      "steam": {
+        "evidence": {
+          "source": "rg-grand-theft-auto-switch"
+        }
+      }
+    }
+  },
+  "locales": {
+    "baseline_edition": "pc-legacy",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gta_switch",
+        "gta_locale",
+        "gta_legacy"
+      ]
+    },
+    "independent_text_voice": false,
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Select the game language in Rockstar Games Launcher or the Steam language settings. Rockstar also documents a legacy Windows language selector.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "availability": "offline_structure_only",
+    "dlc_discovery": {
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "community_reported",
+        "source": "cw-cache"
+      },
+      "manifest": "update/update.rpf/common/data/dlclist.xml",
+      "note": "CodeWalker's cache traverses listed DLC packages and builds its own active archive view. Runtime precedence for an individual asset needs an in-game probe.",
+      "package_pattern": "update/x64/dlcpacks/<pack>/dlc.rpf"
+    },
+    "encryption_or_drm": {
+      "encrypted": null,
+      "evidence": {
+        "source": "or-grand-theft-auto"
+      },
+      "note": "Encrypted retail archive variants are documented."
+    },
+    "evidence": {
+      "claim_type": "source_supported",
+      "corroborating_sources": [
+        "or-modding"
+      ],
+      "source_refs": [
+        "gta_battleye",
+        "rage_policy"
+      ]
+    },
+    "loader_needed": true,
+    "non_destructive": null,
+    "path_example": "mods/update/update.rpf",
+    "path_rule": "mods/<original install-relative RPF path>",
+    "precedence": {
+      "evidence": {
+        "classification": "inference",
+        "corroborating_sources": [
+          "cw-cache"
+        ]
+      },
+      "resource_resolution": "The mirrored archive retains the original mount position. Resolve the active base, update or DLC resource separately.",
+      "same_archive": "A matching mirror takes the place of the requested original archive. Without a mirror, the original is used."
+    },
+    "requires_repack": true,
+    "strategy": "not_recommended"
+  },
+  "profile_id": "grand-theft-auto-v-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "source_backed",
+        "note": "OpenRAGE records identical text-table conversion as a component check. The containing retail archive repack remains unverified.",
+        "source": "or-verify",
+        "status": "partial"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "gta_battleye",
+      "url": "https://support.rockstargames.com/articles/ocorZr1KpQE8WvoHE3gBG/battleye-troubleshooting-for-grand-theft-auto-v"
+    },
+    {
+      "id": "gta_enhanced",
+      "url": "https://store.steampowered.com/app/3240220/?l=english"
+    },
+    {
+      "id": "gta_enhanced_audio",
+      "url": "https://steamdb.info/depot/3240223/apps/"
+    },
+    {
+      "id": "gta_enhanced_files",
+      "url": "https://steamdb.info/patchnotes/25261616/"
+    },
+    {
+      "id": "gta_legacy",
+      "url": "https://store.steampowered.com/app/271590/?l=english"
+    },
+    {
+      "id": "gta_legacy_audio",
+      "url": "https://steamdb.info/depot/271593/"
+    },
+    {
+      "id": "gta_legacy_files",
+      "url": "https://steamdb.info/depot/271591/subs/"
+    },
+    {
+      "id": "gta_locale",
+      "url": "https://support.rockstargames.com/articles/7CS7PpuQOXQwUfFLigucZw/grand-theft-auto-v-supported-languages"
+    },
+    {
+      "id": "gta_openrage",
+      "url": "https://openrage.dev/gta-v/"
+    },
+    {
+      "id": "gta_switch",
+      "url": "https://support.rockstargames.com/articles/7iQugdk1wY2PT4x41WwkRL/how-to-change-the-language-in-grand-theft-auto-v"
+    },
+    {
+      "id": "gta_text_example",
+      "url": "https://openrage.dev/plugins/"
+    },
+    {
+      "id": "gta_yed",
+      "url": "https://github.com/dexyfex/CodeWalker/blob/master/CodeWalker.Core/GameFiles/FileTypes/YedFile.cs"
+    },
+    {
+      "id": "rage_awc",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/awc.c"
+    },
+    {
+      "id": "rage_policy",
+      "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+    },
+    {
+      "id": "rage_text",
+      "url": "https://rpfview.app/cli"
+    },
+    {
+      "id": "rage_view",
+      "url": "https://openrage.dev/viewers/"
+    }
+  ],
+  "title": {
+    "display_name": "Grand Theft Auto V",
+    "distribution": "steam",
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified"
+    },
+    "game_id": "grand-theft-auto-v",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam",
+      "rockstar-games-launcher"
+    ]
+  }
+}

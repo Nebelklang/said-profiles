@@ -1,0 +1,74 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "wf-continuity-live-action",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/God_of_War_(TV_series)"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "continuity:live-action-series",
+        "label_en": "Amazon Prime Video Live-Action Continuity",
+        "type": "continuity"
+      },
+      "text_en": "Separate television adaptation continuity by Sony Pictures Television and Amazon MGM Studios under showrunner Ronald D. Moore adapting the Norse Saga across an initial two-season order."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wf-tv-cast-kratos",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.ign.com/tv/god-of-war"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:kratos:live-action",
+        "label_en": "Live-Action Kratos Casting",
+        "type": "voice_cast"
+      },
+      "text_en": "Dave Bautista cast as Kratos in Aug 2026 replacing Ryan Hurst (originally cast Jan 2026) following a torn bicep injury during stunt filming.",
+      "voice_cast": {
+        "en-US:screen-orig": [
+          {
+            "actor": "Dave Bautista",
+            "works": [
+              "gow-tv-series"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wf-tv-cast-supporting",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/God_of_War_(TV_series)"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:gow-tv-series:cast",
+        "label_en": "Live-Action Supporting Cast",
+        "type": "voice_cast"
+      },
+      "text_en": "Announced live-action cast includes Callum Vinson (Atreus), Deborah Ann Woll (Faye), Teresa Palmer (Sif), Island Austin (Thrúd), plus Ólafur Darri Ólafsson, Mandy Patinkin, Ed Skrein, Max Parker, and Louis Cunningham."
+    }
+  ],
+  "layer": {
+    "id": "continuity-live-action-series",
+    "level": "continuity",
+    "parents": [
+      "franchise-god-of-war"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "live-action-series"
+      ],
+      "franchise": "god-of-war"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

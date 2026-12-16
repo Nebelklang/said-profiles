@@ -1,0 +1,301 @@
+{
+  "assets": {
+    "text": {
+      "format": "re-msg"
+    }
+  },
+  "build_identity": {
+    "archives": {
+      "layout_ref": "re-pak-base-patch"
+    },
+    "required_relative_paths": [
+      "OnimushaWotS.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2638890"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "2638891"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": null,
+        "platforms": [
+          "pc-windows"
+        ],
+        "stores": [
+          "epic-games-store"
+        ]
+      },
+      "id": "epic-games-store"
+    },
+    {
+      "differences": {
+        "build_identity": null,
+        "platforms": [
+          "pc-windows"
+        ],
+        "stores": [
+          "microsoft-store"
+        ]
+      },
+      "id": "microsoft-store"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps5",
+          "xbox-series",
+          "switch-2"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claims": {
+      "assets.text.format": {
+        "assessment": "source_backed",
+        "confidence": "community_reported",
+        "sources": [
+          "wots-text"
+        ]
+      },
+      "build_identity": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-win"
+        ]
+      },
+      "editions": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-faq",
+          "wots-epic"
+        ]
+      },
+      "inherits.middleware:wwise": {
+        "assessment": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-win",
+          "re-wwise"
+        ]
+      },
+      "locales.switching": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-faq"
+        ]
+      },
+      "locales.text": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-store",
+          "wots-languages",
+          "wots-epic"
+        ]
+      },
+      "locales.voice": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-languages",
+          "wots-epic"
+        ]
+      },
+      "mod_injection.encryption_or_drm.product": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-languages"
+        ]
+      },
+      "mod_injection.manager_game_key": {
+        "assessment": "source_backed",
+        "confidence": "community_reported",
+        "sources": [
+          "wots-sfx"
+        ]
+      },
+      "mod_injection.strategy": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "fluffy-versions"
+        ]
+      },
+      "title": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wots-store",
+          "wots-engine"
+        ]
+      }
+    },
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "wots-store",
+        "url": "https://store.steampowered.com/app/2638890/"
+      },
+      {
+        "ref": "wots-engine",
+        "url": "https://steamdb.info/tech/Engine/RE_Engine/?max_release=2026-12-31&min_release=2026-01-01"
+      },
+      {
+        "ref": "wots-faq",
+        "url": "https://www.capcom-support.com/hc/en-us/articles/30056041637276-Onimusha-Way-of-the-Sword-Frequently-Asked-Questions"
+      },
+      {
+        "ref": "wots-epic",
+        "url": "https://store.epicgames.com/p/onimusha-way-of-the-sword-3c2acc?lang=en-US"
+      },
+      {
+        "ref": "wots-win",
+        "url": "https://steamdb.info/depot/2638891/manifests/"
+      },
+      {
+        "ref": "wots-languages",
+        "url": "https://store.steampowered.com/api/appdetails?appids=2638890&l=english"
+      },
+      {
+        "ref": "re-wwise",
+        "url": "https://media.gdcvault.com/gdc2017/Presentations/Usami_Ken_The_Sound_of.pdf#page=12"
+      },
+      {
+        "ref": "wots-text",
+        "url": "https://www.nexusmods.com/onimushawayofthesword/mods/349"
+      },
+      {
+        "ref": "fluffy-versions",
+        "url": "https://www.nexusmods.com/site/mods/818?file_id=5051"
+      },
+      {
+        "ref": "wots-sfx",
+        "url": "https://www.nexusmods.com/onimushawayofthesword/mods/394?tab=description"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "independent_text_voice": true,
+      "menu_path": [
+        "Title Menu",
+        "Settings",
+        "Language"
+      ]
+    },
+    "text": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "product": "Denuvo Anti-tamper"
+    },
+    "manager_game_key": "Onimusha5",
+    "strategy": "fluffy_loose_override"
+  },
+  "profile_id": "onimusha-way-of-the-sword-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "fluffy-versions",
+      "url": "https://www.nexusmods.com/site/mods/818?file_id=5051"
+    },
+    {
+      "id": "re-wwise",
+      "url": "https://media.gdcvault.com/gdc2017/Presentations/Usami_Ken_The_Sound_of.pdf#page=12"
+    },
+    {
+      "id": "ref",
+      "url": "https://reframework.praydog.com/"
+    },
+    {
+      "id": "wots-engine",
+      "url": "https://steamdb.info/tech/Engine/RE_Engine/?max_release=2026-12-31&min_release=2026-01-01"
+    },
+    {
+      "id": "wots-epic",
+      "url": "https://store.epicgames.com/p/onimusha-way-of-the-sword-3c2acc?lang=en-US"
+    },
+    {
+      "id": "wots-faq",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/30056041637276-Onimusha-Way-of-the-Sword-Frequently-Asked-Questions"
+    },
+    {
+      "id": "wots-languages",
+      "url": "https://store.steampowered.com/api/appdetails?appids=2638890&l=english"
+    },
+    {
+      "id": "wots-sfx",
+      "url": "https://www.nexusmods.com/onimushawayofthesword/mods/394?tab=description"
+    },
+    {
+      "id": "wots-store",
+      "url": "https://store.steampowered.com/app/2638890/"
+    },
+    {
+      "id": "wots-text",
+      "url": "https://www.nexusmods.com/onimushawayofthesword/mods/349"
+    },
+    {
+      "id": "wots-win",
+      "url": "https://steamdb.info/depot/2638891/manifests/"
+    }
+  ],
+  "title": {
+    "display_name": "Onimusha: Way of the Sword",
+    "game_id": "onimusha-way-of-the-sword",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ]
+  }
+}

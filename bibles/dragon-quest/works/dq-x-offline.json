@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dq-x-offline-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1358750",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dq-x-offline-steam-1358750",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dq-x-offline"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1358750/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dq-x-offline-steam-1358750",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-x-offline-fact-world",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-x-offline"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1358750/?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "world",
+        "type": "term"
+      },
+      "text_en": "Five continents and several islands make up アストルティア."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-x-offline-fact-travel",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-x-offline"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1358750/?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "travel",
+        "type": "term"
+      },
+      "text_en": "The protagonist meets companions while traveling among five peoples."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-x-offline-fact-edition",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-x-offline"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1358750/?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "edition",
+        "type": "term"
+      },
+      "text_en": "The offline adaptation adds episodes absent from the online game."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dq-x-offline",
+    "level": "work",
+    "parents": [
+      "dq-x-offline-setting",
+      "dq-x-offline-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1358750/?l=japanese"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dq-x-offline-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dq-x-offline-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1358750/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dragon Quest X Offline (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dragon-quest"
+    ],
+    "id": "dq-x-offline",
+    "lines": [
+      "dq-x-offline-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1358750/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1358750/?l=japanese"
+    },
+    "status": "confirmed",
+    "title_en": "Dragon Quest X Offline",
+    "year": 2022
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "kakarot-trunks-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1144582",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-kakarot-trunks-steam-1144582",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "kakarot-trunks"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1144582/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-kakarot-trunks-steam-1144582",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-trunks-fact-branch",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-trunks"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1144582/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "branch",
+        "type": "term"
+      },
+      "text_en": "Goku has already died of a heart virus in this scenario."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-trunks-fact-partners",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-trunks"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1144582/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "partners",
+        "type": "term"
+      },
+      "text_en": "Trunks and Gohan continue defending their world after the android attacks."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "kakarot-trunks",
+    "level": "work",
+    "parents": [
+      "kakarot-trunks-setting",
+      "kakarot-trunks-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1144582/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "kakarot-trunks-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "kakarot-trunks-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1144582/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "kakarot",
+    "franchises": [
+      "dragon-ball"
+    ],
+    "id": "kakarot-trunks",
+    "lines": [
+      "kakarot-trunks-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1144582/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1144582/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "KAKAROT - TRUNKS - THE WARRIOR OF HOPE",
+    "work_type": "story_expansion",
+    "year": 2021
+  }
+}

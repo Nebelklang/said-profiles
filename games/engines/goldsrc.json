@@ -1,0 +1,67 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": [
+        "engine:goldsrc"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/twhl-community/halflife-unified-sdk/blob/master/BUILDING.md"
+        ]
+      },
+      "id": "goldsrc-mod-project",
+      "summary": "A GoldSrc mod can have its own game directory and liblist.gam. The Half-Life Unified SDK documents that project convention."
+    },
+    {
+      "applies_to": [
+        "engine:goldsrc"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/ValveSoftware/halflife/master/dlls/sound.cpp"
+        ]
+      },
+      "id": "goldsrc-sentence-lookup",
+      "summary": "The Half-Life SDK reads plain-text sound/sentences.txt from the active game path. Sentence events resolve named entries and may schedule word-level sound samples."
+    },
+    {
+      "applies_to": [
+        "engine:goldsrc"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/ValveSoftware/halflife/blob/master/cl_dll/StudioModelRenderer.cpp"
+        ]
+      },
+      "id": "goldsrc-studio-mouth",
+      "summary": "The studio model renderer passes mouth-open state into bone-controller evaluation. This is a model controller with no implied external phoneme file."
+    },
+    {
+      "applies_to": [
+        "engine:goldsrc",
+        "engine:source",
+        "engine:source-2"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2",
+          "https://partner.steamgames.com/doc/store/application/depots",
+          "https://partner.steamgames.com/doc/store/localization/languages"
+        ]
+      },
+      "id": "steam-per-game-language",
+      "summary": "Steam Library per-game language selection can change content delivery. Language-specific depots and mount precedence are independent of UI, subtitle and full-audio checkmarks."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "goldsrc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

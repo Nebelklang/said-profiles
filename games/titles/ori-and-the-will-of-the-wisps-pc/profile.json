@@ -1,0 +1,295 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "ori_cast",
+          "ori_depot",
+          "ori_dev"
+        ]
+      },
+      "format": "Wwise .bnk and numeric .wem (general audio)",
+      "note": "This is the shipped general Wwise root. The voice-event subset, its locale grouping and media codec are unestablished.",
+      "paths": [
+        "oriwotw_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "ori_runtime"
+        ]
+      },
+      "note": "The community randomizer exposes a runtime message-provider interface."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ori_depot",
+        "store_1057090"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "oriwotw.exe",
+      "oriwotw_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/Init.bnk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1057090"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "1057091"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ori_depot",
+        "ori_dev",
+        "ori_lang"
+      ]
+    },
+    "runtime": "il2cpp"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.tensionstudios.net/462/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1057091/"
+      },
+      {
+        "url": "https://mixabit.llc/work/ori-wisps/"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ori-community/wotw-rando-client/main/projects/Modloader/app/methods/LanguageChanger.h"
+      },
+      {
+        "url": "https://github.com/ori-community/wotw-rando-client/blob/main/projects/Core/api/system/message_provider.h"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1057090/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ori_dev"
+        ]
+      },
+      "id": "original-game-backend",
+      "summary": "The sequel's audio engineer documents a move from stock Unity audio to Wwise."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "ori_lang"
+      ]
+    },
+    "mechanism": "The retail bindings expose a LanguageChanger and language options; the menu label and persistence are unestablished."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1057090"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1057090"
+        ]
+      },
+      "voice": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "store_full_audio": [],
+    "switching": "The retail bindings expose a LanguageChanger and language options; the menu label and persistence are unestablished.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "zh-Hant",
+      "tr"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "ori_runtime"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "The Ori community randomizer demonstrates runtime message providers for mod text. A general replacement hook for vanilla localized strings is unconfirmed."
+  },
+  "profile_id": "ori-and-the-will-of-the-wisps-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ori_cast",
+      "url": "https://www.tensionstudios.net/462/"
+    },
+    {
+      "id": "ori_depot",
+      "url": "https://steamdb.info/depot/1057091/"
+    },
+    {
+      "id": "ori_dev",
+      "url": "https://mixabit.llc/work/ori-wisps/"
+    },
+    {
+      "id": "ori_lang",
+      "url": "https://raw.githubusercontent.com/ori-community/wotw-rando-client/main/projects/Modloader/app/methods/LanguageChanger.h"
+    },
+    {
+      "id": "ori_runtime",
+      "url": "https://github.com/ori-community/wotw-rando-client/blob/main/projects/Core/api/system/message_provider.h"
+    },
+    {
+      "id": "store_1057090",
+      "url": "https://store.steampowered.com/app/1057090/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Ori and the Will of the Wisps",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ori_depot",
+        "store_1057090"
+      ]
+    },
+    "game_id": "ori-and-the-will-of-the-wisps",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

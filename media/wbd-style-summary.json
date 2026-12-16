@@ -1,0 +1,83 @@
+{
+  "category": "timed_text_delivery_rules",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "wbd-lines",
+        "scope": "WBD timed-text ingest",
+        "sources": [
+          "https://partnerhub.warnermedia.com/ingest-specifications/component-delivery/subtitles-cc"
+        ],
+        "value": {
+          "exception_max_lines": 3,
+          "ordinary_max_lines": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "wbd-counts",
+        "scope": "WBD generic ingest limits",
+        "sources": [
+          "https://partnerhub.warnermedia.com/ingest-specifications/component-delivery/subtitles-cc"
+        ],
+        "value": {
+          "caption_max": 32,
+          "subtitle_max": 42,
+          "subtitle_preferred": 34
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "wbd-timing",
+        "scope": "WBD ingest",
+        "sources": [
+          "https://partnerhub.warnermedia.com/ingest-specifications/component-delivery/subtitles-cc"
+        ],
+        "value": {
+          "minimum_seconds": 1,
+          "synchronization_tolerance_frames": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "wbd-rosetta-languages",
+        "scope": "Selected IMSC Rosetta table rows",
+        "sources": [
+          "https://partnerhub.warnermedia.com/ingest-specifications/component-delivery/subtitles-cc"
+        ],
+        "value": {
+          "English_and_German": {
+            "characters": 42,
+            "max_rows": 3
+          },
+          "Korean": {
+            "characters": 20,
+            "max_rows": 2
+          },
+          "Thai": {
+            "characters": 32,
+            "max_rows": 2
+          }
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "wbd-rosetta-version",
+        "scope": "WBD IMSC Rosetta deliverables",
+        "sources": [
+          "https://partnerhub.warnermedia.com/ingest-specifications/component-delivery/subtitles-cc"
+        ],
+        "value": {
+          "cited_imsc_version": "1.2"
+        }
+      }
+    ]
+  },
+  "format_id": "wbd-style-summary",
+  "name": "Warner Bros. Discovery: supply-chain ingest summary",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://partnerhub.warnermedia.com/ingest-specifications/component-delivery/subtitles-cc"
+  ]
+}

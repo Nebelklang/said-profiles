@@ -1,0 +1,269 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive": "FFXII_TZA.vbf",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff12-vbf",
+          "ff12-voice"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "vpc",
+          "member_paths": [
+            "ps2data/plan_master/*.vpc"
+          ]
+        },
+        "ja": {
+          "container": "vpcjp",
+          "member_paths": [
+            "ps2data/plan_master/*.vpcjp"
+          ]
+        }
+      }
+    },
+    "subtitles": {
+      "available": true,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff12-steam"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff12-vbf",
+              "ff12-trans"
+            ]
+          },
+          "format": "vbf",
+          "member_directory": "ps2data/",
+          "paths": [
+            "FFXII_TZA.vbf"
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "community_reported",
+            "sources": [
+              "ff12-text"
+            ]
+          },
+          "format": "EBP2 and HDAT"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff12-vbf",
+          "ff12-trans"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff12-depot",
+        "ff12-vbf"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FFXII_TZA.vbf",
+      "x64/FFXII_TZA.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "595520"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "595521"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-depot",
+        "url": "https://steamdb.info/depot/595521/"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ff12-lang",
+        "url": "https://steamcommunity.com/app/595520/discussions/0/2269195350128172068/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-notices",
+        "url": "https://www.jp.square-enix.com/ff12_tza/license.html"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-overlay",
+        "url": "https://www.nexusmods.com/finalfantasy12/mods/170"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-phyre",
+        "url": "https://www.nexusmods.com/finalfantasy12/mods/288"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-steam",
+        "url": "https://store.steampowered.com/app/595520/?l=english"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ff12-text",
+        "url": "https://steamcommunity.com/app/595520/discussions/0/1700541698690214622/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-trans",
+        "url": "https://www.nexusmods.com/finalfantasy12/mods/559"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-vbf",
+        "url": "https://www.nexusmods.com/finalfantasy12/mods/3?tab=description"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff12-voice",
+        "url": "https://www.nexusmods.com/finalfantasy12/mods/88?tab=description"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:phyreengine"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff12-voice"
+        ]
+      },
+      "id": "vpc-replacement-crash",
+      "summary": "Sounds of Ivalice reports crashes with direct VPC/VPCJP replacements."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff12-steam"
+      ]
+    },
+    "independent_text_voice": true,
+    "switching": "in-game voice setting",
+    "switching_evidence": {
+      "confidence": "community_reported",
+      "sources": [
+        "ff12-lang"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff12-overlay",
+        "ff12-trans"
+      ]
+    },
+    "non_destructive": true,
+    "paths": [
+      "mods/deploy/ff12data/ps2data/"
+    ],
+    "requires_repack": false,
+    "scope": "documented localization overlay",
+    "strategy": "External File Loader loose-file overlay"
+  },
+  "profile_id": "final-fantasy-xii-the-zodiac-age-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff12-depot",
+      "url": "https://steamdb.info/depot/595521/"
+    },
+    {
+      "id": "ff12-lang",
+      "url": "https://steamcommunity.com/app/595520/discussions/0/2269195350128172068/"
+    },
+    {
+      "id": "ff12-notices",
+      "url": "https://www.jp.square-enix.com/ff12_tza/license.html"
+    },
+    {
+      "id": "ff12-overlay",
+      "url": "https://www.nexusmods.com/finalfantasy12/mods/170"
+    },
+    {
+      "id": "ff12-phyre",
+      "url": "https://www.nexusmods.com/finalfantasy12/mods/288"
+    },
+    {
+      "id": "ff12-steam",
+      "url": "https://store.steampowered.com/app/595520/?l=english"
+    },
+    {
+      "id": "ff12-text",
+      "url": "https://steamcommunity.com/app/595520/discussions/0/1700541698690214622/"
+    },
+    {
+      "id": "ff12-trans",
+      "url": "https://www.nexusmods.com/finalfantasy12/mods/559"
+    },
+    {
+      "id": "ff12-vbf",
+      "url": "https://www.nexusmods.com/finalfantasy12/mods/3?tab=description"
+    },
+    {
+      "id": "ff12-voice",
+      "url": "https://www.nexusmods.com/finalfantasy12/mods/88?tab=description"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy XII The Zodiac Age",
+    "game_id": "final-fantasy-xii-the-zodiac-age",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

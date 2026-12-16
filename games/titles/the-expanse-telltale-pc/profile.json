@@ -1,0 +1,238 @@
+{
+  "assets": {
+    "package_archives": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-1708011"
+        ]
+      },
+      "io_store_paths": [
+        "Artemis/Content/Paks/global.utoc",
+        "Artemis/Content/Paks/global.ucas",
+        "Artemis/Content/Paks/pakchunk0-WindowsNoEditor.utoc",
+        "Artemis/Content/Paks/pakchunk0-WindowsNoEditor.ucas"
+      ],
+      "io_store_patterns": [
+        "Artemis/Content/Paks/pakchunk[0-5]-WindowsNoEditor.utoc",
+        "Artemis/Content/Paks/pakchunk[0-5]-WindowsNoEditor.ucas"
+      ],
+      "optional_chunk_paths": [
+        "Artemis/Content/Paks/pakchunk5optional-WindowsNoEditor.utoc",
+        "Artemis/Content/Paks/pakchunk5optional-WindowsNoEditor.ucas"
+      ],
+      "pak_paths": [
+        "Artemis/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "pattern_evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-1708011"
+        ]
+      },
+      "scope": "base_examples"
+    },
+    "video_with_audio": {
+      "evidence": {
+        "classification": "source_supported",
+        "refs": [
+          "depot-1708011"
+        ]
+      },
+      "format": "mp4",
+      "paths": [
+        "Artemis/Content/Movies/loading.mp4"
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Artemis.exe",
+      "Artemis/Binaries/Win64/Artemis-Win64-Shipping.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steam-1708010",
+        "source": "steam-app",
+        "value": "1708010"
+      },
+      {
+        "evidence": "depot-1708011",
+        "source": "steam-windows-depot",
+        "value": "1708011"
+      },
+      {
+        "evidence": "depot-1708011",
+        "source": "steam-build",
+        "value": "12659259"
+      },
+      {
+        "depot_id": 1708011,
+        "evidence": "depot-1708011",
+        "source": "steam-depot-manifest",
+        "value": "6762693245750784858"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Additional playable episode. Same Steam language table."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "telltale-expanse-faq",
+          "steam-2632830"
+        ]
+      },
+      "id": "deluxe-archangel",
+      "kind": "dlc",
+      "version_markers": [
+        {
+          "evidence": "steam-2632830",
+          "source": "steam-app",
+          "value": "2632830"
+        }
+      ]
+    },
+    {
+      "differences": {
+        "kind": "console_edition_hint",
+        "platforms": [
+          "ps4",
+          "ps5",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "telltale-expanse-faq"
+        ]
+      },
+      "id": "console-release"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "engine": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "refs": [
+        "depots-1708010",
+        "depot-1708011"
+      ]
+    },
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-1708010",
+        "depot-1708011",
+        "telltale-expanse-faq",
+        "epic-expanse",
+        "depots-1708010"
+      ]
+    },
+    "middleware": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "depots-1708010"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-1708011",
+        "url": "https://steamdb.info/depot/1708011/"
+      },
+      {
+        "ref": "depots-1708010",
+        "url": "https://steamdb.info/app/1708010/depots/"
+      },
+      {
+        "ref": "epic-expanse",
+        "url": "https://store.epicgames.com/en-US/p/the-expanse-a-telltale-series"
+      },
+      {
+        "ref": "expanse-voice-pak-mod",
+        "url": "https://www.nexusmods.com/theexpanseatelltaleseries/mods/5?tab=description"
+      },
+      {
+        "ref": "steam-1708010",
+        "url": "https://store.steampowered.com/app/1708010/?l=english"
+      },
+      {
+        "ref": "steam-2632830",
+        "url": "https://store.steampowered.com/app/2632830/?l=english"
+      },
+      {
+        "ref": "telltale-expanse-faq",
+        "url": "https://www.telltale.com/games/the-expanse/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steam-1708010",
+        "telltale-expanse-faq",
+        "epic-expanse"
+      ]
+    },
+    "german": "subtitles_only",
+    "subtitles": "same_as_text",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "community_reported",
+      "refs": [
+        "expanse-voice-pak-mod"
+      ]
+    },
+    "path": "Artemis/Content/Paks/~mods/",
+    "strategy": "drop_in_pak_overlay"
+  },
+  "profile_id": "the-expanse-telltale-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "The Expanse: A Telltale Series",
+    "game_id": "the-expanse-telltale",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "epic",
+      "steam"
+    ]
+  }
+}

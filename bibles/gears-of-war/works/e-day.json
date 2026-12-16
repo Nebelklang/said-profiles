@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "e-day-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3010850",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-e-day-steam-3010850",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "e-day"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3010850/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-e-day-steam-3010850",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "e-day-fact-interval",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "e-day"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3010850/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "interval",
+        "type": "term"
+      },
+      "text_en": "The story takes place fourteen years before the first game."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "e-day-fact-event",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "e-day"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3010850/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "event",
+        "type": "term"
+      },
+      "text_en": "Marcus and Dominic witness the first emergence of the Locust Horde."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "e-day",
+    "level": "work",
+    "parents": [
+      "e-day-setting",
+      "e-day-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3010850/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "e-day-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "e-day-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3010850/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Gears of War: E-Day (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "gears-of-war"
+    ],
+    "id": "e-day",
+    "lines": [
+      "e-day-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3010850/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3010850/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Gears of War: E-Day",
+    "year": 2026
+  }
+}

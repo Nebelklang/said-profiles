@@ -1,0 +1,314 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Wwise sound-set file IDs/names; the community additionally reports a Sound.json mapping.",
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "wr_audio",
+          "wr_nexus",
+          "wr_tool"
+        ]
+      },
+      "format": "Wwise SoundBanks",
+      "locales": {
+        "en": {
+          "container": ".bnk",
+          "evidence_refs": [
+            "wr_audio"
+          ],
+          "paths": [
+            "Wrath_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows"
+          ]
+        }
+      },
+      "mapping_path": "Wrath_Data/StreamingAssets/Localization/Sound.json"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "container_ref": "assets.text",
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "wr_path"
+        ]
+      },
+      "note": "Dialogue text is reported in the localization JSON; a distinct timed subtitle store is unestablished."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "JSON (retail path reported)",
+          "paths": [
+            "Wrath_Data/StreamingAssets/Localization/enGB.json"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "wr_path"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store_1184370",
+        "wr_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1184370"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "1184372"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "wr_depot",
+        "wr_nexus",
+        "wr_template",
+        "wr_tool"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1184370/?l=english"
+      },
+      {
+        "url": "https://rpghq.org/forums/viewtopic.php?start=120&t=2191"
+      },
+      {
+        "url": "https://steamdb.info/depot/1184372/"
+      },
+      {
+        "url": "https://www.nexusmods.com/pathfinderwrathoftherighteous/articles/4"
+      },
+      {
+        "url": "https://www.reddit.com/r/Pathfinder_Kingmaker/comments/1cll8wp/"
+      },
+      {
+        "url": "https://github.com/OwlcatOpenSource/WrathModificationTemplate"
+      },
+      {
+        "url": "https://github.com/edwardr/owlcat-soundbank-data-extractor"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "wr_template"
+        ]
+      },
+      "id": "locale-fallback",
+      "summary": "Owlcat documents enGB fallback for missing mod locales. Template locale examples and current store coverage differ."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "unverified",
+      "confidence": "unknown",
+      "source_refs": []
+    },
+    "mechanism": null
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1184370"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1184370"
+        ]
+      },
+      "voice": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1184370"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ru",
+      "zh-Hans",
+      "it",
+      "pt-BR"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "wr_template"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "Use Owlcat's Modification Template: place UTF-8 locale JSON in the mod's Localization directory; string GUIDs address additions and overrides."
+  },
+  "profile_id": "pathfinder-wrath-of-the-righteous-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store_1184370",
+      "url": "https://store.steampowered.com/app/1184370/?l=english"
+    },
+    {
+      "id": "wr_audio",
+      "url": "https://rpghq.org/forums/viewtopic.php?start=120&t=2191"
+    },
+    {
+      "id": "wr_depot",
+      "url": "https://steamdb.info/depot/1184372/"
+    },
+    {
+      "id": "wr_nexus",
+      "url": "https://www.nexusmods.com/pathfinderwrathoftherighteous/articles/4"
+    },
+    {
+      "id": "wr_path",
+      "url": "https://www.reddit.com/r/Pathfinder_Kingmaker/comments/1cll8wp/"
+    },
+    {
+      "id": "wr_template",
+      "url": "https://github.com/OwlcatOpenSource/WrathModificationTemplate"
+    },
+    {
+      "id": "wr_tool",
+      "url": "https://github.com/edwardr/owlcat-soundbank-data-extractor"
+    }
+  ],
+  "title": {
+    "display_name": "Pathfinder: Wrath of the Righteous",
+    "edition": "Enhanced Edition",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store_1184370",
+        "wr_depot"
+      ]
+    },
+    "game_id": "pathfinder-wrath-of-the-righteous",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "Wwise WEM in TIGER",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "shadow-tool",
+          "depot-shadow"
+        ]
+      },
+      "note": "The mod tool documents Shadow's WEM authoring. A localized voice bank map and retail codec remain unverified."
+    },
+    "subtitles": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "unknown",
+        "source_refs": [
+          "shadow-tool",
+          "shadow-locals"
+        ]
+      },
+      "note": "The reboot tool lists subtitle support in locals.bin; the separate locals.bin guide excludes subtitles. Subtitle table coverage remains unverified."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "locals.bin in TIGER",
+          "paths": [
+            "bigfile.000.tiger"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "shadow-tool",
+          "depot-shadow"
+        ]
+      },
+      "note": "The listed path is the first TIGER archive segment."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "Bink",
+          "paths": [
+            "movies/pc/000_000_000_Logos.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-shadow"
+        ]
+      },
+      "note": "This is a stock movie example. Audio stream availability and localized cinematic paths remain unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-shadow"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "bigfile.000.tiger",
+      "game.specmasks.toc"
+    ],
+    "store_app_id": "750920"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/750921/"
+      },
+      {
+        "url": "https://tombraidermodding.com/guide/how-to-edit-localsbin"
+      },
+      {
+        "url": "https://github.com/arcusmaximus/TrRebootModTools/blob/main/Documentation.md"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://store.steampowered.com/app/750920/?l=english&cc=us"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:foundation",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "shadow-tool",
+          "shadow-locals"
+        ]
+      },
+      "id": "subtitle-source-conflict",
+      "severity": "medium",
+      "summary": "Maintainer documentation and the separate locals.bin guide differ on subtitle coverage."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-shadowTombRaider"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ar"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ar"
+    ],
+    "switching": "Use the Steam game Language property when exposed for this PC build. Exact in-game controls are unverified.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-language"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ar"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ar"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "shadow-tool"
+      ]
+    },
+    "note": "The manager takes modified files in their original virtual paths and can uninstall its own mods. Localization payload behaviour on the current build was untested.",
+    "strategy": "tr_reboot_mod_manager"
+  },
+  "profile_id": "shadow-of-the-tomb-raider-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-shadow",
+      "url": "https://steamdb.info/depot/750921/"
+    },
+    {
+      "id": "shadow-locals",
+      "url": "https://tombraidermodding.com/guide/how-to-edit-localsbin"
+    },
+    {
+      "id": "shadow-tool",
+      "url": "https://github.com/arcusmaximus/TrRebootModTools/blob/main/Documentation.md"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "steam-shadowTombRaider",
+      "url": "https://store.steampowered.com/app/750920/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Shadow of the Tomb Raider",
+    "edition": "Definitive Edition (Steam Windows)",
+    "game_id": "shadow-of-the-tomb-raider",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "source_refs": [
+      "steam-shadowTombRaider"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "pebberley-island-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1003310",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-pebberley-island-steam-1003310",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "pebberley-island"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1003310/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-pebberley-island-steam-1003310",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "pebberley-island-fact-sponsor",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "pebberley-island"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1003310/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sponsor",
+        "type": "term"
+      },
+      "text_en": "Wigbert Silverbottom founded the coastal hospital at Pebberley Reef."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "pebberley-island-fact-route",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "pebberley-island"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1003310/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "route",
+        "type": "term"
+      },
+      "text_en": "The search for eternal youth leads from the reef through Overgrowth to Topless Mountain."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "pebberley-island-fact-expansion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "pebberley-island"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1003310/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "expansion",
+        "type": "term"
+      },
+      "text_en": "The expedition must clear space for a hospital in Overgrowth."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "pebberley-island",
+    "level": "work",
+    "parents": [
+      "pebberley-island-setting",
+      "pebberley-island-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1003310/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "pebberley-island-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "pebberley-island-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1003310/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Two Point Hospital: Pebberley Island (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "two-point-hospital",
+    "franchises": [
+      "two-point"
+    ],
+    "id": "pebberley-island",
+    "lines": [
+      "pebberley-island-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1003310/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1003310/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Two Point Hospital: Pebberley Island",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

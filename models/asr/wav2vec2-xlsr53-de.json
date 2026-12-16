@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "de"
+        ],
+        "namespace": "locale_or_language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-german"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Common Voice test",
+        "metric": "wer_pct",
+        "values": {
+          "de": 12.06
+        }
+      },
+      "id": "quality-1",
+      "source": [
+        {
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-german"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Common Voice test",
+        "metric": "cer_pct",
+        "values": {
+          "de": 2.92
+        }
+      },
+      "id": "quality-2",
+      "source": [
+        {
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-german"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "wav2vec2-xlsr53-de",
+  "schema": "said.model.registry.v1"
+}

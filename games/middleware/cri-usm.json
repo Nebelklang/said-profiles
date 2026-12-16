@@ -1,0 +1,83 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": {
+        "scope": "CRI Sofdec middleware"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.criware.cn/sdk_manual/SOFDEC_pc/contents/usr_cmew.html"
+        ]
+      },
+      "id": "cri-usm-track-layout",
+      "summary": "Sofdec supports multiple audio tracks in one movie. A given movie's locale-to-track mapping requires title and asset evidence."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://game.criware.jp/manual/unity_plugin_en/latest/contents/cri4u_samples_crimana_basic_scene08.html",
+          "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_overview.html"
+        ]
+      },
+      "id": "sofdec-multilingual-video",
+      "summary": "Sofdec USM can contain selectable audio tracks. Map track indices and routing per file for a localization profile."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_overview.html"
+        ]
+      },
+      "id": "cri-sofdec-tracks",
+      "parents": [
+        "middleware:cri-usm"
+      ],
+      "summary": "Sofdec supports multilingual audio and subtitles."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://game.criware.jp/manual/ue_pluginv2_en/latest/md__manuals_2_sofdec_2_mana_asset_reference_2_mana_asset_reference_8_i_n_t.html"
+        ]
+      },
+      "id": "sofdec-track-layout",
+      "summary": "Sofdec/Mana exposes movie audio, video and subtitle tracks independently. Resolve the file track layout and selected audio route per title."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_overview.html"
+        ]
+      },
+      "id": "sofdec-video-audio",
+      "summary": "CRI Sofdec supports movie playback with audio. Per-title USM payload and channel or language selection need separate evidence."
+    },
+    {
+      "display_name": "CRI USM",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://steamdb.info/depot/292031/"
+        ]
+      },
+      "id": "usm-movie-members",
+      "scope": "Observation scoped to that depot. Embedded audio and video track parameters remain title-specific.",
+      "summary": "The Witcher 3 PC base depot contains USM movie files alongside the regular game assets."
+    }
+  ],
+  "format_bundle": "middleware:cri-middleware",
+  "kind": "middleware",
+  "profile_id": "cri-usm",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

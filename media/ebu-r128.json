@@ -1,0 +1,92 @@
+{
+  "category": "loudness_measurement",
+  "facts": {
+    "fields": {
+      "additional_metric": "Loudness Range",
+      "delivery": "EBU broadcast",
+      "exception": "target impractical (e.g. live)",
+      "exception_tolerance_lu": 1,
+      "max_true_peak_dbtp_linear_production": -1,
+      "method": "ITU-R BS.1770 with level gate",
+      "metric": "Programme Loudness",
+      "qc_measurement_tolerance_lu": 0.2,
+      "relative_gate_lu": -10,
+      "target_lufs": -23
+    },
+    "measurement": "integrated_programme_loudness",
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "target",
+        "sources": [
+          "https://tech.ebu.ch/docs/r/r128.pdf"
+        ],
+        "value": {
+          "target_lufs": -23.0
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "qc-tolerance",
+        "sources": [
+          "https://tech.ebu.ch/docs/r/r128.pdf"
+        ],
+        "value": {
+          "measurement_tolerance_lu": 0.2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "live",
+        "sources": [
+          "https://tech.ebu.ch/docs/r/r128.pdf"
+        ],
+        "value": {
+          "tolerance_lu": 1.0
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "peak",
+        "sources": [
+          "https://tech.ebu.ch/docs/r/r128.pdf"
+        ],
+        "value": {
+          "maximum_dbtp": -1,
+          "meter_tolerance_db": 0.3
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "windows",
+        "sources": [
+          "https://tech.ebu.ch/docs/tech/tech3341.pdf"
+        ],
+        "value": {
+          "momentary_s": 0.4,
+          "short_term_s": 3
+        }
+      }
+    ],
+    "time_base": {
+      "window": "programme"
+    }
+  },
+  "format_id": "ebu-r128",
+  "name": "EBU R 128 programme loudness and streaming context",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://ffmpeg.org/ffmpeg-filters.html#ebur128",
+    "https://tech.ebu.ch/docs/r/r128.pdf",
+    "https://tech.ebu.ch/docs/r/r128s2.pdf",
+    "https://tech.ebu.ch/docs/tech/tech3341.pdf",
+    "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+    "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+    "https://www.ffmpeg.org/doxygen/trunk/f__ebur128_8c_source.html"
+  ],
+  "spec": {
+    "owner": "EBU",
+    "url": "https://tech.ebu.ch/docs/r/r128.pdf",
+    "version": "R 128 version 5.0 (2023-11)"
+  }
+}

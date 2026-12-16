@@ -1,0 +1,275 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "alice-content"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "ue3-upk",
+          "paths": [
+            "AliceGame/CookedPC/Maps/Chapters/**/*_LOC_DEU.upk"
+          ]
+        },
+        "en-US": {
+          "container": "ue3-upk",
+          "paths": [
+            "AliceGame/CookedPC/Maps/Chapters/**/*_LOC_INT.upk"
+          ]
+        },
+        "es-ES": {
+          "container": "ue3-upk",
+          "paths": [
+            "AliceGame/CookedPC/Maps/Chapters/**/*_LOC_ESN.upk"
+          ]
+        },
+        "fr-FR": {
+          "container": "ue3-upk",
+          "paths": [
+            "AliceGame/CookedPC/Maps/Chapters/**/*_LOC_FRA.upk"
+          ]
+        },
+        "it-IT": {
+          "container": "ue3-upk",
+          "paths": [
+            "AliceGame/CookedPC/Maps/Chapters/**/*_LOC_ITA.upk"
+          ]
+        }
+      },
+      "note": "Candidate localized map-package families include locale-suffixed *_S and *Sound* UPKs in chapter folders. The media export binding and complete speech inventory need retail validation."
+    },
+    "subtitles": {
+      "associated_timing_sidecars": [
+        {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "alice-content"
+            ]
+          },
+          "paired_with": "AliceGame/Movies/*.bik",
+          "paths": [
+            "AliceGame/Movies/*.txt"
+          ]
+        }
+      ],
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "AliceGame/Localization/INT/Subtitles.int",
+            "AliceGame/Localization/INT/VO_*.int",
+            "AliceGame/Localization/DEU/Subtitles.deu",
+            "AliceGame/Localization/DEU/VO_*.deu"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "alice-content"
+        ]
+      },
+      "note": "Subtitle and VO text families are visible by filename. The runtime binding of each family remains unresolved."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "AliceGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "alice-content"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "es-ES": "ESN",
+        "fr-FR": "FRA",
+        "it-IT": "ITA",
+        "ja-JP": "JPN"
+      },
+      "note": "The game and UI tables sit beside Subtitles and VO_ localization files."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "AliceGame/Movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "alice-content"
+        ]
+      },
+      "note": "Paired .txt names occur in the movie directory. Per-file audio maps are unresolved."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "alice-content"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win32/AliceMadnessReturns.exe",
+      "AliceGame/CookedPC/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "19680"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Baseline Windows release. Profiles the sequel's AliceGame tree."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "alice-store",
+          "alice-content"
+        ]
+      },
+      "id": "steam-windows"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/19681/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/19680/?l=english"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "alice-content"
+        ]
+      },
+      "id": "alice-vo-text-family",
+      "severity": "medium",
+      "summary": "VO_ files in AliceGame/Localization are the loose text family. The cooked localized package candidates are in a different tree."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "alice-store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "alice-store"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ja-JP"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "profile_id": "alice-madness-returns-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Alice: Madness Returns",
+    "game_id": "alice-madness-returns",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2011,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "keywe-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1242980",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-keywe-steam-1242980",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "keywe"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1242980/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-keywe-steam-1242980",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "keywe-fact-jeff",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "keywe"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/keywe/9mvkzj414szx"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "jeff",
+        "type": "term"
+      },
+      "text_en": "Jeff and Debra are newly hired kiwis at Bungalowborn."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "keywe-fact-debra",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "keywe"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/keywe/9mvkzj414szx"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "debra",
+        "type": "term"
+      },
+      "text_en": "The two birds cooperate to keep deliveries on schedule."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "keywe-fact-office",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "keywe"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/keywe/9mvkzj414szx"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "office",
+        "type": "term"
+      },
+      "text_en": "The station includes an intake depot and a telegraph desk."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "keywe",
+    "level": "work",
+    "parents": [
+      "keywe-setting",
+      "keywe-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1242980/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "keywe-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "keywe-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1242980/"
+        },
+        "status": "confirmed",
+        "title_en": "KeyWe (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "keywe"
+    ],
+    "id": "keywe",
+    "lines": [
+      "keywe-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1242980/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1242980/"
+    },
+    "status": "confirmed",
+    "title_en": "KeyWe",
+    "year": 2021
+  }
+}

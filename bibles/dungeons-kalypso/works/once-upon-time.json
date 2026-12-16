@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "once-upon-time-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "711172",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-once-upon-time-steam-711172",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "once-upon-time"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/711172/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-once-upon-time-steam-711172",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "once-upon-time-fact-place",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "once-upon-time"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/711172/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place",
+        "type": "term"
+      },
+      "text_en": "The Absolute Evil visits the realm of the Good Fairy."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "once-upon-time-fact-gifts",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "once-upon-time"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/711172/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "gifts",
+        "type": "term"
+      },
+      "text_en": "The Good Fairy supplies heroes with restorative potions."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "once-upon-time",
+    "level": "work",
+    "parents": [
+      "once-upon-time-setting",
+      "once-upon-time-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/711172/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "once-upon-time-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "once-upon-time-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/711172/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeons 3 - Once Upon A Time (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "dungeons-3",
+    "franchises": [
+      "dungeons-kalypso"
+    ],
+    "id": "once-upon-time",
+    "lines": [
+      "once-upon-time-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/711172/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/711172/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeons 3 - Once Upon A Time",
+    "work_type": "story_expansion",
+    "year": 2018
+  }
+}

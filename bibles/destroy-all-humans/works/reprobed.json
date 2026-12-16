@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "reprobed-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1266700",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-reprobed-steam-1266700",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "reprobed"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1266700/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-reprobed-steam-1266700",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "reprobed-fact-loss",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "reprobed"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1266700/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "loss",
+        "type": "term"
+      },
+      "text_en": "Crypto seeks revenge after the KGB destroys the mothership."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "reprobed-fact-allies",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "reprobed"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1266700/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "allies",
+        "type": "term"
+      },
+      "text_en": "The invader must cooperate with members of the species he previously sought to subjugate."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "reprobed",
+    "level": "work",
+    "parents": [
+      "reprobed-setting",
+      "reprobed-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1266700/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "reprobed-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "reprobed-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1266700/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Destroy All Humans! 2: Reprobed (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "destroy-all-humans"
+    ],
+    "id": "reprobed",
+    "lines": [
+      "reprobed-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1266700/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1266700/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Destroy All Humans! 2: Reprobed",
+    "year": 2022
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "attestation": "official_catalog",
+      "evidence": "source_backed",
+      "id": "loc-l03-pt-br-screen-sub-character-prime-dante-dmc-anime-2007-anbr",
+      "kind": "localization_decision",
+      "locale": "pt-BR",
+      "localization_line": "pt-BR:screen-sub",
+      "scope": {
+        "works": [
+          "dmc-anime-2007"
+        ]
+      },
+      "source": {
+        "url": "https://www.netflix.com/br/title/70204972"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:prime-dante",
+        "ref": "term-character-prime-dante",
+        "type": "character"
+      },
+      "target": "Dante",
+      "usage": "reference_only"
+    },
+    {
+      "attestation": "official_catalog",
+      "evidence": "source_backed",
+      "id": "loc-l03-pt-br-screen-sub-work-dmc-anime-2007-dmc-anime-2007-anbr",
+      "kind": "localization_decision",
+      "locale": "pt-BR",
+      "localization_line": "pt-BR:screen-sub",
+      "scope": {
+        "works": [
+          "dmc-anime-2007"
+        ]
+      },
+      "source": {
+        "url": "https://www.netflix.com/br/title/70204972"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:dmc-anime-2007",
+        "ref": "layer:work:dmc-anime-2007",
+        "type": "title"
+      },
+      "target": "Devil May Cry",
+      "usage": "reference_only"
+    }
+  ],
+  "layer": {
+    "id": "layer:localization_line:pt-BR:screen-sub",
+    "level": "localization_line",
+    "parents": [
+      "layer:franchise:devil-may-cry"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "devil-may-cry",
+      "locale": "pt-BR",
+      "localization_line": "pt-BR:screen-sub"
+    }
+  },
+  "localization_line": {
+    "id": "pt-BR:screen-sub",
+    "locale": "pt-BR",
+    "title_en": "Screen subtitles and catalog terminology"
+  },
+  "open_questions": [
+    {
+      "evidence": "unverified",
+      "id": "open-l03-pt-br-screen-sub-dmc-anime-2007-subtitles",
+      "localization_line": "pt-BR:screen-sub",
+      "question_en": "2007 localized track inventory and exact subtitle renderings.",
+      "scope": {
+        "works": [
+          "dmc-anime-2007"
+        ]
+      },
+      "source": {
+        "url": "https://www.netflix.com/br/title/70204972"
+      }
+    }
+  ],
+  "schema": "said.bible.layer.v1"
+}

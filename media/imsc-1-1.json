@@ -1,0 +1,59 @@
+{
+  "category": "ttml_profile",
+  "facts": {
+    "fields": {
+      "content": {
+        "image": [
+          "image (PNG)",
+          "smpte:backgroundImage (deprecated)"
+        ],
+        "text": [
+          "p",
+          "span",
+          "br"
+        ]
+      },
+      "forced_display": "itts:forcedDisplay",
+      "language": "xml:lang",
+      "layout": [
+        "region",
+        "style",
+        "tts:origin",
+        "tts:extent"
+      ],
+      "namespace": "http://www.w3.org/ns/ttml",
+      "profile_designators": {
+        "image": "http://www.w3.org/ns/ttml/profile/imsc1.1/image",
+        "text": "http://www.w3.org/ns/ttml/profile/imsc1.1/text"
+      },
+      "profile_signal": "ttp:contentProfiles",
+      "timing": [
+        "begin",
+        "end",
+        "dur"
+      ]
+    },
+    "time_base": {
+      "frame_rate_fields": [
+        "ttp:frameRate",
+        "ttp:frameRateMultiplier"
+      ],
+      "tick_rate_field": "ttp:tickRate",
+      "ttp_timeBase": "media",
+      "units": [
+        "clock time",
+        "offset time",
+        "frames",
+        "ticks"
+      ]
+    }
+  },
+  "format_id": "imsc-1-1",
+  "name": "imsc-1-1",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/skynav/ttt",
+    "https://www.w3.org/TR/ttml-imsc1.1/",
+    "https://www.w3.org/wiki/TimedText/IMSC1_1_Implementation_Report"
+  ]
+}

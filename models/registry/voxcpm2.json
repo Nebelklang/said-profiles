@@ -1,0 +1,164 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "natural_language_voice_design",
+          "style_conditioned_clone",
+          "continuation",
+          "streaming"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/openbmb/VoxCPM2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 48000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/openbmb/VoxCPM2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "chinese_dialects": 9,
+          "codes": [
+            "ar",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "he",
+            "hi",
+            "id",
+            "it",
+            "ja",
+            "km",
+            "ko",
+            "lo",
+            "ms",
+            "my",
+            "nl",
+            "no",
+            "pl",
+            "pt",
+            "ru",
+            "sv",
+            "sw",
+            "th",
+            "tl",
+            "tr",
+            "vi",
+            "zh"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/openbmb/VoxCPM2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "voxcpm",
+          "PyTorch",
+          "Nano-vLLM"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/openbmb/VoxCPM2"
+        },
+        {
+          "url": "https://openbmb.cn/docs/en/models/voxcpm/voxcpm-2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "backend": "standard",
+            "gpu": "RTX 4090",
+            "rtf_approx": 0.3
+          },
+          {
+            "backend": "Nano-vLLM",
+            "gpu": "RTX 4090",
+            "rtf_approx": 0.13
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://huggingface.co/openbmb/VoxCPM2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "vram": {
+          "gb_approx": 8,
+          "scope": "publisher_inference_estimate"
+        }
+      },
+      "id": "vram",
+      "source": [
+        {
+          "url": "https://huggingface.co/openbmb/VoxCPM2"
+        },
+        {
+          "url": "https://openbmb.cn/docs/en/models/voxcpm/voxcpm-2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "used_for_continuation"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/openbmb/VoxCPM2"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "voxcpm2",
+  "schema": "said.model.registry.v1"
+}

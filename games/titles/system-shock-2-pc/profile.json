@@ -1,0 +1,517 @@
+{
+  "assets": {
+    "audio_voice": {
+      "additional_voice_archive": "Data/res/SND.CRF",
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "locales": {
+        "de": {
+          "depot": 238212
+        },
+        "en": {
+          "depot": 238211
+        }
+      },
+      "member_patterns": {
+        "localized_snd_voice_example": "snd/BBetty/english/*.wav"
+      },
+      "open_question": "SS-F",
+      "primary_speech_archive": "Data/res/SND2.CRF",
+      "scope": "Steam classic",
+      "sources": [
+        "S02",
+        "S03",
+        "S04",
+        "S11"
+      ],
+      "speech_types": [
+        "briefings",
+        "logs",
+        "emails",
+        "actor barks"
+      ]
+    },
+    "lip_face_data": {
+      "motion_index_path": "Data/motiondb.bin",
+      "open_question": "SS-F",
+      "sources": [
+        "S02",
+        "S10"
+      ]
+    },
+    "subtitles": {
+      "confidence": "community_reported",
+      "coverage": [
+        "AI",
+        "ambient speech",
+        "cutscenes",
+        "emails",
+        "devices",
+        "status",
+        "briefings",
+        "voiceovers"
+      ],
+      "dependency": "NewDark >=2.43",
+      "language": "en",
+      "log_subtitles": false,
+      "open_question": "SS-L",
+      "scope": "SS2 English Subtitles v7",
+      "sources": [
+        "S01",
+        "S07"
+      ]
+    },
+    "text": {
+      "open_question": "SS-L",
+      "paths": [
+        "Data/res/STRINGS.CRF",
+        "Data/res/INTRFACE.CRF",
+        "Data/res/BOOK.CRF"
+      ],
+      "scope": "Steam EN/DE",
+      "sources": [
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    "video_with_audio": {
+      "open_question": "SS-F",
+      "paths": [
+        "Data/cutscenes/*.[aA][vV][iI]"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "video_codec_family": "Intel Indeo"
+    }
+  },
+  "build_identity": {
+    "confidence": "documented_unverified",
+    "depot_manifests": {
+      "238211": "1431447589926496658",
+      "238212": "7897098874525375504"
+    },
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "negative_guards": [
+      "sshock2.kpf"
+    ],
+    "required_relative_paths": [
+      "SS2.exe",
+      "Data/SHOCK2.GAM",
+      "Data/res/SND2.CRF"
+    ],
+    "sources": [
+      "S02",
+      "S03"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_build_id",
+        "value": "5192345"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "confidence": "documented_unverified",
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "codec": null,
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "locales": {
+              "en": {
+                "candidate_paths": [
+                  "sshock2.kpf",
+                  "mods/sshock2ee.kpf"
+                ]
+              }
+            },
+            "member_paths": null,
+            "open_question": "SSR-A",
+            "sources": [
+              "S14",
+              "S15",
+              "S17"
+            ]
+          },
+          "lip_face_data": {
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "mechanism_observed": "in-game lip sync",
+            "open_question": "SSR-F",
+            "paths": null,
+            "scope": "Nightdive 1.3 multiplayer patch notes",
+            "sources": [
+              "S13",
+              "S14"
+            ],
+            "speech_binding": null
+          },
+          "subtitles": {
+            "addressing": null,
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "member_format": null,
+            "open_question": "SSR-A",
+            "paths": [
+              "sshock2-subtitles.kpf"
+            ],
+            "sources": [
+              "S13",
+              "S14"
+            ]
+          },
+          "text": {
+            "archive_path": null,
+            "confidence": "unknown",
+            "encoding": null,
+            "evidence": "unverified",
+            "members": null,
+            "open_question": "SSR-A",
+            "sources": [
+              "S13",
+              "S14",
+              "S17"
+            ]
+          },
+          "video_with_audio": {
+            "audio_codec": null,
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "format": "Ogg video",
+            "open_question": "SSR-F",
+            "paths": [
+              "cutscenes/enhanced/*.ogv",
+              "cutscenes/original/*.ogv"
+            ],
+            "sources": [
+              "S14"
+            ],
+            "video_codec": null
+          }
+        },
+        "build_identity": {
+          "confidence": "documented_unverified",
+          "depot_manifests": {
+            "866571": "6469997565043027423"
+          },
+          "evidence": "source_backed",
+          "fingerprint_schema": "said.game.build-identity.v1",
+          "required_relative_paths": [
+            "sshock2.kpf",
+            "sshock2ee.kpf",
+            "sshock2-subtitles.kpf"
+          ],
+          "sources": [
+            "S13",
+            "S14"
+          ],
+          "version_markers": [
+            {
+              "source": "nightdive_patch",
+              "value": "1.3"
+            },
+            {
+              "source": "steam_build_id",
+              "value": "22428753"
+            }
+          ]
+        },
+        "known_pitfalls": [
+          {
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "id": "default-mod-order-change",
+            "sources": [
+              "S13"
+            ],
+            "summary": "Patch 1.3 changed the shipped mod order."
+          }
+        ],
+        "locales": {
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "open_question": "SSR-A",
+          "patch_1_3_added_localization": "pt-BR",
+          "pt_br_channel_coverage": null,
+          "scope": "Steam language matrix",
+          "selector_config_key": null,
+          "sources": [
+            "S13",
+            "S15"
+          ],
+          "subtitles": [
+            "en",
+            "de",
+            "fr",
+            "it",
+            "es-ES"
+          ],
+          "switching": "in-game language",
+          "text": [
+            "en",
+            "de",
+            "fr",
+            "it",
+            "es-ES"
+          ],
+          "voice": [
+            "en"
+          ]
+        },
+        "mod_injection": {
+          "additional_pc_inputs_since_1_3": [
+            "ZIP",
+            "loose folder"
+          ],
+          "confidence": "documented_unverified",
+          "early_mod_format": ".kpf",
+          "evidence": "source_backed",
+          "exact_priority_high_to_low": null,
+          "fan_missions_since": "1.2",
+          "mod_order_control": "Mods menu",
+          "open_question": "SSR-L",
+          "paths": [
+            "mods/",
+            "FMs/"
+          ],
+          "sources": [
+            "S13",
+            "S14",
+            "S16"
+          ]
+        }
+      },
+      "evidence": "source_backed",
+      "id": "25th-anniversary-remaster",
+      "inherits": [
+        "engine:kex"
+      ],
+      "release_year": 2025,
+      "sources": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "steam_app_id": 866570
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "S01",
+        "url": "https://store.steampowered.com/app/238210/System_Shock_2/"
+      },
+      {
+        "ref": "S02",
+        "url": "https://steamdb.info/depot/238211/"
+      },
+      {
+        "ref": "S03",
+        "url": "https://steamdb.info/depot/238212/apps/"
+      },
+      {
+        "ref": "S04",
+        "url": "https://www.systemshock.org/index.php?topic=5262.0"
+      },
+      {
+        "ref": "S05",
+        "url": "https://www.systemshock.org/index.php?topic=520.0"
+      },
+      {
+        "ref": "S06",
+        "url": "https://www.systemshock.org/index.php?topic=106.0"
+      },
+      {
+        "ref": "S07",
+        "url": "https://www.systemshock.org/index.php?topic=9508.0"
+      },
+      {
+        "ref": "S08",
+        "url": "https://pshjt.github.io/dmm/"
+      },
+      {
+        "ref": "S10",
+        "url": "https://www.gamedeveloper.com/design/postmortem-irrational-games-i-system-shock-2-i-"
+      },
+      {
+        "ref": "S11",
+        "url": "https://www.systemshock.org/index.php?topic=6442.0&wap2="
+      },
+      {
+        "ref": "S13",
+        "url": "https://steamcommunity.com/app/866570/allnews/"
+      },
+      {
+        "ref": "S14",
+        "url": "https://steamdb.info/depot/866571/"
+      },
+      {
+        "ref": "S15",
+        "url": "https://steamdb.info/app/866570/config/"
+      },
+      {
+        "ref": "S16",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3509212111"
+      },
+      {
+        "ref": "S17",
+        "url": "https://github.com/tommy-xr/shock2quest"
+      },
+      {
+        "ref": "S19",
+        "url": "https://steamcommunity.com/app/238210/discussions/0/1711816348627610222/"
+      },
+      {
+        "ref": "S20",
+        "url": "https://partner.steamgames.com/doc/store/localization"
+      },
+      {
+        "ref": "dmm",
+        "url": "https://pshjt.github.io/dmm/"
+      },
+      {
+        "ref": "ss2-archive",
+        "url": "https://www.systemshock.org/index.php?topic=664.0&wap2="
+      },
+      {
+        "ref": "ss2-de",
+        "url": "https://steamdb.info/depot/238212/"
+      },
+      {
+        "ref": "ss2-depots",
+        "url": "https://steamdb.info/app/238210/depots/"
+      },
+      {
+        "ref": "ss2-en",
+        "url": "https://steamdb.info/depot/238211/"
+      },
+      {
+        "ref": "ss2-remaster",
+        "url": "https://store.steampowered.com/app/866570/?l=german"
+      },
+      {
+        "ref": "ss2-sub",
+        "url": "https://www.systemshock.org/index.php?topic=9508.0"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:dark-engine"
+  ],
+  "kind": "title",
+  "locales": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "evidenced_install_config": {
+      "language": "english",
+      "scope": "English Steam launch log"
+    },
+    "locale_depots": {
+      "de": 238212,
+      "en": 238211
+    },
+    "open_question": "SS-L",
+    "sources": [
+      "S01",
+      "S02",
+      "S03",
+      "S19",
+      "S20"
+    ],
+    "stock_subtitle_catalog": [],
+    "switching": "Steam language depot selection",
+    "text": [
+      "en",
+      "de"
+    ],
+    "voice": [
+      "en",
+      "de"
+    ]
+  },
+  "mod_injection": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "movie_path_suffixes": [
+      "cutscenes/",
+      "Data/cutscenes/"
+    ],
+    "resource_install_config": "install.cfg (documented NewDark layout)",
+    "scope": "classic SS2 NewDark installation",
+    "sources": [
+      "S06",
+      "S08",
+      "S19"
+    ],
+    "steam_config_include_example": "darkinst.cfg"
+  },
+  "profile_id": "system-shock-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dmm",
+      "url": "https://pshjt.github.io/dmm/"
+    },
+    {
+      "id": "ss2-archive",
+      "url": "https://www.systemshock.org/index.php?topic=664.0&wap2="
+    },
+    {
+      "id": "ss2-de",
+      "url": "https://steamdb.info/depot/238212/"
+    },
+    {
+      "id": "ss2-depots",
+      "url": "https://steamdb.info/app/238210/depots/"
+    },
+    {
+      "id": "ss2-en",
+      "url": "https://steamdb.info/depot/238211/"
+    },
+    {
+      "id": "ss2-remaster",
+      "url": "https://store.steampowered.com/app/866570/?l=german"
+    },
+    {
+      "id": "ss2-sub",
+      "url": "https://www.systemshock.org/index.php?topic=9508.0"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "confidence": "documented_unverified",
+    "display_name": "System Shock 2",
+    "evidence": "source_backed",
+    "game_id": "system-shock-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1999,
+    "sources": [
+      "S01"
+    ],
+    "steam_app_id": 238210,
+    "stores": [
+      "steam"
+    ]
+  }
+}

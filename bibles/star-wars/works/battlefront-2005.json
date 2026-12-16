@@ -1,0 +1,119 @@
+{
+  "entries": [
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 142
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "atlas_audio_status": "de",
+        "audio_languages": [
+          "Deutsch"
+        ],
+        "cast_conflict": false,
+        "cast_source_ids": [
+          22373
+        ],
+        "scope": {
+          "type": "work"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-battlefront-2005-igdb-142",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "battlefront-2005"
+        ]
+      },
+      "source": {
+        "additional_voice_credits": 0,
+        "match_method": "exact_normalized_title_with_title_year",
+        "member": "Spielestimmen-Daten/database/spielestimmen-spiele.csv",
+        "named_role_credits": 32,
+        "official_localization": "unspecified",
+        "platform_ids": [],
+        "selector": {
+          "source_id": 22373
+        },
+        "sha256": "10fae0b9883a496eeb6c895f17880e4a1ca44ed4df2167476f40cd2f05619f31",
+        "type": "community-reviewed-cast-database",
+        "url": "https://spielestimmen.de/spiele/star-wars-battlefront-ii-2005/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-evidence-de-battlefront-2005-igdb-142",
+        "type": "voice_edition"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "battlefront-2005",
+    "level": "work",
+    "parents": [
+      "battlefront-classic",
+      "legends"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://www.starwars.com/news/star-wars-battlefront-classic-collection"
+    },
+    "sources": [
+      {
+        "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+      }
+    ],
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "legends"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.starwars.com/news/star-wars-battlefront-classic-collection"
+      },
+      "sources": [
+        {
+          "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+        }
+      ],
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "battlefront-2005-classic-collection",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-battlefront-classic-collection"
+        },
+        "status": "confirmed",
+        "title_en": "Battlefront Classic Collection",
+        "year": 2024
+      }
+    ],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "battlefront-2005",
+    "lines": [
+      "battlefront-classic"
+    ],
+    "medium": "game",
+    "release_order": 18,
+    "title_en": "Star Wars: Battlefront II",
+    "year": 2005
+  }
+}

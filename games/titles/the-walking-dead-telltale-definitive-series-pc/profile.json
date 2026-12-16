@@ -1,0 +1,259 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wd-depot",
+          "tt-sound",
+          "tt-speech-code"
+        ]
+      },
+      "locale_paths": {
+        "en": [
+          "Archives/WDC_pc_*_voice.ttarch2"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "animation_archive_paths": [
+        "Archives/WDC_pc_*_anichore.ttarch2"
+      ],
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wd-depot"
+        ]
+      }
+    },
+    "subtitles": {
+      "content_scope": {
+        "bonus_documented": [
+          "en",
+          "fr-FR",
+          "de"
+        ],
+        "main_campaigns": "steam_language_matrix"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wd-skybound"
+        ]
+      }
+    },
+    "text": {
+      "archive_paths": [
+        "Archives/WDC_pc_*_data.ttarch2"
+      ],
+      "evidence": {
+        "basis": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wd-depot",
+          "tt-dlog"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "wd-steam",
+        "wd-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "WDC.exe",
+      "Archives/WDC_pc_WalkingDead101_voice.ttarch2"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1449690"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "1449691"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "GOG installer/Galaxy language selection"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "wd-gog"
+        ]
+      },
+      "id": "gog-windows",
+      "locales": {
+        "switching": "gog_language_selection"
+      }
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "tt-dlog",
+        "url": "https://github.com/asilz/TelltaleDevTool/blob/main/README.md"
+      },
+      {
+        "ref": "tt-mod",
+        "url": "https://github.com/HeitorSpectre/TTG-Tools/releases"
+      },
+      {
+        "ref": "tt-relight",
+        "url": "https://github.com/Telltale-Modding-Group/TTDS-Relighting/blob/main/README.md?plain=1"
+      },
+      {
+        "ref": "tt-sound",
+        "url": "https://github.com/Telltale-Modding-Group/-TUTORIAL-Telltale-Sound-Mods"
+      },
+      {
+        "ref": "tt-speech-code",
+        "url": "https://github.com/bgbennyboy/Telltale-Speech-Extractor/blob/master/uTelltaleResourceFileDetector.pas"
+      },
+      {
+        "ref": "wd-depot",
+        "url": "https://steamdb.info/depot/1449691/"
+      },
+      {
+        "ref": "wd-epic",
+        "url": "https://store.epicgames.com/p/walking-dead-definitive-series?lang=en-US"
+      },
+      {
+        "ref": "wd-gog",
+        "url": "https://support.gog.com/hc/en-us/articles/360016481197-The-Walking-Dead-The-Telltale-Definitive-Series"
+      },
+      {
+        "ref": "wd-skybound",
+        "url": "https://help.skybound.com/support/solutions/articles/30000038809-what-languages-are-available-for-the-telltale-definitive-series-"
+      },
+      {
+        "ref": "wd-steam",
+        "url": "https://store.steampowered.com/app/1449690/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "wd-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tt-mod",
+        "wd-depot",
+        "tt-relight"
+      ]
+    },
+    "mount_descriptors": "Archives/_resdesc_*.lua",
+    "overlay_directory": "Archives/",
+    "strategy": "ttg-tools-mod-creator"
+  },
+  "profile_id": "the-walking-dead-telltale-definitive-series-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "tt-dlog",
+      "url": "https://github.com/asilz/TelltaleDevTool/blob/main/README.md"
+    },
+    {
+      "id": "tt-mod",
+      "url": "https://github.com/HeitorSpectre/TTG-Tools/releases"
+    },
+    {
+      "id": "tt-relight",
+      "url": "https://github.com/Telltale-Modding-Group/TTDS-Relighting/blob/main/README.md?plain=1"
+    },
+    {
+      "id": "tt-sound",
+      "url": "https://github.com/Telltale-Modding-Group/-TUTORIAL-Telltale-Sound-Mods"
+    },
+    {
+      "id": "tt-speech-code",
+      "url": "https://github.com/bgbennyboy/Telltale-Speech-Extractor/blob/master/uTelltaleResourceFileDetector.pas"
+    },
+    {
+      "id": "wd-depot",
+      "url": "https://steamdb.info/depot/1449691/"
+    },
+    {
+      "id": "wd-epic",
+      "url": "https://store.epicgames.com/p/walking-dead-definitive-series?lang=en-US"
+    },
+    {
+      "id": "wd-gog",
+      "url": "https://support.gog.com/hc/en-us/articles/360016481197-The-Walking-Dead-The-Telltale-Definitive-Series"
+    },
+    {
+      "id": "wd-skybound",
+      "url": "https://help.skybound.com/support/solutions/articles/30000038809-what-languages-are-available-for-the-telltale-definitive-series-"
+    },
+    {
+      "id": "wd-steam",
+      "url": "https://store.steampowered.com/app/1449690/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "The Walking Dead: The Telltale Definitive Series",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "wd-steam",
+        "wd-gog",
+        "wd-skybound",
+        "wd-epic"
+      ]
+    },
+    "game_id": "the-walking-dead-telltale-definitive-series",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam",
+      "gog",
+      "epic-games-store"
+    ]
+  }
+}

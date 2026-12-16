@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "knights-tale-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1157390",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-knights-tale-steam-1157390",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "knights-tale"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1157390/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-knights-tale-steam-1157390",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knights-tale-fact-death",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knights-tale"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1157390/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "death",
+        "type": "term"
+      },
+      "text_en": "Arthur and Mordred each caused the death of the other."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knights-tale-fact-return",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knights-tale"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1157390/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "return",
+        "type": "term"
+      },
+      "text_en": "The Lady of the Lake brings Mordred back."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knights-tale-fact-task",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knights-tale"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1157390/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "task",
+        "type": "term"
+      },
+      "text_en": "Mordred must confront what has become of Arthur on Avalon."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knights-tale-fact-seat",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knights-tale"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1157390/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "seat",
+        "type": "term"
+      },
+      "text_en": "The player rebuilds Camelot and restores the Round Table."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "knights-tale",
+    "level": "work",
+    "parents": [
+      "knights-tale-setting",
+      "knights-tale-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1157390/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "knights-tale-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "knights-tale-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1157390/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "King Arthur: Knight’s Tale (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "king-arthur-neocore"
+    ],
+    "id": "knights-tale",
+    "lines": [
+      "knights-tale-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1157390/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1157390/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "King Arthur: Knight’s Tale",
+    "year": 2022
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dark-rose-valkyrie-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "726950",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dark-rose-valkyrie-steam-726950",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dark-rose-valkyrie"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/726950/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dark-rose-valkyrie-steam-726950",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dark-rose-valkyrie-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dark-rose-valkyrie"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/726950/?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The Japanese account places the first transformations in 1929."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dark-rose-valkyrie-fact-organization",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dark-rose-valkyrie"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/726950/?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "organization",
+        "type": "term"
+      },
+      "text_en": "ACID forms the Valkyrie unit in response to the Chimera crisis."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dark-rose-valkyrie-fact-suspicion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dark-rose-valkyrie"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP0031-CUSA06927_00-GAMEDARKROSEEU00"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "suspicion",
+        "type": "term"
+      },
+      "text_en": "One member of the team is a traitor and the investigation influences the ending."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dark-rose-valkyrie",
+    "level": "work",
+    "parents": [
+      "dark-rose-valkyrie-setting",
+      "dark-rose-valkyrie-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/726950/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dark-rose-valkyrie-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dark-rose-valkyrie-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/726950/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dark Rose Valkyrie (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dark-rose-valkyrie"
+    ],
+    "id": "dark-rose-valkyrie",
+    "lines": [
+      "dark-rose-valkyrie-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/726950/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/726950/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dark Rose Valkyrie",
+    "year": 2018
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Robot vocalizations can play at sentence-specific offsets.",
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "st-audio",
+          "st-steam"
+        ]
+      },
+      "note": "The sound designers describe using native Unreal audio and custom tools for robot voices. No language-selected dub is documented."
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": {
+      "containers": [
+        {
+          "format": "ue4-locres",
+          "note": "English and French mount paths are demonstrated by the localization author.",
+          "path_scope": "mounted_archive",
+          "paths": [
+            "Hk_project/Content/Localization/Game/en/Game.locres",
+            "Hk_project/Content/Localization/Game/fr/Game.locres"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "st-text"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "note": "Loose Bink 2 cutscenes with some 1080p alternatives. Track layout remains unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "Hk_project/Content/Movies/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "st-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "st-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Hk_project/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "st-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "1332010"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "st-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "1332011"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.asoundeffect.com/stray-game-audio/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1332011/"
+      },
+      {
+        "url": "https://github.com/Stray-Modding/HK_Project"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2839664814"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1332010/?l=english"
+      },
+      {
+        "url": "https://tfe.eus/download/Blog/jokoak_euskaraz/stray/Stray_Euskara_Mod/moda_kudeatu.py/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "st-audio"
+        ]
+      },
+      "id": "sentence-offset-voice",
+      "severity": "medium",
+      "summary": "The developers describe deterministic sentence offsets into processed voice audio loops."
+    }
+  ],
+  "language_switching": null,
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "st-steam"
+      ]
+    },
+    "note": "Steam lists no natural-language full audio dub. Developer-described robot vocalizations are present.",
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant",
+      "tr",
+      "nl",
+      "pt-PT"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant",
+      "tr",
+      "nl",
+      "pt-PT"
+    ],
+    "voice": [],
+    "voice_basis": "steam_full_audio"
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "sources": [
+        "st-overlay"
+      ]
+    },
+    "path": "Hk_project/Content/Paks/",
+    "requires_repack": true,
+    "strategy": "pak_overlay"
+  },
+  "profile_id": "stray-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Stray",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "st-steam",
+        "st-engine"
+      ]
+    },
+    "game_id": "stray",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": [
+        "fallout-3",
+        "fallout-new-vegas"
+      ],
+      "asset": {
+        "category": "video_with_audio",
+        "path": "Data/Video/"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://geckwiki.com/index.php/PlayBink"
+        ]
+      },
+      "id": "gamebryo-geck-bink-lookup",
+      "summary": "GECK PlayBink expects loose files under Data/Video and controls world audio separately during playback."
+    },
+    {
+      "applies_to": [
+        "fallout-3",
+        "fallout-new-vegas"
+      ],
+      "asset": {
+        "associated_facial_extension": ".lip",
+        "category": "audio_voice",
+        "codec": "vorbis",
+        "container": "bsa",
+        "documented_authoring_channels": 1,
+        "speech_extension": ".ogg",
+        "voice_directory": "Data/Sound/Voice/<plugin filename>/<VoiceType>/"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://geckwiki.com/index.php/BSA_Files",
+          "https://geckwiki.com/index.php/Facial_Animation",
+          "https://github.com/LootJunkieAzza/NVForever/blob/main/docs/design/dependencies.md"
+        ]
+      },
+      "id": "gamebryo-geck-voice",
+      "summary": "The GECK voice tree resolves Ogg speech and matching LIP files by plugin, voice type and response filename."
+    },
+    {
+      "applies_to": [
+        "oblivion-2006",
+        "fallout-3",
+        "fallout-new-vegas"
+      ],
+      "asset": {
+        "category": "text",
+        "formats": [
+          ".esm",
+          ".esp"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://cs.uesp.net/wiki/Category%3AEditing_Dialogue",
+          "https://geckwiki.com/index.php/Conversation_Tab",
+          "https://tes5edit.github.io/whatsnew.html"
+        ]
+      },
+      "id": "gamebryo-inline-dialogue-text",
+      "summary": "Dialogue text in these Gamebryo games is stored in translatable fields in the ESM or ESP. Subtitle text follows the dialogue response record."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "gamebryo",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

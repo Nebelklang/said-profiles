@@ -1,0 +1,204 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sleeping-dragon-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "33610",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sleeping-dragon-steam-33610",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sleeping-dragon"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/33610/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sleeping-dragon-steam-33610",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sleeping-dragon-fact-case",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sleeping-dragon"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/33610/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "case",
+        "type": "term"
+      },
+      "text_en": "The death of a hacker in Paris opens the investigation."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sleeping-dragon-fact-events",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sleeping-dragon"
+        ]
+      },
+      "source": {
+        "url": "https://revolution.co.uk/games_catalog/broken-sword-3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "events",
+        "type": "term"
+      },
+      "text_en": "Seismic disturbances accompany an ancient conspiracy."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sleeping-dragon-fact-return",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sleeping-dragon"
+        ]
+      },
+      "source": {
+        "url": "https://revolution.co.uk/games_catalog/broken-sword-3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "return",
+        "type": "term"
+      },
+      "text_en": "George and Nico travel together to trace the mystery of the Sleeping Dragon."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "sleeping-dragon-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "broken_sword_3__the_sleeping_dragon",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sleeping-dragon-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sleeping-dragon"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/en/game/broken_sword_3__the_sleeping_dragon"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sleeping-dragon-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sleeping-dragon",
+    "level": "work",
+    "parents": [
+      "sleeping-dragon-setting",
+      "sleeping-dragon-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/33610/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sleeping-dragon-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sleeping-dragon-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/33610/"
+        },
+        "status": "confirmed",
+        "title_en": "Broken Sword 3 - The Sleeping Dragon (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "sleeping-dragon-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/en/game/broken_sword_3__the_sleeping_dragon"
+        },
+        "status": "confirmed",
+        "title_en": "Broken Sword 3 - The Sleeping Dragon (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "broken-sword"
+    ],
+    "id": "sleeping-dragon",
+    "lines": [
+      "sleeping-dragon-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/33610/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/33610/"
+    },
+    "status": "confirmed",
+    "title_en": "Broken Sword 3 - The Sleeping Dragon",
+    "year": 2003
+  }
+}

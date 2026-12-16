@@ -1,0 +1,131 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "reference_emotion",
+          "reference_style",
+          "multiple_references",
+          "streaming"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://docs.coqui.ai/en/stable/models/xtts.html"
+        },
+        {
+          "url": "https://huggingface.co/coqui/XTTS-v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "pth"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/coqui/XTTS-v2"
+        },
+        {
+          "url": "https://huggingface.co/coqui/XTTS-v2/tree/main"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "ar",
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "hi",
+            "hu",
+            "it",
+            "ja",
+            "ko",
+            "nl",
+            "pl",
+            "pt",
+            "ru",
+            "tr",
+            "zh-CN"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/coqui/XTTS-v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "Coqui TTS",
+          "PyTorch"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/coqui/XTTS-v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "bound": "under",
+            "latency_ms_bound": 200,
+            "mode": "streaming"
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://docs.coqui.ai/en/stable/models/xtts.html"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "cross_lingual": true,
+          "mode": "reference_audio",
+          "reference_seconds_example": 6,
+          "reference_transcript": "not_required"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/coqui/XTTS-v2"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "xtts-v2",
+  "schema": "said.model.registry.v1"
+}

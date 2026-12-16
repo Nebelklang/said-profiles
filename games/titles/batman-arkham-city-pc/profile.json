@@ -1,0 +1,312 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-city-content",
+          "arkham-city-wwise"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/German/*_LOC_DEU.wad"
+          ]
+        },
+        "en-US": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/English(US)/*_LOC_INT.wad"
+          ]
+        },
+        "es-ES": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/Spanish(Spain)/*_LOC_ESN.wad"
+          ]
+        },
+        "fr-FR": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/French(France)/*_LOC_FRA.wad"
+          ]
+        },
+        "it-IT": {
+          "container": "rocksteady-wad",
+          "paths": [
+            "BmGame/CookedPCConsole/Italian/*_LOC_ITA.wad"
+          ]
+        }
+      },
+      "note": "The sound team identifies Wwise. The depot locates the WADs, and reader behavior is a community report."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "BmGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-city-content",
+          "arkham-city-epic"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "es-ES": "ESN",
+        "fr-FR": "FRA",
+        "it-IT": "ITA",
+        "pl-PL": "POL",
+        "pt-BR": "POR",
+        "ru-RU": "RUS"
+      },
+      "note": "The code map includes the shipped POL asset tree. UI availability must be checked by store."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "paths": [
+            "BmGame/Movies/*.usm",
+            "BmGame/MoviesStereo/*.usm"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-city-content"
+        ]
+      },
+      "note": "Some filenames carry locale suffixes. The shipped audio track map is unresolved."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-city-content"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win32/BatmanAC.exe",
+      "BmGame/CookedPCConsole/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "200260"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Baseline for asset paths. The advertised Steam language matrix omits Polish even though the depot lists Polish text files."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-city-store",
+          "arkham-city-content"
+        ]
+      },
+      "id": "steam-goty"
+    },
+    {
+      "differences": {
+        "note": "Publisher lists Polish as text and documents a config selector."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-city-epic"
+        ]
+      },
+      "id": "epic-goty",
+      "locales": {
+        "switching": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "arkham-city-epic"
+            ]
+          },
+          "independent_text_voice": null,
+          "key": "Language",
+          "mechanism": "bmengine_ini_language",
+          "path": "<Documents>/WB Games/Batman Arkham City GOTY/BmGame/Config/BmEngine.ini"
+        },
+        "text": [
+          "en-US",
+          "fr-FR",
+          "de-DE",
+          "it-IT",
+          "es-ES",
+          "pt-BR",
+          "ru-RU",
+          "pl-PL"
+        ]
+      }
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/200261/"
+      },
+      {
+        "url": "https://dcgamessupport.wbgames.com/hc/en-us/articles/360036775734-How-do-I-change-the-language-of-Batman-Arkham-City-from-the-Epic-Games-Store"
+      },
+      {
+        "url": "https://www.gamepressure.com/download/batman-arkham-city-spolszczenie-polish-language-mod/ze14243"
+      },
+      {
+        "url": "https://store.steampowered.com/app/200260/?l=english"
+      },
+      {
+        "url": "https://www.audiotechnology.com/features/batman-arkham-city"
+      },
+      {
+        "url": "https://www.zenhax.com/viewtopic.php%40t%3D1130.html"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:wwise",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "arkham-wad-tool"
+        ]
+      },
+      "id": "city-wad-reader",
+      "severity": "medium",
+      "summary": "The tool author reports WAD bank extraction for City. The workflow demonstrates reading only."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-city-store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "arkham-city-store"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "pt-BR",
+      "ru-RU"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "arkham-city-polish-project",
+        "arkham-city-epic",
+        "arkham-city-content"
+      ]
+    },
+    "non_destructive": false,
+    "note": "The Polish localization example targets the INT and POL locale folders and the per-user language configuration. Compatibility is tied to the selected retail build.",
+    "requires_repack": false,
+    "strategy": "reported_loose_text_replacement"
+  },
+  "profile_id": "batman-arkham-city-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Batman: Arkham City",
+    "game_id": "batman-arkham-city",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2011,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

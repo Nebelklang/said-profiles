@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "far-cry-2-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "far_cry_2_fortunes_edition",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-far-cry-2-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "far-cry-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/far_cry_2_fortunes_edition"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-far-cry-2-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "far-cry-2-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "far-cry-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.ubisoft.com/de-de/games/far-cry-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The protagonist is caught between two rival factions in Africa."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "far-cry-2-fact-jackal",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "far-cry-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.ubisoft.com/de-de/games/far-cry-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "jackal",
+        "type": "term"
+      },
+      "text_en": "The Jackal rekindled the dispute between the warlords."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "far-cry-2",
+    "level": "work",
+    "parents": [
+      "far-cry-2-setting",
+      "far-cry-2-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/19900/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "far-cry-2-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "far-cry-2-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/far_cry_2_fortunes_edition"
+        },
+        "status": "confirmed",
+        "title_en": "Far Cry 2: Fortune’s Edition (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "far-cry"
+    ],
+    "id": "far-cry-2",
+    "lines": [
+      "far-cry-2-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/19900/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/19900/"
+    },
+    "status": "confirmed",
+    "title_en": "Far Cry 2",
+    "year": 2008
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "category": "loudness_measurement",
+  "facts": {
+    "measurements": [
+      "loudness",
+      "true_peak"
+    ],
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "lfe",
+        "sources": [
+          "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I!!PDF-E.pdf"
+        ],
+        "value": {
+          "lfe_in_loudness": false
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "blocks",
+        "sources": [
+          "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I!!PDF-E.pdf"
+        ],
+        "value": {
+          "block_ms": 400,
+          "overlap_percent": 75
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "gates",
+        "sources": [
+          "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I!!PDF-E.pdf"
+        ],
+        "value": {
+          "absolute_lkfs": -70,
+          "relative_lu": -10
+        }
+      }
+    ]
+  },
+  "format_id": "itu-bs1770",
+  "name": "ITU-R BS.1770 loudness and true-peak measurement",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://ffmpeg.org/ffmpeg-filters.html#ebur128",
+    "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I!!PDF-E.pdf",
+    "https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/en"
+  ],
+  "spec": {
+    "owner": "ITU",
+    "url": "https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/en",
+    "version": "BS.1770-5 (2023-11)"
+  }
+}

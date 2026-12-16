@@ -1,0 +1,191 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "numbered_scene_relative_files",
+      "base_game_voice_paths": [
+        "game/audio/voices/**/*.flac"
+      ],
+      "base_game_voice_scope": "community_reported_example",
+      "locales": {
+        "en-US": {
+          "codec": "flac",
+          "paths": [
+            "game/audio/_pristine/voice/**/*.flac"
+          ],
+          "scope": "documented_pristine_cut_additions"
+        }
+      }
+    },
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "archive": "game/archive.rpa"
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "SlaythePrincess.exe",
+      "game/archive.rpa"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "1989270"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "2024 free update; multilingual text."
+      },
+      "id": "pristine-cut"
+    }
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text",
+          "locales.voice"
+        ],
+        "refs": [
+          "store",
+          "black-tabby"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "editions"
+        ],
+        "refs": [
+          "black-tabby",
+          "store"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "inherits",
+          "build_identity",
+          "assets.audio_voice.locales",
+          "assets.audio_voice.addressing"
+        ],
+        "refs": [
+          "windows",
+          "depots"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "assets.text.archive",
+          "assets.subtitles.in_engine_dialogue"
+        ],
+        "refs": [
+          "windows",
+          "archive-report"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "mod_injection"
+        ],
+        "refs": [
+          "voice-colors"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "assets.audio_voice.base_game_voice_paths",
+          "assets.audio_voice.base_game_voice_scope"
+        ],
+        "refs": [
+          "loose-voice-report"
+        ],
+        "status": "inference"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1989270/?l=english"
+      },
+      {
+        "ref": "windows",
+        "url": "https://steamdb.info/depot/1989271/"
+      },
+      {
+        "ref": "depots",
+        "url": "https://steamdb.info/app/1989270/depots/"
+      },
+      {
+        "ref": "black-tabby",
+        "url": "https://blacktabbygames.com/press-stp"
+      },
+      {
+        "ref": "archive-report",
+        "url": "https://www.reddit.com/r/slaytheprincess/comments/1gp1w1b"
+      },
+      {
+        "ref": "voice-colors",
+        "url": "https://kittymobabas.itch.io/mod-voice-colors"
+      },
+      {
+        "ref": "loose-voice-report",
+        "url": "https://steamcommunity.com/app/1989270/discussions/0/596271170014197203/?l=turkish"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:renpy"
+  ],
+  "kind": "title",
+  "locales": {
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "root": "game/staging/",
+    "scope": "documented_dialogue_style_mod",
+    "strategy": "loose_staging_directory_replacement"
+  },
+  "profile_id": "slay-the-princess-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Slay the Princess - The Pristine Cut",
+    "game_id": "slay-the-princess",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

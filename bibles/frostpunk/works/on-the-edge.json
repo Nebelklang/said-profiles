@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "on-the-edge-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1147010",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-on-the-edge-steam-1147010",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "on-the-edge"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1147010/Frostpunk_On_The_Edge/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-on-the-edge-steam-1147010",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "on-the-edge-fact-dependency",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "on-the-edge"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/frostpunk-on-the-edge/9P8VNFWMQCLF"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "dependency",
+        "type": "term"
+      },
+      "text_en": "The outpost sends goods to New London and relies on food deliveries."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "on-the-edge-fact-discovery",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "on-the-edge"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/frostpunk-on-the-edge/9P8VNFWMQCLF"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "discovery",
+        "type": "term"
+      },
+      "text_en": "Scouts discover another food source that could allow independence."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "on-the-edge-fact-trade",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "on-the-edge"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/frostpunk-on-the-edge/9P8VNFWMQCLF"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "trade",
+        "type": "term"
+      },
+      "text_en": "Trade routes and local control of laws can enable an independent alliance."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "on-the-edge",
+    "level": "work",
+    "parents": [
+      "on-the-edge-setting",
+      "on-the-edge-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1147010/Frostpunk_On_The_Edge/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "on-the-edge-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "on-the-edge-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1147010/Frostpunk_On_The_Edge/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Frostpunk: On The Edge (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "frostpunk",
+    "franchises": [
+      "frostpunk"
+    ],
+    "id": "on-the-edge",
+    "lines": [
+      "on-the-edge-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1147010/Frostpunk_On_The_Edge/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1147010/Frostpunk_On_The_Edge/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Frostpunk: On The Edge",
+    "work_type": "story_expansion",
+    "year": 2020
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sekiro-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "814380",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sekiro-steam-814380",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sekiro"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-13",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/814380/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sekiro-steam-814380",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sekiro-fact-shinobi",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sekiro"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/ja-jp/games/sekiro-shadows-die-twice/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "shinobi",
+        "type": "term"
+      },
+      "text_en": "The Japanese title phrase 隻腕の狼 describes the one-armed wolf."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sekiro-fact-master",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sekiro"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/sekiro-shadows-die-twice/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "master",
+        "type": "term"
+      },
+      "text_en": "The shinobi sets out to rescue his master."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sekiro-fact-lord",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sekiro"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice/?l=german&sid=118000"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lord",
+        "type": "term"
+      },
+      "text_en": "The young noble under protection is abducted. Herr describes their relationship, not an attested spoken address."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sekiro",
+    "level": "work",
+    "parents": [
+      "sekiro-setting",
+      "sekiro-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/814380/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sekiro-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sekiro-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/814380/"
+        },
+        "status": "confirmed",
+        "title_en": "Sekiro: Shadows Die Twice (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sekiro"
+    ],
+    "id": "sekiro",
+    "lines": [
+      "sekiro-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.playstation.com/ja-jp/games/sekiro-shadows-die-twice/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/814380/"
+    },
+    "status": "confirmed",
+    "title_en": "Sekiro: Shadows Die Twice",
+    "year": 2019
+  }
+}

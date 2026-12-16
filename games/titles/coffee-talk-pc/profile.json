@@ -1,0 +1,183 @@
+{
+  "assets": {
+    "audio_voice": {
+      "scope": "unvoiced_retail"
+    },
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "config": "CoffeeTalk_Data/StreamingAssets/Localization/localizationSetting.json",
+      "containers": [
+        {
+          "format": "csv",
+          "paths": [
+            "CoffeeTalk_Data/StreamingAssets/Localization/inGameLocalization.csv",
+            "CoffeeTalk_Data/StreamingAssets/Localization/uiLocalization.csv"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "mp4",
+          "paths": [
+            "CoffeeTalk_Data/StreamingAssets/Video/CT-TrailerGENERAL.mp4",
+            "CoffeeTalk_Data/StreamingAssets/Video/TogeProductionsIntro.mp4"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "CoffeeTalk.exe",
+      "CoffeeTalk_Data/StreamingAssets/Localization/inGameLocalization.csv"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "914800"
+      },
+      {
+        "source": "steam-build-id",
+        "value": "12284838"
+      }
+    ]
+  },
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text"
+        ],
+        "refs": [
+          "store"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "build_identity",
+          "inherits",
+          "assets.text",
+          "assets.video_with_audio"
+        ],
+        "refs": [
+          "windows"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "locales.switching.text"
+        ],
+        "refs": [
+          "options-news"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "locales.voice",
+          "assets.audio_voice",
+          "assets.subtitles.in_engine_dialogue"
+        ],
+        "refs": [
+          "store",
+          "windows",
+          "workshop"
+        ],
+        "status": "inference"
+      },
+      {
+        "fields": [
+          "mod_injection"
+        ],
+        "refs": [
+          "workshop",
+          "tool-depots",
+          "voice-beta"
+        ],
+        "status": "source_supported"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/914800/?l=english"
+      },
+      {
+        "ref": "windows",
+        "url": "https://steamdb.info/depot/914801/"
+      },
+      {
+        "ref": "options-news",
+        "url": "https://store.steampowered.com/news/posts/?appids=914800&enddate=1600689644&feed=steam_community_announcements"
+      },
+      {
+        "ref": "workshop",
+        "url": "https://steamcommunity.com/workshop/about/?appid=914800"
+      },
+      {
+        "ref": "tool-depots",
+        "url": "https://steamdb.info/app/1481320/depots/"
+      },
+      {
+        "ref": "voice-beta",
+        "url": "https://store.steampowered.com/news/posts/?appids=914800&enddate=1636706604&feed=steam_community_announcements"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "text": "options_language"
+    },
+    "text": [
+      "en-US",
+      "zh-Hans",
+      "ja-JP",
+      "ko-KR",
+      "fr-FR",
+      "de-DE",
+      "zh-Hant",
+      "es-ES",
+      "tr-TR",
+      "ru-RU",
+      "pt-BR",
+      "id-ID"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "official_steam_workshop",
+    "targets": [
+      "text_localization",
+      "voice_over"
+    ],
+    "tool_app_id": 1481320
+  },
+  "profile_id": "coffee-talk-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Coffee Talk",
+    "game_id": "coffee-talk",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "hi-depot"
+        ]
+      },
+      "middleware": "wwise",
+      "note": "The Windows depot includes Wwise runtime files. The voice bank and media container layout is unresolved."
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "note": "The depot lists loose Bink 2 movies, including motion-comic files at more than one resolution. The dialogue source and audio tracks require a separate check.",
+          "path_scope": "install_relative",
+          "paths": [
+            "Hibiki/Content/Movies/Media/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "hi-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hi-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Hibiki/Content/Paks/Hibiki-WindowsNoEditor.pak",
+      "Hibiki/Content/Paks/Hibiki-WindowsNoEditor.ucas",
+      "Hibiki/Content/Paks/Hibiki-WindowsNoEditor.utoc"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "hi-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "1817230"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "hi-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "1817231"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1817231/"
+      },
+      {
+        "url": "https://support.krafton.com/hc/en-us/articles/52371325274777-How-to-Fix-the-UE4-Hibiki-Game-Has-Crashed-Error"
+      },
+      {
+        "url": "https://www.pcgamingwiki.com/wiki/Hi-Fi_RUSH"
+      },
+      {
+        "url": "https://support.krafton.com/hc/en-us/articles/52996569473817--Notice-Hi-Fi-RUSH-PC-Version-Denuvo-Removal-and-Patch-Information"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1817230/?l=english"
+      },
+      {
+        "url": "https://support.krafton.com/hc/en-us/articles/52371546077977-How-to-Change-the-Title-Screen-Language-Steam-Version"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "hi-depot"
+        ]
+      },
+      "id": "resolution-variants",
+      "severity": "medium",
+      "summary": "Some motion-comic clips have separate 1080p and 4k files."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "hi-title-language",
+        "hi-options"
+      ]
+    },
+    "mechanism": "Set the Steam property language and relaunch for the title screen. The PC configuration wiki reports separate voice and 2D texture language controls at the title menu."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hi-steam"
+      ]
+    },
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "switching": "Set the Steam property language and relaunch for the title screen. The PC configuration wiki reports separate voice and 2D texture language controls at the title menu.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "es-419",
+      "pt-BR",
+      "pl",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "hi-protection",
+        "hi-depot"
+      ]
+    },
+    "non_destructive": null,
+    "note": "The build ships adjacent .sig files. KRAFTON documents remaining anti-tamper measures after removal of Denuvo. A supported localization overlay has not been established.",
+    "strategy": null
+  },
+  "profile_id": "hi-fi-rush-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Hi-Fi RUSH",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "hi-steam",
+        "hi-engine"
+      ]
+    },
+    "game_id": "hi-fi-rush",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "assets": {
+    "audio_voice": {
+      "available": false,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff7-steam"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "archive_name": "flevel.lgp",
+          "entries": "LZS field files with embedded field dialogue",
+          "format": "lgp"
+        },
+        {
+          "archive_names": [
+            "scene.bin",
+            "kernel.bin",
+            "kernel2.bin"
+          ],
+          "format": "ff7 binary text tables",
+          "scope": "battle and menu text"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff7-touph",
+          "ff7-makou"
+        ]
+      }
+    }
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "text": {
+            "containers": [
+              {
+                "evidence": {
+                  "confidence": "community_reported",
+                  "sources": [
+                    "ff7-retail-field"
+                  ]
+                },
+                "format": "lgp",
+                "paths": [
+                  "Data/field/flevel.lgp"
+                ],
+                "scope": "reported English retail path"
+              }
+            ],
+            "evidence": {
+              "confidence": "community_reported",
+              "sources": [
+                "ff7-retail-field"
+              ]
+            }
+          },
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "avi",
+                "path_origin": "configured local MoviePath, supplied from retail CDs",
+                "paths": [
+                  "Data/Movies/*.avi"
+                ]
+              }
+            ],
+            "evidence": {
+              "confidence": "documented_unverified",
+              "sources": [
+                "ff7-ffnx",
+                "ffnx-video"
+              ]
+            }
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff7-cd",
+              "ff7-cd-ffnx"
+            ]
+          },
+          "fingerprint_schema": "said.game.build-identity.v1",
+          "required_relative_paths": [
+            "ff7.exe"
+          ],
+          "version_markers": [
+            {
+              "source": "retail-media",
+              "value": "Eidos CD-ROM"
+            }
+          ]
+        },
+        "locales": {
+          "documented_text_locales": [
+            "en"
+          ],
+          "evidence": {
+            "sources": [
+              "ff7-cd"
+            ]
+          }
+        },
+        "mod_injection": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff7-cd-ffnx"
+            ]
+          },
+          "strategy": "FFNx 1998 build"
+        },
+        "release_year": 1998,
+        "store": "eidos-retail-cd"
+      },
+      "id": "pc-cd-1998"
+    },
+    {
+      "differences": {
+        "assets": {
+          "text": {
+            "containers": [
+              {
+                "format": "lgp",
+                "paths": [
+                  "data/field/flevel.lgp"
+                ],
+                "scope": "English depot field text"
+              }
+            ],
+            "evidence": {
+              "sources": [
+                "ff7-en",
+                "ff7-touph"
+              ]
+            }
+          },
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "avi",
+                "paths": [
+                  "data/movies/*.avi"
+                ]
+              }
+            ],
+            "evidence": {
+              "confidence": "documented_unverified",
+              "sources": [
+                "ff7-base"
+              ]
+            }
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff7-base",
+              "ff7-steam"
+            ]
+          },
+          "fingerprint_schema": "said.game.build-identity.v1",
+          "locale_depot_refs": {
+            "en": 39143
+          },
+          "negative_guards": [
+            "steam-app-id:3837340"
+          ],
+          "required_relative_paths": [
+            "data/movies/moviecam.lgp"
+          ],
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": "39140"
+            },
+            {
+              "source": "steam-depot-id",
+              "value": "39142"
+            }
+          ]
+        },
+        "locales": {
+          "evidence": {
+            "sources": [
+              "ff7-steam",
+              "ff7-depots",
+              "ff7-h7"
+            ]
+          },
+          "switching": "steam_game_language",
+          "text": [
+            "en",
+            "fr",
+            "de",
+            "es-ES"
+          ]
+        },
+        "mod_injection": {
+          "base_game_language": "en",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff7-h7",
+              "ff7-iro"
+            ]
+          },
+          "non_destructive": true,
+          "strategy": "7th Heaven IRO"
+        },
+        "release_year": 2013,
+        "store": "steam"
+      },
+      "id": "steam-2013"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-2026",
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=FINAL+FANTASY+VII&appids=39140&feed=steam_community_announcements"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-base",
+        "url": "https://steamdb.info/depot/39142/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-cd",
+        "url": "https://www.digitalgamemuseum.org/collection/items/show/38"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-cd-ffnx",
+        "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/how_to_install.md"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-depots",
+        "url": "https://steamdb.info/app/39140/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-en",
+        "url": "https://steamdb.info/depot/39143/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-ffnx",
+        "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/faq.md"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-h7",
+        "url": "https://7thheaven.rocks/help/getstarted.html"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-iro",
+        "url": "https://7thheaven.rocks/help/userhelp.html"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-makou",
+        "url": "https://github.com/myst6re/makoureactor"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ff7-retail-field",
+        "url": "https://forums.qhimm.com/index.php?topic=14938.1000"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-steam",
+        "url": "https://store.steampowered.com/app/39140/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-touph",
+        "url": "https://github.com/ser-pounce/touphscript"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ffnx-video",
+        "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/mods/video_encoding_guide.md"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff7-2026"
+        ]
+      },
+      "id": "steam-app-split",
+      "summary": "2013 app 39140. 2026 re-release app 3837340."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff7-steam",
+        "ff7-cd"
+      ]
+    },
+    "voice": []
+  },
+  "profile_id": "final-fantasy-vii-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff7-2026",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=FINAL+FANTASY+VII&appids=39140&feed=steam_community_announcements"
+    },
+    {
+      "id": "ff7-base",
+      "url": "https://steamdb.info/depot/39142/"
+    },
+    {
+      "id": "ff7-cd",
+      "url": "https://www.digitalgamemuseum.org/collection/items/show/38"
+    },
+    {
+      "id": "ff7-cd-ffnx",
+      "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/how_to_install.md"
+    },
+    {
+      "id": "ff7-depots",
+      "url": "https://steamdb.info/app/39140/depots/"
+    },
+    {
+      "id": "ff7-en",
+      "url": "https://steamdb.info/depot/39143/"
+    },
+    {
+      "id": "ff7-ffnx",
+      "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/faq.md"
+    },
+    {
+      "id": "ff7-h7",
+      "url": "https://7thheaven.rocks/help/getstarted.html"
+    },
+    {
+      "id": "ff7-iro",
+      "url": "https://7thheaven.rocks/help/userhelp.html"
+    },
+    {
+      "id": "ff7-makou",
+      "url": "https://github.com/myst6re/makoureactor"
+    },
+    {
+      "id": "ff7-retail-field",
+      "url": "https://forums.qhimm.com/index.php?topic=14938.1000"
+    },
+    {
+      "id": "ff7-steam",
+      "url": "https://store.steampowered.com/app/39140/?l=english"
+    },
+    {
+      "id": "ff7-touph",
+      "url": "https://github.com/ser-pounce/touphscript"
+    },
+    {
+      "id": "ffnx-video",
+      "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/mods/video_encoding_guide.md"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy VII",
+    "game_id": "final-fantasy-vii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1998,
+    "stores": [
+      "eidos-retail-cd",
+      "steam"
+    ]
+  }
+}

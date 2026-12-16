@@ -1,0 +1,1115 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": {
+        "dialogue": "TLK sound ResRef -> WAV resource type 0x0004",
+        "evidence": "source_backed",
+        "paths": [
+          "KEY-indexed BIFF",
+          "override/<resref>.wav"
+        ],
+        "sources": [
+          "ies-tlk",
+          "ies-formats",
+          "ies-override"
+        ]
+      },
+      "character_soundsets": {
+        "classic_paths": [
+          "sounds/"
+        ],
+        "enhanced_paths": [
+          "lang/<locale>/sounds/",
+          "sounds/"
+        ],
+        "evidence": "source_backed",
+        "scope": "loose character voice sets",
+        "sources": [
+          "ies-override",
+          "ee-voice-author"
+        ]
+      },
+      "containers": [
+        {
+          "codec": "PCM",
+          "container": "RIFF/WAVE",
+          "evidence": "source_backed",
+          "sources": [
+            "ies-formats",
+            "ni-sound"
+          ],
+          "suffix": ".wav"
+        },
+        {
+          "codec": "Interplay ACM",
+          "container": "WAVC V1.0",
+          "evidence": "source_backed",
+          "metadata_fields": {
+            "bits_per_sample": "0x16",
+            "channels": "0x14",
+            "sample_rate": "0x18"
+          },
+          "payload_offset_field": "0x10",
+          "sources": [
+            "ies-wavc",
+            "ni-sound"
+          ],
+          "suffix": ".wav"
+        },
+        {
+          "codec": "Vorbis",
+          "container": "Ogg",
+          "evidence": "source_backed",
+          "evidence_scope": "EE soundset and format support",
+          "sources": [
+            "ee-voice-author",
+            "ni-sound",
+            "ipsdoc-formats"
+          ],
+          "suffix": ".wav",
+          "variant": "enhanced"
+        }
+      ],
+      "localized_archives": {
+        "evidence": "source_backed",
+        "path_pattern": "lang/<locale>/data/*.bif",
+        "presence": "locale- and build-dependent",
+        "sources": [
+          "ni-layout",
+          "pst-depot",
+          "iwd-depot",
+          "bg-depot"
+        ],
+        "variant": "enhanced"
+      },
+      "sample_parameters": {
+        "evidence": "unverified",
+        "open_question": "Q-AUDIO"
+      }
+    },
+    "lip_face_data": {
+      "dedicated_tracks": {
+        "evidence": "unverified",
+        "open_question": "Q-LIP"
+      },
+      "related_graphics": {
+        "evidence": "source_backed",
+        "format": "BAM/BAMC",
+        "representation": "sprite frames and cycles",
+        "sources": [
+          "ies-bam"
+        ]
+      }
+    },
+    "subtitles": {
+      "classic_cinematics": {
+        "binding": "frame index to TLK StrRef",
+        "columns": [
+          "Frame",
+          "StrRef"
+        ],
+        "evidence": "source_backed",
+        "format": "2DA + TLK V1",
+        "resource": "<movie-resref>.2da",
+        "runtime": "GemRB",
+        "sources": [
+          "gem-movies"
+        ]
+      },
+      "dialogue": {
+        "addressing": "dialogue state or transition StrRef",
+        "evidence": "source_backed",
+        "format": "DLG V1 + TLK V1",
+        "sources": [
+          "ies-dlg",
+          "ies-tlk"
+        ]
+      },
+      "native_cinematic_coverage": {
+        "evidence": "unverified",
+        "open_question": "Q-SUB"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "addressing": "StrRef ordinal within selected TLK",
+          "classic_paths": [
+            "dialog.tlk",
+            "dialogf.tlk (where present)"
+          ],
+          "encoding_by_variant": {
+            "classic": "locale-dependent legacy code page and glyph mapping",
+            "enhanced": "UTF-8"
+          },
+          "enhanced_paths": [
+            "lang/<locale>/dialog.tlk",
+            "lang/<locale>/dialogf.tlk (where present)"
+          ],
+          "entry_bytes": 26,
+          "entry_offsets": {
+            "flags": "0x00",
+            "sound_resref": "0x02",
+            "text_byte_length": "0x16",
+            "text_offset_from_string_block": "0x12"
+          },
+          "evidence": "source_backed",
+          "format": "TLK V1",
+          "header_bytes": 18,
+          "sources": [
+            "ies-tlk",
+            "ni-layout",
+            "weidu-doc",
+            "weidu-charsets",
+            "gem-encoding",
+            "ies-formats"
+          ],
+          "strref_bits": {
+            "entry_index": [
+              23,
+              0
+            ],
+            "table_id": [
+              31,
+              24
+            ],
+            "total": 32
+          }
+        },
+        {
+          "addressing": "state response and transition text StrRefs",
+          "evidence": "source_backed",
+          "format": "DLG V1",
+          "paths": [
+            "KEY-indexed BIFF",
+            "override/*.dlg"
+          ],
+          "resource_type": "0x03F3",
+          "sources": [
+            "ies-dlg",
+            "ies-formats",
+            "ies-override"
+          ],
+          "state_text_strref_offset": "0x00",
+          "transition_text_strref_offset": "0x04"
+        },
+        {
+          "evidence": "source_backed",
+          "format": "Lua",
+          "resource": "L_<locale>.lua",
+          "scope": "BGEE and IWDEE UI strings",
+          "sources": [
+            "ies-ee-lua",
+            "ee-ui-author"
+          ],
+          "variant": "enhanced"
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codecs": [
+            "Interplay DPCM",
+            "PCM S16LE",
+            "PCM U8"
+          ],
+          "evidence": "source_backed",
+          "format": "Interplay MVE",
+          "paths": [
+            "KEY-indexed BIFF"
+          ],
+          "resource_type": "0x0002",
+          "sources": [
+            "ies-mve",
+            "ies-formats",
+            "ffmpeg-mve"
+          ],
+          "suffix": ".mve",
+          "variant": "classic",
+          "video_codec": "Interplay Video"
+        },
+        {
+          "evidence": "source_backed",
+          "format": "WebM",
+          "paths": [
+            "movies/*.wbm",
+            "lang/<locale>/movies/*.wbm"
+          ],
+          "resource_type": "0x03FF",
+          "sources": [
+            "ies-formats",
+            "ies-override"
+          ],
+          "suffix": ".wbm",
+          "variant": "enhanced"
+        },
+        {
+          "audio_codec": "Vorbis",
+          "evidence": "inference",
+          "format": "WebM",
+          "open_question": "Q-VIDEO",
+          "scope": "documented BGEE-era WBM combination",
+          "sources": [
+            "ee-wbm-observation",
+            "webm-spec"
+          ],
+          "variant": "enhanced",
+          "video_codec": "VP8"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": "source_backed",
+    "required_relative_paths": [
+      "chitin.key"
+    ],
+    "sources": [
+      "ies-key",
+      "weidu-doc"
+    ]
+  },
+  "community_tools": [
+    {
+      "evidence": "source_backed",
+      "name": "WeiDU",
+      "read": [
+        "KEY/BIF listing and extraction",
+        "TLK to TRA",
+        "DLG to D"
+      ],
+      "release": "251.00",
+      "sources": [
+        "weidu-doc",
+        "weidu-releases"
+      ],
+      "status": "released",
+      "url": "https://github.com/WeiDUorg/weidu",
+      "write": [
+        "TLK",
+        "DLG",
+        "KEY/BIFF",
+        "loose overrides"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "Near Infinity",
+      "read": [
+        "KEY/BIFF resources",
+        "TLK",
+        "DLG",
+        "WAVC/ACM/RIFF/Ogg"
+      ],
+      "release": "2.4-20260616",
+      "sources": [
+        "ni-releases",
+        "ni-sound",
+        "ni-layout",
+        "ni-sound-export"
+      ],
+      "status": "released",
+      "url": "https://github.com/Argent77/NearInfinity",
+      "write": [
+        "structured resource edits",
+        "loose resources",
+        "audio export to WAV"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "Interplay sound doctor",
+      "read": [
+        "ACM",
+        "WAVC",
+        "RIFF",
+        "Ogg Vorbis"
+      ],
+      "release": "0.4.0",
+      "sources": [
+        "ipsdoc-formats",
+        "ipsdoc-release"
+      ],
+      "status": "released",
+      "url": "https://github.com/BGforgeNet/ipsdoc",
+      "write": [
+        "ACM",
+        "WAVC",
+        "RIFF",
+        "Ogg Vorbis"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "FFmpeg",
+      "read": [
+        "MVE",
+        "ACM",
+        "WAV",
+        "WebM"
+      ],
+      "sources": [
+        "ffmpeg-formats"
+      ],
+      "status": "documented",
+      "url": "https://www.ffmpeg.org/general.html",
+      "write": [
+        "WAV",
+        "WebM"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "GemRB",
+      "read": [
+        "classic KEY/BIFF and game assets"
+      ],
+      "release": "0.9.5",
+      "runtime_scope": "classic BG1, IWD1 and PST playable",
+      "sources": [
+        "gem-support",
+        "gem-biff",
+        "gem-release"
+      ],
+      "status": "released_reimplementation",
+      "url": "https://gemrb.org/Features.html",
+      "write": []
+    }
+  ],
+  "engine": {
+    "evidence": "source_backed",
+    "family": "infinity-engine",
+    "sources": [
+      "ies-formats",
+      "ies-override"
+    ],
+    "variants": [
+      "classic",
+      "enhanced"
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "beamdog-27",
+        "url": "https://forums.beamdog.com/discussion/90724/2-7-baldur-039-s-gate-icewind-dale-ees-update-new-languages-improved-cloud-support-mobile-modding"
+      },
+      {
+        "ref": "bg-classic-package",
+        "url": "https://alioth-lists-archive.debian.net/pipermail/pkg-games-commits/2017-July/051047.html"
+      },
+      {
+        "ref": "bg-depot",
+        "url": "https://steamdb.info/depot/228284/"
+      },
+      {
+        "ref": "bg-french-voice",
+        "url": "https://files.beamdog.com/files/BG-2.0-2.3-ReleaseNotes.pdf#page=7"
+      },
+      {
+        "ref": "ee-ui-author",
+        "url": "https://forums.beamdog.com/discussion/60012/guide-handling-multiple-languages-in-ui-mods"
+      },
+      {
+        "ref": "ee-voice-author",
+        "url": "https://forums.beamdog.com/discussion/73567/cam-039-s-handy-soundset-guide-for-bgee-sod-bg2ee-and-iwdee"
+      },
+      {
+        "ref": "ee-wbm-observation",
+        "url": "https://forums.beamdog.com/discussion/14713/movie-file-format"
+      },
+      {
+        "ref": "ffmpeg-formats",
+        "url": "https://www.ffmpeg.org/general.html"
+      },
+      {
+        "ref": "ffmpeg-mve",
+        "url": "https://ffmpeg.org/doxygen/trunk/ipmovie_8c_source.html"
+      },
+      {
+        "ref": "gem-biff",
+        "url": "https://github.com/gemrb/gemrb/blob/edb30a6ec11fc0a91f11e14b6ddf8ec0a48f7d7b/gemrb/plugins/BIFImporter/BIFImporter.cpp"
+      },
+      {
+        "ref": "gem-encoding",
+        "url": "https://gemrb.org/Text-encodings.html"
+      },
+      {
+        "ref": "gem-movies",
+        "url": "https://github.com/gemrb/gemrb/blob/edb30a6ec11fc0a91f11e14b6ddf8ec0a48f7d7b/gemrb/core/Interface.cpp#L1957-L2054"
+      },
+      {
+        "ref": "gem-release",
+        "url": "https://github.com/gemrb/gemrb/releases"
+      },
+      {
+        "ref": "gem-support",
+        "url": "https://gemrb.org/Features.html"
+      },
+      {
+        "ref": "ies-bam",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bam_v1.htm"
+      },
+      {
+        "ref": "ies-biff",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bif_v1.htm"
+      },
+      {
+        "ref": "ies-dlg",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/dlg_v1.htm"
+      },
+      {
+        "ref": "ies-ee-lua",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/menu_lua.htm"
+      },
+      {
+        "ref": "ies-formats",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/general.htm"
+      },
+      {
+        "ref": "ies-key",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/key_v1.htm"
+      },
+      {
+        "ref": "ies-mve",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/mve.htm"
+      },
+      {
+        "ref": "ies-override",
+        "url": "https://gibberlings3.github.io/iesdp/appendices/override.htm"
+      },
+      {
+        "ref": "ies-tlk",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/tlk_v1.htm"
+      },
+      {
+        "ref": "ies-wavc",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/wavc_v1.htm"
+      },
+      {
+        "ref": "ipsdoc-formats",
+        "url": "https://github.com/BGforgeNet/ipsdoc/blob/0b371253d2e753e52503a1edd164132a2bf326d2/docs/formats.md"
+      },
+      {
+        "ref": "ipsdoc-release",
+        "url": "https://github.com/BGforgeNet/ipsdoc/releases"
+      },
+      {
+        "ref": "iwd-classic-depot",
+        "url": "https://steamdb.info/depot/206941/"
+      },
+      {
+        "ref": "iwd-depot",
+        "url": "https://steamdb.info/depot/321804/"
+      },
+      {
+        "ref": "ni-layout",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+      },
+      {
+        "ref": "ni-releases",
+        "url": "https://github.com/Argent77/NearInfinity/releases"
+      },
+      {
+        "ref": "ni-resources",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/ResourceFactory.java"
+      },
+      {
+        "ref": "ni-sound",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/sound/AudioFactory.java"
+      },
+      {
+        "ref": "ni-sound-export",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/sound/SoundResource.java"
+      },
+      {
+        "ref": "pst-depot",
+        "url": "https://steamdb.info/depot/466301/"
+      },
+      {
+        "ref": "pst-gog",
+        "url": "https://www.gog.com/en/game/planescape_torment_enhanced_edition?countryCode=US&currencyCode=USD"
+      },
+      {
+        "ref": "pst-gog-support",
+        "url": "https://support.gog.com/hc/en-us/articles/214063125-Planescape-Torment"
+      },
+      {
+        "ref": "pst-launch",
+        "url": "https://forums.beamdog.com/discussion/63938/planescape-torment-enhanced-edition-announced-pre-orders-available-pre-loads-started"
+      },
+      {
+        "ref": "webm-spec",
+        "url": "https://www.webmproject.org/docs/container/"
+      },
+      {
+        "ref": "weidu-charsets",
+        "url": "https://the-mod-elephant.github.io/weidu/"
+      },
+      {
+        "ref": "weidu-doc",
+        "url": "https://weidu.org/WeiDU/README-WeiDU.html"
+      },
+      {
+        "ref": "weidu-releases",
+        "url": "https://github.com/WeiDUorg/weidu/releases"
+      },
+      {
+        "url": "https://files.beamdog.com/files/PSTEE_Manual_en.pdf#page=1"
+      },
+      {
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/general.htm"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "applies_to": "Infinity Engine V1 classic resources",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://gibberlings3.github.io/iesdp/file_formats/",
+          "https://gibberlings3.github.io/iesdp/file_formats/general.htm",
+          "https://github.com/gemrb/gemrb/blob/master/gemrb/core/Interface.cpp"
+        ]
+      },
+      "id": "infinity-text",
+      "summary": "The TLK string table maps StrRefs to text and optional sound resource names. KEY identifies BIFF-held resources. DLG uses string references for displayed conversation."
+    },
+    {
+      "applies_to": "Infinity Engine classic game audio",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://gibberlings3.github.io/iesdp/file_formats/",
+          "https://gibberlings3.github.io/iesdp/file_formats/general.htm",
+          "https://github.com/gemrb/gemrb/blob/master/gemrb/core/Interface.cpp"
+        ]
+      },
+      "id": "infinity-voice",
+      "summary": "Resource extensions can denote RIFF WAV or WAVC (ACM with an engine wrapper)."
+    },
+    {
+      "applies_to": "Infinity Engine classic mod packaging",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/WeiDUorg/weidu",
+          "https://github.com/gemrb/gemrb/blob/master/gemrb/core/Interface.cpp"
+        ]
+      },
+      "id": "infinity-mod-patching",
+      "summary": "WeiDU is the engine-family installer for patching string resources and installing compatible asset overrides. Use the same TLK branch and resource mapping the game loads."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "tlk-layout",
+      "sources": [
+        "ies-tlk",
+        "ni-layout",
+        "gem-encoding"
+      ],
+      "summary": "Optional female table; byte-counted strings; mixed termination; locale-specific glyph mappings."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-extension",
+      "sources": [
+        "ies-wavc",
+        "ni-sound",
+        "ipsdoc-formats"
+      ],
+      "summary": "RIFF, WAVC and Ogg can share the WAV suffix; sample metadata lives in the payload."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bif-index-ee-27",
+      "sources": [
+        "beamdog-27"
+      ],
+      "summary": "Beamdog 2.7 rebuilt-BIF off-by-one indexing fix for BGEE and IWDEE."
+    }
+  ],
+  "language_switching": {
+    "classic": {
+      "evidence": "inference",
+      "mechanism": "install-selected locale with root TLK and build-specific archives",
+      "open_question": "Q-CLASSIC-LOCALE",
+      "sources": [
+        "ies-tlk",
+        "pst-gog-support",
+        "bg-classic-package",
+        "iwd-classic-depot"
+      ]
+    },
+    "enhanced": {
+      "config": "home:/baldur.lua",
+      "config_key": "Text",
+      "config_section": "Language",
+      "evidence": "source_backed",
+      "locale_pattern": "ll_CC",
+      "mechanism": "in-game Language option",
+      "scope": "BGEE and IWDEE config and UI; PSTEE in-game selector",
+      "sources": [
+        "ies-ee-lua",
+        "ee-ui-author",
+        "ni-layout",
+        "ni-resources",
+        "pst-launch"
+      ]
+    },
+    "enhanced_voice": {
+      "evidence": "inference",
+      "locale_source": "selected resource language",
+      "open_question": "Q-EE-VOICE-SELECT",
+      "sources": [
+        "ies-override",
+        "bg-french-voice",
+        "pst-gog"
+      ]
+    },
+    "weidu": {
+      "config_path": "weidu.conf",
+      "evidence": "source_backed",
+      "installer_locale_variable": "EE_LANGUAGE",
+      "scope": "mod installer target locale",
+      "sources": [
+        "weidu-charsets",
+        "weidu-releases"
+      ]
+    }
+  },
+  "mod_injection": {
+    "classic": {
+      "evidence": "source_backed",
+      "priority_high_to_low": [
+        "Characters/",
+        "Portrait/",
+        "Sounds/",
+        "Scripts/",
+        "Override/",
+        "KEY-indexed BIFF"
+      ],
+      "scope": "IESDP loose-resource order; classic cinematic loading via indexed BIFF",
+      "sources": [
+        "ies-override",
+        "ies-formats",
+        "ies-mve"
+      ]
+    },
+    "enhanced": {
+      "evidence": "source_backed",
+      "home_name_source": "engine.lua:engine_name",
+      "open_question": "Q-LOAD",
+      "priority_high_to_low": [
+        "home:/movies/",
+        "home:/characters/",
+        "home:/portraits/",
+        "home:/sounds/",
+        "home:/scripts/",
+        "home:/override/",
+        "lang/<locale>/movies/",
+        "movies/",
+        "characters/",
+        "portraits/",
+        "lang/<locale>/sounds/",
+        "sounds/",
+        "scripts/",
+        "override/",
+        "KEY-indexed BIFF"
+      ],
+      "scope": "IESDP listed folders",
+      "sources": [
+        "ies-override",
+        "ies-formats",
+        "ni-layout"
+      ]
+    },
+    "patching": {
+      "evidence": "source_backed",
+      "formats": [
+        "TP2",
+        "TRA",
+        "D"
+      ],
+      "repack": "KEY and BIF update",
+      "resource_patch": "COPY_EXISTING",
+      "scope": "WeiDU installer and archive writer",
+      "sources": [
+        "weidu-doc"
+      ],
+      "talk_table_patch": "STRING_SET"
+    }
+  },
+  "new_ids": [
+    "engine:infinity-engine"
+  ],
+  "packaging": {
+    "archives": {
+      "addressing": "KEY archive name and location flags",
+      "classic_alias_paths": [
+        "CD*/data/*.bif",
+        "CDALL/data/*.bif"
+      ],
+      "evidence": "source_backed",
+      "format": "BIFF V1",
+      "non_tileset_entry": {
+        "byte_offset": "0x04",
+        "byte_size": "0x08"
+      },
+      "paths": [
+        "data/*.bif"
+      ],
+      "sources": [
+        "ies-key",
+        "ies-biff",
+        "ni-resources",
+        "weidu-doc"
+      ]
+    },
+    "resource_index": {
+      "evidence": "source_backed",
+      "format": "KEY V1",
+      "key": [
+        "resref",
+        "resource_type"
+      ],
+      "locator_bits": {
+        "archive": [
+          31,
+          20
+        ],
+        "non_tileset": [
+          13,
+          0
+        ],
+        "tileset": [
+          19,
+          14
+        ]
+      },
+      "resref_max_bytes": 8,
+      "sources": [
+        "ies-formats",
+        "ies-key",
+        "ies-biff",
+        "gem-biff"
+      ]
+    }
+  },
+  "profile_id": "infinity-engine",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "format_sources": [
+        "ies-wavc",
+        "ipsdoc-formats"
+      ],
+      "open_question": "Q-ROUNDTRIP"
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "format_sources": [
+        "ies-key",
+        "ies-biff"
+      ],
+      "open_question": "Q-ROUNDTRIP"
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "format_sources": [
+        "ies-dlg",
+        "gem-movies"
+      ],
+      "open_question": "Q-ROUNDTRIP"
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "format_sources": [
+        "ies-tlk",
+        "weidu-doc"
+      ],
+      "open_question": "Q-ROUNDTRIP"
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "status": "unverified"
+      },
+      "format_sources": [
+        "ies-mve",
+        "ffmpeg-formats"
+      ],
+      "open_question": "Q-ROUNDTRIP"
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "beamdog-27",
+      "url": "https://forums.beamdog.com/discussion/90724/2-7-baldur-039-s-gate-icewind-dale-ees-update-new-languages-improved-cloud-support-mobile-modding"
+    },
+    {
+      "id": "bg-classic-package",
+      "url": "https://alioth-lists-archive.debian.net/pipermail/pkg-games-commits/2017-July/051047.html"
+    },
+    {
+      "id": "bg-depot",
+      "url": "https://steamdb.info/depot/228284/"
+    },
+    {
+      "id": "bg-french-voice",
+      "url": "https://files.beamdog.com/files/BG-2.0-2.3-ReleaseNotes.pdf#page=7"
+    },
+    {
+      "id": "ee-ui-author",
+      "url": "https://forums.beamdog.com/discussion/60012/guide-handling-multiple-languages-in-ui-mods"
+    },
+    {
+      "id": "ee-voice-author",
+      "url": "https://forums.beamdog.com/discussion/73567/cam-039-s-handy-soundset-guide-for-bgee-sod-bg2ee-and-iwdee"
+    },
+    {
+      "id": "ee-wbm-observation",
+      "url": "https://forums.beamdog.com/discussion/14713/movie-file-format"
+    },
+    {
+      "id": "ffmpeg-formats",
+      "url": "https://www.ffmpeg.org/general.html"
+    },
+    {
+      "id": "ffmpeg-mve",
+      "url": "https://ffmpeg.org/doxygen/trunk/ipmovie_8c_source.html"
+    },
+    {
+      "id": "gem-biff",
+      "url": "https://github.com/gemrb/gemrb/blob/edb30a6ec11fc0a91f11e14b6ddf8ec0a48f7d7b/gemrb/plugins/BIFImporter/BIFImporter.cpp"
+    },
+    {
+      "id": "gem-encoding",
+      "url": "https://gemrb.org/Text-encodings.html"
+    },
+    {
+      "id": "gem-movies",
+      "url": "https://github.com/gemrb/gemrb/blob/edb30a6ec11fc0a91f11e14b6ddf8ec0a48f7d7b/gemrb/core/Interface.cpp#L1957-L2054"
+    },
+    {
+      "id": "gem-release",
+      "url": "https://github.com/gemrb/gemrb/releases"
+    },
+    {
+      "id": "gem-support",
+      "url": "https://gemrb.org/Features.html"
+    },
+    {
+      "id": "ies-bam",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bam_v1.htm"
+    },
+    {
+      "id": "ies-biff",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bif_v1.htm"
+    },
+    {
+      "id": "ies-dlg",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/dlg_v1.htm"
+    },
+    {
+      "id": "ies-ee-lua",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/menu_lua.htm"
+    },
+    {
+      "id": "ies-formats",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/general.htm"
+    },
+    {
+      "id": "ies-key",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/key_v1.htm"
+    },
+    {
+      "id": "ies-mve",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/mve.htm"
+    },
+    {
+      "id": "ies-override",
+      "url": "https://gibberlings3.github.io/iesdp/appendices/override.htm"
+    },
+    {
+      "id": "ies-tlk",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/tlk_v1.htm"
+    },
+    {
+      "id": "ies-wavc",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/wavc_v1.htm"
+    },
+    {
+      "id": "ipsdoc-formats",
+      "url": "https://github.com/BGforgeNet/ipsdoc/blob/0b371253d2e753e52503a1edd164132a2bf326d2/docs/formats.md"
+    },
+    {
+      "id": "ipsdoc-release",
+      "url": "https://github.com/BGforgeNet/ipsdoc/releases"
+    },
+    {
+      "id": "iwd-classic-depot",
+      "url": "https://steamdb.info/depot/206941/"
+    },
+    {
+      "id": "iwd-depot",
+      "url": "https://steamdb.info/depot/321804/"
+    },
+    {
+      "id": "ni-layout",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+    },
+    {
+      "id": "ni-releases",
+      "url": "https://github.com/Argent77/NearInfinity/releases"
+    },
+    {
+      "id": "ni-resources",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/ResourceFactory.java"
+    },
+    {
+      "id": "ni-sound",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/sound/AudioFactory.java"
+    },
+    {
+      "id": "ni-sound-export",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/sound/SoundResource.java"
+    },
+    {
+      "id": "pst-depot",
+      "url": "https://steamdb.info/depot/466301/"
+    },
+    {
+      "id": "pst-gog",
+      "url": "https://www.gog.com/en/game/planescape_torment_enhanced_edition?countryCode=US&currencyCode=USD"
+    },
+    {
+      "id": "pst-gog-support",
+      "url": "https://support.gog.com/hc/en-us/articles/214063125-Planescape-Torment"
+    },
+    {
+      "id": "pst-launch",
+      "url": "https://forums.beamdog.com/discussion/63938/planescape-torment-enhanced-edition-announced-pre-orders-available-pre-loads-started"
+    },
+    {
+      "id": "webm-spec",
+      "url": "https://www.webmproject.org/docs/container/"
+    },
+    {
+      "id": "weidu-charsets",
+      "url": "https://the-mod-elephant.github.io/weidu/"
+    },
+    {
+      "id": "weidu-doc",
+      "url": "https://weidu.org/WeiDU/README-WeiDU.html"
+    },
+    {
+      "id": "weidu-releases",
+      "url": "https://github.com/WeiDUorg/weidu/releases"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "category": "media_package",
+  "facts": {
+    "audio_container": "MXF",
+    "audio_edit_rate": "sample_rate",
+    "metadata": "XML",
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "pcm",
+        "sources": [
+          "https://pub.smpte.org/pub/st2067-2/st2067-2-2020.pdf"
+        ],
+        "value": {
+          "quantization_bits": 24,
+          "sample_rates_hz": [
+            48000,
+            96000
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "roles",
+        "sources": [
+          "https://www.imfug.com/wp-content/uploads/2020/11/imfug-004-bp-audio-track-files-2020-11-10.pdf"
+        ],
+        "value": {
+          "dialogue": [
+            "DX",
+            "ICMP"
+          ],
+          "effects": [
+            "FX",
+            "ICMP"
+          ],
+          "music": [
+            "MX",
+            "ICMP"
+          ],
+          "music_effects": [
+            "ME",
+            "ICMP"
+          ],
+          "primary": [
+            "PRM",
+            "FCMP"
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stereo",
+        "sources": [
+          "https://www.imfug.com/wp-content/uploads/2020/11/imfug-004-bp-audio-track-files-2020-11-10.pdf"
+        ],
+        "value": {
+          "matrix": [
+            "sgLtRt",
+            "chLt",
+            "chRt"
+          ],
+          "stereo": [
+            "sgST",
+            "chL",
+            "chR"
+          ]
+        }
+      }
+    ]
+  },
+  "file_extensions": [
+    ".mxf",
+    ".xml"
+  ],
+  "format_id": "imf-audio",
+  "name": "IMF audio track files and localized compositions",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/Netflix/photon",
+    "https://pub.smpte.org/latest/ov2067-0/ov2067-0-2021.pdf",
+    "https://pub.smpte.org/pub/st2067-2/st2067-2-2020.pdf",
+    "https://www.imfug.com/wp-content/uploads/2020/11/imfug-004-bp-audio-track-files-2020-11-10.pdf",
+    "https://www.smpte.org/standards/st2067"
+  ],
+  "spec": {
+    "owner": "SMPTE",
+    "url": "https://pub.smpte.org/pub/st2067-2/st2067-2-2020.pdf",
+    "version": "ST 2067-2:2020 (inspected core); application and plug-in editions must be selected separately"
+  }
+}

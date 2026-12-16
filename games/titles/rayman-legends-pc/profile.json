@@ -1,0 +1,192 @@
+{
+  "assets": {
+    "audio_voice": {
+      "game_audio_finding": "ubiart-raki"
+    },
+    "text": {
+      "container_scope": "loose_file",
+      "finding": "ubiart-localization",
+      "paths": [
+        "EngineData/Localisation/localisation.loc8"
+      ]
+    },
+    "video_with_audio": {
+      "format": "Bink"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Rayman Legends.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "242550"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate ports. PC-specific LOC8 and IPK paths."
+      },
+      "id": "console-ports"
+    }
+  ],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "rayman-steam",
+        "url": "https://store.steampowered.com/app/242550/?l=english&cc=us"
+      },
+      {
+        "ref": "rayman-main",
+        "url": "https://steamdb.info/depot/242551/"
+      },
+      {
+        "ref": "rayman-pc",
+        "url": "https://www.pcgamingwiki.com/wiki/Rayman_Legends"
+      },
+      {
+        "ref": "rayman-audio",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ubi_raki.c"
+      },
+      {
+        "ref": "rayman-ubiart",
+        "url": "https://github.com/byvar/ubi-canvas-delta"
+      },
+      {
+        "ref": "rayman-mod",
+        "url": "https://github.com/RayCarrot/RaymanControlPanel/wiki/Mod-Loader"
+      },
+      {
+        "ref": "rayman-depot-list",
+        "url": "https://steamdb.info/app/242550/depots/"
+      },
+      {
+        "ref": "rayman-retold",
+        "url": "https://staticctf.ubisoft.com/8aefmxkxpxwl/60rCIcQq5LIfTdGK11EL1H/4bc748c4e563640be2004619478aef1d/RLR_PR_LAUNCH_031226_EN.pdf#page=1"
+      },
+      {
+        "ref": "rayman-ubisoft",
+        "url": "https://www.ubisoft.com/en-gb/games/rayman-legends"
+      },
+      {
+        "ref": "rayman-online",
+        "url": "https://www.ubisoft.com/en-gb/help/purchases-and-rewards/article/decommissioning-of-online-services-for-older-legacy-ubisoft-games-n-to-z/000105855"
+      },
+      {
+        "ref": "rayman-loc8",
+        "url": "https://github.com/wukko/ubiart-loc8-converter"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:ubiart",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "rayman-retold",
+      "id": "retold-separate",
+      "summary": "2013 original. Retold is a separate 2026 reimagining."
+    }
+  ],
+  "locales": {
+    "store_full_audio": "same_as_text",
+    "subtitles": [],
+    "switching": {
+      "text": "Steam Library / Properties / Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "da",
+      "nl",
+      "fi",
+      "no",
+      "pl",
+      "pt-BR",
+      "ru",
+      "sv"
+    ]
+  },
+  "mod_injection": {
+    "base_archive": "Bundle_PC.ipk",
+    "overlay_archive": "patch_PC.ipk",
+    "scope": "local_play",
+    "strategy": "ipk_patch_or_loc8_overlay",
+    "text_input_pattern": "{language_code}.txt",
+    "text_merge_key": "string ID",
+    "text_module": "UBIART-LOC",
+    "text_tool": "Rayman Control Panel"
+  },
+  "profile_id": "rayman-legends-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "rayman-audio",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ubi_raki.c"
+    },
+    {
+      "id": "rayman-depot-list",
+      "url": "https://steamdb.info/app/242550/depots/"
+    },
+    {
+      "id": "rayman-loc8",
+      "url": "https://github.com/wukko/ubiart-loc8-converter"
+    },
+    {
+      "id": "rayman-main",
+      "url": "https://steamdb.info/depot/242551/"
+    },
+    {
+      "id": "rayman-mod",
+      "url": "https://github.com/RayCarrot/RaymanControlPanel/wiki/Mod-Loader"
+    },
+    {
+      "id": "rayman-online",
+      "url": "https://www.ubisoft.com/en-gb/help/purchases-and-rewards/article/decommissioning-of-online-services-for-older-legacy-ubisoft-games-n-to-z/000105855"
+    },
+    {
+      "id": "rayman-pc",
+      "url": "https://www.pcgamingwiki.com/wiki/Rayman_Legends"
+    },
+    {
+      "id": "rayman-retold",
+      "url": "https://staticctf.ubisoft.com/8aefmxkxpxwl/60rCIcQq5LIfTdGK11EL1H/4bc748c4e563640be2004619478aef1d/RLR_PR_LAUNCH_031226_EN.pdf#page=1"
+    },
+    {
+      "id": "rayman-steam",
+      "url": "https://store.steampowered.com/app/242550/?l=english&cc=us"
+    },
+    {
+      "id": "rayman-ubiart",
+      "url": "https://github.com/byvar/ubi-canvas-delta"
+    },
+    {
+      "id": "rayman-ubisoft",
+      "url": "https://www.ubisoft.com/en-gb/games/rayman-legends"
+    }
+  ],
+  "title": {
+    "display_name": "Rayman Legends",
+    "edition": "2013 original",
+    "game_id": "rayman-legends",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

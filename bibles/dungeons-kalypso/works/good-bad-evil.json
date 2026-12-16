@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "good-bad-evil-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2964020",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-good-bad-evil-steam-2964020",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "good-bad-evil"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2964020/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-good-bad-evil-steam-2964020",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "good-bad-evil-fact-rule",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "good-bad-evil"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2964020/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rule",
+        "type": "term"
+      },
+      "text_en": "Brynnhild leads the dwarves into the western region."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "good-bad-evil-fact-council",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "good-bad-evil"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2964020/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "council",
+        "type": "term"
+      },
+      "text_en": "The dwarves abduct the Council of Little Snots."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "good-bad-evil-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "good-bad-evil"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2964020/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "Brynnhild has a twin sister."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "good-bad-evil",
+    "level": "work",
+    "parents": [
+      "good-bad-evil-setting",
+      "good-bad-evil-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2964020/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "good-bad-evil-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "good-bad-evil-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2964020/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeons 4 - The Good, the Bad and the Evil (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "dungeons-4",
+    "franchises": [
+      "dungeons-kalypso"
+    ],
+    "id": "good-bad-evil",
+    "lines": [
+      "good-bad-evil-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2964020/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2964020/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeons 4 - The Good, the Bad and the Evil",
+    "work_type": "story_expansion",
+    "year": 2024
+  }
+}

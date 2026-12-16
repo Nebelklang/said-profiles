@@ -1,0 +1,785 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "normalized_digits",
+            "input": "0–9 / ٠–٩ / ۰–۹",
+            "normalized": "0123456789"
+          }
+        ],
+        "rule": "Map latn, arab and arabext digit values before typed parsing; retain the input numbering system for separator validation."
+      },
+      "id": "ar-number-digits",
+      "source": {
+        "url": "https://cldr.unicode.org/translation/core-data/numbering-systems"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "arab",
+            "input": "١٬٢٣٤٫٥",
+            "spoken": "ألف ومئتان وأربعة وثلاثون فاصلة خمسة"
+          }
+        ],
+        "rule": "Use numbering-system metadata for decimal and grouping marks."
+      },
+      "id": "ar-number-separators",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ar.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "standalone",
+            "input": "٢٧",
+            "spoken": "سبعة وعشرون"
+          }
+        ],
+        "rule": "Standalone count uses cardinal forms; units precede tens in compound values."
+      },
+      "id": "ar-number-cardinal-bare",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "signed_integer",
+            "input": "−7",
+            "spoken": "سالب سبعة"
+          }
+        ],
+        "rule": "Read a leading minus as a sign before an identifying value."
+      },
+      "id": "ar-number-cardinal-negative",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ar.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "feminine_noun",
+            "input": "1 car",
+            "spoken": "سيارة واحدة"
+          },
+          {
+            "context": "direct_object",
+            "input": "2 cars",
+            "spoken": "سيارتين"
+          }
+        ],
+        "rule": "One agrees after the singular noun; use the inflected dual for two."
+      },
+      "id": "ar-number-cardinal-one-two",
+      "source": {
+        "url": "https://learning.aljazeera.net/ar/node/951"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "masculine_noun",
+            "input": "3 files",
+            "spoken": "ثلاثة ملفات"
+          },
+          {
+            "context": "feminine_noun",
+            "input": "3 cars",
+            "spoken": "ثلاث سيارات"
+          }
+        ],
+        "rule": "Use reverse gender agreement with the noun's singular gender; counted noun is plural genitive."
+      },
+      "id": "ar-number-cardinal-three-ten",
+      "source": {
+        "url": "https://learning.aljazeera.net/ar/node/951"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "masculine",
+            "input": "11 files",
+            "spoken": "أحد عشر ملفًا"
+          },
+          {
+            "context": "direct_object",
+            "input": "12 files",
+            "spoken": "اثني عشر ملفًا"
+          },
+          {
+            "context": "nominative",
+            "input": "12 cars",
+            "spoken": "اثنتا عشرة سيارةً"
+          }
+        ],
+        "rule": "Both parts agree; inflect the first component of twelve for case; counted noun is singular accusative."
+      },
+      "id": "ar-number-cardinal-eleven-twelve",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "feminine",
+            "input": "13 cars",
+            "spoken": "ثلاث عشرة سيارةً"
+          },
+          {
+            "context": "masculine",
+            "input": "13 files",
+            "spoken": "ثلاثة عشر ملفًا"
+          }
+        ],
+        "rule": "Units component reverses gender; ten component agrees; counted noun is singular accusative."
+      },
+      "id": "ar-number-cardinal-thirteen-nineteen",
+      "source": {
+        "url": "https://learning.aljazeera.net/ar/node/951"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "nominative",
+            "input": "30 files",
+            "spoken": "ثلاثون ملفًا"
+          },
+          {
+            "context": "direct_object",
+            "input": "30 files",
+            "spoken": "ثلاثين ملفًا"
+          }
+        ],
+        "rule": "Use the nominative or oblique tens form; counted noun is singular accusative."
+      },
+      "id": "ar-number-cardinal-tens",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "nominative",
+            "input": "21 files",
+            "spoken": "واحد وعشرون ملفًا"
+          },
+          {
+            "context": "nominative",
+            "input": "23 cars",
+            "spoken": "ثلاث وعشرون سيارةً"
+          },
+          {
+            "context": "direct_object",
+            "input": "22 cars",
+            "spoken": "اثنتين وعشرين سيارةً"
+          }
+        ],
+        "rule": "Read units, conjunction, tens. One and two agree; three through nine reverse gender. Counted noun is singular accusative."
+      },
+      "id": "ar-number-cardinal-twenty-one-through-ninety-nine",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "exact_scale",
+            "input": "100 files",
+            "spoken": "مئة ملف"
+          },
+          {
+            "context": "nominative_exact_scale",
+            "input": "2000 files",
+            "spoken": "ألفا ملف"
+          },
+          {
+            "context": "exact_scale",
+            "input": "1000000 players",
+            "spoken": "مليون لاعب"
+          }
+        ],
+        "rule": "Inflect the scale internally; an exact hundred or thousand takes singular genitive. Resolve a following remainder with its own construction."
+      },
+      "id": "ar-number-cardinal-large",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "decimal",
+            "input": "1.05",
+            "spoken": "واحد فاصلة صفر خمسة"
+          },
+          {
+            "context": "decimal",
+            "input": "٣٫١٤",
+            "spoken": "ثلاثة فاصلة واحد أربعة"
+          }
+        ],
+        "rule": "Read integer, decimal separator, then individual fraction digits; preserve zeros."
+      },
+      "id": "ar-number-decimal",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ar.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "fraction",
+            "input": "1/2",
+            "spoken": "نصف"
+          },
+          {
+            "context": "fraction",
+            "input": "3/4",
+            "spoken": "ثلاثة أرباع"
+          }
+        ],
+        "rule": "Use the established fraction noun where available; distinguish from slash in dates or paths."
+      },
+      "id": "ar-number-fraction",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "ratio",
+            "input": "3:1",
+            "spoken": "ثلاثة إلى واحد"
+          }
+        ],
+        "rule": "Use ordered terms and the ratio connector when context identifies a ratio."
+      },
+      "id": "ar-number-fraction-ratio",
+      "source": {
+        "url": "https://www.w3.org/TR/MathML3/appendixc.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "masculine",
+            "input": "chapter 1",
+            "spoken": "الفصل الأول"
+          },
+          {
+            "context": "feminine",
+            "input": "stage 3",
+            "spoken": "المرحلة الثالثة"
+          }
+        ],
+        "rule": "Agree with noun in definiteness, gender and case."
+      },
+      "id": "ar-number-ordinal-simple",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "masculine",
+            "input": "chapter 11",
+            "spoken": "الفصل الحادي عشر"
+          },
+          {
+            "context": "feminine_nominative",
+            "input": "stage 21",
+            "spoken": "المرحلة الحادية والعشرون"
+          }
+        ],
+        "rule": "Use an agreeing ordinal unit; read the coordinated tens with grammatical case."
+      },
+      "id": "ar-number-ordinal-compound",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "gregorian_iso",
+            "input": "2026-12-08",
+            "spoken": "الثامن من ديسمبر عام ألفين وستة وعشرين"
+          },
+          {
+            "context": "hijri_labeled",
+            "input": "1 Ramadan 1448",
+            "spoken": "الأول من رمضان عام ألف وأربعمئة وثمانية وأربعين"
+          }
+        ],
+        "rule": "Resolve calendar and order first; read day, localized month name and year."
+      },
+      "id": "ar-number-date-absolute",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/verify/dates/ar.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "context": "locale_missing",
+            "input": "03/04/26"
+          }
+        ],
+        "rule": "Require date order and calendar for an ambiguous numeric date."
+      },
+      "id": "ar-number-date-ambiguous",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/verify/dates/ar.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "Lebanese_vocabulary",
+            "input": "March",
+            "spoken": "آذار"
+          }
+        ],
+        "rule": "Use the declared regional vocabulary for Gregorian month names."
+      },
+      "id": "ar-number-date-month-region",
+      "source": {
+        "url": "https://pcm.gov.lb/administration-and-institutions/official-holidays-and-public-holidays/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "12h_morning",
+            "input": "08:15",
+            "spoken": "الثامنة والربع صباحًا"
+          },
+          {
+            "context": "12h_evening",
+            "input": "20:30",
+            "spoken": "الثامنة والنصف مساءً"
+          },
+          {
+            "context": "midnight",
+            "input": "00:00",
+            "spoken": "منتصف الليل"
+          },
+          {
+            "context": "noon",
+            "input": "12:00",
+            "spoken": "الثانية عشرة ظهرًا"
+          }
+        ],
+        "rule": "Use feminine clock ordinals in spoken time; choose a day period from the resolved hour."
+      },
+      "id": "ar-number-clock-time",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/verify/dates/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "24h",
+            "input": "14:05",
+            "spoken": "الساعة الرابعة عشرة وخمس دقائق"
+          }
+        ],
+        "rule": "With a 24-hour output request, preserve the hour value and read minute quantity with agreement."
+      },
+      "id": "ar-number-clock-minutes",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/verify/dates/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "minutes_seconds",
+            "input": "1:03",
+            "spoken": "دقيقة وثلاث ثوانٍ"
+          }
+        ],
+        "rule": "For a parsed duration, inflect each named unit independently."
+      },
+      "id": "ar-number-time-duration",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "context": "type_missing",
+            "input": "3:1"
+          }
+        ],
+        "rule": "Require type metadata when the same token can denote time, duration, ratio or score."
+      },
+      "id": "ar-number-colon-ambiguous",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/verify/dates/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "major_and_minor",
+            "input": "USD 3.05",
+            "spoken": "ثلاثة دولارات أمريكية وخمسة سنتات"
+          },
+          {
+            "context": "standalone",
+            "input": "EUR 2",
+            "spoken": "يوروَان"
+          },
+          {
+            "context": "nominative",
+            "input": "SAR 12",
+            "spoken": "اثنا عشر ريالًا سعوديًا"
+          }
+        ],
+        "rule": "Resolve currency code before expansion; select minor unit from currency data and apply number agreement per unit."
+      },
+      "id": "ar-number-money-iso",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "context": "currency_missing",
+            "input": "$5"
+          }
+        ],
+        "rule": "Require currency metadata for an ambiguous symbol."
+      },
+      "id": "ar-number-money-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "distance",
+            "input": "5 km",
+            "spoken": "خمسة كيلومترات"
+          },
+          {
+            "context": "mass",
+            "input": "12 kg",
+            "spoken": "اثنا عشر كيلوغرامًا"
+          },
+          {
+            "context": "duration",
+            "input": "3 ms",
+            "spoken": "ثلاثة أجزاء من ألف من الثانية"
+          },
+          {
+            "context": "frequency",
+            "input": "12 MHz",
+            "spoken": "اثنا عشر ميغاهرتز"
+          }
+        ],
+        "rule": "Expand recognized case-sensitive units in Arabic; inflect number and unit together."
+      },
+      "id": "ar-number-unit-si",
+      "source": {
+        "url": "https://www.bipm.org/en/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "speed",
+            "input": "60 km/h",
+            "spoken": "ستون كيلومترًا في الساعة"
+          },
+          {
+            "context": "sample_rate",
+            "input": "48 kHz",
+            "spoken": "ثمانية وأربعون كيلوهرتز"
+          }
+        ],
+        "rule": "Read the resolved numerator unit followed by the denominator as a singular rate unit."
+      },
+      "id": "ar-number-unit-quotient",
+      "source": {
+        "url": "https://www.bipm.org/en/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "temperature",
+            "input": "−3 °C",
+            "spoken": "سالب ثلاث درجات مئوية"
+          },
+          {
+            "context": "angle",
+            "input": "90°",
+            "spoken": "تسعون درجةً"
+          }
+        ],
+        "rule": "Resolve temperature scale and sign before applying agreement."
+      },
+      "id": "ar-number-unit-degree",
+      "source": {
+        "url": "https://www.bipm.org/en/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "decimal_bytes",
+            "input": "8 GB",
+            "spoken": "ثمانية غيغابايت"
+          },
+          {
+            "context": "binary_bytes",
+            "input": "8 GiB",
+            "spoken": "ثمانية غيبيبايت"
+          }
+        ],
+        "rule": "Resolve bit versus byte and decimal versus binary prefix before rendering."
+      },
+      "id": "ar-number-unit-data",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "latn",
+            "input": "37%",
+            "spoken": "سبعة وثلاثون في المئة"
+          },
+          {
+            "context": "arab",
+            "input": "٥٪",
+            "spoken": "خمسة في المئة"
+          },
+          {
+            "context": "decimal",
+            "input": "0.5%",
+            "spoken": "صفر فاصلة خمسة في المئة"
+          }
+        ],
+        "rule": "Read the signed or decimal value before the MSA percent phrase."
+      },
+      "id": "ar-number-percent",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "catalog_title",
+            "entry_id": "ar-name-final-fantasy-vii",
+            "input": "Final Fantasy VII"
+          }
+        ]
+      },
+      "id": "ar-number-roman-title",
+      "source": {
+        "url": "https://www.square-enix-games.com/en_US/news/post-final-fantasy-vii-remake-games"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "ordinal_field",
+            "input": "Chapter IV",
+            "spoken": "الفصل الرابع"
+          }
+        ],
+        "rule": "In an explicitly Roman ordinal field, decode the numeral and agree with the noun."
+      },
+      "id": "ar-number-roman-enumeration",
+      "source": {
+        "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-modern-standard-arabic/numerals-and-numeral-phrases/B846B8A517C12AF54F3663ABD97D413C"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "context": "type_missing",
+            "input": "IV"
+          }
+        ],
+        "rule": "Require a title or numeral field to disambiguate a Roman-shaped token."
+      },
+      "id": "ar-number-roman-ambiguous",
+      "source": {
+        "url": "https://www.square-enix-games.com/en_US/news/post-final-fantasy-vii-remake-games"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "release",
+            "input": "1.0.2",
+            "spoken": "واحد نقطة صفر نقطة اثنان"
+          },
+          {
+            "context": "prerelease_literal",
+            "input": "2.0.0-rc.1",
+            "spoken": "اثنان نقطة صفر نقطة صفر شرطة آر سي نقطة واحد"
+          }
+        ],
+        "rule": "Read each component and pronounce separators; preserve prerelease and build tokens in typed versions."
+      },
+      "id": "ar-number-version",
+      "source": {
+        "url": "https://semver.org/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "identifier",
+            "input": "007",
+            "spoken": "صفر صفر سبعة"
+          }
+        ],
+        "rule": "Read digits individually and preserve initial zeros for explicit identifiers."
+      },
+      "id": "ar-number-numeric-id",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "score_team_a_first",
+            "input": "3:1",
+            "spoken": "ثلاثة مقابل واحد"
+          },
+          {
+            "context": "score_team_a_first",
+            "input": "2–0",
+            "spoken": "اثنان مقابل صفر"
+          },
+          {
+            "context": "tied_score",
+            "input": "0:0",
+            "spoken": "صفر مقابل صفر"
+          }
+        ]
+      },
+      "id": "ar-number-score",
+      "source": {
+        "url": "https://inside.fifa.com/ar/data-centre/matches"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "range",
+            "input": "3–5",
+            "spoken": "من ثلاثة إلى خمسة"
+          }
+        ],
+        "rule": "Use a range connector for inclusive bounds where context supplies range semantics."
+      },
+      "id": "ar-number-range",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "ar",
+  "schema": "said.locale.pronunciation.v1"
+}

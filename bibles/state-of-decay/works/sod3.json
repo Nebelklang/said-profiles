@@ -1,0 +1,189 @@
+{
+  "entries": [
+    {
+      "audio_locales_listed": [
+        "en"
+      ],
+      "evidence": "source_backed",
+      "id": "language-sod3-steam-ea",
+      "kind": "world_fact",
+      "languages": {
+        "de": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Windows / Steam",
+      "scope": {
+        "editions": [
+          "sod3-steam-ea"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1340720/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "language:sod3-steam-ea",
+        "type": "release_language"
+      },
+      "work_status": "announced"
+    },
+    {
+      "domain": "setting_concept",
+      "evidence": "source_backed",
+      "id": "term-plague-war",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:plague-war",
+        "label_en": "Plague War",
+        "type": "term"
+      }
+    },
+    {
+      "domain": "place",
+      "evidence": "source_backed",
+      "id": "term-settlement",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.stateofdecay.com/state-of-decay-3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:settlement",
+        "label_en": "Settlement",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sod3-established-premise",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.stateofdecay.com/state-of-decay-3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting:sod3",
+        "type": "setting"
+      },
+      "text_en": "Communities establish settlements years after the initial outbreak in a world affected by blood plague."
+    }
+  ],
+  "layer": {
+    "id": "sod3",
+    "level": "work",
+    "parents": [
+      "outbreak-continuity",
+      "mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "sod3"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "outbreak-continuity": {
+        "evidence": "source_backed",
+        "relation": "years_after_initial_outbreak",
+        "source": {
+          "url": "https://www.stateofdecay.com/state-of-decay-3/"
+        }
+      }
+    },
+    "continuities": [
+      "outbreak-continuity"
+    ],
+    "continuity_status": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.stateofdecay.com/state-of-decay-3/"
+      },
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sod3-steam-ea",
+        "platforms": [
+          "Windows / Steam"
+        ],
+        "release_date": "2027-03-02",
+        "source": {
+          "url": "https://store.steampowered.com/news/app/1340720/view/676265139769442431"
+        },
+        "status": "confirmed",
+        "title_en": "Steam Early Access",
+        "type": "announced_early_access",
+        "year": 2027
+      },
+      {
+        "evidence": "source_backed",
+        "id": "sod3-xbox-pc-preview",
+        "platforms": [
+          "Windows / Xbox PC"
+        ],
+        "release_date": "2027-03-02",
+        "source": {
+          "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+        },
+        "status": "confirmed",
+        "title_en": "Xbox PC Game Preview",
+        "type": "announced_early_access",
+        "year": 2027
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "state-of-decay"
+    ],
+    "full_release": {
+      "evidence": "source_backed",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X|S",
+        "Windows / Steam",
+        "Windows / Epic Games Store",
+        "Windows / PC storefronts"
+      ],
+      "source": {
+        "url": "https://www.wearesecretmode.com/news/community-is-survival-state-of-decay-3-launches-into-early-access-on-march-2-2027"
+      },
+      "status": "confirmed"
+    },
+    "id": "sod3",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_date": "2027-03-02",
+    "release_order": 9,
+    "source": {
+      "url": "https://store.steampowered.com/news/app/1340720/view/676265139769442431"
+    },
+    "status": "confirmed",
+    "supporting_sources": [
+      {
+        "url": "https://www.wearesecretmode.com/news/community-is-survival-state-of-decay-3-launches-into-early-access-on-march-2-2027"
+      },
+      {
+        "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+      }
+    ],
+    "title_en": "State of Decay 3",
+    "work_status": "announced_early_access",
+    "year": 2027
+  }
+}

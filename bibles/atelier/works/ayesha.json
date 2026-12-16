@@ -1,0 +1,300 @@
+{
+  "conflicts": [
+    {
+      "evidence": "inference",
+      "id": "conflict-ayesha-dx-english-audio",
+      "issue_en": "Koei Tecmo’s DX site credits an English cast. The Steam matrix lists Japanese as the sole full-audio language. Actual platform and scene coverage is unresolved.",
+      "kind": "edition_evidence",
+      "scope": {
+        "editions": [
+          "ayesha-dx"
+        ],
+        "works": [
+          "ayesha"
+        ]
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/1152300/?l=english"
+        }
+      ],
+      "status": "candidate"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-ayesha-altugle",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ayesha-altugle",
+        "label_en": "Ayesha Altugle",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-ayesha-altugle",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ayesha-altugle",
+        "type": "character"
+      },
+      "value_en": "apothecary"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-nio-altugle",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "sources": [
+        {
+          "url": "https://www.synchronkartei.de/serie/35360"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:nio-altugle",
+        "label_en": "Nio Altugle",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-nio-altugle",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:nio-altugle",
+        "type": "character"
+      },
+      "value_en": "Ayesha's missing sister"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-ayesha-altugle",
+      "kind": "pronunciation",
+      "label": "Ayesha",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/duskdx/about.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:ayesha-altugle",
+        "type": "character"
+      },
+      "value": "Aasha"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-ayesha-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ayesha",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:marina-inoue",
+      "evidence": "source_backed",
+      "id": "cast-ayesha-ayesha-altugle-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ayesha-altugle",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-ayesha-ja-credits"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-ayesha-en-credits",
+      "kind": "voice_edition",
+      "locale": "en",
+      "role": "dub",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ayesha",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:erika-harlacher",
+      "evidence": "source_backed",
+      "id": "cast-ayesha-ayesha-altugle-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ayesha-altugle",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-ayesha-en-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-nio-ayesha-sister",
+      "kind": "world_fact",
+      "object": "character:ayesha-altugle",
+      "predicate": "sister",
+      "revealed_in": {
+        "work": "ayesha"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:nio-altugle",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-dusk-traits-stock-yard",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/duskdx/ayesha/en/3600.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:dusk-traits-stock-yard",
+        "label_en": "Traits Stock Yard",
+        "type": "concept"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-ayesha",
+    "level": "work",
+    "parents": [
+      "continuity-dusk",
+      "line-dusk-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "ayesha"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "dusk": 1
+    },
+    "continuities": [
+      "dusk"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "ayesha-plus",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/form/atelier-enquete-2024-en"
+        },
+        "sources": [
+          {
+            "url": "https://backlodge.games/franchises/atelier"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "Atelier Ayesha Plus: The Alchemist of Dusk",
+        "type": "enhanced_port",
+        "year": 2014
+      },
+      {
+        "evidence": "source_backed",
+        "id": "ayesha-dx",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/atelier/duskdx/about.html"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/1152300/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Ayesha: The Alchemist of Dusk DX",
+        "type": "dx",
+        "year": 2019
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "ayesha",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "ayesha-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/1152300/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "dusk-games"
+    ],
+    "medium": "game",
+    "release_order": 28,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/duskdx/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Ayesha: The Alchemist of Dusk",
+    "year": 2012
+  }
+}

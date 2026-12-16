@@ -1,0 +1,61 @@
+{
+  "category": "timeline_exchange",
+  "facts": {
+    "fields": {
+      "CPNT": [
+        "Length"
+      ],
+      "MSLT": [
+        "Segment",
+        "EditRate",
+        "TrackDesc"
+      ],
+      "SCLP": [
+        "SourceID",
+        "SourceTrackID",
+        "StartTime"
+      ],
+      "SEQU": [
+        "Components"
+      ],
+      "TRKD": [
+        "TrackID",
+        "Origin"
+      ],
+      "classes": [
+        "CMOB",
+        "MMOB",
+        "SMOB",
+        "MSLT",
+        "SEQU",
+        "SCLP",
+        "TCCP"
+      ],
+      "media": [
+        "external",
+        "embedded"
+      ]
+    },
+    "time_base": {
+      "origin": "OMFI:TRKD:Origin",
+      "rate": "OMFI:MSLT:EditRate",
+      "timecode": [
+        "OMFI:TCCP:Start",
+        "OMFI:TCCP:FPS",
+        "OMFI:TCCP:Drop"
+      ],
+      "unit": "Edit units"
+    }
+  },
+  "file_extensions": [
+    ".omf"
+  ],
+  "format_id": "omf",
+  "name": "OMF Interchange 2.1",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/OmfooGuy/Omfoo",
+    "https://resources.avid.com/SupportFiles/attach/MCFC_IOG.pdf#page=340",
+    "https://www.cubase.it/wp/wp-content/uploads/2014/12/omfspec21.pdf"
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "English(US) voice subtree with speaker directories and named conversation/chatter WEM files.",
+      "bank_root": "PillarsOfEternityII_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows",
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "dead_depot",
+          "dead_ww"
+        ]
+      },
+      "format": "Wwise .wem and .bnk",
+      "locales": {
+        "en": {
+          "container": "loose .wem media",
+          "paths": [
+            "PillarsOfEternityII_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/Voices/English(US)"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "XML .stringtable (conversation text)",
+          "paths": [
+            "PillarsOfEternityII_Data/exported/localized/en/text/conversations"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "dead_dev",
+          "poe_console"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "Locale directory, table filename and entry ID.",
+      "containers": [
+        {
+          "format": "XML .stringtable",
+          "paths": [
+            "PillarsOfEternityII_Data/exported/localized/en/text"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "dead_con",
+          "dead_dev",
+          "poe_console"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "dead_depot",
+        "store_560130"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "PillarsOfEternityII_Data",
+      "PillarsOfEternityII_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/Voices/English(US)"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "560130"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "560131"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Obsidian documents separate *_exported trees for expansion/DLC game-data bundles."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dead_con"
+        ]
+      },
+      "id": "dlc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "dead_con",
+        "dead_depot",
+        "dead_ww"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://forums.obsidian.net/topic/97998-useful-tutorials-and-links/?comment=2012118&do=findComment"
+      },
+      {
+        "url": "https://eternity.obsidian.net/game-data-formats/concepts"
+      },
+      {
+        "url": "https://steamdb.info/depot/560131/"
+      },
+      {
+        "url": "https://forums.obsidian.net/topic/94795-obsidian-will-you-provide-xml-documentation-or-other-editing-tools-on-release/?comment=1958176&do=findComment"
+      },
+      {
+        "url": "https://s3.amazonaws.com/obsidian-media/deadfire/deadfire-game-manual.pdf#page=61"
+      },
+      {
+        "url": "https://pillarsofeternity.fandom.com/wiki/Console"
+      },
+      {
+        "url": "https://store.steampowered.com/app/560130/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "dead_audio"
+        ]
+      },
+      "id": "text-audio-override-boundary",
+      "summary": "The string-table override covers text; community reports describe audio as a separate Wwise path."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "poe_console",
+        "store_560130"
+      ]
+    },
+    "mechanism": "The game selects text by localized directory; the Steam release lists English as the only full-audio language."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_560130"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_560130"
+        ]
+      },
+      "voice": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_560130"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "switching": "The game selects text by localized directory; the Steam release lists English as the only full-audio language.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "pt-BR"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "dead_con",
+        "dead_dev",
+        "poe_console"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "Mirror localized/<locale>/text beneath PillarsOfEternityII_Data/override/<mod>/; use the in-game Mod Manager for supported overrides."
+  },
+  "profile_id": "pillars-of-eternity-ii-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dead_audio",
+      "url": "https://forums.obsidian.net/topic/97998-useful-tutorials-and-links/?comment=2012118&do=findComment"
+    },
+    {
+      "id": "dead_con",
+      "url": "https://eternity.obsidian.net/game-data-formats/concepts"
+    },
+    {
+      "id": "dead_depot",
+      "url": "https://steamdb.info/depot/560131/"
+    },
+    {
+      "id": "dead_dev",
+      "url": "https://forums.obsidian.net/topic/94795-obsidian-will-you-provide-xml-documentation-or-other-editing-tools-on-release/?comment=1958176&do=findComment"
+    },
+    {
+      "id": "dead_ww",
+      "url": "https://s3.amazonaws.com/obsidian-media/deadfire/deadfire-game-manual.pdf#page=61"
+    },
+    {
+      "id": "poe_console",
+      "url": "https://pillarsofeternity.fandom.com/wiki/Console"
+    },
+    {
+      "id": "store_560130",
+      "url": "https://store.steampowered.com/app/560130/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Pillars of Eternity II: Deadfire",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "dead_depot",
+        "store_560130"
+      ]
+    },
+    "game_id": "pillars-of-eternity-ii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

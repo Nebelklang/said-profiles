@@ -1,0 +1,1530 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Resolve title cue to a Unity object or middleware event, then to the locale-specific media where applicable.",
+      "containers": [
+        {
+          "codec_options": [
+            "PCM",
+            "ADPCM",
+            "Vorbis",
+            "MP3"
+          ],
+          "evidence": "source_backed",
+          "format": "unity-audioclip",
+          "note": "These are documented AudioClip compression options. Imported clips can be localized through a locale Asset Table's key ID and referenced asset GUID. The media path and compression setting must be confirmed from the clip.",
+          "paths": [
+            "<Player>_Data/*.resource"
+          ],
+          "source": [
+            "U-AUDIO",
+            "U-TABLE",
+            "U-ASSET"
+          ]
+        },
+        {
+          "addressing": "FMOD event path or GUID; an audio table can additionally select a sample by key.",
+          "codec_options": [
+            "Vorbis",
+            "FADPCM",
+            "PCM"
+          ],
+          "evidence": "source_backed",
+          "format": "fmod-studio-bank",
+          "note": "FMOD for Unity can ship loose banks or banks as TextAssets in bundles or Addressables. Localized audio tables can generate one locale-suffixed bank per language. Confirm that the strings bank is available where event path lookup is used.",
+          "paths": [
+            "<Player>_Data/StreamingAssets/**/*.bank"
+          ],
+          "source": [
+            "F-UNITY",
+            "F-BUILD",
+            "F-CODEC"
+          ]
+        },
+        {
+          "addressing": "Wwise event and bank identity plus media ID and configured language.",
+          "codec_options": [
+            "PCM",
+            "Wwise IMA ADPCM",
+            "Wwise Vorbis",
+            "Opus"
+          ],
+          "evidence": "source_backed",
+          "format": "wwise-soundbank-and-media",
+          "note": "Look for .bnk and .wem under the project's bank output or in a Wwise Addressables build. Media can be packaged with bank data or delivered separately. The Wwise integration controls bank resolution.",
+          "path_scope": "Example from Wwise's classic StreamingAssets integration. The bank output path is configurable and Addressables packaging can differ.",
+          "paths": [
+            "<Player>_Data/StreamingAssets/Audio/GeneratedSoundBanks/**"
+          ],
+          "source": [
+            "W-BANK",
+            "W-ADDR",
+            "W-LOCALE",
+            "T-VGM",
+            "W-PATH"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "corroboration": [
+          "F-UNITY",
+          "W-BANK",
+          "W-ADDR"
+        ],
+        "source": "U-AUDIO"
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": "U-FACE"
+      },
+      "note": "Blend-shape weights are a supported animation control. Whether a title stores facial curves, viseme tracks or only runtime-driven animation requires title-specific evidence."
+    },
+    "subtitles": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "corroboration": [
+          "U-PLAYER"
+        ],
+        "source": "U-STRING"
+      },
+      "note": "A title can reuse string tables for display text. Cue timing, sequence, speaker and cutscene bindings require title evidence."
+    },
+    "text": {
+      "containers": [
+        {
+          "addressing": "Serialized TextAsset object or project-defined asset key.",
+          "evidence": "source_backed",
+          "format": "unity-textasset",
+          "note": "Source text can include JSON or CSV. A .bytes import is exposed as bytes. The game defines the payload schema.",
+          "source": [
+            "U-TEXT"
+          ]
+        },
+        {
+          "addressing": "Serialized object and its declared script type.",
+          "evidence": "inference",
+          "format": "unity-scriptableobject",
+          "note": "A project can define a localization table as a ScriptableObject. Field layout and keys are project-defined.",
+          "source": [
+            "U-SCRIPT",
+            "T-PY"
+          ]
+        },
+        {
+          "addressing": "Collection identity plus shared key name or key ID and locale.",
+          "evidence": "source_backed",
+          "format": "unity-localization-string-table",
+          "interchange": [
+            "CSV",
+            "XLIFF 1.2",
+            "XLIFF 2.0"
+          ],
+          "note": "CSV and XLIFF are supported editor interchange. The shipped table representation follows the project's Addressables build.",
+          "source": [
+            "U-STRING",
+            "U-CSV",
+            "U-XLF"
+          ]
+        },
+        {
+          "addressing": "Language Source plus term key and language.",
+          "evidence": "source_backed",
+          "format": "i2-localization-language-source",
+          "note": "Language Sources may live in Resources, scenes or bundles.",
+          "source": [
+            "I2-SOURCE",
+            "I2-CSV"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "corroboration": [
+          "I2-SOURCE",
+          "U-TEXT"
+        ],
+        "source": "U-STRING"
+      }
+    },
+    "video_with_audio": {
+      "codec_examples": [
+        {
+          "audio": "AAC",
+          "container": "MP4",
+          "video": [
+            "H.264",
+            "H.265"
+          ]
+        },
+        {
+          "audio": "Vorbis",
+          "container": "WebM",
+          "video": [
+            "VP8"
+          ]
+        }
+      ],
+      "containers": [
+        {
+          "evidence": "source_backed",
+          "format": "unity-videoclip",
+          "note": "Imported VideoClip can be serialized with streamed resource data. The VideoPlayer can select its audio tracks.",
+          "paths": [
+            "<Player>_Data/*.resource"
+          ],
+          "source": [
+            "U-ASSET",
+            "U-PLAYER"
+          ]
+        },
+        {
+          "evidence": "inference",
+          "format": "loose-video-file",
+          "note": "A title can deliver video as a loose file or use a runtime URL.",
+          "paths": [
+            "<Player>_Data/StreamingAssets/**"
+          ],
+          "source": [
+            "U-STREAM",
+            "U-PLAYER"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "corroboration": [
+          "U-PLAYER",
+          "U-ASSET"
+        ],
+        "source": "U-VIDEO"
+      },
+      "note": "Examples follow Unity's compatibility guidance. Record track indices, channels, duration and playback target for the selected build."
+    }
+  },
+  "containers": [
+    {
+      "addressing": "Serialized-file scope plus object PathID; resolve external references in the context of their source file.",
+      "evidence": "source_backed",
+      "format": "unity-serialized-file",
+      "paths": [
+        "<Player>_Data/globalgamemanagers",
+        "<Player>_Data/level*",
+        "<Player>_Data/sharedassets*.assets",
+        "<Player>_Data/resources.assets"
+      ],
+      "source": [
+        "U-BUILD",
+        "T-PY"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "format": "unity-player-archive",
+      "note": "Optional LZ4-packed Player data, which can contain the serialized files listed above.",
+      "paths": [
+        "<Player>_Data/data.unity3d"
+      ],
+      "source": [
+        "U-BUILD"
+      ]
+    },
+    {
+      "addressing": "Bundle plus asset name or path; serialized members can use CAB-* names and have external bundle dependencies.",
+      "compression": [
+        "uncompressed",
+        "LZMA",
+        "LZ4"
+      ],
+      "evidence": "source_backed",
+      "format": "unity-assetbundle",
+      "note": "Bundle location is chosen by the game. Distinguish archive compression from the codecs used by its assets.",
+      "source": [
+        "U-ASSET",
+        "U-COMP",
+        "U-ADDR-GROUP"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "format": "unity-resource-sidecars",
+      "note": "Unity records .resS for large texture and mesh data and .resource for large audio and video data in these build outputs. Equivalent sidecars can accompany serialized files inside bundles.",
+      "paths": [
+        "<Player>_Data/*.resS",
+        "<Player>_Data/*.resource"
+      ],
+      "source": [
+        "U-BUILD",
+        "U-ASSET"
+      ]
+    },
+    {
+      "addressing": "A catalog resolves keys to resource locations and dependencies. Lookup can use an address or label when included in the catalog.",
+      "evidence": "source_backed",
+      "format": "unity-addressables",
+      "note": "A build can also use remote content and updated catalogs. A bundle filename alone does not identify a localized entry.",
+      "path_scope": "Common local pattern; catalog and group paths are configurable.",
+      "paths": [
+        "<Player>_Data/StreamingAssets/aa/**"
+      ],
+      "source": [
+        "U-STREAM",
+        "U-ADDR",
+        "U-ADDR-GROUP",
+        "T-UABEA"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "format": "unity-streaming-assets",
+      "note": "The build copies project StreamingAssets files as-is. The game decides how to read their contents.",
+      "paths": [
+        "<Player>_Data/StreamingAssets/**"
+      ],
+      "source": [
+        "U-STREAM"
+      ]
+    }
+  ],
+  "engine": {
+    "evidence": "source_backed",
+    "family": "unity",
+    "platform": "pc-windows",
+    "runtime": "Unity Player",
+    "scripting_backends": [
+      "Mono",
+      "IL2CPP"
+    ],
+    "source": [
+      "U-BACKEND"
+    ]
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity3d.com/2021.3/Documentation/Manual/AssetBundlesIntro.html"
+        ]
+      },
+      "id": "assetbundle_target",
+      "summary": "Unity AssetBundles are platform-targeted asset archives loaded at runtime."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity3d.com/Manual/StreamingAssets.html"
+        ]
+      },
+      "id": "unity-streamingassets-windows",
+      "summary": "Windows StreamingAssets resolves to Application.dataPath/StreamingAssets."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Unity-Technologies/UnityDataTools/blob/main/Documentation/assetbundle-format.md"
+        ]
+      },
+      "id": "assetbundles",
+      "summary": "AssetBundles package serialized Unity objects and can reference streamed data."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity.cn/Packages/com.unity.addressables%401.22/manual/convert-project-to-addressables.html"
+        ]
+      },
+      "id": "addressables-layout",
+      "summary": "Addressables can ship runtime configuration and local AssetBundles in StreamingAssets. The build catalog should determine title-specific bundle identities and dependencies."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity.com/en-us/engine/6000.0/manual/assets-and-media/assets-managing-runtime/assetbundles-section/asset-bundles-intro"
+        ]
+      },
+      "id": "asset-bundle-dependencies",
+      "summary": "Unity AssetBundles are platform-specific runtime asset containers and can reference assets in other bundles; account for these dependencies when changing package contents."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity.com/en-us/engine/6000.0/manual/audio/files/introduction"
+        ]
+      },
+      "id": "audio-encoding",
+      "summary": "Unity imports and can transcode audio for the target platform. Determine the runtime codec from shipped media metadata."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity.com/en-us/engine/6000.0/manual/programming-environment/scripting-backends/intro"
+        ]
+      },
+      "id": "scripting-backends",
+      "summary": "Unity can use Mono or IL2CPP."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity.cn/6000.6/Documentation/Manual/StreamingAssets.html"
+        ]
+      },
+      "id": "streaming-assets",
+      "summary": "Unity copies StreamingAssets files into the build without asset import; use the documented runtime path and resolve each title's subdirectories from evidence."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity.com/en-us/engine/6000.0/manual/assets-and-media/asset-types/class-text-asset"
+        ]
+      },
+      "id": "textasset-payload",
+      "summary": "TextAsset can carry imported text or binary bytes; an object of this type alone leaves the title's text encoding, syntax and keys undetermined."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity3d.com/6000.0/Documentation/Manual/assetbundles-file-format.html",
+          "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/LoadingAddressableAssets.html"
+        ]
+      },
+      "id": "unity-bundles-and-addressables",
+      "parents": [
+        "engine:unity"
+      ],
+      "summary": "AssetBundles store serialized assets and optional resource streams. Addressables resolves asset locations through a catalog."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity3d.com/Manual/StreamingAssets.html"
+        ]
+      },
+      "id": "unity-streaming-assets",
+      "summary": "Unity documents StreamingAssets as verbatim files beneath the player data folder on Windows. Title-specific scenario encodings and bundle formats still require separate evidence.",
+      "topic": "packaging"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unity.cn/Manual/StreamingAssets.html"
+        ]
+      },
+      "id": "unity-streamingassets",
+      "parents": [
+        "engine:unity"
+      ],
+      "summary": "Windows StreamingAssets uses Application.dataPath/StreamingAssets and copies source files verbatim."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "bundle-rebuild",
+      "severity": "high",
+      "source": [
+        "U-DET",
+        "U-ASSET",
+        "U-ADDR-GROUP"
+      ],
+      "summary": "Unity builder determinism depends on toolchain and inputs; readable output can serialize differently."
+    },
+    {
+      "evidence": "inference",
+      "id": "serialized-references",
+      "severity": "high",
+      "source": [
+        "U-BUILD",
+        "U-ASSET",
+        "T-PY"
+      ],
+      "summary": "Object identity and externally stored media require the serialized file context."
+    },
+    {
+      "evidence": "inference",
+      "id": "localized-keys",
+      "severity": "medium",
+      "source": [
+        "U-STRING",
+        "U-TABLE",
+        "U-LOCALE"
+      ],
+      "summary": "String keys, stable IDs, placeholders and locale fallback are part of the lookup behavior."
+    },
+    {
+      "evidence": "inference",
+      "id": "media-timing",
+      "severity": "high",
+      "source": [
+        "U-AUDIO",
+        "U-PLAYER",
+        "F-BUILD",
+        "W-BANK"
+      ],
+      "summary": "Changing encoded byte count, clip duration or track mapping can affect different playback layers."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "corroboration": [
+        "I2-USE",
+        "F-UNITY",
+        "W-LOCALE"
+      ],
+      "source": "U-LOCALE"
+    },
+    "mechanism": "Project-selected locale and middleware bank set",
+    "routes": [
+      {
+        "evidence": "source_backed",
+        "mechanism": "Unity Localization",
+        "note": "Startup locale selectors run in configured order until one resolves a locale. SelectedLocale can change during play. String Tables and Asset Tables resolve against locale.",
+        "source": [
+          "U-LOCALE",
+          "U-SELECT",
+          "U-STRING",
+          "U-TABLE"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "mechanism": "I2 Localization",
+        "note": "The I2 SetLanguage component exposes language changes; active Language Sources resolve terms.",
+        "source": [
+          "I2-USE",
+          "I2-SOURCE"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "mechanism": "FMOD localized audio tables",
+        "note": "The game chooses which localized bank to load for its selected voice language.",
+        "source": [
+          "F-UNITY"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "mechanism": "Wwise localized banks",
+        "note": "Set the audio language and manage loading or reloading the corresponding banks. The title decides how the choice relates to text locale.",
+        "source": [
+          "W-ADDR",
+          "W-LOCALE"
+        ]
+      }
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "corroboration": [
+        "BEP",
+        "MELON"
+      ],
+      "source": "U-CATALOG"
+    },
+    "load_order": [
+      {
+        "evidence": "inference",
+        "order": [
+          "Resolve and load required dependency bundles",
+          "Load the content bundle",
+          "Resolve asset references before the game consumes them"
+        ],
+        "route": "AssetBundles",
+        "source": [
+          "U-ASSET"
+        ]
+      },
+      {
+        "evidence": "inference",
+        "note": "A supplemental catalog is an explicit load. Duplicate key precedence depends on how the game resolves locations.",
+        "order": [
+          "Initialize the configured catalog",
+          "Register a supplemental catalog where supported",
+          "Resolve keys and dependencies before consumption"
+        ],
+        "route": "Addressables",
+        "source": [
+          "U-ADDR",
+          "U-CATALOG"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "note": "IL2CPP has a distinct setup and first-run interop generation.",
+        "order": [
+          "Game bootstrap and BepInEx preloader",
+          "Optional assembly patchers on the documented Mono route",
+          "Runtime plugins"
+        ],
+        "paths": [
+          "BepInEx/patchers/",
+          "BepInEx/plugins/"
+        ],
+        "route": "BepInEx",
+        "source": [
+          "BEP",
+          "BEP-PRE",
+          "BEP-IL"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "note": "Separate Mono and IL2CPP compatibility from the title's callback and dependency order. Confirm the chosen release and title hook.",
+        "order": [
+          "Game bootstrap and MelonLoader initialization",
+          "Early plugins",
+          "Unity mods"
+        ],
+        "paths": [
+          "Plugins/",
+          "Mods/"
+        ],
+        "route": "MelonLoader",
+        "source": [
+          "MELON"
+        ]
+      }
+    ],
+    "strategy": "Title-specific supplemental content or runtime plugin"
+  },
+  "profile_id": "unity",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "Repack the actual banks or clip resources unchanged and compare whole bytes.",
+        "source": [
+          "U-AUDIO",
+          "F-BUILD",
+          "W-BANK"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Replace at equal playback duration; separately record encoded size and stream offsets.",
+        "source": [
+          "U-AUDIO",
+          "F-BUILD",
+          "W-BANK"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Play a shorter replacement through the original event and inspect the remainder of the cue.",
+        "source": [
+          "U-AUDIO",
+          "F-BUILD",
+          "W-BANK"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "U-AUDIO",
+          "F-BUILD",
+          "W-BANK"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Exercise a longer replacement through playback and check slot, callback and subtitle timing.",
+        "source": [
+          "U-AUDIO",
+          "F-BUILD",
+          "W-BANK"
+        ],
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "Identify the actual representation before testing a byte-identical repack.",
+        "source": [
+          "U-FACE"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "U-FACE"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "U-FACE"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Validate rig bindings, channel counts and curve structure.",
+        "source": [
+          "U-FACE"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "U-FACE"
+        ],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "Establish a byte-identical no-edit baseline for the actual cue store.",
+        "source": [
+          "U-STRING",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Exercise same-length text against the original cue and sync.",
+        "source": [
+          "U-STRING",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "U-STRING",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Validate cue IDs, timebase and event references.",
+        "source": [
+          "U-STRING",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "U-STRING",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "U-DET",
+          "U-STRING",
+          "I2-SOURCE"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Replace a value with equal encoded size and exercise locale lookup.",
+        "source": [
+          "U-DET",
+          "U-STRING",
+          "I2-SOURCE"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Validate a shorter string with the original keys and formatting metadata.",
+        "source": [
+          "U-DET",
+          "U-STRING",
+          "I2-SOURCE"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "U-DET",
+          "U-STRING",
+          "I2-SOURCE"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Validate larger encoded payload, layout and loaded catalog dependencies.",
+        "source": [
+          "U-DET",
+          "U-STRING",
+          "I2-SOURCE"
+        ],
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "U-ASSET",
+          "U-VIDEO",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Validate a same-duration replacement and preserve audio-track mapping.",
+        "source": [
+          "U-ASSET",
+          "U-VIDEO",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "U-ASSET",
+          "U-VIDEO",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Validate matching stream layout, IDs, timebases and references.",
+        "source": [
+          "U-ASSET",
+          "U-VIDEO",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "U-ASSET",
+          "U-VIDEO",
+          "U-PLAYER"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "BEP",
+      "url": "https://github.com/BepInEx/BepInEx"
+    },
+    {
+      "id": "BEP-IL",
+      "url": "https://docs.bepinex.dev/master/articles/user_guide/installation/unity_il2cpp.html"
+    },
+    {
+      "id": "BEP-PRE",
+      "url": "https://docs.bepinex.dev/articles/dev_guide/preloader_patchers.html"
+    },
+    {
+      "id": "F-BUILD",
+      "url": "https://www.fmod.com/docs/2.04/studio/managing-assets.html"
+    },
+    {
+      "id": "F-CODEC",
+      "url": "https://www.fmod.com/docs/2.04/api/platforms-win.html"
+    },
+    {
+      "id": "F-UNITY",
+      "url": "https://fmod.com/docs/2.04/unity/user-guide.html"
+    },
+    {
+      "id": "I2-CSV",
+      "url": "https://inter-illusion.com/assets/I2LocalizationManual/Spreadsheets.html"
+    },
+    {
+      "id": "I2-SOURCE",
+      "url": "https://www.inter-illusion.com/assets/I2LocalizationManual/LanguageSources.html"
+    },
+    {
+      "id": "I2-USE",
+      "url": "https://inter-illusion.com/tools/i2-localization/how-to-localize"
+    },
+    {
+      "id": "MELON",
+      "url": "https://github.com/LavaGang/MelonLoader"
+    },
+    {
+      "id": "T-PY",
+      "url": "https://github.com/K0lb3/UnityPy"
+    },
+    {
+      "id": "T-UABEA",
+      "url": "https://github.com/nesrak1/UABEA"
+    },
+    {
+      "id": "T-VGM",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/FORMATS.md"
+    },
+    {
+      "id": "U-ADDR",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/RemoteContentDistribution.html"
+    },
+    {
+      "id": "U-ADDR-GROUP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/GroupSchemas.html"
+    },
+    {
+      "id": "U-ASSET",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/assetbundles-file-format.html"
+    },
+    {
+      "id": "U-AUDIO",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioClip.html"
+    },
+    {
+      "id": "U-BACKEND",
+      "url": "https://docs.unity.cn/6000.0/Documentation/Manual/scripting-backends.html"
+    },
+    {
+      "id": "U-BUILD",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-content-output.html"
+    },
+    {
+      "id": "U-CATALOG",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/api/UnityEngine.AddressableAssets.Addressables.LoadContentCatalogAsync.html"
+    },
+    {
+      "id": "U-COMP",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/assetbundles-compression-format.html"
+    },
+    {
+      "id": "U-CSV",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/CSV.html"
+    },
+    {
+      "id": "U-DET",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-deterministic-assetbundles-addressables.html"
+    },
+    {
+      "id": "U-FACE",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SkinnedMeshRenderer.SetBlendShapeWeight.html"
+    },
+    {
+      "id": "U-LOCALE",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/LocaleSelector.html"
+    },
+    {
+      "id": "U-PLAYER",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Video.VideoPlayer.html"
+    },
+    {
+      "id": "U-SCRIPT",
+      "url": "https://docs.unity3d.com/6000.1/Documentation/Manual/class-ScriptableObject.html"
+    },
+    {
+      "id": "U-SELECT",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/api/UnityEngine.Localization.Settings.LocalizationSettings.SelectedLocale.html"
+    },
+    {
+      "id": "U-STREAM",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/StreamingAssets.html"
+    },
+    {
+      "id": "U-TABLE",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/AssetTables.html"
+    },
+    {
+      "id": "U-TEXT",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-TextAsset.html"
+    },
+    {
+      "id": "U-VIDEO",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/VideoSources-FileCompatibility.html"
+    },
+    {
+      "id": "U-XLF",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/XLIFF.html"
+    },
+    {
+      "id": "W-ADDR",
+      "url": "https://github.com/audiokinetic/WwiseUnityAddressables"
+    },
+    {
+      "id": "W-BANK",
+      "url": "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_Fundamentals_en.pdf#page=51"
+    },
+    {
+      "id": "W-LOCALE",
+      "url": "https://github.com/audiokinetic/Gyms/blob/main_24.1/Unity/Assets/Tests/2-Basic/BasicLocalizedVoice/BasicLocalizedVoiceTests.cs"
+    },
+    {
+      "id": "W-PATH",
+      "url": "https://documentation.help/Wwise-Unity/documentation.pdf#page=148"
+    }
+  ],
+  "sources": {
+    "BEP": {
+      "publisher": "BepInEx contributors",
+      "title": "BepInEx repository",
+      "url": "https://github.com/BepInEx/BepInEx"
+    },
+    "BEP-IL": {
+      "publisher": "BepInEx contributors",
+      "title": "Installing BepInEx on IL2CPP Unity",
+      "url": "https://docs.bepinex.dev/master/articles/user_guide/installation/unity_il2cpp.html"
+    },
+    "BEP-PRE": {
+      "publisher": "BepInEx contributors",
+      "title": "Using preloader patchers",
+      "url": "https://docs.bepinex.dev/articles/dev_guide/preloader_patchers.html"
+    },
+    "F-BUILD": {
+      "publisher": "FMOD",
+      "title": "FMOD Studio 2.04 Managing Assets",
+      "url": "https://www.fmod.com/docs/2.04/studio/managing-assets.html"
+    },
+    "F-CODEC": {
+      "publisher": "FMOD",
+      "title": "FMOD Engine 2.04 Windows platform notes",
+      "url": "https://www.fmod.com/docs/2.04/api/platforms-win.html"
+    },
+    "F-UNITY": {
+      "publisher": "FMOD",
+      "title": "FMOD for Unity 2.04 User Guide",
+      "url": "https://fmod.com/docs/2.04/unity/user-guide.html"
+    },
+    "I2-CSV": {
+      "publisher": "Inter Illusion",
+      "title": "I2 Localization Spreadsheets",
+      "url": "https://inter-illusion.com/assets/I2LocalizationManual/Spreadsheets.html"
+    },
+    "I2-SOURCE": {
+      "publisher": "Inter Illusion",
+      "title": "I2 Localization Language Sources",
+      "url": "https://www.inter-illusion.com/assets/I2LocalizationManual/LanguageSources.html"
+    },
+    "I2-USE": {
+      "publisher": "Inter Illusion",
+      "title": "I2 Localization How to Localize",
+      "url": "https://inter-illusion.com/tools/i2-localization/how-to-localize"
+    },
+    "MELON": {
+      "publisher": "Lava Gang",
+      "title": "MelonLoader repository",
+      "url": "https://github.com/LavaGang/MelonLoader"
+    },
+    "T-PY": {
+      "publisher": "K0lb3 and contributors",
+      "title": "UnityPy repository and license",
+      "url": "https://github.com/K0lb3/UnityPy"
+    },
+    "T-UABEA": {
+      "publisher": "nesrak1 and contributors",
+      "title": "UABEA repository and license",
+      "url": "https://github.com/nesrak1/UABEA"
+    },
+    "T-VGM": {
+      "publisher": "vgmstream contributors",
+      "title": "vgmstream supported formats",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/FORMATS.md"
+    },
+    "U-ADDR": {
+      "publisher": "Unity",
+      "title": "Addressables 1.21 remote content distribution",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/RemoteContentDistribution.html"
+    },
+    "U-ADDR-GROUP": {
+      "publisher": "Unity",
+      "title": "Addressables 1.21 group schemas",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/GroupSchemas.html"
+    },
+    "U-ASSET": {
+      "publisher": "Unity",
+      "title": "AssetBundle file format reference",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/assetbundles-file-format.html"
+    },
+    "U-AUDIO": {
+      "publisher": "Unity",
+      "title": "Audio Clip Import Settings",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioClip.html"
+    },
+    "U-BACKEND": {
+      "publisher": "Unity",
+      "title": "Scripting backends",
+      "url": "https://docs.unity.cn/6000.0/Documentation/Manual/scripting-backends.html"
+    },
+    "U-BUILD": {
+      "publisher": "Unity",
+      "title": "Content output of a build",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-content-output.html"
+    },
+    "U-CATALOG": {
+      "publisher": "Unity",
+      "title": "Addressables 1.21 LoadContentCatalogAsync",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/api/UnityEngine.AddressableAssets.Addressables.LoadContentCatalogAsync.html"
+    },
+    "U-COMP": {
+      "publisher": "Unity",
+      "title": "AssetBundle compression formats",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/assetbundles-compression-format.html"
+    },
+    "U-CSV": {
+      "publisher": "Unity",
+      "title": "Localization 1.5 CSV import and export",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/CSV.html"
+    },
+    "U-DET": {
+      "publisher": "Unity",
+      "title": "AssetBundle and Addressables determinism",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-deterministic-assetbundles-addressables.html"
+    },
+    "U-FACE": {
+      "publisher": "Unity",
+      "title": "SkinnedMeshRenderer.SetBlendShapeWeight",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SkinnedMeshRenderer.SetBlendShapeWeight.html"
+    },
+    "U-LOCALE": {
+      "publisher": "Unity",
+      "title": "Localization 1.5 Locale Selectors",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/LocaleSelector.html"
+    },
+    "U-PLAYER": {
+      "publisher": "Unity",
+      "title": "VideoPlayer API",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Video.VideoPlayer.html"
+    },
+    "U-SCRIPT": {
+      "publisher": "Unity",
+      "title": "ScriptableObject",
+      "url": "https://docs.unity3d.com/6000.1/Documentation/Manual/class-ScriptableObject.html"
+    },
+    "U-SELECT": {
+      "publisher": "Unity",
+      "title": "Localization 1.5 SelectedLocale",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/api/UnityEngine.Localization.Settings.LocalizationSettings.SelectedLocale.html"
+    },
+    "U-STREAM": {
+      "publisher": "Unity",
+      "title": "Include additional files in a build",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/StreamingAssets.html"
+    },
+    "U-STRING": {
+      "publisher": "Unity",
+      "ref": "Source citation withheld during release review",
+      "title": "Localization 1.5 String Tables"
+    },
+    "U-TABLE": {
+      "publisher": "Unity",
+      "title": "Localization 1.5 Asset Tables",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/AssetTables.html"
+    },
+    "U-TEXT": {
+      "publisher": "Unity",
+      "title": "Text assets",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-TextAsset.html"
+    },
+    "U-VIDEO": {
+      "publisher": "Unity",
+      "title": "Video file compatibility",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/VideoSources-FileCompatibility.html"
+    },
+    "U-XLF": {
+      "publisher": "Unity",
+      "title": "Localization 1.5 XLIFF import and export",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/XLIFF.html"
+    },
+    "W-ADDR": {
+      "publisher": "Audiokinetic",
+      "title": "Wwise Unity Addressables integration",
+      "url": "https://github.com/audiokinetic/WwiseUnityAddressables"
+    },
+    "W-BANK": {
+      "publisher": "Audiokinetic",
+      "title": "Wwise Fundamentals 2015.1.9, SoundBanks",
+      "url": "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_Fundamentals_en.pdf#page=51"
+    },
+    "W-LOCALE": {
+      "publisher": "Audiokinetic",
+      "title": "BasicLocalizedVoiceTests",
+      "url": "https://github.com/audiokinetic/Gyms/blob/main_24.1/Unity/Assets/Tests/2-Basic/BasicLocalizedVoice/BasicLocalizedVoiceTests.cs"
+    },
+    "W-PATH": {
+      "publisher": "Audiokinetic, archived documentation mirror",
+      "title": "Wwise Unity Integration, SoundBanks deployment documentation",
+      "url": "https://documentation.help/Wwise-Unity/documentation.pdf#page=148"
+    }
+  },
+  "variants": {
+    "naninovel": {
+      "assets": {
+        "audio_voice": {
+          "addressing": "Manual voice uses a resource name. Auto voice resolves script path and text ID under the voice loader prefix, Voice by default. Localized resources are selected by configured locale and provider.",
+          "containers": [
+            {
+              "codecs": [
+                "PCM",
+                "ADPCM",
+                "Vorbis"
+              ],
+              "format": "unity-audioclip",
+              "note": "Unity import format choices vary by target and importer. A title can use built-in serialized storage/streamed resources or a bundle.",
+              "paths": [
+                "<Game>_Data/",
+                "<Game>_Data/StreamingAssets/"
+              ]
+            },
+            {
+              "channels": 2,
+              "codecs": [
+                "PCM16"
+              ],
+              "format": "wav",
+              "note": "Only for an enabled current Naninovel Local provider with default root and Voice prefix.",
+              "paths": [
+                "<Game>_Data/Resources/Voice/"
+              ],
+              "sample_rate_hz": 44100
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "nani-providers",
+              "unity-audio",
+              "unity-stream"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "nani-voice"
+          }
+        },
+        "lip_face_data": {
+          "evidence": {
+            "additional_sources": [
+              "nani-voice"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "nani-characters"
+          },
+          "note": "Optional Naninovel actor mouth animation can follow voice playback. Live2D integration can drive mouth animation when its model is configured. A baked facial track remains title-dependent.",
+          "supported": true
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "naninovel-scenario-and-localization-records",
+              "paths": [
+                "<Game>_Data/",
+                "<Game>_Data/Resources/Scripts/"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "nani-localization",
+              "nani-providers"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "nani-voice"
+          },
+          "note": "Printed scenario text can be localized separately from voice. Timed text files require title evidence."
+        },
+        "text": {
+          "addressing": "Scenario script path, labels, and text IDs. Localization records and managed text are authored under a provider and locale. Use the actual bundle and catalog mapping.",
+          "containers": [
+            {
+              "format": "naninovel-scenario-source",
+              "note": "Loose path for an enabled Local provider at its default root and Scripts prefix.",
+              "paths": [
+                "<Game>_Data/Resources/Scripts/**/*.nani"
+              ]
+            },
+            {
+              "format": "unity-resources-or-addressables",
+              "note": "Provider and build determine physical paths. Unity includes StreamingAssets separately when present.",
+              "paths": [
+                "<Game>_Data/",
+                "<Game>_Data/StreamingAssets/"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "nani-providers",
+              "nani-voice",
+              "unity-stream"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "nani-localization"
+          }
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "unity-video-clip-or-url",
+              "note": "Unity supports VideoClip imports and platform-dependent video files.",
+              "paths": [
+                "<Game>_Data/",
+                "<Game>_Data/StreamingAssets/"
+              ]
+            },
+            {
+              "audio_codecs": [
+                "Vorbis"
+              ],
+              "format": "webm",
+              "note": "Documented Unity Editor WebM import combination. Raw runtime support depends on platform.",
+              "paths": [
+                "<Game>_Data/",
+                "<Game>_Data/StreamingAssets/"
+              ],
+              "video_codecs": [
+                "VP8"
+              ]
+            },
+            {
+              "format": "mp4",
+              "note": "Example container and video codec. Validate Windows player decoding and audio settings.",
+              "paths": [
+                "<Game>_Data/",
+                "<Game>_Data/StreamingAssets/"
+              ],
+              "video_codecs": [
+                "H.264"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "unity-stream"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "unity-video"
+          }
+        }
+      },
+      "engine": {
+        "evidence": {
+          "additional_sources": [
+            "unity-win"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": "nani-providers"
+        },
+        "family": "unity-vn-naninovel",
+        "runtime": "unity-windows-naninovel"
+      },
+      "evidence": {
+        "additional_sources": [
+          "unity-win"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "nani-providers"
+      },
+      "known_pitfalls": [
+        {
+          "evidence": {
+            "additional_sources": [
+              "nani-providers"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "unity-win"
+          },
+          "id": "unity-vn-variance",
+          "severity": "high",
+          "summary": "Unity player layout applies generally. Naninovel resource names and settings apply only when that middleware is present."
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "nani-providers"
+          },
+          "id": "provider-precedence",
+          "severity": "high",
+          "summary": "The editor adds a provider precedence rule that differs from a player build."
+        },
+        {
+          "evidence": {
+            "additional_sources": [
+              "nani-providers",
+              "unity-audio"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "unity-bundle"
+          },
+          "id": "bundle-dependencies",
+          "severity": "high",
+          "summary": "UnityFS bundle compression, serialized references and streamed resources can affect rebuild fidelity."
+        }
+      ],
+      "language_switching": {
+        "evidence": {
+          "additional_sources": [
+            "nani-voice"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": "nani-localization"
+        },
+        "independent_text_voice": true,
+        "mechanism": "Naninovel Language setting selects the localization locale. Voice Locales can expose a separate voice-language setting.",
+        "note": "Independence is a documented option when configured. Source and default locale are configurable."
+      },
+      "mod_injection": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": "nani-providers"
+        },
+        "load_order": "Each resource loader tries its configured provider list in order. External discovery and actual script loading use separate loader settings. The title must enable Community Modding and configure Local providers for each exposed resource type.",
+        "non_destructive": true,
+        "requires_repack": false,
+        "strategy": "opt_in_naninovel_community_modding"
+      },
+      "roundtrip_status": {
+        "audio_voice": {
+          "R0_byte_identical": {
+            "additional_sources": [
+              "nani-voice",
+              "unity-bundle"
+            ],
+            "evidence": "unverified",
+            "source": "nani-providers",
+            "status": "unverified"
+          },
+          "R1_same_length": {
+            "additional_sources": [
+              "nani-voice",
+              "unity-bundle"
+            ],
+            "evidence": "unverified",
+            "source": "nani-providers",
+            "status": "unverified"
+          },
+          "R2a_shorter": {
+            "additional_sources": [
+              "nani-voice",
+              "unity-bundle"
+            ],
+            "evidence": "unverified",
+            "source": "nani-providers",
+            "status": "unverified"
+          },
+          "R2b_equal_struct": {
+            "additional_sources": [
+              "nani-voice",
+              "unity-bundle"
+            ],
+            "evidence": "unverified",
+            "source": "nani-providers",
+            "status": "unverified"
+          },
+          "R2c_longer": {
+            "additional_sources": [
+              "nani-voice",
+              "unity-bundle"
+            ],
+            "evidence": "unverified",
+            "source": "nani-providers",
+            "status": "unverified"
+          }
+        }
+      },
+      "source_references": [
+        {
+          "id": "nani-characters",
+          "url": "https://naninovel.com/guide/characters"
+        },
+        {
+          "id": "nani-localization",
+          "url": "https://naninovel.com/guide/localization"
+        },
+        {
+          "id": "nani-providers",
+          "url": "https://naninovel.com/guide/resource-providers"
+        },
+        {
+          "id": "nani-voice",
+          "url": "https://naninovel.com/guide/voicing"
+        },
+        {
+          "id": "unity-audio",
+          "url": "https://docs.unity.com/en-us/engine/6000.0/manual/audio/reference/class-audio-clip"
+        },
+        {
+          "id": "unity-bundle",
+          "url": "https://docs.unity.com/en-us/engine/6000.0/manual/assets-and-media/assets-managing-runtime/assetbundles-section/creating/compression-format"
+        },
+        {
+          "id": "unity-stream",
+          "url": "https://docs.unity.com/en-us/engine/6000.0/manual/building-and-publishing/streaming-assets"
+        },
+        {
+          "id": "unity-video",
+          "url": "https://docs.unity.com/en-us/engine/6000.0/manual/video/sources/file-compatibility"
+        },
+        {
+          "id": "unity-win",
+          "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/windows/standalone-binaries"
+        },
+        {
+          "id": "unverified",
+          "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+        }
+      ],
+      "title": {
+        "display_name": "Unity visual novels / Naninovel",
+        "edition": "Windows runtime reference",
+        "game_id": "unity-vn-naninovel",
+        "platform": "pc-windows"
+      }
+    }
+  }
+}

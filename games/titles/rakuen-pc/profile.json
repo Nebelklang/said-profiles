@@ -1,0 +1,345 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "format": "ogg",
+          "paths": [
+            "Audio/**/*.ogg"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "rak-common"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "rgssad",
+          "paths": [
+            "Engine.rgssad"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source": [
+          "rak-common",
+          "rak-fr",
+          "rak-localization"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "rak-common"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Engine.ini",
+      "Engine.rgssad"
+    ],
+    "version_markers": [
+      {
+        "source": "rak-store",
+        "value": "559210"
+      },
+      {
+        "source": "rak-common",
+        "value": "depot:559211"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "audio_voice": null,
+        "lip_face_data": null,
+        "package": {
+          "containers": [
+            {
+              "format": "mori",
+              "paths": [
+                "rakuen.mori",
+                "rakuen-jp.mori"
+              ]
+            }
+          ],
+          "evidence": {
+            "confidence": "documented_unverified",
+            "review_status": "source_supported",
+            "source": "rak-ja"
+          }
+        },
+        "subtitles": null,
+        "text": null,
+        "video_with_audio": null
+      },
+      "build_identity": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source": "rak-ja"
+        },
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "rakuen.exe",
+          "rakuen.mori",
+          "rakuen-jp.mori"
+        ],
+        "version_markers": [
+          {
+            "source": "rak-store",
+            "value": "559210"
+          },
+          {
+            "source": "rak-ja",
+            "value": "depot:1331274"
+          },
+          {
+            "source": "rak-ja",
+            "value": "manifest:1292625225019107618"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Japanese Steam depot; custom engine."
+      },
+      "engine": {
+        "runtime": "ebitengine"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": [
+          "rak-engine",
+          "rak-ja"
+        ]
+      },
+      "id": "japanese-pc",
+      "inherits": [
+        "engine:custom"
+      ],
+      "locales": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source": "rak-store"
+        },
+        "switching": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "review_status": "inference",
+            "source": "rak-config"
+          },
+          "mechanism": "steam_per_game_language_depot"
+        },
+        "text": [
+          "ja"
+        ],
+        "voice": null
+      }
+    },
+    {
+      "differences": {
+        "note": "Ebitengine console Deluxe Edition."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": [
+          "rak-engine",
+          "rak-console"
+        ]
+      },
+      "id": "switch-deluxe"
+    }
+  ],
+  "engine": {
+    "runtime": "mkxp",
+    "variant": "xp"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "rak-store",
+        "url": "https://store.steampowered.com/app/559210/"
+      },
+      {
+        "ref": "rak-common",
+        "url": "https://steamdb.info/depot/559211/"
+      },
+      {
+        "ref": "rak-fr",
+        "url": "https://steamdb.info/depot/1331273/"
+      },
+      {
+        "ref": "rak-ja",
+        "url": "https://steamdb.info/depot/1331274/"
+      },
+      {
+        "ref": "rak-film",
+        "url": "https://steamdb.info/depot/1331270/"
+      },
+      {
+        "ref": "rak-depots",
+        "url": "https://steamdb.info/app/559210/depots/"
+      },
+      {
+        "ref": "rak-config",
+        "url": "https://steamdb.info/app/559210/config/"
+      },
+      {
+        "ref": "rak-switch",
+        "url": "https://store.steampowered.com/news/posts/?appids=559210&enddate=1522266253"
+      },
+      {
+        "ref": "rak-localization",
+        "url": "https://unlocteam.com/portfolio/rakuen/"
+      },
+      {
+        "ref": "rak-engine",
+        "url": "https://steamcommunity.com/app/559210/announcements/"
+      },
+      {
+        "ref": "rak-console",
+        "url": "https://www.nintendo.com/us/store/products/rakuen-deluxe-edition-switch/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source": "rak-store"
+      },
+      "id": "full-audio-store-flag",
+      "summary": "Steam Full Audio flags do not identify spoken-dialogue tracks."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "rak-film"
+      },
+      "id": "film-dlc",
+      "summary": "Depot 1331270: separate MP4 film DLC."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "rak-localization"
+      },
+      "id": "scripted-localization",
+      "summary": "Localization uses a custom XP script and text-bearing graphics."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": [
+        "rak-store",
+        "rak-depots"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "rak-switch"
+      },
+      "mechanism": "steam_per_game_language_depot"
+    },
+    "text": [
+      "en",
+      "it",
+      "es-ES",
+      "ko",
+      "zh-Hans",
+      "de",
+      "hu",
+      "tr",
+      "vi",
+      "uk",
+      "ru",
+      "fr"
+    ]
+  },
+  "profile_id": "rakuen-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "rak-common",
+      "url": "https://steamdb.info/depot/559211/"
+    },
+    {
+      "id": "rak-config",
+      "url": "https://steamdb.info/app/559210/config/"
+    },
+    {
+      "id": "rak-console",
+      "url": "https://www.nintendo.com/us/store/products/rakuen-deluxe-edition-switch/"
+    },
+    {
+      "id": "rak-depots",
+      "url": "https://steamdb.info/app/559210/depots/"
+    },
+    {
+      "id": "rak-engine",
+      "url": "https://steamcommunity.com/app/559210/announcements/"
+    },
+    {
+      "id": "rak-film",
+      "url": "https://steamdb.info/depot/1331270/"
+    },
+    {
+      "id": "rak-fr",
+      "url": "https://steamdb.info/depot/1331273/"
+    },
+    {
+      "id": "rak-ja",
+      "url": "https://steamdb.info/depot/1331274/"
+    },
+    {
+      "id": "rak-localization",
+      "url": "https://unlocteam.com/portfolio/rakuen/"
+    },
+    {
+      "id": "rak-store",
+      "url": "https://store.steampowered.com/app/559210/"
+    },
+    {
+      "id": "rak-switch",
+      "url": "https://store.steampowered.com/news/posts/?appids=559210&enddate=1522266253"
+    }
+  ],
+  "title": {
+    "display_name": "Rakuen",
+    "edition": "Steam RPG Maker XP line",
+    "game_id": "rakuen",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

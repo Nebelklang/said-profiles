@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "striker-kakuzu-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3601240",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-striker-kakuzu-steam-3601240",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "striker-kakuzu"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3601240/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-striker-kakuzu-steam-3601240",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "striker-kakuzu-fact-training",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "striker-kakuzu"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3601240/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "training",
+        "type": "term"
+      },
+      "text_en": "The German listing assigns Stitch to defense."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "striker-kakuzu-fact-the-english",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "striker-kakuzu"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3601240/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "the-english",
+        "type": "term"
+      },
+      "text_en": "The English listing assigns Stitch to healing."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "striker-kakuzu",
+    "level": "work",
+    "parents": [
+      "striker-kakuzu-setting",
+      "striker-kakuzu-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3601240/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "striker-kakuzu-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "striker-kakuzu-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3601240/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NTBSS: Master Character Training Pack - Kakuzu (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "shinobi-striker",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "striker-kakuzu",
+    "lines": [
+      "striker-kakuzu-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3601240/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3601240/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NTBSS: Master Character Training Pack - Kakuzu",
+    "year": 2025
+  }
+}

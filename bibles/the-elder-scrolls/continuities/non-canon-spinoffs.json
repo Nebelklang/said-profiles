@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "cont-non-canon-spinoffs-def",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://en.uesp.net/wiki/Main_Page"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "continuity:non-canon-spinoffs",
+        "label_en": "Non-Canon / Multi-Era Spin-Off Continuity",
+        "type": "continuity"
+      },
+      "text_en": "Separate continuity for spin-offs like Castles that mix characters across incompatible eras outside Tamriel Prime chronology."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-castles-canon",
+      "kind": "world_fact",
+      "positions": [
+        "Published officially by Bethesda Game Studios in 2024.",
+        "Treated as non-canonical sandbox crossover incompatible with Tamriel Prime chronology."
+      ],
+      "resolution": "unresolved",
+      "source": {
+        "url": "https://en.uesp.net/wiki/Main_Page"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:castles-canon",
+        "label_en": "The Elder Scrolls: Castles Multi-Era Characters",
+        "type": "conflict"
+      },
+      "text_en": "Castles places figures from disparate eras (e.g., Tiber Septim, Ulfric Stormcloak, General Tullius) in the same dynasty simulation."
+    }
+  ],
+  "layer": {
+    "id": "continuity-non-canon-spinoffs",
+    "level": "continuity",
+    "parents": [
+      "franchise-the-elder-scrolls"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "non-canon-spinoffs"
+      ],
+      "franchise": "the-elder-scrolls"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

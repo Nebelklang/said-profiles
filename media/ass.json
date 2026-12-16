@@ -1,0 +1,183 @@
+{
+  "category": "timed_text",
+  "facts": {
+    "fields": {
+      "authoring_encoding": "UTF-8",
+      "coordinates": {
+        "alignment": "\\an1–\\an9 (numeric keypad)",
+        "origin": "top-left",
+        "space": "script pixels for placement"
+      },
+      "events": {
+        "comment_rendered": false,
+        "layer": "higher draws in front",
+        "order": [
+          "Layer",
+          "Start",
+          "End",
+          "Style",
+          "Name",
+          "MarginL",
+          "MarginR",
+          "MarginV",
+          "Effect",
+          "Text"
+        ],
+        "section": "[Events]",
+        "types": [
+          "Dialogue",
+          "Comment"
+        ]
+      },
+      "matroska": {
+        "block_order": [
+          "ReadOrder",
+          "Layer",
+          "Style",
+          "Name",
+          "MarginL",
+          "MarginR",
+          "MarginV",
+          "Effect",
+          "Text"
+        ],
+        "codec_id": "S_TEXT/ASS",
+        "cue_time": [
+          "Block timestamp",
+          "BlockDuration"
+        ],
+        "font_storage": [
+          "[Fonts] (standalone)",
+          "Matroska attachments"
+        ],
+        "headers": "CodecPrivate"
+      },
+      "script_info": {
+        "ScriptType": "v4.00+",
+        "render_headers": [
+          "PlayResX",
+          "PlayResY",
+          "LayoutResX",
+          "LayoutResY",
+          "ScaledBorderAndShadow",
+          "YCbCr Matrix"
+        ],
+        "section": "[Script Info]"
+      },
+      "styles": {
+        "alpha": {
+          "opaque": "00",
+          "transparent": "FF"
+        },
+        "color": "&HAABBGGRR",
+        "order": [
+          "Name",
+          "Fontname",
+          "Fontsize",
+          "PrimaryColour",
+          "SecondaryColour",
+          "OutlineColour",
+          "BackColour",
+          "Bold",
+          "Italic",
+          "Underline",
+          "StrikeOut",
+          "ScaleX",
+          "ScaleY",
+          "Spacing",
+          "Angle",
+          "BorderStyle",
+          "Outline",
+          "Shadow",
+          "Alignment",
+          "MarginL",
+          "MarginR",
+          "MarginV",
+          "Encoding"
+        ],
+        "section": "[V4+ Styles]"
+      },
+      "typesetting": {
+        "animation": [
+          "\\t",
+          "\\fad",
+          "\\fade"
+        ],
+        "drawing": "\\p",
+        "geometry": [
+          "\\frx",
+          "\\fry",
+          "\\frz",
+          "\\fax",
+          "\\fay",
+          "\\fscx",
+          "\\fscy"
+        ],
+        "karaoke": [
+          "\\k",
+          "\\kf",
+          "\\ko"
+        ],
+        "matching": [
+          "\\bord",
+          "\\shad",
+          "\\blur",
+          "\\alpha"
+        ],
+        "occlusion": [
+          "\\clip",
+          "\\iclip"
+        ],
+        "placement": [
+          "\\pos",
+          "\\move",
+          "\\org"
+        ],
+        "roles": [
+          "dialogue",
+          "sign",
+          "karaoke"
+        ]
+      }
+    },
+    "resolution_ms": 10,
+    "styles": true,
+    "syntax": "ASS",
+    "time_base": {
+      "bounds": "[Start, End)",
+      "frame_rate_dependency": false,
+      "override_times": {
+        "karaoke": "centiseconds",
+        "move_t_fades": "milliseconds (\\move, \\t, \\fade: event-relative; \\fad: durations)"
+      },
+      "timestamp": "h:mm:ss.cc",
+      "unit": "centisecond"
+    }
+  },
+  "file_extensions": [
+    ".ass"
+  ],
+  "format_id": "ass",
+  "name": "Advanced SubStation Alpha (ASS)",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://aegisub.org/docs/latest/ass_tags/",
+    "https://aegisub.org/docs/latest/automation/lua/miscellaneous_apis/",
+    "https://aegisub.org/docs/latest/editing_subtitles/",
+    "https://aegisub.org/docs/latest/exporting/",
+    "https://aegisub.org/docs/latest/resolution_and_matrix/",
+    "https://aegisub.org/docs/latest/shift_times/",
+    "https://github.com/libass/libass",
+    "https://github.com/libass/libass/wiki/ASS-File-Format-Guide",
+    "https://aegisub.org/docs/latest/editing_subtitles",
+    "https://aegisub.org/docs/latest/typesetting/",
+    "https://ffmpeg.org/ffmpeg-filters.html",
+    "https://github.com/Aegisub/Aegisub/blob/master/src/subtitle_format_ass.cpp",
+    "https://github.com/libass/libass/blob/master/libass/ass.c",
+    "https://www.matroska.org/technical/subtitles.html"
+  ],
+  "spec": {
+    "url": "https://github.com/libass/libass/wiki/ASS-File-Format-Guide",
+    "version": "v4+; ScriptType v4.00+"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "assets": {
+    "audio_voice": {
+      "available": false,
+      "evidence": {
+        "sources": [
+          "ff9-steam"
+        ]
+      }
+    },
+    "subtitles": {
+      "available": true,
+      "evidence": {
+        "sources": [
+          "ff9-steam"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "mes",
+          "member_patterns": [
+            "EmbeddedAsset/Text/{Lang}/Field/{ID}.mes",
+            "EmbeddedAsset/Text/{Lang}/Battle/{ID}.mes"
+          ],
+          "world_map_field_id": 68
+        }
+      ],
+      "evidence": {
+        "sources": [
+          "ff9-mod"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "audio_format": {
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "ff9-akb"
+          ]
+        },
+        "value": "AKB-framed Ogg"
+      },
+      "containers": [
+        {
+          "audio_layout": "separate",
+          "audio_path": "StreamingAssets/p0data62.bin",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff9-ww",
+              "ff9-mod"
+            ]
+          },
+          "paths": [
+            "StreamingAssets/ma/FMV*.bytes"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff9-ww",
+        "ff9-jp"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FF9_Launcher.exe",
+      "StreamingAssets/p0data62.bin"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "377840"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "sources": [
+              "ff9-ww"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-depot-id",
+              "value": "377842"
+            }
+          ]
+        },
+        "locales": {
+          "switching": "in_game_language",
+          "switching_evidence": {
+            "confidence": "community_reported",
+            "sources": [
+              "ff9-switch"
+            ]
+          },
+          "text": [
+            "en",
+            "fr",
+            "it",
+            "de",
+            "es-ES"
+          ]
+        }
+      },
+      "id": "steam-worldwide"
+    },
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "sources": [
+              "ff9-jp"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-depot-id",
+              "value": "377841"
+            }
+          ]
+        },
+        "locales": {
+          "evidence": {
+            "sources": [
+              "ff9-jp",
+              "ff9-aman"
+            ]
+          },
+          "text": [
+            "ja"
+          ]
+        }
+      },
+      "id": "steam-japan"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "community_reported",
+        "ref": "ff9-akb",
+        "url": "https://steamcommunity.com/groups/ff-modding/discussions/13/361787186420141120/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff9-aman",
+        "url": "https://cdn.akamai.steamstatic.com/steam/apps/377840/manuals/%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB_JPfinal.pdf?t=1464575565"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff9-jp",
+        "url": "https://steamdb.info/depot/377841/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff9-memoria",
+        "url": "https://github.com/Albeoris/Memoria"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff9-mod",
+        "url": "https://github.com/Albeoris/Memoria/wiki/Mod-folders"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff9-steam",
+        "url": "https://store.steampowered.com/app/377840/?l=english"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ff9-switch",
+        "url": "https://steamcommunity.com/app/377840/discussions/0/152392549354336075/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff9-trans",
+        "url": "https://github.com/Albeoris/Memoria/wiki/Translation-mods"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff9-ww",
+        "url": "https://steamdb.info/depot/377842/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff9-steam"
+      ]
+    },
+    "voice": []
+  },
+  "mod_injection": {
+    "encodings": {
+      "text": "utf-8"
+    },
+    "evidence": {
+      "sources": [
+        "ff9-trans",
+        "ff9-mod",
+        "ff9-memoria"
+      ]
+    },
+    "non_destructive": true,
+    "overlay_formats": [
+      "mes",
+      "strings",
+      "txt"
+    ],
+    "paths": [
+      "{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/",
+      "{ModFolder}/StreamingAssets/Data/Text/LocalizationPatch.txt"
+    ],
+    "requires_repack": false,
+    "strategy": "Memoria mod-folder overlay",
+    "tool": "Memoria"
+  },
+  "profile_id": "final-fantasy-ix-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff9-akb",
+      "url": "https://steamcommunity.com/groups/ff-modding/discussions/13/361787186420141120/"
+    },
+    {
+      "id": "ff9-aman",
+      "url": "https://cdn.akamai.steamstatic.com/steam/apps/377840/manuals/%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB_JPfinal.pdf?t=1464575565"
+    },
+    {
+      "id": "ff9-jp",
+      "url": "https://steamdb.info/depot/377841/"
+    },
+    {
+      "id": "ff9-memoria",
+      "url": "https://github.com/Albeoris/Memoria"
+    },
+    {
+      "id": "ff9-mod",
+      "url": "https://github.com/Albeoris/Memoria/wiki/Mod-folders"
+    },
+    {
+      "id": "ff9-steam",
+      "url": "https://store.steampowered.com/app/377840/?l=english"
+    },
+    {
+      "id": "ff9-switch",
+      "url": "https://steamcommunity.com/app/377840/discussions/0/152392549354336075/"
+    },
+    {
+      "id": "ff9-trans",
+      "url": "https://github.com/Albeoris/Memoria/wiki/Translation-mods"
+    },
+    {
+      "id": "ff9-ww",
+      "url": "https://steamdb.info/depot/377842/"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy IX",
+    "game_id": "final-fantasy-ix",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

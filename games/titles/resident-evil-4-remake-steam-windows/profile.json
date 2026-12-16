@@ -1,0 +1,1050 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Virtual resource path and locale suffix, plus Wwise event and media-source IDs as resolved from the target banks. Include the matching non-streaming and streaming copies in the inventory.",
+      "bank_header_versions_reported": [
+        140
+      ],
+      "codec_example": {
+        "codec": "Wwise Vorbis",
+        "evidence": {
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "re4-audio-guide"
+          ],
+          "status": "source_supported"
+        },
+        "scope": "Guide's RE4 replacement example"
+      },
+      "codec_hint": "REasy defaults to WEM Opus (0x3041). Confirm the actual codec, rate and channel layout per source.",
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "re4-list",
+          "re4-sound",
+          "wwise-wrapper",
+          "wwise-media",
+          "vgmstream"
+        ],
+        "source_refs": [
+          "paths-re4"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re4"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "de": {
+          "path_suffix_token": "de"
+        },
+        "de-DE": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.de",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.de",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.de"
+          ]
+        },
+        "en": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "path_suffix_token": "en",
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.en",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.en",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.en"
+          ]
+        },
+        "es-419": {
+          "evidence": {
+            "confidence": "unknown",
+            "evidence": "unverified",
+            "source": [
+              "re4-language",
+              "re4-list"
+            ]
+          }
+        },
+        "es-ES": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "path_suffix_token": "es",
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.es",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.es",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.es"
+          ]
+        },
+        "fr": {
+          "path_suffix_token": "fr"
+        },
+        "fr-FR": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.fr",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.fr",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.fr"
+          ]
+        },
+        "it": {
+          "path_suffix_token": "it"
+        },
+        "it-IT": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.it",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.it",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.it"
+          ]
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        },
+        "ja-JP": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.ja",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.ja",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.ja"
+          ]
+        },
+        "pt-BR": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "path_suffix_token": "ptbr",
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.ptbr",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.ptbr",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.ptbr"
+          ]
+        },
+        "ru": {
+          "path_suffix_token": "ru"
+        },
+        "ru-RU": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.ru",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.ru",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.ru"
+          ]
+        },
+        "zh-Hans": {
+          "container": "re-engine-wwise-sbnk-spck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "re4-list"
+            ]
+          },
+          "path_suffix_token": "zhcn",
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64.zhcn",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64.zhcn",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64.zhcn"
+          ]
+        }
+      },
+      "note": "The catalog identifies named dialogue banks for nine suffixes. Steam also advertises Latin American Spanish full audio. Its bank token or fallback mapping is unresolved.",
+      "path_groups": [
+        {
+          "directory": "natives/stm/_chainsaw/sound/wwise",
+          "filename_suffix": ".sbnk.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/_chainsaw/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/_chainsaw/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/_chainsaw/animation/ch/**/facial/motlist/*.motlist.663"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "re4-list",
+          "reasy"
+        ],
+        "source_refs": [
+          "paths-re4"
+        ],
+        "status": "source_supported"
+      },
+      "paths": [
+        "natives/stm/_chainsaw/appsystem/character/*/lipsync/phoneme/**/*.user.2",
+        "natives/stm/_chainsaw/appsystem/character/*/lipsync/motlist/*.motlist.663",
+        "natives/stm/_chainsaw/appsystem/character/*/lipsync/motbank/*.motbank.3"
+      ],
+      "supported": true,
+      "supported_scope": "Phoneme and facial motion resource families appear in the filename dictionary. Runtime bindings remain open."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "encoding": "utf-16le",
+          "format": "re-engine-gmsg",
+          "paths": [
+            "natives/stm/_chainsaw/message/mes_main_cs/*.msg.22",
+            "natives/stm/_anotherorder/message/mes_main_cs/*.msg.22"
+          ]
+        }
+      ],
+      "evidence": {
+        "source": [
+          "re4-list",
+          "msg-layout",
+          "msg-strings",
+          "re4-steam"
+        ],
+        "source_refs": [
+          "paths-re4"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "addressing": "Entry GUID or name with the table's language ID.",
+      "containers": [
+        {
+          "encoding": "utf-16le",
+          "format": "re-engine-gmsg",
+          "paths": [
+            "natives/stm/_chainsaw/message/**/*.msg.22",
+            "natives/stm/_anotherorder/message/**/*.msg.22"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "re4-list",
+          "msg-layout",
+          "msg-strings"
+        ],
+        "source_refs": [
+          "paths-re4"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "quicktime-mov",
+          "paths": [
+            "natives/stm/_chainsaw/movie/**/*.mov.1.x64",
+            "natives/stm/streaming/_chainsaw/movie/**/*.mov.1.x64",
+            "natives/stm/_anotherorder/movie/**/*.mov.1.x64",
+            "natives/stm/streaming/_anotherorder/movie/**/*.mov.1.x64"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "re4-list",
+          "mov-handler",
+          "qt-spec"
+        ],
+        "source_refs": [
+          "paths-re4"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "re4-steam",
+        "re4-branch",
+        "re4-content",
+        "re4-exe"
+      ],
+      "source_refs": [
+        "steam-2050650",
+        "paths-re4"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-re4",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "re4.exe",
+      "re_chunk_000.pak"
+    ],
+    "size_observations": [
+      {
+        "depot_id": "2050651",
+        "path": "re_chunk_000.pak",
+        "reported_size": "53.81 GiB"
+      },
+      {
+        "depot_id": "2050653",
+        "path": "re4.exe",
+        "reported_size": "222.86 MiB"
+      },
+      {
+        "depot_id": "2050653",
+        "path": "re_chunk_000.pak.patch_006.pak",
+        "reported_size": "1.76 MiB"
+      }
+    ],
+    "structure_hashes": [
+      {
+        "kind": "relative_tree_manifest_sha256",
+        "note": "Capture relative paths and exact byte counts from a legal local install."
+      }
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2050650"
+      },
+      {
+        "source": "steam-public-build-id",
+        "value": "22377325"
+      },
+      {
+        "source": "steam-depot-2050651-manifest-id",
+        "value": "293145186259371865"
+      },
+      {
+        "source": "steam-depot-2050653-manifest-id",
+        "value": "1486653767717307085"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate Ways uses the _anotherorder message, movie and facial resource branches, with ao_ dialogue banks cataloged under the base _chainsaw sound namespace."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re4"
+        ],
+        "status": "source_supported"
+      },
+      "id": "separate-ways-dlc",
+      "resource_overrides": {
+        "dialogue_bank_example": "natives/stm/_chainsaw/sound/wwise/ao_cse000_dialogue.sbnk.1.x64.en",
+        "movie_path": "natives/stm/_anotherorder/movie/**/*.mov.1.x64",
+        "text_path": "natives/stm/_anotherorder/message/**/*.msg.22"
+      }
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE4_STM_Release.list"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2050650/?l=english&cc=us"
+      },
+      {
+        "url": "https://www.capcom-support.com/hc/en-us/articles/8165767404572-Resident-Evil-4-2023-Supported-languages"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil42023/mods/7999"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil42023/articles/38"
+      },
+      {
+        "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+      },
+      {
+        "url": "https://github.com/kagenocookie/REE-Content-Editor"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "format_facts": {
+    "resident-evil-4-2023-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "RE Engine PAK",
+              "paths": [
+                "re_chunk_000.pak.patch_002.pak"
+              ]
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "SBNK/SPCK compound-suffix resources"
+            }
+          }
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/Ekey/REE.PAK.Tool",
+        "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
+        "https://www.nexusmods.com/residentevil42023/articles/488"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "re4-language",
+          "re4-steam",
+          "re4-list"
+        ]
+      },
+      "id": "voice-locale-split",
+      "severity": "high",
+      "summary": "Voice support in a menu and resource coverage in a path dictionary can differ by update."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "re4-sound",
+          "wwise-media"
+        ]
+      },
+      "id": "split-banks",
+      "severity": "high",
+      "summary": "SBNK event and media roles and SPCK streams can be separate resources."
+    }
+  ],
+  "language_switching": {
+    "conflicting_voice_claim": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": [
+          "re4-language",
+          "re4-steam"
+        ]
+      },
+      "locale": "zh-Hant"
+    },
+    "display_locales": [
+      "ja-JP",
+      "en",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "es-419",
+      "ar",
+      "ru-RU",
+      "pt-BR",
+      "ko-KR",
+      "zh-Hant",
+      "zh-Hans",
+      "pl-PL"
+    ],
+    "evidence": {
+      "source": [
+        "re4-language",
+        "re4-steam"
+      ],
+      "source_refs": [
+        "re4-capcom-languages",
+        "re4-localization-mod"
+      ],
+      "status": "source_supported"
+    },
+    "independent_text_voice": true,
+    "mechanism": "first_launch_or_title_options_language",
+    "note": "Capcom lists first launch and the title menu under Options > Language.",
+    "requires_title_update": {
+      "display": [
+        "pl-PL"
+      ],
+      "voice": [
+        "es-419"
+      ]
+    },
+    "voice_locales_capcom_support": [
+      "de-DE",
+      "en",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "es-419"
+    ]
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-2050650"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "es-419",
+      "pl"
+    ],
+    "switching": "in_game_text_and_voice_language_settings",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "es-419",
+      "pl"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "archive_lookup": {
+      "evidence": {
+        "source": [
+          "pak-order"
+        ]
+      },
+      "highest_first": [
+        "Reader-type 3 pDLC",
+        "Main numbered patches",
+        "Main base archives",
+        "Other DLC patches",
+        "Other DLC base archives"
+      ],
+      "mode": "REasy pDLC/RE4 model",
+      "within_band": "Later mounts first in this model."
+    },
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fluffy-manager",
+        "fluffy-re-guide",
+        "ree-content-editor",
+        "re4-localization-mod"
+      ],
+      "status": "source_supported"
+    },
+    "strategy": "inherit:re-offline-overrides"
+  },
+  "packaging": {
+    "evidence": {
+      "source": [
+        "re4-content",
+        "re4-exe",
+        "re4-list",
+        "archive-layout",
+        "re4-separate-ways"
+      ]
+    },
+    "optional_paths": [
+      "dlc/re_dlc_stm_2109300.pak"
+    ],
+    "virtual_root": "natives/stm/"
+  },
+  "profile_id": "resident-evil-4-remake-steam-windows",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "re4-sound",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "re4-sound",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "re4-sound",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Tool support exists for rebuilding supported banks/packages. No equivalent structure and playback receipt for this build.",
+        "source": [
+          "re4-sound",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "re4-sound",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "re4-content",
+          "re4-exe",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "re4-content",
+          "re4-exe",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "re4-content",
+          "re4-exe",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Patch-writer support exists. Equivalent archive structure and lookup in the target executable remain untested.",
+        "source": [
+          "re4-content",
+          "re4-exe",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "re4-content",
+          "re4-exe",
+          "content-editor"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "The converter can serialize edited tables. No structural comparison and runtime receipt for the target build.",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "re4-list",
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "archive-layout",
+      "url": "https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files"
+    },
+    {
+      "id": "content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "ffmpeg",
+      "url": "https://ffmpeg.org/ffprobe.html"
+    },
+    {
+      "id": "fluffy",
+      "url": "https://www.fluffyquack.com/"
+    },
+    {
+      "id": "mov-handler",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/mov/mov_handler.py#L10"
+    },
+    {
+      "id": "msg-converter",
+      "url": "https://github.com/dtlnor/REMSG_Converter"
+    },
+    {
+      "id": "msg-layout",
+      "url": "https://github.com/dtlnor/REMSG_Converter/blob/4289554cd0bdd8eba8c61fa0addbcbe9726a7c0f/src/REMSG.py"
+    },
+    {
+      "id": "msg-strings",
+      "url": "https://github.com/dtlnor/REMSG_Converter/blob/4289554cd0bdd8eba8c61fa0addbcbe9726a7c0f/src/REWString.py#L67"
+    },
+    {
+      "id": "pak-order",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/pak/resolution.py#L60"
+    },
+    {
+      "id": "qt-spec",
+      "url": "https://developer.apple.com/documentation/quicktime-file-format"
+    },
+    {
+      "id": "re4-branch",
+      "url": "https://steamdb.info/app/2050650/depots/"
+    },
+    {
+      "id": "re4-content",
+      "url": "https://steamdb.info/depot/2050651/"
+    },
+    {
+      "id": "re4-exe",
+      "url": "https://steamdb.info/depot/2050653/"
+    },
+    {
+      "id": "re4-language",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/8165767404572-Resident-Evil-4-2023-Supported-languages"
+    },
+    {
+      "id": "re4-release",
+      "url": "https://www.capcom.co.jp/ir/english/news/html/e230329.html"
+    },
+    {
+      "id": "re4-separate-ways",
+      "url": "https://store.steampowered.com/app/2109300/Resident_Evil_4__Separate_Ways/"
+    },
+    {
+      "id": "re4-sound",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/re4_profile.py#L14"
+    },
+    {
+      "id": "re4-steam",
+      "url": "https://store.steampowered.com/app/2050650/Resident_Evil_4/"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "reframework",
+      "url": "https://github.com/praydog/REFramework"
+    },
+    {
+      "id": "vgmstream",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/wwise.c"
+    },
+    {
+      "id": "wwise-media",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/sound_media.py"
+    },
+    {
+      "id": "wwise-wrapper",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/sound_handler.py#L16"
+    },
+    {
+      "id": "fluffy-manager",
+      "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+    },
+    {
+      "id": "fluffy-re-guide",
+      "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+    },
+    {
+      "id": "paths-re4",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE4_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "re4-audio-guide",
+      "url": "https://www.nexusmods.com/residentevil42023/articles/38"
+    },
+    {
+      "id": "re4-capcom-languages",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/8165767404572-Resident-Evil-4-2023-Supported-languages"
+    },
+    {
+      "id": "re4-localization-mod",
+      "url": "https://www.nexusmods.com/residentevil42023/mods/7999"
+    },
+    {
+      "id": "ree-content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "steam-2050650",
+      "url": "https://store.steampowered.com/app/2050650/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil 4 (2023)",
+    "distribution": "steam",
+    "edition": "Steam base game; Separate Ways noted as optional DLC",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "re4-release",
+        "re4-steam",
+        "re4-separate-ways"
+      ]
+    },
+    "game_id": "resident-evil-4-remake",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

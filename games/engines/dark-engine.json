@@ -1,0 +1,414 @@
+{
+  "assets": {
+    "audio_voice": [
+      {
+        "addressing": "sample resource name",
+        "confidence": "documented_unverified",
+        "containers": [
+          {
+            "extension": ".wav",
+            "format": "RIFF/WAVE",
+            "loose_root": "snd/"
+          }
+        ],
+        "evidence": "source_backed",
+        "open_question": "S-A",
+        "sources": [
+          "S09",
+          "S11",
+          "S12"
+        ]
+      },
+      {
+        "additional_format": "Ogg audio",
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "open_question": "S-A",
+        "scope": "NewDark",
+        "sources": [
+          "S11"
+        ]
+      }
+    ],
+    "lip_face_data": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "motion_container": "motions.crf",
+      "motion_filename_extension": ".mc",
+      "open_question": "S-A",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    },
+    "subtitles": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "addressing": "sound resource name",
+          "event": "multisub",
+          "extension": ".sub",
+          "fields": [
+            "time",
+            "length",
+            "text"
+          ],
+          "format": "text SUB",
+          "reference_paths": [
+            "doc/subtitles.txt",
+            "doc/subtitles-sample.sub"
+          ],
+          "scope": "NewDark in-game subtitles"
+        }
+      ],
+      "evidence": "source_backed",
+      "open_question": "S-A",
+      "sources": [
+        "S02",
+        "S07"
+      ]
+    },
+    "text": {
+      "confidence": "documented_unverified",
+      "containers": [
+        {
+          "addressing": "named key",
+          "extension": ".str",
+          "format": "Dark string table"
+        }
+      ],
+      "evidence": "source_backed",
+      "open_question": "S-A",
+      "sources": [
+        "S04"
+      ]
+    },
+    "video_with_audio": {
+      "confidence": "community_reported",
+      "containers": [
+        {
+          "extension": ".avi",
+          "format": "AVI",
+          "search_key": "movie_path"
+        }
+      ],
+      "evidence": "source_backed",
+      "open_question": "S-A",
+      "sources": [
+        "S05",
+        "S08"
+      ]
+    }
+  },
+  "community_tools": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "Dark engine Mod Manager",
+      "read": [
+        "mod folders",
+        "ZIP/7z mods"
+      ],
+      "sources": [
+        "S08"
+      ],
+      "status": "community NewDark manager",
+      "url": "https://pshjt.github.io/dmm/",
+      "write": [
+        "cam_mod.ini",
+        "installed mod layout"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "Dark Engine Viewer",
+      "read": [
+        "resources",
+        "sounds",
+        "animations"
+      ],
+      "sources": [
+        "S18"
+      ],
+      "status": "community viewer",
+      "url": "https://forcesw.com/",
+      "write": []
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "Dark Engine Motion Editor",
+      "read": [
+        ".mc"
+      ],
+      "sources": [
+        "S09"
+      ],
+      "status": "legacy community editor",
+      "url": "https://github.com/Wolfe-Lyon/Dark-Engine-Motion-Editor/blob/master/instructions-history.txt",
+      "write": [
+        ".mc"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "name": "7-Zip",
+      "read": [
+        "CRF ZIP members"
+      ],
+      "sources": [
+        "K03"
+      ],
+      "status": "maintained",
+      "url": "https://www.7-zip.org/",
+      "write": [
+        "ZIP archives"
+      ]
+    }
+  ],
+  "engine": {
+    "confidence": "documented_unverified",
+    "developer": "Looking Glass Studios",
+    "evidence": "source_backed",
+    "family": "dark-engine",
+    "sources": [
+      "S10",
+      "S08"
+    ],
+    "variants": [
+      "classic Dark Engine",
+      "NewDark"
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "K03",
+        "url": "https://www.7-zip.org/"
+      },
+      {
+        "ref": "S02",
+        "url": "https://steamdb.info/depot/238211/"
+      },
+      {
+        "ref": "S04",
+        "url": "https://www.systemshock.org/index.php?topic=5262.0"
+      },
+      {
+        "ref": "S05",
+        "url": "https://www.systemshock.org/index.php?topic=520.0"
+      },
+      {
+        "ref": "S06",
+        "url": "https://www.systemshock.org/index.php?topic=106.0"
+      },
+      {
+        "ref": "S07",
+        "url": "https://www.systemshock.org/index.php?topic=9508.0"
+      },
+      {
+        "ref": "S08",
+        "url": "https://pshjt.github.io/dmm/"
+      },
+      {
+        "ref": "S09",
+        "url": "https://github.com/Wolfe-Lyon/Dark-Engine-Motion-Editor/blob/master/instructions-history.txt"
+      },
+      {
+        "ref": "S10",
+        "url": "https://www.gamedeveloper.com/design/postmortem-irrational-games-i-system-shock-2-i-"
+      },
+      {
+        "ref": "S11",
+        "url": "https://www.systemshock.org/index.php?topic=6442.0&wap2="
+      },
+      {
+        "ref": "S12",
+        "url": "https://github.com/dima424658/darkengine/"
+      },
+      {
+        "ref": "S18",
+        "url": "https://forcesw.com/"
+      },
+      {
+        "ref": "S19",
+        "url": "https://steamcommunity.com/app/238210/discussions/0/1711816348627610222/"
+      },
+      {
+        "url": "https://pshjt.github.io/dmm/"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "applies_to": "Dark Engine classic PC archives",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "https://www.systemshock.org/index.php?topic=664.0&wap2="
+        ]
+      },
+      "id": "dark-crf",
+      "summary": "Dark Engine CRF archives are ZIP containers with a different extension. Community documentation identifies STR text members and separates speech and sound bank roles."
+    },
+    {
+      "applies_to": "NewDark under Dark Engine Mod Manager",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://pshjt.github.io/dmm/"
+        ]
+      },
+      "id": "dark-newdark-mod-path",
+      "summary": "DMM adds mod search paths through cam_mod.ini and offers mod ordering. Its path layer is an option for a local offline localization overlay while keeping the base archives intact."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "archive-root",
+      "sources": [
+        "S08"
+      ],
+      "summary": "DMM archives carry resource folders at their root."
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "install-config-name",
+      "sources": [
+        "S06"
+      ],
+      "summary": "Install configuration filename differs between Thief II and System Shock 2."
+    }
+  ],
+  "language_switching": {
+    "confidence": "community_reported",
+    "evidence": "source_backed",
+    "key": "language",
+    "open_question": "S-A",
+    "per_title_voice_binding": true,
+    "scope": "Dark/NewDark install configuration",
+    "sources": [
+      "S06",
+      "S11",
+      "S19"
+    ]
+  },
+  "mod_injection": [
+    {
+      "base_resource_key": "resname_base",
+      "confidence": "documented_unverified",
+      "config": "cam_mod.ini",
+      "evidence": "source_backed",
+      "manager_priority": "top_entry_wins",
+      "mod_key": "mod_path",
+      "override_root": "resource-relative directory tree",
+      "scope": "NewDark",
+      "sources": [
+        "S08"
+      ],
+      "strategy": "ordered_resource_overlays"
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "inference",
+      "open_question": "S-L",
+      "priority_high_to_low": [
+        "uber_mod_path",
+        "fan mission",
+        "mod_path",
+        "base resources"
+      ],
+      "scope": "NewDark-style priority in Thief reimplementation",
+      "sources": [
+        "S12",
+        "S08"
+      ]
+    }
+  ],
+  "packaging": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "extensions": [
+      ".crf"
+    ],
+    "format": "zip-crf",
+    "sources": [
+      "S09"
+    ],
+    "typical_paths": [
+      "res/*.crf"
+    ]
+  },
+  "profile_id": "dark-engine",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "S-RT",
+        "sources": [
+          "S08",
+          "S09",
+          "S11"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "S-RT",
+        "sources": [
+          "S08",
+          "S09",
+          "S11"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "S-RT",
+        "sources": [
+          "S08",
+          "S09",
+          "S11"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "S-RT",
+        "sources": [
+          "S08",
+          "S09",
+          "S11"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "open_question": "S-RT",
+        "sources": [
+          "S08",
+          "S09",
+          "S11"
+        ],
+        "status": "unverified"
+      },
+      "scope": "CRF/WAVE rebuilt packages or NewDark overlays per exact build"
+    }
+  },
+  "schema": "said.game.profile.v1"
+}

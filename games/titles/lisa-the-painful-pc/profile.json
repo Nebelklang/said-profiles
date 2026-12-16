@@ -1,0 +1,270 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "format": "ogg",
+          "paths": [
+            "Audio/**/*.ogg"
+          ]
+        },
+        {
+          "format": "wav",
+          "paths": [
+            "Audio/**/*.wav"
+          ]
+        },
+        {
+          "format": "mp3",
+          "paths": [
+            "Audio/**/*.mp3"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "lisa-legacy"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "rgss3a",
+          "paths": [
+            "Game.rgss3a"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source": "lisa-legacy"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "lisa-legacy"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game.exe",
+      "Game.rgss3a"
+    ],
+    "version_markers": [
+      {
+        "source": "lisa-store",
+        "value": "335670"
+      },
+      {
+        "source": "lisa-legacy",
+        "value": "depot:335671"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "audio_voice": null,
+        "lip_face_data": null,
+        "subtitles": null,
+        "text": {
+          "containers": [
+            {
+              "addressing": "*_Loc",
+              "format": "unity-textasset-csv",
+              "paths": [
+                "LISA The Painful - Definitive Edition/LISA The Painful Definitive Edition_Data/resources.assets"
+              ]
+            }
+          ],
+          "evidence": {
+            "confidence": "community_reported",
+            "review_status": "source_supported",
+            "source": "lisa-text"
+          }
+        },
+        "video_with_audio": null
+      },
+      "build_identity": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source": "lisa-launch"
+        },
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "LISA The Painful - Definitive Edition/LISA The Painful Definitive Edition.exe"
+        ],
+        "version_markers": [
+          {
+            "source": "lisa-store",
+            "value": "335670"
+          },
+          {
+            "source": "lisa-de",
+            "value": "depot:335675"
+          },
+          {
+            "source": "lisa-de",
+            "value": "manifest:7906143349479607965"
+          }
+        ]
+      },
+      "differences": {
+        "note": "2023 Windows Steam update; separate launch target."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "lisa-faq"
+      },
+      "id": "definitive-edition",
+      "inherits": [
+        "engine:unity"
+      ],
+      "locales": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source": "lisa-store"
+        },
+        "switching": null,
+        "text": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "pt-BR",
+          "ru",
+          "es-419",
+          "ja",
+          "ko",
+          "zh-Hans",
+          "zh-Hant"
+        ],
+        "voice": null
+      },
+      "mod_injection": {
+        "evidence": {
+          "confidence": "community_reported",
+          "review_status": "source_supported",
+          "source": "lisa-text"
+        },
+        "requires_repack": true,
+        "strategy": "unity_textasset_replacement"
+      }
+    },
+    {
+      "differences": {
+        "note": "Console Definitive Edition."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "lisa-options"
+      },
+      "id": "definitive-console"
+    }
+  ],
+  "engine": {
+    "variant": "vx-ace"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "lisa-store",
+        "url": "https://store.steampowered.com/app/335670/"
+      },
+      {
+        "ref": "lisa-legacy",
+        "url": "https://steamdb.info/depot/335671/"
+      },
+      {
+        "ref": "lisa-de",
+        "url": "https://steamdb.info/depot/335675/"
+      },
+      {
+        "ref": "lisa-options",
+        "url": "https://serenityforge.com/games/lisa-definitive-edition/content-changes"
+      },
+      {
+        "ref": "lisa-faq",
+        "url": "https://serenityforge.com/games/lisa-definitive-edition/faq"
+      },
+      {
+        "ref": "lisa-launch",
+        "url": "https://steamdb.info/app/335670/config/"
+      },
+      {
+        "ref": "lisa-text",
+        "url": "https://awgsfoundry.com/blog-entry-612.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "lisa-legacy"
+    },
+    "text": [
+      "en"
+    ]
+  },
+  "profile_id": "lisa-the-painful-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "lisa-de",
+      "url": "https://steamdb.info/depot/335675/"
+    },
+    {
+      "id": "lisa-faq",
+      "url": "https://serenityforge.com/games/lisa-definitive-edition/faq"
+    },
+    {
+      "id": "lisa-launch",
+      "url": "https://steamdb.info/app/335670/config/"
+    },
+    {
+      "id": "lisa-legacy",
+      "url": "https://steamdb.info/depot/335671/"
+    },
+    {
+      "id": "lisa-options",
+      "url": "https://serenityforge.com/games/lisa-definitive-edition/content-changes"
+    },
+    {
+      "id": "lisa-store",
+      "url": "https://store.steampowered.com/app/335670/"
+    },
+    {
+      "id": "lisa-text",
+      "url": "https://awgsfoundry.com/blog-entry-612.html"
+    }
+  ],
+  "title": {
+    "display_name": "LISA: The Painful",
+    "edition": "Legacy Windows launch option",
+    "game_id": "lisa-the-painful",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

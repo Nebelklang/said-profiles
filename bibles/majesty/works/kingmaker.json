@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "kingmaker-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "42881",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-kingmaker-steam-42881",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "kingmaker"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/42881/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-kingmaker-steam-42881",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kingmaker-fact-mystery",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kingmaker"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/42881/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mystery",
+        "type": "term"
+      },
+      "text_en": "The story links the nightmares of Lord Blackviper with mysterious eyes in the dark."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kingmaker-fact-war",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kingmaker"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/42881/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "war",
+        "type": "term"
+      },
+      "text_en": "War with the goblins reaches Ardania."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kingmaker-fact-campaign",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kingmaker"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/42881/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "campaign",
+        "type": "term"
+      },
+      "text_en": "The return of Grum-Gog unfolds over eight missions."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "kingmaker",
+    "level": "work",
+    "parents": [
+      "kingmaker-setting",
+      "kingmaker-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/42881/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "kingmaker-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "kingmaker-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/42881/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Majesty 2: Kingmaker (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "majesty-2",
+    "franchises": [
+      "majesty"
+    ],
+    "id": "kingmaker",
+    "lines": [
+      "kingmaker-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/42881/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/42881/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Majesty 2: Kingmaker",
+    "work_type": "story_expansion",
+    "year": 2010
+  }
+}

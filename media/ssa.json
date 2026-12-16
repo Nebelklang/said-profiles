@@ -1,0 +1,108 @@
+{
+  "category": "timed_text",
+  "facts": {
+    "fields": {
+      "alignment": {
+        "bottom": [
+          1,
+          2,
+          3
+        ],
+        "middle": [
+          9,
+          10,
+          11
+        ],
+        "tag": "\\a",
+        "top": [
+          5,
+          6,
+          7
+        ]
+      },
+      "events": {
+        "marked_syntax": "Marked=<integer>",
+        "order": [
+          "Marked",
+          "Start",
+          "End",
+          "Style",
+          "Name",
+          "MarginL",
+          "MarginR",
+          "MarginV",
+          "Effect",
+          "Text"
+        ],
+        "section": "[Events]"
+      },
+      "matroska": {
+        "codec_id": "S_TEXT/SSA",
+        "layer": "empty"
+      },
+      "script_info": {
+        "ScriptType": "v4.00",
+        "section": "[Script Info]"
+      },
+      "styles": {
+        "order": [
+          "Name",
+          "Fontname",
+          "Fontsize",
+          "PrimaryColour",
+          "SecondaryColour",
+          "TertiaryColour",
+          "BackColour",
+          "Bold",
+          "Italic",
+          "BorderStyle",
+          "Outline",
+          "Shadow",
+          "Alignment",
+          "MarginL",
+          "MarginR",
+          "MarginV",
+          "AlphaLevel",
+          "Encoding"
+        ],
+        "section": "[V4 Styles]"
+      }
+    },
+    "resolution_ms": 10,
+    "styles": true,
+    "syntax": "SSA",
+    "time_base": {
+      "members": [
+        "unit",
+        "timestamp",
+        "frame_rate_dependency",
+        "bounds"
+      ],
+      "ref": "ass.json#/time_base"
+    }
+  },
+  "file_extensions": [
+    ".ssa"
+  ],
+  "format_id": "ssa",
+  "name": "SubStation Alpha (SSA)",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://aegisub.org/docs/latest/ass_tags/",
+    "https://aegisub.org/docs/latest/automation/lua/miscellaneous_apis/",
+    "https://aegisub.org/docs/latest/editing_subtitles/",
+    "https://aegisub.org/docs/latest/exporting/",
+    "https://aegisub.org/docs/latest/shift_times/",
+    "https://github.com/libass/libass",
+    "https://github.com/libass/libass/wiki/ASS-File-Format-Guide",
+    "https://aegisub.org/docs/latest/editing_subtitles",
+    "https://github.com/Aegisub/Aegisub/blob/master/src/subtitle_format_ass.cpp",
+    "https://github.com/SubtitleEdit/subtitleedit/blob/main/src/libse/SubtitleFormats/SubStationAlpha.cs",
+    "https://github.com/libass/libass/blob/master/libass/ass.c",
+    "https://www.matroska.org/technical/subtitles.html"
+  ],
+  "spec": {
+    "url": "https://github.com/libass/libass/wiki/ASS-File-Format-Guide",
+    "version": "v4; ScriptType v4.00"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "entries": [
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "fact-monolith-character-eltariel",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:eltariel",
+        "type": "character"
+      },
+      "text_en": "Galadriel's agent hunting the Nazgûl."
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "fact-monolith-character-baranor",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:baranor",
+        "type": "character"
+      },
+      "text_en": "Castamir's deputy in Minas Ithil."
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "fact-monolith-character-shelob",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shelob",
+        "type": "character"
+      },
+      "text_en": "Keeper of visions who bargains for the New Ring."
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "inference",
+      "id": "monolith-minas-ithil-chronology",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "scope": {
+        "continuities": [
+          "continuity-monolith",
+          "continuity-tolkien-literary"
+        ]
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "candidate",
+      "subjects": [
+        "concept:minas-ithil"
+      ],
+      "text_en": "The game places the siege of Minas Ithil during Talion's story; comparison with the literary timeline remains unresolved."
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-monolith-alias-gravewalker",
+      "kind": "world_fact",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:gravewalker",
+        "type": "term"
+      },
+      "value": "character:talion"
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-monolith-alias-blade-of-galadriel",
+      "kind": "world_fact",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:blade-of-galadriel",
+        "type": "term"
+      },
+      "value": "character:eltariel"
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-bright-lord-historical",
+      "kind": "world_fact",
+      "period": "historical",
+      "predicate": "alias_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:bright-lord",
+        "type": "term"
+      },
+      "value": "character:celebrimbor"
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "identity-link-bright-lord-present-union",
+      "kind": "world_fact",
+      "period": "present_union",
+      "predicate": "alias_of_union",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-war"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "alias:bright-lord",
+        "type": "term"
+      },
+      "value": [
+        "character:talion",
+        "character:celebrimbor"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "layer-shadow-of-war",
+    "level": "work",
+    "parents": [
+      "continuity-monolith",
+      "line-monolith"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "shadow-of-war"
+      ]
+    },
+    "source": {
+      "url": "https://store.steampowered.com/app/356190/?l=english"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "continuity-monolith"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sow-definitive-2018",
+        "includes": [
+          "shadow-of-war-blade-of-galadriel",
+          "shadow-of-war-desolation-of-mordor"
+        ],
+        "other_content_en": [
+          "Slaughter Tribe Nemesis Expansion",
+          "Outlaw Tribe Nemesis Expansion"
+        ],
+        "release_date": "2018-08-28",
+        "source": {
+          "url": "https://store.steampowered.com/sub/281112?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Definitive Edition",
+        "year": 2018
+      },
+      {
+        "evidence": "source_backed",
+        "id": "sow-ps4-2017",
+        "release_date": "2017-10-10",
+        "source": {
+          "url": "https://blog.playstation.com/2017/10/06/the-drop-new-playstation-games-for-10102017/"
+        },
+        "status": "confirmed",
+        "title_en": "PlayStation 4",
+        "year": 2017
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "middle-earth"
+    ],
+    "id": "shadow-of-war",
+    "lines": [
+      "line-monolith"
+    ],
+    "medium": "game",
+    "release_date": "2017-10-09",
+    "release_date_scope": "Steam catalog",
+    "release_order": 4,
+    "release_order_evidence": "inference",
+    "release_order_scope": "line-monolith",
+    "source": {
+      "url": "https://store.steampowered.com/app/356190/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Middle-earth: Shadow of War",
+    "year": 2017
+  }
+}

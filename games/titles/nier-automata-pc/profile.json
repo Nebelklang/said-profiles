@@ -1,0 +1,458 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "WAI stream index plus WSP container and WEM media ID",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "nierDep",
+          "nierPatch",
+          "nierAudio",
+          "nierWsp"
+        ]
+      },
+      "locale_names": {
+        "en": "English(US)",
+        "ja": "Japanese"
+      },
+      "locales": {
+        "en": {
+          "container": "WSP with Wwise WEM",
+          "paths": [
+            "data/sound/stream/English(US)/vo_*.wsp"
+          ]
+        },
+        "ja": {
+          "container": "WSP with Wwise WEM",
+          "paths": [
+            "data/sound/stream/Japanese/vo_*.wsp"
+          ]
+        }
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "SMD cutscene subtitle resources"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "nierSub",
+          "nierForum"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "MCD localized UI and other BIN resources in DAT/DTT nested in CPK",
+          "virtual_root": "data/"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "nierText",
+          "nierSub"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "CRI USM",
+          "paths": [
+            "data/movie/*.usm"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "nierDep"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-nier",
+        "nierDep",
+        "nierPatch",
+        "launch-nier"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "NieRAutomata.exe",
+      "data/movie/",
+      "data/sound/stream/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "524220"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Steam bundle of the base game with published add-on content."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-nier"
+        ]
+      },
+      "id": "game-of-the-yorha",
+      "platform_group": "pc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "nierPD",
+        "nierText",
+        "nierAudio"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/524220/?l=english"
+      },
+      {
+        "url": "https://www.platinumgames.com/works/nier-automata"
+      },
+      {
+        "url": "https://github.com/ArthurHeitmann/F-SERVO"
+      },
+      {
+        "url": "https://github.com/NSACloud/NieR-Audio-Tools"
+      },
+      {
+        "url": "https://github.com/synspawacza/nier_automata_localization"
+      },
+      {
+        "url": "https://steamcommunity.com/app/524220/discussions/0/1693795812301198854/"
+      },
+      {
+        "url": "https://steamdb.info/depot/524221/"
+      },
+      {
+        "url": "https://steamdb.info/patchnotes/26534214/"
+      },
+      {
+        "url": "https://github-wiki-see.page/m/ArthurHeitmann/F-SERVO/wiki/WAI-WSP-Modding"
+      },
+      {
+        "url": "https://github.com/xxk-i/nier-mod-loader"
+      },
+      {
+        "url": "https://steamdb.info/app/524220/config/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/524220/discussions/0/1640916564830862052/"
+      }
+    ]
+  },
+  "format_facts": {
+    "nier-automata-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "nier-wsp-containing-wwise-wem",
+              "paths": [
+                "data/sound/stream/*.wsp"
+              ]
+            },
+            {
+              "format": "nier-wai-media-location-index",
+              "paths": [
+                "data/sound/WwiseStreamInfo.wai"
+              ]
+            }
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "nier-smd"
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "nier-tmd"
+            },
+            {
+              "format": "nier-mcd"
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/ArthurHeitmann/F-SERVO",
+        "https://github.com/ArthurHeitmann/F-SERVO/wiki/WAI-WSP-Modding",
+        "https://github.com/NSACloud/NieR-Audio-Tools",
+        "https://github.com/f1ac/Wwise-Audio-Unpacker/blob/master/README.md",
+        "https://store.steampowered.com/app/524220/"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:wwise",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "nierWsp",
+          "nierAudio"
+        ]
+      },
+      "id": "wsp-index",
+      "severity": "high",
+      "summary": "A WSP stream change can also require the corresponding WAI index change."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "nierSwitch"
+      ]
+    },
+    "independent_text_voice": true,
+    "mechanism": "In-game options for voice and subtitle languages"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-nier"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "ko"
+    ],
+    "switching": "In-game options for voice and subtitle languages",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "nierMod"
+      ]
+    },
+    "non_destructive": true,
+    "strategy": "NieR Mod Loader CPK overlay or its documented loose-file route"
+  },
+  "profile_id": "nier-automata-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-nier",
+      "url": "https://steamdb.info/app/524220/config/"
+    },
+    {
+      "id": "nierAudio",
+      "url": "https://github.com/NSACloud/NieR-Audio-Tools"
+    },
+    {
+      "id": "nierDep",
+      "url": "https://steamdb.info/depot/524221/"
+    },
+    {
+      "id": "nierForum",
+      "url": "https://steamcommunity.com/app/524220/discussions/0/1693795812301198854/"
+    },
+    {
+      "id": "nierMod",
+      "url": "https://github.com/xxk-i/nier-mod-loader"
+    },
+    {
+      "id": "nierPD",
+      "url": "https://www.platinumgames.com/works/nier-automata"
+    },
+    {
+      "id": "nierPatch",
+      "url": "https://steamdb.info/patchnotes/26534214/"
+    },
+    {
+      "id": "nierSub",
+      "url": "https://github.com/synspawacza/nier_automata_localization"
+    },
+    {
+      "id": "nierSwitch",
+      "url": "https://steamcommunity.com/app/524220/discussions/0/1640916564830862052/"
+    },
+    {
+      "id": "nierText",
+      "url": "https://github.com/ArthurHeitmann/F-SERVO"
+    },
+    {
+      "id": "nierWsp",
+      "url": "https://github-wiki-see.page/m/ArthurHeitmann/F-SERVO/wiki/WAI-WSP-Modding"
+    },
+    {
+      "id": "steam-nier",
+      "url": "https://store.steampowered.com/app/524220/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "NieR:Automata",
+    "game_id": "nier-automata",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

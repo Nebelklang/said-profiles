@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "continuity-tcg-main-def",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.pokemon.com/us/pokemon-tcg"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "continuity:tcg-main",
+        "label_en": "Pokémon Trading Card Game",
+        "type": "continuity"
+      },
+      "text_en": "Tabletop and digital collectible card game line with self-contained set mechanics and card terminology."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-tcg-supersonic-de",
+      "kind": "world_fact",
+      "positions": [
+        "de-DE:game-l10n: Ultraschall",
+        "Early de-DE:tcg-l10n cards: Überschallknall"
+      ],
+      "resolution": "unresolved",
+      "source": {
+        "url": "https://www.pokewiki.de/Ultraschall"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:conflict-tcg-supersonic-de",
+        "label_en": "German TCG vs. game move naming error for Supersonic",
+        "type": "conflict"
+      },
+      "text_en": "Older German Pokémon TCG cards misprinted Supersonic as Überschallknall instead of the game term Ultraschall."
+    }
+  ],
+  "layer": {
+    "id": "continuity-tcg-main",
+    "level": "continuity",
+    "parents": [
+      "franchise-pokemon"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "tcg-main"
+      ],
+      "franchise": "pokemon"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,659 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "영",
+            "written": "0"
+          },
+          {
+            "spoken": "십사",
+            "written": "14"
+          },
+          {
+            "spoken": "백오",
+            "written": "105"
+          },
+          {
+            "spoken": "만",
+            "written": "10000"
+          },
+          {
+            "spoken": "일억",
+            "written": "100000000"
+          },
+          {
+            "spoken": "일억 이천삼백사십오만 육천칠백팔십구",
+            "written": "123456789"
+          }
+        ],
+        "operation": "Use Sino-Korean place values grouped in powers of 10,000. Omit an initial one at ten, hundred, thousand, and bare 10,000. Preserve internal place values.",
+        "scope": "amount_or_cardinal"
+      },
+      "id": "ko-sino-cardinal",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "한 개",
+            "written": "1개"
+          },
+          {
+            "spoken": "두 명",
+            "written": "2명"
+          },
+          {
+            "spoken": "세 마리",
+            "written": "3마리"
+          },
+          {
+            "spoken": "네 번",
+            "written": "4번"
+          },
+          {
+            "spoken": "스무 개",
+            "written": "20개"
+          },
+          {
+            "spoken": "스물한 개",
+            "written": "21개"
+          }
+        ],
+        "operation": "Use native numerals with applicable counters. Use the bound forms before the counter for 1, 2, 3, 4 and 20, including 21 to 24 for the final digit.",
+        "scope": "count_with_native_counter"
+      },
+      "id": "ko-native-counter",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "스물네 살",
+            "written": "24살"
+          },
+          {
+            "spoken": "이십사 세",
+            "written": "24세"
+          }
+        ],
+        "operation": "Use native readings with the colloquial age counter. Use Sino-Korean with the formal age suffix.",
+        "scope": "dialogue_age_or_formal_age"
+      },
+      "id": "ko-age",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "첫 번째",
+            "written": "1st"
+          },
+          {
+            "spoken": "두 번째",
+            "written": "2nd"
+          },
+          {
+            "spoken": "스물한 번째",
+            "written": "21st"
+          }
+        ],
+        "operation": "Use the lexical first ordinal. Use the native numeral with the ordinal counter for familiar positions.",
+        "scope": "position_in_sequence"
+      },
+      "id": "ko-ordinal-native",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/216001127-Korean-Timed-Text-Style-Guide"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "제삼 장",
+            "written": "제3장"
+          },
+          {
+            "spoken": "사 위",
+            "written": "4위"
+          },
+          {
+            "spoken": "이 등",
+            "written": "2등"
+          }
+        ],
+        "operation": "Use Sino-Korean with the formal ordinal prefix or the specified rank suffix.",
+        "scope": "formal_index_or_rank"
+      },
+      "id": "ko-ordinal-index",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/216001127-Korean-Timed-Text-Style-Guide"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "영 점 영오",
+            "written": "0.05"
+          },
+          {
+            "spoken": "삼 점 오영",
+            "written": "3.50"
+          }
+        ],
+        "operation": "Read the integer as Sino-Korean. Use the decimal-point noun and read every fractional digit in order.",
+        "scope": "decimal_point_in_quantity"
+      },
+      "id": "ko-decimal",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ko.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "마이너스 오",
+            "written": "−5"
+          },
+          {
+            "spoken": "플러스 삼",
+            "written": "+3"
+          }
+        ],
+        "operation": "Say the polarity before the amount. Use the separate Celsius rule where that scope applies.",
+        "scope": "explicit_signed_quantity"
+      },
+      "id": "ko-signed-number",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ko.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "사분의 삼",
+            "written": "3/4"
+          },
+          {
+            "spoken": "이분의 일",
+            "written": "1/2"
+          }
+        ],
+        "operation": "Say the denominator first, then the partitive expression and numerator.",
+        "scope": "mathematical_fraction"
+      },
+      "id": "ko-fraction",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "이천이십육 년 유월 칠일",
+            "written": "2026-06-07"
+          },
+          {
+            "spoken": "이천이십육 년 시월 구일",
+            "written": "2026-10-09"
+          },
+          {
+            "spoken": "십이월 팔일",
+            "written": "12/8 [MD]"
+          }
+        ],
+        "operation": "Read year, month and day with Sino-Korean forms. Substitute the lexical names for months 6 and 10.",
+        "scope": "confirmed_calendar_date"
+      },
+      "id": "ko-date-ymd",
+      "source": {
+        "url": "https://korean.go.kr/common/download.do?c_file_name=bf6019e4-c332-4f11-9fff-18cb64b86658_0.pdf&file_path=reportData&o_file_name=%EC%84%B8%EC%A2%85%ED%95%9C%EA%B5%AD%EC%96%B4+1+%EA%B5%90%EC%9B%90%EC%9A%A9+%EC%A7%80%EC%B9%A8%EC%84%9C.pdf#page=212"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "오후 한 시 오 분",
+            "written": "1:05 PM"
+          },
+          {
+            "spoken": "오전 열두 시",
+            "written": "12:00 AM"
+          },
+          {
+            "spoken": "여덟 시 삼십 분",
+            "written": "8:30"
+          },
+          {
+            "spoken": "세 시 칠 분 팔 초",
+            "written": "3:07:08"
+          }
+        ],
+        "operation": "Use native hour forms and Sino-Korean minutes and seconds. Use the AM or PM prefix when present. Omit zero minute or second fields in ordinary dialogue.",
+        "scope": "12_hour_clock"
+      },
+      "id": "ko-clock-12h",
+      "source": {
+        "url": "https://korean.go.kr/common/download.do?c_file_name=bf6019e4-c332-4f11-9fff-18cb64b86658_0.pdf&file_path=reportData&o_file_name=%EC%84%B8%EC%A2%85%ED%95%9C%EA%B5%AD%EC%96%B4+1+%EA%B5%90%EC%9B%90%EC%9A%A9+%EC%A7%80%EC%B9%A8%EC%84%9C.pdf#page=212"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "십팔 시 오 분",
+            "written": "18:05"
+          },
+          {
+            "spoken": "자정",
+            "written": "00:00"
+          }
+        ],
+        "operation": "Read 13 to 23 as Sino-Korean hours in a literal schedule read. For dialogue, convert only with an explicit 12-hour style choice.",
+        "scope": "explicit_24_hour_clock"
+      },
+      "id": "ko-clock-24h",
+      "source": {
+        "url": "https://korean.go.kr/common/download.do?c_file_name=bf6019e4-c332-4f11-9fff-18cb64b86658_0.pdf&file_path=reportData&o_file_name=%EC%84%B8%EC%A2%85%ED%95%9C%EA%B5%AD%EC%96%B4+1+%EA%B5%90%EC%9B%90%EC%9A%A9+%EC%A7%80%EC%B9%A8%EC%84%9C.pdf#page=212"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "두 시간 오 분",
+            "written": "2h 5m"
+          },
+          {
+            "spoken": "칠십오 초",
+            "written": "75 s"
+          }
+        ],
+        "operation": "Use the duration counter with the native hour numeral and Sino-Korean minutes or seconds.",
+        "scope": "elapsed_time"
+      },
+      "id": "ko-duration",
+      "source": {
+        "url": "https://korean.go.kr/common/download.do?c_file_name=bf6019e4-c332-4f11-9fff-18cb64b86658_0.pdf&file_path=reportData&o_file_name=%EC%84%B8%EC%A2%85%ED%95%9C%EA%B5%AD%EC%96%B4+1+%EA%B5%90%EC%9B%90%EC%9A%A9+%EC%A7%80%EC%B9%A8%EC%84%9C.pdf#page=212"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "천오백 원",
+            "written": "₩1,500"
+          },
+          {
+            "spoken": "이만 오천 원",
+            "written": "KRW 25,000"
+          }
+        ],
+        "operation": "Read the amount in Sino-Korean followed by the won unit.",
+        "scope": "won_amount"
+      },
+      "id": "ko-krw",
+      "source": {
+        "url": "https://korean.go.kr/common/download.do?c_file_name=bf6019e4-c332-4f11-9fff-18cb64b86658_0.pdf&file_path=reportData&o_file_name=%EC%84%B8%EC%A2%85%ED%95%9C%EA%B5%AD%EC%96%B4+1+%EA%B5%90%EC%9B%90%EC%9A%A9+%EC%A7%80%EC%B9%A8%EC%84%9C.pdf#page=212"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "삼 달러 오십 센트",
+            "written": "US$3.50"
+          },
+          {
+            "spoken": "삼 달러 오 센트",
+            "written": "USD 3.05"
+          },
+          {
+            "spoken": "십이 유로 오 센트",
+            "written": "€12.05"
+          },
+          {
+            "spoken": "천이백 엔",
+            "written": "JPY 1200"
+          }
+        ],
+        "operation": "Resolve currency first. For exact monetary dialogue, read major and minor amounts separately. Omit a zero minor amount.",
+        "scope": "currency_with_known_minor_unit"
+      },
+      "id": "ko-currency-minor",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ko.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "$80"
+          },
+          {
+            "written": "¥800"
+          }
+        ],
+        "operation": "Hold symbol expansion until currency is identified.",
+        "scope": "unresolved_currency_symbol"
+      },
+      "id": "ko-currency-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ko.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "칠십오 퍼센트",
+            "written": "75%"
+          },
+          {
+            "spoken": "영 점 오 퍼센트",
+            "written": "0.5%"
+          },
+          {
+            "spoken": "이 퍼센트포인트",
+            "written": "2 pp"
+          }
+        ],
+        "operation": "Read the Sino-Korean value with the matching unit.",
+        "scope": "percentage_or_percentage_point"
+      },
+      "id": "ko-percent",
+      "source": {
+        "url": "https://mods.go.kr/gallery.es?act=view&bid=1901&list_no=377261&mid=a10603050000"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "오 킬로미터",
+            "written": "5 km"
+          },
+          {
+            "spoken": "이백오십 그램",
+            "written": "250 g"
+          },
+          {
+            "spoken": "이 킬로그램",
+            "written": "2 kg"
+          },
+          {
+            "spoken": "이 리터",
+            "written": "2 L"
+          },
+          {
+            "spoken": "삼 밀리리터",
+            "written": "3 mL"
+          },
+          {
+            "spoken": "시속 백 킬로미터",
+            "written": "100 km/h"
+          },
+          {
+            "spoken": "초속 이십 미터",
+            "written": "20 m/s"
+          }
+        ],
+        "operation": "Read the quantity, then expand the exact case-sensitive unit. Resolve slash compounds as a rate.",
+        "scope": "measured_quantity"
+      },
+      "id": "ko-si-measures",
+      "source": {
+        "url": "https://kats.go.kr/mobile/content.do?cid=2518&cmsid=481&mode=view&page=111"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "육십 헤르츠",
+            "written": "60 Hz"
+          },
+          {
+            "spoken": "사십팔 킬로헤르츠",
+            "written": "48 kHz"
+          },
+          {
+            "spoken": "십오 밀리초",
+            "written": "15 ms"
+          },
+          {
+            "spoken": "십육 기가바이트",
+            "written": "16 GB"
+          },
+          {
+            "spoken": "십육 기가비트",
+            "written": "16 Gb"
+          },
+          {
+            "spoken": "초당 육십 프레임",
+            "written": "60 fps"
+          }
+        ],
+        "operation": "Resolve technical unit and case before expanding. Qualify frame rates by time.",
+        "scope": "display_audio_storage_or_frame_rate"
+      },
+      "id": "ko-technical-measures",
+      "source": {
+        "url": "https://www.unicode.org/cldr/cldr-aux/charts/32/summary/ko.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "섭씨 영하 오 도",
+            "written": "−5 °C"
+          },
+          {
+            "spoken": "섭씨 이십 도",
+            "written": "20 °C"
+          },
+          {
+            "spoken": "화씨 육십팔 도",
+            "written": "68 °F"
+          }
+        ],
+        "operation": "State scale when relevant. In Celsius weather dialogue, use the below-zero expression for negatives.",
+        "scope": "explicit_temperature_scale"
+      },
+      "id": "ko-temperature",
+      "source": {
+        "url": "https://www.unicode.org/cldr/cldr-aux/charts/32/summary/ko.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "일 점 영 점 이",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "버전 이 점 십 점 삼",
+            "written": "v2.10.3"
+          },
+          {
+            "spoken": "빌드 일 점 영이",
+            "written": "build 1.02"
+          }
+        ],
+        "operation": "Read each segment separately with the point noun. Read a valid plain segment as a cardinal. Preserve leading zeros as digit sequences only for explicitly literal non-SemVer labels.",
+        "scope": "confirmed_dotted_version"
+      },
+      "id": "ko-version",
+      "source": {
+        "url": "https://semver.org/lang/ko/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "삼 대 일",
+            "written": "3:1"
+          },
+          {
+            "spoken": "영 대 영",
+            "written": "0:0"
+          }
+        ],
+        "operation": "Read left and right as Sino-Korean with the score connector. Keep side order.",
+        "scope": "confirmed_score_or_ratio"
+      },
+      "id": "ko-score",
+      "source": {
+        "url": "https://www.kleague.com/news_view.do?orderBy=seq&page=1&seq=94597&viewOption=album"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "삼 번 슬롯",
+            "written": "Slot 03"
+          },
+          {
+            "spoken": "열 개 중 세 개",
+            "written": "3/10 [completed]"
+          }
+        ],
+        "operation": "Read the slot as a numbered label. For progress fractions, use the completion context.",
+        "scope": "save_slot_or_progress"
+      },
+      "id": "ko-save-slot",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "파이널 판타지 세븐",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "파이널 판타지 포틴",
+            "written": "Final Fantasy XIV"
+          }
+        ],
+        "operation": "Look up the full title in names.json. Keep the display numeral. Restrict ordinal or English numeral choice to the matched name.",
+        "scope": "cataloged_title_with_roman_numeral"
+      },
+      "id": "ko-roman-title",
+      "source": {
+        "url": "https://www.playstation.com/ko-kr/final-fantasy/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "사 장",
+            "written": "Chapter IV"
+          },
+          {
+            "spoken": "이 막",
+            "written": "Act II"
+          }
+        ],
+        "operation": "Parse valid canonical Roman numerals by value only when the token is tagged as a heading number.",
+        "scope": "roman_numeral_in_confirmed_numbered_heading"
+      },
+      "id": "ko-roman-index",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "공일공 공일이삼 사오육칠",
+            "written": "010-0123-4567"
+          },
+          {
+            "spoken": "코드 영영칠",
+            "written": "Code 007"
+          }
+        ],
+        "operation": "Read digits in order and retain leading zeros. Use the phone zero form in telephone context and the numeral zero form in a numeric code.",
+        "scope": "phone_or_fixed_width_identifier"
+      },
+      "id": "ko-digit-run",
+      "source": {
+        "url": "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0115.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "삼 킬로미터에서 오 킬로미터까지",
+            "written": "3–5 km"
+          },
+          {
+            "spoken": "두 명에서 네 명까지",
+            "written": "2-4 players"
+          }
+        ],
+        "operation": "Read numeric range endpoints and the from-to construction. Keep the unit scope.",
+        "scope": "confirmed_range"
+      },
+      "id": "ko-range",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=310058"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "ko-KR",
+  "schema": "said.locale.pronunciation.v1"
+}

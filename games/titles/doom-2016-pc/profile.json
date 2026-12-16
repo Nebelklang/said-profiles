@@ -1,0 +1,295 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "pck",
+      "evidence": {
+        "refs": [
+          "depot-379723"
+        ],
+        "review_status": "source_supported"
+      },
+      "file_templates": [
+        "{locale}/streamed_vo.pck",
+        "{locale}/doom_vo.bnk"
+      ],
+      "locale_tokens": {
+        "de-DE": "German",
+        "en-US": "English(US)",
+        "es-419": "Spanish(Mexico)",
+        "es-ES": "Spanish(Spain)",
+        "fr-FR": "French(France)",
+        "it-IT": "Italian",
+        "ja-JP": "Japanese",
+        "pl-PL": "Polish",
+        "pt-BR": "Portuguese(Brazil)",
+        "ru-RU": "Russian"
+      },
+      "root": "base/sound/soundbanks/pc"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "lang",
+          "internal_paths_observed": [
+            "strings/english.lang"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "refs": [
+          "depot-379726",
+          "doom-lang"
+        ],
+        "review_status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bik",
+          "paths": [
+            "base/video/narative/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "refs": [
+          "depot-379724"
+        ],
+        "review_status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-379720",
+        "depot-379721",
+        "depot-379726"
+      ],
+      "review_status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "DOOMx64.exe",
+      "base/gameresources.resources"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 379720
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "refs": [
+        "id6"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "id-tech-6"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-379720",
+        "url": "https://steamdb.info/app/379720/depots/"
+      },
+      {
+        "ref": "depot-379721",
+        "url": "https://steamdb.info/depot/379721/"
+      },
+      {
+        "ref": "depot-379723",
+        "url": "https://steamdb.info/depot/379723/"
+      },
+      {
+        "ref": "depot-379724",
+        "url": "https://steamdb.info/depot/379724/"
+      },
+      {
+        "ref": "depot-379726",
+        "url": "https://steamdb.info/depot/379726/"
+      },
+      {
+        "ref": "doom-lang",
+        "url": "https://steamcommunity.com/app/379720/discussions/0/3003299213533726333/"
+      },
+      {
+        "ref": "doom-switch",
+        "url": "https://steamcommunity.com/app/379720/discussions/0/357286663684392522/?ctp=2"
+      },
+      {
+        "ref": "id6",
+        "url": "https://bethesda.net/en-US/news/powering-doom-with-id-tech-6"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:id-tech",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "app-379720",
+          "depot-379723"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "unlisted-mexican-spanish-bank",
+      "summary": "Spanish(Mexico) banks present in the Steam depot. Store locale support and stock selection are separate."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-379726"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "resource-verification-sidecars",
+      "summary": ".verify sidecars accompany the resource, index and patch files."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-379720"
+      ],
+      "review_status": "source_supported"
+    },
+    "subtitles": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hant"
+    ],
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "refs": [
+          "doom-switch"
+        ],
+        "review_status": "source_supported"
+      },
+      "mechanism": "steam_game_language"
+    },
+    "text": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "refs": [
+        "app-379720"
+      ],
+      "review_status": "source_supported"
+    },
+    "recommendation": "not_recommended",
+    "scope": "offline_campaign"
+  },
+  "profile_id": "doom-2016-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-379720",
+      "url": "https://steamdb.info/app/379720/depots/"
+    },
+    {
+      "id": "depot-379721",
+      "url": "https://steamdb.info/depot/379721/"
+    },
+    {
+      "id": "depot-379723",
+      "url": "https://steamdb.info/depot/379723/"
+    },
+    {
+      "id": "depot-379724",
+      "url": "https://steamdb.info/depot/379724/"
+    },
+    {
+      "id": "depot-379726",
+      "url": "https://steamdb.info/depot/379726/"
+    },
+    {
+      "id": "doom-lang",
+      "url": "https://steamcommunity.com/app/379720/discussions/0/3003299213533726333/"
+    },
+    {
+      "id": "doom-switch",
+      "url": "https://steamcommunity.com/app/379720/discussions/0/357286663684392522/?ctp=2"
+    },
+    {
+      "id": "id6",
+      "url": "https://bethesda.net/en-US/news/powering-doom-with-id-tech-6"
+    }
+  ],
+  "title": {
+    "display_name": "DOOM (2016)",
+    "game_id": "doom-2016",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

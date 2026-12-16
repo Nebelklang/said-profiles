@@ -1,0 +1,899 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cero",
+            "written": "0"
+          },
+          {
+            "spoken": "treinta y siete",
+            "written": "37"
+          },
+          {
+            "spoken": "dos mil veintiséis",
+            "written": "2026"
+          }
+        ],
+        "rule": "Read the whole quantity.",
+        "type": "cardinal",
+        "when": "integer"
+      },
+      "id": "es-es-num-integer",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "veintidós",
+            "written": "22"
+          },
+          {
+            "spoken": "veintiséis",
+            "written": "26"
+          },
+          {
+            "spoken": "treinta y uno",
+            "written": "31"
+          },
+          {
+            "spoken": "cuarenta y seis",
+            "written": "46"
+          }
+        ],
+        "rule": "Join twenties and keep lexical accents. Above thirty, use the tens plus the conjunction plus the unit.",
+        "type": "cardinal",
+        "when": "21-29 and compound tens"
+      },
+      "id": "es-es-num-compound-cardinal",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cien",
+            "written": "100"
+          },
+          {
+            "spoken": "ciento uno",
+            "written": "101"
+          },
+          {
+            "spoken": "doscientas unidades",
+            "written": "200 unidades"
+          }
+        ],
+        "rule": "Use the standalone hundred at exactly 100. Agree hundreds above 199 with the noun.",
+        "type": "cardinal",
+        "when": "100-999"
+      },
+      "id": "es-es-num-hundreds",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "veintiún puntos",
+            "written": "21 puntos"
+          },
+          {
+            "spoken": "treinta y una monedas",
+            "written": "31 monedas"
+          }
+        ],
+        "type": "cardinal",
+        "when": "quantity ending in one before a noun"
+      },
+      "id": "es-es-num-pre-nominal-one",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "mil",
+            "written": "1 000"
+          },
+          {
+            "spoken": "un millón de puntos",
+            "written": "1 000 000 de puntos"
+          },
+          {
+            "spoken": "mil millones",
+            "written": "1 000 000 000"
+          },
+          {
+            "spoken": "un billón",
+            "written": "1 000 000 000 000"
+          }
+        ],
+        "rule": "Use Spanish long-scale naming for 10^9 and 10^12. Use the noun connector after exact multiples of a million.",
+        "type": "cardinal",
+        "when": "thousands to billions"
+      },
+      "id": "es-es-num-large-cardinal",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "menos ocho",
+            "written": "−8"
+          },
+          {
+            "spoken": "más ocho",
+            "written": "+8"
+          }
+        ],
+        "rule": "Say the polarity before the cardinal.",
+        "type": "cardinal",
+        "when": "signed value"
+      },
+      "id": "es-es-num-signed-number",
+      "source": {
+        "url": "https://www.rae.es/diccionario-estudiante/docs/ortografia.pdf#page=29"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres coma setenta y cinco",
+            "written": "3,75"
+          }
+        ],
+        "rule": "Say the integer and the decimal separator.",
+        "type": "decimal",
+        "when": "numeric decimal comma in es-ES"
+      },
+      "id": "es-es-num-decimal-comma",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/punto"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cero coma cero cinco",
+            "written": "0,05"
+          },
+          {
+            "spoken": "uno coma dos cero",
+            "written": "1,20"
+          }
+        ],
+        "rule": "Read the fractional digits individually.",
+        "type": "decimal",
+        "when": "fraction has significant leading or trailing zeros"
+      },
+      "id": "es-es-num-decimal-zero",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/punto"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres coma setenta y cinco",
+            "written": "3.75"
+          }
+        ],
+        "rule": "Use the Spanish decimal reading for semantic quantities.",
+        "type": "decimal",
+        "when": "decimal point confirmed by field format"
+      },
+      "id": "es-es-num-decimal-dot",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cero cero siete",
+            "written": "007"
+          },
+          {
+            "spoken": "ocho uno cero cuatro",
+            "written": "8104"
+          }
+        ],
+        "rule": "Read each digit and preserve zero positions.",
+        "type": "identifier",
+        "when": "PIN, serial, code, leading zeros"
+      },
+      "id": "es-es-num-digit-id",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "primero",
+            "written": "1.º"
+          },
+          {
+            "spoken": "primer intento",
+            "written": "1.er intento"
+          },
+          {
+            "spoken": "tercer puesto",
+            "written": "3.er puesto"
+          },
+          {
+            "spoken": "duodécima ronda",
+            "written": "12.ª ronda"
+          }
+        ],
+        "rule": "Use the masculine short form before its noun for first and third.",
+        "type": "ordinal",
+        "when": "Arabic digit with ordinal suffix"
+      },
+      "id": "es-es-num-ordinal",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/ordinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "nivel doce",
+            "written": "nivel 12"
+          }
+        ],
+        "rule": "Read the item number as a cardinal.",
+        "type": "ordinal",
+        "when": "postnominal numbered item"
+      },
+      "id": "es-es-num-rank-cardinal",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un medio",
+            "written": "1/2"
+          },
+          {
+            "spoken": "tres cuartos",
+            "written": "3/4"
+          },
+          {
+            "spoken": "cinco octavos",
+            "written": "5/8"
+          }
+        ],
+        "rule": "Use a cardinal numerator and a fractional denominator.",
+        "type": "fraction",
+        "when": "numeric fraction confirmed by context"
+      },
+      "id": "es-es-num-fraction",
+      "source": {
+        "url": "https://www.rae.es/dpd/fraccionarios"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "doce coma cinco por ciento",
+            "written": "12,5 %"
+          },
+          {
+            "spoken": "cien por cien",
+            "written": "100 %"
+          }
+        ],
+        "rule": "Expand the percent symbol. At 100 percent, the Spain form with the shortened ending is also valid.",
+        "type": "percentage",
+        "when": "percent after number"
+      },
+      "id": "es-es-num-percentage",
+      "source": {
+        "url": "https://www.fundeu.es/recomendacion/porcentajes-claves-de-redaccion/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres por mil",
+            "written": "3 ‰"
+          }
+        ],
+        "rule": "Expand the per mille symbol.",
+        "type": "percentage",
+        "when": "per mille after number"
+      },
+      "id": "es-es-num-per-mille",
+      "source": {
+        "url": "https://www.rae.es/diccionario-estudiante/docs/ortografia.pdf#page=29"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ocho de diciembre de dos mil veintiséis",
+            "written": "08/12/2026"
+          },
+          {
+            "spoken": "uno de mayo de dos mil veintiséis",
+            "written": "01/05/2026"
+          }
+        ],
+        "rule": "Read day, month and year with prepositions. Day 1 accepts cardinal or ordinal.",
+        "type": "date",
+        "when": "es-ES D/M/Y calendar field"
+      },
+      "id": "es-es-num-calendar-date",
+      "source": {
+        "url": "https://www.rae.es/dpd/fecha"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ocho de diciembre de dos mil veintiséis",
+            "written": "2026-12-08"
+          }
+        ],
+        "rule": "Reorder into day, month and year before speech.",
+        "type": "date",
+        "when": "ISO-style Y-M-D calendar field"
+      },
+      "id": "es-es-num-iso-date",
+      "source": {
+        "url": "https://www.rae.es/dpd/fecha"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "mil novecientos noventa y ocho",
+            "written": "1998"
+          },
+          {
+            "spoken": "dos mil uno",
+            "written": "2001"
+          }
+        ],
+        "rule": "Read as a whole cardinal.",
+        "type": "date",
+        "when": "calendar year"
+      },
+      "id": "es-es-num-year",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/cardinales"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cero horas",
+            "written": "00:00"
+          },
+          {
+            "spoken": "trece horas y cinco minutos",
+            "written": "13:05"
+          },
+          {
+            "spoken": "dieciocho horas",
+            "written": "18:00"
+          }
+        ],
+        "rule": "Read hour and minutes. At zero minutes use an hour reading.",
+        "type": "time",
+        "when": "24-hour clock field"
+      },
+      "id": "es-es-num-digital-clock",
+      "source": {
+        "url": "https://www.rae.es/dpd/hora"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "la una y cuarto",
+            "written": "1:15"
+          },
+          {
+            "spoken": "las ocho y media",
+            "written": "8:30"
+          },
+          {
+            "spoken": "las ocho menos cuarto de la tarde",
+            "written": "19:45"
+          }
+        ],
+        "rule": "Use clock idioms and include the part of day when required.",
+        "type": "time",
+        "when": "12-hour context with time of day known"
+      },
+      "id": "es-es-num-conversational-clock",
+      "source": {
+        "url": "https://www.rae.es/dpd/hora"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres minutos y un segundo",
+            "written": "3:01"
+          },
+          {
+            "spoken": "una hora, dos minutos y nueve segundos",
+            "written": "1:02:09"
+          }
+        ],
+        "rule": "Speak the named duration units and preserve the clock-versus-duration distinction.",
+        "type": "duration",
+        "when": "typed duration in m:ss or h:mm:ss"
+      },
+      "id": "es-es-num-duration-or-timer",
+      "source": {
+        "url": "https://www.boe.es/eli/es/rd/2009/12/30/2032/con"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un euro",
+            "written": "1 €"
+          },
+          {
+            "spoken": "veinte euros",
+            "written": "20 €"
+          }
+        ],
+        "rule": "Name the unit with number agreement.",
+        "type": "currency",
+        "when": "EUR and whole amount"
+      },
+      "id": "es-es-num-euros-whole",
+      "source": {
+        "url": "https://www.rae.es/dpd/euro"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un euro con cinco céntimos",
+            "written": "1,05 €"
+          },
+          {
+            "spoken": "un céntimo",
+            "written": "0,01 €"
+          }
+        ],
+        "rule": "Resolve decimal cents to an integer minor amount. Omit a zero major part in ordinary dialogue.",
+        "type": "currency",
+        "when": "EUR and nonzero minor part"
+      },
+      "id": "es-es-num-euros-minor",
+      "source": {
+        "url": "https://www.rae.es/dpd/c%C3%A9ntimo"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "quince dólares estadounidenses",
+            "written": "15 USD"
+          }
+        ],
+        "rule": "Name the currency and locale when needed.",
+        "type": "currency",
+        "when": "known dollar currency"
+      },
+      "id": "es-es-num-identified-dollar",
+      "source": {
+        "url": "https://www.rae.es/dpd/d%C3%B3lar"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "$15"
+          }
+        ],
+        "rule": "Resolve from currency metadata.",
+        "type": "currency",
+        "when": "dollar sign alone with multiple possible currencies"
+      },
+      "id": "es-es-num-ambiguous-currency",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/s%C3%ADmbolo"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un kilómetro",
+            "written": "1 km"
+          },
+          {
+            "spoken": "dos metros",
+            "written": "2 m"
+          },
+          {
+            "spoken": "quinientos milisegundos",
+            "written": "500 ms"
+          },
+          {
+            "spoken": "doscientos cincuenta gramos",
+            "written": "250 g"
+          }
+        ],
+        "rule": "Expand unit and inflect the spoken unit.",
+        "type": "unit",
+        "when": "quantity with SI unit symbol"
+      },
+      "id": "es-es-num-unit-basic",
+      "source": {
+        "url": "https://www.boe.es/eli/es/rd/2009/12/30/2032/con"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un megavatio",
+            "written": "1 MW"
+          },
+          {
+            "spoken": "un milivatio",
+            "written": "1 mW"
+          }
+        ],
+        "type": "unit",
+        "when": "case-sensitive prefix or unit symbol"
+      },
+      "id": "es-es-num-unit-case",
+      "source": {
+        "url": "https://www.boe.es/eli/es/rd/2009/12/30/2032/con"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "menos cinco grados Celsius",
+            "written": "−5 °C"
+          },
+          {
+            "spoken": "veintiún grados Celsius",
+            "written": "21 °C"
+          }
+        ],
+        "rule": "Expand degree and scale where given.",
+        "type": "unit",
+        "when": "temperature marker"
+      },
+      "id": "es-es-num-temperature",
+      "source": {
+        "url": "https://www.boe.es/eli/es/rd/2009/12/30/2032/con"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "sesenta y cinco kilómetros por hora",
+            "written": "65 km/h"
+          },
+          {
+            "spoken": "treinta metros por segundo",
+            "written": "30 m/s"
+          }
+        ],
+        "rule": "Expand the unit slash as a rate.",
+        "type": "unit",
+        "when": "SI or quantity per unit"
+      },
+      "id": "es-es-num-unit-rate",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/barra"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "sesenta hercios",
+            "written": "60 Hz"
+          },
+          {
+            "spoken": "dos kilohercios",
+            "written": "2 kHz"
+          }
+        ],
+        "rule": "Use the Spanish unit name with any prefix.",
+        "type": "unit",
+        "when": "frequency quantity"
+      },
+      "id": "es-es-num-frequency",
+      "source": {
+        "url": "https://dle.rae.es/hercio"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cuatro gigabits por segundo",
+            "written": "4 Gb/s"
+          },
+          {
+            "spoken": "cuatro gigabytes por segundo",
+            "written": "4 GB/s"
+          },
+          {
+            "spoken": "dos terabytes",
+            "written": "2 TB"
+          }
+        ],
+        "type": "unit",
+        "when": "typed byte, bit or throughput field"
+      },
+      "id": "es-es-num-storage-rate",
+      "source": {
+        "url": "https://www.playstation.com/content/dam/global_pdc/es-es/corporate/support/manuals/ps5-docs/2000ab/CFI-20XX_PS5_Safety_Guide_Web%24es-es.pdf#page=111"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Fáinal Fántasi siete",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "Fáinal Fántasi dieciséis",
+            "written": "Final Fantasy XVI"
+          }
+        ],
+        "rule": "Convert the validated Roman token to a cardinal. Resolve the name entry first.",
+        "type": "roman",
+        "when": "allowlisted franchise suffix used as installment index"
+      },
+      "id": "es-es-num-roman-title",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cuarta edición",
+            "written": "IV edición"
+          }
+        ],
+        "rule": "Read the ordinal and agree with the noun.",
+        "type": "roman",
+        "when": "prefixed Roman numeral indicating an edition"
+      },
+      "id": "es-es-num-roman-ordinal",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Felipe sexto",
+            "written": "Felipe VI"
+          },
+          {
+            "spoken": "Luis catorce",
+            "written": "Luis XIV"
+          }
+        ],
+        "rule": "Use an ordinal through IX and a cardinal from XI. X accepts both.",
+        "type": "roman",
+        "when": "regnal or papal numeral"
+      },
+      "id": "es-es-num-roman-regnal",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "siglo cuarto",
+            "written": "siglo IV"
+          },
+          {
+            "spoken": "siglo veintiuno",
+            "written": "siglo XXI"
+          }
+        ],
+        "rule": "I to X admit ordinal or cardinal reading. From XI use the cardinal.",
+        "type": "roman",
+        "when": "century marker"
+      },
+      "id": "es-es-num-roman-century",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "uno punto cero punto dos",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "doce punto cuatro punto diez",
+            "written": "12.4.10"
+          }
+        ],
+        "rule": "Read each component as a cardinal separated by a spoken point.",
+        "type": "version",
+        "when": "field is a version, major.minor.patch"
+      },
+      "id": "es-es-num-version",
+      "source": {
+        "url": "https://semver.org/lang/es/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "uno punto cero punto dos, erre ce uno",
+            "written": "1.0.2-rc.1"
+          },
+          {
+            "spoken": "uno punto cero punto dos, compilación cuarenta y cinco",
+            "written": "1.0.2+45"
+          }
+        ],
+        "type": "version",
+        "when": "explicit prerelease or build identifier"
+      },
+      "id": "es-es-num-version-suffix",
+      "source": {
+        "url": "https://semver.org/lang/es/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres a uno",
+            "written": "3:1"
+          },
+          {
+            "spoken": "cero a cero",
+            "written": "0-0"
+          }
+        ],
+        "rule": "Read cardinals joined by the score connector.",
+        "type": "score",
+        "when": "result field, home:away or home-away"
+      },
+      "id": "es-es-num-score",
+      "source": {
+        "url": "https://www.fundeu.es/consulta/resultado-de-un-partido/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "dieciséis a nueve",
+            "written": "16:9"
+          }
+        ],
+        "type": "ratio",
+        "when": "technical ratio with colon"
+      },
+      "id": "es-es-num-ratio",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/s%C3%ADmbolo"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "03:01"
+          },
+          {
+            "written": "1.234"
+          }
+        ],
+        "rule": "Require the input field meaning.",
+        "type": "disambiguation",
+        "when": "multiple valid readings and missing semantic type"
+      },
+      "id": "es-es-num-unknown-numeric-context",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "es-ES",
+  "schema": "said.locale.pronunciation.v1"
+}

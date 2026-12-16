@@ -1,0 +1,421 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "numeric_vox_filename",
+      "codec_evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "locales": {
+        "de": {
+          "episode_ids": [
+            101,
+            102
+          ],
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1488604"
+            ]
+          },
+          "format": "vox",
+          "path_template": "ep{episode}/Pack/data/{numeric_id}.vox",
+          "scope": "observed_loose_voice_paths"
+        },
+        "en": {
+          "episode_ids": [
+            101
+          ],
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1488600"
+            ]
+          },
+          "format": "vox",
+          "path_template": "ep{episode}/Pack/data/{numeric_id}.vox",
+          "scope": "observed_loose_voice_paths"
+        },
+        "fr": {
+          "episode_ids": [
+            101
+          ],
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1488602"
+            ]
+          },
+          "format": "vox",
+          "path_template": "ep{episode}/Pack/data/{numeric_id}.vox",
+          "scope": "observed_loose_voice_paths"
+        }
+      }
+    },
+    "text": {
+      "locales": {
+        "de": {
+          "episode_ids": [
+            101,
+            102
+          ],
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1488604"
+            ]
+          },
+          "format": "ttarch",
+          "path_template": "ep{episode}/Pack/data/SamMax{episode}_german.ttarch",
+          "scope": "observed_episode_paths"
+        },
+        "en": {
+          "episode_ids": [
+            101
+          ],
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1488600"
+            ]
+          },
+          "format": "ttarch",
+          "path_template": "ep{episode}/Pack/data/SamMax{episode}_english.ttarch",
+          "scope": "observed_episode_paths"
+        },
+        "fr": {
+          "episode_ids": [
+            101
+          ],
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1488602"
+            ]
+          },
+          "format": "ttarch",
+          "path_template": "ep{episode}/Pack/data/SamMax{episode}_french.ttarch",
+          "scope": "observed_episode_paths"
+        },
+        "it": {
+          "episode_ids": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ],
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-1488603"
+            ]
+          },
+          "format": "ttarch",
+          "path_template": "ep{episode}/Pack/data/SamMax{episode}_italian.ttarch",
+          "scope": "observed_episode_paths"
+        }
+      }
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ep101/sammax101-orig.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steam-1488600",
+        "source": "steam-app",
+        "value": "1488600"
+      },
+      {
+        "evidence": "depot-1488600",
+        "source": "steam-windows-depot",
+        "value": "1488600"
+      },
+      {
+        "evidence": "depot-1488604",
+        "source": "steam-windows-depot",
+        "value": "1488604"
+      },
+      {
+        "evidence": "depot-1488602",
+        "source": "steam-windows-depot",
+        "value": "1488602"
+      },
+      {
+        "evidence": "depot-1488603",
+        "source": "steam-windows-depot",
+        "value": "1488603"
+      },
+      {
+        "evidence": "depot-1488603",
+        "source": "steam-build",
+        "value": "6173213"
+      },
+      {
+        "depot_id": 1488603,
+        "evidence": "depot-1488603",
+        "source": "steam-depot-manifest",
+        "value": "8096798244927184441"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "package_archives": {
+            "evidence": {
+              "classification": "inference",
+              "confidence": "documented_unverified",
+              "refs": [
+                "depot-1440441"
+              ]
+            },
+            "format": "ttarch2",
+            "path_patterns": [
+              "Archives/SM1_pc_SamMax10[1-6]_compressed.ttarch2",
+              "Archives/SM1_pc_SamMax10[1-6]_uncompressed.ttarch2"
+            ]
+          },
+          "text": {
+            "localized": {
+              "evidence": {
+                "classification": "inference",
+                "confidence": "documented_unverified",
+                "refs": [
+                  "depot-1440441"
+                ]
+              },
+              "format": "ttarch2",
+              "language_tokens": [
+                "Czech",
+                "French",
+                "German",
+                "Hungarian",
+                "Italian",
+                "Polish",
+                "Russian",
+                "Spanish"
+              ],
+              "path_pattern": "Archives/SM1_pc_{language}_compressed.ttarch2"
+            }
+          }
+        },
+        "kind": "remaster",
+        "locale_delta": {
+          "german": "subtitles_only",
+          "subtitles_add": [
+            "es-ES",
+            "cs",
+            "hu",
+            "pl",
+            "ru"
+          ],
+          "text_add": [
+            "es-ES",
+            "cs",
+            "hu",
+            "pl",
+            "ru"
+          ],
+          "voice_remove": [
+            "de",
+            "fr"
+          ]
+        },
+        "release_audio": "reencoded",
+        "stores": [
+          "steam",
+          "gog"
+        ],
+        "version_markers": [
+          {
+            "evidence": "steam-1440440",
+            "source": "steam-app",
+            "value": "1440440"
+          },
+          {
+            "evidence": "depot-1440441",
+            "source": "steam-windows-depot",
+            "value": "1440441"
+          },
+          {
+            "depot_id": 1440441,
+            "evidence": "depot-1440441",
+            "source": "steam-depot-manifest",
+            "value": "1347436578052051677"
+          }
+        ],
+        "year": 2020
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "steam-1440440",
+          "skunkape-faq",
+          "depot-1440441",
+          "steamdb-1440440"
+        ]
+      },
+      "id": "skunkape-remaster",
+      "inherits": [
+        "engine:telltale-tool",
+        "middleware:fmod"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "sam-one-original-publisher",
+        "depot-1488600"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-1440441",
+        "url": "https://steamdb.info/depot/1440441/"
+      },
+      {
+        "ref": "depot-1488600",
+        "url": "https://steamdb.info/depot/1488600/"
+      },
+      {
+        "ref": "depot-1488602",
+        "url": "https://steamdb.info/depot/1488602/"
+      },
+      {
+        "ref": "depot-1488603",
+        "url": "https://steamdb.info/depot/1488603/"
+      },
+      {
+        "ref": "depot-1488604",
+        "url": "https://steamdb.info/depot/1488604/"
+      },
+      {
+        "ref": "depots-1440440",
+        "url": "https://steamdb.info/app/1440440/depots/"
+      },
+      {
+        "ref": "sam-one-original-publisher",
+        "url": "https://store.steampowered.com/app/1488600/Sam_Max_Season_One_2007_Original_Version/"
+      },
+      {
+        "ref": "skunkape-faq",
+        "url": "https://skunkapegames.com/samandmax/faq/"
+      },
+      {
+        "ref": "speech-extractor",
+        "url": "https://quickandeasysoftware.net/readmes/TelltaleSpeechExtractor.html"
+      },
+      {
+        "ref": "steam-1440440",
+        "url": "https://store.steampowered.com/app/1440440/?l=english"
+      },
+      {
+        "ref": "steam-1488600",
+        "url": "https://store.steampowered.com/app/1488600/?l=english"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "steamdb-1440440",
+        "url": "https://steamdb.info/app/1440440/info/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "sam-one-original-publisher",
+          "depot-1488604",
+          "depot-1488602"
+        ]
+      },
+      "id": "original-dub-metadata-undercount",
+      "summary": "French and German original DLC overlays contain localized VOX files despite the Steam table."
+    }
+  ],
+  "locales": {
+    "dub_coverage_basis": "localized_voice_overlays",
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "refs": [
+        "sam-one-original-publisher",
+        "depot-1488600",
+        "depot-1488604",
+        "depot-1488602",
+        "depot-1488603",
+        "speech-extractor"
+      ]
+    },
+    "german": "full",
+    "scope": "steam_original_episodes_dlc",
+    "subtitles": "same_as_text",
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "steam-language",
+          "depots-1440440"
+        ]
+      },
+      "mechanism": "steam_per_game_language_depots"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de"
+    ]
+  },
+  "profile_id": "sam-and-max-s1-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Sam & Max Save the World",
+    "game_id": "sam-and-max-s1",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2006,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "pw4-onigashima-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2449140",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-pw4-onigashima-steam-2449140",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "pw4-onigashima"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2449140/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-pw4-onigashima-steam-2449140",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "pw4-onigashima-fact-form",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "pw4-onigashima"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2449140/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "form",
+        "type": "term"
+      },
+      "text_en": "The Onigashima version of Luffy can transform during the climax of the Wano arc."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "pw4-onigashima",
+    "level": "work",
+    "parents": [
+      "pw4-onigashima-setting",
+      "pw4-onigashima-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2449140/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "pw4-onigashima-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "pw4-onigashima-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2449140/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "ONE PIECE: PIRATE WARRIORS 4 The Battle of Onigashima Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "op-game-pirate-warriors-4-2020",
+    "franchises": [
+      "one-piece"
+    ],
+    "id": "pw4-onigashima",
+    "lines": [
+      "pw4-onigashima-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2449140/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2449140/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "ONE PIECE: PIRATE WARRIORS 4 The Battle of Onigashima Pack",
+    "year": 2023
+  }
+}

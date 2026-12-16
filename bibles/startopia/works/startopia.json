@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "startopia-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "243040",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-startopia-steam-243040",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "startopia"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/243040/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-startopia-steam-243040",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "startopia-fact-recovery",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "startopia"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/243040/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "recovery",
+        "type": "term"
+      },
+      "text_en": "The player rebuilds a network of stations devastated by an apocalypse."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "startopia-fact-knowledge",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "startopia"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/243040/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "knowledge",
+        "type": "term"
+      },
+      "text_en": "Attracting different alien communities helps restore technological knowledge."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "startopia",
+    "level": "work",
+    "parents": [
+      "startopia-setting",
+      "startopia-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/243040/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "startopia-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "startopia-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/243040/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Startopia (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "startopia"
+    ],
+    "id": "startopia",
+    "lines": [
+      "startopia-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/243040/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/243040/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Startopia",
+    "year": 2001
+  }
+}

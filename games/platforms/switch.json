@@ -1,0 +1,251 @@
+{
+  "assets": {
+    "archives": {
+      "containers": [
+        {
+          "base_format": "platform:wiiu#sarc",
+          "byte_order": "little",
+          "evidence": [
+            "sarc-code",
+            "sarc-api",
+            "sarc-layout"
+          ],
+          "format": "sarc"
+        },
+        {
+          "evidence": [
+            "bars-to-bwav",
+            "bwav-spec"
+          ],
+          "extension": ".bars",
+          "format": "bars",
+          "member_includes": [
+            "bwav"
+          ]
+        }
+      ]
+    },
+    "audio_voice": {
+      "containers": [
+        {
+          "base_format": "platform:wiiu#bfstm",
+          "byte_order": "little",
+          "evidence": [
+            "bfstm"
+          ],
+          "format": "bfstm"
+        },
+        {
+          "byte_order": "little",
+          "codecs": {
+            "0": "pcm16le",
+            "1": "dsp-adpcm",
+            "2": "nx-opus"
+          },
+          "evidence": [
+            "bwav"
+          ],
+          "extension": ".bwav",
+          "format": "bwav",
+          "magic": "BWAV",
+          "per_channel_header_bytes": 76,
+          "prefetch_flag": true
+        }
+      ]
+    },
+    "fonts": {
+      "containers": [
+        {
+          "base_format": "platform:wiiu#bffnt",
+          "evidence": [
+            "nintyfont",
+            "bffnt-edit"
+          ],
+          "format": "bffnt"
+        }
+      ]
+    },
+    "resources": {
+      "containers": [
+        {
+          "base_format": "platform:wiiu#bfres",
+          "byte_order": "little",
+          "evidence": [
+            "bfres"
+          ],
+          "format": "bfres"
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "base_format": "platform:wiiu#msbt",
+          "evidence": [
+            "msbt",
+            "msbt-toolbox",
+            "toolbox"
+          ],
+          "format": "msbt"
+        }
+      ]
+    },
+    "title_container": {
+      "containers": [
+        {
+          "evidence": [
+            "switch-nca"
+          ],
+          "filesystem_types": [
+            "RomFS",
+            "PartitionFS"
+          ],
+          "format": "nca"
+        }
+      ]
+    }
+  },
+  "display_name": "Nintendo Switch",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "bars-to-bwav",
+        "url": "https://github.com/jackz314/bars-to-bwav"
+      },
+      {
+        "ref": "bffnt-edit",
+        "url": "https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFFNT%3A-Replacing-font-textures"
+      },
+      {
+        "ref": "bfres",
+        "url": "https://github.com/KillzXGaming/BfresLibrary/blob/master/BfresLibrary/Shared/ResFile.cs"
+      },
+      {
+        "ref": "bfstm",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/bfstm.c"
+      },
+      {
+        "ref": "bwav",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/bwav.c"
+      },
+      {
+        "ref": "bwav-spec",
+        "url": "https://gota7.github.io/Citric-Composer/specs/binaryWav.html"
+      },
+      {
+        "ref": "msbt",
+        "url": "https://github.com/kinnay/Nintendo-File-Formats/blob/master/src/libs/lms/msbt.md"
+      },
+      {
+        "ref": "msbt-toolbox",
+        "url": "https://github.com/KillzXGaming/Switch-Toolbox/blob/master/File_Format_Library/FileFormats/Message/MSBT.cs"
+      },
+      {
+        "ref": "nintyfont",
+        "url": "https://github.com/hadashisora/NintyFont"
+      },
+      {
+        "ref": "ryubing",
+        "url": "https://docs.ryujinx.app/guides/setup-guide/#managing-mods"
+      },
+      {
+        "ref": "sarc-api",
+        "url": "https://oead.readthedocs.io/en/stable/sarc.html"
+      },
+      {
+        "ref": "sarc-code",
+        "url": "https://github.com/zeldamods/oead/blob/master/src/sarc.cpp"
+      },
+      {
+        "ref": "sarc-layout",
+        "url": "https://nintendo-formats.com/libs/sead/sarc.html"
+      },
+      {
+        "ref": "switch-nca",
+        "url": "https://switchbrew.org/wiki/NCA_Format"
+      },
+      {
+        "ref": "toolbox",
+        "url": "https://github.com/KillzXGaming/Switch-Toolbox"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "atmosphere_compatible_asset_path": "sdcard/atmosphere/contents/<title_id>/romfs/<relative_path>",
+    "emulator": "Ryubing",
+    "entry_action": "Open Mods Directory",
+    "evidence": [
+      "ryubing"
+    ],
+    "lineage": "Ryujinx",
+    "strategy": "layeredfs",
+    "user_data_asset_path": "mods/contents/<title_id>/<mod>/romfs/<relative_path>"
+  },
+  "profile_id": "switch",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bars-to-bwav",
+      "url": "https://github.com/jackz314/bars-to-bwav"
+    },
+    {
+      "id": "bffnt-edit",
+      "url": "https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFFNT%3A-Replacing-font-textures"
+    },
+    {
+      "id": "bfres",
+      "url": "https://github.com/KillzXGaming/BfresLibrary/blob/master/BfresLibrary/Shared/ResFile.cs"
+    },
+    {
+      "id": "bfstm",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/bfstm.c"
+    },
+    {
+      "id": "bwav",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/bwav.c"
+    },
+    {
+      "id": "bwav-spec",
+      "url": "https://gota7.github.io/Citric-Composer/specs/binaryWav.html"
+    },
+    {
+      "id": "msbt",
+      "url": "https://github.com/kinnay/Nintendo-File-Formats/blob/master/src/libs/lms/msbt.md"
+    },
+    {
+      "id": "msbt-toolbox",
+      "url": "https://github.com/KillzXGaming/Switch-Toolbox/blob/master/File_Format_Library/FileFormats/Message/MSBT.cs"
+    },
+    {
+      "id": "nintyfont",
+      "url": "https://github.com/hadashisora/NintyFont"
+    },
+    {
+      "id": "ryubing",
+      "url": "https://docs.ryujinx.app/guides/setup-guide/#managing-mods"
+    },
+    {
+      "id": "sarc-api",
+      "url": "https://oead.readthedocs.io/en/stable/sarc.html"
+    },
+    {
+      "id": "sarc-code",
+      "url": "https://github.com/zeldamods/oead/blob/master/src/sarc.cpp"
+    },
+    {
+      "id": "sarc-layout",
+      "url": "https://nintendo-formats.com/libs/sead/sarc.html"
+    },
+    {
+      "id": "switch-nca",
+      "url": "https://switchbrew.org/wiki/NCA_Format"
+    },
+    {
+      "id": "toolbox",
+      "url": "https://github.com/KillzXGaming/Switch-Toolbox"
+    }
+  ]
+}

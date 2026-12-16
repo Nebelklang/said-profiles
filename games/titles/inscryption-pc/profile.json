@@ -1,0 +1,271 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "store_1092790"
+        ]
+      },
+      "note": "The title lists subtitles for the supported text languages. The subtitle payload and video linkage are unestablished."
+    },
+    "text": {
+      "addressing": "LanguageLoader hooks Localization.ReadCSVFileIntoTranslationData. Its additional-language parser uses semicolon-delimited CSV.",
+      "containers": [
+        {
+          "format": "Unity TextAsset and CSV reader"
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "in_code"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "in_depot",
+        "store_1092790"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Inscryption.exe",
+      "Inscryption_Data/Managed/UnityEngine.LocalizationModule.dll"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1092790"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "1092791"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "in_code",
+        "in_depot"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/IngoHHacks/LanguageLoader/main/LanguageLoader.cs"
+      },
+      {
+        "url": "https://steamdb.info/depot/1092791/"
+      },
+      {
+        "url": "https://github.com/IngoHHacks/LanguageLoader"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1092790/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "in_code"
+        ]
+      },
+      "id": "font-coverage",
+      "summary": "Language Loader patches language-aware font selection separately from text."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "in_code",
+        "in_loc"
+      ]
+    },
+    "mechanism": "In-game language selection and confirmation via OptionsUI."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1092790"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1092790"
+        ]
+      },
+      "voice": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "store_full_audio": [],
+    "switching": "In-game language selection and confirmation via OptionsUI.",
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "ru",
+      "zh-Hans",
+      "it",
+      "pt-BR",
+      "zh-Hant",
+      "tr"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "in_code",
+        "in_loc"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "IngoH Language Loader extends the in-game list and supplies custom translation data through the localization reader."
+  },
+  "profile_id": "inscryption-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "in_code",
+      "url": "https://raw.githubusercontent.com/IngoHHacks/LanguageLoader/main/LanguageLoader.cs"
+    },
+    {
+      "id": "in_depot",
+      "url": "https://steamdb.info/depot/1092791/"
+    },
+    {
+      "id": "in_loc",
+      "url": "https://github.com/IngoHHacks/LanguageLoader"
+    },
+    {
+      "id": "store_1092790",
+      "url": "https://store.steampowered.com/app/1092790/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Inscryption",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "in_depot",
+        "store_1092790"
+      ]
+    },
+    "game_id": "inscryption",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

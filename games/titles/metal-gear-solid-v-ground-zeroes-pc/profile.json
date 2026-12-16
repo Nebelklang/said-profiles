@@ -1,0 +1,327 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-gz"
+        ]
+      },
+      "note": "The per-locale standalone speech archive is unresolved. The separate FSM cutscene finding covers embedded audio."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Fox SUBP"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "foxLoc"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Ground Zeroes LNG variant"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "foxLoc"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "finding_refs": [
+        "fox-fsm-cutscene"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-gz",
+        "launch-gz"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "MgsGroundZeroes.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "311340"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Bundle containing the separately profiled Ground Zeroes and The Phantom Pain commercial games."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-mgs",
+          "foxGZ"
+        ]
+      },
+      "id": "definitive-experience",
+      "related_title_id": "metal-gear-solid-v-the-phantom-pain"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "foxEng",
+        "foxFormats",
+        "foxFSM"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/311340/?l=english"
+      },
+      {
+        "url": "https://mgsvmoddingwiki.github.io/Fox/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/File_Formats/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/FSM/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/Localization/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/287700/?l=english"
+      },
+      {
+        "url": "https://www.konami.com/mg/mgs5/gz/jp/products/steam.php"
+      },
+      {
+        "url": "https://steamdb.info/app/311340/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:fox-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "foxLoc"
+        ]
+      },
+      "id": "gz-lng-layout",
+      "severity": "medium",
+      "summary": "Ground Zeroes LNG uses the older parser path documented by the MGSV localization guide."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-gz"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "ja",
+      "ru",
+      "es-419",
+      "pt-BR"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "ja",
+      "ru",
+      "es-419",
+      "pt-BR"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-gz",
+        "foxGZ"
+      ]
+    },
+    "scope": "offline localization structure only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "metal-gear-solid-v-ground-zeroes-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "foxEng",
+      "url": "https://mgsvmoddingwiki.github.io/Fox/"
+    },
+    {
+      "id": "foxFSM",
+      "url": "https://mgsvmodding.wiki/FSM/"
+    },
+    {
+      "id": "foxFormats",
+      "url": "https://mgsvmodding.wiki/File_Formats/"
+    },
+    {
+      "id": "foxGZ",
+      "url": "https://www.konami.com/mg/mgs5/gz/jp/products/steam.php"
+    },
+    {
+      "id": "foxLoc",
+      "url": "https://mgsvmodding.wiki/Localization/"
+    },
+    {
+      "id": "launch-gz",
+      "url": "https://steamdb.info/app/311340/config/"
+    },
+    {
+      "id": "steam-gz",
+      "url": "https://store.steampowered.com/app/311340/?l=english"
+    },
+    {
+      "id": "steam-mgs",
+      "url": "https://store.steampowered.com/app/287700/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Metal Gear Solid V: Ground Zeroes",
+    "game_id": "metal-gear-solid-v-ground-zeroes",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

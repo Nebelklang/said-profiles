@@ -1,0 +1,324 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "TalkParam_to_NPC_voice_bank_to_Wwise_media_id",
+      "locales": {
+        "en-US": {
+          "paths": [
+            "sd/enus/vc*.bnk"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "generic_npc_mouth_animation": "documented"
+    },
+    "subtitles": {
+      "additional_movie_member_ids": [
+        362,
+        462
+      ],
+      "additional_talk_member_ids": [
+        4,
+        360,
+        363,
+        460,
+        463
+      ]
+    },
+    "text": {
+      "additional_binder_suffixes": [
+        "_dlc01",
+        "_dlc02"
+      ]
+    }
+  },
+  "build_identity": {
+    "asset_root": "Game",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game/eldenring.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1245620"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "data_archive_paths": [
+          "DLC.bhd",
+          "DLC.bdt"
+        ],
+        "movie_dir": "movie_dlc/",
+        "movie_paths": [
+          "movie_dlc/20010020.bk2"
+        ],
+        "voice_archive_paths": [
+          "sd/sd_dlc02.bhd",
+          "sd/sd_dlc02.bdt"
+        ]
+      },
+      "evidence": {
+        "sources": [
+          "er-patch",
+          "er-depot",
+          "er-dlc"
+        ]
+      },
+      "id": "shadow-of-the-erdtree"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "sources": [
+          "er-patch"
+        ]
+      },
+      "id": "console"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "nintendo-switch-2"
+        ]
+      },
+      "evidence": {
+        "sources": [
+          "from-products"
+        ]
+      },
+      "id": "tarnished-edition"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "assets.audio_voice": [
+        "er-yonder",
+        "er-bank-path",
+        "er-talk"
+      ],
+      "assets.lip_face_data": [
+        "er-dict",
+        "er-face"
+      ],
+      "assets.subtitles": [
+        "er-fmg"
+      ],
+      "assets.text": [
+        "er-dict"
+      ],
+      "assets.video_with_audio": [
+        "er-depot"
+      ],
+      "build_identity": [
+        "er-depot",
+        "er-exe"
+      ],
+      "locales": [
+        "er-store",
+        "er-app",
+        "er-patch"
+      ],
+      "mod_injection": [
+        "er-store",
+        "er-depot"
+      ],
+      "title": [
+        "er-store"
+      ]
+    },
+    "sources": [
+      {
+        "ref": "er-store",
+        "url": "https://store.steampowered.com/app/1245620/ELDEN_RING/?curator_clanid=45917232"
+      },
+      {
+        "ref": "er-app",
+        "url": "https://steamdb.info/app/1245620/depots/"
+      },
+      {
+        "ref": "er-depot",
+        "url": "https://steamdb.info/depot/1245621/"
+      },
+      {
+        "ref": "er-exe",
+        "url": "https://steamdb.info/depot/1245624/"
+      },
+      {
+        "ref": "er-dlc",
+        "url": "https://steamdb.info/depot/2778580/"
+      },
+      {
+        "ref": "er-dict",
+        "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/EldenRingDictionary.txt"
+      },
+      {
+        "ref": "er-fmg",
+        "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/ER/Fmg%20Descriptor%20Registry.json"
+      },
+      {
+        "ref": "er-language",
+        "url": "https://www.reddit.com/r/Eldenring/comments/1lxfkos/"
+      },
+      {
+        "ref": "er-patch",
+        "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-patch-notes-version-112"
+      },
+      {
+        "ref": "er-yonder",
+        "url": "https://ndahn.github.io/yonder/guides/locating_sounds/"
+      },
+      {
+        "ref": "er-bank-path",
+        "url": "https://github.com/ndahn/er_soundbank_helper/blob/main/README.md"
+      },
+      {
+        "ref": "er-talk",
+        "url": "https://github.com/sekirodubi/BinkyBuilder"
+      },
+      {
+        "ref": "er-face",
+        "url": "https://www.nexusmods.com/eldenring/mods/11631?tab=description"
+      },
+      {
+        "ref": "from-products",
+        "url": "https://www.fromsoftware.jp/ww/products.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "sources": [
+          "er-patch"
+        ]
+      },
+      "id": "arabic-added-in-1-12"
+    }
+  ],
+  "locales": {
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "er-language"
+        ]
+      },
+      "text": "steam_game_properties_language",
+      "voice": "single_advertised_locale"
+    },
+    "text": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "th-TH",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "strategy": "not_recommended"
+  },
+  "profile_id": "elden-ring-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "er-app",
+      "url": "https://steamdb.info/app/1245620/depots/"
+    },
+    {
+      "id": "er-bank-path",
+      "url": "https://github.com/ndahn/er_soundbank_helper/blob/main/README.md"
+    },
+    {
+      "id": "er-depot",
+      "url": "https://steamdb.info/depot/1245621/"
+    },
+    {
+      "id": "er-dict",
+      "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/EldenRingDictionary.txt"
+    },
+    {
+      "id": "er-dlc",
+      "url": "https://steamdb.info/depot/2778580/"
+    },
+    {
+      "id": "er-exe",
+      "url": "https://steamdb.info/depot/1245624/"
+    },
+    {
+      "id": "er-face",
+      "url": "https://www.nexusmods.com/eldenring/mods/11631?tab=description"
+    },
+    {
+      "id": "er-fmg",
+      "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/ER/Fmg%20Descriptor%20Registry.json"
+    },
+    {
+      "id": "er-language",
+      "url": "https://www.reddit.com/r/Eldenring/comments/1lxfkos/"
+    },
+    {
+      "id": "er-patch",
+      "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-patch-notes-version-112"
+    },
+    {
+      "id": "er-store",
+      "url": "https://store.steampowered.com/app/1245620/ELDEN_RING/?curator_clanid=45917232"
+    },
+    {
+      "id": "er-talk",
+      "url": "https://github.com/sekirodubi/BinkyBuilder"
+    },
+    {
+      "id": "er-yonder",
+      "url": "https://ndahn.github.io/yonder/guides/locating_sounds/"
+    },
+    {
+      "id": "from-products",
+      "url": "https://www.fromsoftware.jp/ww/products.html"
+    }
+  ],
+  "title": {
+    "display_name": "Elden Ring",
+    "game_id": "elden-ring",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

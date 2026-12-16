@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "beyond-call-of-duty-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "6810",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-beyond-call-of-duty-steam-6810",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "beyond-call-of-duty"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/6810/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-beyond-call-of-duty-steam-6810",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beyond-call-of-duty-fact-missions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beyond-call-of-duty"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/6810/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "missions",
+        "type": "term"
+      },
+      "text_en": "The Commandos Corps calls the player back for eight missions."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beyond-call-of-duty-fact-characters",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beyond-call-of-duty"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/6810/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "characters",
+        "type": "term"
+      },
+      "text_en": "The newcomers include a woman in the Dutch resistance and a Yugoslav partisan major."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "beyond-call-of-duty",
+    "level": "work",
+    "parents": [
+      "beyond-call-of-duty-setting",
+      "beyond-call-of-duty-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/6810/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "beyond-call-of-duty-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "beyond-call-of-duty-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/6810/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Commandos: Beyond the Call of Duty (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "commandos"
+    ],
+    "id": "beyond-call-of-duty",
+    "lines": [
+      "beyond-call-of-duty-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/6810/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/6810/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Commandos: Beyond the Call of Duty",
+    "year": 1999
+  }
+}

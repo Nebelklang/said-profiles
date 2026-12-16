@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-barney",
+      "kind": "character",
+      "source": {
+        "url": "https://manualzz.com/doc/31051108/valve-half-life-blue-shift-video-game-manual"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:barney",
+        "label_en": "Barney Calhoun",
+        "type": "character"
+      },
+      "text_en": "Black Mesa security guard and player character."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-rosenberg",
+      "kind": "character",
+      "source": {
+        "url": "https://manualzz.com/doc/31051108/valve-half-life-blue-shift-video-game-manual"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rosenberg",
+        "label_en": "Rosenberg",
+        "type": "character"
+      },
+      "text_en": "Black Mesa scientist linked to the teleportation escape."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-guard-as-barney",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "blue-shift"
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Characters_of_the_Half-Life_series"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:barney",
+        "type": "character"
+      },
+      "text_en": "The recurring security guard archetype precedes the named Blue Shift protagonist."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-blue-shift",
+    "level": "work",
+    "parents": [
+      "continuity-gearbox",
+      "line-gearbox-expansions"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/130/HalfLife_Blue_Shift/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "gearbox": {
+        "evidence": "source_backed",
+        "relation": "during",
+        "source": {
+          "url": "https://store.steampowered.com/app/130/HalfLife_Blue_Shift/"
+        },
+        "status": "confirmed",
+        "works": [
+          "half-life"
+        ]
+      }
+    },
+    "continuities": [
+      "gearbox"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "hl-high-definition-pack",
+        "source": {
+          "url": "https://manualzz.com/doc/31051108/valve-half-life-blue-shift-video-game-manual"
+        },
+        "status": "confirmed",
+        "title_en": "Half-Life High Definition Pack",
+        "type": "asset_pack",
+        "year": 2001
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "half-life-portal"
+    ],
+    "id": "blue-shift",
+    "lines": [
+      "gearbox-expansions"
+    ],
+    "medium": "game",
+    "release_order": 5,
+    "source": {
+      "url": "https://store.steampowered.com/app/130/HalfLife_Blue_Shift/"
+    },
+    "status": "confirmed",
+    "title_en": "Half-Life: Blue Shift",
+    "year": 2001
+  }
+}

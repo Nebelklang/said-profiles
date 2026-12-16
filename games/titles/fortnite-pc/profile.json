@@ -1,0 +1,153 @@
+{
+  "build_identity": {
+    "archive_families": [
+      "pak",
+      "io-store"
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FortniteGame/Content/Paks/"
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sections": {
+      "build_identity": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "layout"
+        ]
+      },
+      "inherits": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "engine"
+        ]
+      },
+      "locales.switching": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "language"
+        ]
+      },
+      "locales.text": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "mod_injection": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "engine"
+        ]
+      },
+      "title": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.epicgames.com/p/fortnite?lang=en-US"
+      },
+      {
+        "ref": "engine",
+        "url": "https://www.unrealengine.com/blog/battle-testing-unreal-engine-5-1-s-new-features-on-fortnite-battle-royale-chapter-4"
+      },
+      {
+        "ref": "language",
+        "url": "https://www.epicgames.com/help/c-34254770/c-33726977/a15186171?lang=en-US"
+      },
+      {
+        "ref": "layout",
+        "url": "https://forums.unrealengine.com/t/corrupted-fortnite-install-with-the-new-launcher/2840742"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "mechanism": "in_game",
+      "menu": [
+        "Settings",
+        "Game",
+        "Language and Region",
+        "Language"
+      ]
+    },
+    "text": [
+      "ar",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "tr",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "scope": "structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "fortnite-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "assets",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-localization-in-unreal-engine"
+    },
+    {
+      "id": "engine",
+      "url": "https://www.unrealengine.com/blog/battle-testing-unreal-engine-5-1-s-new-features-on-fortnite-battle-royale-chapter-4"
+    },
+    {
+      "id": "language",
+      "url": "https://www.epicgames.com/help/c-34254770/c-33726977/a15186171?lang=en-US"
+    },
+    {
+      "id": "layout",
+      "url": "https://forums.unrealengine.com/t/corrupted-fortnite-install-with-the-new-launcher/2840742"
+    },
+    {
+      "id": "store",
+      "url": "https://store.epicgames.com/p/fortnite?lang=en-US"
+    },
+    {
+      "id": "subtitles",
+      "url": "https://docs.ficsit.app/satisfactory-modding/v3.8.0/Development/Satisfactory/AdaMessages.html"
+    }
+  ],
+  "title": {
+    "display_name": "Fortnite",
+    "game_id": "fortnite",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "epic-games-store"
+    ]
+  }
+}

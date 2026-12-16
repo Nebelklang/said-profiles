@@ -1,0 +1,111 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": {
+          "documented_modes": [
+            "emotion_audio_reference",
+            "emotion_vector",
+            "text_to_emotion"
+          ],
+          "paper_modes": [
+            "duration_conditioning"
+          ]
+        }
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2506.21619"
+        },
+        {
+          "url": "https://huggingface.co/spaces/IndexTeam/IndexTTS-2-Demo/blob/main/indextts/infer_v2.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "pth",
+            "pt",
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 22050
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/IndexTeam/IndexTTS-2/blob/main/config.yaml"
+        },
+        {
+          "url": "https://huggingface.co/api/models/IndexTeam/IndexTTS-2"
+        },
+        {
+          "url": "https://huggingface.co/spaces/IndexTeam/IndexTTS-2-Demo/blob/main/indextts/infer_v2.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "en",
+            "zh"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/IndexTeam/IndexTTS-2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "IndexTTS2",
+          "PyTorch"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/IndexTeam/IndexTTS-2"
+        },
+        {
+          "url": "https://huggingface.co/spaces/IndexTeam/IndexTTS-2-Demo/blob/main/indextts/infer_v2.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "not_required"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2506.21619"
+        },
+        {
+          "url": "https://huggingface.co/spaces/IndexTeam/IndexTTS-2-Demo/blob/main/indextts/infer_v2.py"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "indextts-2",
+  "schema": "said.model.registry.v1"
+}

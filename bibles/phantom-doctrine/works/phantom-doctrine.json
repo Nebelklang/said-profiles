@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "phantom-doctrine-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "559100",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-phantom-doctrine-steam-559100",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "phantom-doctrine"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/559100/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-phantom-doctrine-steam-559100",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-doctrine-fact-year",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-doctrine"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/559100/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "year",
+        "type": "term"
+      },
+      "text_en": "The story takes place in 1983 during the Cold War."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-doctrine-fact-player",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-doctrine"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/559100/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "player",
+        "type": "term"
+      },
+      "text_en": "The player leads a clandestine group investigating a global conspiracy."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "phantom-doctrine-fact-backgrounds",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "phantom-doctrine"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/559100/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "backgrounds",
+        "type": "term"
+      },
+      "text_en": "Recruits come from rival agencies and the criminal underworld."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "phantom-doctrine",
+    "level": "work",
+    "parents": [
+      "phantom-doctrine-setting",
+      "phantom-doctrine-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/559100/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "phantom-doctrine-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "phantom-doctrine-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/559100/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Phantom Doctrine (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "phantom-doctrine"
+    ],
+    "id": "phantom-doctrine",
+    "lines": [
+      "phantom-doctrine-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/559100/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/559100/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Phantom Doctrine",
+    "year": 2018
+  }
+}

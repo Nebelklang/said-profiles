@@ -1,0 +1,224 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "source": [
+          "c_store"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "source": [
+          "c_portrait"
+        ]
+      },
+      "format": "portrait_variants"
+    },
+    "subtitles": {
+      "evidence": {
+        "source": [
+          "c_store",
+          "c_mod"
+        ]
+      },
+      "presentation": "dialogue_nodes_with_translation_keys"
+    },
+    "text": {
+      "addressing": "translation_key",
+      "containers": [
+        {
+          "archive": "CassetteBeasts.pck",
+          "evidence": {
+            "source": [
+              "c_table",
+              "c_depot"
+            ]
+          },
+          "format": "godot_phash_translation"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "c_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "CassetteBeasts.exe",
+      "CassetteBeasts.pck"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 1321441
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "2058442176296222812"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Nintendo Switch, Xbox One and Xbox Series ports."
+      },
+      "evidence": {
+        "source": [
+          "c_port"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": [
+        "c_engine"
+      ]
+    },
+    "runtime": "custom_godot_3_5_1"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "c_engine"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "c_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "c_depot",
+        "url": "https://steamdb.info/depot/1321441/"
+      },
+      {
+        "ref": "c_engine",
+        "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+      },
+      {
+        "ref": "c_mod",
+        "url": "https://wiki.cassettebeasts.com/wiki/Modding:Translations"
+      },
+      {
+        "ref": "c_port",
+        "url": "https://www.youtube.com/watch?v=JBt-B5eT2h4"
+      },
+      {
+        "ref": "c_portrait",
+        "url": "https://wiki.cassettebeasts.com/wiki/Category:Character_Portraits"
+      },
+      {
+        "ref": "c_store",
+        "url": "https://store.steampowered.com/app/1321440/Cassette_Beasts/"
+      },
+      {
+        "ref": "c_table",
+        "url": "https://github.com/Yukitty/CassetteBeasts-modutils/wiki/Translation-Patcher"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:godot"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "source": [
+          "c_table"
+        ]
+      },
+      "id": "phash_key_enumeration",
+      "summary": "Retail PHashTranslation omits enumerable source keys."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "source": [
+        "c_store"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "es-419",
+      "pt-BR"
+    ],
+    "voice": [
+      "en"
+    ],
+    "voice_scope": "store_listed_dialogue"
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": [
+        "c_store"
+      ]
+    },
+    "scope": "offline_research_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "cassette-beasts-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "c_depot",
+      "url": "https://steamdb.info/depot/1321441/"
+    },
+    {
+      "id": "c_engine",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+    },
+    {
+      "id": "c_mod",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Translations"
+    },
+    {
+      "id": "c_port",
+      "url": "https://www.youtube.com/watch?v=JBt-B5eT2h4"
+    },
+    {
+      "id": "c_portrait",
+      "url": "https://wiki.cassettebeasts.com/wiki/Category:Character_Portraits"
+    },
+    {
+      "id": "c_store",
+      "url": "https://store.steampowered.com/app/1321440/Cassette_Beasts/"
+    },
+    {
+      "id": "c_table",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils/wiki/Translation-Patcher"
+    }
+  ],
+  "title": {
+    "display_name": "Cassette Beasts",
+    "game_id": "cassette-beasts",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

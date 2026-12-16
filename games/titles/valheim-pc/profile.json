@@ -1,0 +1,179 @@
+{
+  "assets": {
+    "subtitles": {
+      "coverage": "same_as_text",
+      "evidence": {
+        "source": "valheim-store"
+      }
+    },
+    "text": {
+      "addressing": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "source": "valheim-jotunn"
+        },
+        "token_prefix": "$"
+      },
+      "containers": [
+        {
+          "format": "csv"
+        }
+      ],
+      "evidence": {
+        "source": "valheim-csv"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "valheim-depot"
+    },
+    "required_relative_paths": [
+      "valheim.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "892970"
+      },
+      {
+        "depot_id": "892972",
+        "source": "steam_depot_manifest",
+        "value": "3324649599283461651"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps5",
+          "switch-2",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "valheim-faq"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "valheim-csv",
+        "url": "https://thunderstore.io/c/valheim/p/sighsorry/LoadTimeProfiler/changelog"
+      },
+      {
+        "ref": "valheim-depot",
+        "url": "https://steamdb.info/depot/892972/"
+      },
+      {
+        "ref": "valheim-faq",
+        "url": "https://www.valheim.com/support/valheim-1-0-faq/"
+      },
+      {
+        "ref": "valheim-jotunn",
+        "url": "https://valheim-modding.github.io/Jotunn/tutorials/localization.html"
+      },
+      {
+        "ref": "valheim-store",
+        "url": "https://store.steampowered.com/app/892970/"
+      },
+      {
+        "ref": "valheim-switch",
+        "url": "https://store.steampowered.com/news/posts/?appids=892970&enddate=1700118859&feed=steam_community_announcements"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "valheim-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "valheim-switch"
+      },
+      "text": "In-game language selector"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "addressing": "Translations/{LanguageName}/*",
+    "applies_to": "custom localization tokens",
+    "evidence": {
+      "source": "valheim-jotunn"
+    },
+    "formats": [
+      "json",
+      "yaml"
+    ],
+    "loader": "BepInEx",
+    "strategy": "jotunn_custom_localization"
+  },
+  "profile_id": "valheim-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "valheim-csv",
+      "url": "https://thunderstore.io/c/valheim/p/sighsorry/LoadTimeProfiler/changelog"
+    },
+    {
+      "id": "valheim-depot",
+      "url": "https://steamdb.info/depot/892972/"
+    },
+    {
+      "id": "valheim-faq",
+      "url": "https://www.valheim.com/support/valheim-1-0-faq/"
+    },
+    {
+      "id": "valheim-jotunn",
+      "url": "https://valheim-modding.github.io/Jotunn/tutorials/localization.html"
+    },
+    {
+      "id": "valheim-store",
+      "url": "https://store.steampowered.com/app/892970/"
+    },
+    {
+      "id": "valheim-switch",
+      "url": "https://store.steampowered.com/news/posts/?appids=892970&enddate=1700118859&feed=steam_community_announcements"
+    }
+  ],
+  "title": {
+    "display_name": "Valheim",
+    "game_id": "valheim",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ]
+  }
+}

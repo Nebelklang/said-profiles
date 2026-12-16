@@ -1,0 +1,257 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character:commander",
+      "kind": "character",
+      "source": {
+        "url": "https://store.steampowered.com/app/243950/Divinity_Dragon_Commander/"
+      },
+      "sources": [
+        {
+          "url": "https://www.divinitydragoncommander.com/faq.php?cntr=DE"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:commander",
+        "label_en": "Dragon Commander",
+        "type": "character"
+      },
+      "text_en": "Player claimant to Rivellon's imperial throne."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:maxos",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "dragon-commander",
+          "divinity-ii"
+        ]
+      },
+      "source": {
+        "url": "https://www.divinitydragoncommander.com/personalitiesoverview.php"
+      },
+      "sources": [
+        {
+          "url": "https://www.mogelpower.de/manuals/Divinity_II_Developers_Cut_Manual.pdf#page=47"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:maxos",
+        "label_en": "Maxos",
+        "type": "character"
+      },
+      "text_en": "Wizard in Dragon Commander and builder of the Battle Tower in Divinity II."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:edmund",
+      "kind": "character",
+      "source": {
+        "url": "https://www.divinitydragoncommander.com/personalitiesoverview.php"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:edmund",
+        "label_en": "Edmund",
+        "type": "character"
+      },
+      "text_en": "General in the Dragon Commander's court."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:scarlett-dc",
+      "kind": "character",
+      "source": {
+        "url": "https://www.divinitydragoncommander.com/personalitiesoverview.php"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:scarlett-dc",
+        "label_en": "Scarlett",
+        "type": "character"
+      },
+      "text_en": "General in the Dragon Commander's court."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:ophelia",
+      "kind": "character",
+      "source": {
+        "url": "https://www.divinitydragoncommander.com/personalitiesoverview.php"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:ophelia",
+        "label_en": "Ophelia",
+        "type": "character"
+      },
+      "text_en": "Princess in the Dragon Commander's court."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:corvus",
+      "kind": "character",
+      "source": {
+        "url": "https://steamcommunity.com/achievements/243950?l=english"
+      },
+      "sources": [
+        {
+          "url": "https://www.imdb.com/title/tt3961588/fullcredits/"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:corvus",
+        "label_en": "Corvus",
+        "type": "character"
+      },
+      "text_en": "Demon encountered during the campaign."
+    },
+    {
+      "actor": "actor:harry-hadden-paton",
+      "evidence": "source_backed",
+      "id": "cast-dc-edmund-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://store.steampowered.com/news/posts/?appids=435150&enddate=1504192217"
+      },
+      "sources": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243950/manuals/Manual.pdf?t=1765504697#page=45"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:edmund",
+        "type": "character"
+      },
+      "voice_edition": "dragon-commander-standard",
+      "voice_line": "en:game-vo"
+    },
+    {
+      "distribution_channel": "steam_gog",
+      "evidence": "source_backed",
+      "id": "audio-dragon-commander-pc",
+      "kind": "language_availability",
+      "languages": {
+        "de-DE": {
+          "full_audio": true,
+          "text": true
+        },
+        "en": {
+          "full_audio": true,
+          "text": true
+        }
+      },
+      "scope": {
+        "editions": [
+          "dragon-commander-standard"
+        ],
+        "works": [
+          "dragon-commander"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/243950/Divinity_Dragon_Commander/"
+      },
+      "sources": [
+        {
+          "url": "https://www.gog.com/de/game/divinity_dragon_commander"
+        }
+      ],
+      "status": "confirmed"
+    }
+  ],
+  "layer": {
+    "id": "work-dragon-commander",
+    "level": "work",
+    "parents": [
+      "continuity-rivellon",
+      "line-dragon-commander"
+    ],
+    "revision": 1
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "rivellon": {
+        "before": [
+          "original-sin",
+          "divine-divinity",
+          "beyond-divinity",
+          "divinity-ii",
+          "flames-of-vengeance"
+        ],
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://www.divinitydragoncommander.com/faq.php?cntr=DE"
+        },
+        "sources": [
+          {
+            "url": "https://forums.larian.com/ubbthreads.php?Number=562750&ubb=showflat"
+          }
+        ],
+        "status": "confirmed"
+      }
+    },
+    "continuities": [
+      "rivellon"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dragon-commander-standard",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/243950/Divinity_Dragon_Commander/"
+        },
+        "status": "confirmed",
+        "title_en": "Divinity: Dragon Commander",
+        "type": "original",
+        "year": 2013
+      },
+      {
+        "evidence": "source_backed",
+        "id": "dragon-commander-imperial",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/243950/Divinity_Dragon_Commander/"
+        },
+        "sources": [
+          {
+            "url": "https://www.gog.com/de/game/divinity_dragon_commander"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Divinity: Dragon Commander Imperial Edition",
+        "type": "bonus_package",
+        "year": 2013
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "divinity"
+    ],
+    "id": "dragon-commander",
+    "lines": [
+      "dragon-commander"
+    ],
+    "medium": "game",
+    "release_order": 5,
+    "source": {
+      "url": "https://store.steampowered.com/app/243950/Divinity_Dragon_Commander/"
+    },
+    "status": "confirmed",
+    "title_en": "Divinity: Dragon Commander",
+    "year": 2013
+  }
+}

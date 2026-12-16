@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "beyond-joke-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1581936",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-beyond-joke-steam-1581936",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "beyond-joke"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1581936/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-beyond-joke-steam-1581936",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beyond-joke-fact-rival",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beyond-joke"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581936/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rival",
+        "type": "term"
+      },
+      "text_en": "The opponent targets only wealthy people."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beyond-joke-fact-start",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beyond-joke"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581936/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "start",
+        "type": "term"
+      },
+      "text_en": "The quest begins with a conversation in Grand Saray after the second main case."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "beyond-joke",
+    "level": "work",
+    "parents": [
+      "beyond-joke-setting",
+      "beyond-joke-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1581936/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "beyond-joke-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "beyond-joke-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1581936/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sherlock Holmes Chapter One - Beyond a Joke (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "holmes-chapter-one",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "beyond-joke",
+    "lines": [
+      "beyond-joke-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1581936/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1581936/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sherlock Holmes Chapter One - Beyond a Joke",
+    "work_type": "story_expansion",
+    "year": 2021
+  }
+}

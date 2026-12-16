@@ -1,0 +1,676 @@
+{
+  "category": "image_localization_tools",
+  "facts": {
+    "tools": [
+      {
+        "category": "scene_ocr",
+        "id": "pp-ocr-v6",
+        "inputs": [
+          "raster image or line crop",
+          "tier and recognition model choice"
+        ],
+        "local_runnable": true,
+        "name": "PaddleOCR PP-OCRv6",
+        "outputs": [
+          "text regions",
+          "transcriptions and recognition scores"
+        ],
+        "source_indexes": [
+          16,
+          47,
+          48,
+          63
+        ]
+      },
+      {
+        "category": "scene_ocr",
+        "id": "pp-ocr-v5",
+        "inputs": [
+          "raster image or line crop",
+          "language or script model choice"
+        ],
+        "local_runnable": true,
+        "name": "PaddleOCR PP-OCRv5",
+        "outputs": [
+          "text regions",
+          "transcriptions and recognition scores"
+        ],
+        "source_indexes": [
+          16,
+          17,
+          45,
+          46,
+          64
+        ]
+      },
+      {
+        "category": "scene_ocr",
+        "id": "easyocr",
+        "inputs": [
+          "raster image",
+          "compatible language selection"
+        ],
+        "local_runnable": true,
+        "name": "EasyOCR",
+        "outputs": [
+          "boxes",
+          "text",
+          "confidence"
+        ],
+        "source_indexes": [
+          14
+        ]
+      },
+      {
+        "category": "ocr",
+        "id": "tesseract",
+        "inputs": [
+          "raster image or prepared crop",
+          "traineddata",
+          "segmentation mode"
+        ],
+        "local_runnable": true,
+        "name": "Tesseract",
+        "outputs": [
+          "transcription",
+          "optional structured location output"
+        ],
+        "source_indexes": [
+          38,
+          39,
+          59
+        ]
+      },
+      {
+        "category": "scene_text_recognition",
+        "id": "parseq",
+        "inputs": [
+          "text crop",
+          "recognition checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "PARSeq",
+        "outputs": [
+          "decoded text"
+        ],
+        "source_indexes": [
+          25
+        ]
+      },
+      {
+        "category": "curved_text_spotting",
+        "id": "abcnet-v2",
+        "inputs": [
+          "scene image",
+          "configured model"
+        ],
+        "local_runnable": true,
+        "name": "ABCNet v2 via AdelaiDet",
+        "outputs": [
+          "Bézier text geometry",
+          "transcription"
+        ],
+        "source_indexes": [
+          0,
+          24,
+          56
+        ]
+      },
+      {
+        "category": "curved_text_detection",
+        "id": "dptext-detr",
+        "inputs": [
+          "scene image",
+          "configured model"
+        ],
+        "local_runnable": true,
+        "name": "DPText-DETR",
+        "outputs": [
+          "text polygons"
+        ],
+        "source_indexes": [
+          41,
+          57
+        ]
+      },
+      {
+        "category": "video_text_spotting",
+        "id": "gomatching-plus",
+        "inputs": [
+          "video or decoded frames",
+          "model"
+        ],
+        "local_runnable": true,
+        "name": "GoMatching++",
+        "outputs": [
+          "tracked text instances",
+          "transcriptions"
+        ],
+        "source_indexes": [
+          4,
+          13
+        ]
+      },
+      {
+        "category": "inpainting_and_geometry",
+        "id": "opencv",
+        "inputs": [
+          "image",
+          "binary mask or mapping",
+          "optional neighboring frames"
+        ],
+        "local_runnable": true,
+        "name": "OpenCV photo/imgproc/video",
+        "outputs": [
+          "filled image or warped image",
+          "optional motion field"
+        ],
+        "source_indexes": [
+          7,
+          8,
+          52,
+          55
+        ]
+      },
+      {
+        "category": "image_inpainting",
+        "id": "lama",
+        "inputs": [
+          "image",
+          "hole mask",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "LaMa / Big-LaMa",
+        "outputs": [
+          "filled image"
+        ],
+        "source_indexes": [
+          1,
+          22,
+          23
+        ]
+      },
+      {
+        "category": "inpainting_wrapper",
+        "id": "iopaint",
+        "inputs": [
+          "image",
+          "mask",
+          "selected backend",
+          "optional prompt"
+        ],
+        "local_runnable": true,
+        "name": "IOPaint",
+        "outputs": [
+          "edited image"
+        ],
+        "source_indexes": [
+          18
+        ]
+      },
+      {
+        "category": "mask_refinement_and_tracking",
+        "id": "sam2",
+        "inputs": [
+          "image or sequence",
+          "spatial prompts",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "SAM 2",
+        "outputs": [
+          "prompted masks or propagated masks"
+        ],
+        "source_indexes": [
+          26
+        ]
+      },
+      {
+        "category": "diffusion_inpainting",
+        "id": "sd15-inpaint",
+        "inputs": [
+          "image",
+          "mask",
+          "text prompt",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "Stable Diffusion v1.5 Inpainting",
+        "outputs": [
+          "generated image"
+        ],
+        "source_indexes": [
+          49
+        ]
+      },
+      {
+        "category": "scene_text_removal",
+        "id": "erasenet",
+        "inputs": [
+          "scene image",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "EraseNet",
+        "outputs": [
+          "text-erased image"
+        ],
+        "source_indexes": [
+          12,
+          30
+        ]
+      },
+      {
+        "category": "scene_text_removal",
+        "id": "psstr",
+        "inputs": [
+          "scene image",
+          "target prompt such as a point or box"
+        ],
+        "local_runnable": true,
+        "name": "Promptable Selective Scene Text Removal",
+        "outputs": [
+          "target-localized text removal"
+        ],
+        "source_indexes": [
+          15,
+          65
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "propainter",
+        "inputs": [
+          "video or frames",
+          "per-frame masks",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "ProPainter",
+        "outputs": [
+          "temporally inpainted frames"
+        ],
+        "source_indexes": [
+          36,
+          37
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "diffueraser",
+        "inputs": [
+          "video or frames",
+          "masks",
+          "checkpoints and prior"
+        ],
+        "local_runnable": true,
+        "name": "DiffuEraser",
+        "outputs": [
+          "temporally inpainted frames"
+        ],
+        "source_indexes": [
+          31,
+          36
+        ]
+      },
+      {
+        "category": "video_inpainting",
+        "id": "videopainter",
+        "inputs": [
+          "video",
+          "masks",
+          "model stack"
+        ],
+        "local_runnable": true,
+        "name": "VideoPainter",
+        "outputs": [
+          "inpainted video"
+        ],
+        "source_indexes": [
+          19,
+          20
+        ]
+      },
+      {
+        "category": "font_recognition",
+        "id": "lens",
+        "inputs": [
+          "image or selected word crop",
+          "local OCR and model"
+        ],
+        "local_runnable": true,
+        "name": "Mixfont Lens",
+        "outputs": [
+          "ranked font variants"
+        ],
+        "source_indexes": [
+          34
+        ]
+      },
+      {
+        "category": "font_retrieval",
+        "id": "fontclip",
+        "inputs": [
+          "font samples or rendered crops",
+          "visual or semantic query",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "FontCLIP",
+        "outputs": [
+          "font embeddings or ranked candidates"
+        ],
+        "source_indexes": [
+          2,
+          42
+        ]
+      },
+      {
+        "category": "open_set_font_recognition",
+        "id": "fontvlm",
+        "inputs": [
+          "font image or crop",
+          "backbone and trained checkpoint",
+          "candidate font data"
+        ],
+        "local_runnable": true,
+        "name": "FontVLM",
+        "outputs": [
+          "font retrieval results"
+        ],
+        "source_indexes": [
+          21
+        ]
+      },
+      {
+        "category": "cloud_font_lookup",
+        "id": "whatthefont",
+        "inputs": [
+          "uploaded text image"
+        ],
+        "local_runnable": false,
+        "name": "WhatTheFont",
+        "outputs": [
+          "candidate font names or alternatives"
+        ],
+        "source_indexes": [
+          62
+        ]
+      },
+      {
+        "category": "font_inspection",
+        "id": "fonttools",
+        "inputs": [
+          "local font files"
+        ],
+        "local_runnable": true,
+        "name": "FontTools",
+        "outputs": [
+          "font tables and metadata",
+          "optional subsets or instances"
+        ],
+        "source_indexes": [
+          27,
+          50
+        ]
+      },
+      {
+        "category": "glyph_rasterization",
+        "id": "freetype",
+        "inputs": [
+          "font face",
+          "glyph IDs",
+          "size and load options"
+        ],
+        "local_runnable": true,
+        "name": "FreeType",
+        "outputs": [
+          "glyph outlines or bitmaps",
+          "glyph metrics"
+        ],
+        "source_indexes": [
+          10,
+          11
+        ]
+      },
+      {
+        "category": "text_shaping",
+        "id": "harfbuzz",
+        "inputs": [
+          "Unicode text run",
+          "font",
+          "direction, language and script"
+        ],
+        "local_runnable": true,
+        "name": "HarfBuzz",
+        "outputs": [
+          "glyph IDs",
+          "clusters and positioning"
+        ],
+        "source_indexes": [
+          29,
+          44,
+          66,
+          67
+        ]
+      },
+      {
+        "category": "text_compositing",
+        "id": "skia",
+        "inputs": [
+          "glyphs or paths",
+          "paint state",
+          "target surface"
+        ],
+        "local_runnable": true,
+        "name": "Skia",
+        "outputs": [
+          "raster layers or composited image"
+        ],
+        "source_indexes": [
+          9,
+          28,
+          58
+        ]
+      },
+      {
+        "category": "manual_planar_tracking",
+        "id": "blender",
+        "inputs": [
+          "image sequence or video",
+          "feature markers and plane"
+        ],
+        "local_runnable": true,
+        "name": "Blender",
+        "outputs": [
+          "tracked surface geometry",
+          "composited footage"
+        ],
+        "source_indexes": [
+          5,
+          6
+        ]
+      },
+      {
+        "category": "video_io",
+        "id": "ffmpeg",
+        "inputs": [
+          "media container or frame sequence"
+        ],
+        "local_runnable": true,
+        "name": "FFmpeg and FFprobe",
+        "outputs": [
+          "streams and timestamps",
+          "decoded or encoded output"
+        ],
+        "source_indexes": [
+          60,
+          61
+        ]
+      },
+      {
+        "category": "texture_io",
+        "id": "directxtex",
+        "inputs": [
+          "DDS or supported source image",
+          "texture format and mip policy"
+        ],
+        "local_runnable": true,
+        "name": "DirectXTex",
+        "outputs": [
+          "processed texture",
+          "DDS or mip chain"
+        ],
+        "source_indexes": [
+          32,
+          51
+        ]
+      },
+      {
+        "category": "inference_runtime",
+        "id": "onnxruntime",
+        "inputs": [
+          "exported ONNX graph",
+          "tensors",
+          "execution provider"
+        ],
+        "local_runnable": true,
+        "name": "ONNX Runtime",
+        "outputs": [
+          "output tensors"
+        ],
+        "source_indexes": [
+          33,
+          54
+        ]
+      },
+      {
+        "category": "generative_text_editing",
+        "id": "anytext2",
+        "inputs": [
+          "image",
+          "target text",
+          "position masks",
+          "optional font or color conditions"
+        ],
+        "local_runnable": true,
+        "name": "AnyText2",
+        "outputs": [
+          "edited image"
+        ],
+        "source_indexes": [
+          3,
+          40
+        ]
+      },
+      {
+        "category": "generative_text_editing",
+        "id": "triplefds",
+        "inputs": [
+          "scene text image",
+          "target text",
+          "checkpoint"
+        ],
+        "local_runnable": true,
+        "name": "TripleFDS",
+        "outputs": [
+          "edited scene text image"
+        ],
+        "source_indexes": [
+          43,
+          53
+        ]
+      },
+      {
+        "category": "perceptual_metric",
+        "id": "lpips",
+        "inputs": [
+          "two aligned images or crops",
+          "metric backbone"
+        ],
+        "local_runnable": true,
+        "name": "LPIPS",
+        "outputs": [
+          "perceptual distance"
+        ],
+        "source_indexes": [
+          35
+        ]
+      }
+    ]
+  },
+  "format_id": "image-text-in-images",
+  "name": "Text in images",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://arxiv.org/abs/2105.03620",
+    "https://arxiv.org/abs/2109.07161",
+    "https://arxiv.org/abs/2403.06453",
+    "https://arxiv.org/abs/2411.15245",
+    "https://arxiv.org/abs/2505.22228",
+    "https://docs.blender.org/manual/en/5.0/movie_clip/tracking/clip/editing/track.html",
+    "https://docs.blender.org/manual/en/dev/copyright.html",
+    "https://docs.opencv.org/4.x/d7/d8b/group__photo__inpaint.html",
+    "https://docs.opencv.org/4.x/dc/d6b/group__video__track.html",
+    "https://docs.skia.org/docs/user/api/skpaint_overview/",
+    "https://freetype.org/freetype2/docs/index.html",
+    "https://freetype.org/license.html",
+    "https://github.com/HCIILAB/SCUT-EnsText",
+    "https://github.com/Hxyz-123/GoMatching",
+    "https://github.com/JaidedAI/EasyOCR",
+    "https://github.com/PAradoxLG/Promptable-Selective-Scene-Text-Removal",
+    "https://github.com/PaddlePaddle/PaddleOCR",
+    "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/version3.x/inference_deployment/local_inference/cpp/OCR.en.md",
+    "https://github.com/Sanster/IOPaint",
+    "https://github.com/TencentARC/VideoPainter",
+    "https://github.com/TencentARC/VideoPainter/blob/main/LICENSE",
+    "https://github.com/Tunanzzz/FontVLM",
+    "https://github.com/advimman/lama",
+    "https://github.com/advimman/lama/blob/main/LICENSE",
+    "https://github.com/aim-uofa/AdelaiDet",
+    "https://github.com/baudm/parseq",
+    "https://github.com/facebookresearch/sam2",
+    "https://github.com/fonttools/fonttools",
+    "https://github.com/google/skia/blob/main/LICENSE",
+    "https://github.com/harfbuzz/harfbuzz/blob/main/COPYING",
+    "https://github.com/lcy0604/EraseNet",
+    "https://github.com/lixiaowen-xw/DiffuEraser",
+    "https://github.com/microsoft/DirectXTex",
+    "https://github.com/microsoft/onnxruntime",
+    "https://github.com/mixfont/lens",
+    "https://github.com/richzhang/PerceptualSimilarity",
+    "https://github.com/sczhou/ProPainter/blob/main/LICENSE",
+    "https://github.com/sczhou/ProPainter/blob/main/README.md?plain=1",
+    "https://github.com/tesseract-ocr/tessdata",
+    "https://github.com/tesseract-ocr/tesseract",
+    "https://github.com/tyxsspa/AnyText2",
+    "https://github.com/ymy-k/DPText-DETR",
+    "https://github.com/yukistavailable/FontCLIP",
+    "https://github.com/yusenbao01/TripleFDS",
+    "https://harfbuzz.github.io/index.html",
+    "https://huggingface.co/PaddlePaddle/PP-OCRv5_server_det",
+    "https://huggingface.co/PaddlePaddle/PP-OCRv5_server_rec",
+    "https://huggingface.co/PaddlePaddle/PP-OCRv6_small_det",
+    "https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec",
+    "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-inpainting",
+    "https://learn.microsoft.com/en-us/typography/opentype/spec/fvar",
+    "https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dx-graphics-dds-pguide",
+    "https://legacy-docs.opencv.org/4.x/da/d54/group__imgproc__transform.html",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/37227/41189",
+    "https://onnxruntime.ai/docs/get-started/with-cpp.html",
+    "https://opencv.org/LICENSE/",
+    "https://raw.githubusercontent.com/aim-uofa/AdelaiDet/master/LICENSE",
+    "https://raw.githubusercontent.com/ymy-k/DPText-DETR/main/LICENSE",
+    "https://skia.org/docs/user/tips/",
+    "https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html",
+    "https://www.ffmpeg.org/ffprobe.html",
+    "https://www.ffmpeg.org/legal.html",
+    "https://www.myfonts.com/pages/whatthefont",
+    "https://www.paddleocr.ai/main/en/version3.x/algorithm/PP-OCRv6/PP-OCRv6.html",
+    "https://www.paddleocr.ai/v3.3.2/en/version3.x/algorithm/PP-OCRv5/PP-OCRv5_multi_languages.html",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0031320326011015",
+    "https://www.unicode.org/reports/tr14/",
+    "https://www.unicode.org/reports/tr9/"
+  ]
+}

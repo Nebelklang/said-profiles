@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "knight-gcpd-lockdown-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "401628",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-knight-gcpd-lockdown-steam-401628",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "knight-gcpd-lockdown"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/401628/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-knight-gcpd-lockdown-steam-401628",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knight-gcpd-lockdown-fact-timing",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knight-gcpd-lockdown"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/401628/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "timing",
+        "type": "term"
+      },
+      "text_en": "The story takes place after Arkham Knight."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "knight-gcpd-lockdown-fact-custody",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "knight-gcpd-lockdown"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/401628/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "custody",
+        "type": "term"
+      },
+      "text_en": "Nightwing tries to prevent the Penguin from escaping the police department."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "knight-gcpd-lockdown",
+    "level": "work",
+    "parents": [
+      "knight-gcpd-lockdown-setting",
+      "knight-gcpd-lockdown-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/401628/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "knight-gcpd-lockdown-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "knight-gcpd-lockdown-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/401628/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Batman: Arkham Knight - GCPD Lockdown (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "batman-arkham-knight",
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "knight-gcpd-lockdown",
+    "lines": [
+      "knight-gcpd-lockdown-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/401628/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/401628/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Batman: Arkham Knight - GCPD Lockdown",
+    "work_type": "story_expansion",
+    "year": 2015
+  }
+}

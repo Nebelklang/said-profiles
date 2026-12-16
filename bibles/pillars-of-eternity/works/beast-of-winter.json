@@ -1,0 +1,248 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "term-beyond",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://steamcommunity.com/achievements/560130?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:beyond",
+        "label_en": "The Beyond",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-white-void",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://steamcommunity.com/achievements/560130?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:white-void",
+        "label_en": "White Void",
+        "type": "place"
+      }
+    },
+    {
+      "edition_type": "original_voice_track",
+      "evidence": "source_backed",
+      "id": "voice-edition-beast-of-winter-steam-en",
+      "kind": "voice_edition",
+      "locale": "en",
+      "platform": "steam",
+      "source": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=821940&l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:beast-of-winter",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beast-of-winter-fact-name",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beast-of-winter"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/821940/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "name",
+        "type": "term"
+      },
+      "text_en": "Worshippers of Rymrgand address the Watcher as Duskspeaker."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beast-of-winter-fact-calling",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beast-of-winter"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/821940/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "calling",
+        "type": "term"
+      },
+      "text_en": "The islanders believe their visitor heralds the end."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beast-of-winter-fact-priest",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beast-of-winter"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/821940/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "priest",
+        "type": "term"
+      },
+      "text_en": "Vatnir is a priest of Rymrgand who joins the expedition."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "beast-of-winter-fact-dragon",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "beast-of-winter"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/821940/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "dragon",
+        "type": "term"
+      },
+      "text_en": "An ancient dragon threatens Eora with an icy end."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "beast-of-winter-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "821940",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-beast-of-winter-steam-821940",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "beast-of-winter"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/821940/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-beast-of-winter-steam-821940",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "beast-of-winter",
+    "level": "work",
+    "parents": [
+      "franchise-pillars-of-eternity",
+      "mainline-games",
+      "eora-prime"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "works": [
+        "beast-of-winter"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "eora-prime"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "beast-of-winter-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/821940/"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "deadfire",
+    "franchises": [
+      "pillars-of-eternity"
+    ],
+    "id": "beast-of-winter",
+    "language_support": [
+      {
+        "audio": [
+          "en"
+        ],
+        "evidence": "source_backed",
+        "interface_de": true,
+        "platforms": [
+          "steam"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/api/appdetails?appids=821940&l=english"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/api/appdetails?appids=821940&l=german"
+          }
+        ],
+        "status": "confirmed",
+        "subtitles_de": true
+      }
+    ],
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/821940/"
+        }
+      }
+    ],
+    "release_order": 23,
+    "released": "2018-08-02",
+    "source": {
+      "url": "https://store.steampowered.com/api/appdetails?appids=821940&l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Pillars of Eternity II: Deadfire - Beast of Winter",
+    "work_type": "story_expansion",
+    "year": 2018
+  }
+}

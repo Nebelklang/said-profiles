@@ -1,0 +1,184 @@
+{
+  "assets": {
+    "audio_other": {
+      "containers": [
+        {
+          "format": "sngw",
+          "paths": [
+            "nativeDX11x64/sound/music_player/"
+          ],
+          "scope": "music_player"
+        }
+      ]
+    },
+    "package": {
+      "containers": [
+        {
+          "format": "arc",
+          "paths": [
+            "nativeDX11x64/arc/pc/"
+          ],
+          "scope": "arcade_and_wrapper_archive_root"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "CapcomFightingCollection.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1685750"
+      },
+      {
+        "source": "steam_depot_id",
+        "value": "1685751"
+      },
+      {
+        "source": "steam_depot_manifest_id",
+        "value": "6169491907705375777"
+      }
+    ]
+  },
+  "evidence": {
+    "claims": [
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "title",
+          "locales",
+          "mod_injection",
+          "known_pitfalls"
+        ],
+        "sources": [
+          "cf"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "inherits"
+        ],
+        "sources": [
+          "cfeng",
+          "cfd"
+        ],
+        "status": "inference"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "build_identity",
+          "assets.package.containers.0.paths",
+          "assets.audio_other"
+        ],
+        "sources": [
+          "cfd"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "assets.package.containers.0.scope"
+        ],
+        "sources": [
+          "cfd"
+        ],
+        "status": "inference"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "cf",
+        "url": "https://store.steampowered.com/app/1685750/Capcom_Fighting_Collection/"
+      },
+      {
+        "ref": "cfeng",
+        "url": "https://maxfrequency.net/2024/12/02/capcom-re-engine-2d-fighter-games/"
+      },
+      {
+        "ref": "cfd",
+        "url": "https://steamdb.info/depot/1685751/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:mt-framework"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "cf",
+      "id": "japanese_only_arcade_variants",
+      "severity": "medium",
+      "summary": "Vampire Hunter 2 and Vampire Savior 2 ship Japanese arcade versions only."
+    }
+  ],
+  "locales": {
+    "game_text": [
+      "en",
+      "ja"
+    ],
+    "switching": {
+      "game": "in_game_arcade_version_selection"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "es-419",
+      "ar"
+    ]
+  },
+  "mod_injection": {
+    "scope": "online_pvp",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "capcom-fighting-collection-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cf",
+      "url": "https://store.steampowered.com/app/1685750/Capcom_Fighting_Collection/"
+    },
+    {
+      "id": "cfd",
+      "url": "https://steamdb.info/depot/1685751/"
+    },
+    {
+      "id": "cfeng",
+      "url": "https://maxfrequency.net/2024/12/02/capcom-re-engine-2d-fighter-games/"
+    },
+    {
+      "id": "de",
+      "url": "https://www.digitaleclipse.com/page/presskit"
+    }
+  ],
+  "title": {
+    "display_name": "Capcom Fighting Collection",
+    "game_id": "capcom-fighting-collection",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

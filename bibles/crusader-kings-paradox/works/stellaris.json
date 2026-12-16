@@ -1,0 +1,167 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-stellaris-story-trailers",
+      "kind": "continuity_boundary",
+      "source": {
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Stellaris+-+Nova+Edition&appids=281990&enddate=1775829705&feed=steam_community_announcements"
+      },
+      "status": "confirmed",
+      "targets": [
+        "stellaris"
+      ],
+      "text_en": "The story trailers depict the Commonwealth of Man aiding the United Nations of Earth. The developer diary explains gameplay limitations on reproducing that episode."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-stellaris-store-audio",
+      "kind": "evidence_scope",
+      "source": {
+        "url": "https://store.steampowered.com/app/281990/?l=german"
+      },
+      "status": "confirmed",
+      "supporting_sources": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.mobygames.com/game/136662/stellaris-lithoids/credits/windows/"
+          },
+          "status": "candidate"
+        },
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://store.steampowered.com/news/posts/?appids=281990&enddate=1723302024&feed=steam_community_announcements"
+          },
+          "status": "confirmed"
+        }
+      ],
+      "targets": [
+        "character:vir",
+        "character:cetana"
+      ],
+      "text_en": "Steam leaves base-game full-audio cells blank. Published credits and developer notes independently document individual voiced roles."
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "fact-stellaris-vir",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.mobygames.com/game/136662/stellaris-lithoids/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:vir",
+        "label_en": "VIR",
+        "type": "character"
+      },
+      "text_en": "Advisor persona."
+    }
+  ],
+  "layer": {
+    "id": "work-stellaris",
+    "level": "work",
+    "parents": [
+      "continuity-stellaris-sandbox",
+      "line-stellaris-mainline"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "crusader-kings-paradox",
+      "works": [
+        "stellaris"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "stellaris-sandbox"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "stellaris-steam",
+        "kind": "platform",
+        "language_support": {
+          "de_DE": {
+            "full_audio": false,
+            "interface": true,
+            "subtitles_listed": false
+          },
+          "en": {
+            "full_audio": false
+          },
+          "ja": {
+            "full_audio": false
+          }
+        },
+        "source": {
+          "url": "https://store.steampowered.com/app/281990/?l=german"
+        },
+        "status": "confirmed",
+        "title_en": "PC"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stellaris-console-2019",
+        "kind": "platform",
+        "platforms": [
+          "PS4",
+          "Xbox One"
+        ],
+        "source": {
+          "url": "https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/stellaris-console-edition-announces-feb-26-release-date-pre-orders-available-now"
+        },
+        "status": "confirmed",
+        "title_en": "Stellaris: Console Edition",
+        "year": 2019
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stellaris-console-2025",
+        "kind": "platform",
+        "platforms": [
+          "PS5",
+          "Xbox Series X|S"
+        ],
+        "source": {
+          "url": "https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/season-08-expansion-pass-available-now-for-stellaris-console-edition"
+        },
+        "status": "confirmed",
+        "title_en": "Stellaris: Console Edition",
+        "year": 2025
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stellaris-anniversary",
+        "kind": "bundle",
+        "source": {
+          "url": "https://store.steampowered.com/sub/1583399/?l=german"
+        },
+        "status": "confirmed",
+        "title_en": "Stellaris: Anniversary Edition"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "crusader-kings-paradox"
+    ],
+    "id": "stellaris",
+    "lines": [
+      "stellaris-mainline"
+    ],
+    "medium": "game",
+    "release_date": "2016-05-09",
+    "release_order": 43,
+    "source": {
+      "url": "https://store.steampowered.com/app/281990/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Stellaris",
+    "year": 2016
+  }
+}

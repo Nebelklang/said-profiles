@@ -1,0 +1,197 @@
+{
+  "assets": {
+    "text": {
+      "containers": [
+        {
+          "archive": "Brotato.pck",
+          "authoring_format": "csv",
+          "evidence": {
+            "kind": "inference",
+            "source": [
+              "b_depot",
+              "b_wiki",
+              "b_mod"
+            ]
+          },
+          "format": "godot_translation"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "b_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Brotato.exe",
+      "Brotato.pck"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 1942281
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "8591220686883509660"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Xbox One and Xbox Series ports."
+      },
+      "evidence": {
+        "source": [
+          "b_port"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": [
+        "b_wiki"
+      ]
+    },
+    "runtime": "godot_3_5"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "b_wiki"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "b_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "b_depot",
+        "url": "https://steamdb.info/depot/1942281/"
+      },
+      {
+        "ref": "b_menu",
+        "url": "https://steamcommunity.com/app/1942280/discussions/0/653730358120026389/"
+      },
+      {
+        "ref": "b_mod",
+        "url": "https://github.com/BrotatoMods/Brotato-Translations/blob/main/README.md"
+      },
+      {
+        "ref": "b_port",
+        "url": "https://www.xbox.com/en-US/games/store/a/9P9VNSQK1W3K"
+      },
+      {
+        "ref": "b_store",
+        "url": "https://store.steampowered.com/app/1942280/Brotato/"
+      },
+      {
+        "ref": "b_wiki",
+        "url": "https://brotato.wiki.spellsandguns.com/Modding_Notes"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:godot"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "source": [
+        "b_store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source": [
+          "b_menu"
+        ]
+      },
+      "mechanism": "in_game_language_selection",
+      "menu_path": [
+        "Options",
+        "Video",
+        "Language"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "it",
+      "tr"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": [
+        "b_store",
+        "b_mod"
+      ]
+    },
+    "registration": "ModLoaderMod.add_translation",
+    "strategy": "steam_workshop_godot_mod_loader"
+  },
+  "profile_id": "brotato-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "b_depot",
+      "url": "https://steamdb.info/depot/1942281/"
+    },
+    {
+      "id": "b_menu",
+      "url": "https://steamcommunity.com/app/1942280/discussions/0/653730358120026389/"
+    },
+    {
+      "id": "b_mod",
+      "url": "https://github.com/BrotatoMods/Brotato-Translations/blob/main/README.md"
+    },
+    {
+      "id": "b_port",
+      "url": "https://www.xbox.com/en-US/games/store/a/9P9VNSQK1W3K"
+    },
+    {
+      "id": "b_store",
+      "url": "https://store.steampowered.com/app/1942280/Brotato/"
+    },
+    {
+      "id": "b_wiki",
+      "url": "https://brotato.wiki.spellsandguns.com/Modding_Notes"
+    }
+  ],
+  "title": {
+    "display_name": "Brotato",
+    "game_id": "brotato",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

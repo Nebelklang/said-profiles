@@ -1,0 +1,437 @@
+{
+  "conflicts": [
+    {
+      "evidence": "inference",
+      "id": "conflict-escha-logy-dx-english-audio",
+      "issue_en": "Koei Tecmo’s DX site credits an English cast. The Steam matrix lists Japanese as the sole full-audio language. Actual platform and scene coverage is unresolved.",
+      "kind": "edition_evidence",
+      "scope": {
+        "editions": [
+          "escha-logy-dx"
+        ],
+        "works": [
+          "escha-logy"
+        ]
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/1152310/?l=english"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-development-office-english",
+      "issue_en": "The English DX cast profile uses Development Department. The English manual uses Development Division Office for the reporting location.",
+      "kind": "terminology",
+      "scope": {
+        "editions": [
+          "escha-logy-dx"
+        ],
+        "works": [
+          "escha-logy"
+        ]
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "sources": [
+        {
+          "url": "https://www.koeitecmoamerica.com/manual/duskdx/escha-logy/en/3100.html"
+        }
+      ],
+      "status": "candidate"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-escha-malier",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:escha-malier",
+        "label_en": "Escha Malier",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-escha-malier",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:escha-malier",
+        "type": "character"
+      },
+      "value_en": "alchemist trained in traditional methods"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-logix-ficsario",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:logix-ficsario",
+        "label_en": "Logix Ficsario",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-logix-ficsario",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:logix-ficsario",
+        "type": "character"
+      },
+      "value_en": "alchemist trained in Central City"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-logix-ficsario-logy",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "revealed_in": {
+        "work": "escha-logy"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:logix-ficsario",
+        "type": "character"
+      },
+      "value_en": "Logy"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-escha-malier",
+      "kind": "pronunciation",
+      "label": "Escha",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/duskdx/about.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:escha-malier",
+        "type": "character"
+      },
+      "value": "Esuka"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-logix-ficsario",
+      "kind": "pronunciation",
+      "label": "Logy",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/duskdx/about.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:logix-ficsario",
+        "type": "character"
+      },
+      "value": "Rojii"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-escha-logy-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "escha-logy",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:rie-murakawa",
+      "evidence": "source_backed",
+      "id": "cast-escha-logy-escha-malier-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:escha-malier",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-escha-logy-ja-credits"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-escha-logy-en-credits",
+      "kind": "voice_edition",
+      "locale": "en",
+      "role": "dub",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "escha-logy",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:marieve-herington",
+      "evidence": "source_backed",
+      "id": "cast-escha-logy-escha-malier-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:escha-malier",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-escha-logy-en-credits"
+    },
+    {
+      "actor": "actor:kaito-ishikawa",
+      "evidence": "source_backed",
+      "id": "cast-escha-logy-logix-ficsario-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:logix-ficsario",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-escha-logy-ja-credits"
+    },
+    {
+      "actor": "actor:max-mittelman",
+      "evidence": "source_backed",
+      "id": "cast-escha-logy-logix-ficsario-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:logix-ficsario",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-escha-logy-en-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-central-city",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:central-city",
+        "label_en": "Central City",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-development-department",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:development-department",
+        "label_en": "Development Department",
+        "type": "organization"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-dusk",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:dusk",
+        "label_en": "Dusk",
+        "type": "concept"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-colseit",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/duskdx/escha-logy/en/3100.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:colseit",
+        "label_en": "Colseit",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-dusk-imbuing",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/duskdx/escha-logy/en/3600.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:dusk-imbuing",
+        "label_en": "Imbuing",
+        "type": "ability"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-dusk-properties-list",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/duskdx/escha-logy/en/3600.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:dusk-properties-list",
+        "label_en": "Properties List",
+        "type": "concept"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-escha-logy",
+    "level": "work",
+    "parents": [
+      "continuity-dusk",
+      "line-dusk-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "escha-logy"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "dusk": 2
+    },
+    "continuities": [
+      "dusk"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "escha-logy-plus",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/form/atelier-enquete-2024-en"
+        },
+        "sources": [
+          {
+            "url": "https://backlodge.games/franchises/atelier"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "Atelier Escha & Logy Plus: Alchemists of the Dusk Sky",
+        "type": "enhanced_port",
+        "year": 2015
+      },
+      {
+        "evidence": "source_backed",
+        "id": "escha-logy-dx",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/atelier/duskdx/about.html"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/1152310/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Escha & Logy: Alchemists of the Dusk Sky DX",
+        "type": "dx",
+        "year": 2019
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "escha-logy",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "escha-logy-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/1152310/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "dusk-games"
+    ],
+    "medium": "game",
+    "release_order": 29,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/duskdx/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Escha & Logy: Alchemists of the Dusk Sky",
+    "year": 2013
+  }
+}

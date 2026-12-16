@@ -1,0 +1,258 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "number": {
+          "minimum_grouping_digits": 1,
+          "percent_pattern": "#,##0 %",
+          "symbols": {
+            "decimal": ",",
+            "group": " ",
+            "minus": "-",
+            "percent": "%",
+            "plus": "+"
+          }
+        }
+      },
+      "id": "number",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/ru/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "currency": {
+          "local": {
+            "code": "RUB",
+            "symbol": "₽"
+          },
+          "patterns": {
+            "accounting": "standard",
+            "accounting-alphaNextToNumber": "standard",
+            "standard": "#,##0.00 ¤",
+            "standard-alphaNextToNumber": "standard"
+          }
+        }
+      },
+      "id": "currency",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/currencyData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/ru/currencies.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/ru/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "datetime": {
+          "date": {
+            "full": "EEEE, d MMMM y 'г'.",
+            "long": "d MMMM y 'г'.",
+            "medium": "d MMM y 'г'.",
+            "short": "dd.MM.y"
+          },
+          "date_time": {
+            "full": "{1}, {0}",
+            "long": "{1}, {0}",
+            "medium": "{1}, {0}",
+            "short": "{1}, {0}"
+          },
+          "time": {
+            "full": "HH:mm:ss zzzz",
+            "long": "HH:mm:ss z",
+            "medium": "HH:mm:ss",
+            "short": "HH:mm"
+          }
+        }
+      },
+      "id": "datetime",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-dates-full@49.0.0/main/ru/ca-gregorian.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "measurement": {
+          "speed": "kilometer-per-hour",
+          "system": "metric",
+          "weather_temperature": "celsius"
+        }
+      },
+      "id": "measurement",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/measurementData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/unitPreferenceData.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "units": {
+          "duration-hour": {
+            "long": {
+              "many": "{0} часов",
+              "one": "{0} час",
+              "other": "{0} часа"
+            },
+            "short": "{0} ч"
+          },
+          "length-kilometer": {
+            "long": {
+              "many": "{0} километров",
+              "one": "{0} километр",
+              "other": "{0} километра"
+            },
+            "short": "{0} км"
+          },
+          "length-mile": {
+            "long": {
+              "many": "{0} миль",
+              "one": "{0} миля",
+              "other": "{0} мили"
+            },
+            "short": "{0} ми"
+          },
+          "mass-kilogram": {
+            "long": {
+              "many": "{0} килограмм",
+              "one": "{0} килограмм",
+              "other": "{0} килограмма"
+            },
+            "short": "{0} кг"
+          },
+          "speed-kilometer-per-hour": {
+            "long": {
+              "many": "{0} километров в час",
+              "one": "{0} километр в час",
+              "other": "{0} километра в час"
+            },
+            "short": "{0} км/ч"
+          },
+          "speed-mile-per-hour": {
+            "long": {
+              "many": "{0} миль в час",
+              "one": "{0} миля в час",
+              "other": "{0} мили в час"
+            },
+            "short": "{0} ми/ч"
+          },
+          "temperature-celsius": {
+            "long": {
+              "many": "{0} градусов Цельсия",
+              "one": "{0} градус Цельсия",
+              "other": "{0} градуса Цельсия"
+            },
+            "short": "{0} °C"
+          },
+          "temperature-fahrenheit": {
+            "long": {
+              "many": "{0} градусов Фаренгейта",
+              "one": "{0} градус Фаренгейта",
+              "other": "{0} градуса Фаренгейта"
+            },
+            "short": "{0} °F"
+          }
+        }
+      },
+      "id": "units",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-units-full@49.0.0/main/ru/units.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "quotation": {
+          "alternate": [
+            "„",
+            "“"
+          ],
+          "primary": [
+            "«",
+            "»"
+          ]
+        }
+      },
+      "id": "quotation",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-misc-full@49.0.0/main/ru/delimiters.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "lists": {
+          "or": {
+            "2": "{0} или {1}",
+            "end": "{0} или {1}",
+            "middle": "{0}, {1}",
+            "start": "{0}, {1}"
+          },
+          "standard": {
+            "2": "{0} и {1}",
+            "end": "{0} и {1}",
+            "middle": "{0}, {1}",
+            "start": "{0}, {1}"
+          },
+          "unit": {
+            "2": "{0} {1}",
+            "end": "{0} {1}",
+            "middle": "{0} {1}",
+            "start": "{0} {1}"
+          }
+        }
+      },
+      "id": "lists",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-misc-full@49.0.0/main/ru/listPatterns.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "plural": {
+          "cardinal": {
+            "few": "v = 0 and i % 10 = 2..4 and i % 100 != 12..14",
+            "many": "v = 0 and i % 10 = 0 or v = 0 and i % 10 = 5..9 or v = 0 and i % 100 = 11..14",
+            "one": "v = 0 and i % 10 = 1 and i % 100 != 11"
+          }
+        }
+      },
+      "id": "plural",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/ordinals.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/plurals.json"
+        }
+      ]
+    }
+  ],
+  "id": "formatting",
+  "locale": "ru",
+  "schema": "said.locale.research.v1"
+}

@@ -1,0 +1,57 @@
+{
+  "category": "video_container",
+  "facts": {
+    "fields": {
+      "alpha_plane": "optional",
+      "index": [
+        "frame offsets",
+        "keyframe flags"
+      ],
+      "observed_header": {
+        "byte_offsets": {
+          "fps_den": 32,
+          "fps_num": 28,
+          "frame_count": 8,
+          "height": 24,
+          "width": 20
+        },
+        "type": "u32le"
+      },
+      "observed_streams": [
+        "video",
+        "audio"
+      ],
+      "text_paths": {
+        "burned_pixels": "burned-in-text.json",
+        "unreal_bink2_sidecar": "bink2-srt-sidecar.json",
+        "unreal_ui_overlay": "drawn above in-game playback"
+      },
+      "variants": [
+        {
+          "extension": ".bik",
+          "name": "Bink 1",
+          "signature_prefix": "BIK"
+        },
+        {
+          "extension": ".bk2",
+          "name": "Bink 2",
+          "signature_prefix": "KB2"
+        }
+      ]
+    },
+    "time_base": {
+      "rate": "fps_num / fps_den",
+      "tick_seconds": "fps_den / fps_num",
+      "unit": "video_frame"
+    }
+  },
+  "format_id": "bink",
+  "name": "Bink Video 1/2",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine",
+    "https://github.com/FFmpeg/FFmpeg/blob/master/libavformat/bink.c",
+    "https://www.radgametools.com/binkhcon.htm",
+    "https://www.radgametools.com/binkhcwb.htm"
+  ]
+}

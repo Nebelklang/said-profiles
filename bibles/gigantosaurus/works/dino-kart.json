@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dino-kart-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1770500",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dino-kart-steam-1770500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dino-kart"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1770500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dino-kart-steam-1770500",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dino-kart-fact-area",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dino-kart"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Gigantosaurus-Dino-Kart-2308015.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "area",
+        "type": "term"
+      },
+      "text_en": "The championship takes place in Cretacia."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dino-kart-fact-reader",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dino-kart"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1770500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reader",
+        "type": "term"
+      },
+      "text_en": "Mazu reads on-screen text aloud."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dino-kart-fact-tracks",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dino-kart"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1770500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tracks",
+        "type": "term"
+      },
+      "text_en": "Fifteen tracks span the Savannah, Jungle and Mount Oblivion cups."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dino-kart",
+    "level": "work",
+    "parents": [
+      "dino-kart-setting",
+      "dino-kart-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1770500/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dino-kart-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dino-kart-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1770500/"
+        },
+        "status": "confirmed",
+        "title_en": "Gigantosaurus: Dino Kart (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "gigantosaurus"
+    ],
+    "id": "dino-kart",
+    "lines": [
+      "dino-kart-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1770500/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1770500/"
+    },
+    "status": "confirmed",
+    "title_en": "Gigantosaurus: Dino Kart",
+    "year": 2023
+  }
+}

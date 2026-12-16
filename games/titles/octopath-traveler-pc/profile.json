@@ -1,0 +1,290 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "container": "cri-awb",
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "oc-depot"
+        ]
+      },
+      "locales": {
+        "en": {
+          "path_patterns": [
+            "Octopath_Traveler/Content/CRIWARE/CueSheet_VO_*_en.awb"
+          ]
+        },
+        "ja": {
+          "path_patterns": [
+            "Octopath_Traveler/Content/CRIWARE/CueSheet_VO_*_ja.awb"
+          ]
+        }
+      },
+      "note": "Samples in the manifest show locale-tagged voice wave banks. Cue Sheet and event-to-wave bindings remain unresolved.",
+      "path_scope": "install_relative",
+      "paths": [
+        "Octopath_Traveler/Content/CRIWARE/"
+      ]
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": {
+      "containers": [
+        {
+          "format": "ue4-uasset-uexp",
+          "note": "English text database asset pair shown in a first-game replacement project. Table schema and subtitle coverage are unresolved.",
+          "path_scope": "mounted_archive",
+          "paths": [
+            "Octopath_Traveler/Content/GameText/Database/GameTextEN.uasset",
+            "Octopath_Traveler/Content/GameText/Database/GameTextEN.uexp"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "oc-text"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "note": "The Windows depot lists this loose opening movie. Audio track configuration is unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "Octopath_Traveler/Content/CRIWARE/movie01_op.usm"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "oc-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "oc-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Octopath_Traveler/Content/Paks/Octopath_Traveler-WindowsNoEditor.pak",
+      "Octopath_Traveler/Content/CRIWARE/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "oc-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "921570"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "oc-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "921571"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/921571/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/921570/discussions/0/4035853516560689960/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/921570/STEAM?l=english"
+      },
+      {
+        "url": "https://api.github.com/repos/JeffRL/Octopath-Traveler-Mods/git/trees/2db052155a4f50e4387ee16324415efecb0b5c83?recursive=1"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:cri-adx2",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "sources": [
+        "oc-settings"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "Main Menu > Settings > gear tab exposes a text-language selector according to the PC discussion. The voice selector is unresolved."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "oc-steam"
+      ]
+    },
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "ko"
+    ],
+    "switching": "Main Menu > Settings > gear tab exposes a text-language selector according to the PC discussion. The voice selector is unresolved.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": null,
+  "profile_id": "octopath-traveler-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Octopath Traveler",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "oc-steam"
+      ]
+    },
+    "game_id": "octopath-traveler",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

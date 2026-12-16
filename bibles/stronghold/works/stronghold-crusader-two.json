@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "stronghold-crusader-two-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "232890",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-stronghold-crusader-two-steam-232890",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "stronghold-crusader-two"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/232890/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-stronghold-crusader-two-steam-232890",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stronghold-crusader-two-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stronghold-crusader-two"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/232890/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The sequel returns to the Middle East around 1189."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stronghold-crusader-two-fact-rulers",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stronghold-crusader-two"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/232890/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rulers",
+        "type": "term"
+      },
+      "text_en": "Two historical campaigns feature Richard the Lionheart and the Sultan of Syria."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "stronghold-crusader-two",
+    "level": "work",
+    "parents": [
+      "stronghold-crusader-two-setting",
+      "stronghold-crusader-two-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/232890/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "stronghold-crusader-two-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "stronghold-crusader-two-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/232890/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Stronghold Crusader 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "stronghold"
+    ],
+    "id": "stronghold-crusader-two",
+    "lines": [
+      "stronghold-crusader-two-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/232890/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/232890/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Stronghold Crusader 2",
+    "year": 2014
+  }
+}

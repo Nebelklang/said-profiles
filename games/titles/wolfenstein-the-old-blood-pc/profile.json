@@ -1,0 +1,322 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "refs": [
+          "depot-350086",
+          "depot-350088",
+          "depot-350087",
+          "depot-350089"
+        ],
+        "review_status": "source_supported"
+      },
+      "finding_refs": [
+        "wolf-id5-voice"
+      ],
+      "locale_depots": {
+        "en-US": 350086,
+        "es-ES": 350088,
+        "fr-FR": 350087,
+        "it-IT": 350089
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bik",
+          "paths": [
+            "base/bink/loading/**/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "refs": [
+          "depot-350085"
+        ],
+        "review_status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-350080",
+        "depot-350081",
+        "depot-350082"
+      ],
+      "review_status": "source_supported"
+    },
+    "finding_refs": [
+      "wolf-id5-resource-layout"
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "WolfOldBlood_x64.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 350080
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "audio_voice": {
+          "finding_refs": [
+            "wolf-id5-voice"
+          ],
+          "locale_depots": {
+            "de-DE": 354836
+          }
+        },
+        "build_identity": {
+          "version_markers": [
+            {
+              "source": "steam_app_id",
+              "value": 354830
+            }
+          ]
+        },
+        "locales": {
+          "subtitles": [
+            "de-DE"
+          ],
+          "text": [
+            "de-DE"
+          ],
+          "voice": [
+            "de-DE"
+          ]
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "app-354830",
+          "depot-354836",
+          "wolf-epic-de"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "steam-german"
+    },
+    {
+      "differences": {
+        "audio_voice": {
+          "locale_depots": {
+            "ja-JP": 350190
+          }
+        },
+        "resource_depot": 350191,
+        "video_depot": 350193
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "app-350080",
+          "depot-350190"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "steam-japan"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "refs": [
+        "wolf-id5"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "id-tech-5"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-350080",
+        "url": "https://steamdb.info/app/350080/depots/"
+      },
+      {
+        "ref": "app-354830",
+        "url": "https://steamdb.info/app/354830/depots/"
+      },
+      {
+        "ref": "depot-350081",
+        "url": "https://steamdb.info/depot/350081/"
+      },
+      {
+        "ref": "depot-350082",
+        "url": "https://steamdb.info/depot/350082/"
+      },
+      {
+        "ref": "depot-350085",
+        "url": "https://steamdb.info/depot/350085/"
+      },
+      {
+        "ref": "depot-350086",
+        "url": "https://steamdb.info/depot/350086/"
+      },
+      {
+        "ref": "depot-350087",
+        "url": "https://steamdb.info/depot/350087/"
+      },
+      {
+        "ref": "depot-350088",
+        "url": "https://steamdb.info/depot/350088/"
+      },
+      {
+        "ref": "depot-350089",
+        "url": "https://steamdb.info/depot/350089/"
+      },
+      {
+        "ref": "depot-350190",
+        "url": "https://steamdb.info/depot/350190/"
+      },
+      {
+        "ref": "depot-354836",
+        "url": "https://steamdb.info/depot/354836/"
+      },
+      {
+        "ref": "wolf-epic-de",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/57732/~/how-do-i-play-the-international-version-of-wolfenstein%3A-the-new-order-or"
+      },
+      {
+        "ref": "wolf-id5",
+        "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_5"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:id-tech",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-350080"
+      ],
+      "review_status": "source_supported"
+    },
+    "subtitles": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "pl-PL",
+      "ru-RU"
+    ],
+    "switching": {
+      "finding_refs": [
+        "wolf-id5-language-launch"
+      ]
+    },
+    "text": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "pl-PL",
+      "ru-RU"
+    ],
+    "voice": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT"
+    ]
+  },
+  "profile_id": "wolfenstein-the-old-blood-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-350080",
+      "url": "https://steamdb.info/app/350080/depots/"
+    },
+    {
+      "id": "app-354830",
+      "url": "https://steamdb.info/app/354830/depots/"
+    },
+    {
+      "id": "depot-350081",
+      "url": "https://steamdb.info/depot/350081/"
+    },
+    {
+      "id": "depot-350082",
+      "url": "https://steamdb.info/depot/350082/"
+    },
+    {
+      "id": "depot-350085",
+      "url": "https://steamdb.info/depot/350085/"
+    },
+    {
+      "id": "depot-350086",
+      "url": "https://steamdb.info/depot/350086/"
+    },
+    {
+      "id": "depot-350087",
+      "url": "https://steamdb.info/depot/350087/"
+    },
+    {
+      "id": "depot-350088",
+      "url": "https://steamdb.info/depot/350088/"
+    },
+    {
+      "id": "depot-350089",
+      "url": "https://steamdb.info/depot/350089/"
+    },
+    {
+      "id": "depot-350190",
+      "url": "https://steamdb.info/depot/350190/"
+    },
+    {
+      "id": "depot-354836",
+      "url": "https://steamdb.info/depot/354836/"
+    },
+    {
+      "id": "wolf-epic-de",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/57732/~/how-do-i-play-the-international-version-of-wolfenstein%3A-the-new-order-or"
+    },
+    {
+      "id": "wolf-id5",
+      "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_5"
+    }
+  ],
+  "title": {
+    "display_name": "Wolfenstein: The Old Blood",
+    "game_id": "wolfenstein-the-old-blood",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

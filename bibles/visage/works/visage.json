@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "visage-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "594330",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-visage-steam-594330",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "visage"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/594330/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-visage-steam-594330",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "visage-fact-past",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "visage"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/594330/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "past",
+        "type": "term"
+      },
+      "text_en": "Relatives were involved in the deaths of families inside the house."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "visage-fact-rooms",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "visage"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/594330/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rooms",
+        "type": "term"
+      },
+      "text_en": "Separate rooms reveal different pieces of the past."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "visage-fact-pursuit",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "visage"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/594330/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "pursuit",
+        "type": "term"
+      },
+      "text_en": "Former residents follow the player through the house."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "visage",
+    "level": "work",
+    "parents": [
+      "visage-setting",
+      "visage-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/594330/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "visage-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "visage-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/594330/"
+        },
+        "status": "confirmed",
+        "title_en": "Visage (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "visage"
+    ],
+    "id": "visage",
+    "lines": [
+      "visage-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/594330/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/594330/"
+    },
+    "status": "confirmed",
+    "title_en": "Visage",
+    "year": 2020
+  }
+}

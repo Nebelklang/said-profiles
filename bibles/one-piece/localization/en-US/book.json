@@ -1,0 +1,143 @@
+{
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Roronoa Zolo"
+      },
+      "conflicts": [
+        {
+          "reason": "viz_trademark_avoidance_historical",
+          "target_id": "char-def-zoro"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "loc-en-book-zoro",
+      "kind": "localization_decision",
+      "locale": "en-US",
+      "localization_line": "en-US:book",
+      "source": {
+        "url": "https://www.viz.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "char:zoro",
+        "type": "term"
+      },
+      "target": "Roronoa Zolo"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Raftel"
+      },
+      "evidence": "source_backed",
+      "id": "loc-en-book-laugh-tale-early",
+      "kind": "localization_decision",
+      "locale": "en-US",
+      "localization_line": "en-US:book",
+      "source": {
+        "url": "https://opwiki.org/wiki/One_Piece_Wiki"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:laugh-tale",
+        "type": "term"
+      },
+      "target": "Raftel"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Laugh Tale"
+      },
+      "evidence": "source_backed",
+      "id": "loc-en-book-laugh-tale",
+      "kind": "localization_decision",
+      "locale": "en-US",
+      "localization_line": "en-US:book",
+      "overrides": [
+        {
+          "reason": "ch967_official_spelling_reveal",
+          "target_id": "loc-en-book-laugh-tale-early"
+        }
+      ],
+      "source": {
+        "url": "https://opwiki.org/wiki/One_Piece_Wiki"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:laugh-tale",
+        "type": "term"
+      },
+      "target": "Laugh Tale"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Navy"
+      },
+      "conflicts": [
+        {
+          "reason": "viz_book_terminology_choice",
+          "target_id": "term-def-org-marines"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "loc-en-book-marines",
+      "kind": "localization_decision",
+      "locale": "en-US",
+      "localization_line": "en-US:book",
+      "source": {
+        "url": "https://www.viz.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "org:marines",
+        "type": "term"
+      },
+      "target": "Navy"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Animal Kingdom Pirates"
+      },
+      "conflicts": [
+        {
+          "reason": "viz_book_terminology_choice",
+          "target_id": "term-def-org-beasts-pirates"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "loc-en-book-beasts-pirates",
+      "kind": "localization_decision",
+      "locale": "en-US",
+      "localization_line": "en-US:book",
+      "source": {
+        "url": "https://onepiece.fandom.com/wiki/One_Piece_Wiki"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "org:beasts-pirates",
+        "type": "term"
+      },
+      "target": "Animal Kingdom Pirates"
+    }
+  ],
+  "layer": {
+    "id": "loc-en-US-book",
+    "level": "localization_line",
+    "parents": [
+      "franchise-one-piece",
+      "line-mainline-manga"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "one-piece",
+      "locale": "en-US",
+      "localization_line": "en-US:book"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

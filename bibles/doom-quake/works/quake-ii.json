@@ -1,0 +1,179 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "char-bitterman",
+      "kind": "character",
+      "source": {
+        "url": "https://quake.fandom.com/wiki/Bitterman"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:bitterman",
+        "label_en": "Bitterman",
+        "type": "character"
+      },
+      "text_en": "Name attributed to the PC campaign marine."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gloss-strogg",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://bethesda.net/en-US/news/quake-ii-release-notes-and-faq"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:strogg",
+        "label_en": "Strogg",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gloss-stroggos",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://bethesda.net/en-US/news/quake-ii-release-notes-and-faq"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:stroggos",
+        "label_en": "Stroggos",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gloss-makron",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://news.xbox.com/en-us/2023/08/10/quake-ii-enhanced-xbox/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:makron",
+        "label_en": "Makron",
+        "type": "term"
+      }
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://files.replacementdocs.com/Quake_II_-_Manual_-_PC.pdf"
+        },
+        {
+          "url": "https://bethesda.net/en-US/news/quake-ii-release-notes-and-faq"
+        }
+      ],
+      "evidence": "inference",
+      "id": "conflict-quake-ii-marine-name",
+      "kind": "conflict",
+      "resolution": "open",
+      "source": {
+        "url": "https://quake.fandom.com/wiki/Bitterman"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "topic:quake-ii-marine-name",
+        "label_en": "Quake II marine name",
+        "type": "topic"
+      },
+      "text_en": "Bitterman is used as a marine name in reference material. Its authority as the PC campaign protagonist’s personal name remains open."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-quake-ii",
+    "level": "work",
+    "parents": [
+      "continuity-quake-strogg",
+      "line-quake-strogg-games",
+      "line-de-index-history"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://slayersclub.bethesda.net/en-US/news/id-software-35th-anniversary"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "quake-strogg"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "ed-quake-ii-pc",
+        "platform": "PC",
+        "source": {
+          "url": "https://slayersclub.bethesda.net/en-US/news/id-software-35th-anniversary"
+        },
+        "status": "confirmed",
+        "title_en": "Quake II",
+        "version_type": "original",
+        "year": 1997
+      },
+      {
+        "evidence": "source_backed",
+        "id": "ed-quake-ii-ps",
+        "platform": "PlayStation",
+        "source": {
+          "url": "https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/manual/Formated/Quake_II_-_1999_-_Activision.pdf"
+        },
+        "status": "confirmed",
+        "title_en": "Quake II",
+        "version_type": "adapted_port",
+        "year": 1999
+      },
+      {
+        "evidence": "source_backed",
+        "id": "ed-quake-ii-quad",
+        "platform": "PC",
+        "source": {
+          "url": "https://www.mobygames.com/game/2315/quake-ii-quad-damage/"
+        },
+        "status": "candidate",
+        "title_en": "Quake II: Quad Damage",
+        "version_type": "campaign_bundle",
+        "year": 1999
+      },
+      {
+        "evidence": "source_backed",
+        "id": "ed-quake-ii-enhanced",
+        "source": {
+          "url": "https://bethesda.net/en-US/news/quake-ii-release-notes-and-faq"
+        },
+        "status": "confirmed",
+        "title_en": "Quake II Enhanced",
+        "version_type": "remaster",
+        "year": 2023
+      },
+      {
+        "evidence": "source_backed",
+        "id": "ed-quake-ii-zeebo",
+        "platform": "Zeebo",
+        "source": {
+          "url": "https://www.mobygames.com/game/405/quake-ii/releases/zeebo/"
+        },
+        "status": "candidate",
+        "title_en": "Quake II",
+        "version_type": "port",
+        "year": 2009
+      }
+    ],
+    "franchises": [
+      "doom-quake"
+    ],
+    "id": "quake-ii",
+    "lines": [
+      "quake-strogg-games",
+      "de-index-history"
+    ],
+    "medium": "game",
+    "release_order": 14,
+    "title_en": "Quake II",
+    "year": 1997
+  }
+}

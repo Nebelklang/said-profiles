@@ -1,0 +1,338 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis-depot",
+          "lis-e2"
+        ]
+      },
+      "locale_paths": {
+        "en": [
+          "LifeIsStrangeGame/WwiseAudio/PC/English(US)/VO_E1_*.bnk",
+          "LifeIsStrangeGame/WwiseAudio/PC/English(US)/VO_E1_*.STM.pck",
+          "LifeIsStrangeGame/Build/PCConsole/DLC/Episode02/LifeIsStrangeGame/WwiseAudio/PC/English(US)/VO_E2_*.bnk",
+          "LifeIsStrangeGame/Build/PCConsole/DLC/Episode02/LifeIsStrangeGame/WwiseAudio/PC/English(US)/VO_E2_*.STM.pck"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis-depot"
+        ]
+      },
+      "format": "lipsync",
+      "paths": [
+        "LifeIsStrangeGame/AltData/*_INT.lipsync"
+      ]
+    },
+    "subtitles": {
+      "addressing": "episode/scene string keys",
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis-text"
+        ]
+      },
+      "location_ref": "assets.text"
+    },
+    "text": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis-depot",
+          "lis-text"
+        ]
+      },
+      "format": "ue3-localization-text",
+      "observed_locale_ids": {
+        "de": "DEU",
+        "en": "INT",
+        "es-ES": "ESN",
+        "fr": "FRA",
+        "it": "ITA",
+        "pt-BR": "PTB"
+      },
+      "paths": [
+        "LifeIsStrangeGame/Localization/"
+      ]
+    },
+    "video_with_audio": {
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis-depot"
+        ]
+      },
+      "paths": [
+        "LifeIsStrangeGame/Movies/*.bik"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis-steam",
+        "lis-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win32/LifeIsStrange.exe",
+      "LifeIsStrangeGame/Localization/INT/GFxUI.int"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "319630"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "319631"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "audio_voice": {
+          "paths": [
+            "LifeIsStrangeGame/Build/Pcconsole/Dlc/Episode*/LifeIsStrangeGame/WwiseAudio/PC/Japanese/VO_E*.bnk",
+            "LifeIsStrangeGame/Build/Pcconsole/Dlc/Episode*/LifeIsStrangeGame/WwiseAudio/PC/Japanese/VO_E*.STM.pck"
+          ]
+        },
+        "lip_face_data": {
+          "paths": [
+            "LifeIsStrangeGame/Build/Pcconsole/Dlc/Episode*/LifeIsStrangeGame/AltData/*_JPN.lipsync"
+          ]
+        }
+      },
+      "build_identity": {
+        "steam_depot_id": 425570
+      },
+      "differences": {
+        "note": "DLC adds Japanese text and voice"
+      },
+      "evidence": {
+        "basis": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "lis-jp-depot",
+          "lis-jp-store"
+        ]
+      },
+      "id": "steam-japanese-language-pack",
+      "locales_add": {
+        "text": [
+          "ja"
+        ],
+        "voice": [
+          "ja"
+        ]
+      }
+    },
+    {
+      "assets": null,
+      "build_identity": {
+        "required_relative_paths": [
+          "LIS/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+        ],
+        "steam_app_id": 1265920,
+        "steam_depot_id": 1265921
+      },
+      "differences": {
+        "note": "New PC package layout and facial mocap"
+      },
+      "evidence": {
+        "basis": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "rem-steam",
+          "rem-depot"
+        ]
+      },
+      "id": "remastered-2022",
+      "inherits": [
+        "engine:unreal-4"
+      ],
+      "locales_add": {
+        "text": [
+          "ja",
+          "es-419",
+          "ru",
+          "zh-Hans"
+        ],
+        "voice": [
+          "ja"
+        ]
+      }
+    }
+  ],
+  "engine_binding": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis-gdc"
+      ]
+    },
+    "wwise_version": "2013"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "lis-depot",
+        "url": "https://steamdb.info/depot/319631/"
+      },
+      {
+        "ref": "lis-e2",
+        "url": "https://steamdb.info/depot/329880/manifests/"
+      },
+      {
+        "ref": "lis-gdc",
+        "url": "https://media.gdcvault.com/gdc2019/presentations/barbet-raoul-life-is-strange.pdf#page=4"
+      },
+      {
+        "ref": "lis-gog",
+        "url": "https://www.gog.com/en/game/life_is_strange_complete_season"
+      },
+      {
+        "ref": "lis-jp-depot",
+        "url": "https://steamdb.info/depot/425570/apps/"
+      },
+      {
+        "ref": "lis-jp-store",
+        "url": "https://store.steampowered.com/app/425570/?l=japanese"
+      },
+      {
+        "ref": "lis-steam",
+        "url": "https://store.steampowered.com/app/319630/?l=english"
+      },
+      {
+        "ref": "lis-text",
+        "url": "https://gredos.usal.es/bitstream/handle/10366/159188/TFG_SergioBarbeitosEsteban.pdf?isAllowed=y&sequence=1#page=21"
+      },
+      {
+        "ref": "rem-depot",
+        "url": "https://steamdb.info/depot/1265921/history/"
+      },
+      {
+        "ref": "rem-steam",
+        "url": "https://store.steampowered.com/app/1265920/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "directory_ref": "assets.text",
+    "evidence": {
+      "basis": "inference",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis-text"
+      ]
+    },
+    "strategy": "loose-localization-files"
+  },
+  "profile_id": "life-is-strange-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "lis-depot",
+      "url": "https://steamdb.info/depot/319631/"
+    },
+    {
+      "id": "lis-e2",
+      "url": "https://steamdb.info/depot/329880/manifests/"
+    },
+    {
+      "id": "lis-gdc",
+      "url": "https://media.gdcvault.com/gdc2019/presentations/barbet-raoul-life-is-strange.pdf#page=4"
+    },
+    {
+      "id": "lis-gog",
+      "url": "https://www.gog.com/en/game/life_is_strange_complete_season"
+    },
+    {
+      "id": "lis-jp-depot",
+      "url": "https://steamdb.info/depot/425570/apps/"
+    },
+    {
+      "id": "lis-jp-store",
+      "url": "https://store.steampowered.com/app/425570/?l=japanese"
+    },
+    {
+      "id": "lis-steam",
+      "url": "https://store.steampowered.com/app/319630/?l=english"
+    },
+    {
+      "id": "lis-text",
+      "url": "https://gredos.usal.es/bitstream/handle/10366/159188/TFG_SergioBarbeitosEsteban.pdf?isAllowed=y&sequence=1#page=21"
+    },
+    {
+      "id": "rem-depot",
+      "url": "https://steamdb.info/depot/1265921/history/"
+    },
+    {
+      "id": "rem-steam",
+      "url": "https://store.steampowered.com/app/1265920/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Life is Strange",
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "lis-steam",
+        "lis-gog"
+      ]
+    },
+    "game_id": "life-is-strange",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

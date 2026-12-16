@@ -1,0 +1,250 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "TalkParam_to_Play_v_event_to_Wwise_media_id",
+      "locales": {
+        "en-US": {
+          "paths": [
+            "sd/enus/npc015.bnk"
+          ],
+          "scope": "arena_example"
+        },
+        "ja-JP": {
+          "evidence": {
+            "confidence": "community_reported",
+            "sources": [
+              "ac6-jp-bank"
+            ]
+          },
+          "paths": [
+            "sd/ja/npc018.bnk"
+          ],
+          "scope": "example"
+        }
+      },
+      "localized_event_metadata": {
+        "en-US": "sound/enus/additionaleventinfo.moaeibnd.dcx",
+        "ja-JP": "sound/ja/additionaleventinfo.moaeibnd.dcx"
+      }
+    }
+  },
+  "build_identity": {
+    "asset_root": "Game",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game/armoredcore6.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1888160"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "sources": [
+          "ac6-publisher"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "assets.audio_voice": [
+        "ac6-dict",
+        "ac6-arena"
+      ],
+      "assets.text": [
+        "ac6-dict"
+      ],
+      "assets.video_with_audio": [
+        "ac6-depot"
+      ],
+      "build_identity": [
+        "ac6-depot",
+        "ac6-exe"
+      ],
+      "locales": [
+        "ac6-store",
+        "ac6-publisher"
+      ],
+      "mod_injection": [
+        "ac6-store"
+      ],
+      "title": [
+        "ac6-store",
+        "ac6-publisher"
+      ]
+    },
+    "sources": [
+      {
+        "ref": "ac6-store",
+        "url": "https://store.steampowered.com/app/1888160/?l=english"
+      },
+      {
+        "ref": "ac6-publisher",
+        "url": "https://www.bandainamcoent.com/news/armored-core-vi-fires-of-rubicon-available-now"
+      },
+      {
+        "ref": "ac6-depot",
+        "url": "https://steamdb.info/depot/1888161/"
+      },
+      {
+        "ref": "ac6-exe",
+        "url": "https://steamdb.info/depot/1888164/"
+      },
+      {
+        "ref": "ac6-dict",
+        "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/ArmoredCore6Dictionary.txt"
+      },
+      {
+        "ref": "ac6-fmg",
+        "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/AC6/Fmg%20Descriptor%20Registry.json"
+      },
+      {
+        "ref": "ac6-arena",
+        "url": "https://github.com/lugia19/Arena_Tool/blob/master/docs/arena_format.md"
+      },
+      {
+        "ref": "ac6-jp-bank",
+        "url": "https://www.nexusmods.com/armoredcore6firesofrubicon/mods/210?tab=posts"
+      },
+      {
+        "ref": "ac6-manual",
+        "url": "https://www.fromsoftware.jp/manual/armoredcore6/win/start.html"
+      },
+      {
+        "ref": "ac6-switch",
+        "url": "https://digistatement.com/armored-core-6-ac6-fires-of-rubicon-how-to-change-voice-text-language/"
+      },
+      {
+        "ref": "ac6-patch",
+        "url": "https://en.bandainamcoent.eu/armored-core/news/armored-core-vi-fires-of-rubicon-patch-notes-107"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "sources": [
+          "ac6-patch"
+        ]
+      },
+      "id": "movie_playback_requires_enabled_audio_device_before_1_07"
+    }
+  ],
+  "locales": {
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "ac6-manual",
+          "ac6-switch"
+        ]
+      },
+      "independent_text_voice": true,
+      "text": "title_menu_language_text",
+      "voice": "title_menu_language_voice"
+    },
+    "text": [
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "strategy": "not_recommended"
+  },
+  "profile_id": "armored-core-vi-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ac6-arena",
+      "url": "https://github.com/lugia19/Arena_Tool/blob/master/docs/arena_format.md"
+    },
+    {
+      "id": "ac6-depot",
+      "url": "https://steamdb.info/depot/1888161/"
+    },
+    {
+      "id": "ac6-dict",
+      "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/ArmoredCore6Dictionary.txt"
+    },
+    {
+      "id": "ac6-exe",
+      "url": "https://steamdb.info/depot/1888164/"
+    },
+    {
+      "id": "ac6-fmg",
+      "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/AC6/Fmg%20Descriptor%20Registry.json"
+    },
+    {
+      "id": "ac6-jp-bank",
+      "url": "https://www.nexusmods.com/armoredcore6firesofrubicon/mods/210?tab=posts"
+    },
+    {
+      "id": "ac6-manual",
+      "url": "https://www.fromsoftware.jp/manual/armoredcore6/win/start.html"
+    },
+    {
+      "id": "ac6-patch",
+      "url": "https://en.bandainamcoent.eu/armored-core/news/armored-core-vi-fires-of-rubicon-patch-notes-107"
+    },
+    {
+      "id": "ac6-publisher",
+      "url": "https://www.bandainamcoent.com/news/armored-core-vi-fires-of-rubicon-available-now"
+    },
+    {
+      "id": "ac6-store",
+      "url": "https://store.steampowered.com/app/1888160/?l=english"
+    },
+    {
+      "id": "ac6-switch",
+      "url": "https://digistatement.com/armored-core-6-ac6-fires-of-rubicon-how-to-change-voice-text-language/"
+    }
+  ],
+  "title": {
+    "display_name": "Armored Core VI: Fires of Rubicon",
+    "game_id": "armored-core-vi",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

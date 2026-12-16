@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "uno punto cero punto dos",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "tres a uno",
+            "written": "3:1"
+          }
+        ],
+        "rule": "Leave unresolved uses for review."
+      },
+      "id": "es-419-tts-precedence",
+      "source": {
+        "url": "https://www.rae.es/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ene pe ce",
+            "written": "NPC"
+          },
+          {
+            "spoken": "efe be i",
+            "written": "FBI"
+          },
+          {
+            "spoken": "u ese be",
+            "written": "USB"
+          },
+          {
+            "spoken": "doble u",
+            "written": "W"
+          }
+        ],
+        "rule": "Use separate Spanish letter names with spaces. Use distinct be and uve. Doble u is an American variant."
+      },
+      "id": "es-419-tts-letter-names",
+      "source": {
+        "url": "https://www.rae.es/sites/default/files/Principales_novedades_de_la_Ortografia_de_la_lengua_espanola.pdf#page=2"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ipa_example": {
+          "ipa": "/se/",
+          "written": "ce"
+        },
+        "rule": "Use seseante IPA for Spanish aliases. Cross-reference the entry's spoken spelling."
+      },
+      "id": "es-419-tts-seseo",
+      "source": {
+        "url": "https://www.rae.es/dpd/seseo"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "ipa_example": {
+          "ipa": "/ʝ/",
+          "written": "ll"
+        },
+        "rule": "Use broad yeísta IPA for Spanish aliases."
+      },
+      "id": "es-419-tts-yeismo",
+      "source": {
+        "url": "https://www.rae.es/dpd/ye%C3%ADsmo"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "guéimer",
+            "written": "gamer"
+          },
+          {
+            "spoken": "guéimpad",
+            "written": "gamepad"
+          },
+          {
+            "spoken": "pingüino",
+            "written": "pingüino"
+          }
+        ],
+        "rule": "Use the spoken value as a plain-text alias. Retain accent marks for stress, ñ, and gü for a pronounced u before e or i."
+      },
+      "id": "es-419-tts-respell",
+      "source": {
+        "url": "https://www.mdpi.com/2226-471x/9/9/294"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "game over",
+            "written": "game over"
+          }
+        ],
+        "rule": "A retained spelling remains unchanged in display. If the scene requires an audible language switch, retain its source-language words in the dialogue instead of applying the Spanish alias."
+      },
+      "id": "es-419-tts-retained",
+      "source": {
+        "url": "https://www.rae.es/dpd/ayuda/tratamiento-de-los-extranjerismos"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [],
+        "rule": "Evaluate each inferred alias in its sentence with the production voice and timing window. Review added vowels, tricky consonant clusters and stress."
+      },
+      "id": "es-419-tts-timing",
+      "source": {
+        "url": "https://www.mdpi.com/2226-471x/9/9/294"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "field": "language",
+        "interface": "hosted_api",
+        "normalization_documented": "es-MX",
+        "rule": "The field controls text normalization and timestamp alignment. The synthesis voice and accent are independent. Base es uses Spain normalization.",
+        "status": "documented"
+      },
+      "id": "es-419-tts-fish-language",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "field": "normalize",
+        "interface": "hosted_api",
+        "preexpanded_input": false,
+        "rule": "With normalize set to false, the language field affects timestamp alignment only."
+      },
+      "id": "es-419-tts-fish-normalize",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "es-419",
+  "schema": "said.locale.pronunciation.v1"
+}

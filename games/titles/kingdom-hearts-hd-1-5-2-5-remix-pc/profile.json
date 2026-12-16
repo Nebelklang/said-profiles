@@ -1,0 +1,377 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "kh1Format",
+          "kh2Format",
+          "khBbs",
+          "khCreation",
+          "steam-kh"
+        ]
+      },
+      "note": "OpenKH documents the formats by component. Legacy streamed formats and HD remaster replacements must be resolved separately. Per-locale PC stream paths remain open.",
+      "observed_containers": [
+        "KH1/KH2 VAG",
+        "KH2 VAS",
+        "HD SCD"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "examples": [
+            {
+              "component": "Kingdom Hearts II Final Mix",
+              "format": "BAR message archive",
+              "virtual_paths": [
+                "msg/us/sys.bar"
+              ]
+            }
+          ],
+          "format": "Component-specific Kingdom Hearts message assets in PC PKG"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "kh2Files",
+          "kh2Format",
+          "khManager"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "MP4",
+          "paths": [
+            "STEAM/dt/KH1Movie/*.mp4",
+            "STEAM/dt/KHCReSource/BIN/movie/*.mp4",
+            "STEAM/Theater/MOVIE/dt/*.mp4"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "khDep"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-kh",
+        "khDep",
+        "khManager",
+        "launch-kh"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "KINGDOM HEARTS HD 1.5+2.5 ReMIX.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2552430"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Japanese language branch of the Steam release."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "khDetach"
+        ]
+      },
+      "id": "steam-japanese",
+      "locales": {
+        "text": [
+          "ja"
+        ],
+        "voice": [
+          "ja"
+        ]
+      }
+    },
+    {
+      "differences": {
+        "note": "International branch of the Steam release."
+      },
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "khDetach"
+        ]
+      },
+      "id": "steam-international",
+      "locales": {
+        "text": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES"
+        ],
+        "voice": [
+          "en"
+        ]
+      }
+    },
+    {
+      "differences": {
+        "note": "Distinct PC storefront supported by the OpenKH manager. Steam movie paths remain scoped to Steam."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "khEpic",
+          "khManager"
+        ]
+      },
+      "id": "epic-games-store",
+      "store": "epic-games-store"
+    },
+    {
+      "components": [
+        "Kingdom Hearts Final Mix",
+        "Kingdom Hearts Re:Chain of Memories",
+        "Kingdom Hearts II Final Mix",
+        "Kingdom Hearts Birth by Sleep Final Mix",
+        "Kingdom Hearts 358/2 Days HD cutscene compilation",
+        "Kingdom Hearts Re:coded HD cutscene compilation"
+      ],
+      "differences": {
+        "note": "Four playable games plus two HD cutscene compilations. Asset paths and native formats vary by component."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-kh",
+          "khManager"
+        ]
+      },
+      "id": "collection-components"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "khManager",
+        "khCreation"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2552430/?l=english"
+      },
+      {
+        "url": "https://openkh.dev/tool/GUI.ModsManager/"
+      },
+      {
+        "url": "https://openkh.dev/tool/GUI.ModsManager/creatingMods.html"
+      },
+      {
+        "url": "https://openkh.dev/kh2/files.html"
+      },
+      {
+        "url": "https://openkh.dev/kh2/file-type.html"
+      },
+      {
+        "url": "https://openkh.dev/kh1/file-type.html"
+      },
+      {
+        "url": "https://openkh.dev/bbs/file/type/scd.html"
+      },
+      {
+        "url": "https://steamdb.info/depot/2552436/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2552430/KINGDOM_HEARTS_HD_1525_ReMIX/?l=english"
+      },
+      {
+        "url": "https://store.epicgames.com/en-US/p/kingdom-hearts-hd-1-5-2-5-remix"
+      },
+      {
+        "url": "https://steamdb.info/app/2552430/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "khDetach"
+        ]
+      },
+      "id": "japanese-save-branch",
+      "severity": "high",
+      "summary": "The publisher says saves cannot be transferred between the Japanese and International Steam versions."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "khDetach"
+      ]
+    },
+    "independent_text_voice": false,
+    "mechanism": "Steam Properties > General > Language selects Japanese or International build"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-kh"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja"
+    ],
+    "switching": "Steam Properties > General > Language selects Japanese or International build",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "khManager",
+        "khCreation"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "OpenKH Mods Manager for supported legacy components using the extracted PC asset tree"
+  },
+  "profile_id": "kingdom-hearts-hd-1-5-2-5-remix-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+    "game_id": "kingdom-hearts-hd-1-5-2-5-remix",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

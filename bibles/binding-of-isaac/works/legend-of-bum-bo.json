@@ -1,0 +1,187 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-bum-bo",
+      "kind": "character",
+      "source": {
+        "url": "https://www.nicalis.com/games/thelegendofbumbo"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:bum-bo",
+        "label_en": "Bum-bo",
+        "type": "character"
+      },
+      "text_en": "A stolen coin draws the prequel's protagonist into the sewer."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition-legend-of-bum-bo-en",
+      "kind": "voice_edition",
+      "line": "spin-off-games",
+      "locale": "en",
+      "source": {
+        "url": "https://store.steampowered.com/app/1148650/The_Legend_of_BumBo/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice_edition:legend-of-bum-bo-en",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:carla-kihlstedt",
+      "evidence": "source_backed",
+      "id": "voice-legend-of-bum-bo-mom",
+      "kind": "voice_cast",
+      "line": "spin-off-games",
+      "locale": "en",
+      "source": {
+        "url": "https://www.mobygames.com/game/137214/the-legend-of-bum-bo/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:mom",
+        "type": "character"
+      },
+      "voice_edition": "voice_edition:legend-of-bum-bo-en"
+    },
+    {
+      "actor": "actor:viggo-bossi",
+      "evidence": "source_backed",
+      "id": "voice-legend-of-bum-bo-isaac",
+      "kind": "voice_cast",
+      "line": "spin-off-games",
+      "locale": "en",
+      "source": {
+        "url": "https://www.mobygames.com/game/137214/the-legend-of-bum-bo/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:isaac",
+        "type": "character"
+      },
+      "voice_edition": "voice_edition:legend-of-bum-bo-en"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bumbo-prequel",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=The+Legend+of+Bum-Bo&appids=1148650&enddate=1573581638"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:bum-bo",
+        "type": "character"
+      },
+      "text_en": "McMillen places the prequel months before The Binding of Isaac."
+    }
+  ],
+  "layer": {
+    "id": "work-legend-of-bum-bo",
+    "level": "work",
+    "parents": [
+      "continuity-rebirth",
+      "spin-off-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "legend-of-bum-bo"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "continuity-rebirth": {
+        "evidence": "inference",
+        "relation": "before",
+        "source": {
+          "url": "https://store.steampowered.com/news/posts/?appgroupname=The+Legend+of+Bum-Bo&appids=1148650&enddate=1573581638"
+        },
+        "status": "candidate",
+        "work": "rebirth"
+      }
+    },
+    "continuities": [
+      "continuity-rebirth"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "bum-bo-steam",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1148650/The_Legend_of_BumBo/"
+        },
+        "status": "confirmed",
+        "title_en": "Steam launch",
+        "year": 2019
+      },
+      {
+        "evidence": "source_backed",
+        "id": "bum-bo-lost-expansion",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/oldnews/?appgroupname=The+Legend+of+Bum-Bo&appids=1148650&feed=steam_community_announcements&headlines=0"
+        },
+        "status": "confirmed",
+        "title_en": "The Lost Expansion",
+        "year": 2021
+      },
+      {
+        "evidence": "source_backed",
+        "id": "bum-bo-pc-ports",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.nicalis.com/games/thelegendofbumbo"
+        },
+        "status": "confirmed",
+        "title_en": "Nicalis Windows edition",
+        "year": 2022
+      },
+      {
+        "evidence": "source_backed",
+        "id": "bum-bo-console",
+        "platforms": [
+          "Nintendo Switch",
+          "PlayStation 5",
+          "Xbox Series X|S"
+        ],
+        "source": {
+          "url": "https://www.nicalis.com/games/thelegendofbumbo"
+        },
+        "status": "confirmed",
+        "title_en": "Console edition",
+        "year": 2022
+      }
+    ],
+    "evidence": "source_backed",
+    "form": "prequel",
+    "franchises": [
+      "binding-of-isaac"
+    ],
+    "id": "legend-of-bum-bo",
+    "lines": [
+      "spin-off-games"
+    ],
+    "medium": "game",
+    "release_date": "2019-11-12",
+    "release_order": 8,
+    "source": {
+      "url": "https://store.steampowered.com/app/1148650/The_Legend_of_BumBo/"
+    },
+    "status": "confirmed",
+    "title_en": "The Legend of Bum-Bo",
+    "year": 2019
+  }
+}

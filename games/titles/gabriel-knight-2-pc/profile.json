@@ -1,0 +1,447 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "sci-audio-volume",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-depot",
+          "gk2-gog",
+          "sierra-vmd"
+        ]
+      },
+      "locales": {
+        "en": {
+          "paths": [
+            "GK2/RESOURCE.AUD"
+          ]
+        }
+      },
+      "note": "Some spoken performance is part of the FMV, separately inventoried under video_with_audio."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-gog"
+        ]
+      },
+      "mode": "live_action_fmv"
+    },
+    "subtitles": {
+      "addition": "English fan subtitle patch supported by ScummVM.",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-tech",
+          "gk2-sub"
+        ]
+      },
+      "retail_supported": false
+    },
+    "text": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-depot"
+        ]
+      },
+      "resource_index": "GK2/RESMAP.000"
+    },
+    "video_with_audio": {
+      "audio_codec": "sierra-vmd-audio",
+      "containers": [
+        {
+          "format": "sierra-vmd",
+          "paths": [
+            "GK2/MOVIES/*.VMD"
+          ]
+        }
+      ],
+      "embedded_audio": true,
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-depot",
+          "gk2-gog",
+          "sierra-vmd"
+        ]
+      },
+      "format_ref": "sierra-vmd-audio",
+      "path_kind": "glob"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "gk2-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "path_base": "steam_install_root",
+    "required_relative_paths": [
+      "GK2/RESMAP.000",
+      "GK2/RESOURCE.AUD",
+      "GK2/MOVIES/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "496760"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "496761"
+      },
+      {
+        "source": "scummvm-game-id",
+        "value": "sci:gk2"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "GOG runs the original FMV game using ScummVM."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-gog"
+        ]
+      },
+      "id": "gog-scummvm"
+    },
+    {
+      "differences": {
+        "note": "Steam uses a GK2 data directory."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-depot"
+        ]
+      },
+      "id": "steam-content"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "gk2-gog",
+      "gk2-steam",
+      "gk2-depot",
+      "gk2-compat"
+    ],
+    "sources": [
+      {
+        "url": "https://www.scummvm.org/compatibility/2.8.0/sci%3Agk2/"
+      },
+      {
+        "url": "https://steamdb.info/depot/496761/"
+      },
+      {
+        "url": "https://www.gog.com/en/game/gabriel_knight_2_the_beast_within"
+      },
+      {
+        "url": "https://support.gog.com/hc/en-us/articles/214062745-Gabriel-Knight-2-The-Beast-Within"
+      },
+      {
+        "url": "https://store.steampowered.com/app/496760/?l=english"
+      },
+      {
+        "url": "https://lists.scummvm.org/pipermail/scummvm-git-logs/2025-April/111000.html"
+      },
+      {
+        "url": "https://wiki.sierrahelp.com/index.php/Beast_Within:_A_Gabriel_Knight_Mystery_Technical"
+      },
+      {
+        "url": "https://www.ffmpeg.org/doxygen/7.1/vmdaudio_8c.html"
+      },
+      {
+        "ref": "gk2-compat",
+        "url": "https://www.scummvm.org/compatibility/2.8.0/sci%3Agk2/"
+      },
+      {
+        "ref": "gk2-depot",
+        "url": "https://steamdb.info/depot/496761/"
+      },
+      {
+        "ref": "gk2-gog",
+        "url": "https://www.gog.com/en/game/gabriel_knight_2_the_beast_within"
+      },
+      {
+        "ref": "gk2-gog-help",
+        "url": "https://support.gog.com/hc/en-us/articles/214062745-Gabriel-Knight-2-The-Beast-Within"
+      },
+      {
+        "ref": "gk2-steam",
+        "url": "https://store.steampowered.com/app/496760/?l=english"
+      },
+      {
+        "ref": "gk2-sub",
+        "url": "https://lists.scummvm.org/pipermail/scummvm-git-logs/2025-April/111000.html"
+      },
+      {
+        "ref": "gk2-tech",
+        "url": "https://wiki.sierrahelp.com/index.php/Beast_Within:_A_Gabriel_Knight_Mystery_Technical"
+      },
+      {
+        "ref": "sierra-vmd",
+        "url": "https://www.ffmpeg.org/doxygen/7.1/vmdaudio_8c.html"
+      }
+    ]
+  },
+  "format_facts": {
+    "gabriel-knight-2-the-beast-within-1995": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "sci-audio-volume-original-disc",
+              "paths": [
+                "RESOURCE.AUD",
+                "RESOURCE.SFX"
+              ]
+            },
+            {
+              "format": "sci-audio-volume-scummvm-multidisc",
+              "paths": [
+                "RESAUD.00[1-6]",
+                "RESSFX.00[1-6]"
+              ]
+            },
+            {
+              "format": "merged-digital-audio"
+            }
+          ],
+          "locales": {
+            "en": {
+              "source_ids": [
+                "SI-026"
+              ]
+            }
+          },
+          "source_ids": [
+            "SI-003",
+            "SI-004",
+            "SI-005"
+          ]
+        },
+        "lip_face_data": {
+          "source_ids": [
+            "SI-026",
+            "SI-019"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "community-sci-resource-patch-set",
+              "paths": [
+                "PATCHES/"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-007"
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "sci21-resources",
+              "paths": [
+                "RESMAP.000",
+                "RESSCI.000",
+                "RESMAP.00[1-6]",
+                "RESSCI.00[1-6]"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-002",
+            "SI-008"
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "sierra-vmd",
+              "paths": [
+                "MOVIES/*.VMD",
+                "MOVIE/*.VMD",
+                "VMD/*.VMD"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-019",
+            "SI-023",
+            "SI-026"
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "source_ids": [
+          "SI-002"
+        ]
+      },
+      "engine": {
+        "runtime": "scummvm-or-original-sierra-interpreter",
+        "source_ids": [
+          "SI-001"
+        ],
+        "version": "SCI2.1"
+      },
+      "language_switching": {
+        "source_ids": [
+          "SI-002"
+        ]
+      },
+      "sources": [
+        "https://doxygen.scummvm.org/d4/d72/class_sci_1_1_v_m_d_player.html",
+        "https://github.com/scummvm/scummvm/blob/master/engines/sci/detection.cpp",
+        "https://github.com/scummvm/scummvm/blob/master/engines/sci/engine/message.cpp",
+        "https://scicompanion.com/Documentation/overview.html",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/detection_tables.h",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/resource/resource.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/resource/resource_audio.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sci.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sound/audio32.cpp",
+        "https://www.ffmpeg.org/general.html",
+        "https://www.gog.com/en/game/gabriel_knight_2_the_beast_within",
+        "https://www.scummvm.org/compatibility/2026.4.0/sci:gk2/"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:sci"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk2-gog",
+          "gk2-depot",
+          "sierra-vmd"
+        ]
+      },
+      "id": "fmv-voice",
+      "summary": "Inventory VMD audio with the video timeline as well as standalone audio resources."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "gk2-gog",
+        "gk2-steam",
+        "gk2-gog-help"
+      ]
+    },
+    "switching": "GOG support documents choosing an available language installer. English is listed for this GOG product.",
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "gk2-sub",
+        "gk2-tech"
+      ]
+    },
+    "note": "Use the title-specific subtitle patch route for a compatible runtime.",
+    "strategy": "scummvm_gk2_subtitle_patch_on_copy"
+  },
+  "profile_id": "gabriel-knight-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "gk2-compat",
+      "url": "https://www.scummvm.org/compatibility/2.8.0/sci%3Agk2/"
+    },
+    {
+      "id": "gk2-depot",
+      "url": "https://steamdb.info/depot/496761/"
+    },
+    {
+      "id": "gk2-gog",
+      "url": "https://www.gog.com/en/game/gabriel_knight_2_the_beast_within"
+    },
+    {
+      "id": "gk2-gog-help",
+      "url": "https://support.gog.com/hc/en-us/articles/214062745-Gabriel-Knight-2-The-Beast-Within"
+    },
+    {
+      "id": "gk2-steam",
+      "url": "https://store.steampowered.com/app/496760/?l=english"
+    },
+    {
+      "id": "gk2-sub",
+      "url": "https://lists.scummvm.org/pipermail/scummvm-git-logs/2025-April/111000.html"
+    },
+    {
+      "id": "gk2-tech",
+      "url": "https://wiki.sierrahelp.com/index.php/Beast_Within:_A_Gabriel_Knight_Mystery_Technical"
+    },
+    {
+      "id": "sierra-vmd",
+      "url": "https://www.ffmpeg.org/doxygen/7.1/vmdaudio_8c.html"
+    }
+  ],
+  "title": {
+    "display_name": "The Beast Within: A Gabriel Knight Mystery",
+    "game_id": "gabriel-knight-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1995,
+    "stores": [
+      "gog",
+      "steam"
+    ]
+  }
+}

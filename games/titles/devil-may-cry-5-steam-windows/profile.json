@@ -1,0 +1,816 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Virtual bank or package path and language suffix, plus Wwise event and media-source IDs. The WEL event-list resources are a candidate bridge for binding.",
+      "bank_header_versions_reported": [
+        125
+      ],
+      "codec_hint": "The Wwise project author reports using Wwise Vorbis. Confirm the original format of each voice payload.",
+      "container_family": "wwise",
+      "event_list_example": "natives/x64/sound/resource/snd_eventlist/el_dialog/snd_mission00_dialog.wel.11",
+      "event_list_paths": [
+        "natives/x64/sound/resource/snd_eventlist/**/*.wel.11"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dmc-list",
+          "dmc-sound",
+          "dmc-vorbis",
+          "wwiser"
+        ],
+        "source_refs": [
+          "paths-dmc5"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-dmc5"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "en": {
+          "container": "wwise-bnk-pck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "dmc-list"
+            ]
+          },
+          "path_suffix_token": "en",
+          "paths": [
+            "natives/x64/sound/wwise/*.bnk.2.x64.en",
+            "natives/x64/sound/wwise/*.pck.3.x64.en",
+            "natives/x64/streaming/sound/wwise/*.pck.3.x64.en"
+          ]
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        },
+        "ja-JP": {
+          "container": "wwise-bnk-pck",
+          "evidence": {
+            "confidence": "community_reported",
+            "evidence": "source_backed",
+            "source": [
+              "dmc-list"
+            ]
+          },
+          "paths": [
+            "natives/x64/sound/wwise/*.bnk.2.x64.ja",
+            "natives/x64/sound/wwise/*.pck.3.x64.ja",
+            "natives/x64/streaming/sound/wwise/*.pck.3.x64.ja"
+          ]
+        }
+      },
+      "path_groups": [
+        {
+          "directory": "natives/x64/sound/wwise",
+          "filename_suffix": ".bnk.2.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/x64/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/x64/streaming/sound/wwise",
+          "filename_suffix": ".pck.3.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist-and-mot",
+          "paths": [
+            "natives/x64/animation/enemy/em0000/motlist/em0000_facial.motlist.85",
+            "natives/x64/menu/gallery/facial/pl0000_11.mot.65"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dmc-list",
+          "reasy"
+        ],
+        "source_refs": [
+          "paths-dmc5"
+        ],
+        "status": "source_supported"
+      },
+      "other_scene_motion_candidates": [
+        "natives/x64/event/**/*.motlist.85"
+      ],
+      "paths": [
+        "natives/x64/menu/gallery/facial/*.mot.65"
+      ],
+      "supported": true,
+      "supported_scope": "Facial motion resources are documented by their paths. Speech-specific binding remains open."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "encoding": "utf-16le",
+          "format": "re-engine-gmsg",
+          "paths": [
+            "natives/x64/message/cutscene*.msg.14",
+            "natives/x64/message/additional_cutscene*.msg.14"
+          ]
+        }
+      ],
+      "evidence": {
+        "source": [
+          "dmc-list",
+          "msg-layout",
+          "msg-strings",
+          "dmc-steam"
+        ],
+        "source_refs": [
+          "paths-dmc5"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "addressing": "Entry GUID or name with the table's language ID.",
+      "containers": [
+        {
+          "encoding": "utf-16le",
+          "format": "re-engine-gmsg",
+          "paths": [
+            "natives/x64/message/*.msg.14"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dmc-list",
+          "msg-layout",
+          "msg-strings"
+        ],
+        "source_refs": [
+          "paths-dmc5"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "quicktime-mov",
+          "paths": [
+            "natives/x64/movie/",
+            "natives/x64/streaming/movie/",
+            "natives/x64/event/mission64/m64_000/history_of_dmc_movie.mov.1.x64"
+          ],
+          "resource_suffixes": [
+            ".mov.1",
+            ".mov.1.x64"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dmc-list",
+          "mov-handler",
+          "qt-spec"
+        ],
+        "source_refs": [
+          "paths-dmc5"
+        ],
+        "status": "source_supported"
+      },
+      "optional_dlc": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": [
+            "dmc-movies"
+          ]
+        },
+        "steam_app_id": "941952",
+        "voice_locales": [
+          "ja-JP"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "dmc-steam",
+        "dmc-branch",
+        "dmc-content",
+        "dmc-exe"
+      ],
+      "source_refs": [
+        "steam-601150",
+        "paths-dmc5"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-dmc5",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "DevilMayCry5.exe",
+      "re_chunk_000.pak"
+    ],
+    "size_observations": [
+      {
+        "depot_id": "601151",
+        "path": "re_chunk_000.pak",
+        "reported_size": "31.15 GiB"
+      },
+      {
+        "depot_id": "601152",
+        "path": "DevilMayCry5.exe",
+        "reported_size": "130.50 MiB"
+      },
+      {
+        "depot_id": "601151",
+        "path": "re_chunk_000.pak.patch_008.pak",
+        "reported_size": "176.30 MiB"
+      }
+    ],
+    "structure_hashes": [
+      {
+        "kind": "relative_tree_manifest_sha256",
+        "note": "Capture relative paths and exact byte counts from a legal local install."
+      }
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "601150"
+      },
+      {
+        "source": "steam-public-build-id",
+        "value": "24901913"
+      },
+      {
+        "source": "steam-depot-601151-manifest-id",
+        "value": "7720053908610938491"
+      },
+      {
+        "source": "steam-depot-601152-manifest-id",
+        "value": "8627312034706131555"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/601150/?l=english&cc=us"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/DMC5_STM_Release.list"
+      },
+      {
+        "url": "https://steamcommunity.com/app/601150/discussions/0/1839063537789550470/"
+      },
+      {
+        "url": "https://gamefaqs.gamespot.com/ps4/428087-devil-may-cry-5/answers/557523-why-cant-i-change-the-voice-over"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "dmc-content",
+          "dmc-translation"
+        ]
+      },
+      "id": "patch-name-collision",
+      "severity": "high",
+      "summary": "A localization mod author reports a conflict when an older mod used patch 008 and the title update introduced that filename."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "dmc-movies",
+          "dmc-list"
+        ]
+      },
+      "id": "fixed-movie-voice",
+      "severity": "medium",
+      "summary": "The optional live-action cutscenes have Japanese voice audio."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source": [
+        "dmc-options",
+        "dmc-translation"
+      ],
+      "source_refs": [
+        "dmc5-capcom-faq",
+        "dmc5-voice-menu"
+      ],
+      "status": "source_supported"
+    },
+    "independent_text_voice": true,
+    "interface_and_subtitle_locales": [
+      "en",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "ru-RU",
+      "pl-PL",
+      "pt-BR",
+      "zh-Hant",
+      "zh-Hans",
+      "ko-KR",
+      "ja-JP"
+    ],
+    "locale_evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "dmc-steam",
+        "dmc-faq"
+      ]
+    },
+    "mechanism": "title_options_language_for_subtitles_and_voice",
+    "text_setting": "Subtitles Language",
+    "voice_locales": [
+      "en",
+      "ja-JP"
+    ],
+    "voice_setting": "Voice Language"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-601150"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "switching": "main_menu_options_language_voice_language",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "archive_lookup": {
+      "evidence": {
+        "source": [
+          "pak-order"
+        ]
+      },
+      "highest_first": [
+        "Main numbered patches",
+        "Other base archives",
+        "Other archive patches",
+        "Main base archives"
+      ],
+      "mode": "REasy legacy reverse model",
+      "within_band": "Other base archives use earlier mounts first in this model. The other bands use later mounts first."
+    },
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-601150"
+      ],
+      "status": "inference"
+    },
+    "non_destructive": null,
+    "note": "Steam lists online play features for DMC5. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "packaging": {
+    "evidence": {
+      "source": [
+        "dmc-content",
+        "dmc-list",
+        "pak-order"
+      ]
+    },
+    "virtual_root": "natives/x64/"
+  },
+  "profile_id": "devil-may-cry-5-steam-windows",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-sound",
+          "dmc-vorbis",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-sound",
+          "dmc-vorbis",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-sound",
+          "dmc-vorbis",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Tool support exists for rebuilding supported banks/packages. No equivalent structure and playback receipt for this build.",
+        "source": [
+          "dmc-sound",
+          "dmc-vorbis",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-sound",
+          "dmc-vorbis",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "reasy"
+        ],
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-content",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-content",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-content",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Patch-writer support exists. Equivalent archive structure and lookup in the target executable remain untested.",
+        "source": [
+          "dmc-content",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-content",
+          "content-editor"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "The converter can serialize edited tables. No structural comparison and runtime receipt for the target build.",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "dmc-movies",
+          "mov-handler"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "dmc-movies",
+          "mov-handler"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "dmc-movies",
+          "mov-handler"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "dmc-movies",
+          "mov-handler"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "dmc-list",
+          "dmc-movies",
+          "mov-handler"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "archive-layout",
+      "url": "https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files"
+    },
+    {
+      "id": "content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "dmc-branch",
+      "url": "https://steamdb.info/app/601150/depots/"
+    },
+    {
+      "id": "dmc-content",
+      "url": "https://steamdb.info/depot/601151/manifests/"
+    },
+    {
+      "id": "dmc-exe",
+      "url": "https://steamdb.info/depot/601152/"
+    },
+    {
+      "id": "dmc-faq",
+      "url": "https://steamcommunity.com/app/601150/discussions/0/1839063537789550470/"
+    },
+    {
+      "id": "dmc-movies",
+      "url": "https://store.steampowered.com/app/941952/Devil_May_Cry_5__Live_Action_Cutscenes/?l=english"
+    },
+    {
+      "id": "dmc-options",
+      "url": "https://dmc-gh.com/dmc5/data/options.html"
+    },
+    {
+      "id": "dmc-release",
+      "url": "https://www.capcom.co.jp/ir/english/news/html/e191219.html"
+    },
+    {
+      "id": "dmc-sound",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/dmc5_profile.py#L24"
+    },
+    {
+      "id": "dmc-steam",
+      "url": "https://store.steampowered.com/app/601150/devil-may-cry-5?l=english"
+    },
+    {
+      "id": "dmc-translation",
+      "url": "https://tomeocam.vn/game/devil-may-cry-5/"
+    },
+    {
+      "id": "dmc-vorbis",
+      "url": "https://www.nexusmods.com/devilmaycry5/mods/4845?tab=description"
+    },
+    {
+      "id": "fluffy",
+      "url": "https://www.fluffyquack.com/"
+    },
+    {
+      "id": "mov-handler",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/mov/mov_handler.py#L10"
+    },
+    {
+      "id": "msg-converter",
+      "url": "https://github.com/dtlnor/REMSG_Converter"
+    },
+    {
+      "id": "msg-layout",
+      "url": "https://github.com/dtlnor/REMSG_Converter/blob/4289554cd0bdd8eba8c61fa0addbcbe9726a7c0f/src/REMSG.py"
+    },
+    {
+      "id": "msg-strings",
+      "url": "https://github.com/dtlnor/REMSG_Converter/blob/4289554cd0bdd8eba8c61fa0addbcbe9726a7c0f/src/REWString.py#L67"
+    },
+    {
+      "id": "pak-order",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/pak/resolution.py#L60"
+    },
+    {
+      "id": "qt-spec",
+      "url": "https://developer.apple.com/documentation/quicktime-file-format"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "reframework",
+      "url": "https://github.com/praydog/REFramework"
+    },
+    {
+      "id": "wwise-media",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/sound_media.py"
+    },
+    {
+      "id": "wwiser",
+      "url": "https://github.com/bnnm/wwiser/blob/master/doc/WWISER.md"
+    },
+    {
+      "id": "dmc5-capcom-faq",
+      "url": "https://steamcommunity.com/app/601150/discussions/0/1839063537789550470/"
+    },
+    {
+      "id": "dmc5-voice-menu",
+      "url": "https://gamefaqs.gamespot.com/ps4/428087-devil-may-cry-5/answers/557523-why-cant-i-change-the-voice-over"
+    },
+    {
+      "id": "paths-dmc5",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/DMC5_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "steam-601150",
+      "url": "https://store.steampowered.com/app/601150/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Devil May Cry 5",
+    "distribution": "steam",
+    "edition": "Steam base game; Live Action Cutscenes noted as optional DLC",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "dmc-release",
+        "dmc-steam",
+        "dmc-movies"
+      ]
+    },
+    "game_id": "devil-may-cry-5",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

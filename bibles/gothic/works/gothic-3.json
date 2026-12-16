@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "gothic-3-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "39500",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-gothic-3-steam-39500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "gothic-3"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/39500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-gothic-3-steam-39500",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gothic-3-fact-king",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gothic-3"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/39500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "king",
+        "type": "term"
+      },
+      "text_en": "Rhobar defends Vengard with his remaining men."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gothic-3-fact-south",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gothic-3"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/39500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "south",
+        "type": "term"
+      },
+      "text_en": "The southern Hashishin cooperate with the orcs."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "gothic-3-fact-rumour",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "gothic-3"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/39500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rumour",
+        "type": "term"
+      },
+      "text_en": "Word spreads that the hero from Khorinis is approaching the mainland."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "gothic-3",
+    "level": "work",
+    "parents": [
+      "gothic-3-setting",
+      "gothic-3-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/39500/?l=german"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "gothic-3-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "gothic-3-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/39500/"
+        },
+        "status": "confirmed",
+        "title_en": "Gothic 3 Classic (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "gothic"
+    ],
+    "id": "gothic-3",
+    "lines": [
+      "gothic-3-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/39500/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/39500/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Gothic 3 Classic",
+    "year": 2006
+  }
+}

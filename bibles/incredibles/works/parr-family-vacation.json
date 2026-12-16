@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "parr-family-vacation-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "818330",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-parr-family-vacation-steam-818330",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "parr-family-vacation"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/818330/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-parr-family-vacation-steam-818330",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "parr-family-vacation-fact-pack",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "parr-family-vacation"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/818330/LEGO_The_Incredibles_Parr_Family_Vacation_Character_Pack/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "pack",
+        "type": "term"
+      },
+      "text_en": "This character pack requires LEGO The Incredibles."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "parr-family-vacation-fact-lucius",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "parr-family-vacation"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/818330/LEGO_The_Incredibles_Parr_Family_Vacation_Character_Pack/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lucius",
+        "type": "term"
+      },
+      "text_en": "The vacation roster includes Lucius Best alongside the Parr family."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "parr-family-vacation",
+    "level": "work",
+    "parents": [
+      "parr-family-vacation-setting",
+      "parr-family-vacation-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/818330/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "parr-family-vacation-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "parr-family-vacation-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/818330/"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO The Incredibles: Parr Family Vacation Character Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "incredibles"
+    ],
+    "id": "parr-family-vacation",
+    "lines": [
+      "parr-family-vacation-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/818330/"
+        }
+      }
+    ],
+    "parent_work": "lego-incredibles",
+    "source": {
+      "url": "https://store.steampowered.com/app/818330/"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO The Incredibles: Parr Family Vacation Character Pack",
+    "work_type": "character_pack",
+    "year": 2018
+  }
+}

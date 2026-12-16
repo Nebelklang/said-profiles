@@ -1,0 +1,348 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-sf6"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-sf6"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        }
+      },
+      "path_groups": [
+        {
+          "directory": "natives/stm/product/sound/wwise",
+          "filename_suffix": ".sbnk.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/product/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/product/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/product/animation/esf/esf000/v00/motionlist/facial/esf000v00_basic.motlist.653"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-sf6"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/product/message/cmn/001/dialog/dialogmessage.msg.21"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-sf6"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            21
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/product/message/cmn/**/*.msg.21",
+            "natives/stm/product/message/ui/uidialogmessage.msg.21"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-sf6"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "paths": [
+            "natives/stm/product/event/cmn/movie/*.mov.1*",
+            "natives/stm/product/event/cutscene/**/movie/resource/*.mov.1*"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-sf6"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1364780",
+        "paths-sf6"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-sf6",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1364780"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "SF6_STM_Release"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1364780/?l=english&cc=us"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/SF6_STM_Release.list"
+      },
+      {
+        "url": "https://steamcommunity.com/app/1364780/discussions/0/3809531058944817568/"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source_refs": [
+        "sf6-language-report"
+      ],
+      "status": "source_supported"
+    },
+    "independent_text_voice": true,
+    "mechanism": "options_language_with_mode_specific_voice_and_custom_per_character"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1364780"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "ja",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419"
+    ],
+    "switching": "options_language_with_mode_specific_voice_and_custom_per_character",
+    "text": [
+      "en",
+      "ja",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "pt-BR",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-1364780"
+      ],
+      "status": "inference"
+    },
+    "non_destructive": null,
+    "note": "Steam advertises online play for this title. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "street-fighter-6-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "paths-sf6",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/SF6_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "sf6-language-report",
+      "url": "https://steamcommunity.com/app/1364780/discussions/0/3809531058944817568/"
+    },
+    {
+      "id": "steam-1364780",
+      "url": "https://store.steampowered.com/app/1364780/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Street Fighter 6",
+    "game_id": "street-fighter-6",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "tyranny-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "362960",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-tyranny-steam-362960",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "tyranny"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/362960/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-tyranny-steam-362960",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tyranny-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tyranny"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/362960/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The ruler has already won when the story begins."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tyranny-fact-position",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tyranny"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/362960/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "position",
+        "type": "term"
+      },
+      "text_en": "The protagonist is a powerful official in occupied territory."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tyranny-fact-agency",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tyranny"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/362960/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "agency",
+        "type": "term"
+      },
+      "text_en": "The official can uphold the new order or seek change from within."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "tyranny",
+    "level": "work",
+    "parents": [
+      "tyranny-setting",
+      "tyranny-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/362960/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "tyranny-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "tyranny-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/362960/"
+        },
+        "status": "confirmed",
+        "title_en": "Tyranny (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "tyranny"
+    ],
+    "id": "tyranny",
+    "lines": [
+      "tyranny-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/362960/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/362960/"
+    },
+    "status": "confirmed",
+    "title_en": "Tyranny",
+    "year": 2016
+  }
+}

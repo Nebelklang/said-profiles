@@ -1,0 +1,636 @@
+{
+  "assets": {
+    "audio_voice": {
+      "bank_index": "r2/sound/general.mbnk",
+      "codec_evidence": {
+        "coverage": "RSX advertises Bink Audio extraction for Titanfall 2. Bank-wide coverage and per-stream channel layouts remain unresolved.",
+        "evidence": {
+          "claim": "source-supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "tf2-rsx"
+          ]
+        },
+        "examples": [
+          "Bink Audio"
+        ]
+      },
+      "common_streams": [
+        "r2/sound/general_stream.mstr",
+        "r2/sound/general_stream_patch_*.mstr"
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "tf2-base",
+          "tf2-app",
+          "tf2-miles"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "miles-mstr",
+          "depot_id": 1237974,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1237974"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_german.mstr",
+            "r2/sound/general_german_patch_*.mstr"
+          ]
+        },
+        "en": {
+          "container": "miles-mstr",
+          "depot_id": 1237972,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-en"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_english.mstr",
+            "r2/sound/general_english_patch_*.mstr"
+          ]
+        },
+        "es-419": {
+          "container": "miles-mstr",
+          "depot_id": 1237979,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1237979"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_mspanish.mstr",
+            "r2/sound/general_mspanish_patch_*.mstr"
+          ]
+        },
+        "es-ES": {
+          "container": "miles-mstr",
+          "depot_id": 1237976,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1237976"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_spanish.mstr",
+            "r2/sound/general_spanish_patch_*.mstr"
+          ]
+        },
+        "fr": {
+          "container": "miles-mstr",
+          "depot_id": 1237973,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1237973"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_french.mstr",
+            "r2/sound/general_french_patch_*.mstr"
+          ]
+        },
+        "it": {
+          "container": "miles-mstr",
+          "depot_id": 1237975,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1237975"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_italian.mstr",
+            "r2/sound/general_italian_patch_*.mstr"
+          ]
+        },
+        "ja": {
+          "container": "miles-mstr",
+          "depot_id": 1238106,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1238106"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_japanese.mstr",
+            "r2/sound/general_japanese_patch_*.mstr"
+          ]
+        },
+        "pl": {
+          "container": "miles-mstr",
+          "depot_id": 1237977,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1237977"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_polish.mstr",
+            "r2/sound/general_polish_patch_*.mstr"
+          ]
+        },
+        "pt-BR": {
+          "container": "miles-mstr",
+          "depot_id": 1238107,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1238107"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_portuguese.mstr",
+            "r2/sound/general_portuguese_patch_*.mstr"
+          ]
+        },
+        "ru": {
+          "container": "miles-mstr",
+          "depot_id": 1237978,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1237978"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_russian.mstr",
+            "r2/sound/general_russian_patch_*.mstr"
+          ]
+        },
+        "zh-Hant": {
+          "container": "miles-mstr",
+          "depot_id": 1238108,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "tf2-1238108"
+            ]
+          },
+          "paths": [
+            "r2/sound/general_tchinese.mstr",
+            "r2/sound/general_tchinese_patch_*.mstr"
+          ]
+        }
+      }
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "format": "respawn-vpk-localization-tokens",
+          "member_paths": [
+            "resource/r1_english.txt"
+          ],
+          "paths": [
+            "vpk/englishclient_frontend.bsp.pak000_dir.vpk"
+          ]
+        },
+        {
+          "format": "video-caption-txt",
+          "paths": [
+            "r2/media/meet_*_captions.txt"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "tf2-text-tool",
+          "tf2-base"
+        ]
+      },
+      "scope": "English campaign and menu token table; separate video caption examples. Per-language cue timing coverage is unresolved."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "respawn-vpk-localization-tokens",
+          "member_paths": [
+            "resource/r1_english.txt"
+          ],
+          "paths": [
+            "vpk/englishclient_frontend.bsp.pak000_dir.vpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "tf2-text-tool"
+        ]
+      },
+      "supporting_data_chunk": "vpk/client_frontend.bsp.pak000_000.vpk"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-video",
+          "paths": [
+            "r2/media/menu_act01.bik",
+            "r2/media/meet_*.bik",
+            "r2/media/legal_*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "tf2-base",
+          "bink-doc"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      1237971
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "tf2-base",
+        "tf2-app"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Titanfall2.exe",
+      "r2/sound/general.mbnk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1237970"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "EA released the Windows PC version through Origin in 2016. Regional EA app depot parity and current language options are unresolved."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tf2-release"
+        ]
+      },
+      "id": "ea-origin-pc"
+    },
+    {
+      "differences": {
+        "note": "Xbox One and PlayStation 4 launch editions are outside the PC path inventory."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tf2-release"
+        ]
+      },
+      "id": "console-ports"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237973/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237974/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237975/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237976/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237977/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237978/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237979/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1238106/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1238107/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1238108/"
+      },
+      {
+        "url": "https://steamdb.info/app/1237970/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237971/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1237972/"
+      },
+      {
+        "url": "https://github.com/CoDWaW/MilesTools"
+      },
+      {
+        "url": "https://docs.northstar.tf/Modding/guides/keyvalue/localisation/"
+      },
+      {
+        "url": "https://news.ea.com/press-releases/press-releases-details/2016/Standby-for-Titanfall-2-on-October-28/default.aspx"
+      },
+      {
+        "url": "https://github.com/r-ex/rsx/releases"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1237970/?l=english"
+      },
+      {
+        "url": "https://github.com/ArtisticRoomba/Titanfall-2-General-Text-Modding-Guide"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source",
+    "middleware:miles",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tf2-store",
+          "tf2-app",
+          "tf2-1238107"
+        ]
+      },
+      "id": "portuguese-package-mismatch",
+      "summary": "Steam's store labels Portuguese as Portugal. The inspected localized bank is under the Brazilian Portuguese depot."
+    },
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tf2-base"
+        ]
+      },
+      "id": "patch-stream-pairs",
+      "summary": "The public file list shows a common MBNK and localized base and patch MSTR files."
+    }
+  ],
+  "locales": {
+    "additional_stream_depot_locales": {
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tf2-app"
+        ]
+      },
+      "locales": [
+        "ja",
+        "pt-BR"
+      ],
+      "note": "Steam depot metadata identifies Japanese and Brazilian Portuguese stream files. Selectable availability and campaign coverage are unresolved."
+    },
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "tf2-store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "tf2-northstar"
+        ]
+      },
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "pl",
+      "pt-PT",
+      "ru",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "pl",
+      "pt-PT",
+      "ru",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "tf2-store",
+        "tf2-northstar"
+      ]
+    },
+    "non_destructive": null,
+    "reason": "Use the profile for read-only offline campaign localization research. The third-party Northstar localization manifest documents its own mods, with base-campaign replacement still unverified.",
+    "scope": "offline_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "titanfall-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink-doc",
+      "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+    },
+    {
+      "id": "tf2-1237973",
+      "url": "https://steamdb.info/depot/1237973/"
+    },
+    {
+      "id": "tf2-1237974",
+      "url": "https://steamdb.info/depot/1237974/"
+    },
+    {
+      "id": "tf2-1237975",
+      "url": "https://steamdb.info/depot/1237975/"
+    },
+    {
+      "id": "tf2-1237976",
+      "url": "https://steamdb.info/depot/1237976/"
+    },
+    {
+      "id": "tf2-1237977",
+      "url": "https://steamdb.info/depot/1237977/"
+    },
+    {
+      "id": "tf2-1237978",
+      "url": "https://steamdb.info/depot/1237978/"
+    },
+    {
+      "id": "tf2-1237979",
+      "url": "https://steamdb.info/depot/1237979/"
+    },
+    {
+      "id": "tf2-1238106",
+      "url": "https://steamdb.info/depot/1238106/"
+    },
+    {
+      "id": "tf2-1238107",
+      "url": "https://steamdb.info/depot/1238107/"
+    },
+    {
+      "id": "tf2-1238108",
+      "url": "https://steamdb.info/depot/1238108/"
+    },
+    {
+      "id": "tf2-app",
+      "url": "https://steamdb.info/app/1237970/depots/"
+    },
+    {
+      "id": "tf2-base",
+      "url": "https://steamdb.info/depot/1237971/"
+    },
+    {
+      "id": "tf2-en",
+      "url": "https://steamdb.info/depot/1237972/"
+    },
+    {
+      "id": "tf2-miles",
+      "url": "https://github.com/CoDWaW/MilesTools"
+    },
+    {
+      "id": "tf2-northstar",
+      "url": "https://docs.northstar.tf/Modding/guides/keyvalue/localisation/"
+    },
+    {
+      "id": "tf2-release",
+      "url": "https://news.ea.com/press-releases/press-releases-details/2016/Standby-for-Titanfall-2-on-October-28/default.aspx"
+    },
+    {
+      "id": "tf2-rsx",
+      "url": "https://github.com/r-ex/rsx/releases"
+    },
+    {
+      "id": "tf2-store",
+      "url": "https://store.steampowered.com/app/1237970/?l=english"
+    },
+    {
+      "id": "tf2-text-tool",
+      "url": "https://github.com/ArtisticRoomba/Titanfall-2-General-Text-Modding-Guide"
+    }
+  ],
+  "title": {
+    "display_name": "Titanfall 2",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "tf2-store",
+        "tf2-release"
+      ]
+    },
+    "game_id": "titanfall-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

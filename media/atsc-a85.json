@@ -1,0 +1,77 @@
+{
+  "category": "loudness_measurement",
+  "facts": {
+    "fields": {
+      "delivery": "ATSC digital TV",
+      "long_form": {
+        "method": "BS.1770-1 + dialogue gating",
+        "metric": "integrated dialogue loudness"
+      },
+      "max_true_peak_dbtp": -2,
+      "measurement_tolerance_db_approx": 2,
+      "metadata": "dialnorm or equivalent measured loudness metadata",
+      "short_form": {
+        "method": "BS.1770-3 or later",
+        "metric": "full-program integrated loudness"
+      },
+      "streaming_only_target_range_lkfs_if_unspecified": [
+        -27,
+        -23
+      ],
+      "target_lkfs_without_metadata_if_unspecified": -24,
+      "true_peak_measurement_tolerance_db_approx": 0.5
+    },
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "exchange-target",
+        "sources": [
+          "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07-Annex-M.pdf"
+        ],
+        "value": {
+          "target_lkfs": -24
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "exchange-tolerance",
+        "sources": [
+          "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07-Annex-M.pdf"
+        ],
+        "value": {
+          "measurement_tolerance_db": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "peak",
+        "sources": [
+          "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf"
+        ],
+        "value": {
+          "ceiling_dbtp": -2,
+          "measurement_tolerance_db": 0.5
+        }
+      }
+    ],
+    "time_base": {
+      "window": "entire composite mix"
+    },
+    "timing_unit": "seconds"
+  },
+  "format_id": "atsc-a85",
+  "name": "ATSC A/85 television and streaming loudness",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://www.atsc.org/atsc-documents/a85-techniques-for-establishing-and-maintaining-audio-loudness-for-digital-television/",
+    "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07-Annex-M.pdf",
+    "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf",
+    "https://professional.dolby.com/support/dolbys-speech-gating-reference-code/",
+    "https://www.ffmpeg.org/doxygen/trunk/f__ebur128_8c_source.html"
+  ],
+  "spec": {
+    "owner": "ATSC",
+    "url": "https://www.atsc.org/wp-content/uploads/2026/07/A85-2026-07.pdf",
+    "version": "A/85:2026-07"
+  }
+}

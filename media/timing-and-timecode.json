@@ -1,0 +1,109 @@
+{
+  "category": "timed_text_delivery_rules",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "time-rational",
+        "scope": "Frame rates",
+        "sources": [
+          "https://pub.smpte.org/doc/st12-1/20080207-pub/S012m-1-2008corr.pdf"
+        ],
+        "value": {
+          "example_rationals": [
+            [
+              24000,
+              1001
+            ],
+            [
+              30000,
+              1001
+            ],
+            [
+              60000,
+              1001
+            ]
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "time-drop-labels",
+        "scope": "29.97 drop-frame counting",
+        "sources": [
+          "https://pub.smpte.org/doc/st12-1/20080207-pub/S012m-1-2008corr.pdf"
+        ],
+        "value": {
+          "tenth_minute_example": [],
+          "transition_example": []
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "time-speed-math",
+        "scope": "Synthetic speed-change examples",
+        "sources": [
+          "https://pub.smpte.org/doc/st12-1/20080207-pub/S012m-1-2008corr.pdf"
+        ],
+        "value": {
+          "examples": [
+            {
+              "from_rate": [
+                24,
+                1
+              ],
+              "source_seconds": 100,
+              "target_seconds": 96,
+              "to_rate": [
+                25,
+                1
+              ]
+            },
+            {
+              "from_rate": [
+                24,
+                1
+              ],
+              "source_seconds": 3600,
+              "target_seconds": 3603.6,
+              "to_rate": [
+                24000,
+                1001
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "time-short-gap",
+        "scope": "Frame-based style constraints",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines"
+        ],
+        "value": {
+          "two_frames_at_24_seconds_fraction": [
+            1,
+            12
+          ],
+          "two_frames_at_60_seconds_fraction": [
+            1,
+            30
+          ]
+        }
+      }
+    ]
+  },
+  "format_id": "timing-and-timecode",
+  "name": "Timing and timecode: interpretation and conversion traps",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://help.apple.com/itc/filmspec/en.lproj/static.html",
+    "https://itunespartner.apple.com/tv-movies/support/5385-quality-control-checklists-transactional-movies",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines",
+    "https://pub.smpte.org/doc/st12-1/20080207-pub/S012m-1-2008corr.pdf",
+    "https://videocentral.amazon.com/support/captions-and-subtitles-for-playable-assets?language=en_US",
+    "https://www.rfc-editor.org/rfc/rfc8216",
+    "https://www.w3.org/TR/2018/REC-ttml2-20181108/"
+  ]
+}

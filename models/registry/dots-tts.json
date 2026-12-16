@@ -1,0 +1,172 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 48000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-base"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-mf"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-soar"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "ar",
+            "cs",
+            "de",
+            "el",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "hi",
+            "id",
+            "it",
+            "ja",
+            "ko",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "th",
+            "tr",
+            "uk",
+            "vi",
+            "yue",
+            "zh"
+          ],
+          "scope": "benchmark_subset"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2606.07080"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "dots.tts",
+          "DotsTtsRuntime"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-base"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-mf"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-soar"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "backend": "vLLM-Omni",
+            "first_packet_ms": 85.4,
+            "gpu": "H800",
+            "mode": "plain_text_only",
+            "nfe": 4,
+            "rtf": 0.231,
+            "variant": "mf"
+          },
+          {
+            "backend": "vLLM-Omni",
+            "first_packet_ms": 54.4,
+            "gpu": "H800",
+            "mode": "interleaved_text_only",
+            "nfe": 4,
+            "rtf": 0.245,
+            "variant": "mf"
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2606.07080"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "variants": {
+          "base": {
+            "stage": "pretrained"
+          },
+          "mf": {
+            "stage": "MeanFlow_distillation"
+          },
+          "soar": {
+            "stage": "alignment_post_training"
+          }
+        }
+      },
+      "id": "variants",
+      "source": [
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-base"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-mf"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-soar"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "used_by_documented_path"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-base"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-mf"
+        },
+        {
+          "url": "https://huggingface.co/dots-studio/dots.tts-soar"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "dots-tts",
+  "schema": "said.model.registry.v1"
+}

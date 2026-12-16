@@ -1,0 +1,168 @@
+{
+  "editions": [
+    {
+      "build_identity": {
+        "audio_metadata": "FallGuys_client_game_Data/StreamingAssets/fmodguids",
+        "evidence": {
+          "confidence": "documented_unverified",
+          "source": "fall-depot"
+        },
+        "required_relative_paths": [
+          "FallGuys_client_game.exe",
+          "FallGuys_client_game_Data/StreamingAssets/aa/catalog.bundle"
+        ],
+        "version_markers": [
+          {
+            "source": "steam_app_id",
+            "value": "1097150"
+          },
+          {
+            "depot_id": "1097151",
+            "source": "steam_depot_manifest",
+            "value": "5404972839635283975"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Existing Steam entitlements"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "fall-switch"
+      },
+      "id": "steam-legacy",
+      "stores": [
+        "steam"
+      ]
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "switch",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "fall-switch"
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "fall-depot"
+    },
+    "middleware_scope": "legacy_steam_manifest"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "fall-depot",
+        "url": "https://steamdb.info/depot/1097151/"
+      },
+      {
+        "ref": "fall-eac",
+        "url": "https://www.epicgames.com/help/c-32551467/a13812901?lang=en-US"
+      },
+      {
+        "ref": "fall-epic",
+        "url": "https://store.epicgames.com/p/fall-guys?lang=en-US"
+      },
+      {
+        "ref": "fall-store",
+        "url": "https://store.steampowered.com/app/1097150/"
+      },
+      {
+        "ref": "fall-switch",
+        "url": "https://www.fallguys.com/news/fall-guys-is-going-free-on-june-21-launching-on-playstation-nintendo-switch-xbox-and-the-epic-games-store"
+      },
+      {
+        "ref": "unity-2020",
+        "url": "https://investors.unity.com/news/news-details/2020/Unity-Announces-Third-Quarter-2020-Financial-Results/default.aspx"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "fall-epic"
+    },
+    "store_audio": [
+      "en"
+    ],
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "anti_cheat": "easy-anti-cheat",
+    "evidence": {
+      "source": "fall-eac"
+    },
+    "strategy": "not_recommended"
+  },
+  "profile_id": "fall-guys-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "scope": "offline_structure",
+  "source_references": [
+    {
+      "id": "fall-depot",
+      "url": "https://steamdb.info/depot/1097151/"
+    },
+    {
+      "id": "fall-eac",
+      "url": "https://www.epicgames.com/help/c-32551467/a13812901?lang=en-US"
+    },
+    {
+      "id": "fall-epic",
+      "url": "https://store.epicgames.com/p/fall-guys?lang=en-US"
+    },
+    {
+      "id": "fall-store",
+      "url": "https://store.steampowered.com/app/1097150/"
+    },
+    {
+      "id": "fall-switch",
+      "url": "https://www.fallguys.com/news/fall-guys-is-going-free-on-june-21-launching-on-playstation-nintendo-switch-xbox-and-the-epic-games-store"
+    },
+    {
+      "id": "unity-2020",
+      "url": "https://investors.unity.com/news/news-details/2020/Unity-Announces-Third-Quarter-2020-Financial-Results/default.aspx"
+    }
+  ],
+  "title": {
+    "display_name": "Fall Guys",
+    "game_id": "fall-guys",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "epic-games-store"
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "assets": {
+    "subtitles": {
+      "coverage": "same_as_text",
+      "evidence": {
+        "source": "dave-store"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "dave-depot"
+    },
+    "observed_asset_root": "DaveTheDiver_Data/StreamingAssets/SyncHashed/",
+    "required_relative_paths": [
+      "DaveTheDiver.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1868140"
+      },
+      {
+        "depot_id": "1868141",
+        "source": "steam_depot_manifest",
+        "value": "3410330309292585357"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "switch"
+        ],
+        "supporting_sources": [
+          "dave-nintendo"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "dave-playstation"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "dave-depot",
+        "url": "https://steamdb.info/depot/1868141/"
+      },
+      {
+        "ref": "dave-nintendo",
+        "url": "https://www.nintendo.com/us/store/products/dave-the-diver-switch/"
+      },
+      {
+        "ref": "dave-playstation",
+        "url": "https://www.playstation.com/en-us/games/dave-the-diver/"
+      },
+      {
+        "ref": "dave-store",
+        "url": "https://store.steampowered.com/app/1868140/"
+      },
+      {
+        "ref": "dave-switch",
+        "url": "https://steamdb.info/patchnotes/10764726/"
+      },
+      {
+        "ref": "dave-tts",
+        "url": "https://www.nexusmods.com/davethediver/mods/69?tab=description"
+      },
+      {
+        "ref": "dave-unity",
+        "url": "https://unity.com/resources/dave-diver"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "dave-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "dave-switch"
+      },
+      "text": [
+        "Title menu",
+        "In-game smartphone"
+      ]
+    },
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "th",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "documented_use": "dialogue detection and added speech",
+    "evidence": {
+      "source": "dave-tts"
+    },
+    "strategy": "bepinex_il2cpp_runtime_plugin"
+  },
+  "profile_id": "dave-the-diver-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dave-depot",
+      "url": "https://steamdb.info/depot/1868141/"
+    },
+    {
+      "id": "dave-nintendo",
+      "url": "https://www.nintendo.com/us/store/products/dave-the-diver-switch/"
+    },
+    {
+      "id": "dave-playstation",
+      "url": "https://www.playstation.com/en-us/games/dave-the-diver/"
+    },
+    {
+      "id": "dave-store",
+      "url": "https://store.steampowered.com/app/1868140/"
+    },
+    {
+      "id": "dave-switch",
+      "url": "https://steamdb.info/patchnotes/10764726/"
+    },
+    {
+      "id": "dave-tts",
+      "url": "https://www.nexusmods.com/davethediver/mods/69?tab=description"
+    },
+    {
+      "id": "dave-unity",
+      "url": "https://unity.com/resources/dave-diver"
+    }
+  ],
+  "title": {
+    "display_name": "DAVE THE DIVER",
+    "game_id": "dave-the-diver",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

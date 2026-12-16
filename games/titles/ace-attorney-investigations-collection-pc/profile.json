@@ -1,0 +1,271 @@
+{
+  "assets": {
+    "audio_voice": {
+      "scope": "localized_exclamations"
+    },
+    "text": {
+      "exclude_patterns": [
+        "*_trial_assets_all_*.bundle"
+      ],
+      "format": "unity-addressables-bundle",
+      "name_patterns": [
+        "localization-string-tables-*_assets_all_*.bundle",
+        "gk[12]_scriptmessage_*_assets_all_*.bundle"
+      ],
+      "root": "GK12_Data/StreamingAssets/aa/StandaloneWindows64/",
+      "script_locale_ids": {
+        "de-DE": "ger",
+        "en-US": "eng",
+        "fr-FR": "fre",
+        "ja-JP": "jpn",
+        "ko-KR": "kor",
+        "zh-Hans": "sim",
+        "zh-Hant": "tra"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "unity-addressables-bundle",
+          "paths": [
+            "GK12_Data/StreamingAssets/aa/StandaloneWindows64/gk2_movie_assets_all_5ba48a6c0e2ccc6a0c64870bc858d035.bundle"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "GK12.exe",
+      "UnityPlayer.dll",
+      "GK12_Data/StreamingAssets/aa/catalog.json"
+    ],
+    "runtime": "il2cpp",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2401970"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "2401971"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": null,
+        "platforms": [
+          "pc-windows"
+        ],
+        "stores": [
+          "microsoft-store"
+        ]
+      },
+      "id": "microsoft-store"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "xbox-one",
+          "switch"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claims": {
+      "assets.audio_voice.scope": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-l10n"
+        ]
+      },
+      "assets.text": {
+        "assessment": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-depot",
+          "unity-localization"
+        ]
+      },
+      "assets.video_with_audio.containers": {
+        "assessment": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-depot",
+          "unity-localization"
+        ]
+      },
+      "build_identity": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-depot"
+        ]
+      },
+      "editions": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-faq"
+        ]
+      },
+      "locales": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-store",
+          "aai-languages",
+          "aai-faq",
+          "aai-l10n"
+        ]
+      },
+      "mod_injection.encryption_or_drm.product": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-languages"
+        ]
+      },
+      "mod_injection.strategy": {
+        "assessment": "source_backed",
+        "confidence": "community_reported",
+        "sources": [
+          "aai-sfx"
+        ]
+      },
+      "title": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "aai-store",
+          "aai-depot"
+        ]
+      }
+    },
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "aai-store",
+        "url": "https://store.steampowered.com/app/2401970/"
+      },
+      {
+        "ref": "aai-depot",
+        "url": "https://steamdb.info/depot/2401971/manifests/"
+      },
+      {
+        "ref": "aai-faq",
+        "url": "https://www.capcom-support.com/hc/en-us/articles/15694564174748-Ace-Attorney-Investigations-Collection-Frequently-Asked-Questions-All-Platforms"
+      },
+      {
+        "ref": "aai-languages",
+        "url": "https://store.steampowered.com/api/appdetails?appids=2401970&l=english"
+      },
+      {
+        "ref": "aai-l10n",
+        "url": "https://news.capcomusa.com/2024/09/06/localization-and-technology-or-how-over-a-decade-of-progress-affects-your-localization/"
+      },
+      {
+        "ref": "unity-localization",
+        "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.4/manual/Addressables.html"
+      },
+      {
+        "ref": "aai-sfx",
+        "url": "https://gamebanana.com/sounds/79315"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "independent_text_voice": true,
+      "menu_path": [
+        "Title Screen",
+        "Options",
+        "Language"
+      ]
+    },
+    "text": [
+      "de-DE",
+      "en-US",
+      "fr-FR",
+      "ja-JP",
+      "ko-KR",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de-DE",
+      "en-US",
+      "fr-FR",
+      "ja-JP",
+      "ko-KR",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "product": "The Enigma Protector"
+    },
+    "path": "mods/",
+    "scope": "reported_sfx_override",
+    "strategy": "game_root_mods_folder"
+  },
+  "profile_id": "ace-attorney-investigations-collection-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "aai-depot",
+      "url": "https://steamdb.info/depot/2401971/manifests/"
+    },
+    {
+      "id": "aai-faq",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/15694564174748-Ace-Attorney-Investigations-Collection-Frequently-Asked-Questions-All-Platforms"
+    },
+    {
+      "id": "aai-l10n",
+      "url": "https://news.capcomusa.com/2024/09/06/localization-and-technology-or-how-over-a-decade-of-progress-affects-your-localization/"
+    },
+    {
+      "id": "aai-languages",
+      "url": "https://store.steampowered.com/api/appdetails?appids=2401970&l=english"
+    },
+    {
+      "id": "aai-sfx",
+      "url": "https://gamebanana.com/sounds/79315"
+    },
+    {
+      "id": "aai-store",
+      "url": "https://store.steampowered.com/app/2401970/"
+    },
+    {
+      "id": "ref",
+      "url": "https://reframework.praydog.com/"
+    },
+    {
+      "id": "unity-localization",
+      "url": "https://docs.unity3d.com/Packages/com.unity.localization@1.4/manual/Addressables.html"
+    }
+  ],
+  "title": {
+    "display_name": "Ace Attorney Investigations Collection",
+    "game_id": "ace-attorney-investigations-collection",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "fmod-studio-bank",
+      "evidence": {
+        "source": "cult-depot"
+      },
+      "paths": [
+        "Cult Of The Lamb_Data/StreamingAssets/Dialogue.bank",
+        "Cult Of The Lamb_Data/StreamingAssets/Dialogue.assets.bank",
+        "Cult Of The Lamb_Data/StreamingAssets/Dialogue.streams.bank"
+      ]
+    },
+    "subtitles": {
+      "coverage": "same_as_text",
+      "evidence": {
+        "source": "cult-store"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "mp4",
+          "paths": [
+            "Cult Of The Lamb_Data/StreamingAssets/MMVideoPlayer/Videos/*.mp4"
+          ]
+        }
+      ],
+      "evidence": {
+        "source": "cult-depot"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "cult-depot"
+    },
+    "required_relative_paths": [
+      "Cult Of The Lamb.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1313140"
+      },
+      {
+        "depot_id": "1313141",
+        "source": "steam_depot_manifest",
+        "value": "365538312243648330"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "switch",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "cult-console"
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "cult-bep",
+        "url": "https://thunderstore.io/c/cult-of-the-lamb/p/BepInEx/BepInExPack_CultOfTheLamb/"
+      },
+      {
+        "ref": "cult-console",
+        "url": "https://www.devolverdigital.com/games/cult-of-the-lamb"
+      },
+      {
+        "ref": "cult-depot",
+        "url": "https://steamdb.info/depot/1313141/"
+      },
+      {
+        "ref": "cult-store",
+        "url": "https://store.steampowered.com/app/1313140/"
+      },
+      {
+        "ref": "cult-translation",
+        "url": "https://thunderstore.io/c/cult-of-the-lamb/p/IngoH/BadlyTranslatedCotL/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "cult-store"
+    },
+    "text": [
+      "ar",
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pt-BR",
+      "ru",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": "cult-translation"
+    },
+    "loader_evidence": {
+      "confidence": "documented_unverified",
+      "source": "cult-bep"
+    },
+    "strategy": "bepinex_runtime_language_mod"
+  },
+  "profile_id": "cult-of-the-lamb-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cult-bep",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/BepInEx/BepInExPack_CultOfTheLamb/"
+    },
+    {
+      "id": "cult-console",
+      "url": "https://www.devolverdigital.com/games/cult-of-the-lamb"
+    },
+    {
+      "id": "cult-depot",
+      "url": "https://steamdb.info/depot/1313141/"
+    },
+    {
+      "id": "cult-store",
+      "url": "https://store.steampowered.com/app/1313140/"
+    },
+    {
+      "id": "cult-translation",
+      "url": "https://thunderstore.io/c/cult-of-the-lamb/p/IngoH/BadlyTranslatedCotL/"
+    }
+  ],
+  "title": {
+    "display_name": "Cult of the Lamb",
+    "game_id": "cult-of-the-lamb",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

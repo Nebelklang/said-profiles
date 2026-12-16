@@ -1,0 +1,120 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "에이와 비, 삼 대 일",
+            "written": "A & B: 3:1 [score]"
+          }
+        ],
+        "operation": "Resolve scene overrides, protected multiword names, typed numeric spans, contextual acronym or loanword entries, then residual symbols. Match longest spans first within a priority and keep token boundaries.",
+        "scope": "all_engines"
+      },
+      "id": "ko-tts-match-order",
+      "source": {
+        "url": "https://m.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=318543"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "엔피시가 왔어.",
+            "written": "NPC가 왔어."
+          },
+          {
+            "spoken": "유에스비 시로 연결해.",
+            "written": "USB-C로 연결해."
+          }
+        ],
+        "operation": "Keep original display text. Send NFC Hangul for the selected localized reading, with natural inter-word spaces and attached Korean particles.",
+        "scope": "all_engines"
+      },
+      "id": "ko-tts-hangul-text",
+      "source": {
+        "url": "https://www.korean.go.kr/front/page/pageView.do?mn_id=94&page_id=P000098"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "에이치피는",
+            "written": "HP + topic"
+          },
+          {
+            "spoken": "유에스비 시로",
+            "written": "USB-C + directional"
+          }
+        ],
+        "operation": "Choose particle allomorph from the final sound of the selected spoken form. Apply the rieul exception for the directional particle.",
+        "scope": "all_engines"
+      },
+      "id": "ko-tts-particle-after-sound",
+      "source": {
+        "url": "https://www.korean.go.kr/front/page/pageView.do?mn_id=94&page_id=P000098"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "컷신을 건너뛰어.",
+            "written": "컷신을 건너뛰어."
+          }
+        ],
+        "operation": "Use the selected spelling as ordinary Korean. Apply display-to-speech substitutions once; keep citation IPA available to the checker.",
+        "scope": "all_engines"
+      },
+      "id": "ko-tts-known-word-shape",
+      "source": {
+        "url": "https://www.korean.go.kr/front/page/pageView.do?mn_id=94&page_id=P000098"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "written": "3:01"
+          }
+        ],
+        "operation": "Route ambiguous names, unit prefixes and numeral punctuation to typed rules. Leave the unresolved spoken value null.",
+        "scope": "all_engines"
+      },
+      "id": "ko-tts-sense-gate",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ko.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Game over.",
+            "written": "Game over. [en performance]"
+          },
+          {
+            "spoken": "게임 오버.",
+            "written": "Game over. [ko performance]"
+          }
+        ],
+        "operation": "Preserve a foreign phrase when the scene calls for spoken English or Japanese. Select the marked loanword reading for Korean delivery.",
+        "scope": "all_engines"
+      },
+      "id": "ko-tts-intentional-code-switch",
+      "source": {
+        "url": "https://korean.go.kr/front/page/pageView.do?page_id=P000172"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "ko-KR",
+  "schema": "said.locale.pronunciation.v1"
+}

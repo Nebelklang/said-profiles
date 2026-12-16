@@ -1,0 +1,111 @@
+{
+  "entries": [
+    {
+      "actor": "actor:scott-bakula",
+      "character": "character:jonathan-archer",
+      "evidence": "source_backed",
+      "id": "cast-jonathan-archer-en-us-screen-original-scott-bakula",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "localization_line": "en-US:screen-original",
+      "scope": {
+        "continuities": [
+          "st-prime"
+        ]
+      },
+      "source": {
+        "url": "https://www.startrek.com/videos/fp-scott-bakula-2002"
+      },
+      "status": "confirmed",
+      "voice_edition": "voice-edition:st-ent-en-us-screen-original"
+    },
+    {
+      "actor": "actor:gudo-hoegel",
+      "character": "character:jonathan-archer",
+      "evidence": "source_backed",
+      "id": "cast-jonathan-archer-de-de-screen-dub-ent-gudo-hoegel",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-ent",
+      "scope": {
+        "continuities": [
+          "st-prime"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/939"
+      },
+      "status": "candidate",
+      "voice_edition": "voice-edition:st-ent-de-de-screen-dub-ent"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-st-ent",
+    "level": "work",
+    "parents": [
+      "continuity-st-prime",
+      "continuity-st-mirror",
+      "st-live-action-series"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "st-ent"
+      ]
+    },
+    "source": {
+      "url": "https://www.startrek.com/series/star-trek-enterprise"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "st-prime",
+      "st-mirror"
+    ],
+    "continuity_assertion": {
+      "evidence": "source_backed",
+      "source": {
+        "url": "https://www.startrek.com/news/star-trek-viewing-order-guide"
+      },
+      "status": "confirmed"
+    },
+    "continuity_participation": [
+      {
+        "continuity": "st-mirror",
+        "evidence": "source_backed",
+        "scope": "selected_episodes",
+        "source": {
+          "url": "https://www.startrek.com/news/55-moments-celebrating-55-years-of-star-trek"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "evidence": "source_backed",
+    "field_evidence": {
+      "lines": "inference",
+      "release_order": "inference"
+    },
+    "franchises": [
+      "star-trek"
+    ],
+    "id": "st-ent",
+    "lines": [
+      "st-live-action-series"
+    ],
+    "localization_lines": [
+      "de-DE:screen-dub-ent",
+      "en-US:screen-original"
+    ],
+    "medium": "series",
+    "release_order": 16,
+    "source": {
+      "url": "https://www.startrek.com/series/star-trek-enterprise"
+    },
+    "status": "confirmed",
+    "title_en": "Star Trek: Enterprise",
+    "year": 2001
+  }
+}

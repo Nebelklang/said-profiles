@@ -1,0 +1,344 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "RPF3 entry identified by the lowercase name's JOAAT hash. Audio configuration can supply names.",
+      "archive_format": "rpf3",
+      "cutscene_stream_channels": 3,
+      "cutscene_stream_codec": "ima-adpcm",
+      "evidence": {
+        "claim_type": "source_supported",
+        "source_refs": [
+          "gta_iv_openrage",
+          "gta_iv_files"
+        ]
+      },
+      "locales": {
+        "en-US": {
+          "paths": [
+            "pc/audio/sfx/speech.rpf",
+            "pc/audio/sfx/scripted_speech.rpf",
+            "pc/audio/sfx/cutscenes.rpf"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_type": "source_supported",
+        "source_refs": [
+          "gta_iv_openrage",
+          "gta_iv_files"
+        ]
+      },
+      "formats": [
+        ".wad",
+        ".cut"
+      ],
+      "note": "Facial and viseme dictionaries animate face bones. High-detail rig variants are used for cutscene characters.",
+      "paths": [
+        "pc/anim/anim.img",
+        "pc/anim/cuts.img"
+      ]
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_type": "source_supported",
+        "source_refs": [
+          "gta_iv_openrage",
+          "gta_iv_files"
+        ]
+      },
+      "note": "Cutscene sections connect timed subtitle references to the episode's GXT tables.",
+      "same_container_as": "text",
+      "timing_paths": [
+        "pc/anim/cuts.img"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "gxt",
+          "path_kind": "loose_file_pattern",
+          "paths": [
+            "common/text/<language>.gxt"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_type": "source_supported",
+        "source_refs": [
+          "gta_iv_files",
+          "gta_iv_openrage"
+        ]
+      },
+      "locale_file_stems": {
+        "de-DE": "german",
+        "en-US": "american",
+        "es-ES": "spanish",
+        "fr-FR": "french",
+        "it-IT": "italian",
+        "ja-JP": "japanese",
+        "ru-RU": "russian"
+      },
+      "note": "The Russian file is present in the depot. Its supported availability through the current storefront selector is unresolved."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "path_kind": "loose_file_pattern",
+          "paths": [
+            "movies/*.bik"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gta_iv_files",
+          "gta_iv_openrage"
+        ]
+      },
+      "note": "Loose movies coexist with real-time cutscenes whose speech is stored separately."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gta_iv_files",
+        "gta_iv_openrage"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "GTAIV.exe",
+      "common/text/american.gxt",
+      "pc/audio/sfx/speech.rpf"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "12210"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "audio_voice": {
+          "paths": [
+            "TLAD/pc/audio/sfx/EP1_SCRIPTED_SPEECH.rpf",
+            "TLAD/pc/audio/sfx/EP1_SFX.rpf",
+            "TBoGT/pc/audio/sfx/EP2_SFX.rpf"
+          ]
+        },
+        "lip_face_data": {
+          "paths": [
+            "TLAD/pc/anim/cuts.img",
+            "TBoGT/pc/anim/cuts.img"
+          ]
+        },
+        "text": {
+          "paths": [
+            "TLAD/common/text/<language>.gxt",
+            "TBoGT/common/text/<language>.gxt"
+          ]
+        }
+      },
+      "differences": {
+        "note": "The Complete Edition includes The Lost and Damned and The Ballad of Gay Tony. The episodes have separate text, cutscene and speech archives and omit Japanese subtitles."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gta_iv_store",
+          "gta_iv_extras",
+          "gta_iv_openrage"
+        ]
+      },
+      "id": "episodes-from-liberty-city",
+      "locales": {
+        "excluded_text": [
+          "ja-JP"
+        ]
+      }
+    },
+    {
+      "build_identity": null,
+      "differences": {
+        "note": "The 2008 Windows release predates Complete Edition. It requires its own layout and launcher checks."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gta_iv_store"
+        ]
+      },
+      "id": "original-pc-retail"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix"
+      },
+      {
+        "url": "https://steamdb.info/depot/12212/"
+      },
+      {
+        "url": "https://steamdb.info/depot/12211/manifests/"
+      },
+      {
+        "url": "https://openrage.dev/gta-iv/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/12210/?l=english"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rockstar-rage",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gta_iv_files",
+          "gta_iv_openrage"
+        ]
+      },
+      "id": "edition-relative-root",
+      "severity": "high",
+      "summary": "Steam depot paths are prefixed with GTAIV. This profile's paths start beside GTAIV.exe."
+    }
+  ],
+  "locales": {
+    "baseline_edition": "pc-complete",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gta_iv_store",
+        "steam_lang",
+        "gta_iv_files"
+      ]
+    },
+    "independent_text_voice": false,
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Use Steam's per-game language selection where offered. The Rockstar Games Launcher override for Complete Edition is unresolved.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "ja-JP"
+    ],
+    "unconfirmed_available_text_locales": [
+      "ru-RU"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "encrypted": null
+    },
+    "evidence": {
+      "claim_type": "source_supported",
+      "source_refs": [
+        "gta_fusion",
+        "gta_iv_openrage",
+        "gta_iv_store",
+        "rage_policy"
+      ]
+    },
+    "note": "FusionFix loads same-relative-path files from update/ on Complete Edition. A loose GXT remains loose, while archive members need a modified archive copy in the overlay. Use in an isolated offline working install.",
+    "replacement_root": "update/",
+    "strategy": "fusionfix_update_overlay"
+  },
+  "profile_id": "grand-theft-auto-iv-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "gta_fusion",
+      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix"
+    },
+    {
+      "id": "gta_iv_extras",
+      "url": "https://steamdb.info/depot/12212/"
+    },
+    {
+      "id": "gta_iv_files",
+      "url": "https://steamdb.info/depot/12211/manifests/"
+    },
+    {
+      "id": "gta_iv_openrage",
+      "url": "https://openrage.dev/gta-iv/"
+    },
+    {
+      "id": "gta_iv_store",
+      "url": "https://store.steampowered.com/app/12210/?l=english"
+    },
+    {
+      "id": "rage_policy",
+      "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+    },
+    {
+      "id": "steam_lang",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Grand Theft Auto IV",
+    "game_id": "grand-theft-auto-iv",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2008,
+    "stores": [
+      "steam",
+      "rockstar-games-launcher"
+    ]
+  }
+}

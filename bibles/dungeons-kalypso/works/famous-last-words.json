@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "famous-last-words-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1049940",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-famous-last-words-steam-1049940",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "famous-last-words"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1049940/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-famous-last-words-steam-1049940",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "famous-last-words-fact-reason",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "famous-last-words"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1049940/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reason",
+        "type": "term"
+      },
+      "text_en": "Evil has exhausted the available conquests."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "famous-last-words-fact-dispute",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "famous-last-words"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1049940/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "dispute",
+        "type": "term"
+      },
+      "text_en": "Thalya and the narrator debate who would win a duel."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "famous-last-words",
+    "level": "work",
+    "parents": [
+      "famous-last-words-setting",
+      "famous-last-words-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1049940/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "famous-last-words-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "famous-last-words-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1049940/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeons 3 - Famous Last Words (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "dungeons-3",
+    "franchises": [
+      "dungeons-kalypso"
+    ],
+    "id": "famous-last-words",
+    "lines": [
+      "famous-last-words-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1049940/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1049940/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeons 3 - Famous Last Words",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

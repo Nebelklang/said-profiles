@@ -1,0 +1,162 @@
+{
+  "assets": {
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "bin",
+          "paths": [
+            "obb/patch00m.bin"
+          ],
+          "scope": "translation_patch_target"
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "fsn2-win64vc14-release.exe",
+      "ver.dat",
+      "obb/pack00m.bin"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "2396980"
+      },
+      {
+        "source": "steam-build-id",
+        "value": "21606370"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "2012 source edition for the remaster"
+      },
+      "id": "realta-nua-ps-vita"
+    },
+    {
+      "differences": {
+        "note": "Console remaster"
+      },
+      "id": "switch-remaster"
+    }
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text",
+          "locales.voice",
+          "editions"
+        ],
+        "refs": [
+          "store",
+          "switch"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "build_identity"
+        ],
+        "refs": [
+          "windows"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "locales.switching.text",
+          "assets.text",
+          "mod_injection"
+        ],
+        "refs": [
+          "windows",
+          "translation"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "assets.subtitles.in_engine_dialogue",
+          "known_pitfalls"
+        ],
+        "refs": [
+          "store",
+          "windows",
+          "translation"
+        ],
+        "status": "inference"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2396980/?l=english"
+      },
+      {
+        "ref": "windows",
+        "url": "https://steamdb.info/depot/2396981/"
+      },
+      {
+        "ref": "translation",
+        "url": "https://tomeocam.vn/game/fate-stay-night-remastered/"
+      },
+      {
+        "ref": "switch",
+        "url": "https://www.youtube.com/watch?v=IeHShG5Bv-8"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "steam-remaster-layout",
+      "summary": "Steam remaster patch target is in obb/; older Windows editions have separate layouts."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "text": "game_language_selection"
+    },
+    "text": [
+      "en-US",
+      "ja-JP",
+      "zh-Hans"
+    ],
+    "voice": [
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "locale_slot": "en-US",
+    "non_destructive": false,
+    "rollback": "original_archive_backup",
+    "strategy": "replace_localized_patch_archive",
+    "target_asset": "assets.text.containers[0]"
+  },
+  "profile_id": "fate-stay-night-remastered-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Fate/stay night REMASTERED",
+    "game_id": "fate-stay-night-remastered",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

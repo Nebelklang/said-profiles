@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-summary-lego-batman-2-dc-super-heroes",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/213330/LEGO_Batman_2_DC_Super_Heroes/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:lego-batman-2-dc-super-heroes",
+        "label_en": "LEGO Batman 2: DC Super Heroes",
+        "type": "concept"
+      },
+      "text_en": "Second TT Games LEGO Batman title adding full voice acting and DC heroes (works-only scope)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-batman-2-dc-super-heroes-fact-duo",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-batman-2-dc-super-heroes"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/213330/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "duo",
+        "type": "term"
+      },
+      "text_en": "Batman and Robin join Superman, Wonder Woman and Green Lantern."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-batman-2-dc-super-heroes-fact-lex",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-batman-2-dc-super-heroes"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/LEGO-Batman-2/BVWMP1MBMNCP"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lex",
+        "type": "term"
+      },
+      "text_en": "Lex Luthor and Joker threaten Gotham City together."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-batman-2-dc-super-heroes-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "legor_batman_2_dc_super_heroes",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-batman-2-dc-super-heroes-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-batman-2-dc-super-heroes"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/legor_batman_2_dc_super_heroes"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-batman-2-dc-super-heroes-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "work-lego-batman-2-dc-super-heroes",
+    "level": "work",
+    "parents": [
+      "continuity-lego-batman",
+      "line-lego-batman-games"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "franchise": "batman-arkham",
+      "works": [
+        "lego-batman-2-dc-super-heroes"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "lego-batman": 2
+    },
+    "continuities": [
+      "lego-batman"
+    ],
+    "editions": [
+      {
+        "id": "standard-2012",
+        "label_en": "Original Multi-Platform Release (2012)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "lego-batman-2-dc-super-heroes-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/legor_batman_2_dc_super_heroes"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Batman 2: DC Super Heroes (GOG)"
+      }
+    ],
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "lego-batman-2-dc-super-heroes",
+    "lines": [
+      "lego-batman-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/213330/"
+        }
+      }
+    ],
+    "release_order": 15,
+    "title_en": "LEGO Batman 2: DC Super Heroes",
+    "year": 2012
+  }
+}

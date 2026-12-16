@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "ja"
+        ],
+        "namespace": "locale_or_language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-japanese"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Common Voice test",
+        "metric": "cer_pct",
+        "values": {
+          "ja": 20.16
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-japanese"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "wav2vec2-xlsr53-ja",
+  "schema": "said.model.registry.v1"
+}

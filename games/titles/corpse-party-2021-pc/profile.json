@@ -1,0 +1,220 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "review_status": "inference",
+        "source": [
+          "cp-files",
+          "cp-release"
+        ]
+      },
+      "locales": {
+        "ja": {
+          "container": "unity-assetbundle",
+          "paths": [
+            "CorpseParty_Data/StreamingAssets/PC/VOICE/voicedata",
+            "CorpseParty_Data/StreamingAssets/PC/Voice2/voice2data"
+          ]
+        }
+      },
+      "recording": "binaural"
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "unity-assetbundle",
+          "paths": [
+            "CorpseParty_Data/StreamingAssets/PC/Face/facedata"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "inference",
+        "source": "cp-files"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "unity-assetbundle",
+          "paths": [
+            "CorpseParty_Data/StreamingAssets/PC/Event/eventdata",
+            "CorpseParty_Data/StreamingAssets/PC/Event/eventdata_en",
+            "CorpseParty_Data/StreamingAssets/PC/Event/eventdata_kr"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "inference",
+        "source": "cp-files"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "mp4",
+          "paths": [
+            "CorpseParty_Data/StreamingAssets/Movie/CPBR_Op.mp4",
+            "CorpseParty_Data/StreamingAssets/Movie/CorpsPartyOP_en.mp4"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source": "cp-files"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "cp-files"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "CorpseParty.exe",
+      "CorpseParty_Data/globalgamemanagers"
+    ],
+    "version_markers": [
+      {
+        "source": "cp-store",
+        "value": "1273260"
+      },
+      {
+        "source": "cp-files",
+        "value": "depot:1273262"
+      },
+      {
+        "source": "cp-files",
+        "value": "manifest:6922085108741267304"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 4, Xbox One/Series and Nintendo Switch."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "cp-release"
+      },
+      "id": "consoles-2021"
+    }
+  ],
+  "engine": {
+    "runtime": "unity-player"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "cp-store",
+        "url": "https://store.steampowered.com/app/1273260/"
+      },
+      {
+        "ref": "cp-files",
+        "url": "https://steamdb.info/depot/1273262/"
+      },
+      {
+        "ref": "cp-release",
+        "url": "https://www.xseedgames.com/2021/10/20/school-is-back-in-session-xseed-games-opens-the-doors-for-corpse-party-2021-on-pc-and-console-today/"
+      },
+      {
+        "ref": "cp-translation",
+        "url": "https://josekenshin.blogspot.com/p/corpse-party-2021-pc.html"
+      },
+      {
+        "ref": "cp-previous",
+        "url": "https://steamdb.info/app/251270/depots/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "cp-previous"
+      },
+      "id": "separate-2016-pc-release",
+      "summary": "Steam app 251270 is a separate PC release."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "cp-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "review_status": "source_supported",
+        "source": "cp-translation"
+      },
+      "mechanism": "repeatedfear_ini_language",
+      "note": "Fan patch config report; stock UI selector unverified."
+    },
+    "text": [
+      "en",
+      "ja",
+      "ko"
+    ],
+    "voice": [
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "review_status": "source_supported",
+      "source": "cp-translation"
+    },
+    "strategy": "fan_translation_install_patch"
+  },
+  "profile_id": "corpse-party-2021-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cp-files",
+      "url": "https://steamdb.info/depot/1273262/"
+    },
+    {
+      "id": "cp-previous",
+      "url": "https://steamdb.info/app/251270/depots/"
+    },
+    {
+      "id": "cp-release",
+      "url": "https://www.xseedgames.com/2021/10/20/school-is-back-in-session-xseed-games-opens-the-doors-for-corpse-party-2021-on-pc-and-console-today/"
+    },
+    {
+      "id": "cp-store",
+      "url": "https://store.steampowered.com/app/1273260/"
+    },
+    {
+      "id": "cp-translation",
+      "url": "https://josekenshin.blogspot.com/p/corpse-party-2021-pc.html"
+    }
+  ],
+  "title": {
+    "display_name": "Corpse Party (2021)",
+    "edition": "Steam Windows x64",
+    "game_id": "corpse-party-2021",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

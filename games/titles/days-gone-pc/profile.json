@@ -1,0 +1,460 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "dg-lang",
+          "dg-depot"
+        ]
+      },
+      "locales": {
+        "ar": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/ar.pak"
+          ]
+        },
+        "de": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/de.pak"
+          ]
+        },
+        "en": {
+          "note": "Reportedly in base content."
+        },
+        "es-419": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/ls.pak"
+          ]
+        },
+        "es-ES": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/es.pak"
+          ]
+        },
+        "fr": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/fr.pak"
+          ]
+        },
+        "it": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/it.pak"
+          ]
+        },
+        "pl": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/pl.pak"
+          ]
+        },
+        "pt-BR": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/br.pak"
+          ]
+        },
+        "pt-PT": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/pt.pak"
+          ]
+        },
+        "ru": {
+          "paths": [
+            "BendGame/Content/Paks/Lang/ru.pak"
+          ]
+        }
+      },
+      "note": "These are outer PAK paths. Locale association with speech payloads follows the community packaging report.",
+      "path_scope": "install_relative",
+      "paths": [
+        "BendGame/Content/Paks/Lang/"
+      ]
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "base_archive": "BendGame/Content/Paks/BendGame-WindowsNoEditor.pak",
+          "base_locale": "en",
+          "encoding": "utf-16-with-bom",
+          "format": "days-gone-subtitle-json",
+          "note": "Each padded JSON payload contains timed entries for a recorded voice line. The pinned extractor opens English subtitles from the main PAK.",
+          "path_scope": "mounted_archive",
+          "paths": [
+            "BendGame/Content/Audio/vx/{culture}/subtitle/"
+          ],
+          "time_unit": "milliseconds"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "dg-paths",
+          "dg-subtitle-parser",
+          "dg-pipeline"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue4-locres",
+          "note": "The toolkit resolves culture tokens from a selected game slot. PO and CSV are exchange formats.",
+          "path_scope": "mounted_archive",
+          "paths": [
+            "BendGame/Content/Localization/Everything/{culture}/Everything.locres"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "dg-paths",
+          "dg-formats"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "mp4",
+          "note": "Loose ident and logo assets. A filename labels one ident as having audio. Track and codec inspection remains pending.",
+          "path_scope": "install_relative",
+          "paths": [
+            "BendGame/Content/Movies/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "dg-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dg-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "BendGame/Content/Paks/BendGame-WindowsNoEditor.pak",
+      "BendGame/Content/Paks/Lang/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "dg-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "1259420"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "dg-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "1259421"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "GOG PC distribution. Build paths and language matrix in this profile refer to Steam."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dg-gog"
+        ]
+      },
+      "id": "gog-pc",
+      "store": "gog"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1259421/"
+      },
+      {
+        "url": "https://juliarscat.itch.io/days-gone-translation-toolkit"
+      },
+      {
+        "url": "https://support.gog.com/hc/en-us/articles/14395039719453-Days-Gone"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2491331889"
+      },
+      {
+        "url": "https://github.com/juliarscat/Day-s-Gone-Translation-Toolkit/blob/85df2072c3f25625911106a56626cc1faa7448cd/src/DaysGoneToolkit.Core/GameProfile.cs"
+      },
+      {
+        "url": "https://github.com/juliarscat/Day-s-Gone-Translation-Toolkit/blob/85df2072c3f25625911106a56626cc1faa7448cd/src/DaysGoneToolkit.Core/Pipeline.cs"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1259420/?l=english"
+      },
+      {
+        "url": "https://github.com/juliarscat/Day-s-Gone-Translation-Toolkit/blob/85df2072c3f25625911106a56626cc1faa7448cd/src/DaysGoneToolkit.Core/Subtitles.cs"
+      },
+      {
+        "url": "https://github.com/juliarscat/Day-s-Gone-Translation-Toolkit"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dg-tool"
+        ]
+      },
+      "id": "separate-subtitle-timing",
+      "severity": "medium",
+      "summary": "The translation toolkit exposes subtitle start and end times independently of voice packages."
+    },
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dg-subtitle-parser"
+        ]
+      },
+      "id": "subtitle-json-tail-padding",
+      "severity": "medium",
+      "summary": "The toolkit expects bytes after the closing JSON object."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "dg-tool"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "In-game Options > Language lets the documented localization workflow select a text-language slot. Independent voice switching was not established."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dg-steam"
+      ]
+    },
+    "note": "Steam lists Arabic as audio only. Japanese interface and voice are restricted to customers in Japan according to the Steam notice.",
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pt-PT",
+      "pt-BR",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "no",
+      "pl",
+      "ru",
+      "es-419",
+      "sv",
+      "zh-Hant",
+      "tr",
+      "ja"
+    ],
+    "switching": "In-game Options > Language lets the documented localization workflow select a text-language slot. Independent voice switching was not established.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pt-PT",
+      "pt-BR",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "no",
+      "pl",
+      "ru",
+      "es-419",
+      "sv",
+      "zh-Hant",
+      "tr",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-PT",
+      "pt-BR",
+      "ar",
+      "pl",
+      "ru",
+      "es-419",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "dg-tool"
+      ]
+    },
+    "note": "The documented translation takes over an existing selectable text-language slot.",
+    "path": "BendGame/Content/Paks/",
+    "requires_repack": true,
+    "strategy": "pak_overlay"
+  },
+  "profile_id": "days-gone-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Days Gone",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dg-steam"
+      ]
+    },
+    "game_id": "days-gone",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-cs4"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-cs4",
+        "launch-cs4"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bin/Win64/ed8_4_PC.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1198090"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trSen"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1198090/?l=english"
+      },
+      {
+        "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+      },
+      {
+        "url": "https://steamdb.info/app/1198090/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-cs4"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "trails-of-cold-steel-iv-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-cs4",
+      "url": "https://steamdb.info/app/1198090/config/"
+    },
+    {
+      "id": "steam-cs4",
+      "url": "https://store.steampowered.com/app/1198090/?l=english"
+    },
+    {
+      "id": "trSen",
+      "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+    }
+  ],
+  "title": {
+    "display_name": "Trails of Cold Steel IV",
+    "game_id": "trails-of-cold-steel-iv",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

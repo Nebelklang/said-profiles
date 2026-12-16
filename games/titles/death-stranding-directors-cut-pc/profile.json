@@ -1,0 +1,272 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Decima resource links",
+      "container": "decima-packfile",
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": [
+          "ds-files",
+          "deciwaves"
+        ]
+      },
+      "media_format": "wem",
+      "paths_ref": "assets.text.containers[0].paths"
+    },
+    "subtitles": {
+      "addressing": "dialogue-resource tree",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": "deciwaves"
+      },
+      "format": "decima-dialogue-resource"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "decima-resource",
+          "paths": [
+            "data/*.bin"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": [
+          "ds-files",
+          "ds-mod",
+          "deciwaves"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source": "ds-files"
+          },
+          "format": "mpk",
+          "paths": [
+            "Movies/movies.mpk"
+          ]
+        }
+      ],
+      "media_evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": [
+          "ds-files",
+          "ds-mpk"
+        ]
+      },
+      "media_format": "bink-2"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": "ds-files"
+    },
+    "required_relative_paths": [
+      "ds.exe",
+      "data/",
+      "Movies/movies.mpk"
+    ],
+    "version_markers": [
+      {
+        "evidence": "ds-config",
+        "source": "steam_app_id",
+        "value": "1850570"
+      },
+      {
+        "evidence": "ds-files",
+        "source": "steam_build_id",
+        "value": "13300582"
+      },
+      {
+        "evidence": "ds-files",
+        "source": "steam_depot_manifest",
+        "value": "1850571:5054031739229969224"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 5 edition."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": "ds-ps5"
+      },
+      "id": "ps5-directors-cut"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "sources_reviewed",
+    "sources": [
+      {
+        "ref": "ds-faq",
+        "url": "https://deathstrandingpc.505games.com/en/death-stranding-directors-cut-pc-community-faq-guide/"
+      },
+      {
+        "ref": "ds-files",
+        "url": "https://steamdb.info/depot/1850571/manifests/"
+      },
+      {
+        "ref": "ds-config",
+        "url": "https://steamdb.info/app/1850570/config/"
+      },
+      {
+        "ref": "ds-engine",
+        "url": "https://blog.playstation.com/2017/02/23/the-hideo-kojima-death-stranding-interview-strands-decima-and-guerrilla-games/"
+      },
+      {
+        "ref": "deciwaves",
+        "url": "https://pypi.org/project/deciwaves/#how-it-works"
+      },
+      {
+        "ref": "ds-mod",
+        "url": "https://www.nexusmods.com/deathstranding/mods/108"
+      },
+      {
+        "ref": "ds-mpk",
+        "url": "https://www.reddit.com/r/DeathStranding/comments/lf9oth"
+      },
+      {
+        "ref": "ds-ps5",
+        "url": "https://blog.playstation.com/2021/07/08/death-stranding-directors-cut-launches-on-ps5-september-24-2021/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:decima",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": "deciwaves"
+      },
+      "id": "scene-audio-granularity",
+      "summary": "DeciWaves reports whole-scene cutscene audio."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": [
+        "ds-faq",
+        "ds-config"
+      ]
+    },
+    "text": [
+      "ar",
+      "cs",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": "ds-mod"
+    },
+    "non_destructive": false,
+    "scope": "Steam build 13300582",
+    "strategy": "community_archive_rewrite"
+  },
+  "profile_id": "death-stranding-directors-cut-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "deciwaves",
+      "url": "https://pypi.org/project/deciwaves/#how-it-works"
+    },
+    {
+      "id": "ds-config",
+      "url": "https://steamdb.info/app/1850570/config/"
+    },
+    {
+      "id": "ds-engine",
+      "url": "https://blog.playstation.com/2017/02/23/the-hideo-kojima-death-stranding-interview-strands-decima-and-guerrilla-games/"
+    },
+    {
+      "id": "ds-faq",
+      "url": "https://deathstrandingpc.505games.com/en/death-stranding-directors-cut-pc-community-faq-guide/"
+    },
+    {
+      "id": "ds-files",
+      "url": "https://steamdb.info/depot/1850571/manifests/"
+    },
+    {
+      "id": "ds-mod",
+      "url": "https://www.nexusmods.com/deathstranding/mods/108"
+    },
+    {
+      "id": "ds-mpk",
+      "url": "https://www.reddit.com/r/DeathStranding/comments/lf9oth"
+    },
+    {
+      "id": "ds-ps5",
+      "url": "https://blog.playstation.com/2021/07/08/death-stranding-directors-cut-launches-on-ps5-september-24-2021/"
+    }
+  ],
+  "title": {
+    "display_name": "Death Stranding Director's Cut",
+    "game_id": "death-stranding-directors-cut",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam",
+      "epic"
+    ]
+  }
+}

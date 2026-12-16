@@ -1,0 +1,92 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "evidence": [
+            "n64-sound"
+          ],
+          "extensions": [
+            ".ctl",
+            ".tbl"
+          ],
+          "format": "n64-sdk-audio-bank"
+        }
+      ]
+    },
+    "rom_image": {
+      "containers": [
+        {
+          "evidence": [
+            "n64-rom"
+          ],
+          "format": "n64-cartridge-rom",
+          "variants": {
+            ".n64": {
+              "byte_order": "byte_reversed_32bit",
+              "magic_hex": "40123780"
+            },
+            ".v64": {
+              "byte_order": "byte_swapped_16bit",
+              "magic_hex": "37804012"
+            },
+            ".z64": {
+              "byte_order": "big",
+              "magic_hex": "80371240"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "display_name": "Nintendo 64",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "flips",
+        "url": "https://github.com/Alcaro/Flips"
+      },
+      {
+        "ref": "n64-rom",
+        "url": "https://github.com/mupen64plus/mupen64plus-core/blob/master/src/main/rom.c"
+      },
+      {
+        "ref": "n64-sound",
+        "url": "https://github.com/jsdf/n64soundtools"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "classification": "inference",
+    "emulator": "Mupen64Plus",
+    "evidence": [
+      "flips",
+      "n64-rom"
+    ],
+    "patch_base": "byte_order_specific_rom",
+    "patch_formats": [
+      "bps",
+      "ips"
+    ],
+    "strategy": "offline_patch_then_load_rom"
+  },
+  "profile_id": "n64",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "flips",
+      "url": "https://github.com/Alcaro/Flips"
+    },
+    {
+      "id": "n64-rom",
+      "url": "https://github.com/mupen64plus/mupen64plus-core/blob/master/src/main/rom.c"
+    },
+    {
+      "id": "n64-sound",
+      "url": "https://github.com/jsdf/n64soundtools"
+    }
+  ]
+}

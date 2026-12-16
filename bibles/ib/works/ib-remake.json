@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "ib-remake-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1901370",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-ib-remake-steam-1901370",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "ib-remake"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1901370/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-ib-remake-steam-1901370",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "ib-remake-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "ib-remake"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Ib-2265109.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "Ib enters an art museum with her parents."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "ib-remake-fact-museum",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "ib-remake"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Ib-2265109.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "museum",
+        "type": "term"
+      },
+      "text_en": "The museum changes after Ib finds herself alone and searches for other people."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "ib-remake-fact-art",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "ib-remake"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Ib-2265109.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "art",
+        "type": "term"
+      },
+      "text_en": "The remake revises the artwork of the 2012 original."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "ib-remake",
+    "level": "work",
+    "parents": [
+      "ib-remake-setting",
+      "ib-remake-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://playism.com/game/ib/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "ib-remake-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "ib-remake-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1901370/"
+        },
+        "status": "confirmed",
+        "title_en": "Ib (2022 remake) (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "ib"
+    ],
+    "id": "ib-remake",
+    "lines": [
+      "ib-remake-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://playism.com/game/ib/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://playism.com/game/ib/"
+    },
+    "status": "confirmed",
+    "title_en": "Ib (2022 remake)",
+    "year": 2022
+  }
+}

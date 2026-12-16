@@ -1,0 +1,154 @@
+{
+  "category": "timed_text_delivery_rules",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "nf-general-layout",
+        "scope": "General requirements",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements"
+        ],
+        "value": {
+          "max_lines": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "nf-general-duration",
+        "scope": "General requirements, before language-specific overrides",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements"
+        ],
+        "value": {
+          "maximum_seconds": 7,
+          "minimum_seconds_fraction": [
+            5,
+            6
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "nf-en-us",
+        "scope": "U.S. English interlingual subtitles and SDH",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide"
+        ],
+        "value": {
+          "adult_cps_max": 20,
+          "characters_per_line": 42,
+          "children_cps_max": 17,
+          "language": "en-US"
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "nf-de-subtitles",
+        "scope": "German interlingual subtitles",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351587-German-Timed-Text-Style-Guide"
+        ],
+        "value": {
+          "adult_cps_max": 17,
+          "characters_per_line": 42,
+          "children_cps_max": 13,
+          "language": "de",
+          "max_lines": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "nf-de-sdh",
+        "scope": "German SDH",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351587-German-Timed-Text-Style-Guide"
+        ],
+        "value": {
+          "adult_cps_max": 20,
+          "children_cps_max": 17,
+          "language": "de"
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "nf-ja",
+        "scope": "Japanese interlingual subtitles",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215767517-Japanese-Timed-Text-Style-Guide"
+        ],
+        "value": {
+          "cps_max": 4,
+          "format": "imsc-1.1",
+          "full_width_weight": 1,
+          "half_width_weight": 0.5,
+          "horizontal_characters_per_line": 13,
+          "language": "ja",
+          "max_lines": 2,
+          "minimum_seconds": 0.5,
+          "vertical_characters_per_line": 11
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "nf-ko",
+        "scope": "Korean interlingual subtitles",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/216001127-Korean-Timed-Text-Style-Guide"
+        ],
+        "value": {
+          "adult_cps_max": 12,
+          "characters_per_line": 16,
+          "children_cps_max": 9,
+          "language": "ko",
+          "latin_space_punctuation_weight": 0.5,
+          "max_lines": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "nf-gap",
+        "scope": "Timing guide",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines"
+        ],
+        "value": {
+          "minimum_gap_frames": 2
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "nf-duration-source-conflict",
+        "scope": "General duration versus timing-guide minimum paragraph",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements",
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines"
+        ],
+        "value": {
+          "general_seconds_fraction": [
+            5,
+            6
+          ],
+          "timing_page_context_fps": 24,
+          "timing_page_frames": 20,
+          "timing_page_seconds_fraction": [
+            4,
+            5
+          ]
+        }
+      }
+    ]
+  },
+  "format_id": "netflix-style-summary",
+  "name": "Netflix: selected character, line and timing requirements",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/115001352212-How-is-reading-speed-measured-Do-punctuation-and-spaces-count",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215767517-Japanese-Timed-Text-Style-Guide",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/216001127-Korean-Timed-Text-Style-Guide",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351587-German-Timed-Text-Style-Guide",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines"
+  ]
+}

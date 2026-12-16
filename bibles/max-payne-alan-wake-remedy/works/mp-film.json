@@ -1,0 +1,153 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "char-film-max",
+      "kind": "character",
+      "source": {
+        "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:film-max",
+        "label_en": "Max Payne",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "char-film-mona",
+      "kind": "character",
+      "source": {
+        "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:film-mona",
+        "label_en": "Mona Sax",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:mark-wahlberg",
+      "evidence": "source_backed",
+      "id": "cast-mp-film-film-max-en-screen",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:screen-original",
+      "recording_channel": "on_camera",
+      "source": {
+        "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:film-max",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:mila-kunis",
+      "evidence": "source_backed",
+      "id": "cast-mp-film-film-mona-en-screen",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:screen-original",
+      "recording_channel": "on_camera",
+      "source": {
+        "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:film-mona",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:oliver-mink",
+      "evidence": "source_backed",
+      "id": "cast-mp-film-film-max-de-de-screen",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "recording_channel": "on_camera",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/14418"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:film-max",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:shandra-schadt",
+      "evidence": "source_backed",
+      "id": "cast-mp-film-film-mona-de-de-screen",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "recording_channel": "on_camera",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/14418"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:film-mona",
+        "type": "character"
+      }
+    },
+    {
+      "audio": true,
+      "evidence": "source_backed",
+      "id": "language-mp-film-work-de-de",
+      "kind": "language_availability",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mp-film",
+        "type": "work"
+      }
+    }
+  ],
+  "layer": {
+    "id": "mp-film",
+    "level": "work",
+    "parents": [
+      "mp-screen",
+      "mp-films"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "mp-film"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mp-screen"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "franchise-max-payne"
+    ],
+    "id": "mp-film",
+    "lines": [
+      "mp-films"
+    ],
+    "medium": "film",
+    "release_order": 3,
+    "source": {
+      "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+    },
+    "status": "confirmed",
+    "text_en": "Live-action adaptation.",
+    "title_en": "Max Payne",
+    "year": 2008
+  }
+}

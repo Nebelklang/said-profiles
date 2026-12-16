@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "biped-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1071870",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-biped-steam-1071870",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "biped"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1071870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-biped-steam-1071870",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "biped-fact-aku",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "biped"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/biped/9N5LWDSJ4NC8"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "aku",
+        "type": "term"
+      },
+      "text_en": "Aku and Sila travel together on a mission on Earth."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "biped-fact-robots",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "biped"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/biped/9N5LWDSJ4NC8"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "robots",
+        "type": "term"
+      },
+      "text_en": "Each of the two robots walks on two legs."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "biped",
+    "level": "work",
+    "parents": [
+      "biped-setting",
+      "biped-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1071870/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "biped-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "biped-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1071870/"
+        },
+        "status": "confirmed",
+        "title_en": "Biped (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "biped"
+    ],
+    "id": "biped",
+    "lines": [
+      "biped-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1071870/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1071870/"
+    },
+    "status": "confirmed",
+    "title_en": "Biped",
+    "year": 2020
+  }
+}

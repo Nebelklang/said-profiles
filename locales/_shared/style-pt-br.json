@@ -1,0 +1,77 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "- ",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "emphasis": "sdh_only_if_needed",
+          "use_for": [
+            "work_titles",
+            "unfamiliar_foreign_words",
+            "electronic_media_speaker_absent",
+            "narration_or_voiceover",
+            "sung_lyrics",
+            "inner_monologue"
+          ]
+        },
+        "language": "Portuguese (Brazil)",
+        "lines": {
+          "max_chars_per_line": 42,
+          "preferred_max_sentences_per_line": 2,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "single_straight",
+          "outer": "double_straight",
+          "punctuation": "inside_independent_clause"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 17,
+              "children": 13
+            },
+            "sdh": {
+              "adult": 20,
+              "children": 17
+            }
+          }
+        },
+        "sdh": {
+          "dub_basis": "dub_audio_or_script",
+          "label_case": "lowercase_except_proper_nouns",
+          "label_delimiter": "square_brackets",
+          "label_italics": false,
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "plot_significant_sound": "caption_unless_clear_from_visuals",
+          "quote_reopen_after_sfx": true,
+          "separate_hyphens_for_distinct_sources": true,
+          "speaker_id_with_dialogue": "same_line_preferred"
+        }
+      },
+      "id": "pt-BR",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215600497-Portuguese-Brazil-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "pt-BR",
+  "schema": "said.locale.research.v1"
+}

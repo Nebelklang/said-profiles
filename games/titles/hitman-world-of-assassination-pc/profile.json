@@ -1,0 +1,302 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "rpkg_resource_hash_and_dlge_leaf",
+      "container": "WWEM / WWES in RPKG",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hitman-language",
+          "hitman-audio"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "WWEM / WWES in RPKG",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-hitman",
+              "hitman-language"
+            ]
+          },
+          "note": "Package root only. Dialogue leaves provide the asset linkage.",
+          "paths": [
+            "Runtime/"
+          ]
+        }
+      },
+      "note": "DLGE leaves can refer to localized voice samples. Audio paths point to the indexed package root.",
+      "paths": [
+        "Runtime/"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "FaceFX FXAS",
+          "paths": [
+            "Runtime/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-hitman",
+          "hitman-language"
+        ]
+      },
+      "note": "DLGE leaves can associate a FaceFX animation with the voiced line."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "DLGE or RTLV in RPKG",
+          "paths": [
+            "Runtime/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hitman-language",
+          "depot-hitman"
+        ]
+      },
+      "note": "DLGE carries optional dialogue subtitles. RTLV is a separate localized video resource type."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "LOCR in RPKG",
+          "paths": [
+            "Runtime/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hitman-language",
+          "depot-hitman"
+        ]
+      },
+      "note": "Resolve locale tables by resource hash and package/patch precedence."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "RTLV video reference",
+          "paths": [
+            "Runtime/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-hitman",
+          "hitman-language"
+        ]
+      },
+      "note": "Video codec, audio stream encoding and resource hashes remain unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-hitman"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "Runtime/chunk0.rpkg"
+    ],
+    "store_app_id": "1659040"
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "App 1659040 was released on Steam as HITMAN 3 in 2022 and acquired the World of Assassination branding in January 2023."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-hitmanWoa",
+          "depot-hitman",
+          "hitman-brand"
+        ]
+      },
+      "id": "hitman-3"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1659041/"
+      },
+      {
+        "url": "https://glaciermodding.org/docs/modding/hitman/tools/rpkg/gui/overview/"
+      },
+      {
+        "url": "https://ioi.dk/en-us/hitman/news/2023/hitman-3-to-become-world-of-assassination"
+      },
+      {
+        "url": "https://tonytools.win/libraries/hmlanguages"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1659040/?l=english&cc=us"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:glacier",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-hitmanWoa"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": "Use the Steam game Language property when exposed for this PC build. Exact in-game controls are unverified.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-language"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-hitmanWoa"
+      ]
+    },
+    "note": "Online game services and an official offline mode. Scope covers installed offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "hitman-world-of-assassination-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-hitman",
+      "url": "https://steamdb.info/depot/1659041/"
+    },
+    {
+      "id": "hitman-audio",
+      "url": "https://glaciermodding.org/docs/modding/hitman/tools/rpkg/gui/overview/"
+    },
+    {
+      "id": "hitman-brand",
+      "url": "https://ioi.dk/en-us/hitman/news/2023/hitman-3-to-become-world-of-assassination"
+    },
+    {
+      "id": "hitman-language",
+      "url": "https://tonytools.win/libraries/hmlanguages"
+    },
+    {
+      "id": "steam-hitmanWoa",
+      "url": "https://store.steampowered.com/app/1659040/?l=english&cc=us"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "HITMAN World of Assassination",
+    "edition": "World of Assassination (Steam Windows)",
+    "game_id": "hitman-world-of-assassination",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "source_refs": [
+      "steam-hitmanWoa"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "plugin namespace, voice type and Creation Kit-generated response filename",
+      "containers": [
+        {
+          "codec": "xWMA in XWM",
+          "container_scope": "Skyrim-family example inside BSA or in a loose tree",
+          "format": "FUZ speech and lip bundle",
+          "paths": [
+            "Data/Sound/Voice/<plugin>/<voice-type>/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "LIP facial timing carried in FUZ",
+          "paths": [
+            "Data/Sound/Voice/<plugin>/<voice-type>/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ]
+      },
+      "note": "Authoring route and experimental independent writers have different runtime evidence.",
+      "supported": true
+    },
+    "subtitles": {
+      "addressing": "dialogue response record to localized string ID",
+      "containers": [
+        {
+          "format": "localized dialogue response in plugin and string tables",
+          "paths": [
+            "Data/Strings/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "CE-TEXT",
+          "CE-VOICE"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "plugin, language and localized string ID; non-localized fields may be inline",
+      "containers": [
+        {
+          "extensions": [
+            ".STRINGS",
+            ".DLSTRINGS",
+            ".ILSTRINGS"
+          ],
+          "format": "ESM/ESP/ESL records and external localized string tables",
+          "paths": [
+            "Data/Strings/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    }
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CE-CK",
+        "CE-XEDIT",
+        "CE-BSARCH",
+        "CE-FUZ"
+      ]
+    },
+    "names": [
+      "Creation Kit",
+      "xEdit",
+      "BSArch",
+      "OpenFaceFX"
+    ],
+    "status": "Established vendor authoring tools, community plugin editor and archive utilities. Open-source LIP writing is experimental."
+  },
+  "engine": {
+    "display_name": "Creation Engine",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CE-CK"
+      ]
+    },
+    "family": "creation",
+    "runtime": "Skyrim Special Edition Creation Engine variant"
+  },
+  "findings": [
+    {
+      "applies_to": [
+        "skyrim-special-edition",
+        "fallout-4"
+      ],
+      "asset": {
+        "associated_facial_payload": ".lip",
+        "category": "audio_voice",
+        "codec": "xwma",
+        "container": "fuz",
+        "voice_directory": "Data/Sound/Voice/<plugin filename>/<VoiceType>/"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://openfacefx.com/docs/api/exporters/",
+          "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+        ]
+      },
+      "id": "creation-fuz-voice",
+      "summary": "Skyrim SE and Fallout 4 PC FUZ pairs a LIP payload with xWMA audio."
+    },
+    {
+      "applies_to": [
+        "skyrim-special-edition",
+        "fallout-4",
+        "starfield"
+      ],
+      "asset": {
+        "category": "text",
+        "formats": [
+          ".strings",
+          ".dlstrings",
+          ".ilstrings"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Ortham/libstrings",
+          "https://starfield.creationkit.bethesda.net/Creation_Localization_Process",
+          "https://tes5edit.github.io/whatsnew.html"
+        ]
+      },
+      "id": "creation-localized-plugin-strings",
+      "summary": "Localized plugins reference string table IDs."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "response-filename-and-lip",
+      "severity": "high",
+      "source": [
+        "CE-VOICE",
+        "CE-FUZ"
+      ],
+      "summary": "The Creation Kit defines the response filename. A voice payload and its facial data must stay associated with that response."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bsa-text-compression",
+      "severity": "medium",
+      "source": [
+        "CE-TEXT"
+      ],
+      "summary": "The Beyond Skyrim workflow reports keeping STRINGS members uncompressed inside BSA archives."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "CE-TEXT"
+      ]
+    },
+    "note": "The Skyrim variant resolves localized plugin tables by language. Configuration and available audio belong to the title."
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "CE-ORDER",
+        "CE-TEXT",
+        "CE-VOICE"
+      ]
+    },
+    "load_order": "Plugin masters precede dependents; for ordinary conflicting records the later loaded plugin wins. Archive and loose file lookup order are distinct and need a build-specific check.",
+    "non_destructive": true,
+    "paths": [
+      "Data/",
+      "Data/Strings/",
+      "Data/Sound/Voice/"
+    ],
+    "requires_repack": false,
+    "strategy": "Add a localized plugin / BSA or use a scoped loose voice asset tree"
+  },
+  "profile_id": "creation",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "A documented toolchain creates FUZ with speech and lip data. No equal-structure retail replay with a measured replacement was identified. Scope is Skyrim-family FUZ and its voice path.",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The community guides document writing localized overrides in plugins. No exact-build table or runtime comparison was run. Scope is the Skyrim localized plugin and tables.",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "CE-BSARCH",
+      "url": "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/BSArch.dpr"
+    },
+    {
+      "id": "CE-CK",
+      "url": "https://store.steampowered.com/app/1946180/"
+    },
+    {
+      "id": "CE-FUZ",
+      "url": "https://github.com/OpenFaceFX/OpenFaceFX/blob/main/docs/COMPATIBILITY.md"
+    },
+    {
+      "id": "CE-ORDER",
+      "url": "https://loot.github.io/docs/help/introduction-to-load-orders/"
+    },
+    {
+      "id": "CE-TEXT",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:File_Localization"
+    },
+    {
+      "id": "CE-VOICE",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:Voice_Line_Implementation"
+    },
+    {
+      "id": "CE-XEDIT",
+      "url": "https://github.com/TES5Edit/TES5Edit"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CE-BSARCH",
+      "url": "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/BSArch.dpr"
+    },
+    {
+      "id": "CE-CK",
+      "url": "https://store.steampowered.com/app/1946180/"
+    },
+    {
+      "id": "CE-FUZ",
+      "url": "https://github.com/OpenFaceFX/OpenFaceFX/blob/main/docs/COMPATIBILITY.md"
+    },
+    {
+      "id": "CE-ORDER",
+      "url": "https://loot.github.io/docs/help/introduction-to-load-orders/"
+    },
+    {
+      "id": "CE-TEXT",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:File_Localization"
+    },
+    {
+      "id": "CE-VOICE",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:Voice_Line_Implementation"
+    },
+    {
+      "id": "CE-XEDIT",
+      "url": "https://github.com/TES5Edit/TES5Edit"
+    }
+  ]
+}

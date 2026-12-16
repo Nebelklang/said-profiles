@@ -1,0 +1,303 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source-backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "atrac-reader"
+        ]
+      },
+      "formats": [
+        {
+          "codecs": [
+            "atrac3",
+            "atrac3plus"
+          ],
+          "extension": ".at3"
+        }
+      ],
+      "scope": "codec_support"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codec": "atrac3plus",
+          "evidence": {
+            "classification": "source-backed",
+            "confidence": "documented_unverified",
+            "source": [
+              "psmf",
+              "psp-loader"
+            ]
+          },
+          "extension": ".pmf",
+          "format": "psmf",
+          "scope": "application_video",
+          "video_codec": "h264"
+        },
+        {
+          "audio_codec": "atrac3plus",
+          "evidence": {
+            "classification": "source-backed",
+            "confidence": "documented_unverified",
+            "source": [
+              "umd-video"
+            ]
+          },
+          "format": "umd-video",
+          "resolution_px": [
+            720,
+            480
+          ],
+          "scope": "movie_disc",
+          "video_codec": "h264"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "sources": [
+      {
+        "ref": "atrac-reader",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/BUILD.md"
+      },
+      {
+        "ref": "psmf",
+        "url": "https://www.ppsspp.org/docs/development/ppsspp-internals/mpeg/"
+      },
+      {
+        "ref": "psp-homebrew",
+        "url": "https://github.com/hrydgard/ppsspp-store"
+      },
+      {
+        "ref": "psp-images",
+        "url": "https://www.ppsspp.org/docs/getting-started/dumping-games/"
+      },
+      {
+        "ref": "psp-lang",
+        "url": "https://manuals.playstation.net/document/en/psp/current/settings/systemlanguage.html"
+      },
+      {
+        "ref": "psp-lang-api",
+        "url": "https://github.com/hrydgard/ppsspp/blob/master/Core/HLE/sceUtility.cpp"
+      },
+      {
+        "ref": "psp-loader",
+        "url": "https://github.com/hrydgard/ppsspp/blob/master/Core/PSPLoaders.cpp"
+      },
+      {
+        "ref": "psp-pkg",
+        "url": "https://github.com/hrydgard/ppsspp/blob/master/docs/pkg_notes.md#header"
+      },
+      {
+        "ref": "psp-texture",
+        "url": "https://www.ppsspp.org/docs/reference/use-texture-replacement/"
+      },
+      {
+        "ref": "umd-video",
+        "url": "https://www.ppsspp.org/docs/reference/umd-video/"
+      }
+    ]
+  },
+  "kind": "platform",
+  "language_switching": {
+    "api": "sceUtilityGetSystemParamInt",
+    "evidence": {
+      "classification": "source-backed",
+      "confidence": "documented_unverified",
+      "source": [
+        "psp-lang",
+        "psp-lang-api"
+      ]
+    },
+    "mechanism": "system_language",
+    "parameter": "PSP_SYSTEMPARAM_ID_INT_LANGUAGE",
+    "setting_path": [
+      "Settings",
+      "System Settings",
+      "System Language"
+    ]
+  },
+  "mod_injection": {
+    "runtime": "PPSSPP",
+    "strategies": [
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "psp-images",
+            "psp-loader",
+            "psp-homebrew"
+          ]
+        },
+        "path": "PSP/GAME/<app-id>/EBOOT.PBP",
+        "strategy": "homebrew_pbp"
+      },
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "psp-texture"
+          ]
+        },
+        "package": "textures.zip",
+        "path": "PSP/TEXTURES/<disc-id-without-hyphen>/",
+        "strategy": "texture_replacement"
+      },
+      {
+        "evidence": {
+          "classification": "inference",
+          "confidence": "documented_unverified",
+          "source": [
+            "psp-loader"
+          ]
+        },
+        "guest_mount": "disc0:/",
+        "scope": "emulator_source",
+        "strategy": "virtual_disc_directory"
+      }
+    ]
+  },
+  "packaging": {
+    "containers": [
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "psp-loader",
+            "psp-images"
+          ]
+        },
+        "extension": ".iso",
+        "format": "umd-iso",
+        "metadata_path": "PSP_GAME/PARAM.SFO",
+        "mount": "disc0:/",
+        "title_id_field": "DISC_ID"
+      },
+      {
+        "endianness": "little",
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "psp-loader"
+          ]
+        },
+        "filename": "EBOOT.PBP",
+        "first_section": "PARAM.SFO",
+        "format": "pbp",
+        "magic_hex": "00504250",
+        "section_offsets": 8
+      },
+      {
+        "endianness": "big",
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "psp-pkg"
+          ]
+        },
+        "extended_magic_hex": "7f657874",
+        "format": "pkg",
+        "item_size_bytes": 32,
+        "magic_hex": "7f504b47",
+        "scope": "psp_update_package",
+        "sections": [
+          "header",
+          "extended_header",
+          "metadata",
+          "data"
+        ]
+      }
+    ],
+    "emulator_disc_wrappers": {
+      "evidence": {
+        "classification": "source-backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "psp-images"
+        ]
+      },
+      "formats": [
+        "cso",
+        "chd"
+      ]
+    }
+  },
+  "platform": {
+    "display_name": "PlayStation Portable"
+  },
+  "profile_id": "psp",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      },
+      "evidence": {
+        "classification": "unverified",
+        "source": "ANTWORT.md#verification"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "atrac-reader",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/doc/BUILD.md"
+    },
+    {
+      "id": "psmf",
+      "url": "https://www.ppsspp.org/docs/development/ppsspp-internals/mpeg/"
+    },
+    {
+      "id": "psp-homebrew",
+      "url": "https://github.com/hrydgard/ppsspp-store"
+    },
+    {
+      "id": "psp-images",
+      "url": "https://www.ppsspp.org/docs/getting-started/dumping-games/"
+    },
+    {
+      "id": "psp-lang",
+      "url": "https://manuals.playstation.net/document/en/psp/current/settings/systemlanguage.html"
+    },
+    {
+      "id": "psp-lang-api",
+      "url": "https://github.com/hrydgard/ppsspp/blob/master/Core/HLE/sceUtility.cpp"
+    },
+    {
+      "id": "psp-loader",
+      "url": "https://github.com/hrydgard/ppsspp/blob/master/Core/PSPLoaders.cpp"
+    },
+    {
+      "id": "psp-pkg",
+      "url": "https://github.com/hrydgard/ppsspp/blob/master/docs/pkg_notes.md#header"
+    },
+    {
+      "id": "psp-texture",
+      "url": "https://www.ppsspp.org/docs/reference/use-texture-replacement/"
+    },
+    {
+      "id": "umd-video",
+      "url": "https://www.ppsspp.org/docs/reference/umd-video/"
+    }
+  ]
+}

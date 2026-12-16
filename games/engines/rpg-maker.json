@@ -1,0 +1,629 @@
+{
+  "engine": {
+    "family": "rpg-maker",
+    "runtime": "RPG Maker MV or MZ"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/MizaGBF/RPGMTL"
+        ]
+      },
+      "id": "mv-text-storage",
+      "summary": "RPG Maker MV uses JSON for its standard event and database data. Title plugins can add independent localization stores."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Ancurio/mkxp",
+          "https://github.com/MizaGBF/RPGMTL",
+          "https://www.rpg-maker.fr/dl/monos/aide/xp/source/rgss/rgss.html"
+        ]
+      },
+      "id": "rgss-xp-text",
+      "summary": "RPG Maker XP uses RGSS and Ruby Marshal .rxdata. An RGSSAD deployment can hold data and scripts separately from loose audio. mkxp can run compatible RGSS titles."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "rpg-maker",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "variants": {
+    "mv": {
+      "assets": {
+        "audio_voice": {
+          "addressing": "Core audio lookup uses category and resource name. A speech cue-to-name mapping requires title code or a plugin.",
+          "containers": [
+            {
+              "codecs": [
+                "Vorbis"
+              ],
+              "format": "ogg",
+              "note": "SE is a stock category and a candidate voice path only when the title uses it for speech.",
+              "paths": [
+                "www/audio/se/"
+              ]
+            },
+            {
+              "codecs": [
+                "AAC"
+              ],
+              "format": "m4a",
+              "note": "MV records M4A for additional deployment environments. The Windows/Mac authoring suggestions is Ogg.",
+              "paths": [
+                "www/audio/se/"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mv-assets"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mv-audio"
+          }
+        },
+        "lip_face_data": {
+          "evidence": {
+            "additional_sources": [
+              "mv-data"
+            ],
+            "confidence": "unknown",
+            "evidence": "unverified",
+            "source": "mv-assets"
+          }
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "event-message-command-strings",
+              "paths": [
+                "www/data/"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mv-output"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "mv-data"
+          },
+          "note": "Message events and choice branches carry on-screen text. A timed subtitle track requires title evidence."
+        },
+        "text": {
+          "addressing": "Data path plus record ID. Use map/event/page/command or common event/command coordinates for visible messages.",
+          "containers": [
+            {
+              "format": "rpg-maker-mv-json",
+              "paths": [
+                "www/data/System.json",
+                "www/data/Map<NNN>.json",
+                "www/data/CommonEvents.json",
+                "www/data/Troops.json"
+              ],
+              "token_profile": "rpg_maker_event_commands_and_message_escapes"
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mv-output",
+              "omori-depot",
+              "json-encoding"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "mv-data"
+          },
+          "note": "Paths show a Windows layout with www/. Core URLs are relative to the web application root. Use UTF-8 for interoperable JSON."
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "webm",
+              "note": "Documented desktop deployment format.",
+              "paths": [
+                "www/movies/"
+              ]
+            },
+            {
+              "format": "mp4",
+              "note": "Also documented for eligible target environments.",
+              "paths": [
+                "www/movies/"
+              ],
+              "video_codecs": [
+                "H.264"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mv-output"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mv-assets"
+          }
+        }
+      },
+      "engine": {
+        "evidence": {
+          "additional_sources": [
+            "mv-data"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": "mv-output"
+        },
+        "family": "rpg-maker-mv",
+        "runtime": "mv-nwjs-windows"
+      },
+      "evidence": {
+        "additional_sources": [
+          "mv-data"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "mv-output"
+      },
+      "known_pitfalls": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "mv-data"
+          },
+          "id": "nested-event-text",
+          "severity": "high",
+          "summary": "Indexed JSON records and nested event commands carry gameplay state alongside language data."
+        },
+        {
+          "evidence": {
+            "additional_sources": [
+              "mv-output",
+              "omori-depot"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "mv-data"
+          },
+          "id": "bundle-layout",
+          "severity": "medium",
+          "summary": "www/ is a deployment layout, while loader paths are relative to the web application root."
+        },
+        {
+          "evidence": {
+            "additional_sources": [
+              "mv-audio",
+              "mv-output"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "mv-assets"
+          },
+          "id": "media-flags",
+          "severity": "high",
+          "summary": "An audio extension alone does not establish an unprotected payload."
+        }
+      ],
+      "language_switching": {
+        "evidence": {
+          "additional_sources": [
+            "mv-plugins",
+            "mv-output"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "inference",
+          "source": "mv-data"
+        },
+        "note": "A stock System.json is insufficient to identify a live language switch."
+      },
+      "mod_injection": {
+        "encryption_or_drm": {
+          "note": "MV deployment offers optional image and audio encryption."
+        },
+        "evidence": {
+          "additional_sources": [
+            "mv-output"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": "mv-plugins"
+        },
+        "load_order": "Core PluginManager.setup traverses the supplied list in order, loading enabled entries once by name from js/plugins/ with script.async=false. Windows builds may locate the application under www/. A released title needs a supported injection point.",
+        "requires_repack": false,
+        "strategy": "project_plugin_manager_or_title_authorized_overlay"
+      },
+      "roundtrip_status": {
+        "audio_voice": {
+          "R0_byte_identical": {
+            "additional_sources": [
+              "mv-assets",
+              "mv-output"
+            ],
+            "evidence": "unverified",
+            "source": "mv-audio",
+            "status": "unverified"
+          },
+          "R1_same_length": {
+            "additional_sources": [
+              "mv-assets",
+              "mv-output"
+            ],
+            "evidence": "unverified",
+            "source": "mv-audio",
+            "status": "unverified"
+          },
+          "R2a_shorter": {
+            "additional_sources": [
+              "mv-assets",
+              "mv-output"
+            ],
+            "evidence": "unverified",
+            "source": "mv-audio",
+            "status": "unverified"
+          },
+          "R2b_equal_struct": {
+            "additional_sources": [
+              "mv-assets",
+              "mv-output"
+            ],
+            "evidence": "unverified",
+            "source": "mv-audio",
+            "status": "unverified"
+          },
+          "R2c_longer": {
+            "additional_sources": [
+              "mv-assets",
+              "mv-output"
+            ],
+            "evidence": "unverified",
+            "source": "mv-audio",
+            "status": "unverified"
+          }
+        }
+      },
+      "source_references": [
+        {
+          "id": "json-encoding",
+          "url": "https://www.rfc-editor.org/rfc/rfc8259#section-8.1"
+        },
+        {
+          "id": "mv-assets",
+          "url": "https://rpgmakerofficial.com/product/MV_Help/page/01_11_01.html"
+        },
+        {
+          "id": "mv-audio",
+          "url": "https://raw.githubusercontent.com/rpgtkoolmv/corescript/182e31449707ba7e406db0485c44c2a9d11e2dcd/js/rpg_managers/AudioManager.js"
+        },
+        {
+          "id": "mv-data",
+          "url": "https://raw.githubusercontent.com/rpgtkoolmv/corescript/182e31449707ba7e406db0485c44c2a9d11e2dcd/js/rpg_managers/DataManager.js"
+        },
+        {
+          "id": "mv-output",
+          "url": "https://rpgmakerofficial.com/product/MV_Help/page/01_11_03.html"
+        },
+        {
+          "id": "mv-plugins",
+          "url": "https://raw.githubusercontent.com/rpgtkoolmv/corescript/182e31449707ba7e406db0485c44c2a9d11e2dcd/js/rpg_managers/PluginManager.js"
+        },
+        {
+          "id": "omori-depot",
+          "url": "https://steamdb.info/depot/1150694/"
+        },
+        {
+          "id": "unverified",
+          "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+        }
+      ],
+      "title": {
+        "display_name": "RPG Maker MV",
+        "edition": "Windows runtime reference",
+        "game_id": "rpg-maker-mv",
+        "platform": "pc-windows"
+      }
+    },
+    "mz": {
+      "assets": {
+        "audio_voice": {
+          "addressing": "Author-defined speech cue through event or plugin. If an event uses Play SE, its sound selection belongs to the SE category.",
+          "containers": [
+            {
+              "codecs": [
+                "Vorbis"
+              ],
+              "format": "ogg",
+              "note": "SE directory is a candidate only if the title routes speech through that category.",
+              "paths": [
+                "audio/se/"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mz-events"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mz-assets"
+          }
+        },
+        "lip_face_data": {
+          "evidence": {
+            "additional_sources": [
+              "mz-messages"
+            ],
+            "confidence": "unknown",
+            "evidence": "unverified",
+            "source": "mz-assets"
+          }
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "event-message-command-strings",
+              "paths": [
+                "data/"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mz-events"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mz-messages"
+          },
+          "note": "Show Text and Show Choices are event commands. A timed secondary subtitle format requires title evidence."
+        },
+        "text": {
+          "addressing": "Database record ID and map/event/page/command positions. MZ event parameters carry message speaker names, choices and text.",
+          "containers": [
+            {
+              "format": "rpg-maker-mz-json",
+              "paths": [
+                "data/System.json",
+                "data/Map<NNN>.json",
+                "data/CommonEvents.json",
+                "data/Troops.json"
+              ],
+              "token_profile": "rpg_maker_event_commands_and_message_escapes"
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mz-messages",
+              "mz-events",
+              "json-encoding"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mz-db"
+          },
+          "note": "Use UTF-8 for interoperable JSON."
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "webm",
+              "note": "Documented Windows/Mac video format.",
+              "paths": [
+                "movies/"
+              ]
+            },
+            {
+              "format": "mp4",
+              "note": "Also documented for eligible target environments.",
+              "paths": [
+                "movies/"
+              ],
+              "video_codecs": [
+                "H.264"
+              ]
+            }
+          ],
+          "evidence": {
+            "additional_sources": [
+              "mz-events"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mz-assets"
+          }
+        }
+      },
+      "engine": {
+        "evidence": {
+          "additional_sources": [
+            "mz-db"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": "mz-output"
+        },
+        "family": "rpg-maker-mz",
+        "runtime": "mz-nwjs-windows"
+      },
+      "evidence": {
+        "additional_sources": [
+          "mz-db"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "mz-output"
+      },
+      "known_pitfalls": [
+        {
+          "evidence": {
+            "additional_sources": [
+              "mz-messages",
+              "mz-plugins"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mz-events"
+          },
+          "id": "mv-mz-drift",
+          "severity": "high",
+          "summary": "MZ has message and plugin command fields that require the MZ event layout."
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "evidence": "source_backed",
+            "source": "mz-output"
+          },
+          "id": "unused-assets",
+          "severity": "medium",
+          "summary": "Exclude Unused Files can omit assets reached indirectly through plugins."
+        },
+        {
+          "evidence": {
+            "additional_sources": [
+              "purgatory-depot"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "mz-output"
+          },
+          "id": "wrapped-media",
+          "severity": "high",
+          "summary": "A title can ship wrapped audio alongside plain data JSON."
+        }
+      ],
+      "language_switching": {
+        "evidence": {
+          "additional_sources": [
+            "mz-plugins",
+            "purgatory-depot"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "inference",
+          "source": "mz-db"
+        }
+      },
+      "mod_injection": {
+        "encryption_or_drm": {
+          "note": "MZ deployment offers optional image and audio encryption."
+        },
+        "evidence": {
+          "additional_sources": [
+            "mz-plugin-order",
+            "mz-output"
+          ],
+          "confidence": "documented_unverified",
+          "evidence": "source_backed",
+          "source": "mz-plugins"
+        },
+        "load_order": "Use the configured Plugin Manager list and each plugin's relative-order requirements. The Windows example ships js/plugins.js, js/plugins/ and js/rmmz_managers.js at the application root.",
+        "requires_repack": false,
+        "strategy": "project_plugin_manager_or_title_authorized_overlay"
+      },
+      "roundtrip_status": {
+        "audio_voice": {
+          "R0_byte_identical": {
+            "additional_sources": [
+              "mz-events",
+              "mz-output"
+            ],
+            "evidence": "unverified",
+            "source": "mz-assets",
+            "status": "unverified"
+          },
+          "R1_same_length": {
+            "additional_sources": [
+              "mz-events",
+              "mz-output"
+            ],
+            "evidence": "unverified",
+            "source": "mz-assets",
+            "status": "unverified"
+          },
+          "R2a_shorter": {
+            "additional_sources": [
+              "mz-events",
+              "mz-output"
+            ],
+            "evidence": "unverified",
+            "source": "mz-assets",
+            "status": "unverified"
+          },
+          "R2b_equal_struct": {
+            "additional_sources": [
+              "mz-events",
+              "mz-output"
+            ],
+            "evidence": "unverified",
+            "source": "mz-assets",
+            "status": "unverified"
+          },
+          "R2c_longer": {
+            "additional_sources": [
+              "mz-events",
+              "mz-output"
+            ],
+            "evidence": "unverified",
+            "source": "mz-assets",
+            "status": "unverified"
+          }
+        }
+      },
+      "source_references": [
+        {
+          "id": "json-encoding",
+          "url": "https://www.rfc-editor.org/rfc/rfc8259#section-8.1"
+        },
+        {
+          "id": "mz-assets",
+          "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_11_01.html"
+        },
+        {
+          "id": "mz-db",
+          "url": "https://rpgmakerofficial.com/product/mz/plugin/javascript/script_reference/database.pdf"
+        },
+        {
+          "id": "mz-events",
+          "url": "https://rpgmakerofficial.com/product/mz/plugin/javascript/script_reference/eventcode.pdf"
+        },
+        {
+          "id": "mz-messages",
+          "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_10_01.html"
+        },
+        {
+          "id": "mz-output",
+          "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_11_03.html"
+        },
+        {
+          "id": "mz-plugin-order",
+          "url": "https://rpgmakerofficial.com/product/mz/plugin/start/dounyu.html"
+        },
+        {
+          "id": "mz-plugins",
+          "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_11_05.html"
+        },
+        {
+          "id": "purgatory-depot",
+          "url": "https://steamdb.info/depot/2851771/"
+        },
+        {
+          "id": "unverified",
+          "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+        }
+      ],
+      "title": {
+        "display_name": "RPG Maker MZ",
+        "edition": "Windows runtime reference",
+        "game_id": "rpg-maker-mz",
+        "platform": "pc-windows"
+      }
+    }
+  }
+}

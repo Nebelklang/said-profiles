@@ -1,0 +1,40 @@
+{
+  "category": "audio_container",
+  "facts": {
+    "container": "RIFF/WAVE",
+    "metadata": "bext",
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "text",
+        "sources": [
+          "https://tech.ebu.ch/docs/tech/tech3285.pdf"
+        ],
+        "value": {
+          "Description_bytes": 256,
+          "OriginatorReference_bytes": 32,
+          "Originator_bytes": 32
+        }
+      }
+    ],
+    "time_reference": "samples_since_midnight"
+  },
+  "file_extensions": [
+    ".wav"
+  ],
+  "format_id": "broadcast-wave",
+  "name": "Broadcast Wave metadata and RF64/BW64 boundaries",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/ebu/libbw64",
+    "https://mediaarea.net/BWFMetaEdit",
+    "https://tech.ebu.ch/docs/tech/tech3285.pdf",
+    "https://tech.ebu.ch/publications/tech3306",
+    "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2088-2-202511-I!!PDF-E.pdf"
+  ],
+  "spec": {
+    "owner": "European Broadcasting Union",
+    "url": "https://tech.ebu.ch/docs/tech/tech3285.pdf",
+    "version": "EBU Tech 3285 v2.0 (May 2011)"
+  }
+}

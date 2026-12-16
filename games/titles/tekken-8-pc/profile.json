@@ -1,0 +1,369 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "Wwise media",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "teAudio"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        }
+      },
+      "media_extension": ".wem",
+      "note": "The community toolkit documents Wwise WEM as a format for sound replacements. Character voice bank and original codec coverage remain open.",
+      "system": "Wwise media reported for sound modding"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "paths": [
+            "Polaris/Content/Movies/usm/Story/"
+          ],
+          "scope": "Loose offline story movie inventory."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "depot",
+          "cri"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "Polaris/Content/Paks/pakchunk50-Windows.pak",
+          "Polaris/Content/Paks/pakchunk50-Windows.ucas",
+          "Polaris/Content/Paks/pakchunk50-Windows.utoc"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "Polaris/Content/Paks/pakchunk50-Windows.pak",
+      "Polaris/Content/Paks/pakchunk50-Windows.ucas",
+      "Polaris/Content/Paks/pakchunk50-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "1778820"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "1778821"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 5 edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "teEngine"
+        ]
+      },
+      "id": "ps5"
+    },
+    {
+      "differences": {
+        "note": "Xbox Series X|S edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "teEngine"
+        ]
+      },
+      "id": "xbox-series"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "teEngine"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "cri",
+        "url": "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_overview.html"
+      },
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/1778821/"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1778820/?l=english"
+      },
+      {
+        "ref": "teAudio",
+        "url": "https://github.com/BruhLookAtThis/soundKit_TK"
+      },
+      {
+        "ref": "teEngine",
+        "url": "https://www.bandainamcoent.com/games/tekken-8"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:cri-usm",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant",
+      "pl",
+      "ru",
+      "th",
+      "es-419"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant",
+      "pl",
+      "ru",
+      "th",
+      "es-419"
+    ],
+    "voice": [
+      "en"
+    ],
+    "voice_scope_note": "Full Audio is a Steam catalog category. The character speech inventory is unverified."
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "note": "The Steam title includes online play.",
+    "scope": "offline_localization_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "tekken-8-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cri",
+      "url": "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_overview.html"
+    },
+    {
+      "id": "teAudio",
+      "url": "https://github.com/BruhLookAtThis/soundKit_TK"
+    },
+    {
+      "id": "teEngine",
+      "url": "https://www.bandainamcoent.com/games/tekken-8"
+    }
+  ],
+  "title": {
+    "display_name": "Tekken 8",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "tekken-8",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

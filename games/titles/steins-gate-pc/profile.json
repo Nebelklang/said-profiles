@@ -1,0 +1,296 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sg-store",
+          "sg-depot",
+          "mages-mpk"
+        ]
+      },
+      "locales": {
+        "ja": {
+          "codec": "vorbis",
+          "container": "mpk",
+          "paths": [
+            "USRDIR/voice.mpk"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "binding": "script_dialogue",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sg-store",
+          "sg-patch",
+          "sg-patch-guide"
+        ]
+      },
+      "note": "The Improvement Patch includes its own movie subtitle resources. The stock movie subtitle layout remains unknown."
+    },
+    "text": {
+      "addressing": "script_member_and_message_reference",
+      "containers": [
+        {
+          "format": "mpk",
+          "member_format": "sc3",
+          "member_glob": "*.scx",
+          "paths": [
+            "USRDIR/script.mpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sg-patch",
+          "mages"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "USRDIR/movie/1920x1080/title.bk2"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sg-depot"
+        ]
+      },
+      "note": "Example from the Japanese depot. Track presence and locale selection are unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sg-patch",
+        "sg-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "USRDIR/script.mpk",
+      "USRDIR/voice.mpk"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "sg-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "412830"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sg-store",
+        "mages"
+      ]
+    },
+    "runtime": "MAGES."
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/CommitteeOfZero/compendium/blob/master/general_engine_information.md"
+      },
+      {
+        "url": "https://github.com/rdavisau/sg-unpack"
+      },
+      {
+        "url": "https://steamdb.info/depot/412832/apps/"
+      },
+      {
+        "url": "https://github.com/CommitteeOfZero/sghd-patch"
+      },
+      {
+        "url": "https://sonome.dareno.me/projects/sghd.html"
+      },
+      {
+        "url": "https://store.steampowered.com/app/412830/?l=english"
+      },
+      {
+        "url": "https://steamcommunity.com/app/412830/discussions/0/690872665915849386/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sg-patch",
+          "sg-depot"
+        ]
+      },
+      "id": "edition-and-language-depot",
+      "severity": "high",
+      "summary": "Record the language depot and original release before using an archive path or script mapping."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sg-store"
+      ]
+    },
+    "independent_text_voice": false,
+    "switching": "steam_game_language",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "sg-switch",
+          "sg-store"
+        ]
+      },
+      "independent_text_voice": false,
+      "mechanism": "steam_game_language",
+      "note": "The Steam text language selection is community-reported. Japanese is the sole voice locale in the publisher matrix."
+    },
+    "text": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sg-patch-guide",
+        "sg-patch"
+      ]
+    },
+    "note": "The project documents Steam-install patching and supplies its own resources.",
+    "strategy": "committee_of_zero_steam_improvement_patch"
+  },
+  "profile_id": "steins-gate-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mages",
+      "url": "https://github.com/CommitteeOfZero/compendium/blob/master/general_engine_information.md"
+    },
+    {
+      "id": "mages-mpk",
+      "url": "https://github.com/rdavisau/sg-unpack"
+    },
+    {
+      "id": "sg-depot",
+      "url": "https://steamdb.info/depot/412832/apps/"
+    },
+    {
+      "id": "sg-patch",
+      "url": "https://github.com/CommitteeOfZero/sghd-patch"
+    },
+    {
+      "id": "sg-patch-guide",
+      "url": "https://sonome.dareno.me/projects/sghd.html"
+    },
+    {
+      "id": "sg-store",
+      "url": "https://store.steampowered.com/app/412830/?l=english"
+    },
+    {
+      "id": "sg-switch",
+      "url": "https://steamcommunity.com/app/412830/discussions/0/690872665915849386/"
+    }
+  ],
+  "title": {
+    "display_name": "STEINS;GATE",
+    "edition": "2016 Steam Windows visual novel",
+    "game_id": "steins-gate",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

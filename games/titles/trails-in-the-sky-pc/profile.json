@@ -1,0 +1,214 @@
+{
+  "assets": {
+    "audio_voice": {
+      "coverage": "Steam's Full Audio label identifies the advertised locale. Retail dialogue coverage and archive IDs remain unverified.",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-sky"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sky",
+        "launch-sky"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ed6_win_DX9.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "251150"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate console editions. Steam language and archive data apply to the XSEED PC release."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "skVoice",
+          "skScripts"
+        ]
+      },
+      "id": "evolution-console",
+      "platform_group": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trAureole",
+        "skyDat"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/251150/?l=english"
+      },
+      {
+        "url": "https://github.com/Aureole-Suite"
+      },
+      {
+        "url": "https://github.com/Aureole-Suite/LB-ARK"
+      },
+      {
+        "url": "https://github.com/ZhenjianYang/SoraVoice"
+      },
+      {
+        "url": "https://github.com/ZhenjianYang/SoraVoiceScripts"
+      },
+      {
+        "url": "https://github.com/Kyuuhachi/TrailsDoc"
+      },
+      {
+        "url": "https://steamdb.info/app/251150/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "skVoice",
+          "skScripts",
+          "steam-sky"
+        ]
+      },
+      "id": "evolution-is-separate",
+      "severity": "medium",
+      "summary": "SoraVoice documents an optional voice-loader route for compatible editions and scripts."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sky"
+      ]
+    },
+    "independent_text_voice": false
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sky"
+      ]
+    },
+    "storefront_subtitle_labels": [],
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trAureole",
+        "zeroArcs",
+        "skScripts"
+      ]
+    },
+    "strategy": "Classic Sky community script tooling for matching game and edition. No runtime injection route was validated for replacement retail voice."
+  },
+  "profile_id": "trails-in-the-sky-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-sky",
+      "url": "https://steamdb.info/app/251150/config/"
+    },
+    {
+      "id": "skScripts",
+      "url": "https://github.com/ZhenjianYang/SoraVoiceScripts"
+    },
+    {
+      "id": "skVoice",
+      "url": "https://github.com/ZhenjianYang/SoraVoice"
+    },
+    {
+      "id": "skyDat",
+      "url": "https://github.com/Aureole-Suite/LB-ARK"
+    },
+    {
+      "id": "steam-sky",
+      "url": "https://store.steampowered.com/app/251150/?l=english"
+    },
+    {
+      "id": "trAureole",
+      "url": "https://github.com/Aureole-Suite"
+    },
+    {
+      "id": "zeroArcs",
+      "url": "https://github.com/Kyuuhachi/TrailsDoc"
+    }
+  ],
+  "title": {
+    "display_name": "Trails in the Sky",
+    "game_id": "trails-in-the-sky",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": "FMOD banks",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/soundbank.py"
+        ]
+      },
+      "id": "fmod-fsb5",
+      "summary": "FSB5 banks contain indexed samples with their format selected at bank level. Establish the shipped bank and entry before choosing a write codec."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.fmod.com/docs/2.04/studio/managing-assets.html"
+        ]
+      },
+      "id": "fmod-studio-bank-assets",
+      "summary": "FMOD Studio organizes events and sample data into banks. An extension alone does not establish a bank's compression or per-sample channel layout."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://fmod.com/docs/2.04/api/studio-guide.html",
+          "https://www.fmod.com/docs/2.04/studio/fmod-studio-concepts.html"
+        ]
+      },
+      "id": "studio-banks-and-strings",
+      "summary": "FMOD Studio exports banks; event path lookup depends on the associated strings bank."
+    },
+    {
+      "applies_to": [
+        "dark-souls-remastered",
+        "dark-souls-ii-sotfs",
+        "dark-souls-iii",
+        "sekiro"
+      ],
+      "data": {
+        "event_project_format": "fev",
+        "voice_container": "fsb"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/SekiroDictionary.txt",
+          "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/File%20Dictionaries/DS1R-File-Dictionary.json",
+          "https://www.cryengine.com/docs/static/engines/cryengine-3/categories/1114113/pages/1310914",
+          "https://www.fig14.com/ds3/sound.html",
+          "https://www.fmod.com/docs/2.04/api/core-api-concepts.html",
+          "https://www.nexusmods.com/darksouls/mods/1193?tab=description"
+        ]
+      },
+      "id": "fmod-designer"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://fmod.com/docs/2.04/api/studio-guide.html"
+        ]
+      },
+      "id": "studio_banks",
+      "summary": "FMOD Studio .bank files hold metadata or samples. The strings bank resolves event paths to GUIDs and carries no samples."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://fmod.com/docs/2.04/api/studio-api-bank.html"
+        ]
+      },
+      "id": "fmod-bank-roles",
+      "parents": [
+        "middleware:fmod"
+      ],
+      "summary": "FMOD banks hold event metadata and can co-locate or separate sample data."
+    },
+    {
+      "display_name": "FMOD",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/tkhquang/KCD2Tools/blob/main/SoundFramework/docs/MODDING.md",
+          "https://steamdb.info/depot/1771303/"
+        ]
+      },
+      "id": "fmod-runtime-vs-stock-voice",
+      "scope": "Evidence is from Kingdom Come: Deliverance II. The voice file payload remains unverified.",
+      "summary": "FMOD Studio runtime presence identifies integration. It provides no evidence by itself for the encoding of a game's stock recorded dialogue."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://fmod.com/docs/2.04/api/glossary.html"
+        ]
+      },
+      "id": "fmod-sample-bank",
+      "scope": "FMOD Ex and FMOD Engine",
+      "summary": "FSB contains encoded samples. Legacy Ex banks can use codecs unsupported by the current engine."
+    }
+  ],
+  "format_facts": {
+    "american-truck-simulator-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "engine": {
+        "runtime": "FMOD Studio"
+      },
+      "sources": [
+        "https://blog.scssoft.com/2020/04/american-truck-simulator-137-release.html",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Game_data",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Mod_manager",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Sound",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Sound/Downloads",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Sound/Modding",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Units/sound_data_voice_navigation",
+        "https://store.steampowered.com/app/270880/American_Truck_Simulator/"
+      ]
+    },
+    "assetto-corsa-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "content/cars/"
+        ]
+      },
+      "sources": [
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://github.com/inconsistentPassion/EngineSimAutoRecorder",
+        "https://store.steampowered.com/app/244210/Assetto_Corsa/",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html"
+      ]
+    },
+    "beamng-drive-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "content/art_sound.zip"
+        ]
+      },
+      "sources": [
+        "https://documentation.beamng.com/modding/levels/level_formats/datablocks/sfxtrack/",
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://store.steampowered.com/app/284160/BeamNGdrive/",
+        "https://support.beamng.com/drive/pc/mods-gameplay/install-mods/install-mods-manually/",
+        "https://www.beamng.com/threads/custom-fmod-sound-bank-for-vehicle-mods.108970/",
+        "https://www.beamng.com/threads/how-do-i-make-a-very-old-mod-use-newer-engine-sounds.107764/",
+        "https://www.beamng.com/threads/linux-port-%E2%80%93-feedback-known-issues-and-faq.86422/page-55",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html"
+      ]
+    },
+    "dark-souls-iii-pc": {
+      "assets": {
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "bik-extension-video-candidate",
+              "paths": [
+                "Game/movie/fdp_opening.bik",
+                "Game/movie/fdp_endroll_ww.bik"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/Atvaark/DarkSoulsIII.FileFormats/blob/master/files_pc.tsv",
+        "https://store.steampowered.com/app/374320/"
+      ]
+    },
+    "dark-souls-prepare-to-die-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/LoVals/SoundSouls",
+        "https://store.steampowered.com/oldnews/?appgroupname=Namco+Bandai+Games&appids=234670%2C226410%2C236450%2C211420%2C246250%2C246257%2C246256%2C246255%2C246254%2C246253%2C246252%2C246251%2C247260%2C236490%2C228400%2C226780%2C212410%2C202310%2C81964%2C81713%2C2028689%2C2028627%2C2028401%2C2028337%2C2028319%2C81841%2C81840&enddate=1577865600&feed=steam_release",
+        "https://www.nexusmods.com/darksouls/mods/1195?tab=docs"
+      ]
+    },
+    "dark-souls-remastered-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/LoVals/SoundSouls",
+        "https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/",
+        "https://www.nexusmods.com/darksouls/mods/1195?tab=docs",
+        "https://www.nexusmods.com/darksoulsremastered/mods/241"
+      ]
+    },
+    "dont-starve-together-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://kleiforums.com/forums/topic/88309-solved-custom-item-speech-and-sounds/",
+        "https://kleiforums.com/klei-bug-tracker/dont-starve-together/regarding-no-sounds-r62080/",
+        "https://store.steampowered.com/app/322330/"
+      ]
+    },
+    "euro-truck-simulator-2-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "engine": {
+        "runtime": "FMOD Studio"
+      },
+      "sources": [
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Game_data",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Mod_manager",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Sound",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Sound/Downloads",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Sound/Modding",
+        "https://modding.scssoft.com/wiki/Documentation/Engine/Units/sound_data_voice_navigation",
+        "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/"
+      ]
+    },
+    "fmod": {
+      "assets": {
+        "lip_face_data": {
+          "id": "fmod-lip-face"
+        },
+        "subtitles": {
+          "id": "fmod-subtitles"
+        },
+        "text": {
+          "id": "fmod-text"
+        },
+        "video_with_audio": {
+          "id": "fmod-video"
+        }
+      },
+      "codecs": [
+        {
+          "id": "fmod-pc-common"
+        },
+        {
+          "id": "fmod-legacy-codecs"
+        },
+        {
+          "id": "fmod-platform-limits"
+        },
+        {
+          "id": "fmod-encoding-is-not-extension"
+        }
+      ],
+      "containers": [
+        {
+          "extensions": [
+            ".bank",
+            ".assets.bank",
+            ".streams.bank"
+          ],
+          "id": "fmod-studio-bank"
+        },
+        {
+          "extensions": [
+            ".strings.bank"
+          ],
+          "id": "fmod-strings-bank"
+        },
+        {
+          "extensions": [
+            ".fsb"
+          ],
+          "id": "fmod-fsb"
+        },
+        {
+          "id": "fmod-legacy-generations"
+        }
+      ],
+      "language_switching": {
+        "id": "fmod-locales"
+      },
+      "sources": [
+        "https://docs.unity.com/en-us/engine/6000.0/manual/building-and-publishing/streaming-assets",
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://fmod.com/docs/2.04/api/studio-api-system.html",
+        "https://fmod.com/docs/2.04/api/studio-guide.html",
+        "https://github.com/vgmstream/vgmstream/blob/master/src/meta/fsb.c",
+        "https://github.com/vgmstream/vgmstream/blob/master/src/meta/fsb5.c",
+        "https://www.fmod.com/docs/2.04/api/glossary.html",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html",
+        "https://www.fmod.com/docs/2.04/studio/getting-events-into-your-game.html",
+        "https://www.fmod.com/docs/2.04/studio/glossary.html",
+        "https://www.fmod.com/docs/2.04/studio/managing-assets.html",
+        "https://www.fmod.com/docs/2.04/unity/settings.html",
+        "https://www.fmod.com/docs/2.04/unity/user-guide.html",
+        "https://www.fmod.com/docs/2.04/unreal/user-guide.html"
+      ],
+      "timing_and_loop_metadata": [
+        {
+          "id": "fmod-sample-duration"
+        },
+        {
+          "id": "fmod-loop-conventions"
+        },
+        {
+          "id": "fmod-event-duration"
+        }
+      ],
+      "typical_relative_paths": [
+        {
+          "id": "fmod-unity-path-template",
+          "pattern": "<game-data-dir>/StreamingAssets/<bank-subfolder>/*.bank"
+        },
+        {
+          "id": "fmod-unreal-path-template",
+          "pattern": "<project>/Content/FMOD/<platform>/*.bank"
+        },
+        {
+          "id": "fmod-bank-root-template",
+          "pattern": "<bank-root>/*.fsb"
+        }
+      ]
+    },
+    "noita-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/AbsoluteGoddus/Noita-Guide/blob/master/guide.md",
+        "https://noitagame.com/release_notes/",
+        "https://store.steampowered.com/app/881100/"
+      ]
+    },
+    "project-zomboid-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "fmod-studio-bank",
+              "paths": [
+                "media/sound/banks/Desktop/*.bank"
+              ]
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "Project Zomboid translation tables",
+              "paths": [
+                "media/lua/shared/Translate/"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "media/sound/banks/Desktop/",
+          "media/lua/shared/Translate/"
+        ]
+      },
+      "sources": [
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://github.com/TheIndieStone/ProjectZomboidTranslations/blob/master/README.md",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=2777287955",
+        "https://store.steampowered.com/app/108600/Project_Zomboid/",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html"
+      ]
+    },
+    "subnautica-below-zero-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "fmod-studio-bank",
+              "paths": [
+                "SubnauticaZero_Data/StreamingAssets/Player.bank"
+              ]
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "fmod-studio-bank",
+              "paths": [
+                "SubnauticaZero_Data/StreamingAssets/Player.bank"
+              ]
+            }
+          }
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "language files",
+              "paths": [
+                "SubnauticaZero_Data/StreamingAssets/SNUnmanagedData/LanguageFiles/"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "SubnauticaZero_Data/StreamingAssets/Player.bank"
+        ]
+      },
+      "sources": [
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://github.com/Bisa/Autosave",
+        "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/tutorials/audio.md",
+        "https://store.steampowered.com/app/848450/Subnautica_Below_Zero/",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html",
+        "https://www.nexusmods.com/subnauticabelowzero/mods/570"
+      ]
+    },
+    "war-thunder-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "config.blk",
+          "sound/"
+        ]
+      },
+      "engine": {
+        "runtime": "FMOD Studio"
+      },
+      "sources": [
+        "https://github.com/GaijinEntertainment/fmod_studio_warthunder_for_modders/blob/master/Readme.md",
+        "https://store.steampowered.com/app/236390/War_Thunder/",
+        "https://warthunder.com/en/game/changelog/current/1869",
+        "https://wiki.warthunder.com/cdk/creation_sound"
+      ]
+    },
+    "x-plane-11-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Aircraft/"
+        ]
+      },
+      "engine": {
+        "runtime": "FMOD Studio"
+      },
+      "sources": [
+        "https://developer.x-plane.com/article/sound-snd-file-format-specification/",
+        "https://developer.x-plane.com/article/using-fmod-with-x-plane/",
+        "https://store.steampowered.com/app/269950/XPlane_11/",
+        "https://www.x-plane.com/manuals/desktop/11/"
+      ]
+    },
+    "x-plane-12-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Aircraft/"
+        ]
+      },
+      "engine": {
+        "runtime": "FMOD Studio"
+      },
+      "sources": [
+        "https://developer.x-plane.com/article/fmod-2-0-upgrade-notes/",
+        "https://developer.x-plane.com/article/sound-snd-file-format-specification/",
+        "https://developer.x-plane.com/article/using-fmod-with-x-plane/",
+        "https://store.steampowered.com/app/2014780/XPlane_12/",
+        "https://www.x-plane.com/manuals/desktop/"
+      ]
+    }
+  },
+  "kind": "middleware",
+  "profile_id": "fmod",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

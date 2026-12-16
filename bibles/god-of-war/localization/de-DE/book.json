@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Der offizielle Roman zum Game"
+      },
+      "evidence": "source_backed",
+      "id": "loc-novel-2010-title-de-book",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/God_of_War"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:gow-novel-2010",
+        "label_en": "God of War (2010 Novel)",
+        "type": "title"
+      },
+      "target": "God of War: Der offizielle Roman zum Game",
+      "text_en": "Published in German by Panini (2010, ISBN 978-3-8332-2045-6), translated by Timothy Stahl."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "God of War II: Der offizielle Roman zum Game"
+      },
+      "evidence": "source_backed",
+      "id": "loc-novel-2013-title-de-book",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/God_of_War"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:gow-novel-2-2013",
+        "label_en": "God of War II (2013 Novel)",
+        "type": "title"
+      },
+      "target": "God of War II: Der offizielle Roman zum Game",
+      "text_en": "Published in German by Panini (2013, ISBN 978-3-8332-2704-2), translated by Timothy Stahl."
+    }
+  ],
+  "layer": {
+    "id": "loc-de-DE-book",
+    "level": "localization_line",
+    "parents": [
+      "franchise-god-of-war",
+      "loc-de-DE-game-l10n"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "god-of-war",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

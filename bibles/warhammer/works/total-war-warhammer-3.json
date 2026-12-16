@@ -1,0 +1,149 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-total-war-warhammer-3",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "source": {
+        "url": "https://store.steampowered.com/app/1142710/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "total-war-warhammer-3",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-belakor",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "total-war-warhammer-3"
+        ]
+      },
+      "source": {
+        "url": "https://www.pcgamesn.com/total-war-warhammer-3/final-boss-battle-interview"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:belakor",
+        "label_en": "Be'lakor",
+        "type": "character"
+      },
+      "text_en": "Daemon Prince in the Realm of Chaos campaign."
+    },
+    {
+      "actor": "actor:richard-armitage",
+      "evidence": "source_backed",
+      "id": "cast-belakor-richard-armitage-en-total-war-warhammer-3",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "scope": {
+        "works": [
+          "total-war-warhammer-3"
+        ]
+      },
+      "source": {
+        "url": "https://www.pcgamesn.com/total-war-warhammer-3/final-boss-battle-interview"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:belakor",
+        "type": "character"
+      }
+    },
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 143114
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "scope": {
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1142710",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-total-war-warhammer-3-steam-1142710",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "total-war-warhammer-3"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1142710/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-total-war-warhammer-3-steam-1142710",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "work-total-war-warhammer-3",
+    "level": "work",
+    "parents": [
+      "continuity-total-war-fantasy",
+      "line-total-war-warhammer"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "work": "total-war-warhammer-3"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "total-war-fantasy"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "warhammer"
+    ],
+    "id": "total-war-warhammer-3",
+    "lines": [
+      "total-war-warhammer"
+    ],
+    "medium": "game",
+    "release_date": "2022-02-16",
+    "release_date_kind": "listed_pc_date",
+    "release_order": 19,
+    "source": {
+      "url": "https://store.steampowered.com/app/1142710/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Total War: WARHAMMER III",
+    "year": 2022
+  }
+}

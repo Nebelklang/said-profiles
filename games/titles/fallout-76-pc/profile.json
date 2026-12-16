@@ -1,0 +1,384 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "de-DE": {
+          "depot": 1151349,
+          "paths": [
+            "Data/SeventySix - Voices_de.ba2",
+            "Data/SeventySix - 01UpdateVoices_de.ba2"
+          ]
+        },
+        "en-US": {
+          "depot": 1151342,
+          "paths": [
+            "Data/SeventySix - Voices.ba2",
+            "Data/SeventySix - 01UpdateVoices.ba2"
+          ]
+        },
+        "es-ES": {
+          "depot": 1158677,
+          "paths": [
+            "Data/SeventySix - Voices_es.ba2"
+          ]
+        },
+        "fr-FR": {
+          "depot": 1151348,
+          "paths": [
+            "Data/SeventySix - Voices_fr.ba2",
+            "Data/SeventySix - 01UpdateVoices_fr.ba2"
+          ]
+        },
+        "it-IT": {
+          "depot": 1158671,
+          "paths": [
+            "Data/SeventySix - Voices_it.ba2",
+            "Data/SeventySix - 01UpdateVoices_it.ba2"
+          ]
+        },
+        "ja-JP": {
+          "depot": 1158672,
+          "paths": [
+            "Data/SeventySix - Voices_ja.ba2",
+            "Data/SeventySix - 01UpdateVoices_ja.ba2"
+          ]
+        }
+      },
+      "member_format": "fuz"
+    },
+    "lip_face_data": {
+      "container_ref": "/assets/audio_voice",
+      "member_format": "lip_in_fuz"
+    },
+    "subtitles": {
+      "container_ref": "/assets/text/containers/0"
+    },
+    "text": {
+      "containers": [
+        {
+          "example_member_basename": "SeventySix_en.STRINGS",
+          "paths": [
+            "Data/SeventySix - Localization.ba2"
+          ]
+        },
+        {
+          "paths": [
+            "Data/SeventySix - Interface.ba2",
+            "Data/SeventySix - Interface_*.ba2"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "paths": [
+            "Data/Video/*.bk2"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/SeventySix.esm",
+      "Data/SeventySix - Localization.ba2"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1151340"
+      },
+      {
+        "source": "steam_depot_manifest:1151343",
+        "value": "2795460546598869509"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "text_selector": "Windows preferred languages",
+        "voice_selector": "Settings > Audio > Voice Language"
+      },
+      "id": "xbox-app-pc"
+    },
+    {
+      "differences": {
+        "platform_families": [
+          "playstation",
+          "xbox"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "variant": "fallout76"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "/assets/audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-archives",
+          "f76-fr",
+          "f76-de",
+          "f76-it",
+          "f76-ja",
+          "f76-es",
+          "f76-fuz",
+          "fo-audio-wiki"
+        ]
+      },
+      "/assets/lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-fuz"
+        ]
+      },
+      "/assets/subtitles": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "f76-strings",
+          "xtranslator"
+        ]
+      },
+      "/assets/text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-archives",
+          "f76-strings",
+          "xtranslator"
+        ]
+      },
+      "/assets/video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-core",
+          "rad-bink"
+        ]
+      },
+      "/build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-core",
+          "f76-archives",
+          "f76-depots"
+        ]
+      },
+      "/editions": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-platforms",
+          "f76-xbox-pc"
+        ]
+      },
+      "/engine": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "xtranslator",
+          "fo-audio-wiki"
+        ]
+      },
+      "/known_pitfalls/0": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "f76-langs",
+          "f76-depots"
+        ]
+      },
+      "/locales": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-langs",
+          "f76-depots",
+          "steam-language"
+        ]
+      },
+      "/mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-mod-support"
+        ]
+      },
+      "/roundtrip_status": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "/title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "f76-platforms",
+          "f76-depots"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "f76-platforms",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/57493/~/which-platforms-can-i-play-fallout-76-on%253F"
+      },
+      {
+        "ref": "f76-depots",
+        "url": "https://steamdb.info/app/1151340/depots/"
+      },
+      {
+        "ref": "f76-xbox-pc",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/65707/~/how-do-i-change-the-language-for-fallout-76-on-the-xbox-app-for-pc%253F"
+      },
+      {
+        "ref": "xtranslator",
+        "url": "https://www.nexusmods.com/skyrimspecialedition/mods/134?tab=description"
+      },
+      {
+        "ref": "fo-audio-wiki",
+        "url": "https://fallout-wiki.com/Les_Archives_de_Vault-Tec%3AFichiers_audio"
+      },
+      {
+        "ref": "f76-core",
+        "url": "https://steamdb.info/depot/1151343/apps/"
+      },
+      {
+        "ref": "f76-archives",
+        "url": "https://steamdb.info/depot/1151342/apps/"
+      },
+      {
+        "ref": "f76-langs",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/43247/~/which-languages-are-supported-in-fallout-76%3F"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "f76-strings",
+        "url": "https://www.nexusmods.com/fallout76/mods/2909?tab=description"
+      },
+      {
+        "ref": "f76-fr",
+        "url": "https://steamdb.info/depot/1151348/apps/"
+      },
+      {
+        "ref": "f76-de",
+        "url": "https://steamdb.info/depot/1151349/apps/"
+      },
+      {
+        "ref": "f76-it",
+        "url": "https://steamdb.info/depot/1158671/apps/"
+      },
+      {
+        "ref": "f76-ja",
+        "url": "https://steamdb.info/depot/1158672/apps/"
+      },
+      {
+        "ref": "f76-es",
+        "url": "https://steamdb.info/depot/1158677/apps/"
+      },
+      {
+        "ref": "f76-fuz",
+        "url": "https://www.nexusmods.com/fallout76/mods/4096"
+      },
+      {
+        "ref": "rad-bink",
+        "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+      },
+      {
+        "ref": "f76-mod-support",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/44429/~/can-i-use-mods%252Fadd-ons-or-other-third-party-programs-with-fallout-76%253F"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:creation",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "voice-metadata-conflict",
+      "severity": "medium",
+      "summary": "Steam marks Korean, Polish, Traditional Chinese and Russian full audio. Bethesda lists them as text-only. Retail language depots show no separate voice archives for those locales."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "steam_text": "Steam Properties > Language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "zh-Hant",
+      "ru-RU",
+      "zh-Hans",
+      "es-419",
+      "pt-BR"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "scope": "offline_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "fallout-76-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Fallout 76",
+    "game_id": "fallout-76",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam",
+      "xbox-app-pc"
+    ]
+  }
+}

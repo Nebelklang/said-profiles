@@ -1,0 +1,322 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "audio y video",
+            "written": "audio & video"
+          }
+        ],
+        "rule": "Expand as y.",
+        "symbol": "&",
+        "when": "Conjunction in a natural-language label"
+      },
+      "id": "es-419-symbol-ampersand",
+      "source": {
+        "url": "https://www.fundeu.es/consulta/el-simbolo/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "voz arroba example punto com",
+            "written": "voz@example.com"
+          }
+        ],
+        "rule": "Read arroba.",
+        "symbol": "@",
+        "when": "Email address spoken verbatim"
+      },
+      "id": "es-419-symbol-at-email",
+      "source": {
+        "url": "https://www.rae.es/dpd/arroba"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "arroba equipo",
+            "written": "@equipo"
+          }
+        ],
+        "rule": "Read arroba before the handle.",
+        "symbol": "@",
+        "when": "Handle spoken literally"
+      },
+      "id": "es-419-symbol-at-handle",
+      "source": {
+        "url": "https://www.rae.es/dpd/arroba"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "tod@s"
+          }
+        ],
+        "rule": "Use a context-approved inclusive spoken form.",
+        "symbol": "@",
+        "when": "Suffix marks an inclusive written form"
+      },
+      "id": "es-419-symbol-at-inclusive",
+      "source": {
+        "url": "https://www.rae.es/dpd/arroba"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "número siete",
+            "written": "#7"
+          }
+        ],
+        "rule": "Read número.",
+        "symbol": "#",
+        "when": "Before an ordinal-free index"
+      },
+      "id": "es-419-symbol-hash-index",
+      "source": {
+        "url": "https://www.fundeu.es/consulta/almohadillanumeral/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "etiqueta Equipo Azul",
+            "written": "#EquipoAzul"
+          }
+        ],
+        "rule": "Read etiqueta followed by the resolved tag words.",
+        "symbol": "#",
+        "when": "Social label spoken as a tag"
+      },
+      "id": "es-419-symbol-hash-tag",
+      "source": {
+        "url": "https://www.fundeu.es/recomendacion/etiqueta-mejor-que-hashtag-958/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "numeral",
+            "written": "#"
+          }
+        ],
+        "rule": "Read numeral.",
+        "symbol": "#",
+        "when": "Literal code character"
+      },
+      "id": "es-419-symbol-hash-literal",
+      "source": {
+        "url": "https://www.fundeu.es/consulta/almohadillanumeral/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [],
+        "rule": "Use es-419-number-percent.",
+        "symbol": "%",
+        "when": "Percentage value"
+      },
+      "id": "es-419-symbol-percentage",
+      "source": {
+        "url": "https://www.rae.es/dpd/porcentaje"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "dos más tres",
+            "written": "2 + 3"
+          },
+          {
+            "spoken": "más dos",
+            "written": "+2"
+          }
+        ],
+        "rule": "Read más.",
+        "symbol": "+",
+        "when": "Infix addition or unary positive sign"
+      },
+      "id": "es-419-symbol-plus",
+      "source": {
+        "url": "https://www.rae.es/dpd/s%C3%ADmbolo"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "a barra be",
+            "written": "A/B"
+          }
+        ],
+        "rule": "Read barra.",
+        "symbol": "/",
+        "when": "Literal path or code separator"
+      },
+      "id": "es-419-symbol-slash",
+      "source": {
+        "url": "https://www.rae.es/dpd/barra"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "sí o no",
+            "written": "sí/no"
+          }
+        ],
+        "rule": "Expand to o. Typed rates use es-419-number-units or es-419-number-data-units.",
+        "symbol": "/",
+        "when": "Established textual alternative"
+      },
+      "id": "es-419-symbol-slash-alternative",
+      "source": {
+        "url": "https://www.rae.es/dpd/barra"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "exjefe",
+            "written": "ex-jefe"
+          },
+          {
+            "spoken": "be guion dos",
+            "written": "B-2"
+          }
+        ],
+        "rule": "Omit from ordinary speech. Read guion for literal identifier spelling.",
+        "symbol": "-",
+        "when": "Internal spelling joiner"
+      },
+      "id": "es-419-symbol-hyphen",
+      "source": {
+        "url": "https://www.rae.es/dpd/guion"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ocho menos tres",
+            "written": "8 − 3"
+          },
+          {
+            "spoken": "menos tres",
+            "written": "−3"
+          }
+        ],
+        "rule": "Read menos. A hyphen in a typed score or range follows its number rule.",
+        "symbol": "−",
+        "when": "Subtraction or explicit negative sign"
+      },
+      "id": "es-419-symbol-minus",
+      "source": {
+        "url": "https://www.rae.es/dpd/s%C3%ADmbolo"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tres por cuatro",
+            "written": "3 × 4"
+          },
+          {
+            "spoken": "mil novecientos veinte por mil ochenta",
+            "written": "1920 × 1080"
+          }
+        ],
+        "rule": "Read por.",
+        "symbol": "×",
+        "when": "Multiplication or dimensions"
+      },
+      "id": "es-419-symbol-times",
+      "source": {
+        "url": "https://www.bipm.org/en/web/guest/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "pulgar hacia arriba",
+            "written": "👍"
+          },
+          {
+            "spoken": "corazón rojo",
+            "written": "❤️"
+          }
+        ],
+        "rule": "Speak the CLDR locale short name for the whole emoji sequence.",
+        "symbol": "emoji",
+        "when": "Emoji has lexical content or the line is read literally"
+      },
+      "id": "es-419-symbol-emoji-label",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/annotations/romance.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "",
+            "written": "👍"
+          }
+        ],
+        "rule": "Omit from speech.",
+        "symbol": "emoji",
+        "when": "Decorative reaction with no dialogue content"
+      },
+      "id": "es-419-symbol-emoji-decorative",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/index.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [],
+        "rule": "Resolve localized label or intent.",
+        "symbol": "emoji",
+        "when": "Unmapped emoji sequence has meaning in the line"
+      },
+      "id": "es-419-symbol-emoji-unknown",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/annotations/romance.html"
+      }
+    }
+  ],
+  "id": "symbols",
+  "locale": "es-419",
+  "schema": "said.locale.pronunciation.v1"
+}

@@ -1,0 +1,230 @@
+{
+  "assets": {
+    "text": {
+      "addressing": "script_generated_translation_key",
+      "containers": [
+        {
+          "archive": "domekeeper.pck",
+          "evidence": {
+            "kind": "inference",
+            "source": [
+              "dk_depot",
+              "dk_guide",
+              "dk_mod"
+            ]
+          },
+          "format": "godot_translation",
+          "recovery_scene": "FixCsv.tscn"
+        }
+      ],
+      "evidence": {
+        "source": [
+          "dk_mod"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "source": [
+          "dk_video"
+        ]
+      },
+      "usage": "tutorial"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "dk_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "domekeeper.exe",
+      "domekeeper.pck"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 1637321
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "3694114856321861629"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Xbox Series port."
+      },
+      "evidence": {
+        "source": [
+          "dk_port"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": [
+        "dk_guide"
+      ]
+    },
+    "runtime": "custom_godot_fork"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dk_guide"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "dk_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "dk_depot",
+        "url": "https://steamdb.info/depot/1637321/"
+      },
+      {
+        "ref": "dk_guide",
+        "url": "https://github.com/DomeKeeperMods/Docs/wiki/Getting-Started"
+      },
+      {
+        "ref": "dk_menu",
+        "url": "https://steamcommunity.com/app/1637320/eventcomments/3875969774722485799/?ctp=3&l=english"
+      },
+      {
+        "ref": "dk_mod",
+        "url": "https://github.com/DomeKeeperMods/Docs/wiki/Translations"
+      },
+      {
+        "ref": "dk_port",
+        "url": "https://www.xbox.com/en-US/games/store/dome-keeper/9P8XKV2D5DZ5"
+      },
+      {
+        "ref": "dk_store",
+        "url": "https://store.steampowered.com/app/1637320/Dome_Keeper/"
+      },
+      {
+        "ref": "dk_video",
+        "url": "https://steamcommunity.com/app/1637320/announcements/?l=finnish"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:godot"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "source": [
+        "dk_store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "source": [
+          "dk_menu"
+        ]
+      },
+      "mechanism": "in_game_language_selection"
+    },
+    "text": [
+      "en",
+      "it",
+      "ja",
+      "fr",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "uk",
+      "cs",
+      "da",
+      "fi",
+      "hu",
+      "no",
+      "tr",
+      "ko",
+      "ro",
+      "sv",
+      "zh-Hant",
+      "bg",
+      "th",
+      "vi",
+      "ca",
+      "eu",
+      "ar",
+      "id",
+      "sk"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": [
+        "dk_store"
+      ]
+    },
+    "scope": "offline_research_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dome-keeper-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dk_depot",
+      "url": "https://steamdb.info/depot/1637321/"
+    },
+    {
+      "id": "dk_guide",
+      "url": "https://github.com/DomeKeeperMods/Docs/wiki/Getting-Started"
+    },
+    {
+      "id": "dk_menu",
+      "url": "https://steamcommunity.com/app/1637320/eventcomments/3875969774722485799/?ctp=3&l=english"
+    },
+    {
+      "id": "dk_mod",
+      "url": "https://github.com/DomeKeeperMods/Docs/wiki/Translations"
+    },
+    {
+      "id": "dk_port",
+      "url": "https://www.xbox.com/en-US/games/store/dome-keeper/9P8XKV2D5DZ5"
+    },
+    {
+      "id": "dk_store",
+      "url": "https://store.steampowered.com/app/1637320/Dome_Keeper/"
+    },
+    {
+      "id": "dk_video",
+      "url": "https://steamcommunity.com/app/1637320/announcements/?l=finnish"
+    }
+  ],
+  "title": {
+    "display_name": "Dome Keeper",
+    "game_id": "dome-keeper",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "evidence": "inference",
+        "source": [
+          "KCD-DATA",
+          "KCD-HD"
+        ]
+      },
+      "locales": {
+        "cs-CZ": {
+          "container": "split CryPak locale archives",
+          "paths": [
+            "Localization/Czech-part0.pak",
+            "Localization/Czech-part1.pak"
+          ]
+        },
+        "de-DE": {
+          "container": "CryPak locale archive",
+          "paths": [
+            "Localization/German.pak"
+          ]
+        },
+        "en-US": {
+          "container": "CryPak locale archive",
+          "paths": [
+            "Localization/English.pak"
+          ]
+        },
+        "fr-FR": {
+          "container": "CryPak locale archive",
+          "paths": [
+            "Localization/French.pak"
+          ]
+        },
+        "ja-JP": {
+          "container": "split CryPak locale archives",
+          "paths": [
+            "Localization/Japanese-part0.pak",
+            "Localization/Japanese-part1.pak"
+          ]
+        }
+      },
+      "note": "Public locale archive anchors. Optional English HD Voice Pack has separate distribution. Entry codec, IPL pack function and HD priority require a local probe."
+    },
+    "lip_face_data": {
+      "containers": null,
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      },
+      "supported": null
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "CryPak localization XML",
+          "note": "Community title tooling exposes subtitle edits. Exact file and per-line keys remain open.",
+          "paths": [
+            "Localization/English_xml.pak",
+            "Localization/German_xml.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "source": [
+          "KCD-DATA",
+          "KCD-TEXT"
+        ]
+      }
+    },
+    "text": {
+      "addressing": null,
+      "containers": [
+        {
+          "format": "CryPak localization XML",
+          "paths": [
+            "Localization/English_xml.pak",
+            "Localization/German_xml.pak",
+            "Localization/Czech_xml.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "source": [
+          "KCD-DATA",
+          "KCD-TEXT"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "CryPak video-pack candidates",
+          "note": "These paths are identified by manifest naming. Inner movie and audio streams remain open.",
+          "paths": [
+            "Data/videos-part0.pak",
+            "Data/videosb-part0.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "KCD-DATA"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "KCD-EXE",
+        "KCD-DATA"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_scope": "discovery_only",
+    "note": "Public structure anchors only. Rounded depot sizes are descriptive and must not be used as equality checks. Exact local build matching is pending.",
+    "required_relative_paths": [
+      "Bin/Win64/KingdomCome.exe",
+      "Engine/engine.pak",
+      "Localization/English_xml.pak"
+    ],
+    "size_observations": [
+      {
+        "display_size": "1.69 GiB",
+        "path": "Localization/English.pak",
+        "source": [
+          "KCD-DATA"
+        ]
+      },
+      {
+        "display_size": "3.19 MiB",
+        "path": "Localization/English_xml.pak",
+        "source": [
+          "KCD-DATA"
+        ]
+      }
+    ]
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "KCD-MODS",
+        "KCD-PAK",
+        "KCD-TEXT"
+      ]
+    },
+    "names": [
+      "CRYENGINE Sandbox",
+      "KCD PAK Action",
+      "KCD Scriptorium"
+    ],
+    "status": "Official Sandbox and audio-authoring documentation. Community PAK writers and XML utilities cover selected retail games."
+  },
+  "engine": {
+    "evidence": {
+      "source": [
+        "KCD-PC",
+        "KCD-MODS"
+      ]
+    },
+    "runtime": "Warhorse CRYENGINE variant"
+  },
+  "format_facts": {
+    "kingdom-come-deliverance-pc": {
+      "assets": {
+        "audio_voice": {
+          "container": "Locale PAK family",
+          "locales": {
+            "cs": {
+              "container": "Locale PAK family",
+              "paths": [
+                "Localization/Czech-part0.pak",
+                "Localization/Czech-part1.pak",
+                "Localization/IPL_Czech.pak"
+              ]
+            },
+            "de": {
+              "container": "Locale PAK family",
+              "paths": [
+                "Localization/German.pak",
+                "Localization/IPL_German.pak"
+              ]
+            },
+            "en": {
+              "container": "Locale PAK family",
+              "paths": [
+                "Localization/English.pak",
+                "Localization/IPL_English.pak"
+              ]
+            },
+            "fr": {
+              "container": "Locale PAK family",
+              "paths": [
+                "Localization/French.pak",
+                "Localization/IPL_French.pak"
+              ]
+            },
+            "ja": {
+              "container": "Locale PAK family",
+              "paths": [
+                "Localization/Japanese-part0.pak",
+                "Localization/Japanese-part1.pak",
+                "Localization/IPL_Japanese.pak"
+              ]
+            }
+          },
+          "paths": [
+            "Localization/"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "XML in locale PAK",
+              "paths": [
+                "Localization/English_xml.pak"
+              ]
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "XML in locale PAK",
+              "paths": [
+                "Localization/English_xml.pak"
+              ]
+            }
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "Video PAK family",
+              "paths": [
+                "Data/videosb-part0.pak",
+                "Data/videosb-part1.pak"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Localization/English_xml.pak",
+          "Data/videosb-part0.pak"
+        ]
+      },
+      "locales": {
+        "subtitles": [
+          "en",
+          "fr",
+          "de",
+          "es-ES",
+          "cs",
+          "pl",
+          "ru",
+          "it",
+          "zh-Hans",
+          "tr",
+          "ko",
+          "uk",
+          "pt-BR",
+          "ja"
+        ],
+        "text": [
+          "en",
+          "fr",
+          "de",
+          "es-ES",
+          "cs",
+          "pl",
+          "ru",
+          "it",
+          "zh-Hans",
+          "tr",
+          "ko",
+          "uk",
+          "pt-BR",
+          "ja"
+        ]
+      },
+      "sources": [
+        "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2",
+        "https://steamdb.info/depot/379432/",
+        "https://steamdb.info/depot/836910/",
+        "https://store.steampowered.com/app/379430/?l=english&cc=us",
+        "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/25534808",
+        "https://www.cryengine.com/news/view/official-modding-tools-released-for-kingdom-come-deliverance",
+        "https://www.nexusmods.com/kingdomcomedeliverance/articles/38"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:cryengine"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "split-and-hd-layout",
+      "severity": "medium",
+      "source": [
+        "KCD-DATA",
+        "KCD-HD"
+      ],
+      "summary": "The public manifest shows split Czech and Japanese locale packs, while English can acquire separate HD voice DLC."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source": [
+        "KCD-TEXT",
+        "KCD-HD"
+      ]
+    },
+    "mechanism": "In-game language selection documented by a title localization tool",
+    "note": "Separate text/speech controls and effects of optional audio packs require a retail test."
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source": [
+        "KCD-MODS",
+        "KCD-PAK",
+        "KCD-ORDER"
+      ]
+    },
+    "load_order": "Community documentation describes mod_order.txt for explicit mod ordering and activation. Default and equal-path conflict behavior is open.",
+    "paths": [
+      "Mods/<mod>/mod.manifest",
+      "Mods/<mod>/Localization/English_xml.pak",
+      "Mods/mod_order.txt"
+    ],
+    "requires_repack": true,
+    "strategy": "Title mod directory with packaged localization changes"
+  },
+  "profile_id": "kingdom-come-deliverance-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "KCD-DATA",
+          "KCD-MODS"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "KCD-DATA",
+          "KCD-MODS"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "KCD-DATA",
+          "KCD-MODS"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "KCD-DATA",
+          "KCD-MODS"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "KCD-DATA",
+          "KCD-MODS"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "Crytek records loose XML tests and community tooling writes a localization PAK. Exact retail replay remains open. Scope is XML localization mod authoring.",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "CRY-LOC",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/26873675"
+    },
+    {
+      "id": "KCD-DATA",
+      "url": "https://steamdb.info/depot/379432/"
+    },
+    {
+      "id": "KCD-EXE",
+      "url": "https://steamdb.info/depot/379433/"
+    },
+    {
+      "id": "KCD-HD",
+      "url": "https://store.steampowered.com/app/836910/Kingdom_Come_Deliverance__HD_Voice_Pack_English/"
+    },
+    {
+      "id": "KCD-MODS",
+      "url": "https://www.cryengine.com/news/view/official-modding-tools-released-for-kingdom-come-deliverance"
+    },
+    {
+      "id": "KCD-ORDER",
+      "url": "https://forum.kingdomcomerpg.com/t/trouble-getting-mods-to-work/67373"
+    },
+    {
+      "id": "KCD-PAK",
+      "url": "https://github.com/tkhquang/kcd-pak-action"
+    },
+    {
+      "id": "KCD-PC",
+      "url": "https://store.steampowered.com/app/379430/"
+    },
+    {
+      "id": "KCD-TEXT",
+      "url": "https://github.com/jolacdev/kcd-scriptorium"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CRY-LOC",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/26873675"
+    },
+    {
+      "id": "KCD-DATA",
+      "url": "https://steamdb.info/depot/379432/"
+    },
+    {
+      "id": "KCD-EXE",
+      "url": "https://steamdb.info/depot/379433/"
+    },
+    {
+      "id": "KCD-HD",
+      "url": "https://store.steampowered.com/app/836910/Kingdom_Come_Deliverance__HD_Voice_Pack_English/"
+    },
+    {
+      "id": "KCD-MODS",
+      "url": "https://www.cryengine.com/news/view/official-modding-tools-released-for-kingdom-come-deliverance"
+    },
+    {
+      "id": "KCD-ORDER",
+      "url": "https://forum.kingdomcomerpg.com/t/trouble-getting-mods-to-work/67373"
+    },
+    {
+      "id": "KCD-PAK",
+      "url": "https://github.com/tkhquang/kcd-pak-action"
+    },
+    {
+      "id": "KCD-PC",
+      "url": "https://store.steampowered.com/app/379430/"
+    },
+    {
+      "id": "KCD-TEXT",
+      "url": "https://github.com/jolacdev/kcd-scriptorium"
+    }
+  ],
+  "title": {
+    "display_name": "Kingdom Come: Deliverance",
+    "distribution": "steam",
+    "edition": "Original game",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "KCD-PC",
+        "KCD-MODS"
+      ]
+    },
+    "game_id": "kingdom-come-deliverance",
+    "platform": "pc-windows",
+    "steam_app_id": 379430
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "- ",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false
+        },
+        "language": "Thai",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "count": {
+            "exclude_from_line_count": [
+              "tone_marks",
+              "upper_vowels",
+              "lower_vowels"
+            ]
+          },
+          "early_wrap_conditions": [
+            "clarity"
+          ],
+          "keep_sdh_label_with_dialogue": true,
+          "max_chars_per_line": 35,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "numerals_for": [
+            "scores",
+            "dates",
+            "time_of_day"
+          ],
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "single_curly",
+          "outer": "double_curly"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 17,
+              "children": 13
+            },
+            "sdh": {
+              "adult": 20,
+              "children": 17
+            }
+          }
+        },
+        "sdh": {
+          "avoid_redundant_speaker_ids": true,
+          "descriptor_focus": "sound_source",
+          "dub_basis": "dub_audio_or_script",
+          "label_delimiter": "square_brackets",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "plot_significant_sound": "caption_unless_clear_from_visuals",
+          "speaker_id_with_dialogue": "same_line_preferred"
+        }
+      },
+      "id": "th",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/220448308-Thai-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "th",
+  "schema": "said.locale.research.v1"
+}

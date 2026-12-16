@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "eleventh-hour-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "255940",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-eleventh-hour-steam-255940",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "eleventh-hour"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/255940/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-eleventh-hour-steam-255940",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "eleventh-hour-fact-gap",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "eleventh-hour"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/255940/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "gap",
+        "type": "term"
+      },
+      "text_en": "Seventy years separate the earlier murders from the disappearance of Robin."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "eleventh-hour-fact-search",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "eleventh-hour"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/255940/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "search",
+        "type": "term"
+      },
+      "text_en": "Carl goes to the mansion to find his missing colleague and lover."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "eleventh-hour",
+    "level": "work",
+    "parents": [
+      "eleventh-hour-setting",
+      "eleventh-hour-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/255940/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "eleventh-hour-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "eleventh-hour-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/255940/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The 11th Hour (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "seventh-guest"
+    ],
+    "id": "eleventh-hour",
+    "lines": [
+      "eleventh-hour-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/255940/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/255940/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The 11th Hour",
+    "year": 1995
+  }
+}

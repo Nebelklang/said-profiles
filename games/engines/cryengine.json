@@ -1,0 +1,380 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "legacy dialogue sound key to a relative recording path",
+      "containers": [
+        {
+          "codec_scope": "Legacy SDK example; CryEngine 5 middleware varies.",
+          "codecs": [
+            "WAV container (encoding unspecified)",
+            "MPEG Audio Layer II",
+            "MP3"
+          ],
+          "format": "CryPak dialogue archive",
+          "paths": [
+            "Localization/<Language>.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "CRY-LOC",
+          "CRY-DIALOG",
+          "CRY-AUDIO"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "FSQ facial sequence"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "CRY-DIALOG"
+        ]
+      },
+      "note": "Optional SDK dialogue companion, generated in Facial Editor.",
+      "supported": true
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "localized dialogue recording list XML",
+          "note": "Legacy SDK dialogue lists bind localized lines and sound keys.",
+          "paths": [
+            "Localization/<Language>_XML.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "CRY-LOC",
+          "CRY-DIALOG"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "localization key within selected locale",
+      "containers": [
+        {
+          "format": "CryPak XML locale archive",
+          "paths": [
+            "Localization/<Language>_XML.pak"
+          ],
+          "token_profile": "@ localization key"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "CRY-LOC"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    }
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "KCD-MODS",
+        "KCD-PAK",
+        "KCD-TEXT"
+      ]
+    },
+    "names": [
+      "CRYENGINE Sandbox",
+      "KCD PAK Action",
+      "KCD Scriptorium"
+    ],
+    "status": "Official Sandbox and audio-authoring documentation. Community PAK writers and XML utilities cover selected retail games."
+  },
+  "engine": {
+    "display_name": "CRYENGINE",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CRY-LOC",
+        "CRY-DIALOG",
+        "CRY-AUDIO"
+      ]
+    },
+    "family": "cryengine",
+    "runtime": "CryEngine 3 localization layout and documented CryEngine 5 middleware choices"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756813/pages/23306406"
+        ]
+      },
+      "id": "cry-pak-mount",
+      "scope": "CryPak reference",
+      "summary": "ZIP-compatible .pak with registered archive layering and patch priority."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.cryengine.com/docs/static/engines/cryengine-3/categories/1114113/pages/1310919"
+        ]
+      },
+      "id": "cry3-dialogue",
+      "scope": "CRYENGINE 3 dialog system",
+      "summary": "Localization XML sound key maps to dialogue audio and optional .fsq facial data."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.cryengine.com/docs/static/engines/cryengine-3/categories/1114113/pages/1310919"
+        ]
+      },
+      "id": "cry3-localization",
+      "scope": "CRYENGINE 3",
+      "summary": "Game/Localized before 3.4.3, Localization/ from 3.4.3. g_language selects by language archive name."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/47316993/pages/44962602"
+        ]
+      },
+      "id": "cry5-localization",
+      "scope": "CRYENGINE 5.0 reference",
+      "summary": "Localization moved under the game project directory."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/44964973"
+        ]
+      },
+      "id": "cry5-sdl-language",
+      "scope": "CRYENGINE 5 SDL Mixer",
+      "summary": "g_languageAudio selects the localized audio language directory in the importer."
+    },
+    {
+      "display_name": "CryEngine",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/25534808"
+        ]
+      },
+      "id": "localization-layering",
+      "scope": "Engine documentation only. Title policies, codecs and filenames require separate evidence.",
+      "summary": "CryEngine's localization subsystem supports text and audio locale selection. A game can choose its own pack split and expose different controls."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "middleware-varies",
+      "severity": "high",
+      "source": [
+        "CRY-LOC",
+        "CRY-AUDIO",
+        "CRY-DIALOG"
+      ],
+      "summary": "CRYENGINE exposes multiple middleware implementations and older localization code used different asset conventions."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CRY-LOC"
+      ]
+    },
+    "mechanism": "g_language selecting a named localization PAK",
+    "note": "The SDK documentation describes system.cfg for testing."
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CRY-LOC"
+      ]
+    },
+    "load_order": "The Crytek SDK test configuration prioritizes external localization XML. Retail title rules can differ.",
+    "non_destructive": true,
+    "paths": [
+      "Localization/"
+    ],
+    "requires_repack": false,
+    "strategy": "Loose localization XML in a documented SDK test or title-specific PAK mod"
+  },
+  "profile_id": "cryengine",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-DIALOG",
+          "CRY-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-DIALOG",
+          "CRY-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-DIALOG",
+          "CRY-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-DIALOG",
+          "CRY-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-DIALOG",
+          "CRY-AUDIO"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "Crytek records loose XML tests and community tooling writes a localization PAK. Exact retail replay remains open. Scope is XML localization mod authoring.",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CRY-LOC",
+          "KCD-PAK"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "CRY-AUDIO",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/51347481"
+    },
+    {
+      "id": "CRY-DIALOG",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-3/categories/1114113/pages/1310919"
+    },
+    {
+      "id": "CRY-LOC",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/26873675"
+    },
+    {
+      "id": "KCD-MODS",
+      "url": "https://www.cryengine.com/news/view/official-modding-tools-released-for-kingdom-come-deliverance"
+    },
+    {
+      "id": "KCD-PAK",
+      "url": "https://github.com/tkhquang/kcd-pak-action"
+    },
+    {
+      "id": "KCD-TEXT",
+      "url": "https://github.com/jolacdev/kcd-scriptorium"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CRY-AUDIO",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/51347481"
+    },
+    {
+      "id": "CRY-DIALOG",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-3/categories/1114113/pages/1310919"
+    },
+    {
+      "id": "CRY-LOC",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/26873675"
+    },
+    {
+      "id": "KCD-MODS",
+      "url": "https://www.cryengine.com/news/view/official-modding-tools-released-for-kingdom-come-deliverance"
+    },
+    {
+      "id": "KCD-PAK",
+      "url": "https://github.com/tkhquang/kcd-pak-action"
+    },
+    {
+      "id": "KCD-TEXT",
+      "url": "https://github.com/jolacdev/kcd-scriptorium"
+    }
+  ]
+}

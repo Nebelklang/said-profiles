@@ -1,0 +1,242 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "speech cue and sound-bank entry",
+      "container": "xact-wave-bank",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "mi2-depot",
+          "mi-tool",
+          "mi2-steam",
+          "scumm-remaster-sound"
+        ]
+      },
+      "locales": {
+        "en": {
+          "paths": [
+            "audio/Speech.xwb",
+            "audio/Patch.xwb"
+          ]
+        }
+      },
+      "speech_metadata_paths": [
+        "audio/speech.info",
+        "audio/SpeechCues.xsb"
+      ]
+    },
+    "subtitles": {
+      "inherited_from": "mise-info"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "mise-pak",
+          "paths": [
+            "monkey2.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "mi-translator",
+          "mi2-depot"
+        ]
+      },
+      "format_ref": "mise-info"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "mi2-steam",
+        "mi2-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "monkey2.pak",
+      "audio/Speech.xwb"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "32460"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "32461"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Windows Special Edition. The bundled Classic presentation is selected in the same game."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "mi2-steam"
+        ]
+      },
+      "id": "steam-special-edition"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "mi2-steam",
+      "mi2-depot"
+    ],
+    "sources": [
+      {
+        "url": "https://quickandeasysoftware.net/software/monkey-island-explorer"
+      },
+      {
+        "url": "https://github.com/ShadowNate/MISETranslator"
+      },
+      {
+        "url": "https://steamdb.info/depot/32461/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/32460/?l=english"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+      },
+      {
+        "ref": "mi-tool",
+        "url": "https://quickandeasysoftware.net/software/monkey-island-explorer"
+      },
+      {
+        "ref": "mi-translator",
+        "url": "https://github.com/ShadowNate/MISETranslator"
+      },
+      {
+        "ref": "mi2-depot",
+        "url": "https://steamdb.info/depot/32461/"
+      },
+      {
+        "ref": "mi2-steam",
+        "url": "https://store.steampowered.com/app/32460/?l=english"
+      },
+      {
+        "ref": "scumm-remaster-sound",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:scumm",
+    "middleware:xact"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "mi2-depot",
+          "scumm-remaster-sound"
+        ]
+      },
+      "id": "patch-bank",
+      "summary": "The reference engine indexes SpeechCues.xsb first to resolve sample names, then indexes the patch bank. Inventory both banks when resolving spoken cues."
+    }
+  ],
+  "locales": {
+    "basis": "Steam interface and Full Audio columns.",
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "mi2-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "mi-translator"
+      ]
+    },
+    "inherited_from": "mise-info"
+  },
+  "profile_id": "monkey-island-2-special-edition-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mi-tool",
+      "url": "https://quickandeasysoftware.net/software/monkey-island-explorer"
+    },
+    {
+      "id": "mi-translator",
+      "url": "https://github.com/ShadowNate/MISETranslator"
+    },
+    {
+      "id": "mi2-depot",
+      "url": "https://steamdb.info/depot/32461/"
+    },
+    {
+      "id": "mi2-steam",
+      "url": "https://store.steampowered.com/app/32460/?l=english"
+    },
+    {
+      "id": "scumm-remaster-sound",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+    }
+  ],
+  "title": {
+    "display_name": "Monkey Island 2 Special Edition: LeChuck's Revenge",
+    "game_id": "monkey-island-2-special-edition",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2010,
+    "stores": [
+      "steam"
+    ]
+  }
+}

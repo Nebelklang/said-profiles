@@ -1,0 +1,78 @@
+{
+  "category": "ui_movie",
+  "facts": {
+    "fields": {
+      "coordinate_unit": "twip",
+      "signatures": {
+        "CWS": "zlib",
+        "FWS": "uncompressed",
+        "ZWS": "LZMA"
+      },
+      "tags": {
+        "DefineEditText": {
+          "code": 37,
+          "fields": [
+            "CharacterID",
+            "Bounds",
+            "VariableName",
+            "InitialText",
+            "HasText",
+            "FontID",
+            "FontClass",
+            "TextColor",
+            "WordWrap",
+            "Multiline",
+            "AutoSize",
+            "HTML",
+            "UseOutlines",
+            "MaxLength"
+          ],
+          "storage": "dynamic text field"
+        },
+        "DefineText": {
+          "code": 11,
+          "color": "RGB",
+          "fields": [
+            "CharacterID",
+            "TextBounds",
+            "TextMatrix",
+            "GlyphBits",
+            "AdvanceBits",
+            "TextRecords"
+          ],
+          "glyph_entry": [
+            "GlyphIndex",
+            "GlyphAdvance"
+          ],
+          "storage": "static glyph records"
+        },
+        "DefineText2": {
+          "code": 33,
+          "color": "RGBA",
+          "representation": "DefineText fields"
+        },
+        "DoABC": {
+          "code": 82,
+          "storage": "AVM2 bytecode"
+        }
+      }
+    },
+    "time_base": {
+      "frame_boundary": "ShowFrame",
+      "rate_encoding": "unsigned 8.8 fixed-point fps",
+      "rate_field": "FrameRate",
+      "unit": "timeline_frame"
+    }
+  },
+  "file_extensions": [
+    ".swf"
+  ],
+  "format_id": "swf",
+  "name": "SWF",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/jindrapetrik/jpexs-decompiler/wiki/Commandline-arguments",
+    "https://github.com/jindrapetrik/jpexs-decompiler/wiki/Features",
+    "https://paperzz.com/doc/7855335/swf-file-format-specification-version-19"
+  ]
+}

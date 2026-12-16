@@ -1,0 +1,101 @@
+{
+  "engine": {
+    "family": "Snowdrop"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "url": "https://staticctf.ubisoft.com/8aefmxkxpxwl/74nKNn2nMvP4JiQ9FF2IFt/f019f8530d4025e5c4c0b5fbe34464cd/2024_03_Ubisoft_GDC_digital_leaflet__1_.pdf#page=9"
+      },
+      {
+        "url": "https://steamdb.info/depot/2221493/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2840771/"
+      },
+      {
+        "url": "https://steamdb.info/depot/2842041/"
+      },
+      {
+        "url": "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+      },
+      {
+        "url": "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "applies_to": [
+        "avatar-frontiers-of-pandora",
+        "star-wars-outlaws",
+        "the-division-2"
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://steamdb.info/depot/2221493/",
+          "https://steamdb.info/depot/2840771/",
+          "https://steamdb.info/depot/2842041/"
+        ]
+      },
+      "findings": {
+        "container": ".sdfdata",
+        "index": ".sdftoc",
+        "index_role": "table of contents",
+        "locale_suffix": "BCP 47 in observed localized shard filenames"
+      },
+      "id": "snowdrop-sdf"
+    },
+    {
+      "applies_to": [
+        "avatar-frontiers-of-pandora",
+        "star-wars-outlaws"
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
+        ]
+      },
+      "findings": {
+        "override_format": "locpackbin",
+        "subtitles": {
+          "format": "locpack",
+          "member_basenames": [
+            "subtitles.locpack",
+            "subtitles_nocc.locpack"
+          ]
+        },
+        "text": {
+          "format": "locpack",
+          "member_basenames": [
+            "menus.locpack"
+          ]
+        },
+        "tool": "Snowdrop LocPack Converter"
+      },
+      "id": "snowdrop-locpack"
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://staticctf.ubisoft.com/8aefmxkxpxwl/74nKNn2nMvP4JiQ9FF2IFt/f019f8530d4025e5c4c0b5fbe34464cd/2024_03_Ubisoft_GDC_digital_leaflet__1_.pdf#page=9",
+          "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+        ]
+      },
+      "findings": {
+        "middleware": "middleware:wwise"
+      },
+      "id": "snowdrop-wwise"
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "snowdrop",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

@@ -1,0 +1,45 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "id": "forge-data-containers",
+      "sources": [
+        "https://www.nexusmods.com/site/mods/455?tab=docs"
+      ],
+      "summary": "AnvilToolkit supports unpacking and repacking FORGE and nested DATA resources for the covered Assassin's Creed titles."
+    },
+    {
+      "id": "localizationpackage-support",
+      "sources": [
+        "https://www.nexusmods.com/site/mods/455?tab=docs"
+      ],
+      "summary": "AnvilToolkit's LocalizationPackage support is documented for Origins and Odyssey."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.nexusmods.com/assassinscreedmirage/mods/103?tab=docs"
+        ]
+      },
+      "findings": {
+        "archive": ".forge",
+        "operations": [
+          "unpack",
+          "repack"
+        ],
+        "resource": ".data",
+        "tool": "AnvilToolkit"
+      },
+      "id": "anvil-forge",
+      "scope": "AnvilToolkit-supported PC builds"
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "anvil",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

@@ -1,0 +1,376 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "double-fine-pak",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "ft-depot",
+          "df-ft-bank",
+          "df-soundbank",
+          "scumm-remaster-sound"
+        ]
+      },
+      "format_ref": "double-fine-remaster-fsb5",
+      "locales": {
+        "en": {
+          "member": "audio/iMUSEClient_SPEECH.fsb",
+          "sample_prefix": "EN_HQ_"
+        }
+      },
+      "paths": [
+        "full.data"
+      ]
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "archive_members": [
+            "EN/DATA/*.TRS",
+            "EN/VIDEO/*.TRS"
+          ],
+          "format": "trs",
+          "paths": [
+            "full.data"
+          ],
+          "scope": "English classic movie/scene assets"
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "refs": [
+          "df-ft-members",
+          "ft-trs"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "double-fine-pak",
+          "paths": [
+            "full.data"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "ft-depot",
+          "df-tool",
+          "ft-mod"
+        ]
+      },
+      "note": "The retail archive is known. Its complete dialogue and UI member map is open."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "archive_members": [
+            "videohd/*.ogv"
+          ],
+          "embedded_audio": true,
+          "format": "ogg-video",
+          "paths": [
+            "full.data"
+          ],
+          "scope": "remastered cinematics"
+        },
+        {
+          "archive_members": [
+            "video/*.san",
+            "data/*.san"
+          ],
+          "format": "smush-san",
+          "paths": [
+            "full.data"
+          ],
+          "scope": "classic cinematics"
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "ft-depot",
+          "ft-cutscene-code",
+          "df-ft-members",
+          "ft-fmv"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "ft-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Throttle.exe",
+      "full.data"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "228360"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "228361"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Windows remaster wraps original SCUMM and iMUSE with a modern layer."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "ft-steam",
+          "ft-architecture"
+        ]
+      },
+      "id": "steam-remastered"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "ft-steam",
+      "ft-depot",
+      "ft-architecture"
+    ],
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/ft/stream.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/ft/extract.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/soundbank.py"
+      },
+      {
+        "url": "https://github.com/bgbennyboy/DoubleFine-Explorer"
+      },
+      {
+        "url": "https://www.brendanrafeld.com/portfolio/fullthrottle"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/cutscenes.py"
+      },
+      {
+        "url": "https://steamdb.info/depot/228361/"
+      },
+      {
+        "url": "https://www.gamedeveloper.com/programming/the-full-throttle-remastered-fmv-pipeline-part-2"
+      },
+      {
+        "url": "https://enpy.net/projects/localizations/games/full_throttle_remastered/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/228360/?l=english"
+      },
+      {
+        "url": "https://www.old-games.ru/forum/threads/full-throttle-polnyj-gaz-narodnyj-perevod.47247/page-8"
+      },
+      {
+        "url": "https://github.com/BLooperZ/remonstered"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+      },
+      {
+        "ref": "df-ft-bank",
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/ft/stream.json"
+      },
+      {
+        "ref": "df-ft-members",
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/ft/extract.json"
+      },
+      {
+        "ref": "df-soundbank",
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/soundbank.py"
+      },
+      {
+        "ref": "df-tool",
+        "url": "https://github.com/bgbennyboy/DoubleFine-Explorer"
+      },
+      {
+        "ref": "ft-architecture",
+        "url": "https://www.brendanrafeld.com/portfolio/fullthrottle"
+      },
+      {
+        "ref": "ft-cutscene-code",
+        "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/cutscenes.py"
+      },
+      {
+        "ref": "ft-depot",
+        "url": "https://steamdb.info/depot/228361/"
+      },
+      {
+        "ref": "ft-fmv",
+        "url": "https://www.gamedeveloper.com/programming/the-full-throttle-remastered-fmv-pipeline-part-2"
+      },
+      {
+        "ref": "ft-mod",
+        "url": "https://enpy.net/projects/localizations/games/full_throttle_remastered/"
+      },
+      {
+        "ref": "ft-steam",
+        "url": "https://store.steampowered.com/app/228360/?l=english"
+      },
+      {
+        "ref": "ft-trs",
+        "url": "https://www.old-games.ru/forum/threads/full-throttle-polnyj-gaz-narodnyj-perevod.47247/page-8"
+      },
+      {
+        "ref": "remonster",
+        "url": "https://github.com/BLooperZ/remonstered"
+      },
+      {
+        "ref": "scumm-remaster-sound",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:scumm",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "ft-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pt-BR"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "remonster"
+      ]
+    },
+    "non_destructive": true,
+    "note": "Author documents conversion from the player's remaster to a separate Classic-runtime target.",
+    "strategy": "separate_scummvm_conversion"
+  },
+  "profile_id": "full-throttle-remastered-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "df-ft-bank",
+      "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/ft/stream.json"
+    },
+    {
+      "id": "df-ft-members",
+      "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/ft/extract.json"
+    },
+    {
+      "id": "df-soundbank",
+      "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/soundbank.py"
+    },
+    {
+      "id": "df-tool",
+      "url": "https://github.com/bgbennyboy/DoubleFine-Explorer"
+    },
+    {
+      "id": "ft-architecture",
+      "url": "https://www.brendanrafeld.com/portfolio/fullthrottle"
+    },
+    {
+      "id": "ft-cutscene-code",
+      "url": "https://raw.githubusercontent.com/BLooperZ/remonstered/develop/src/remonstered/core/cutscenes.py"
+    },
+    {
+      "id": "ft-depot",
+      "url": "https://steamdb.info/depot/228361/"
+    },
+    {
+      "id": "ft-fmv",
+      "url": "https://www.gamedeveloper.com/programming/the-full-throttle-remastered-fmv-pipeline-part-2"
+    },
+    {
+      "id": "ft-mod",
+      "url": "https://enpy.net/projects/localizations/games/full_throttle_remastered/"
+    },
+    {
+      "id": "ft-steam",
+      "url": "https://store.steampowered.com/app/228360/?l=english"
+    },
+    {
+      "id": "ft-trs",
+      "url": "https://www.old-games.ru/forum/threads/full-throttle-polnyj-gaz-narodnyj-perevod.47247/page-8"
+    },
+    {
+      "id": "remonster",
+      "url": "https://github.com/BLooperZ/remonstered"
+    },
+    {
+      "id": "scumm-remaster-sound",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/scumm/soundse.cpp"
+    }
+  ],
+  "title": {
+    "display_name": "Full Throttle Remastered",
+    "game_id": "full-throttle-remastered",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

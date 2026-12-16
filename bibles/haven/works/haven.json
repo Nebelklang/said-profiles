@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "haven-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "983970",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-haven-steam-983970",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "haven"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/983970/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-haven-steam-983970",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "haven-fact-yu",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "haven"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/p/9NZL91Q08XRV"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "yu",
+        "type": "term"
+      },
+      "text_en": "Yu and Kay leave their old lives behind to stay together."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "haven-fact-ship",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "haven"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/p/9NZL91Q08XRV"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ship",
+        "type": "term"
+      },
+      "text_en": "The pair gathers materials to repair their ship and make it a home."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "haven-fact-couple",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "haven"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/p/9NZL91Q08XRV"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "couple",
+        "type": "term"
+      },
+      "text_en": "Cooking and crafting are part of the couple’s everyday life."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "haven",
+    "level": "work",
+    "parents": [
+      "haven-setting",
+      "haven-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/983970/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "haven-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "haven-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/983970/"
+        },
+        "status": "confirmed",
+        "title_en": "Haven (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "haven"
+    ],
+    "id": "haven",
+    "lines": [
+      "haven-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/983970/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/983970/"
+    },
+    "status": "confirmed",
+    "title_en": "Haven",
+    "year": 2020
+  }
+}

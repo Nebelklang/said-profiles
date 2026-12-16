@@ -1,0 +1,153 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": {
+          "v1": [
+            "timbre_conversion",
+            "duration_scale",
+            "pitch_shift_with_f0"
+          ],
+          "v2": [
+            "timbre_conversion",
+            "reference_style_emotion_accent",
+            "duration_scale"
+          ]
+        }
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app.py"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app_v1v2.py"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/modules/v2/vc_wrapper.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "pth"
+          ],
+          "output": "waveform",
+          "output_hz": {
+            "v1_f0": 44100,
+            "v1_speech": 22050,
+            "v2": 22050
+          },
+          "v2_stream": "mp3"
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/Plachta/Seed-VC/tree/main"
+        },
+        {
+          "url": "https://huggingface.co/Plachta/Seed-VC/tree/main/v2"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app.py"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/configs/v2/vc_wrapper.yaml"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/modules/v2/vc_wrapper.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "scope": "source_audio"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app_v1v2.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "Seed-VC",
+          "PyTorch"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app_v1v2.py"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/modules/v2/vc_wrapper.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "variants": {
+          "v1_f0": {
+            "mode": "f0_conditioned"
+          },
+          "v1_speech": {
+            "mode": "speech_vc"
+          },
+          "v2": {
+            "checkpoints": [
+              "v2/ar_base.pth",
+              "v2/cfm_small.pth"
+            ],
+            "mode": "timbre_or_style"
+          }
+        }
+      },
+      "id": "variants",
+      "source": [
+        {
+          "url": "https://huggingface.co/Plachta/Seed-VC/tree/main/v2"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app.py"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app_v1v2.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "source_audio_and_target_reference",
+          "reference_transcript": "not_required"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/app_v1v2.py"
+        },
+        {
+          "url": "https://huggingface.co/spaces/Plachta/Seed-VC/blob/main/modules/v2/vc_wrapper.py"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "seed-vc",
+  "schema": "said.model.registry.v1"
+}

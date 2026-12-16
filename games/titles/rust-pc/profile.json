@@ -1,0 +1,153 @@
+{
+  "assets": {
+    "subtitles": {
+      "coverage": "same_set_as_store_audio",
+      "evidence": {
+        "source": "rust-store"
+      }
+    }
+  },
+  "build_identity": {
+    "engine_marker": "UnityPlayer.dll",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "rust-depot"
+    },
+    "required_relative_paths": [
+      "Rust.exe",
+      "RustClient.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "252490"
+      },
+      {
+        "depot_id": "252495",
+        "source": "steam_depot_manifest",
+        "value": "8438445575363630247"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate console build"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "rust-console"
+      },
+      "id": "rust-console-edition",
+      "platforms": [
+        "playstation",
+        "xbox"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "rust-console",
+        "url": "https://rust.double11.com/faq"
+      },
+      {
+        "ref": "rust-depot",
+        "url": "https://steamdb.info/depot/252495/"
+      },
+      {
+        "ref": "rust-store",
+        "url": "https://store.steampowered.com/app/252490/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "rust-store"
+    },
+    "store_audio": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-PT",
+      "ru",
+      "tr",
+      "uk",
+      "zh-Hans"
+    ],
+    "text": [
+      "ar",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "sv",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "anti_cheat": "easy-anti-cheat",
+    "evidence": {
+      "source": "rust-store"
+    },
+    "strategy": "not_recommended"
+  },
+  "profile_id": "rust-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "scope": "offline_structure",
+  "source_references": [
+    {
+      "id": "rust-console",
+      "url": "https://rust.double11.com/faq"
+    },
+    {
+      "id": "rust-depot",
+      "url": "https://steamdb.info/depot/252495/"
+    },
+    {
+      "id": "rust-store",
+      "url": "https://store.steampowered.com/app/252490/"
+    }
+  ],
+  "title": {
+    "display_name": "Rust",
+    "game_id": "rust",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

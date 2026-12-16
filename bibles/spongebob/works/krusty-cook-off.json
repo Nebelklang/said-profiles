@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "krusty-cook-off-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3592510",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-krusty-cook-off-steam-3592510",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "krusty-cook-off"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3592510/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-krusty-cook-off-steam-3592510",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "krusty-cook-off-fact-business",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "krusty-cook-off"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/SpongeBob-Krosses-Kochduell-1968811.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "business",
+        "type": "term"
+      },
+      "text_en": "Mr. Krabs opens a breakfast stand outside the home of SpongeBob."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "krusty-cook-off-fact-diners",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "krusty-cook-off"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3592510/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "diners",
+        "type": "term"
+      },
+      "text_en": "Patrick, Sandy and Squidward appear as customers."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "krusty-cook-off-fact-menu",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "krusty-cook-off"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3592510/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "menu",
+        "type": "term"
+      },
+      "text_en": "The restaurant serves patties while the treedome serves steaks and ribs."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "krusty-cook-off",
+    "level": "work",
+    "parents": [
+      "krusty-cook-off-setting",
+      "krusty-cook-off-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3592510/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "krusty-cook-off-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "krusty-cook-off-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3592510/"
+        },
+        "status": "confirmed",
+        "title_en": "SpongeBob: Krusty Cook-Off (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "spongebob"
+    ],
+    "id": "krusty-cook-off",
+    "lines": [
+      "krusty-cook-off-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3592510/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3592510/"
+    },
+    "status": "confirmed",
+    "title_en": "SpongeBob: Krusty Cook-Off",
+    "year": 2025
+  }
+}

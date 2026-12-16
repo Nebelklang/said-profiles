@@ -1,0 +1,131 @@
+{
+  "conflicts": [
+    {
+      "evidence": "inference",
+      "id": "conflict-mcu-legacy-placement",
+      "refs": [
+        "mcu-legacy-television",
+        "agents-of-shield-s1",
+        "agent-carter-s1",
+        "inhumans",
+        "runaways-s1",
+        "cloak-and-dagger-s1"
+      ],
+      "resolution": "unresolved",
+      "source": {
+        "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/"
+      },
+      "sources": [
+        {
+          "url": "https://press.disneyplus.com/news/marvel-live-action-series-and-updated-parental-controls-coming-march-16"
+        },
+        {
+          "url": "https://share.marvel.com/comics/series"
+        },
+        {
+          "url": "https://www.marvel.com/articles/tv-shows/d23-agents-of-shield-first-look-and-teaser-of-final-season"
+        }
+      ],
+      "status": "candidate",
+      "text_en": "Classic Marvel Television ties and later MCU chronology coverage differ. Placement on the main timeline remains open."
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-team-thor",
+      "refs": [
+        "team-thor-1",
+        "team-thor-2",
+        "team-darryl"
+      ],
+      "resolution": "unresolved",
+      "source": {
+        "url": "https://www.disneyplus.com/en-nz/explore/articles/marvel-movies-in-order"
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/"
+        }
+      ],
+      "status": "candidate",
+      "text_en": "Disney groups the Team Thor mockumentaries with One-Shots. Their placement on the main storyline is uncertain."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-i-am-groot",
+      "refs": [
+        "i-am-groot-s1",
+        "i-am-groot-s2"
+      ],
+      "resolution": "unresolved",
+      "source": {
+        "url": "https://www.gamesradar.com/i-am-groot-canon-mcu-james-gunn-marvel/"
+      },
+      "sources": [
+        {
+          "url": "https://press.disneyplus.com/news/disney-plus-marvel-studios-i-am-groot-season-2-streaming-september-6"
+        },
+        {
+          "url": "https://www.penguinrandomhouse.com/books/723583/marvel-studios-the-marvel-cinematic-universe-an-official-timeline-by-anthony-breznican/"
+        }
+      ],
+      "status": "candidate",
+      "text_en": "Official chronology placement and James Gunn’s public comments on his Guardians continuity differ."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-friendly-branch",
+      "kind": "branch_variation",
+      "refs": [
+        "spider-man-homecoming",
+        "your-friendly-neighborhood-spider-man"
+      ],
+      "resolution": "branch_scoped",
+      "source": {
+        "url": "https://comicbook.com/marvel/news/friendly-neighborhood-spider-man-why-removed-from-mcu-sacred-timeline/"
+      },
+      "sources": [
+        {
+          "url": "https://www.sonypictures.com/movies/spidermanhomecoming"
+        },
+        {
+          "url": "https://thewaltdisneycompany.com/news/marvel-animation-2025-sneak-peek/"
+        }
+      ],
+      "status": "confirmed",
+      "text_en": "The MCU feature version and the animated version give Peter different mentors."
+    }
+  ],
+  "entries": [],
+  "evidence_notes": [
+    {
+      "evidence": "source_backed",
+      "id": "evidence-defenders-saga",
+      "source": {
+        "url": "https://comicbook.com/tv-shows/news/marvel-studios-executive-confirms-daredevil-and-netflix-shows-as-mcu-canon/"
+      },
+      "status": "candidate",
+      "text_en": "The original Daredevil series has a published MCU Sacred Timeline endorsement from Marvel’s streaming lead."
+    }
+  ],
+  "layer": {
+    "branch_policy": "Match work branch before using plot facts.",
+    "evidence": "source_backed",
+    "id": "mcu",
+    "label_en": "Marvel Cinematic Universe",
+    "level": "continuity",
+    "parents": [
+      "franchise-marvel-cinematic-and-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "mcu"
+      ]
+    },
+    "source": {
+      "url": "https://www.disneyplus.com/en-nz/explore/articles/marvel-movies-in-order"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

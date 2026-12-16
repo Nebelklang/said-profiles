@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "attestation": "publisher_romanization_and_distributor_track_policy",
+      "evidence": "inference",
+      "id": "loc-phoenix-wright-anime-sub-jp",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:anime-sub-jp",
+      "overrides": [
+        {
+          "reason": "subtitle_track_naming",
+          "target_id": "loc-phoenix-wright-anime-sub-west"
+        }
+      ],
+      "scope": {
+        "editions": [
+          "anime-s1-simulcast"
+        ],
+        "works": [
+          "anime-s1"
+        ]
+      },
+      "source": {
+        "url": "https://news.capcomusa.com/lets/browse/hold-it-the-ace-attorney-anime-debuts-on-crunchyroll-this-weekend"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:phoenix-wright",
+        "type": "character"
+      },
+      "supporting_sources": [
+        {
+          "url": "https://www.crunchyroll.com/de/news/announcements/2016/4/9/ein-wichtiges-update-zu-unserer-ace-attorney-bersetzung"
+        }
+      ],
+      "target": "Naruhodo Ryuichi"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:anime-sub-jp",
+    "level": "localization_line",
+    "parents": [
+      "japanese-names"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "de-DE"
+    },
+    "source": {
+      "url": "https://www.crunchyroll.com/de/news/announcements/2016/4/9/ein-wichtiges-update-zu-unserer-ace-attorney-bersetzung"
+    },
+    "status": "confirmed",
+    "title_en": "German anime subtitles with Japanese names"
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,221 @@
+{
+  "conflicts": [
+    {
+      "evidence": "inference",
+      "id": "conflict-until-dawn-film-title",
+      "positions": [
+        {
+          "decision_id": "loc-title-until-dawn-until-dawn-film",
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.sonypictures.de/filme/until-dawn"
+          },
+          "status": "confirmed",
+          "value": "Distributor's screen title"
+        },
+        {
+          "decision_id": "loc-title-until-dawn-until-dawn-film-catalogue",
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.synchronkartei.de/film/60337"
+          },
+          "status": "candidate",
+          "value": "German dubbing database lists an extended screen title"
+        }
+      ],
+      "source": {
+        "url": "https://www.sonypictures.de/filme/until-dawn"
+      },
+      "status": "candidate",
+      "type": "localization_line"
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-until-dawn-branch",
+      "positions": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://blog.playstation.com/2025/01/16/world-premiere-of-the-until-dawn-movie-trailer/"
+          },
+          "status": "confirmed",
+          "value": "The film shares the game's world and uses Dr. Hill as a connection."
+        },
+        {
+          "evidence": "inference",
+          "source": {
+            "url": "https://www.playstation.com/en-us/games/until-dawn/"
+          },
+          "status": "candidate",
+          "value": "A specific game ending is unresolved."
+        }
+      ],
+      "source": {
+        "url": "https://blog.playstation.com/2025/01/16/world-premiere-of-the-until-dawn-movie-trailer/"
+      },
+      "status": "candidate",
+      "type": "canon_status"
+    }
+  ],
+  "entries": [
+    {
+      "actor": "actor:peter-stormare",
+      "evidence": "source_backed",
+      "id": "cast-alan-hill-2",
+      "kind": "voice_cast",
+      "locale": "en",
+      "recording_channel": "original_screen_performance",
+      "source": {
+        "url": "https://blog.playstation.com/2025/01/16/world-premiere-of-the-until-dawn-movie-trailer/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:alan-hill",
+        "type": "character"
+      }
+    },
+    {
+      "actor": "actor:k-dieter-klebsch",
+      "evidence": "source_backed",
+      "id": "cast-alan-hill-3",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/60337"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:alan-hill",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "char-clover",
+      "kind": "character",
+      "source": {
+        "url": "https://www.sonypictures.com/movies/untildawn"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:clover",
+        "label_en": "Clover",
+        "type": "character"
+      }
+    },
+    {
+      "actor": "actor:lydia-morgenstern",
+      "evidence": "source_backed",
+      "id": "cast-clover-0",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/60337"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:clover",
+        "type": "character"
+      }
+    },
+    {
+      "actor": "actor:ella-rubin",
+      "evidence": "source_backed",
+      "id": "cast-clover-1",
+      "kind": "voice_cast",
+      "locale": "en",
+      "recording_channel": "original_screen_performance",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/60337"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:clover",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-visitor-center",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.sonypictures.com/movies/untildawn"
+      },
+      "status": "confirmed",
+      "subject": {
+        "category": "place",
+        "id": "term:visitor-center",
+        "label_en": "Visitor center",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-film-loop",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.sonypictures.com/movies/untildawn"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:clover",
+        "type": "character"
+      },
+      "text_en": "Clover and her friends repeatedly return to the start of the same night."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-until-dawn-film",
+    "level": "work",
+    "parents": [
+      "continuity-until-dawn",
+      "line-until-dawn-film"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "dontnod-quantic-narrative"
+    },
+    "source": {
+      "url": "https://www.sonypictures.de/filme/until-dawn"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "audio": [
+      {
+        "availability": "full_voice",
+        "evidence": "source_backed",
+        "id": "voice-edition-until-dawn-film-de-1",
+        "locale": "de-DE",
+        "source": {
+          "url": "https://www.synchronkartei.de/film/60337"
+        },
+        "status": "candidate"
+      }
+    ],
+    "continuities": [
+      "until-dawn"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "dontnod-quantic-narrative"
+    ],
+    "id": "until-dawn-film",
+    "lines": [
+      "until-dawn-film"
+    ],
+    "medium": "film",
+    "release_order": 21,
+    "source": {
+      "url": "https://www.sonypictures.de/filme/until-dawn"
+    },
+    "status": "confirmed",
+    "title_en": "Until Dawn",
+    "year": 2025
+  }
+}

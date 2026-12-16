@@ -1,0 +1,232 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "format": "rpgmvo",
+          "paths": [
+            "www/audio/**/*.rpgmvo"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "ib-files"
+      }
+    },
+    "text": {
+      "base_data_ref": "rpg-maker:mv:json",
+      "containers": [
+        {
+          "format": "cte",
+          "paths": [
+            "www/languages/*.cte"
+          ]
+        },
+        {
+          "format": "txt",
+          "paths": [
+            "www/languages/*.txt"
+          ]
+        },
+        {
+          "format": "csv",
+          "paths": [
+            "www/languages/LanguageTable.csv"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "ib-files"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "www/movies/ibmov.webm"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "ib-files"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "ib-files"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "www/js/plugins/CustomTranslationEngine.js",
+      "www/languages/LanguageTable.csv"
+    ],
+    "version_markers": [
+      {
+        "source": "ib-store",
+        "value": "1901370"
+      },
+      {
+        "source": "ib-files",
+        "value": "depot:1901371"
+      },
+      {
+        "source": "ib-files",
+        "value": "manifest:8062021372544210340"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Original Windows freeware game; LCF runtime."
+      },
+      "engine": {
+        "variant": "2000"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "ib-engine"
+      },
+      "id": "freeware-2012"
+    },
+    {
+      "differences": {
+        "note": "Console remake editions."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "ib-ports"
+      },
+      "id": "switch-playstation"
+    }
+  ],
+  "engine": {
+    "variant": "mv"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "ib-store",
+        "url": "https://store.steampowered.com/app/1901370/"
+      },
+      {
+        "ref": "ib-files",
+        "url": "https://steamdb.info/depot/1901371/"
+      },
+      {
+        "ref": "ib-engine",
+        "url": "https://rpgmakerofficial.com/en/contents/popular_title/1205/"
+      },
+      {
+        "ref": "ib-cte",
+        "url": "https://vgperson.com/posts.php?p=cteguide"
+      },
+      {
+        "ref": "ib-ports",
+        "url": "https://playism.com/en/game/ib/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "ib-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source": [
+          "ib-files",
+          "ib-cte"
+        ]
+      },
+      "mechanism": "custom_translation_engine_language_option"
+    },
+    "text": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "ko",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "th",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "inference",
+      "source": [
+        "ib-files",
+        "ib-cte"
+      ]
+    },
+    "note": "Title-specific loader configuration unverified.",
+    "paths": [
+      "www/languages/<code>.txt",
+      "www/languages/<code>.cte"
+    ],
+    "strategy": "custom_translation_engine_language_overlay"
+  },
+  "profile_id": "ib-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ib-cte",
+      "url": "https://vgperson.com/posts.php?p=cteguide"
+    },
+    {
+      "id": "ib-engine",
+      "url": "https://rpgmakerofficial.com/en/contents/popular_title/1205/"
+    },
+    {
+      "id": "ib-files",
+      "url": "https://steamdb.info/depot/1901371/"
+    },
+    {
+      "id": "ib-ports",
+      "url": "https://playism.com/en/game/ib/"
+    },
+    {
+      "id": "ib-store",
+      "url": "https://store.steampowered.com/app/1901370/"
+    }
+  ],
+  "title": {
+    "display_name": "Ib",
+    "edition": "Steam remake",
+    "game_id": "ib",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

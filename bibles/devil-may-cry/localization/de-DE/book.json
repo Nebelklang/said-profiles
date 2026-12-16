@@ -1,0 +1,117 @@
+{
+  "entries": [
+    {
+      "attestation": "secondary_candidate",
+      "check": {
+        "kind": "contains",
+        "value": "Devil May Cry 1: Der Ursprung"
+      },
+      "evidence": "source_backed",
+      "id": "loc-dmc-novel-1-title-de-book",
+      "in_product_verified": false,
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "revealed_in": {
+        "work": "dmc-novel-1"
+      },
+      "scope": {
+        "continuities": [
+          "prime-canon"
+        ],
+        "editions": [
+          "dmc-novel-1-de-panini"
+        ],
+        "lines": [
+          "tie-in-novels"
+        ],
+        "works": [
+          "dmc-novel-1"
+        ]
+      },
+      "source": {
+        "source_id": "pub-source-panini1-review",
+        "url": "https://www.phantastiknews.de/index.php/rezensionen/15566-devil-may-cry-1-der-ursprung-shinya-goikeda-buch"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:dmc-novel-1",
+        "label_en": "Devil May Cry novel 1",
+        "type": "work_title"
+      },
+      "target": "Devil May Cry 1: Der Ursprung",
+      "text_en": "The published German title is supported by a secondary bibliographic record; a publisher page or physical imprint was not inspected.",
+      "usage": "reference_only"
+    },
+    {
+      "attestation": "secondary_candidate",
+      "check": {
+        "kind": "contains",
+        "value": "Devil May Cry 2: Dantes Rückkehr"
+      },
+      "evidence": "source_backed",
+      "id": "loc-dmc-novel-2-title-de-book",
+      "in_product_verified": false,
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "revealed_in": {
+        "work": "dmc-novel-2"
+      },
+      "scope": {
+        "continuities": [
+          "prime-canon"
+        ],
+        "editions": [
+          "dmc-novel-2-de-panini"
+        ],
+        "lines": [
+          "tie-in-novels"
+        ],
+        "works": [
+          "dmc-novel-2"
+        ]
+      },
+      "source": {
+        "source_id": "pub-source-panini2-lovely",
+        "url": "https://www.lovelybooks.de/autor/Shinya-Goikeda/Devil-May-Cry-2-Dantes-R%C3%BCckkehr-142384290-w/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:dmc-novel-2",
+        "label_en": "Devil May Cry novel 2",
+        "type": "work_title"
+      },
+      "target": "Devil May Cry 2: Dantes Rückkehr",
+      "text_en": "The published German title is supported by a secondary bibliographic record; a publisher page or physical imprint was not inspected.",
+      "usage": "reference_only"
+    }
+  ],
+  "layer": {
+    "id": "layer:localization_line:de-DE:book",
+    "level": "localization_line",
+    "parents": [
+      "layer:franchise:devil-may-cry"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "devil-may-cry",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book"
+    }
+  },
+  "localization_line": {
+    "evidence": "inference",
+    "id": "de-DE:book",
+    "locale": "de-DE",
+    "source": {
+      "source_id": "pub-source-panini1-review",
+      "url": "https://www.phantastiknews.de/index.php/rezensionen/15566-devil-may-cry-1-der-ursprung-shinya-goikeda-buch"
+    },
+    "status": "candidate",
+    "text_en": "Work, continuity, edition and attestation constraints apply before a target may be used.",
+    "title_en": "German book localization"
+  },
+  "policy_en": "Targets are sourced reference forms, not automatic production replacements; confirmed identifies an official written attestation and does not certify inspected dialogue or UI.",
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "-",
+          "prefix_on": "second"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false
+        },
+        "language": "Hebrew",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "max_chars_per_line": 42,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "numerals_for": [
+            "date",
+            "screen_text_match"
+          ],
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "quotes": {
+          "multi_cue": "open_each_line_close_last",
+          "nested": "single_straight",
+          "outer": "double_straight",
+          "punctuation": "period_inside_independent_clause_comma_outside"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 17,
+              "children": 13
+            },
+            "sdh": {
+              "adult": 20,
+              "children": 17
+            }
+          }
+        },
+        "sdh": {
+          "dub_basis": "dub_audio_or_script",
+          "label_delimiter": "square_brackets",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "plot_significant_sound": "caption_unless_clear_from_visuals"
+        }
+      },
+      "id": "he",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/220636427-Hebrew-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "he",
+  "schema": "said.locale.research.v1"
+}

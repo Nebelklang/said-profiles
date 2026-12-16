@@ -1,0 +1,191 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "all",
+        "examples": [
+          {
+            "spoken": "żółć",
+            "written": "żółć"
+          }
+        ],
+        "rule": "Normalize Unicode to NFC and preserve Polish diacritics in spoken text."
+      },
+      "id": "pl-tts-nfc",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr15/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "acronym_letter_mode",
+        "examples": [
+          {
+            "spoken": "es jot pe",
+            "written": "SJP"
+          }
+        ],
+        "rule": "Use one space between spoken letter names; preserve case-sensitive written matching."
+      },
+      "id": "pl-tts-letter-spacing",
+      "source": {
+        "url": "https://poradniajezykowa.uw.edu.pl/porady/wymowa-skrotowcow/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "adapted_word",
+        "examples": [
+          {
+            "spoken": "szoł",
+            "written": "show"
+          }
+        ],
+        "rule": "Use ordinary Polish graphemes and carry stress separately in IPA."
+      },
+      "id": "pl-tts-phonetic-spelling",
+      "source": {
+        "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/polish/8CDD2C699493A69A40A5E7D923629574"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "lexical_match",
+        "examples": [
+          {
+            "spoken": "u es be ce",
+            "written": "USB-C"
+          }
+        ],
+        "rule": "Use NFC, case and token boundaries; choose the longest qualified match. Filter by semantic context before replacement."
+      },
+      "id": "pl-tts-exact-and-case",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "inflected_alias",
+        "examples": [
+          {
+            "spoken": "w pe o zecie",
+            "written": "w POZ"
+          }
+        ],
+        "rule": "Derive the grammatical form before selecting a spoken alias."
+      },
+      "id": "pl-tts-case-agreement",
+      "source": {
+        "url": "https://poradniajezykowa.uw.edu.pl/porady/poz/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "marked_english",
+        "examples": [
+          {
+            "spoken": "game over",
+            "written": "game over"
+          }
+        ],
+        "rule": "Use original spelling for a cast-approved English stretch."
+      },
+      "id": "pl-tts-language-retention",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "all",
+        "defer": [
+          "meaning_ambiguous",
+          "reading_unverified",
+          "case_unresolved",
+          "voice_profile_unapproved"
+        ],
+        "order": [
+          "registered_name",
+          "registered_acronym_or_loanword",
+          "typed_number_or_symbol",
+          "literal_text"
+        ],
+        "rule": "Resolve typed token context before rewrite."
+      },
+      "id": "pl-tts-rewrite-order",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "drama-3",
+        "item": {
+          "case_sensitive": true,
+          "key": "USB",
+          "type": "phoneme",
+          "value": "ˌu ɛs ˈbɛ"
+        },
+        "request_field": "pronunciation_dictionary",
+        "rule": "IPA dictionary values apply to any language. Provide bare IPA in the phoneme value.",
+        "voice_test": "pending"
+      },
+      "id": "pl-tts-drama-dictionary-ipa",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "drama-3",
+        "marker_end": "<|phoneme_end|>",
+        "marker_start": "<|phoneme_start|>",
+        "related": "pl-tts-drama-dictionary-ipa",
+        "rule": "Inline IPA is documented in the English guide. Polish behavior requires a voice test.",
+        "voice_test": "pending"
+      },
+      "id": "pl-tts-drama-inline-ipa",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/english"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "fish_dictionary_alias",
+        "item_type": "alias",
+        "request_field": "pronunciation_dictionary",
+        "rule": "Alias values are plain replacement text and are normalized. Keys match literal substrings."
+      },
+      "id": "pl-tts-fish-alias",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "fish_api_language",
+        "rule": "The language field selects normalization and word timestamps. The Polish Drama 3 normalization mode remains unresolved.",
+        "voice_test": "pending"
+      },
+      "id": "pl-tts-fish-language",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "pl-PL",
+  "schema": "said.locale.pronunciation.v1"
+}

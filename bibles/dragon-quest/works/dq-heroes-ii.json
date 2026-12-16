@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dq-heroes-ii-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "574050",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dq-heroes-ii-steam-574050",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dq-heroes-ii"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/574050/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dq-heroes-ii-steam-574050",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-ii-fact-reunion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes-ii"
+        ]
+      },
+      "source": {
+        "url": "https://blog.de.playstation.com/?p=70885"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reunion",
+        "type": "term"
+      },
+      "text_en": "The cousins Rafael and Resa meet in Orenkia far from Aridia."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-ii-fact-friend",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes-ii"
+        ]
+      },
+      "source": {
+        "url": "https://blog.de.playstation.com/?p=70885"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "friend",
+        "type": "term"
+      },
+      "text_en": "Their old friend Prince Cäsar leads the approaching army from Aridia."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-ii-fact-diplomacy",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes-ii"
+        ]
+      },
+      "source": {
+        "url": "https://blog.de.playstation.com/?p=70885"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "diplomacy",
+        "type": "term"
+      },
+      "text_en": "The cousins head for Konkordia with help from the envoy of the High King."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-heroes-ii-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-heroes-ii"
+        ]
+      },
+      "source": {
+        "url": "https://dragonquest.square-enix-games.com/heroesii/us//"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The Seven Realms fall into conflict after a thousand years of peace."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dq-heroes-ii",
+    "level": "work",
+    "parents": [
+      "dq-heroes-ii-setting",
+      "dq-heroes-ii-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/574050/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dq-heroes-ii-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dq-heroes-ii-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/574050/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dragon Quest Heroes II (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dragon-quest"
+    ],
+    "id": "dq-heroes-ii",
+    "lines": [
+      "dq-heroes-ii-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.dragonquest.jp/news/detail/1714/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/574050/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dragon Quest Heroes II",
+    "year": 2017
+  }
+}

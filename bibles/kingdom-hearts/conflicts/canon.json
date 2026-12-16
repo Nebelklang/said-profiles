@@ -1,0 +1,283 @@
+{
+  "conflicts": [
+    {
+      "evidence": "unverified",
+      "gap": "official_canon_ruling_not_verified",
+      "id": "conflict-manga-game-canon-status",
+      "kind": "conflict",
+      "label_en": "Manga canon import boundary",
+      "question_en": "Which, if any, adaptation-only events are explicitly adopted into the game continuity?",
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "scope": {
+        "continuities": [
+          "kh-game-continuity",
+          "kh-manga-adaptation"
+        ]
+      },
+      "source": {
+        "source_id": "S150",
+        "url": "https://www.khwiki.com/Kingdom_Hearts_series_(manga)"
+      },
+      "status": "candidate",
+      "text_en": "The publications are adaptations, but the reviewed evidence does not establish a universal rights-holder canon rule. Game and manga assertions therefore remain independently scoped."
+    },
+    {
+      "evidence": "inference",
+      "gap": "official_canon_ruling_not_verified",
+      "id": "conflict-novel-game-canon-status",
+      "kind": "conflict",
+      "label_en": "Prose canon import boundary",
+      "question_en": "Which prose-only facts have separately published game-continuity confirmation?",
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "scope": {
+        "continuities": [
+          "kh-game-continuity",
+          "kh-novel-adaptation"
+        ]
+      },
+      "source": {
+        "source_id": "S139",
+        "url": "https://www.khwiki.com/Kingdom_Hearts_(novels)"
+      },
+      "status": "candidate",
+      "text_en": "The novels and short stories add material beyond their source games. Publication by a rights holder is not treated as an automatic ruling that every added detail belongs to game canon."
+    },
+    {
+      "additional_sources": [
+        {
+          "locator": "Story changes section.",
+          "ref": "Source citation withheld during release review",
+          "source_id": "S170"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-xaldin-game-manga-outcome",
+      "kind": "conflict",
+      "label_en": "Xaldin outcome differs across adaptations",
+      "positions": [
+        {
+          "evidence": "source_backed",
+          "scope": {
+            "works": [
+              "kh-2"
+            ]
+          },
+          "source": {
+            "source_id": "S171",
+            "url": "https://www.khwiki.com/Xaldin"
+          },
+          "status": "candidate"
+        },
+        {
+          "evidence": "source_backed",
+          "scope": {
+            "works": [
+              "kh-manga-2"
+            ]
+          },
+          "source": {
+            "locator": "Story changes section.",
+            "ref": "Source citation withheld during release review",
+            "source_id": "S170"
+          },
+          "status": "candidate",
+          "text_en": "The manga account gives the decisive act to Vex Replica No. 44."
+        }
+      ],
+      "preserve_ambiguity": true,
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "reveal_requirements": [
+        {
+          "locator": "Second Beast’s Castle visit",
+          "work": "kh-2"
+        },
+        {
+          "chapter": "19",
+          "work": "kh-manga-2"
+        }
+      ],
+      "revealed_in": {
+        "chapter": "19",
+        "work": "kh-manga-2"
+      },
+      "scope": {
+        "continuities": [
+          "kh-game-continuity",
+          "kh-manga-adaptation"
+        ],
+        "works": [
+          "kh-2",
+          "kh-manga-2"
+        ]
+      },
+      "source": {
+        "source_id": "S171",
+        "url": "https://www.khwiki.com/Xaldin"
+      },
+      "status": "candidate"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-zexion-game-manga-outcome",
+      "kind": "conflict",
+      "label_en": "Zexion outcome differs across adaptations",
+      "positions": [
+        {
+          "evidence": "source_backed",
+          "scope": {
+            "works": [
+              "kh-chain-of-memories"
+            ]
+          },
+          "source": {
+            "source_id": "S175",
+            "url": "https://www.khwiki.com/Zexion"
+          },
+          "status": "candidate"
+        },
+        {
+          "evidence": "source_backed",
+          "scope": {
+            "works": [
+              "kh-manga-chain-of-memories"
+            ]
+          },
+          "source": {
+            "source_id": "S175",
+            "url": "https://www.khwiki.com/Zexion"
+          },
+          "status": "candidate"
+        }
+      ],
+      "preserve_ambiguity": true,
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "reveal_requirements": [
+        {
+          "locator": "Reverse/Rebirth conclusion",
+          "work": "kh-chain-of-memories"
+        },
+        {
+          "work": "kh-manga-chain-of-memories"
+        }
+      ],
+      "revealed_in": {
+        "work": "kh-manga-chain-of-memories"
+      },
+      "scope": {
+        "continuities": [
+          "kh-game-continuity",
+          "kh-manga-adaptation"
+        ],
+        "works": [
+          "kh-chain-of-memories",
+          "kh-manga-chain-of-memories"
+        ]
+      },
+      "source": {
+        "source_id": "S175",
+        "url": "https://www.khwiki.com/Zexion"
+      },
+      "status": "candidate",
+      "text_en": "Fan documentation assigns different final confrontations to Zexion in Chain of Memories and its manga adaptation. A shared character name must not collapse these accounts."
+    },
+    {
+      "additional_sources": [
+        {
+          "source_id": "S192",
+          "url": "https://www.piggyback.com/de/wp-content/uploads/sites/2/2020/04/KH2_G_SamplePages.pdf"
+        },
+        {
+          "source_id": "S205",
+          "url": "https://www.square-enix.com/kingdomhearts/about/us/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-licensed-guide-nobody-classification",
+      "kind": "conflict",
+      "label_en": "Licensed-guide enemy classification conflict",
+      "policy_en": "A licensed source can contain an inconsistent description; do not merge the two enemy concepts.",
+      "preserve_ambiguity": true,
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "revealed_in": {
+        "work": "kh-2"
+      },
+      "scope": {
+        "continuities": [
+          "kh-game-continuity"
+        ],
+        "works": [
+          "kh-2"
+        ]
+      },
+      "source": {
+        "source_id": "S194",
+        "url": "https://www.piggyback.com/en/wp-content/uploads/sites/7/2020/04/KH2_E_SamplePages.pdf"
+      },
+      "status": "confirmed",
+      "text_en": "The English KHII guide classifies Nobodies as Heartless, whereas its German counterpart distinguishes them. The official franchise overview also lists separate categories.",
+      "verification_en": "The English sample’s first PDF page was visually inspected; no page image is included in this delivery."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-vcast-canon-authority",
+      "kind": "conflict",
+      "label_en": "V CAST canon authority",
+      "policy_en": "Keep this work in its own scope; no recovered-game narrative claims are included.",
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "scope": {
+        "continuities": [
+          "kh-v-cast-continuity"
+        ],
+        "works": [
+          "kh-v-cast"
+        ]
+      },
+      "source": {
+        "source_id": "S137",
+        "url": "https://www.khwiki.com/Kingdom_Hearts_(V_CAST)"
+      },
+      "status": "candidate",
+      "text_en": "Fan documentation calls the V CAST title non-canonical. A directly reviewed rights-holder canon ruling is absent from this delivery."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-announced-animation-continuity",
+      "kind": "conflict",
+      "label_en": "Announced animation continuity",
+      "question_en": "What official continuity and localization information will be published for the series?",
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "scope": {
+        "continuities": [
+          "kh-publication-unresolved"
+        ],
+        "works": [
+          "kh-animated-series"
+        ]
+      },
+      "source": {
+        "source_id": "S083",
+        "url": "https://press.na.square-enix.com/en-US/KINGDOM-HEARTS-IV-RELEASING-IN-LATE-2027"
+      },
+      "status": "confirmed",
+      "text_en": "An official 2026 announcement establishes an animated-series project but does not establish its relationship to the game timeline. No episodes, German dub, or adaptation-specific cast are asserted."
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "layer-kh-canon-conflicts",
+    "level": "franchise",
+    "parents": [
+      "franchise-kingdom-hearts"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "kingdom-hearts"
+    },
+    "source": {
+      "source_id": "S207",
+      "url": "https://www.square-enix.com/kingdomhearts/collection/en-us/"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

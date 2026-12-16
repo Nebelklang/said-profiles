@@ -1,0 +1,883 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "UE native: package/object and dialogue context to SoundWave. Wwise: event or short ID to bank object and media ID, scoped by platform and language.",
+      "containers": [
+        {
+          "codec_examples": [
+            "Bink Audio",
+            "ADPCM",
+            "PCM",
+            "Opus",
+            "platform-specific"
+          ],
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-ASSETLOC",
+            "source_refs": [
+              "UE-ASSETLOC",
+              "UE-AUDIO",
+              "UE-CODEC"
+            ]
+          },
+          "format": "ue-soundwave",
+          "note": "Examples from the UE 5.8 API. A WAV import does not fingerprint the cooked codec.",
+          "path_scope": "Virtual paths. Streamed audio may be external to the export payload.",
+          "paths": [
+            "<Project>/Content/**/*.uasset",
+            "<Project>/Content/L10N/<Culture>/**/*.uasset"
+          ]
+        },
+        {
+          "addressing": "Platform and language, event ID, bank/HIRC references, media/source ID.",
+          "codec_examples": [
+            "PCM",
+            "ADPCM variants",
+            "Vorbis",
+            "Wwise Opus variants"
+          ],
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "WW-BANK",
+            "source_refs": [
+              "WW-BANK",
+              "WW-LOC",
+              "WW-UE",
+              "TOOL-WWISER",
+              "TOOL-VGM"
+            ]
+          },
+          "format": "wwise-bnk-wem",
+          "layout": "BNK contains event/object data and can embed media. WEM may be external or bank-embedded. Streamed sources may have prefetch data.",
+          "path_scope": "Historical integration root, project-configurable. Newer integrations also support cooking media into bulk data.",
+          "paths": [
+            "<Project>/Content/WwiseAudio/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-DIALOGUE",
+        "source_refs": [
+          "UE-DIALOGUE",
+          "UE-ASSETLOC",
+          "WW-BANK",
+          "WW-LOC",
+          "TOOL-VGM"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-COOK",
+        "source_refs": [
+          "UE-COOK",
+          "UE-FACE"
+        ]
+      },
+      "format": "Cooked animation packages can carry curves that drive skeletal mesh morph targets.",
+      "note": "Retail dialogue-to-curve mapping and timing are title-specific.",
+      "supported": true
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "addressing": "DialogueWave object plus speaker/listener context. Text can use a subtitle override.",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-DIALOGUE",
+            "source_refs": [
+              "UE-DIALOGUE",
+              "UE-ASSETLOC"
+            ]
+          },
+          "format": "dialogue-wave",
+          "path_scope": "Virtual path template.",
+          "paths": [
+            "<Project>/Content/**/*.uasset"
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "inference",
+            "source": "UE-LOC",
+            "source_refs": [
+              "UE-LOC",
+              "UE-DIALOGUE"
+            ]
+          },
+          "format": "locres",
+          "note": "A project can bind subtitle text to the same compiled localization system as other FText."
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-BINK",
+            "source_refs": [
+              "UE-BINK"
+            ]
+          },
+          "format": "srt",
+          "note": "The Bink integration also records optional movie subtitle sidecars."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-DIALOGUE",
+        "source_refs": [
+          "UE-DIALOGUE",
+          "UE-BINK"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "addressing": "Target and culture, namespace and key, with source-string hash retained.",
+          "encoding": "Serialized FString. In legacy resources strings are inline. Compact and optimized resources can address a shared string table.",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-LOC",
+            "source_refs": [
+              "UE-LOC",
+              "CP-LOC"
+            ]
+          },
+          "format": "locres",
+          "path_scope": "Cooked virtual path template.",
+          "paths": [
+            "<Project>/Content/Localization/<Target>/<Culture>/<Target>.locres"
+          ],
+          "versions": [
+            {
+              "detail": "Inline strings, with legacy magic-less form.",
+              "name": "Legacy",
+              "version": 0
+            },
+            {
+              "detail": "Versioned header and indexed localized-string pool.",
+              "name": "Compact",
+              "version": 1
+            },
+            {
+              "detail": "Adds prehashed namespace/key identities, entry count and pool reference counts.",
+              "name": "Optimized_CRC32",
+              "version": 2
+            },
+            {
+              "detail": "Uses CityHash64 over UTF-16 for optimized text-key hashing. The parser reads the serialized text-key hash as a 32-bit field, distinct from the source-string hash.",
+              "name": "Optimized_CityHash64_UTF16",
+              "version": 3
+            }
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-LOC",
+            "source_refs": [
+              "UE-LOC",
+              "CP-META"
+            ]
+          },
+          "format": "locmeta",
+          "path_scope": "Cooked virtual path template.",
+          "paths": [
+            "<Project>/Content/Localization/<Target>/<Target>.locmeta"
+          ],
+          "versions": [
+            {
+              "detail": "Native culture and native LocRes path.",
+              "name": "Initial",
+              "version": 0
+            },
+            {
+              "detail": "Adds the compiled-culture list.",
+              "name": "AddedCompiledCultures",
+              "version": 1
+            },
+            {
+              "detail": "Adds the UGC flag.",
+              "name": "AddedIsUGC",
+              "version": 2
+            }
+          ]
+        },
+        {
+          "addressing": "String table ID and entry key, with localization identity stored by the table.",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-TABLE",
+            "source_refs": [
+              "UE-TABLE"
+            ]
+          },
+          "format": "string-table-asset-or-source-csv",
+          "note": "Projects can author CSV tables or String Table assets. Cooked asset form follows the package identity. A CSV must be staged explicitly when used as a file."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-LOC",
+        "source_refs": [
+          "UE-LOC",
+          "CP-LOC",
+          "CP-META",
+          "UE-TABLE"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-BINK",
+            "source_refs": [
+              "UE-BINK"
+            ]
+          },
+          "format": "bink2",
+          "note": "Bink can carry multiple audio tracks and select a language track alongside music and effects.",
+          "paths": [
+            "<Project>/Content/Movies/**/*.bk2"
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "level": "source_backed",
+            "source": "UE-MEDIA",
+            "source_refs": [
+              "UE-MEDIA",
+              "UE-PACK"
+            ]
+          },
+          "format": "mp4",
+          "note": "Container and player capabilities do not identify a shipped movie audio stream.",
+          "paths": [
+            "<Project>/Content/Movies/**/*.mp4"
+          ],
+          "video_codec_example": "H.264"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-BINK",
+        "source_refs": [
+          "UE-BINK",
+          "UE-MEDIA",
+          "UE-PACK"
+        ]
+      }
+    }
+  },
+  "containers": [
+    {
+      "addressing": "Mount-point-relative virtual filename.",
+      "compression_examples": [
+        "none",
+        "Zlib",
+        "Oodle"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-PACK",
+        "source_refs": [
+          "UE-PACK",
+          "TOOL-REPAK",
+          "UE-COMP"
+        ]
+      },
+      "format": "pak",
+      "layout": "Versioned file archive with a mount point and index. In IoStore projects a companion Pak can carry staged non-package files.",
+      "paths": [
+        "<Project>/Content/Paks/*.pak"
+      ]
+    },
+    {
+      "addressing": "Container plus chunk ID, with package ID and package-store dependency lookup for cooked packages.",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-ZEN",
+        "source_refs": [
+          "UE-ZEN",
+          "TOOL-RETOC"
+        ]
+      },
+      "format": "iostore",
+      "layout": "UTOC indexes chunks and compression blocks. UCAS holds payload bytes. Check same-stem companions, any partitions and shared global data required by that build.",
+      "paths": [
+        "<Project>/Content/Paks/*.utoc",
+        "<Project>/Content/Paks/*.ucas"
+      ]
+    },
+    {
+      "addressing": "Mounted long package name, then export/object identity.",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-COOK",
+        "source_refs": [
+          "UE-COOK",
+          "TOOL-UASSET"
+        ]
+      },
+      "format": "legacy-cooked-package",
+      "layout": "UASSET carries the package header and tables. Depending on the cook, UEXP and UBULK carry exports and bulk payload. Keep same-stem sidecars and references together.",
+      "path_scope": "Virtual or loose cooked paths.",
+      "paths": [
+        "<Project>/Content/**/*.uasset",
+        "<Project>/Content/**/*.uexp",
+        "<Project>/Content/**/*.ubulk"
+      ]
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "level": "source_backed",
+      "source": "UE-PACK",
+      "source_refs": [
+        "UE-PACK",
+        "WW-UE"
+      ]
+    },
+    "family": "unreal-4",
+    "middleware": [
+      "Audiokinetic Wwise (optional)"
+    ],
+    "runtime": "Unreal Engine 4 / 5",
+    "scope": "Shared Unreal Engine 4 and 5 format reference. Format availability depends on the engine version and how the title was cooked.",
+    "sdk_adapters": {
+      "inventory": "engine.unreal.read-only"
+    }
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/text-localization?application_version=4.27",
+          "https://dev.epicgames.com/documentation/unreal-engine/asset-localization-in-unreal-engine"
+        ]
+      },
+      "id": "locres",
+      "summary": "LocRes is the compiled runtime text resource. Localized package variants use L10N culture directories."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://issues.unrealengine.com/issue/UE-135588"
+        ]
+      },
+      "id": "iostore-container-pair",
+      "summary": "IoStore-enabled builds can ship UCAS payloads with UTOC indices alongside PAKs. A package inventory must retain the companion files."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-localization?application_version=4.27"
+        ]
+      },
+      "id": "localized-asset-variants",
+      "summary": "UE4 can localize packages below /Game/L10N/<culture>/, including dialogue assets. The culture-specific variant layout is optional."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/localization-overview?application_version=4.27"
+        ]
+      },
+      "id": "localized-text-compilation",
+      "summary": "UE4 localization targets compile per-culture LocRes and target LocMeta. Confirm target, namespace and key at runtime. PO is an authoring exchange format."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/patching-overview?application_version=4.27"
+        ]
+      },
+      "id": "patch-archives",
+      "summary": "UE4 supports cooked patch archives layered on shipped packages. The title and platform determine the supported mount and precedence."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-projects?application_version=4.27"
+        ]
+      },
+      "id": "unreal-pak-chunks",
+      "parents": [
+        "engine:unreal-4"
+      ],
+      "summary": "Cooking can stage assets as PAK chunks."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "inference",
+        "source": "UE-COOK",
+        "source_refs": [
+          "UE-COOK",
+          "TOOL-UASSET"
+        ]
+      },
+      "id": "cook-compatibility",
+      "severity": "high",
+      "summary": "Cook versions, title-specific package serialization and unversioned property mappings can affect read/write compatibility."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "inference",
+        "source": "UE-LOC",
+        "source_refs": [
+          "UE-LOC",
+          "CP-LOC",
+          "UE-CULTURE"
+        ]
+      },
+      "id": "translation-identity",
+      "severity": "high",
+      "summary": "Hash fields, pool indexing, formatting placeholders and fallback determine lookup and rendering."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "inference",
+        "source": "UE-AUDIO",
+        "source_refs": [
+          "UE-AUDIO",
+          "WW-BANK",
+          "TOOL-VGM"
+        ]
+      },
+      "id": "audio-identity-and-timing",
+      "severity": "high",
+      "summary": "Routing and media can differ from title to title even with the same container or extension."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "inference",
+        "source": "TOOL-REPAK",
+        "source_refs": [
+          "TOOL-REPAK",
+          "TOOL-RETOC",
+          "UE-ZEN"
+        ]
+      },
+      "id": "archive-repack-vs-cook",
+      "severity": "high",
+      "summary": "Stable tool output and matching logical files alone do not prove the retail archive bytes or mount behavior match."
+    }
+  ],
+  "language_switching": {
+    "controls": [
+      "SetCurrentLanguage",
+      "SetCurrentLocale",
+      "SetCurrentAssetGroupCulture"
+    ],
+    "evidence": {
+      "confidence": "documented_unverified",
+      "level": "source_backed",
+      "source": "UE-CULTURE",
+      "source_refs": [
+        "UE-CULTURE",
+        "UE-LOC",
+        "UE-ASSETLOC",
+        "WW-LOC"
+      ]
+    },
+    "examples": {
+      "audio_asset_group": "ja",
+      "text_language": "fr"
+    },
+    "fallback": "Check requested culture, culture mappings and native target fallback. Already loaded localized assets may require a reload or restart.",
+    "independent_text_voice": true,
+    "mechanism": "Engine culture APIs and project/platform defaults.",
+    "scope": "Engine capability when configured by the project. Wwise language is separately routed by the integration or game."
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "description": "Pak signing and index/payload encryption are separate project settings. Record observed sidecars and enforcement separately.",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "level": "source_backed",
+        "source": "UE-PACK",
+        "source_refs": [
+          "UE-PACK"
+        ]
+      }
+    },
+    "evidence": {
+      "confidence": "documented_unverified",
+      "level": "source_backed",
+      "source": "UE-MOUNT",
+      "source_refs": [
+        "UE-MOUNT",
+        "UE-PATCH",
+        "UE-ZEN"
+      ]
+    },
+    "load_order": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "level": "source_backed",
+          "source": "UE-MOUNT",
+          "source_refs": [
+            "UE-MOUNT"
+          ]
+        },
+        "rule": "Epic records default Pak priority by main game Pak, game content, engine content and saved directory, in descending priority. Explicit mounting accepts a PakOrder."
+      },
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "level": "source_backed",
+          "source": "UE-PATCH",
+          "source_refs": [
+            "UE-PATCH"
+          ]
+        },
+        "rule": "Epic records a _p.pak patch suffix for higher priority in stock UE4.27 patch deployment. The title still controls the discovery path."
+      },
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "level": "inference",
+          "source": "UE-MOUNT",
+          "source_refs": [
+            "UE-MOUNT",
+            "UE-PATCH",
+            "UE-ZEN",
+            "HL-LOADER"
+          ]
+        },
+        "rule": "<Project>/Content/Paks/~mods/ is a community deployment convention. Folder naming and lexical order do not establish a reliable winner across titles, loaders and IoStore versions."
+      },
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "level": "inference",
+          "source": "UE-ZEN",
+          "source_refs": [
+            "UE-ZEN",
+            "UE-MOUNT"
+          ]
+        },
+        "rule": "In an IoStore build, the loader can mount a matching container with the Pak. Validate the mount root and package or chunk winner separately from the Pak filename winner."
+      }
+    ],
+    "non_destructive": true,
+    "strategy": "Title-supported add-on or developer patch in an approved search or plug-in path."
+  },
+  "profile_id": "unreal-4",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "UE-AUDIO",
+        "source_refs": [
+          "UE-AUDIO",
+          "UE-DIALOGUE",
+          "WW-BANK",
+          "TOOL-VGM"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Mount and play an authored replacement at the same measured duration. Record encoded size independently.",
+        "source": "UE-AUDIO",
+        "source_refs": [
+          "UE-AUDIO",
+          "UE-DIALOGUE",
+          "WW-BANK",
+          "TOOL-VGM"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Play a shorter replacement through its normal event and verify the resulting cue transition and subtitle behavior.",
+        "source": "UE-AUDIO",
+        "source_refs": [
+          "UE-AUDIO",
+          "UE-DIALOGUE",
+          "WW-BANK",
+          "TOOL-VGM"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "UE-AUDIO",
+        "source_refs": [
+          "UE-AUDIO",
+          "UE-DIALOGUE",
+          "WW-BANK",
+          "TOOL-VGM"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Play a longer replacement through its normal event and observe completion, truncation, subtitles and scene timing.",
+        "source": "UE-AUDIO",
+        "source_refs": [
+          "UE-AUDIO",
+          "UE-DIALOGUE",
+          "WW-BANK",
+          "TOOL-VGM"
+        ],
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "TOOL-REPAK",
+        "source_refs": [
+          "TOOL-REPAK",
+          "TOOL-RETOC",
+          "UE-ZEN"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "TOOL-REPAK",
+        "source_refs": [
+          "TOOL-REPAK",
+          "TOOL-RETOC",
+          "UE-ZEN"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Recover an authored shorter entry and verify subsequent offsets, indexes and mount resolution.",
+        "source": "TOOL-REPAK",
+        "source_refs": [
+          "TOOL-REPAK",
+          "TOOL-RETOC",
+          "UE-ZEN"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "TOOL-REPAK",
+        "source_refs": [
+          "TOOL-REPAK",
+          "TOOL-RETOC",
+          "UE-ZEN"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Recover an authored longer entry and verify offsets, compression blocks or partitions, mount and runtime asset loading.",
+        "source": "TOOL-REPAK",
+        "source_refs": [
+          "TOOL-REPAK",
+          "TOOL-RETOC",
+          "UE-ZEN"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "TOOL-LOCRES",
+        "source_refs": [
+          "TOOL-LOCRES",
+          "CP-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Load a same-encoded-length edit under the original identity.",
+        "source": "TOOL-LOCRES",
+        "source_refs": [
+          "TOOL-LOCRES",
+          "CP-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Load a shorter translation and check format tokens and fallback.",
+        "source": "TOOL-LOCRES",
+        "source_refs": [
+          "TOOL-LOCRES",
+          "CP-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Change text while preserving namespace, key, source hash and structural references. Validate the string pool and runtime selection.",
+        "source": "TOOL-LOCRES",
+        "source_refs": [
+          "TOOL-LOCRES",
+          "CP-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Load a longer translation and check format tokens, fallback and on-screen layout.",
+        "source": "TOOL-LOCRES",
+        "source_refs": [
+          "TOOL-LOCRES",
+          "CP-LOC"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "scope": "UE4 and UE5 Windows runtime formats.",
+  "source_references": [
+    {
+      "id": "CP-LOC",
+      "url": "https://raw.githubusercontent.com/FabianFG/CUE4Parse/master/CUE4Parse/UE4/Localization/FTextLocalizationResource.cs"
+    },
+    {
+      "id": "CP-META",
+      "url": "https://raw.githubusercontent.com/FabianFG/CUE4Parse/master/CUE4Parse/UE4/Localization/FTextLocalizationMetaDataResource.cs"
+    },
+    {
+      "id": "HL-LOADER",
+      "url": "https://github.com/Nexus-Mods/game-hogwartslegacy"
+    },
+    {
+      "id": "TOOL-LOCRES",
+      "url": "https://github.com/akintos/UnrealLocres"
+    },
+    {
+      "id": "TOOL-REPAK",
+      "url": "https://github.com/trumank/repak"
+    },
+    {
+      "id": "TOOL-RETOC",
+      "url": "https://github.com/trumank/retoc"
+    },
+    {
+      "id": "TOOL-UASSET",
+      "url": "https://github.com/atenfyr/UAssetAPI"
+    },
+    {
+      "id": "TOOL-VGM",
+      "url": "https://github.com/vgmstream/vgmstream"
+    },
+    {
+      "id": "TOOL-WWISER",
+      "url": "https://github.com/bnnm/wwiser"
+    },
+    {
+      "id": "UE-ASSETLOC",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/asset-localization-in-unreal-engine"
+    },
+    {
+      "id": "UE-AUDIO",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/platform-audio-settings-in-unreal-engine?lang=en-US"
+    },
+    {
+      "id": "UE-BINK",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine"
+    },
+    {
+      "id": "UE-CODEC",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/ESoundAssetCompressionType"
+    },
+    {
+      "id": "UE-COMP",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/oodle-data"
+    },
+    {
+      "id": "UE-COOK",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/working-with-cooked-content-in-the-unreal-engine"
+    },
+    {
+      "id": "UE-CULTURE",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/managing-the-active-culture-at-runtime?lang=en-US"
+    },
+    {
+      "id": "UE-DIALOGUE",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/using-dialogue-voices-and-waves?application_version=4.27"
+    },
+    {
+      "id": "UE-FACE",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/animation-curves-in-unreal-engine"
+    },
+    {
+      "id": "UE-LOC",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/localization-overview?application_version=4.27"
+    },
+    {
+      "id": "UE-MEDIA",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/media-framework-technical-reference-for-unreal-engine"
+    },
+    {
+      "id": "UE-MOUNT",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/PakFile/FPakPlatformFile?application_version=5.8"
+    },
+    {
+      "id": "UE-PACK",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/project-section-of-the-unreal-engine-project-settings?lang=en-US"
+    },
+    {
+      "id": "UE-PATCH",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/how-to-create-a-patch-platform-agnostic?application_version=4.27"
+    },
+    {
+      "id": "UE-TABLE",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/using-string-tables-for-text-in-unreal-engine"
+    },
+    {
+      "id": "UE-ZEN",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/zen-loader-in-unreal-engine?lang=en-US"
+    },
+    {
+      "id": "WW-BANK",
+      "url": "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_Fundamentals_en.pdf#page=51"
+    },
+    {
+      "id": "WW-UE",
+      "url": "https://documentation.help/Wwise-UE4-Integration/using__faq.html"
+    }
+  ]
+}

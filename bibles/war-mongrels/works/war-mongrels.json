@@ -1,0 +1,206 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "war-mongrels-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1101790",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-war-mongrels-steam-1101790",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "war-mongrels"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1101790/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-war-mongrels-steam-1101790",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "war-mongrels-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "war-mongrels"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1101790/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The story unfolds on the eastern front of the Second World War."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "war-mongrels-fact-desertion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "war-mongrels"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/en-US/games/store/war-mongrels/9pnw4m3zgbpp"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "desertion",
+        "type": "term"
+      },
+      "text_en": "Two Wehrmacht soldiers desert and become guerrilla fighters."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "war-mongrels-fact-companions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "war-mongrels"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/war-mongrels/9PNW4M3ZGBPP"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "companions",
+        "type": "term"
+      },
+      "text_en": "The deserters meet others who join their cause."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "war-mongrels-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "war_mongrels",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-war-mongrels-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "war-mongrels"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/war_mongrels"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-war-mongrels-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "war-mongrels",
+    "level": "work",
+    "parents": [
+      "war-mongrels-setting",
+      "war-mongrels-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1101790/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "war-mongrels-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "war-mongrels-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1101790/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "War Mongrels (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "war-mongrels-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/war_mongrels"
+        },
+        "status": "confirmed",
+        "title_en": "War Mongrels (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "war-mongrels"
+    ],
+    "id": "war-mongrels",
+    "lines": [
+      "war-mongrels-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1101790/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1101790/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "War Mongrels",
+    "year": 2021
+  }
+}

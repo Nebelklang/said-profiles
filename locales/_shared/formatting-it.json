@@ -1,0 +1,252 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "number": {
+          "minimum_grouping_digits": 2,
+          "percent_pattern": "#,##0%",
+          "symbols": {
+            "decimal": ",",
+            "group": ".",
+            "minus": "-",
+            "percent": "%",
+            "plus": "+"
+          }
+        }
+      },
+      "id": "number",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/it/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "currency": {
+          "local": {
+            "code": "EUR",
+            "symbol": "€"
+          },
+          "patterns": {
+            "accounting": "standard",
+            "accounting-alphaNextToNumber": "standard",
+            "standard": "#,##0.00 ¤",
+            "standard-alphaNextToNumber": "standard"
+          }
+        }
+      },
+      "id": "currency",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/currencyData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/it/currencies.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/it/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "datetime": {
+          "date": {
+            "full": "EEEE d MMMM y",
+            "long": "d MMMM y",
+            "medium": "d MMM y",
+            "short": "dd/MM/yy"
+          },
+          "date_time": {
+            "full": "{1} {0}",
+            "long": "{1} {0}",
+            "medium": "{1}, {0}",
+            "short": "{1}, {0}"
+          },
+          "time": {
+            "full": "HH:mm:ss zzzz",
+            "long": "HH:mm:ss z",
+            "medium": "HH:mm:ss",
+            "short": "HH:mm"
+          }
+        }
+      },
+      "id": "datetime",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-dates-full@49.0.0/main/it/ca-gregorian.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "measurement": {
+          "speed": "kilometer-per-hour",
+          "system": "metric",
+          "weather_temperature": "celsius"
+        }
+      },
+      "id": "measurement",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/measurementData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/unitPreferenceData.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "units": {
+          "duration-hour": {
+            "long": {
+              "one": "{0} ora",
+              "other": "{0} ore"
+            },
+            "short": "{0} h"
+          },
+          "length-kilometer": {
+            "long": {
+              "one": "{0} chilometro",
+              "other": "{0} chilometri"
+            },
+            "short": "{0} km"
+          },
+          "length-mile": {
+            "long": {
+              "one": "{0} miglio",
+              "other": "{0} miglia"
+            },
+            "short": "{0} mi"
+          },
+          "mass-kilogram": {
+            "long": {
+              "one": "{0} chilogrammo",
+              "other": "{0} chilogrammi"
+            },
+            "short": "{0} kg"
+          },
+          "speed-kilometer-per-hour": {
+            "long": {
+              "one": "{0} chilometro orario",
+              "other": "{0} chilometri orari"
+            },
+            "short": "{0} km/h"
+          },
+          "speed-mile-per-hour": {
+            "long": {
+              "one": "{0} miglio all’ora",
+              "other": "{0} miglia all’ora"
+            },
+            "short": "{0} mi/h"
+          },
+          "temperature-celsius": {
+            "long": {
+              "one": "{0} grado Celsius",
+              "other": "{0} gradi Celsius"
+            },
+            "short": "{0} °C"
+          },
+          "temperature-fahrenheit": {
+            "long": {
+              "one": "{0} grado Fahrenheit",
+              "other": "{0} gradi Fahrenheit"
+            },
+            "short": "{0} °F"
+          }
+        }
+      },
+      "id": "units",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-units-full@49.0.0/main/it/units.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "quotation": {
+          "alternate": [
+            "“",
+            "”"
+          ],
+          "primary": [
+            "«",
+            "»"
+          ]
+        }
+      },
+      "id": "quotation",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-misc-full@49.0.0/main/it/delimiters.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "lists": {
+          "or": {
+            "2": "{0} o {1}",
+            "end": "{0} o {1}",
+            "middle": "{0}, {1}",
+            "start": "{0}, {1}"
+          },
+          "standard": {
+            "2": "{0} e {1}",
+            "end": "{0} e {1}",
+            "middle": "{0}, {1}",
+            "start": "{0}, {1}"
+          },
+          "unit": {
+            "2": "{0} e {1}",
+            "end": "{0} e {1}",
+            "middle": "{0}, {1}",
+            "start": "{0}, {1}"
+          }
+        }
+      },
+      "id": "lists",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-misc-full@49.0.0/main/it/listPatterns.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "plural": {
+          "cardinal": {
+            "many": "e = 0 and i != 0 and i % 1000000 = 0 and v = 0 or e != 0..5",
+            "one": "i = 1 and v = 0"
+          },
+          "ordinal": {
+            "many": "n = 11,8,80,800"
+          }
+        }
+      },
+      "id": "plural",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/ordinals.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/plurals.json"
+        }
+      ]
+    }
+  ],
+  "id": "formatting",
+  "locale": "it",
+  "schema": "said.locale.research.v1"
+}

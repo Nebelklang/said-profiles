@@ -1,0 +1,60 @@
+{
+  "category": "audio_pcm",
+  "facts": {
+    "related_media": [
+      "broadcast-wave",
+      "timing-and-timecode",
+      "channel-layout-51",
+      "channel-layout-71"
+    ],
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "wave-valid-bits",
+        "scope": "WAVEFORMATEXTENSIBLE",
+        "sources": [
+          "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ksmedia/ns-ksmedia-waveformatextensible"
+        ],
+        "value": {
+          "container_bits_multiple_of": 8,
+          "speaker_map_field": "dwChannelMask",
+          "valid_bits_alignment": "most significant",
+          "valid_bits_maximum": "container_bits"
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "wave-master-clock",
+        "scope": "Native sample-domain processing",
+        "sources": [
+          "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ksmedia/ns-ksmedia-waveformatextensible"
+        ],
+        "value": {
+          "clock_example": {
+            "rate_hz": 48000,
+            "samples_per_channel": 48000,
+            "seconds": 1
+          },
+          "compare": [
+            "sample format",
+            "container bit depth",
+            "valid bit depth",
+            "sample rate",
+            "channel layout",
+            "sample count",
+            "decoded PCM hash"
+          ]
+        }
+      }
+    ]
+  },
+  "file_extensions": [
+    ".wav"
+  ],
+  "format_id": "wave-pcm-precision",
+  "name": "WAVE PCM precision, channel mask and sample clock",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ksmedia/ns-ksmedia-waveformatextensible"
+  ]
+}

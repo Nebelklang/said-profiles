@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "patrick-star-game-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2322380",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-patrick-star-game-steam-2322380",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "patrick-star-game"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2322380/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-patrick-star-game-steam-2322380",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "patrick-star-game-fact-lead",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "patrick-star-game"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2322380/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lead",
+        "type": "term"
+      },
+      "text_en": "Patrick takes the lead in an open version of Bikini Bottom."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "patrick-star-game-fact-tasks",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "patrick-star-game"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2322380/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tasks",
+        "type": "term"
+      },
+      "text_en": "SpongeBob, Sandy, Mr. Krabs and Plankton set challenges for Patrick."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "patrick-star-game-fact-treasure",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "patrick-star-game"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/SpongeBob-Schwammkopf-Das-Patrick-Star-Spiel-2639618.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "treasure",
+        "type": "term"
+      },
+      "text_en": "Patrick can hunt for treasure at the dump."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "patrick-star-game",
+    "level": "work",
+    "parents": [
+      "patrick-star-game-setting",
+      "patrick-star-game-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2322380/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "patrick-star-game-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "patrick-star-game-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2322380/"
+        },
+        "status": "confirmed",
+        "title_en": "SpongeBob SquarePants: The Patrick Star Game (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "spongebob"
+    ],
+    "id": "patrick-star-game",
+    "lines": [
+      "patrick-star-game-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2322380/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2322380/"
+    },
+    "status": "confirmed",
+    "title_en": "SpongeBob SquarePants: The Patrick Star Game",
+    "year": 2024
+  }
+}

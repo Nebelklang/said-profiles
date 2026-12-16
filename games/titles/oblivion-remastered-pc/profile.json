@@ -1,0 +1,423 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Numeric Wwise media ID linked to cooked voice events and dialogue records.",
+      "container": "Wwise media",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "obAudio"
+        ]
+      },
+      "legacy_carriers": {
+        "container": "bethesda-bsa",
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "depot"
+          ]
+        },
+        "paths": [
+          "OblivionRemastered/Content/Dev/ObvData/Data/Oblivion - Voices1.bsa",
+          "OblivionRemastered/Content/Dev/ObvData/Data/Oblivion - Voices2.bsa"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "obAudio"
+            ]
+          },
+          "outer_archive_ref": "#/build_identity/package_sets/0/paths/0",
+          "path_kind": "archive_virtual",
+          "paths": [
+            "OblivionRemastered/Content/WwiseAudio/Media/English(US)/"
+          ]
+        }
+      },
+      "media_extension": ".wem",
+      "note": "The tool describes its Vorbis WEM replacement encoder and Vorbis/Opus preview handling. The codec of an individual original voice file remains to be determined.",
+      "system": "Wwise"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "obAudio"
+        ]
+      },
+      "note": "The audio tool resolves dialogue-record keys through the English LocRes.",
+      "record_source_ref": "#/assets/text/containers/1",
+      "text_resource_ref": "#/assets/text/containers/0"
+    },
+    "text": {
+      "addressing": "Plugin localization key to UE text resource.",
+      "containers": [
+        {
+          "format": "unreal-locres",
+          "path_kind": "archive_virtual_relative_to_content",
+          "paths": [
+            "Localization/Game/en/Game.locres"
+          ],
+          "scope": "English runtime text resource reported by the audio tool."
+        },
+        {
+          "format": "bethesda-esm-esp",
+          "path_kind": "install_relative",
+          "paths": [
+            "OblivionRemastered/Content/Dev/ObvData/Data/Oblivion.esm"
+          ],
+          "scope": "Base dialogue records and localization keys."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "obAudio",
+          "depot"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "OblivionRemastered/Content/Movies/Modern/"
+          ],
+          "scope": "Loose menu, logos and help videos."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "OblivionRemastered/Content/Paks/OblivionRemastered-Windows.pak",
+          "OblivionRemastered/Content/Paks/OblivionRemastered-Windows.ucas",
+          "OblivionRemastered/Content/Paks/OblivionRemastered-Windows.utoc"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "OblivionRemastered/Content/Paks/OblivionRemastered-Windows.pak",
+      "OblivionRemastered/Content/Paks/OblivionRemastered-Windows.ucas",
+      "OblivionRemastered/Content/Paks/OblivionRemastered-Windows.utoc",
+      "OblivionRemastered/Content/Dev/ObvData/Data/Oblivion.esm"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "2623190"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "2623191"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Nintendo Switch 2 edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "obConsole"
+        ]
+      },
+      "id": "switch-2"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "obEngine",
+        "obMod"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5",
+    "simulation_inherits_ref": "engine:gamebryo"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/2623191/"
+      },
+      {
+        "ref": "obAudio",
+        "url": "https://github.com/LorexValkin/OBR-Music-Tool"
+      },
+      {
+        "ref": "obConsole",
+        "url": "https://elderscrolls.bethesda.net/en-US/news/the-elder-scrolls-iv-oblivion-remastered-available-now-on-nintendo-switch-2"
+      },
+      {
+        "ref": "obEngine",
+        "url": "https://bethesda.net/en-US/news/the-elder-scrolls-iv-oblivion-remastered-extended-look"
+      },
+      {
+        "ref": "obMod",
+        "url": "https://modde.tartanoglu.com/docs/games/oblivion-remastered.html"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2623190/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "engine:gamebryo",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "obAudio",
+          "depot"
+        ]
+      },
+      "id": "parallel-legacy-and-remastered-voice-carriers",
+      "severity": "high",
+      "summary": "The Steam depot lists legacy BSA voice archives alongside the UE5 packages. The audio tool addresses modern Wwise media."
+    }
+  ],
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pl",
+      "pt-BR",
+      "zh-Hans"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pl",
+      "pt-BR",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "obAudio",
+        "obMod"
+      ]
+    },
+    "note": "The audio tool reports replacing existing Wwise media via a separate PAK. The plugin layer contains dialogue records and has its own load order.",
+    "paths": [
+      "OblivionRemastered/Content/Paks/~mods/"
+    ],
+    "requires_repack": true,
+    "strategy": "community_ue_pak_media_overlay_and_bethesda_plugin_layer"
+  },
+  "profile_id": "oblivion-remastered-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "obAudio",
+      "url": "https://github.com/LorexValkin/OBR-Music-Tool"
+    },
+    {
+      "id": "obConsole",
+      "url": "https://elderscrolls.bethesda.net/en-US/news/the-elder-scrolls-iv-oblivion-remastered-available-now-on-nintendo-switch-2"
+    },
+    {
+      "id": "obEngine",
+      "url": "https://bethesda.net/en-US/news/the-elder-scrolls-iv-oblivion-remastered-extended-look"
+    },
+    {
+      "id": "obMod",
+      "url": "https://modde.tartanoglu.com/docs/games/oblivion-remastered.html"
+    }
+  ],
+  "title": {
+    "display_name": "The Elder Scrolls IV: Oblivion Remastered",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "oblivion-remastered",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

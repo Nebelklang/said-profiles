@@ -1,0 +1,312 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "block_bytes": 16,
+          "codec": "PS-ADPCM",
+          "extensions": [
+            ".vag"
+          ],
+          "format": "VAG",
+          "loop_markers": "ADPCM frame flags",
+          "magic": "VAGp",
+          "samples_per_block": 28
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "vgm-vag",
+          "vag-block"
+        ]
+      }
+    },
+    "textures": {
+      "containers": [
+        {
+          "extensions": [
+            ".tm2"
+          ],
+          "format": "TIM2",
+          "magic": "TIM2",
+          "metadata": [
+            "picture count",
+            "GS registers",
+            "CLUT",
+            "mipmaps"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "tim2-format"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codecs": [
+            "PCM",
+            "ADPCM",
+            "AC-3"
+          ],
+          "audio_stream": "private_stream_1",
+          "extensions": [
+            ".pss"
+          ],
+          "format": "PSS",
+          "mux": "MPEG-2 PS",
+          "video_codecs": [
+            "MPEG-2 Video"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "pss-format"
+      }
+    }
+  },
+  "disc": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": [
+        "ps2-manual",
+        "ps2-iso",
+        "ps2-bridge"
+      ]
+    },
+    "filesystems": [
+      {
+        "format": "ISO 9660",
+        "pvd_id": "CD001"
+      },
+      {
+        "format": "UDF",
+        "layout": "ISO 9660/UDF bridge",
+        "medium": "DVD-ROM",
+        "scope": "observed"
+      }
+    ],
+    "media": [
+      "CD-ROM",
+      "DVD-ROM"
+    ]
+  },
+  "display_name": "PlayStation 2",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "ps2-manual",
+        "url": "https://www.sony.co.in/microsite/playstation/product/ps2/ps2.pdf"
+      },
+      {
+        "ref": "ps2-iso",
+        "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/CDVD/IsoReader.cpp"
+      },
+      {
+        "ref": "ps2-bridge",
+        "url": "https://github.com/vs-sr-dev/gc-talesofsymphonia-doc/blob/main/docs/03-the-playstation-2-disc.md#the-volume"
+      },
+      {
+        "ref": "ps2-boot",
+        "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/CDVD/CDVD.cpp"
+      },
+      {
+        "ref": "ps2-elf",
+        "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/Elfheader.h"
+      },
+      {
+        "ref": "ps2-ee",
+        "url": "https://github.com/ps2dev/ps2dev"
+      },
+      {
+        "ref": "vgm-vag",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/vag.c"
+      },
+      {
+        "ref": "vag-block",
+        "url": "https://ps2dev.github.io/ps2sdk/tools_2ps2adpcm_2src_2main_8c_source.html"
+      },
+      {
+        "ref": "pss-format",
+        "url": "https://azuco.sakura.ne.jp/fao/doc/pss.html"
+      },
+      {
+        "ref": "tim2-format",
+        "url": "https://github.com/OpenKH/OpenKh/blob/master/docs/common/tm2.md"
+      },
+      {
+        "ref": "ps2-osd",
+        "url": "https://ps2dev.github.io/ps2sdk/osd__config_8h.html"
+      },
+      {
+        "ref": "pcsx2-pnach",
+        "url": "https://pcsx2.net/docs/advanced/writing-patches/"
+      },
+      {
+        "ref": "pcsx2-textures",
+        "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/GS/Renderers/HW/GSTextureReplacements.cpp"
+      }
+    ]
+  },
+  "executables": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": [
+        "ps2-elf",
+        "ps2-ee"
+      ]
+    },
+    "main": {
+      "byte_order": "little",
+      "fields": [
+        "e_entry",
+        "e_phoff",
+        "e_shoff"
+      ],
+      "format": "ELF32",
+      "machine": "EM_MIPS",
+      "target": "EE/R5900"
+    }
+  },
+  "kind": "platform",
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": [
+        "ps2-manual",
+        "ps2-osd"
+      ]
+    },
+    "mechanism": "system_language",
+    "read_api": "configGetLanguage",
+    "setting_path": [
+      "System Configuration",
+      "Language"
+    ]
+  },
+  "mod_injection": {
+    "emulator": "PCSX2",
+    "runtime_patch": {
+      "directories": [
+        "patches/",
+        "cheats/"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "pcsx2-pnach"
+      },
+      "filename": "<serial>_<crc>.pnach",
+      "format": "PNACH",
+      "match": [
+        "disc serial",
+        "emulator ELF CRC"
+      ],
+      "ui": "Game Properties > Patches"
+    },
+    "texture_replacement": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "pcsx2-textures"
+      },
+      "formats": [
+        "PNG",
+        "DDS"
+      ],
+      "path": "<textures-dir>/<serial>/replacements/"
+    }
+  },
+  "packaging": {
+    "boot_config": {
+      "device_prefixes": [
+        "cdrom0:",
+        "cdrom:"
+      ],
+      "key": "BOOT2",
+      "path": "SYSTEM.CNF"
+    },
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "ps2-boot"
+    }
+  },
+  "profile_id": "ps2",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "pcsx2-pnach",
+      "url": "https://pcsx2.net/docs/advanced/writing-patches/"
+    },
+    {
+      "id": "pcsx2-textures",
+      "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/GS/Renderers/HW/GSTextureReplacements.cpp"
+    },
+    {
+      "id": "ps2-boot",
+      "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/CDVD/CDVD.cpp"
+    },
+    {
+      "id": "ps2-bridge",
+      "url": "https://github.com/vs-sr-dev/gc-talesofsymphonia-doc/blob/main/docs/03-the-playstation-2-disc.md#the-volume"
+    },
+    {
+      "id": "ps2-ee",
+      "url": "https://github.com/ps2dev/ps2dev"
+    },
+    {
+      "id": "ps2-elf",
+      "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/Elfheader.h"
+    },
+    {
+      "id": "ps2-iso",
+      "url": "https://github.com/PCSX2/pcsx2/blob/master/pcsx2/CDVD/IsoReader.cpp"
+    },
+    {
+      "id": "ps2-manual",
+      "url": "https://www.sony.co.in/microsite/playstation/product/ps2/ps2.pdf"
+    },
+    {
+      "id": "ps2-osd",
+      "url": "https://ps2dev.github.io/ps2sdk/osd__config_8h.html"
+    },
+    {
+      "id": "pss-format",
+      "url": "https://azuco.sakura.ne.jp/fao/doc/pss.html"
+    },
+    {
+      "id": "tim2-format",
+      "url": "https://github.com/OpenKH/OpenKh/blob/master/docs/common/tm2.md"
+    },
+    {
+      "id": "vag-block",
+      "url": "https://ps2dev.github.io/ps2sdk/tools_2ps2adpcm_2src_2main_8c_source.html"
+    },
+    {
+      "id": "vgm-vag",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/vag.c"
+    }
+  ]
+}

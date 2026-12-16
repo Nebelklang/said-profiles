@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dungeon-siege-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "39190",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dungeon-siege-steam-39190",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dungeon-siege"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/39190/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dungeon-siege-steam-39190",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dungeon-siege-fact-start",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dungeon-siege"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/39190/dungeon_siege?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "start",
+        "type": "term"
+      },
+      "text_en": "The protagonist begins the journey as a farmer."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dungeon-siege-fact-party",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dungeon-siege"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/dungeon_siege_collection"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "party",
+        "type": "term"
+      },
+      "text_en": "Up to eight characters can travel as a group."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dungeon-siege-fact-plot",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dungeon-siege"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/39190/dungeon_siege?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "plot",
+        "type": "term"
+      },
+      "text_en": "The journey gradually reveals a larger conspiracy."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dungeon-siege",
+    "level": "work",
+    "parents": [
+      "dungeon-siege-setting",
+      "dungeon-siege-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/39190/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dungeon-siege-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dungeon-siege-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/39190/"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeon Siege (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dungeon-siege"
+    ],
+    "id": "dungeon-siege",
+    "lines": [
+      "dungeon-siege-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/39190/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/39190/"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeon Siege",
+    "year": 2002
+  }
+}

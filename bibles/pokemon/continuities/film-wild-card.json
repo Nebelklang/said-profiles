@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "continuity-film-wild-card-def",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon_films"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "continuity:film-wild-card",
+        "label_en": "Pokémon: Wild Card Theatrical Film",
+        "type": "continuity"
+      },
+      "text_en": "Announced 2027 CloverWorks theatrical film centered on competitive Pokémon TCG play; continuity relation to existing anime is unconfirmed."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-wild-card-continuity",
+      "kind": "world_fact",
+      "positions": [
+        "Standalone theatrical continuity",
+        "Unconfirmed link to anime or TCG lore"
+      ],
+      "resolution": "unresolved",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon_films"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:conflict-wild-card-continuity",
+        "label_en": "Continuity status of announced 2027 film Pokémon: Wild Card",
+        "type": "conflict"
+      },
+      "text_en": "Announced in 2026 for Summer 2027 around competitive TCG play; official continuity link to Horizons or TCG canon is unconfirmed."
+    }
+  ],
+  "layer": {
+    "id": "continuity-film-wild-card",
+    "level": "continuity",
+    "parents": [
+      "franchise-pokemon"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "film-wild-card"
+      ],
+      "franchise": "pokemon"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

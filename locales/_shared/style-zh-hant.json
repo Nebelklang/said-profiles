@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "identical_simultaneous_dialogue": "single_line",
+          "max_speakers_per_line": 1,
+          "prefix": "-",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false
+        },
+        "language": "Chinese (Traditional)",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "max_chars_per_line": 16,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "avoid_financial_glyphs_for_round_values": true,
+          "digit_width": "half",
+          "mixed_word_digit_number": false,
+          "suppress_grouping_at_digits": 4
+        },
+        "open": {
+          "numbers.spell_out_range": {
+            "evidence": "unverified",
+            "id": "ZH-HANT-NUM"
+          }
+        },
+        "quotes": {
+          "multi_cue": "each_cue",
+          "nested": "double_corner",
+          "outer": "corner",
+          "punctuation": "inside_full_sentence"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 9,
+              "children": 7
+            },
+            "sdh": {
+              "adult": 11,
+              "children": 9
+            }
+          }
+        },
+        "sdh": {
+          "label_delimiter": "square_brackets",
+          "label_progressive_identification": true,
+          "label_trigger": "not_visually_identifiable",
+          "max_chars_per_line": 18,
+          "max_lines_if_essential_third_line_descriptor": 3,
+          "plot_significant_sound": "caption",
+          "speaker_id_with_dialogue": "same_line_preferred"
+        }
+      },
+      "id": "zh-Hant",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215994807-Chinese-Traditional-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "zh-Hant",
+  "schema": "said.locale.research.v1"
+}

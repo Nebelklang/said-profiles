@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "venba-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1491670",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-venba-steam-1491670",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "venba"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1491670/Venba/?cc=ca&l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-venba-steam-1491670",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "venba-fact-move",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "venba"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1491670/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "move",
+        "type": "term"
+      },
+      "text_en": "An Indian mother and her family emigrate to Canada in the 1980s."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "venba-fact-book",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "venba"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1491670/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "book",
+        "type": "term"
+      },
+      "text_en": "The move damages the cookbook belonging to Venba."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "venba-fact-memory",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "venba"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1491670/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "memory",
+        "type": "term"
+      },
+      "text_en": "Recovering traditional recipes helps preserve memories of home."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "venba",
+    "level": "work",
+    "parents": [
+      "venba-setting",
+      "venba-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1491670/Venba/?cc=ca&l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "venba-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "venba-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1491670/Venba/?cc=ca&l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Venba (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "venba"
+    ],
+    "id": "venba",
+    "lines": [
+      "venba-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1491670/Venba/?cc=ca&l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1491670/Venba/?cc=ca&l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Venba",
+    "year": 2023
+  }
+}

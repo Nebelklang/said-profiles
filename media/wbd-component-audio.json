@@ -1,0 +1,55 @@
+{
+  "category": "receiver_audio_delivery",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "loudness",
+        "sources": [
+          "https://partnerhub.warnermediagroup.com/ingest-specifications/component-delivery/audio"
+        ],
+        "value": {
+          "measurement_options": [
+            "overall",
+            "dialogue_gated"
+          ],
+          "target": -24,
+          "tolerance_db": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "peak",
+        "sources": [
+          "https://partnerhub.warnermediagroup.com/ingest-specifications/component-delivery/audio"
+        ],
+        "value": {
+          "maximum_dbtp": -2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "range",
+        "sources": [
+          "https://partnerhub.warnermediagroup.com/ingest-specifications/component-delivery/audio"
+        ],
+        "value": {
+          "maximum_as_written": 20,
+          "unit_as_written": "LUFS"
+        }
+      }
+    ],
+    "timing_unit": "seconds"
+  },
+  "format_id": "wbd-component-audio",
+  "name": "Warner Bros. Discovery component-audio delivery snapshot",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://partnerhub.warnermediagroup.com/ingest-specifications/component-delivery/audio"
+  ],
+  "spec": {
+    "owner": "Warner Bros. Discovery",
+    "url": "https://partnerhub.warnermediagroup.com/ingest-specifications/component-delivery/audio",
+    "version": "Content Partner Hub Audio 1.3 (2025-12-02)"
+  }
+}

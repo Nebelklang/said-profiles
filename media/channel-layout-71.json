@@ -1,0 +1,101 @@
+{
+  "category": "audio_channel_layout",
+  "facts": {
+    "channel_count": 8,
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "avid-smpte",
+        "sources": [
+          "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ"
+        ],
+        "value": [
+          "L",
+          "R",
+          "C",
+          "LFE",
+          "Lss",
+          "Rss",
+          "Lsr",
+          "Rsr"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "id": "avid-film",
+        "sources": [
+          "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ"
+        ],
+        "value": [
+          "L",
+          "C",
+          "R",
+          "Lss",
+          "Rss",
+          "Lsr",
+          "Rsr",
+          "LFE"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "id": "dolby-input",
+        "sources": [
+          "https://professionalsupport.dolby.com/s/article/What-channel-order-should-be-used-for-assigning-bed-audio-to-the-Renderer"
+        ],
+        "value": [
+          "L",
+          "R",
+          "C",
+          "LFE",
+          "Lss",
+          "Rss",
+          "Lrs",
+          "Rrs"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "id": "wavext-bits",
+        "sources": [
+          "https://learn.microsoft.com/en-us/windows/win32/api/mmreg/ns-mmreg-waveformatextensible"
+        ],
+        "value": {
+          "back_left": "0x10",
+          "back_right": "0x20",
+          "side_left": "0x200",
+          "side_right": "0x400"
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "wavext-order",
+        "sources": [
+          "https://learn.microsoft.com/en-us/windows/win32/api/mmreg/ns-mmreg-waveformatextensible"
+        ],
+        "value": [
+          "FL",
+          "FR",
+          "FC",
+          "LFE",
+          "BL",
+          "BR",
+          "SL",
+          "SR"
+        ]
+      }
+    ]
+  },
+  "format_id": "channel-layout-71",
+  "name": "7.1 side/rear channel roles and serialization orders",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://ear.readthedocs.io/en/latest/usage.html",
+    "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ",
+    "https://learn.microsoft.com/en-us/windows/win32/api/mmreg/ns-mmreg-waveformatextensible",
+    "https://professionalsupport.dolby.com/s/article/What-channel-order-should-be-used-for-assigning-bed-audio-to-the-Renderer"
+  ],
+  "spec": {
+    "url": "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ"
+  }
+}

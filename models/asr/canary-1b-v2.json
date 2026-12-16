@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "acoustic_model": "auxiliary_multilingual_parakeet_ctc",
+        "aligner": "NeMo Forced Aligner",
+        "method": "external_ctc_viterbi",
+        "output": {
+          "asr": "word_and_segment_spans_seconds",
+          "translation": "segment_spans_seconds"
+        }
+      },
+      "id": "word-timing",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2509.14128v1"
+        },
+        {
+          "url": "https://huggingface.co/nvidia/canary-1b-v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "FLEURS, Table 11",
+        "metric": "wer_pct",
+        "values": {
+          "bg": 9.25,
+          "cs": 7.86,
+          "da": 11.25,
+          "de": 4.4,
+          "el": 9.21,
+          "en": 4.5,
+          "es": 2.9,
+          "et": 12.55,
+          "fi": 8.59,
+          "fr": 5.02,
+          "hr": 8.29,
+          "hu": 12.9,
+          "it": 3.07,
+          "lt": 12.36,
+          "lv": 9.66,
+          "mt": 18.31,
+          "nl": 6.12,
+          "pl": 6.64,
+          "pt": 4.39,
+          "ro": 6.61,
+          "ru": 6.9,
+          "sk": 5.74,
+          "sl": 13.32,
+          "sv": 9.57,
+          "uk": 10.5
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2509.14128v1"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "canary-1b-v2",
+  "schema": "said.model.registry.v1"
+}

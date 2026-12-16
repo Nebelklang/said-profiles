@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lake-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1118240",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lake-steam-1118240",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lake"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1118240/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lake-steam-1118240",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lake-fact-arrival",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lake"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1118240/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "arrival",
+        "type": "term"
+      },
+      "text_en": "Meredith returns to Providence Oaks in Oregon on 1 September 1986."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lake-fact-cover",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lake"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1118240/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "cover",
+        "type": "term"
+      },
+      "text_en": "She takes leave from a software company to cover the local postal route for her father."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lake-fact-decision",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lake"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1118240/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "decision",
+        "type": "term"
+      },
+      "text_en": "After two weeks she must decide whether to stay or return to her city job."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lake",
+    "level": "work",
+    "parents": [
+      "lake-setting",
+      "lake-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1118240/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lake-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lake-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1118240/"
+        },
+        "status": "confirmed",
+        "title_en": "Lake (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "lake"
+    ],
+    "id": "lake",
+    "lines": [
+      "lake-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1118240/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1118240/"
+    },
+    "status": "confirmed",
+    "title_en": "Lake",
+    "year": 2021
+  }
+}

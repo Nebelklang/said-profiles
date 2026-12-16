@@ -1,0 +1,297 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "pen_dev"
+        ]
+      },
+      "note": "Obsidian explicitly describes absent character voice-over. Accessibility narration is a separate feature.",
+      "supported": false
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "container_ref": "assets.text",
+      "containers": [
+        {
+          "format": "JSON .stringtablebundle (written dialogue)"
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "pen_dev",
+          "pen_mod"
+        ]
+      },
+      "note": "Obsidian describes the on-screen subtitle/dialogue feature and provides the text override bundle format."
+    },
+    "text": {
+      "addressing": "String bundle, table and entry ID.",
+      "containers": [
+        {
+          "format": "JSON .stringtablebundle",
+          "path_pattern": "Pentiment_Data/StreamingAssets/localized/{locale_folder}/text/text_{locale_folder}.stringtablebundle",
+          "paths": [
+            "Pentiment_Data/StreamingAssets/localized/enus/text/text_enus.stringtablebundle"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "pen_depot",
+          "pen_mod"
+        ]
+      },
+      "folder_tokens": [
+        "dede",
+        "enus",
+        "eses",
+        "frfr",
+        "itit",
+        "jajp",
+        "kokr",
+        "plpl",
+        "ptbr",
+        "ruru",
+        "zhch"
+      ]
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "pen_depot",
+        "store_1205520"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Pentiment.exe",
+      "Pentiment_Data/StreamingAssets/localized/enus/text/text_enus.stringtablebundle"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1205520"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "1205521"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The developer says the string override mechanism should work on the Microsoft Store PC release with the corresponding folder; its exact path is unverified."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pen_mod"
+        ]
+      },
+      "id": "microsoft-store-pc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "pen_depot",
+        "pen_mod"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1205521/"
+      },
+      {
+        "url": "https://pentiment.obsidian.net/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/1205520/discussions/0/3838801919841415354/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1205520/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pen_mod"
+        ]
+      },
+      "id": "dialogue-markup",
+      "summary": "The developer documents inline glossary links, presentation tags and character-set/font constraints."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "pen_dev",
+        "pen_mod"
+      ]
+    },
+    "independent_text_voice": false,
+    "mechanism": "Use the language dropdown in Options. Custom language registration uses language.xml beside the custom bundle."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1205520"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pen_depot",
+          "store_1205520"
+        ]
+      },
+      "voice": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pen_dev",
+          "store_1205520"
+        ]
+      }
+    },
+    "store_full_audio": [],
+    "switching": "Use the language dropdown in Options. Custom language registration uses language.xml beside the custom bundle.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "pl-PL",
+      "pt-BR",
+      "ja-JP",
+      "ko-KR",
+      "ru-RU",
+      "zh-Hans"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "pen_mod"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "Official sparse string override bundles load under the user's mods directory. For a new locale, register language.xml in the locale subdirectory.",
+    "user_overlay_path": "%USERPROFILE%/AppData/LocalLow/Obsidian Entertainment/Pentiment/mods/<mod>/localized/<locale>"
+  },
+  "profile_id": "pentiment-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "pen_depot",
+      "url": "https://steamdb.info/depot/1205521/"
+    },
+    {
+      "id": "pen_dev",
+      "url": "https://pentiment.obsidian.net/"
+    },
+    {
+      "id": "pen_mod",
+      "url": "https://steamcommunity.com/app/1205520/discussions/0/3838801919841415354/"
+    },
+    {
+      "id": "store_1205520",
+      "url": "https://store.steampowered.com/app/1205520/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Pentiment",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "pen_depot",
+        "store_1205520"
+      ]
+    },
+    "game_id": "pentiment",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

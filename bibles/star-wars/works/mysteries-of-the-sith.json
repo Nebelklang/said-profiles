@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 160
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "atlas_audio_status": "unknown",
+        "audio_languages": [
+          "Englisch",
+          "Französisch",
+          "Italienisch",
+          "Spanisch"
+        ],
+        "cast_conflict": false,
+        "cast_source_ids": [],
+        "scope": {
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "32390",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mysteries-of-the-sith-igdb-160",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mysteries-of-the-sith"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/32390/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mysteries-of-the-sith-igdb-160",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "availability": {
+        "scope": {
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "star_wars_jedi_knight_dark_forces_ii",
+          "type": "distribution"
+        },
+        "state": "unknown"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mysteries-of-the-sith-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mysteries-of-the-sith"
+        ]
+      },
+      "source": {
+        "language_scope": "bundle_languages_not_attributed_to_expansion",
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/star_wars_jedi_knight_dark_forces_ii"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-evidence-de-mysteries-of-the-sith-gog",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mysteries-of-the-sith",
+    "level": "work",
+    "parents": [
+      "jedi-knight",
+      "legends"
+    ],
+    "revision": 3,
+    "source": {
+      "url": "https://www.pcgamingwiki.com/wiki/Star_Wars%3A_Jedi_Knight_-_Mysteries_of_the_Sith"
+    },
+    "sources": [
+      {
+        "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+      }
+    ],
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "legends"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.pcgamingwiki.com/wiki/Star_Wars%3A_Jedi_Knight_-_Mysteries_of_the_Sith"
+      },
+      "sources": [
+        {
+          "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+        }
+      ],
+      "status": "candidate"
+    },
+    "editions": [],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "mysteries-of-the-sith",
+    "lines": [
+      "jedi-knight"
+    ],
+    "medium": "game",
+    "release_order": 13,
+    "title_en": "Star Wars Jedi Knight: Mysteries of the Sith",
+    "year": 1998
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "mech-land-assault-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "400490",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mech-land-assault-steam-400490",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mech-land-assault"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/400490/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mech-land-assault-steam-400490",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mech-land-assault-fact-place",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mech-land-assault"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/400490/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place",
+        "type": "term"
+      },
+      "text_en": "An abandoned research facility and a prison camp occupy Lacrima."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mech-land-assault-fact-captives",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mech-land-assault"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/400490/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "captives",
+        "type": "term"
+      },
+      "text_en": "The Black Hand holds rebels on the island."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mech-land-assault",
+    "level": "work",
+    "parents": [
+      "mech-land-assault-setting",
+      "mech-land-assault-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/400490/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mech-land-assault-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mech-land-assault-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/400490/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Just Cause 3: Mech Land Assault (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "just-cause-3",
+    "franchises": [
+      "just-cause"
+    ],
+    "id": "mech-land-assault",
+    "lines": [
+      "mech-land-assault-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/400490/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/400490/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Just Cause 3: Mech Land Assault",
+    "work_type": "story_expansion",
+    "year": 2016
+  }
+}

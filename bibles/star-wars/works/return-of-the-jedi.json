@@ -1,0 +1,189 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "reveal-leia-twin",
+      "kind": "world_fact",
+      "predicate": "twin_of",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "return-of-the-jedi"
+      },
+      "scope": {
+        "continuities": [
+          "canon",
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.starwars.com/databank/obi-wan-kenobi"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:leia",
+        "type": "character"
+      },
+      "value": "character:luke"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "luke-belief",
+      "kind": "character_belief",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "return-of-the-jedi"
+      },
+      "scope": {
+        "continuities": [
+          "canon",
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.starwars.com/databank/darth-vader/"
+      },
+      "sources": [
+        {
+          "url": "https://www.starwars.com/databank/obi-wan-kenobi"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:luke",
+        "type": "character"
+      },
+      "text_en": "Luke believes that his father can still turn away from the dark side."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "return-of-the-jedi",
+    "level": "work",
+    "parents": [
+      "skywalker",
+      "original-trilogy",
+      "canon",
+      "legends"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "canon": {
+        "guide_order": 15,
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+        }
+      }
+    },
+    "continuities": [
+      "canon",
+      "legends"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+      },
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "return-of-the-jedi-theatrical",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+        },
+        "sources": [
+          {
+            "url": "https://www.synchronkartei.de/film/2765"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Original theatrical cut",
+        "year": 1983
+      },
+      {
+        "evidence": "source_backed",
+        "id": "return-of-the-jedi-special-edition",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-insider-200-cover-retrospective"
+        },
+        "status": "confirmed",
+        "title_en": "Theatrical Special Edition",
+        "year": 1997
+      },
+      {
+        "evidence": "source_backed",
+        "id": "return-of-the-jedi-bluray-2011",
+        "source": {
+          "url": "https://www.starwars.com/video/the-complete-saga-on-blu-ray"
+        },
+        "status": "confirmed",
+        "title_en": "The Complete Saga Blu-ray",
+        "year": 2011
+      },
+      {
+        "evidence": "source_backed",
+        "id": "return-of-the-jedi-digital-2015",
+        "source": {
+          "url": "https://www.starwars.com/news/the-star-wars-digital-movie-collection-coming-april-10"
+        },
+        "status": "confirmed",
+        "title_en": "Digital Movie Collection release",
+        "year": 2015
+      },
+      {
+        "evidence": "source_backed",
+        "id": "return-of-the-jedi-uhd-2020",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-the-rise-of-skywalker-home-entertainment-announce"
+        },
+        "status": "confirmed",
+        "title_en": "4K UHD release",
+        "year": 2020
+      },
+      {
+        "evidence": "source_backed",
+        "id": "return-of-the-jedi-anniversary",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-best-of-2025"
+        },
+        "status": "confirmed",
+        "title_en": "40th anniversary theatrical reissue",
+        "year": 2023
+      }
+    ],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "return-of-the-jedi",
+    "lines": [
+      "skywalker",
+      "original-trilogy"
+    ],
+    "medium": "film",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "original_audio",
+        "source": {
+          "field": "Original Audio",
+          "observed_date": "2026-12-12",
+          "type": "distributor_catalogue",
+          "url": "https://tv.apple.com/us/movie/star-wars-return-of-the-jedi/umc.cmc.3ggalukb7xb5pf1gfgdlwkcx"
+        }
+      }
+    ],
+    "release_order": 5,
+    "title_en": "Star Wars: Return of the Jedi (Episode VI)",
+    "year": 1983
+  }
+}

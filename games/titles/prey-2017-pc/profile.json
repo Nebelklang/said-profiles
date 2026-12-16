@@ -1,0 +1,321 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "container": "Speech locale PAK",
+      "evidence": {
+        "classification": "source_supported",
+        "source_refs": [
+          "depot-preyEn",
+          "cry-local"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "Speech locale PAK",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-preyEn",
+              "cry-local"
+            ]
+          },
+          "note": "Speech role inferred from separate XML and animation families.",
+          "paths": [
+            "Localization/english.pak",
+            "Localization/english_patch.pak"
+          ]
+        }
+      },
+      "note": "The English language depot carries generic, XML and animation PAK families. Inner voice codec and resource identifiers are unverified.",
+      "paths": [
+        "Localization/"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "Localized animation PAK",
+          "paths": [
+            "Localization/English_anim.pak",
+            "Localization/English_anim_patch.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "source_refs": [
+          "depot-preyEn"
+        ]
+      },
+      "note": "Animation package role follows the filename; per-line facial binding is unverified."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "XML localization PAK",
+          "paths": [
+            "Localization/English_xml.pak",
+            "Localization/English_xml_patch.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "source_refs": [
+          "depot-preyEn",
+          "cry-local"
+        ]
+      },
+      "note": "Subtitle membership is inferred from localization package roles; the item-level join remains unverified."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "XML localization PAK",
+          "paths": [
+            "Localization/English_xml.pak",
+            "Localization/English_xml_patch.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "source_refs": [
+          "depot-preyEn",
+          "cry-local"
+        ]
+      },
+      "note": "Base and patch examples. Payload encoding and lookup naming are unverified."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "Bink 2",
+          "paths": [
+            "GameSDK/Videos/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-prey"
+        ]
+      },
+      "note": "Directory contains BK2 cutscene movies. Locale audio track and channel assignments remain unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-prey"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "GameSDK/",
+      "Binaries/Danielle/x64/Release/Prey.exe"
+    ],
+    "store_app_id": "480490"
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Mooncrash assets use a separate Whiplash root. Base GameSDK paths apply to Prey."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "prey-mooncrash"
+        ]
+      },
+      "id": "mooncrash"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/25534808"
+      },
+      {
+        "url": "https://steamdb.info/depot/480491/"
+      },
+      {
+        "url": "https://steamdb.info/depot/480492/"
+      },
+      {
+        "url": "https://chairloader.dev/modding/introduction/"
+      },
+      {
+        "url": "https://rosodudemods.wordpress.com/prey-modding-guide/"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://store.steampowered.com/app/480490/?l=english&cc=us"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:cryengine",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-prey"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hant",
+      "ja",
+      "zh-Hans"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hant",
+      "ja",
+      "zh-Hans"
+    ],
+    "switching": "Use the Steam game Language property when exposed for the language depot.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-preyEn",
+        "steam-language"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hant",
+      "ja",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "source_refs": [
+        "prey-chair"
+      ]
+    },
+    "note": "Chairloader merges separate mods. The title also loads independent patch PAKs in GameSDK/Precache. Confirm localization precedence on a working copy.",
+    "requires_repack": true,
+    "strategy": "chairloader_or_separate_patch_pak"
+  },
+  "profile_id": "prey-2017-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cry-local",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/25534808"
+    },
+    {
+      "id": "depot-prey",
+      "url": "https://steamdb.info/depot/480491/"
+    },
+    {
+      "id": "depot-preyEn",
+      "url": "https://steamdb.info/depot/480492/"
+    },
+    {
+      "id": "prey-chair",
+      "url": "https://chairloader.dev/modding/introduction/"
+    },
+    {
+      "id": "prey-mooncrash",
+      "url": "https://rosodudemods.wordpress.com/prey-modding-guide/"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "steam-prey",
+      "url": "https://store.steampowered.com/app/480490/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Prey (2017)",
+    "edition": "Base game (Steam Windows)",
+    "game_id": "prey-2017",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "source_refs": [
+      "steam-prey"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

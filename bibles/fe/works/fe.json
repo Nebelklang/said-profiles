@@ -1,0 +1,176 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "fe-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1225580",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-fe-steam-1225580",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "fe"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1225580/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-fe-steam-1225580",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fe-fact-story",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fe"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Fe-1255196.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "story",
+        "type": "term"
+      },
+      "text_en": "The story unfolds without words."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fe-fact-voice",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fe"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Fe-1255196.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice",
+        "type": "term"
+      },
+      "text_en": "The protagonist communicates with plants as well as animals."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fe-fact-guides",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fe"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/us/store/products/fe-switch/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "guides",
+        "type": "term"
+      },
+      "text_en": "Birds guide the player through the forest."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fe-fact-berries",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fe"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/us/store/products/fe-switch/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "berries",
+        "type": "term"
+      },
+      "text_en": "Plants grow berries to aid the protagonist against the Silent Ones."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "fe",
+    "level": "work",
+    "parents": [
+      "fe-setting",
+      "fe-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1225580/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "fe-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "fe-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1225580/"
+        },
+        "status": "confirmed",
+        "title_en": "Fe (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "fe"
+    ],
+    "id": "fe",
+    "lines": [
+      "fe-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1225580/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1225580/"
+    },
+    "status": "confirmed",
+    "title_en": "Fe",
+    "year": 2018
+  }
+}

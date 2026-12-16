@@ -1,0 +1,343 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-ffx",
+          "ffxUnx"
+        ]
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "FFX cutscene dialogue resources in VBF",
+          "note": "The editing project documents cutscene dialogue. The retail subpath and speech timing links remain unknown.",
+          "paths": [
+            "data/FFX_Data.vbf"
+          ],
+          "virtual_root": "ffx_ps2/"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ffxDep",
+          "ffxProject"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "FFX localized binary kernel and script resources in VBF",
+          "paths": [
+            "data/FFX_Data.vbf"
+          ],
+          "virtual_root": "ffx_ps2/"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ffxDep",
+          "ffxEditor",
+          "ffxProject"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ffx",
+        "ffxDep",
+        "launch-ffx"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FFX&X-2_LAUNCHER.exe",
+      "data/FFX_Data.vbf",
+      "data/FFX2_Data.vbf",
+      "data/metamenu.vbf"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "359870"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Uses data/FFX_Data.vbf and the documented unpacked ffx_ps2 root."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ffxDep",
+          "ffxEditor"
+        ]
+      },
+      "id": "ffx"
+    },
+    {
+      "differences": {
+        "note": "Uses data/FFX2_Data.vbf. Last Mission is part of the collection. Internal locale mapping remains open."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ffxDep",
+          "steam-ffx"
+        ]
+      },
+      "id": "ffx2",
+      "locale_asset_overrides": null
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ffxTool",
+        "ffxEditor"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/359870/?l=english"
+      },
+      {
+        "url": "https://github.com/fahrenheit-crew/fahrenheit"
+      },
+      {
+        "url": "https://github.com/CheyckHildebrand/Spira-Modifier/blob/main/SpiraModifier_v0_73/README_EN.md"
+      },
+      {
+        "url": "https://steamdb.info/depot/359871/"
+      },
+      {
+        "url": "https://github.com/osdanova/FFXProjectEditor/blob/main/Readme.md"
+      },
+      {
+        "url": "https://wiki.special-k.info/specialk/custom/unx"
+      },
+      {
+        "url": "https://steamcommunity.com/app/359870/discussions/0/690870825661856983/"
+      },
+      {
+        "url": "https://steamdb.info/app/359870/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ffxDep",
+          "ffxEditor"
+        ]
+      },
+      "id": "separate-remaster-archives",
+      "severity": "high",
+      "summary": "X, X-2 and the meta-menu are separate VBFs. The Spira Modifier asset findings apply to X."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "ffXCoupled",
+        "ffxUnx",
+        "steam-ffx"
+      ]
+    },
+    "independent_text_voice": false,
+    "mechanism": "Retail launcher language selection as reported for the Steam release. Project X documents a separate voice-language override."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-ffx"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hant"
+    ],
+    "switching": "Retail launcher language selection as reported for the Steam release. Project X documents a separate voice-language override.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ffxTool",
+        "ffxEditor"
+      ]
+    },
+    "non_destructive": true,
+    "strategy": "Fahrenheit PC mod framework for supported game-specific assets"
+  },
+  "profile_id": "final-fantasy-x-x2-hd-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ffXCoupled",
+      "url": "https://steamcommunity.com/app/359870/discussions/0/690870825661856983/"
+    },
+    {
+      "id": "ffxDep",
+      "url": "https://steamdb.info/depot/359871/"
+    },
+    {
+      "id": "ffxEditor",
+      "url": "https://github.com/CheyckHildebrand/Spira-Modifier/blob/main/SpiraModifier_v0_73/README_EN.md"
+    },
+    {
+      "id": "ffxProject",
+      "url": "https://github.com/osdanova/FFXProjectEditor/blob/main/Readme.md"
+    },
+    {
+      "id": "ffxTool",
+      "url": "https://github.com/fahrenheit-crew/fahrenheit"
+    },
+    {
+      "id": "ffxUnx",
+      "url": "https://wiki.special-k.info/specialk/custom/unx"
+    },
+    {
+      "id": "launch-ffx",
+      "url": "https://steamdb.info/app/359870/config/"
+    },
+    {
+      "id": "steam-ffx",
+      "url": "https://store.steampowered.com/app/359870/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy X/X-2 HD Remaster",
+    "game_id": "final-fantasy-x-x2-hd",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

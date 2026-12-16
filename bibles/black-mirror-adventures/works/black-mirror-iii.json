@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "black-mirror-iii-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "black_mirror_3",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-black-mirror-iii-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "black-mirror-iii"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/black_mirror_3"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-black-mirror-iii-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "black-mirror-iii-fact-time",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "black-mirror-iii"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/286480/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "time",
+        "type": "term"
+      },
+      "text_en": "The third game picks up immediately after Black Mirror II."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "black-mirror-iii-fact-arrest",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "black-mirror-iii"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/286480/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "arrest",
+        "type": "term"
+      },
+      "text_en": "Police in Willow Creek treat Darren as their primary suspect."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "black-mirror-iii-fact-release",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "black-mirror-iii"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/black_mirror_3"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "release",
+        "type": "term"
+      },
+      "text_en": "After his release Darren still experiences disturbing visions."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "black-mirror-iii",
+    "level": "work",
+    "parents": [
+      "black-mirror-iii-setting",
+      "black-mirror-iii-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/286480/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "black-mirror-iii-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "black-mirror-iii-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/black_mirror_3"
+        },
+        "status": "confirmed",
+        "title_en": "Black Mirror III (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "black-mirror-adventures"
+    ],
+    "id": "black-mirror-iii",
+    "lines": [
+      "black-mirror-iii-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.gog.com/de/game/black_mirror_3"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/286480/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Black Mirror III",
+    "year": 2011
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "assets": {
+    "audio_voice": {
+      "event_project": {
+        "path_scope": "archive_member",
+        "paths": [
+          "sound/frpg2.fevbnd.dcx"
+        ]
+      },
+      "locales": {
+        "en-US": {
+          "paths": [
+            "sound/"
+          ]
+        }
+      },
+      "loose_bank_pattern": "sound/frpg2_*.fsb",
+      "path_scope": "loose"
+    },
+    "lip_face_data": {
+      "facegen": {
+        "path_scope": "archive_member",
+        "paths": [
+          "model/parts/face/facegen_fg.bnd",
+          "model_lq/parts/face/facegen_fg.bnd"
+        ]
+      }
+    },
+    "subtitles": {
+      "dialogue_paths": [
+        "menu/text/{locale_dir}/talk/m*.fmg"
+      ],
+      "movie_paths": [
+        "menu/text/{locale_dir}/prologue.fmg"
+      ],
+      "movie_timing": "MovieTextParam"
+    },
+    "text": {
+      "locale_dirs": {
+        "de-DE": "germany",
+        "en-US": "english",
+        "es-ES": "spanish",
+        "fr-FR": "french",
+        "it-IT": "italian",
+        "ja-JP": "japanese",
+        "ko-KR": "korean",
+        "pl-PL": "polish",
+        "pt-BR": "portuguese",
+        "ru-RU": "russian",
+        "zh-Hant": "chinese"
+      },
+      "other_dirs": [
+        "neutralspanish"
+      ],
+      "path_scope": "archive_member",
+      "paths": [
+        "menu/text/{locale_dir}/*.fmg"
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "wmv",
+          "paths": [
+            "movie/prologue.wmv"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "asset_root": "Game",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game/DarkSoulsII.exe",
+      "Game/GameDataEbl.bhd",
+      "Game/GameDataEbl.bdt"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "335300"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "content_depot_id": 335302
+      },
+      "evidence": {
+        "sources": [
+          "ds2-app",
+          "ds2-jp"
+        ]
+      },
+      "id": "steam-japan"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "xbox-one"
+        ]
+      },
+      "evidence": {
+        "sources": [
+          "ds2-edition"
+        ]
+      },
+      "id": "console"
+    },
+    {
+      "differences": {
+        "note": "Legacy edition"
+      },
+      "evidence": {
+        "sources": [
+          "ds2-edition"
+        ]
+      },
+      "id": "legacy-console-scholar",
+      "platforms": [
+        "ps3",
+        "xbox-360"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "assets.audio_voice": [
+        "ds2-store",
+        "ds2-depot",
+        "ds2-dict",
+        "ds2-dssi"
+      ],
+      "assets.lip_face_data": [
+        "ds2-dict"
+      ],
+      "assets.subtitles": [
+        "ds2-dict",
+        "ds2-fmg",
+        "ds2-prologue"
+      ],
+      "assets.text": [
+        "ds2-dict",
+        "fmg-wiki"
+      ],
+      "assets.video_with_audio": [
+        "ds2-depot"
+      ],
+      "build_identity": [
+        "ds2-depot"
+      ],
+      "locales": [
+        "ds2-store"
+      ],
+      "mod_injection": [
+        "ds2-store"
+      ],
+      "title": [
+        "ds2-store",
+        "ds2-edition"
+      ]
+    },
+    "sources": [
+      {
+        "ref": "ds2-store",
+        "url": "https://store.steampowered.com/app/335300/?l=english"
+      },
+      {
+        "ref": "ds2-app",
+        "url": "https://steamdb.info/app/335300/depots/"
+      },
+      {
+        "ref": "ds2-depot",
+        "url": "https://steamdb.info/depot/335301/"
+      },
+      {
+        "ref": "ds2-jp",
+        "url": "https://steamdb.info/depot/335302/"
+      },
+      {
+        "ref": "ds2-dict",
+        "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/ScholarDictionary.txt"
+      },
+      {
+        "ref": "ds2-fmg",
+        "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS2S/Fmg%20Descriptor%20Registry.json"
+      },
+      {
+        "ref": "ds2-prologue",
+        "url": "https://soulsmodding.com/doku.php?id=ds2-refmat:main"
+      },
+      {
+        "ref": "ds2-dssi",
+        "url": "https://www.nexusmods.com/darksouls/mods/1193?tab=description"
+      },
+      {
+        "ref": "ds2-language",
+        "url": "https://steamcommunity.com/app/335300/discussions/0/617335934147534557/"
+      },
+      {
+        "ref": "ds2-edition",
+        "url": "https://www.fromsoftware.jp/jp/detail.html?csm=093"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "ds2-language"
+        ]
+      },
+      "text": "steam_game_properties_language",
+      "voice": "single_advertised_locale"
+    },
+    "text": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dark-souls-ii-sotfs-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ds2-app",
+      "url": "https://steamdb.info/app/335300/depots/"
+    },
+    {
+      "id": "ds2-depot",
+      "url": "https://steamdb.info/depot/335301/"
+    },
+    {
+      "id": "ds2-dict",
+      "url": "https://github.com/Nordgaren/UXM-Selective-Unpack/blob/HEAD/UXM/res/ScholarDictionary.txt"
+    },
+    {
+      "id": "ds2-dssi",
+      "url": "https://www.nexusmods.com/darksouls/mods/1193?tab=description"
+    },
+    {
+      "id": "ds2-edition",
+      "url": "https://www.fromsoftware.jp/jp/detail.html?csm=093"
+    },
+    {
+      "id": "ds2-fmg",
+      "url": "https://github.com/vawser/Smithbox/blob/main/src/Smithbox.Data/Assets/FMG/DS2S/Fmg%20Descriptor%20Registry.json"
+    },
+    {
+      "id": "ds2-jp",
+      "url": "https://steamdb.info/depot/335302/"
+    },
+    {
+      "id": "ds2-language",
+      "url": "https://steamcommunity.com/app/335300/discussions/0/617335934147534557/"
+    },
+    {
+      "id": "ds2-prologue",
+      "url": "https://soulsmodding.com/doku.php?id=ds2-refmat:main"
+    },
+    {
+      "id": "ds2-store",
+      "url": "https://store.steampowered.com/app/335300/?l=english"
+    },
+    {
+      "id": "fmg-wiki",
+      "url": "https://soulsmodding.com/doku.php?id=format:fmg"
+    }
+  ],
+  "title": {
+    "display_name": "Dark Souls II: Scholar of the First Sin",
+    "edition": "directx-11",
+    "game_id": "dark-souls-ii-sotfs",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

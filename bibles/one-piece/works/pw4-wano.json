@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "pw4-wano-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1203041",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-pw4-wano-steam-1203041",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "pw4-wano"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1203041/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-pw4-wano-steam-1203041",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "pw4-wano-fact-samurai",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "pw4-wano"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1203041/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "samurai",
+        "type": "term"
+      },
+      "text_en": "Oden joins Kinemon and O-Kiku as the samurai highlighted for this arc."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "pw4-wano",
+    "level": "work",
+    "parents": [
+      "pw4-wano-setting",
+      "pw4-wano-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1203041/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "pw4-wano-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "pw4-wano-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1203041/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "ONE PIECE: PIRATE WARRIORS 4 Land of Wano Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "op-game-pirate-warriors-4-2020",
+    "franchises": [
+      "one-piece"
+    ],
+    "id": "pw4-wano",
+    "lines": [
+      "pw4-wano-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1203041/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1203041/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "ONE PIECE: PIRATE WARRIORS 4 Land of Wano Pack",
+    "year": 2020
+  }
+}

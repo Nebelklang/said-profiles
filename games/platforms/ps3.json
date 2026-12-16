@@ -1,0 +1,444 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "codec_selector": "WAVE format tag or subtype GUID",
+          "codecs": [
+            "ATRAC3",
+            "ATRAC3plus"
+          ],
+          "extensions": [
+            ".at3"
+          ],
+          "format": "RIFF/WAVE"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "vgm-at3"
+      }
+    },
+    "fonts": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "ps3-font"
+      },
+      "formats": [
+        "TrueType"
+      ],
+      "read_api": "cellFontOpenFontFile"
+    },
+    "textures": {
+      "containers": [
+        {
+          "extensions": [
+            ".gtf"
+          ],
+          "format": "GTF",
+          "metadata": [
+            "CellGtfFileHeader",
+            "CellGtfTextureAttribute",
+            "CellGcmTexture"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "ps3-gtf",
+          "gtf-converter"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codecs": [
+            "ATRAC3plus",
+            "LPCM",
+            "AC-3"
+          ],
+          "extensions": [
+            ".pam",
+            ".pamf"
+          ],
+          "format": "PAMF",
+          "video_codecs": [
+            "H.264/AVC",
+            "MPEG-2 Video"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "ps3-pam",
+          "pamftool"
+        ]
+      }
+    }
+  },
+  "disc": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": [
+        "ps3-bd",
+        "ps3-bridge"
+      ]
+    },
+    "filesystems": [
+      {
+        "format": "UDF",
+        "observed_revision": "2.50"
+      },
+      {
+        "format": "ISO 9660",
+        "layout": "ISO 9660/UDF bridge",
+        "scope": "observed"
+      }
+    ],
+    "media": [
+      "Blu-ray BD-ROM"
+    ],
+    "sector_bytes": 2048
+  },
+  "display_name": "PlayStation 3",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "ps3-bd",
+        "url": "https://www.sony.com/en/SonyInfo/IR/news/8ido180000026ml6-att/0819E.pdf#page=4"
+      },
+      {
+        "ref": "ps3-bridge",
+        "url": "https://github.com/vs-sr-dev/ps3-talesofxillia-doc/blob/main/docs/02-the-disc.md#the-file-system"
+      },
+      {
+        "ref": "ps3-disc",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Loader/disc.cpp"
+      },
+      {
+        "ref": "ps3-layout",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/System.cpp"
+      },
+      {
+        "ref": "ps3-psf",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Loader/PSF.cpp"
+      },
+      {
+        "ref": "ps3-pkg",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/rpcs3qt/main_window.cpp"
+      },
+      {
+        "ref": "ps3-self",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Crypto/unself.h#L370-L400"
+      },
+      {
+        "ref": "ps3-elf",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Loader/ELF.h"
+      },
+      {
+        "ref": "vgm-at3",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/riff.c"
+      },
+      {
+        "ref": "ps3-pam",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellPamf.h"
+      },
+      {
+        "ref": "pamftool",
+        "url": "https://github.com/RavenDS/PAMFtool"
+      },
+      {
+        "ref": "ps3-font",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellFont.cpp"
+      },
+      {
+        "ref": "ps3-gtf",
+        "url": "https://research.ncl.ac.uk/game/mastersdegree/workshops/ps3introductiontogcm/GCM%20Texturing.pdf#page=7"
+      },
+      {
+        "ref": "gtf-converter",
+        "url": "https://udaya-x2.github.io/GtfDdsSharp/"
+      },
+      {
+        "ref": "ps3-language",
+        "url": "https://manuals.playstation.net/document/en/ps3/current/settings/systemlanguage.html"
+      },
+      {
+        "ref": "ps3-lang-api",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellSysutil.h"
+      },
+      {
+        "ref": "ps3-lang-read",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellSysutil.cpp"
+      },
+      {
+        "ref": "rpcs3-patch-ui",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/rpcs3qt/patch_manager_dialog.cpp"
+      },
+      {
+        "ref": "rpcs3-patch-engine",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/Utilities/bin_patch.cpp"
+      },
+      {
+        "ref": "rpcs3-ppu",
+        "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/PPUModule.cpp"
+      }
+    ]
+  },
+  "executables": {
+    "elf_variants": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "ps3-elf"
+      },
+      "ppu": {
+        "byte_order": "big",
+        "format": "ELF64",
+        "machine": "EM_PPC64"
+      },
+      "spu": {
+        "byte_order": "big",
+        "format": "ELF32",
+        "machine": "EM_SPU"
+      }
+    },
+    "signed_container": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "ps3-self",
+          "ps3-elf",
+          "ps3-layout"
+        ]
+      },
+      "extensions": [
+        ".self",
+        ".sprx"
+      ],
+      "format": "SELF",
+      "magic_hex": "53434500",
+      "metadata": [
+        "SCE header",
+        "extended header",
+        "ELF header offset",
+        "program header offset",
+        "section header offset",
+        "segment extended header offset"
+      ]
+    }
+  },
+  "kind": "platform",
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": [
+        "ps3-language",
+        "ps3-lang-api",
+        "ps3-lang-read"
+      ]
+    },
+    "mechanism": "system_language",
+    "parameter": "CELL_SYSUTIL_SYSTEMPARAM_ID_LANG",
+    "parameter_id": 273,
+    "read_api": "cellSysutilGetSystemParamInt",
+    "setting_path": [
+      "Settings",
+      "System Settings",
+      "System Language"
+    ]
+  },
+  "mod_injection": {
+    "emulator": "RPCS3",
+    "runtime_patch": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "rpcs3-patch-ui",
+          "rpcs3-patch-engine",
+          "rpcs3-ppu"
+        ]
+      },
+      "files": [
+        "patches/patch.yml",
+        "patches/imported_patch.yml",
+        "patches/<TITLE_ID>_patch.yml"
+      ],
+      "format": "YAML",
+      "match": [
+        "PPU module hash",
+        "title ID",
+        "application version"
+      ],
+      "selection_file": "patch_config.yml",
+      "ui": "Patch Manager"
+    },
+    "vfs_patch": {
+      "actions": [
+        "move_file",
+        "hide_file"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "rpcs3-patch-engine"
+      }
+    }
+  },
+  "packaging": {
+    "disc_layout": {
+      "boot": "PS3_GAME/USRDIR/EBOOT.BIN",
+      "disc_id": "PS3_DISC.SFB",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "ps3-disc",
+          "ps3-layout",
+          "ps3-bridge"
+        ]
+      },
+      "mount": "/dev_bdvd/",
+      "title_metadata": "PS3_GAME/PARAM.SFO"
+    },
+    "install_package": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "ps3-pkg"
+      },
+      "extension": ".pkg",
+      "format": "PKG"
+    },
+    "installed_layout": {
+      "boot": "USRDIR/EBOOT.BIN",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "ps3-layout"
+      },
+      "root": "/dev_hdd0/game/<TITLE_ID>/",
+      "title_metadata": "PARAM.SFO"
+    },
+    "title_metadata": {
+      "byte_order": "little",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": [
+          "ps3-psf",
+          "ps3-layout"
+        ]
+      },
+      "fields": [
+        "TITLE_ID",
+        "APP_VER",
+        "VERSION"
+      ],
+      "format": "PSF",
+      "magic_hex": "00505346"
+    }
+  },
+  "profile_id": "ps3",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "gtf-converter",
+      "url": "https://udaya-x2.github.io/GtfDdsSharp/"
+    },
+    {
+      "id": "pamftool",
+      "url": "https://github.com/RavenDS/PAMFtool"
+    },
+    {
+      "id": "ps3-bd",
+      "url": "https://www.sony.com/en/SonyInfo/IR/news/8ido180000026ml6-att/0819E.pdf#page=4"
+    },
+    {
+      "id": "ps3-bridge",
+      "url": "https://github.com/vs-sr-dev/ps3-talesofxillia-doc/blob/main/docs/02-the-disc.md#the-file-system"
+    },
+    {
+      "id": "ps3-disc",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Loader/disc.cpp"
+    },
+    {
+      "id": "ps3-elf",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Loader/ELF.h"
+    },
+    {
+      "id": "ps3-font",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellFont.cpp"
+    },
+    {
+      "id": "ps3-gtf",
+      "url": "https://research.ncl.ac.uk/game/mastersdegree/workshops/ps3introductiontogcm/GCM%20Texturing.pdf#page=7"
+    },
+    {
+      "id": "ps3-lang-api",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellSysutil.h"
+    },
+    {
+      "id": "ps3-lang-read",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellSysutil.cpp"
+    },
+    {
+      "id": "ps3-language",
+      "url": "https://manuals.playstation.net/document/en/ps3/current/settings/systemlanguage.html"
+    },
+    {
+      "id": "ps3-layout",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/System.cpp"
+    },
+    {
+      "id": "ps3-pam",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/Modules/cellPamf.h"
+    },
+    {
+      "id": "ps3-pkg",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/rpcs3qt/main_window.cpp"
+    },
+    {
+      "id": "ps3-psf",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Loader/PSF.cpp"
+    },
+    {
+      "id": "ps3-self",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Crypto/unself.h#L370-L400"
+    },
+    {
+      "id": "rpcs3-patch-engine",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/Utilities/bin_patch.cpp"
+    },
+    {
+      "id": "rpcs3-patch-ui",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/rpcs3qt/patch_manager_dialog.cpp"
+    },
+    {
+      "id": "rpcs3-ppu",
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/Cell/PPUModule.cpp"
+    },
+    {
+      "id": "vgm-at3",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/riff.c"
+    }
+  ]
+}

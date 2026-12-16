@@ -1,0 +1,362 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "prose",
+            "input": "A & B",
+            "spoken": "إيه وبي"
+          }
+        ],
+        "rule": "Read conjunction in prose; match a listed proper name or spoken abbreviation first.",
+        "written": "&"
+      },
+      "id": "ar-symbol-ampersand",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "literal_delimiter_only",
+            "input": "x=1&y=2",
+            "spoken": "علامة العطف"
+          }
+        ],
+        "rule": "Read the glyph name when dictating a literal query delimiter.",
+        "written": "&"
+      },
+      "id": "ar-symbol-ampersand-literal",
+      "source": {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "separator_only",
+            "input": "a@example.com",
+            "spoken": "آت"
+          }
+        ],
+        "rule": "Read the separator in address dictation.",
+        "written": "@"
+      },
+      "id": "ar-symbol-at-address",
+      "source": {
+        "url": "https://www.rfc-editor.org/rfc/rfc5322"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "marker_only",
+            "input": "@example",
+            "spoken": "آت"
+          }
+        ],
+        "rule": "Read a social handle marker only when the exact handle is dictated.",
+        "written": "@"
+      },
+      "id": "ar-symbol-at-handle",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "marker_only",
+            "input": "#example",
+            "spoken": "هاشتاغ"
+          }
+        ],
+        "rule": "Use the tag introducer when speaking a social tag.",
+        "written": "#"
+      },
+      "id": "ar-symbol-hash-tag",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "number_label",
+            "input": "#7",
+            "spoken": "رقم سبعة"
+          }
+        ],
+        "rule": "Use the number introducer in a typed number label.",
+        "written": "#"
+      },
+      "id": "ar-symbol-hash-number",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "delimiter_only",
+            "input": "#section",
+            "spoken": "علامة المربّع"
+          }
+        ],
+        "rule": "Use the glyph name for a URI fragment delimiter pronounced literally.",
+        "written": "#"
+      },
+      "id": "ar-symbol-hash-literal",
+      "source": {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "percent",
+            "entry_id": "ar-number-percent",
+            "input": "5%"
+          }
+        ],
+        "rule": "Route parsed percentages to the number rule.",
+        "written": "% ٪"
+      },
+      "id": "ar-symbol-percent",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "arithmetic",
+            "input": "3+2",
+            "spoken": "ثلاثة زائد اثنين"
+          },
+          {
+            "context": "positive_sign",
+            "input": "+3",
+            "spoken": "موجب ثلاثة"
+          }
+        ],
+        "rule": "Use the plus reading for arithmetic; match literal product names first.",
+        "written": "+"
+      },
+      "id": "ar-symbol-plus",
+      "source": {
+        "url": "https://www.w3.org/TR/MathML3/appendixc.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "path_delimiter_only",
+            "input": "a/b",
+            "spoken": "شرطة مائلة"
+          }
+        ],
+        "rule": "Use the literal glyph name for path dictation; route parsed dates, fractions and unit rates to their own rules.",
+        "written": "/"
+      },
+      "id": "ar-symbol-slash",
+      "source": {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "alternatives",
+            "input": "yes/no",
+            "spoken": "نعم أو لا"
+          }
+        ],
+        "rule": "Read an explicit alternative as a conjunction.",
+        "written": "/"
+      },
+      "id": "ar-symbol-slash-alternative",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "subtraction",
+            "input": "7−2",
+            "spoken": "سبعة ناقص اثنين"
+          },
+          {
+            "context": "signed_integer",
+            "input": "−2",
+            "spoken": "سالب اثنين"
+          }
+        ],
+        "rule": "Classify unary sign, subtraction, range or structural separator before rendering.",
+        "written": "- −"
+      },
+      "id": "ar-symbol-hyphen-minus",
+      "source": {
+        "url": "https://www.w3.org/TR/MathML3/appendixc.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "action": "boundary",
+            "context": "dash_only",
+            "input": "Start—now."
+          }
+        ],
+        "rule": "Use a speech boundary for dialogue or parenthetical punctuation.",
+        "written": "– —"
+      },
+      "id": "ar-symbol-dash",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "hyphen_only",
+            "input": "a-b",
+            "spoken": "شرطة"
+          }
+        ],
+        "rule": "Name the literal glyph when the string must be dictated exactly.",
+        "written": "-"
+      },
+      "id": "ar-symbol-hyphen-literal",
+      "source": {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "arithmetic",
+            "input": "3×4",
+            "spoken": "ثلاثة في أربعة"
+          },
+          {
+            "context": "dimensions",
+            "input": "1920×1080",
+            "spoken": "ألف وتسعمئة وعشرون في ألف وثمانين"
+          }
+        ],
+        "rule": "Use the multiplication connector in arithmetic or stated dimensions.",
+        "written": "×"
+      },
+      "id": "ar-symbol-multiply",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "action": "omit",
+            "context": "decorative",
+            "input": "😀"
+          }
+        ],
+        "rule": "Suppress decorative emoji in dialogue; retain its sequence in source text.",
+        "written": "emoji"
+      },
+      "id": "ar-symbol-emoji-decoration",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "read_label",
+            "input": "😀",
+            "spoken": "وجه بابتسامة عريضة"
+          }
+        ],
+        "rule": "Use the locale short name for explicit accessibility or symbol dictation.",
+        "written": "emoji"
+      },
+      "id": "ar-symbol-emoji-label",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "context": "intent_missing",
+            "input": "🔥"
+          }
+        ],
+        "rule": "Resolve the intended speech or gesture from scene context when an emoji carries dialogue meaning.",
+        "written": "emoji"
+      },
+      "id": "ar-symbol-emoji-dialogue",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "action": "group",
+            "context": "sequence",
+            "input": "👩🏽‍💻"
+          }
+        ],
+        "written": "emoji"
+      },
+      "id": "ar-symbol-emoji-sequence",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    }
+  ],
+  "id": "symbols",
+  "locale": "ar",
+  "schema": "said.locale.pronunciation.v1"
+}

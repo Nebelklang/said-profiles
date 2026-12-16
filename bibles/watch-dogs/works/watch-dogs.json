@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "watch-dogs-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "243470",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-watch-dogs-steam-243470",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "watch-dogs"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/243470/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-watch-dogs-steam-243470",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "watch-dogs-fact-lead",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "watch-dogs"
+        ]
+      },
+      "source": {
+        "url": "https://www.ubisoft.com/de-de/games/watch-dogs"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lead",
+        "type": "term"
+      },
+      "text_en": "Aiden Pearce is a hacker with a criminal past."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "watch-dogs-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "watch-dogs"
+        ]
+      },
+      "source": {
+        "url": "https://www.ubisoft.com/de-de/games/watch-dogs"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "The past of Aiden leads to a family tragedy."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "watch-dogs-fact-city",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "watch-dogs"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/243470/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "city",
+        "type": "term"
+      },
+      "text_en": "Aiden pursues revenge in Chicago."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "watch-dogs",
+    "level": "work",
+    "parents": [
+      "watch-dogs-setting",
+      "watch-dogs-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/243470/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "watch-dogs-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "watch-dogs-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/243470/"
+        },
+        "status": "confirmed",
+        "title_en": "Watch Dogs (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "watch-dogs"
+    ],
+    "id": "watch-dogs",
+    "lines": [
+      "watch-dogs-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/243470/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/243470/"
+    },
+    "status": "confirmed",
+    "title_en": "Watch Dogs",
+    "year": 2014
+  }
+}

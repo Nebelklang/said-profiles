@@ -1,0 +1,729 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_format": "bsa",
+      "archive_member_directory": "Sound/Voice/Skyrim.esm/",
+      "engine_finding_ref": "creation-fuz-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source": [
+          "SKY-DATA",
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "source_refs": [
+          "sk_base",
+          "sk_patch",
+          "sk_fr",
+          "sk_it"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_patch"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_de0.bsa"
+          ]
+        },
+        "en-US": {
+          "codec": "xWMA in XWM",
+          "container": "BSA with FUZ speech resources",
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_base"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_en0.bsa"
+          ]
+        },
+        "es-ES": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_patch"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_es0.bsa"
+          ]
+        },
+        "fr-FR": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_fr"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_fr0.bsa"
+          ]
+        },
+        "it-IT": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_it"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_it0.bsa"
+          ]
+        },
+        "ja-JP": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_patch"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_ja0.bsa"
+          ]
+        },
+        "pl-PL": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_patch"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_pl0.bsa"
+          ]
+        },
+        "ru-RU": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sk_patch"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_ru0.bsa"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "engine_finding_ref": "creation-fuz-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fuz",
+          "sk_base"
+        ]
+      },
+      "same_container_as": "audio_voice"
+    },
+    "subtitles": {
+      "addressing": "dialogue response to localized string ID",
+      "containers": [
+        {
+          "format": "dialogue response fields and localized plugin tables",
+          "note": "Path is the loose table location. Installed vanilla tables may be archived.",
+          "paths": [
+            "Data/Strings/"
+          ]
+        }
+      ],
+      "engine_finding_ref": "creation-localized-plugin-strings",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xedit",
+          "xtranslator",
+          "sk_core"
+        ]
+      },
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "bsa",
+          "member_directory": "Strings/",
+          "paths": [
+            "Data/Skyrim - Interface.bsa"
+          ]
+        },
+        {
+          "format": "esm",
+          "paths": [
+            "Data/Skyrim.esm"
+          ],
+          "role": "base records"
+        }
+      ],
+      "engine_finding_ref": "creation-localized-plugin-strings",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sk_core",
+          "xtranslator"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "RAD Bink video family",
+          "note": "Public manifest identifies the logo file. Actual audio-track presence is unverified.",
+          "paths": [
+            "Data/Video/BGS_Logo.bik"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "SKY-DATA",
+          "SH-BINK"
+        ],
+        "source_refs": [
+          "sk_base"
+        ]
+      },
+      "note": "The documented file is a logo movie. Spoken movie coverage remains unknown."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "SKY-DATA",
+        "SKY-EXE",
+        "SKY-CORE"
+      ],
+      "source_refs": [
+        "sk_core",
+        "sk_store"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_scope": "discovery_only",
+    "note": "Public structure anchors only. Rounded depot sizes are descriptive and must not be used as equality checks. Exact local build matching is pending.",
+    "required_relative_paths": [
+      "SkyrimSE.exe",
+      "Data/Skyrim - Sounds.bsa",
+      "Data/Skyrim.esm"
+    ],
+    "size_observations": [
+      {
+        "display_size": "1.68 GiB",
+        "path": "Data/Skyrim - Voices_en0.bsa",
+        "source": [
+          "SKY-DATA"
+        ]
+      }
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "489830"
+      }
+    ]
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "CE-CK",
+        "CE-XEDIT",
+        "CE-BSARCH",
+        "CE-FUZ"
+      ]
+    },
+    "names": [
+      "Creation Kit",
+      "xEdit",
+      "BSArch",
+      "OpenFaceFX"
+    ],
+    "status": "Established vendor authoring tools, community plugin editor and archive utilities. Open-source LIP writing is experimental."
+  },
+  "editions": [
+    {
+      "asset_paths": null,
+      "differences": {
+        "note": "The Anniversary content uses the Special Edition application. The additional Creation packages require their own localization inventory."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sk_store",
+          "sk_patch"
+        ]
+      },
+      "id": "anniversary-upgrade"
+    },
+    {
+      "differences": {
+        "note": "The retail Special Edition is also shipped on consoles. This profile covers the PC asset layout."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sk_store",
+          "sk_patch"
+        ]
+      },
+      "id": "console-ports"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": [
+        "SKY-PC",
+        "CE-CK"
+      ]
+    },
+    "runtime": "Skyrim Special Edition Creation Engine"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://openfacefx.com/docs/api/exporters/"
+      },
+      {
+        "url": "https://steamdb.info/depot/489831/"
+      },
+      {
+        "url": "https://steamdb.info/depot/489832/"
+      },
+      {
+        "url": "https://steamdb.info/depot/489834/"
+      },
+      {
+        "url": "https://www.nexusmods.com/skyrimspecialedition/articles/6536"
+      },
+      {
+        "url": "https://steamdb.info/depot/489835/"
+      },
+      {
+        "url": "https://steamdb.info/patchnotes/24604991/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/489830/?l=english"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://tes5edit.github.io/whatsnew.html"
+      },
+      {
+        "url": "https://github.com/TES5Edit/TES5Edit"
+      },
+      {
+        "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:creation",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "response-filename-and-lip",
+      "severity": "high",
+      "source": [
+        "CE-VOICE",
+        "CE-FUZ"
+      ],
+      "summary": "The Creation Kit defines the response filename. A voice payload and its facial data must stay associated with that response."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bsa-text-compression",
+      "severity": "medium",
+      "source": [
+        "CE-TEXT"
+      ],
+      "summary": "The Beyond Skyrim workflow reports keeping STRINGS members uncompressed inside BSA archives."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "source": [
+        "SH-STEAM",
+        "SKY-LANG",
+        "CE-TEXT"
+      ]
+    },
+    "mechanism": "Steam game language delivery and Skyrim locale/archive configuration",
+    "note": "Community documentation identifies Skyrim_Default.ini and the voice BSA entry in sResourceArchiveList2. Retail independent text and voice behavior needs confirmation."
+  },
+  "locales": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam_lang",
+        "sk_store",
+        "sk_patch",
+        "sk_guide"
+      ]
+    },
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Select the language in Steam. Community documentation maps the resulting Skyrim_Default.ini language and voice archive settings.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "pl-PL",
+      "ru-RU",
+      "ja-JP",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "pl-PL",
+      "ru-RU",
+      "ja-JP"
+    ],
+    "voice_exceptions": {
+      "zh-Hant": {
+        "evidence": {
+          "claim_type": "inference",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "sk_store",
+            "sk_guide",
+            "sk_patch"
+          ]
+        },
+        "note": "The Steam store marks full audio. The locale depot is configuration-sized and a language manifest guide reports subtitles only. A dedicated Traditional Chinese dub is unsupported by the research evidence."
+      }
+    }
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "xedit_tools",
+        "xtranslator",
+        "fuz"
+      ]
+    },
+    "note": "Use a separate ESP with the matching string tables and a managed voice asset layer in the Special Edition data tree.",
+    "strategy": "separate_localized_plugin_and_asset_package"
+  },
+  "profile_id": "skyrim-special-edition-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "A documented toolchain creates FUZ with speech and lip data. No equal-structure retail replay with a measured replacement was identified. Scope is Skyrim-family FUZ and its voice path.",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CE-VOICE",
+          "CE-FUZ"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The community guides document writing localized overrides in plugins. No exact-build table or runtime comparison was run. Scope is the Skyrim localized plugin and tables.",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "CE-TEXT",
+          "CE-XEDIT"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "CE-BSARCH",
+      "url": "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/BSArch.dpr"
+    },
+    {
+      "id": "CE-CK",
+      "url": "https://store.steampowered.com/app/1946180/"
+    },
+    {
+      "id": "CE-FUZ",
+      "url": "https://github.com/OpenFaceFX/OpenFaceFX/blob/main/docs/COMPATIBILITY.md"
+    },
+    {
+      "id": "CE-ORDER",
+      "url": "https://loot.github.io/docs/help/introduction-to-load-orders/"
+    },
+    {
+      "id": "CE-TEXT",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:File_Localization"
+    },
+    {
+      "id": "CE-VOICE",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:Voice_Line_Implementation"
+    },
+    {
+      "id": "CE-XEDIT",
+      "url": "https://github.com/TES5Edit/TES5Edit"
+    },
+    {
+      "id": "SH-BINK",
+      "url": "https://www.radgametools.com/binksdk.htm"
+    },
+    {
+      "id": "SH-STEAM",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "SKY-CORE",
+      "url": "https://steamdb.info/depot/489832/"
+    },
+    {
+      "id": "SKY-DATA",
+      "url": "https://steamdb.info/depot/489831/apps/"
+    },
+    {
+      "id": "SKY-EXE",
+      "url": "https://steamdb.info/depot/489833/"
+    },
+    {
+      "id": "SKY-LANG",
+      "url": "https://www.nexusmods.com/skyrimspecialedition/articles/6536"
+    },
+    {
+      "id": "SKY-PC",
+      "url": "https://store.steampowered.com/app/489830/"
+    },
+    {
+      "id": "fuz",
+      "url": "https://openfacefx.com/docs/api/exporters/"
+    },
+    {
+      "id": "sk_base",
+      "url": "https://steamdb.info/depot/489831/"
+    },
+    {
+      "id": "sk_core",
+      "url": "https://steamdb.info/depot/489832/"
+    },
+    {
+      "id": "sk_fr",
+      "url": "https://steamdb.info/depot/489834/"
+    },
+    {
+      "id": "sk_guide",
+      "url": "https://www.nexusmods.com/skyrimspecialedition/articles/6536"
+    },
+    {
+      "id": "sk_it",
+      "url": "https://steamdb.info/depot/489835/"
+    },
+    {
+      "id": "sk_patch",
+      "url": "https://steamdb.info/patchnotes/24604991/"
+    },
+    {
+      "id": "sk_store",
+      "url": "https://store.steampowered.com/app/489830/?l=english"
+    },
+    {
+      "id": "steam_lang",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "xedit",
+      "url": "https://tes5edit.github.io/whatsnew.html"
+    },
+    {
+      "id": "xedit_tools",
+      "url": "https://github.com/TES5Edit/TES5Edit"
+    },
+    {
+      "id": "xtranslator",
+      "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CE-BSARCH",
+      "url": "https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/BSArch.dpr"
+    },
+    {
+      "id": "CE-CK",
+      "url": "https://store.steampowered.com/app/1946180/"
+    },
+    {
+      "id": "CE-FUZ",
+      "url": "https://github.com/OpenFaceFX/OpenFaceFX/blob/main/docs/COMPATIBILITY.md"
+    },
+    {
+      "id": "CE-ORDER",
+      "url": "https://loot.github.io/docs/help/introduction-to-load-orders/"
+    },
+    {
+      "id": "CE-TEXT",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:File_Localization"
+    },
+    {
+      "id": "CE-VOICE",
+      "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University:Voice_Line_Implementation"
+    },
+    {
+      "id": "CE-XEDIT",
+      "url": "https://github.com/TES5Edit/TES5Edit"
+    },
+    {
+      "id": "SH-BINK",
+      "url": "https://www.radgametools.com/binksdk.htm"
+    },
+    {
+      "id": "SH-STEAM",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "SKY-CORE",
+      "url": "https://steamdb.info/depot/489832/"
+    },
+    {
+      "id": "SKY-DATA",
+      "url": "https://steamdb.info/depot/489831/apps/"
+    },
+    {
+      "id": "SKY-EXE",
+      "url": "https://steamdb.info/depot/489833/"
+    },
+    {
+      "id": "SKY-LANG",
+      "url": "https://www.nexusmods.com/skyrimspecialedition/articles/6536"
+    },
+    {
+      "id": "SKY-PC",
+      "url": "https://store.steampowered.com/app/489830/"
+    }
+  ],
+  "title": {
+    "display_name": "The Elder Scrolls V: Skyrim Special Edition",
+    "distribution": "steam",
+    "edition": "Special Edition Steam app",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "SKY-PC",
+        "CE-CK"
+      ]
+    },
+    "game_id": "skyrim-special-edition",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "steam_app_id": 489830,
+    "stores": [
+      "steam"
+    ]
+  }
+}

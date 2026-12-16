@@ -1,0 +1,379 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "Wwise SoundBanks",
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "heAudio"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        }
+      },
+      "note": "Ninja Theory documents binaural audio in the game. A channel contract for individual retail recordings remains open.",
+      "system": "Wwise"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "heFace",
+          "heCapture"
+        ]
+      },
+      "note": "Developer demonstration documents the authoring technology.",
+      "production_technology": "MetaHuman facial performance capture"
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "heAudio"
+        ]
+      },
+      "note": "Ninja Theory describes custom audio-driven caption/localized-text integration."
+    },
+    "text": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "Hellblade2/Content/Movies/Bink_Recap.bk2",
+            "Hellblade2/Content/Movies/Extras_PsychosisFeature.bk2"
+          ],
+          "scope": "Loose recap and extras."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "Hellblade2/Content/Paks/Hellblade2-Windows.pak",
+          "Hellblade2/Content/Paks/Hellblade2-Windows.ucas",
+          "Hellblade2/Content/Paks/Hellblade2-Windows.utoc"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "Hellblade2/Content/Paks/Hellblade2-Windows.pak",
+      "Hellblade2/Content/Paks/Hellblade2-Windows.ucas",
+      "Hellblade2/Content/Paks/Hellblade2-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "2461850"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "2461851"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Xbox Series X|S edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "heCapture"
+        ]
+      },
+      "id": "xbox-series"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "heAudio"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/2461851/"
+      },
+      {
+        "ref": "heAudio",
+        "url": "https://www.asoundeffect.com/senuas-saga-hellblade-ii-game-audio/"
+      },
+      {
+        "ref": "heCapture",
+        "url": "https://news.xbox.com/en-us/2024/05/16/hellblade-2-performance-capture-next-level-combat-design/"
+      },
+      {
+        "ref": "heFace",
+        "url": "https://www.youtube.com/watch?v=K1qG8pREfkA"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2461850/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "zh-Hant",
+      "tr",
+      "uk",
+      "he",
+      "is"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "sv",
+      "zh-Hant",
+      "tr",
+      "uk",
+      "he",
+      "is"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "evidence": {
+      "claim_status": "unverified",
+      "confidence": "unknown",
+      "source_refs": []
+    }
+  },
+  "profile_id": "senuas-saga-hellblade-ii-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "heAudio",
+      "url": "https://www.asoundeffect.com/senuas-saga-hellblade-ii-game-audio/"
+    },
+    {
+      "id": "heCapture",
+      "url": "https://news.xbox.com/en-us/2024/05/16/hellblade-2-performance-capture-next-level-combat-design/"
+    },
+    {
+      "id": "heFace",
+      "url": "https://www.youtube.com/watch?v=K1qG8pREfkA"
+    }
+  ],
+  "title": {
+    "display_name": "Senua's Saga: Hellblade II",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "senuas-saga-hellblade-ii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

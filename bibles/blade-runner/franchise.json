@@ -1,0 +1,113 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-vk-spelling",
+      "resolution": "work_specific",
+      "scope": {
+        "works": [
+          "br-1982",
+          "br-westwood",
+          "br-electric-sheep"
+        ]
+      },
+      "source": {
+        "url": "https://propstoreauction.com/lot-details/index/catalog/451/lot/158817"
+      },
+      "sources": [
+        {
+          "url": "https://mocagh.org/miscgame/bladerunner-manual.pdf"
+        },
+        {
+          "url": "https://www.hugendubel.info/annot/44437C7C31383637387C7C504446.pdf?sq=5#page=1"
+        }
+      ],
+      "status": "confirmed",
+      "subjects": [
+        "concept:vk-screen",
+        "concept:vk-game",
+        "concept:vk-novel"
+      ],
+      "text_en": "The film production uses Voight-Kampff. Westwood's manual and the novel use Voigt-Kampff.",
+      "topic": "terminology"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-novel-screen",
+      "resolution": "continuity_specific",
+      "scope": {
+        "works": [
+          "br-1982",
+          "br-electric-sheep"
+        ]
+      },
+      "source": {
+        "url": "https://www.hugendubel.info/annot/44437C7C31383637387C7C504446.pdf?sq=5#page=1"
+      },
+      "sources": [
+        {
+          "url": "https://catalog.afi.com/Film/68260-Blade-Runner"
+        },
+        {
+          "url": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/9780345508553/"
+        }
+      ],
+      "status": "confirmed",
+      "subjects": [
+        "concept:rosen",
+        "concept:tyrell-corporation",
+        "concept:bounty-hunter",
+        "concept:blade-runner"
+      ],
+      "text_en": "The novel uses the Rosen manufacturer and bounty hunters. The film uses the Tyrell Corporation and police blade runners.",
+      "topic": "adaptation"
+    }
+  ],
+  "entries": [
+    {
+      "category": "place",
+      "evidence": "source_backed",
+      "id": "term-los-angeles",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://catalog.afi.com/Film/68260-Blade-Runner"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:los-angeles",
+        "label_en": "Los Angeles",
+        "type": "concept"
+      }
+    },
+    {
+      "category": "place",
+      "evidence": "source_backed",
+      "id": "term-earth",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://catalog.afi.com/Film/68260-Blade-Runner"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:earth",
+        "label_en": "Earth",
+        "type": "concept"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "franchise-blade-runner",
+    "label_en": "Blade Runner",
+    "level": "franchise",
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "blade-runner"
+    },
+    "source": {
+      "url": "https://www.alconent.com/asg/blade-runner-2049"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

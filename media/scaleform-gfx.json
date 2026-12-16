@@ -1,0 +1,56 @@
+{
+  "category": "ui_movie",
+  "facts": {
+    "fields": {
+      "dynamic_translation": {
+        "callback": "GFx::Translator::Translate",
+        "html_cap": "Cap_ReceiveHtml",
+        "input": "TranslateInfo::GetKey",
+        "install": "GFx::Loader::SetTranslator",
+        "outputs": [
+          "TranslateInfo::SetResult",
+          "TranslateInfo::SetResultHtml"
+        ]
+      },
+      "external_assets": {
+        "font_config": "fontconfig.txt",
+        "image_tags": [
+          "DefineExternalImage",
+          "DefineExternalImage2"
+        ],
+        "texture_example": "DDS"
+      },
+      "font_substitution": [
+        "GFx::FontLib",
+        "GFx::FontMap"
+      ],
+      "signatures": {
+        "CFX": "compressed",
+        "GFX": "uncompressed"
+      },
+      "source": "SWF",
+      "tag_refs": [
+        "swf.json#/fields/tags/DefineEditText",
+        "swf.json#/fields/tags/DefineText",
+        "swf.json#/fields/tags/DefineText2"
+      ]
+    },
+    "time_base": {
+      "ref": "swf.json#/time_base"
+    }
+  },
+  "file_extensions": [
+    ".gfx"
+  ],
+  "format_id": "scaleform-gfx",
+  "name": "Autodesk Scaleform GFx",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/jindrapetrik/jpexs-decompiler/blob/master/libsrc/ffdec_lib/src/com/jpexs/decompiler/flash/SWF.java",
+    "https://github.com/jindrapetrik/jpexs-decompiler/wiki/Features",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/font/part_2.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/font/translator.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/gfxexport_reference.html",
+    "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/gfxexport_reference/usage.html"
+  ]
+}

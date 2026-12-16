@@ -1,0 +1,373 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-dd2"
+        ],
+        "status": "source_supported"
+      },
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-dd2"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        }
+      },
+      "path_groups": [
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".sbnk.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/sound/wwise",
+          "filename_suffix": ".spck.1.x64.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/animation/face/human/motlist/face_human_lipsync.motlist.1057",
+            "natives/stm/animation/face/beast/motlist/face_beast_lipsync.motlist.1057"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-dd2"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/npc/npcdialogue_contents_0014.msg.24"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-dd2"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            24
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/ui/**/*.msg.24",
+            "natives/stm/message/quest/**/*.msg.24",
+            "natives/stm/message/npc/**/*.msg.24"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-dd2"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "paths": [
+            "natives/stm/movie/mv/**/*.mov.1*",
+            "natives/stm/streaming/movie/mv/**/*.mov.1*"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-dd2"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-2054970",
+        "paths-dd2"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-dd2",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2054970"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "DD2_STM_Release"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Published PC expansion with separate Steam DLC app ID 2593290. Expansion-specific archive and localization differences remain unresolved."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dd2-dark-arisen-expansion"
+        ],
+        "status": "source_supported"
+      },
+      "id": "dark-arisen-expansion",
+      "resource_overrides": null
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2054970/?l=english&cc=us"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/DD2_STM_Release.list"
+      },
+      {
+        "url": "https://www.capcom-support.com/hc/en-us/articles/13470419567260-Dragon-s-Dogma-2-Frequently-Asked-Questions-Steam"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "source_refs": [
+        "dd2-capcom-faq"
+      ],
+      "status": "source_supported"
+    },
+    "independent_text_voice": true,
+    "mechanism": "title_menu_options_language",
+    "note": "Capcom documents both settings at the title menu. Display language is also available from Pause > System > Options > Language."
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-2054970"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "pl"
+    ],
+    "switching": "title_menu_options_language",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "es-419",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "pl"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-2054970"
+      ],
+      "status": "inference"
+    },
+    "non_destructive": null,
+    "note": "Capcom documents online pawn exchange. This profile covers local assets. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dragons-dogma-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dd2-capcom-faq",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/13470419567260-Dragon-s-Dogma-2-Frequently-Asked-Questions-Steam"
+    },
+    {
+      "id": "dd2-dark-arisen-expansion",
+      "url": "https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/"
+    },
+    {
+      "id": "paths-dd2",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/DD2_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "steam-2054970",
+      "url": "https://store.steampowered.com/app/2054970/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Dragon's Dogma 2",
+    "game_id": "dragons-dogma-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

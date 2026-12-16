@@ -1,0 +1,515 @@
+{
+  "assets": {
+    "audio_voice": [
+      {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "locales": {
+          "en": {
+            "paths": [
+              "BladeRunner.kpf"
+            ]
+          }
+        },
+        "open_question": "B-V",
+        "scope": "launch-period archive inspection",
+        "sources": [
+          "B11",
+          "B07"
+        ]
+      },
+      {
+        "candidate_container": "Westwood AUD",
+        "candidate_path": "BladeRunner.kpf!audio/*.AUD",
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "open_question": "B-V",
+        "scope": "ScummVM experimental Enhanced reader, 2022 data",
+        "sources": [
+          "B17",
+          "B19"
+        ]
+      },
+      {
+        "candidate_localized_archive": "BladeRunnerLoc.kpf",
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "open_question": "B-V",
+        "sources": [
+          "B02",
+          "B03",
+          "B04"
+        ]
+      }
+    ],
+    "lip_face_data": {
+      "open_question": "B-F",
+      "sources": [
+        "B01",
+        "B04"
+      ]
+    },
+    "subtitles": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "open_question": "B-A",
+      "paths": [
+        "BladeRunnerEngine.kpf",
+        "fonts.kpf"
+      ],
+      "scope": "published subtitle/font patch",
+      "sources": [
+        "B04",
+        "B12",
+        "B14"
+      ]
+    },
+    "text": {
+      "open_question": "B-A",
+      "paths": [
+        "BladeRunnerEngine.kpf",
+        "fonts.kpf"
+      ],
+      "scope": "published interface patch",
+      "sources": [
+        "B04",
+        "B12",
+        "B14"
+      ]
+    },
+    "video_with_audio": [
+      {
+        "bink2_decoder": "bink2w64.dll",
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "localized_outtake_audio_since": "1.2.1075",
+        "open_question": "B-F",
+        "paths": [
+          "bik/*.bik"
+        ],
+        "sources": [
+          "B02",
+          "B04",
+          "B16",
+          "K06"
+        ]
+      },
+      {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "open_question": "B-F",
+        "paths": [
+          "movies/*.ogv"
+        ],
+        "scope": "studio/engine logos",
+        "sources": [
+          "B04"
+        ]
+      },
+      {
+        "candidate_path": "BladeRunner.kpf!video/*.VQA",
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "open_question": "B-F",
+        "scope": "ScummVM experimental Enhanced reader, 2022 data",
+        "sources": [
+          "B17"
+        ]
+      }
+    ]
+  },
+  "build_identity": {
+    "confidence": "documented_unverified",
+    "depot_manifests": {
+      "1678421": "8323013766633600529",
+      "1678422": "1100017701422832631"
+    },
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "BladeRunnerRemastered.exe",
+      "BladeRunner.kpf",
+      "BladeRunnerEngine.kpf",
+      "BladeRunnerLoc.kpf"
+    ],
+    "sources": [
+      "B02",
+      "B04",
+      "B16"
+    ],
+    "version_markers": [
+      {
+        "source": "nightdive_patch",
+        "value": "1.2.1075"
+      },
+      {
+        "source": "steam_build_id",
+        "value": "10439667"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "confidence": "documented_unverified",
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "addressing": "actor ID plus speech ID",
+            "codec": "Westwood IMA ADPCM (type 99)",
+            "decoder_name_pattern": "%02d-%04d%s.AUD",
+            "format": "TLK/AUD",
+            "paths": [
+              "Classic/1.TLK",
+              "Classic/2.TLK",
+              "Classic/3.TLK",
+              "Classic/A.TLK",
+              "Classic/SPCHSFX.TLK"
+            ]
+          },
+          "lip_face_data": {
+            "character_animation_container": "Classic/COREANIM.DAT",
+            "open_question": "B-C",
+            "speech_binding": null
+          },
+          "subtitles": {
+            "format": "MIX of TRx tables",
+            "paths": [
+              "Classic/SUBTITLES.MIX"
+            ]
+          },
+          "text": {
+            "format": "TRx string tables",
+            "paths": [
+              "Classic/STARTUP.MIX"
+            ]
+          },
+          "video_with_audio": {
+            "format": "Westwood VQA",
+            "paths": [
+              "Classic/OUTTAKE*.MIX",
+              "Classic/VQA*.MIX"
+            ]
+          }
+        },
+        "build_identity": {
+          "paths": [
+            "Classic/STARTUP.MIX",
+            "Classic/ScummVM/"
+          ]
+        },
+        "locales": {
+          "locale_depots": {
+            "de": 1678427,
+            "en": 1678425,
+            "es-ES": 1678429,
+            "fr": 1678426,
+            "it": 1678428
+          },
+          "switching": "Steam Properties Language"
+        },
+        "mod_injection": {
+          "runtime_lookup": [
+            "loose resource",
+            "open MIX/TLK archives"
+          ]
+        },
+        "restored_content_launch": true
+      },
+      "evidence": "source_backed",
+      "id": "classic-scummvm-steam-bundle",
+      "inherits": [
+        "engine:westwood"
+      ],
+      "runtime": "scummvm",
+      "sources": [
+        "B02",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B09",
+        "B10",
+        "B19"
+      ]
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "B01",
+        "url": "https://nightdivestudios.com/blade-runner-enhanced-edition/"
+      },
+      {
+        "ref": "B02",
+        "url": "https://steamcommunity.com/app/1678420/allnews/"
+      },
+      {
+        "ref": "B03",
+        "url": "https://store.steampowered.com/app/1678420/Blade_Runner_Enhanced_Edition/"
+      },
+      {
+        "ref": "B04",
+        "url": "https://steamdb.info/depot/1678421/"
+      },
+      {
+        "ref": "B05",
+        "url": "https://steamdb.info/app/1678420/depots/"
+      },
+      {
+        "ref": "B06",
+        "url": "https://steamdb.info/depot/1678425/"
+      },
+      {
+        "ref": "B07",
+        "url": "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/bladerunner/bladerunner.cpp#L5427"
+      },
+      {
+        "ref": "B08",
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h"
+      },
+      {
+        "ref": "B09",
+        "url": "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md"
+      },
+      {
+        "ref": "B10",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/bladerunner/aud_stream.cpp"
+      },
+      {
+        "ref": "B11",
+        "url": "https://www.abandonsocios.org/index.php?topic=6751.240"
+      },
+      {
+        "ref": "B12",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3407544779"
+      },
+      {
+        "ref": "B13",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2833720076"
+      },
+      {
+        "ref": "B14",
+        "url": "https://lbklauncher.com/games/blade_runner_enhanced_edition/spalah-one"
+      },
+      {
+        "ref": "B16",
+        "url": "https://steamdb.info/depot/1678422/"
+      },
+      {
+        "ref": "B17",
+        "url": "https://lists.scummvm.org/pipermail/scummvm-git-logs/2022-June/094699.html"
+      },
+      {
+        "ref": "B18",
+        "url": "https://steamcommunity.com/app/1678420/discussions/0/3376032962083043350/?ctp=3&l=finnish"
+      },
+      {
+        "ref": "B19",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/bladerunner/audio_speech.cpp"
+      },
+      {
+        "ref": "K06",
+        "url": "https://www.radgametools.com/binkhlp2.htm"
+      },
+      {
+        "ref": "br-console",
+        "url": "https://www.youtube.com/watch?v=kDxS2jh76Kg"
+      },
+      {
+        "ref": "br-detect",
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h"
+      },
+      {
+        "ref": "br-ee-depot",
+        "url": "https://steamdb.info/depot/1678421/"
+      },
+      {
+        "ref": "br-ee-gog",
+        "url": "https://www.gog.com/en/game/blade_runner_enhanced_edition"
+      },
+      {
+        "ref": "br-ee-steam",
+        "url": "https://store.steampowered.com/app/1678420/?l=english"
+      },
+      {
+        "ref": "br-ee-tech",
+        "url": "https://steamdb.info/app/1678420/depots/"
+      },
+      {
+        "ref": "br-patch",
+        "url": "https://steamcommunity.com/app/1678420/allnews/"
+      },
+      {
+        "ref": "br-runtime",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:kex"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "classic-depot-mixup",
+      "sources": [
+        "B02",
+        "B05",
+        "B06"
+      ],
+      "summary": "Steam locale depots 1678425 through 1678429 serve the bundled Classic launch."
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "id": "scummvm-enhanced-detection",
+      "sources": [
+        "B08"
+      ],
+      "summary": "ScummVM marks the Enhanced target unsupported."
+    }
+  ],
+  "locales": [
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "scope": "Steam catalog",
+      "sources": [
+        "B03"
+      ],
+      "subtitles": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES"
+      ],
+      "text": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES"
+      ],
+      "voice": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es-ES"
+      ]
+    },
+    {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "open_question": "B-A",
+      "sources": [
+        "B02",
+        "B12"
+      ],
+      "switching": {
+        "controls": [
+          "audio language",
+          "interface/subtitle language"
+        ],
+        "independent_text_voice": true,
+        "menu": "Game Options"
+      }
+    }
+  ],
+  "mod_injection": [
+    {
+      "archive_paths": [
+        "BladeRunnerEngine.kpf",
+        "fonts.kpf"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "loose_video_path": "bik/menu.bik",
+      "sources": [
+        "B12",
+        "B13",
+        "B14"
+      ],
+      "strategy": "same-path asset/archive replacement"
+    },
+    {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "mount_sequence": [
+        "BladeRunner.kpf",
+        "BladeRunnerEngine.kpf",
+        "BladeRunnerLoc.kpf",
+        "gfx.kpf",
+        "fonts.kpf"
+      ],
+      "open_question": "B-L",
+      "scope": "13 February 2023 startup log",
+      "sources": [
+        "B18"
+      ]
+    }
+  ],
+  "profile_id": "blade-runner-enhanced-edition-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink",
+      "url": "https://www.radgametools.com/binkhmab.htm"
+    },
+    {
+      "id": "br-console",
+      "url": "https://www.youtube.com/watch?v=kDxS2jh76Kg"
+    },
+    {
+      "id": "br-detect",
+      "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h"
+    },
+    {
+      "id": "br-ee-depot",
+      "url": "https://steamdb.info/depot/1678421/"
+    },
+    {
+      "id": "br-ee-gog",
+      "url": "https://www.gog.com/en/game/blade_runner_enhanced_edition"
+    },
+    {
+      "id": "br-ee-steam",
+      "url": "https://store.steampowered.com/app/1678420/?l=english"
+    },
+    {
+      "id": "br-ee-tech",
+      "url": "https://steamdb.info/app/1678420/depots/"
+    },
+    {
+      "id": "br-patch",
+      "url": "https://steamcommunity.com/app/1678420/allnews/"
+    },
+    {
+      "id": "br-runtime",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp"
+    }
+  ],
+  "title": {
+    "confidence": "documented_unverified",
+    "display_name": "Blade Runner: Enhanced Edition",
+    "evidence": "source_backed",
+    "game_id": "blade-runner",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "sources": [
+      "B03"
+    ],
+    "steam_app_id": 1678420,
+    "stores": [
+      "steam"
+    ]
+  }
+}

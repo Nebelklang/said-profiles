@@ -1,0 +1,204 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "new-order-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "288570",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-new-order-steam-288570",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "new-order"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/288570/Wolfenstein_The_New_Order/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-new-order-steam-288570",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "new-order-fact-period",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "new-order"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/wolfenstein-the-new-order/BT9FFLG51VVG/0001"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "period",
+        "type": "term"
+      },
+      "text_en": "The story takes place in an alternate Europe in 1960."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "new-order-fact-history",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "new-order"
+        ]
+      },
+      "source": {
+        "url": "https://news.xbox.com/en-us/2014/05/20/wolfenstein-the-new-order-now-available-on-xbox-one/?ver=3.7.1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "history",
+        "type": "term"
+      },
+      "text_en": "An advance in technology changed the outcome of the war."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "new-order-fact-allies",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "new-order"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/wolfenstein-the-new-order/9P75CBJ9WT9W"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "allies",
+        "type": "term"
+      },
+      "text_en": "A small resistance group supports Blazkowicz in Europe."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "new-order-international-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "201810",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-new-order-steam-201810",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "new-order"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/201810/Wolfenstein_The_New_Order_International_Edition/?curator_clanid=30663402&l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-new-order-steam-201810",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "new-order",
+    "level": "work",
+    "parents": [
+      "new-order-setting",
+      "new-order-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/201810/Wolfenstein_The_New_Order_International_Edition/?curator_clanid=30663402&l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "new-order-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "new-order-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/288570/Wolfenstein_The_New_Order/"
+        },
+        "status": "confirmed",
+        "title_en": "Wolfenstein: The New Order (German Steam release)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "new-order-international-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/201810/Wolfenstein_The_New_Order_International_Edition/?curator_clanid=30663402&l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Wolfenstein: The New Order (International Steam release)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "wolfenstein"
+    ],
+    "id": "new-order",
+    "lines": [
+      "new-order-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/201810/Wolfenstein_The_New_Order_International_Edition/?curator_clanid=30663402&l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/201810/Wolfenstein_The_New_Order_International_Edition/?curator_clanid=30663402&l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Wolfenstein: The New Order",
+    "year": 2014
+  }
+}

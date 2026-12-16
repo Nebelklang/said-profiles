@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-g1-film-dvd-title-movie-1986",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-g1-film-dvd",
+      "overrides": [
+        {
+          "reason": "edition_release_title",
+          "target_id": "loc-screen-dub-g1-film-tv-title-movie-1986"
+        }
+      ],
+      "scope": {
+        "editions": [
+          "movie-1986-de-dvd-2004"
+        ],
+        "works": [
+          "movie-1986"
+        ]
+      },
+      "source": {
+        "url": "https://www.spio-fsk.de/asp/filestream.asp?dir=karte&file=0406%5C98309DVD.pdf#page=1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "movie-1986",
+        "type": "work"
+      },
+      "target": "Transformers",
+      "usage": "release_title"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub-g1-film-dvd",
+    "level": "localization_line",
+    "locale": "de-DE",
+    "parents": [
+      "franchise-transformers"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.synchronkartei.de/film/13635"
+    },
+    "status": "candidate",
+    "title_en": "1986 film DVD dub",
+    "works": [
+      "movie-1986"
+    ]
+  },
+  "schema": "said.bible.layer.v1"
+}

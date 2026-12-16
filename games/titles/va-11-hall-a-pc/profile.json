@@ -1,0 +1,161 @@
+{
+  "assets": {
+    "audio_voice": {
+      "scope": "unvoiced_retail"
+    },
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "by_text_locale": {
+        "en-US": {
+          "paths": [
+            "scripts/eng/*.txt"
+          ]
+        },
+        "ja-JP": {
+          "paths": [
+            "scripts/jp/*.txt"
+          ]
+        },
+        "zh-Hans": {
+          "paths": [
+            "scripts/chn/*.txt"
+          ]
+        }
+      },
+      "format": "va11hall-a-dialogue-txt"
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "data.win",
+      "scripts/eng/",
+      "scripts/jp/",
+      "scripts/chn/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "447530"
+      }
+    ]
+  },
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text"
+        ],
+        "refs": [
+          "store"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "inherits",
+          "build_identity",
+          "assets.text"
+        ],
+        "refs": [
+          "sukeban",
+          "windows"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "locales.voice",
+          "assets.audio_voice",
+          "assets.subtitles.in_engine_dialogue"
+        ],
+        "refs": [
+          "store",
+          "windows"
+        ],
+        "status": "inference"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "mod_injection"
+        ],
+        "refs": [
+          "windows",
+          "script-patch"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "locales.switching.text"
+        ],
+        "refs": [
+          "language-screen"
+        ],
+        "status": "source_supported"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/447530/?l=english"
+      },
+      {
+        "ref": "windows",
+        "url": "https://steamdb.info/depot/447531/apps/"
+      },
+      {
+        "ref": "sukeban",
+        "url": "https://sukeban.moe/index.php/2022/12/27/daily-va-11-hall-a-2022-20/"
+      },
+      {
+        "ref": "script-patch",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=va11halla&no=983&page=1"
+      },
+      {
+        "ref": "language-screen",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2884335861"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamemaker"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "text": "language_change_screen"
+    },
+    "text": [
+      "en-US",
+      "ja-JP",
+      "zh-Hans"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "non_destructive": false,
+    "requires_repack": false,
+    "strategy": "loose_dialogue_script_replacement",
+    "target_asset": "assets.text.by_text_locale"
+  },
+  "profile_id": "va-11-hall-a-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "VA-11 Hall-A: Cyberpunk Bartender Action",
+    "game_id": "va-11-hall-a",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

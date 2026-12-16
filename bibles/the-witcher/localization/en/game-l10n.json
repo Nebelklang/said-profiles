@@ -1,0 +1,66 @@
+{
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Dandelion"
+      },
+      "evidence": "source_backed",
+      "id": "loc-dandelion-en-game-primary",
+      "kind": "localization_decision",
+      "locale": "en",
+      "localization_line": "en:game-l10n",
+      "observed_channel": "official_game_website",
+      "scope": {
+        "continuities": [
+          "cdpr-games"
+        ],
+        "works": [
+          "witcher-2007"
+        ]
+      },
+      "source": {
+        "source_id": "src-178",
+        "url": "https://www.thewitcher.com/us/en/classics"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:dandelion",
+        "label_en": "Dandelion",
+        "type": "term"
+      },
+      "target": "Dandelion"
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "localization-en-game-l10n",
+    "level": "localization_line",
+    "parents": [
+      "franchise-the-witcher"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "the-witcher",
+      "locale": "en",
+      "localization_line": "en:game-l10n"
+    },
+    "source": {
+      "source_id": "src-178",
+      "url": "https://www.thewitcher.com/us/en/classics"
+    },
+    "status": "candidate"
+  },
+  "localization_line": {
+    "evidence": "inference",
+    "fallback_from_other_lines": false,
+    "id": "en:game-l10n",
+    "locale": "en",
+    "source": {
+      "source_id": "src-178",
+      "url": "https://www.thewitcher.com/us/en/classics"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

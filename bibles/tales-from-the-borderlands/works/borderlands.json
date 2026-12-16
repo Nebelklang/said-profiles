@@ -1,0 +1,238 @@
+{
+  "entries": [
+    {
+      "edition": "edition-borderlands-enhanced",
+      "evidence": "source_backed",
+      "id": "languages-edition-borderlands-enhanced",
+      "kind": "voice_edition",
+      "language_support": {
+        "de-DE": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "en-US": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/729040?l=english"
+      },
+      "status": "confirmed"
+    },
+    {
+      "edition": "edition-borderlands-goty",
+      "evidence": "source_backed",
+      "id": "languages-edition-borderlands-goty",
+      "kind": "voice_edition",
+      "language_support": {
+        "de-DE": {
+          "interface": true
+        }
+      },
+      "metadata_lists_full_audio": false,
+      "metadata_lists_subtitles": false,
+      "source": {
+        "url": "https://steamdb.info/app/8980/info/"
+      },
+      "sources": [
+        {
+          "url": "https://spielestimmen.de/spiele/borderlands/"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "actor": "actor:colleen-clinkenbeard",
+      "evidence": "source_backed",
+      "id": "cast-borderlands-en-us-lilith",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://www.mobygames.com/game/43378/borderlands/credits/ps3/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lilith",
+        "type": "character"
+      },
+      "voice_line": "en-US:game-original"
+    },
+    {
+      "actor": "actor:colleen-clinkenbeard",
+      "evidence": "source_backed",
+      "id": "cast-borderlands-en-us-tannis",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://www.mobygames.com/game/43378/borderlands/credits/ps3/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:tannis",
+        "type": "character"
+      },
+      "voice_line": "en-US:game-original"
+    },
+    {
+      "actor": "actor:david-eddings",
+      "evidence": "source_backed",
+      "id": "cast-borderlands-en-us-claptrap",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://www.mobygames.com/game/43378/borderlands/credits/ps3/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:claptrap",
+        "type": "character"
+      },
+      "voice_line": "en-US:game-original"
+    },
+    {
+      "actor": "actor:oliver-tull",
+      "evidence": "source_backed",
+      "id": "cast-borderlands-en-us-roland",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://www.mobygames.com/game/43378/borderlands/credits/ps3/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:roland",
+        "type": "character"
+      },
+      "voice_line": "en-US:game-original"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-original-borderlands-language-metadata",
+      "kind": "conflict",
+      "review_status": "open",
+      "source": {
+        "url": "https://steamdb.info/app/8980/info/"
+      },
+      "sources": [
+        {
+          "url": "https://spielestimmen.de/spiele/borderlands/"
+        },
+        {
+          "url": "https://store.steampowered.com/app/729040?l=english"
+        }
+      ],
+      "status": "candidate",
+      "text_en": "Legacy Steam metadata lacks a full-audio flag. The German credits record a dub and the Enhanced storefront declares full German audio.",
+      "topic": "Legacy release German audio metadata"
+    },
+    {
+      "actor": "actor:patrick-schroder",
+      "evidence": "source_backed",
+      "id": "cast-borderlands-de-de-claptrap",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://spielestimmen.de/spiele/borderlands/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:claptrap",
+        "type": "character"
+      },
+      "voice_line": "de-DE:game-l10n"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-borderlands",
+    "level": "work",
+    "parents": [
+      "franchise-tales-from-the-borderlands",
+      "continuity-game-canon",
+      "line-mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "borderlands"
+      ]
+    },
+    "source": {
+      "url": "https://ir.take2games.com/static-files/a5873e9d-ce78-42f4-8275-66b96e9fe35b#page=1"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "game-canon"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "edition-borderlands-original",
+        "source": {
+          "url": "https://ir.take2games.com/static-files/a5873e9d-ce78-42f4-8275-66b96e9fe35b#page=1"
+        },
+        "status": "confirmed",
+        "title_en": "Original release",
+        "year": 2009
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-borderlands-goty",
+        "source": {
+          "url": "https://store.steampowered.com/news/posts/?enddate=1287101039&feed=steam_release"
+        },
+        "status": "confirmed",
+        "title_en": "Game of the Year Edition (legacy)",
+        "year": 2010
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-borderlands-enhanced",
+        "platforms": [
+          "Windows",
+          "PS4",
+          "Xbox One"
+        ],
+        "source": {
+          "url": "https://newsroom.2k.com/news/borderlands-game-of-the-year-edition-and-borderlands-the-handsome-collection-ultra-hd-texture-pack-now-available-worldwide"
+        },
+        "status": "confirmed",
+        "title_en": "Borderlands Game of the Year Enhanced",
+        "year": 2019
+      },
+      {
+        "collection": "collection-legendary",
+        "evidence": "source_backed",
+        "id": "edition-borderlands-switch",
+        "source": {
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Borderlands-Legendary-Collection-1748332.html"
+        },
+        "status": "confirmed",
+        "title_en": "Nintendo Switch Game of the Year Edition",
+        "year": 2020
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "tales-from-the-borderlands"
+    ],
+    "id": "borderlands",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_order": 1,
+    "source": {
+      "url": "https://ir.take2games.com/static-files/a5873e9d-ce78-42f4-8275-66b96e9fe35b#page=1"
+    },
+    "status": "confirmed",
+    "title_en": "Borderlands",
+    "year": 2009
+  }
+}

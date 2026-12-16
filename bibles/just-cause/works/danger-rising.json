@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "danger-rising-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "972350",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-danger-rising-steam-972350",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "danger-rising"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/972350/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-danger-rising-steam-972350",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "danger-rising-fact-reason",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "danger-rising"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/972350/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reason",
+        "type": "term"
+      },
+      "text_en": "Rico discovers that the Agency plans to eliminate him."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "danger-rising-fact-team",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "danger-rising"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/972350/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "team",
+        "type": "term"
+      },
+      "text_en": "Tom Sheldon joins Rico for an investigation off the coast of Solis."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "danger-rising",
+    "level": "work",
+    "parents": [
+      "danger-rising-setting",
+      "danger-rising-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/972350/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "danger-rising-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "danger-rising-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/972350/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Just Cause 4: Danger Rising (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "just-cause-4",
+    "franchises": [
+      "just-cause"
+    ],
+    "id": "danger-rising",
+    "lines": [
+      "danger-rising-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/972350/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/972350/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Just Cause 4: Danger Rising",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

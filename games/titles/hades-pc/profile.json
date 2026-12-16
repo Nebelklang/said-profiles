@@ -1,0 +1,380 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h1-faq",
+          "h1-depot"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "fmod-fsb",
+          "paths": [
+            "Content/Audio/FMOD/Build/Desktop/VO.fsb"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h1-layout"
+        ]
+      },
+      "note": "The path identifies portrait animation data. Phoneme and viseme bindings remain unknown.",
+      "paths": [
+        "Content/Game/Animations/PortraitAnimations.sjson"
+      ],
+      "type": "portrait_animation_definitions"
+    },
+    "subtitles": {
+      "addressing": "voice_cue_id",
+      "containers": [
+        {
+          "format": "csv",
+          "locales": [
+            "en",
+            "de"
+          ],
+          "paths": [
+            "Content/Subtitles/en/*.csv",
+            "Content/Subtitles/de/*.csv"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h1-layout",
+          "h1-depot",
+          "h1-csv"
+        ]
+      },
+      "note": "Build the join between runtime dialogue, subtitle IDs and sound cues before editing."
+    },
+    "text": {
+      "addressing": "localized_string_id",
+      "containers": [
+        {
+          "format": "sjson",
+          "locales": [
+            "en"
+          ],
+          "paths": [
+            "Content/Game/Text/en/*.sjson"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h1-layout",
+          "h1-csv"
+        ]
+      },
+      "note": "The English paths are demonstrated by a mod manifest. The filename mapping for non-English text should be derived from the exact depot."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "Content/Movies/*.bik",
+            "Content/Movies/720p/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h1-layout"
+        ]
+      },
+      "note": "The mod manifest establishes movie replacement paths, including UI and animation movies. Embedded audio remains unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h1-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Content/Audio/FMOD/Build/Desktop/VO.fsb",
+      "Content/Subtitles/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "h1-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "1145360"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h1-importer",
+        "h1-layout"
+      ]
+    },
+    "runtime": "Supergiant custom engine"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/zhaoolee/hades/blob/main/hades_dialogue/parsers.py"
+      },
+      {
+        "url": "https://steamdb.info/depot/1145361/"
+      },
+      {
+        "url": "https://www.supergiantgames.com/blog/hades-faq/"
+      },
+      {
+        "url": "https://github.com/SGG-Modding/ModImporter"
+      },
+      {
+        "url": "https://github.com/hongbeans/hades-sett/blob/main/modfile.txt"
+      },
+      {
+        "url": "https://www.supergiantgames.com/blog/hades-welcome-to-hell-update-patch-notes/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1145360/?l=english"
+      }
+    ]
+  },
+  "format_facts": {
+    "hades-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "fmod-fsb",
+              "paths": [
+                "Content/Audio/FMOD/Build/Desktop/VO.fsb"
+              ]
+            },
+            {
+              "format": "voice cue-to-index companion",
+              "paths": [
+                "Content/Audio/FMOD/Build/Desktop/VO.h"
+              ]
+            },
+            {
+              "format": "fmod-studio-bank",
+              "paths": [
+                "Content/Audio/FMOD/Build/Desktop/Sounds.bank"
+              ]
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "fmod-fsb",
+              "paths": [
+                "Content/Audio/FMOD/Build/Desktop/VO.fsb"
+              ]
+            }
+          }
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "SJSON translation table",
+              "paths": [
+                "Content/Game/Text/en/"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Content/Audio/FMOD/Build/Desktop/VO.fsb",
+          "Content/Audio/FMOD/Build/Desktop/VO.h"
+        ]
+      },
+      "sources": [
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://github-wiki-see.page/m/SGG-Modding/Hades-Modding-Wiki/wiki/2.-Development-Environment",
+        "https://github.com/AlexKage69/HadesAudioHelper",
+        "https://store.steampowered.com/app/1145360/Hades/",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html",
+        "https://www.nexusmods.com/hades/mods/88?tab=description"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:fmod",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h1-store",
+        "h1-faq"
+      ]
+    },
+    "independent_text_voice": false,
+    "switching": "options_language",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h1-options",
+          "h1-faq"
+        ]
+      },
+      "independent_text_voice": false,
+      "mechanism": "options_language",
+      "note": "The language option changes text while official voiceover is English."
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "pl",
+      "ja"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h1-importer",
+        "h1-layout"
+      ]
+    },
+    "non_destructive": false,
+    "note": "The importer changes files in the Content tree. Use an isolated copy for the documented text and subtitle replacements.",
+    "paths": [
+      "Content/Mods/"
+    ],
+    "requires_repack": false,
+    "strategy": "modimporter_manifest_on_separate_copy"
+  },
+  "profile_id": "hades-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine"
+    },
+    {
+      "id": "h1-csv",
+      "url": "https://github.com/zhaoolee/hades/blob/main/hades_dialogue/parsers.py"
+    },
+    {
+      "id": "h1-depot",
+      "url": "https://steamdb.info/depot/1145361/"
+    },
+    {
+      "id": "h1-faq",
+      "url": "https://www.supergiantgames.com/blog/hades-faq/"
+    },
+    {
+      "id": "h1-importer",
+      "url": "https://github.com/SGG-Modding/ModImporter"
+    },
+    {
+      "id": "h1-layout",
+      "url": "https://github.com/hongbeans/hades-sett/blob/main/modfile.txt"
+    },
+    {
+      "id": "h1-options",
+      "url": "https://www.supergiantgames.com/blog/hades-welcome-to-hell-update-patch-notes/"
+    },
+    {
+      "id": "h1-store",
+      "url": "https://store.steampowered.com/app/1145360/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Hades",
+    "edition": "Steam Windows 1.0-era retail and recorded content depot",
+    "game_id": "hades",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

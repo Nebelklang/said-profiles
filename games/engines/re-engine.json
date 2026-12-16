@@ -1,0 +1,727 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Resolve event/action/sound references to media source ID and locale. Keep archive identity, virtual path, bank/package resource, language ID and media ID in the inventory.",
+      "codec_candidates": [
+        "Wwise PCM",
+        "Wwise ADPCM variants",
+        "Wwise Vorbis",
+        "WEM Opus"
+      ],
+      "codec_selection": "Read each media header and applicable payload metadata. The file extension identifies a resource family.",
+      "containers": [
+        {
+          "format": "wwise-bnk",
+          "magic": "BKHD",
+          "paths": [
+            "natives/x64/sound/wwise/*.bnk.2.x64*"
+          ],
+          "structure": "HIRC objects describe runtime behavior where present. DIDX maps embedded media IDs to offsets and sizes in DATA."
+        },
+        {
+          "format": "wwise-pck",
+          "magic": "AKPK",
+          "paths": [
+            "natives/x64/sound/wwise/*.pck.3.x64*",
+            "natives/x64/streaming/sound/wwise/*.pck.3.x64*"
+          ],
+          "structure": "Package-local languages and bank, media and optional external tables. Respect entry size and block addressing."
+        },
+        {
+          "format": "re-engine-wwise-sbnk-spck",
+          "paths": [
+            "natives/stm/_chainsaw/sound/wwise/*.sbnk.1.x64*",
+            "natives/stm/_chainsaw/sound/wwise/*.spck.1.x64*",
+            "natives/stm/streaming/_chainsaw/sound/wwise/*.spck.1.x64*"
+          ],
+          "recognized_magics": [
+            "SBNK",
+            "SPCK"
+          ],
+          "structure": "RE Engine variants with title-specific split event/media or streaming relationships."
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "wwise-sdk",
+          "wwiser",
+          "pck-codec",
+          "wwise-wrapper",
+          "wwise-media",
+          "vgmstream",
+          "re4-list",
+          "dmc-list"
+        ]
+      },
+      "media_container": "Wwise Encoded Media (WEM), commonly RIFF/RIFX-family framing"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "reasy",
+          "re4-list",
+          "dmc-list"
+        ]
+      },
+      "resource_candidates": [
+        "MOT",
+        "MOTLIST",
+        "MOTBANK",
+        "phoneme USER resources"
+      ]
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "encoding": "utf-16le",
+          "format": "re-engine-gmsg",
+          "paths": [
+            "natives/x64/message/cutscene*.msg.14",
+            "natives/stm/_chainsaw/message/mes_main_cs/*.msg.22"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "msg-layout",
+          "msg-strings",
+          "re4-list",
+          "dmc-list"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "encoding": "utf-16le",
+          "format": "re-engine-gmsg",
+          "paths": [
+            "natives/x64/message/*.msg.14",
+            "natives/stm/_chainsaw/message/**/*.msg.22"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "msg-layout",
+          "msg-strings",
+          "re4-list",
+          "dmc-list"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "addressing": "Inventory by virtual path, then by container track ID and media time if the payload parses as MOV.",
+      "containers": [
+        {
+          "format": "quicktime-mov",
+          "paths": [
+            "natives/x64/movie/",
+            "natives/x64/streaming/movie/",
+            "natives/stm/_chainsaw/movie/",
+            "natives/stm/streaming/_chainsaw/movie/"
+          ],
+          "resource_suffixes": [
+            ".mov.1",
+            ".mov.1.x64"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "mov-handler",
+          "qt-spec",
+          "re4-list",
+          "dmc-list"
+        ]
+      }
+    }
+  },
+  "engine": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "re4-release",
+        "dmc-release",
+        "re4-sound",
+        "dmc-sound"
+      ]
+    },
+    "family": "re-engine",
+    "middleware": {
+      "audio": "Audiokinetic Wwise"
+    },
+    "runtime": "RE ENGINE"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/seifhassine/REasy"
+        ]
+      },
+      "id": "re-animation",
+      "summary": "MOT and MOTLIST represent animation. TML and DLGTML represent timelines. Facial and dialogue resources can be identified as candidates by their paths. Cue-to-animation bindings require title-level evidence.",
+      "topic": "lip_face"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md",
+          "https://github.com/seifhassine/REasy"
+        ]
+      },
+      "id": "re-movie",
+      "summary": "Versioned MOV names mark movie resources. An archive name or streaming twin leaves the presence and codec of embedded audio unresolved.",
+      "topic": "video"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/seifhassine/REasy",
+          "https://github.com/seifhassine/REasy-Wiki/blob/main/REasy-GUI/RE-Engine-Modding-Terms.md"
+        ]
+      },
+      "format": "re-msg",
+      "id": "re-msg",
+      "summary": "Versioned MSG resources hold localized messages.",
+      "topic": "text"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/kagenocookie/REE-Content-Editor",
+          "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs",
+          "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+        ]
+      },
+      "id": "re-offline-overrides",
+      "summary": "Fluffy Mod Manager documents reversible native-path overrides for supported builds. REE Content Editor can write loose resources or patch PAK output. Resolve loader support and precedence for each exact PC build before use.",
+      "topic": "mod_injection"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md",
+          "https://github.com/seifhassine/REasy-Wiki/blob/main/REasy-GUI/RE-Engine-Modding-Terms.md"
+        ]
+      },
+      "format": "re-pak",
+      "id": "re-pak",
+      "summary": "RE PAK entries use hashed identifiers. Use a public filename catalog matched to the retail build to resolve logical natives paths. Catalog entries can be incomplete or include generated candidates.",
+      "topic": "packaging"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/DD2_STM_Release.list",
+          "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/MHWs_STM_Release.list",
+          "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE4_STM_Release.list",
+          "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE8_STM_Release.list"
+        ]
+      },
+      "id": "re-voice-suffixes",
+      "locale_to_token": {
+        "de": "de",
+        "en": "en",
+        "es-ES": "es",
+        "fr": "fr",
+        "it": "it",
+        "ja": "ja",
+        "pt-BR": "ptbr",
+        "ru": "ru",
+        "zh-Hans": "zhcn"
+      },
+      "summary": "Retail PC catalogs in this batch expose native resource language suffix tokens. Confirm availability against the title and build before resolving a token.",
+      "topic": "asset_addressing"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/bnnm/vgm-tools/blob/master/docs/FORMATS.md",
+          "https://github.com/seifhassine/REasy"
+        ]
+      },
+      "id": "re-wwise-resource",
+      "summary": "RE Wwise audio resource names occur as BNK/PCK or SBNK/SPCK. WEL and WCC may describe event or container relationships where the build exposes them.",
+      "topic": "audio"
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "pak-order",
+          "archive-layout"
+        ]
+      },
+      "id": "stale-patch",
+      "severity": "high",
+      "summary": "A base archive may contain an outdated copy of a path."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "msg-layout",
+          "msg-converter"
+        ]
+      },
+      "id": "msg-identity",
+      "severity": "high",
+      "summary": "A string edit can affect offsets, references and control markup."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "wwiser",
+          "wwise-media",
+          "vgmstream"
+        ]
+      },
+      "id": "wwise-prefetch",
+      "severity": "high",
+      "summary": "A bank can contain a prefix of a separately streamed sound."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "mov-handler",
+          "qt-spec",
+          "ffmpeg"
+        ]
+      },
+      "id": "movie-track-assumptions",
+      "severity": "high",
+      "summary": "The suffix and container allow multiple track layouts and give no title-level codec guarantee."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "re4-language",
+        "dmc-faq",
+        "dmc-options",
+        "wwise-sdk",
+        "msg-layout"
+      ]
+    },
+    "mechanism": "title_specific",
+    "text": "Title display/subtitle settings select localized GMSG text.",
+    "voice": "Title voice settings select Wwise voice resources. The middleware has a current-language API, and the engine's exact integration is title-specific."
+  },
+  "mod_injection": {
+    "archive_lookup": {
+      "base_and_updates": "Numbered main patches take priority over the base for duplicate resources in both modeled titles. Mount order and lookup order are distinct.",
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "pak-order",
+          "archive-layout",
+          "dmc-translation"
+        ]
+      },
+      "other_archives": "DLC bands, reader admission, and loose-file priority depend on the title/build and load route."
+    },
+    "community_loaders": [
+      "Fluffy Mod Manager",
+      "REFramework"
+    ],
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "content-editor",
+        "archive-layout",
+        "fluffy",
+        "reframework"
+      ]
+    },
+    "non_destructive": true,
+    "repack_by_route": {
+      "loose_natives_overlay": false,
+      "separate_patch_pak": true
+    },
+    "strategy": "loose_natives_overlay_or_separate_patch_pak"
+  },
+  "packaging": {
+    "addressing": "Two 32-bit Murmur3 hashes of the complete lowercase and uppercase virtual paths. Resolve known hashes with a title/platform path dictionary and keep unresolved hashes in the inventory.",
+    "entry_structure": "Versioned archive header and entry table. Entries supply stored and decoded sizes, offsets and storage mode. The public parser supports uncompressed, Deflate and Zstandard data.",
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "pak-reader",
+        "pak-hash",
+        "pak-tool",
+        "archive-layout",
+        "re4-list",
+        "dmc-list"
+      ]
+    },
+    "format": "re-engine-pak",
+    "magic": "KPKA",
+    "optional_paths": [
+      "dlc/*.pak"
+    ],
+    "paths": [
+      "re_chunk_000.pak",
+      "re_chunk_000.pak.patch_*.pak"
+    ],
+    "virtual_platform_roots": [
+      "natives/x64/",
+      "natives/stm/"
+    ]
+  },
+  "profile_id": "re-engine",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "reasy",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "reasy",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "reasy",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Tool support exists for rebuilding supported banks/packages. No equivalent structure and playback receipt for this build.",
+        "source": [
+          "reasy",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "reasy",
+          "wwise-media"
+        ],
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "reasy"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "reasy"
+        ],
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "pak-reader",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "pak-reader",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "pak-reader",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Patch-writer support exists. Equivalent archive structure and lookup in the target executable remain untested.",
+        "source": [
+          "pak-reader",
+          "content-editor"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "pak-reader",
+          "content-editor"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "The converter can serialize edited tables. No structural comparison and runtime receipt for the target build.",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "msg-converter"
+        ],
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "mov-handler",
+          "ffmpeg"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "archive-layout",
+      "url": "https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files"
+    },
+    {
+      "id": "content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "dmc-faq",
+      "url": "https://steamcommunity.com/app/601150/discussions/0/1839063537789550470/"
+    },
+    {
+      "id": "dmc-options",
+      "url": "https://dmc-gh.com/dmc5/data/options.html"
+    },
+    {
+      "id": "dmc-release",
+      "url": "https://www.capcom.co.jp/ir/english/news/html/e191219.html"
+    },
+    {
+      "id": "dmc-sound",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/dmc5_profile.py#L24"
+    },
+    {
+      "id": "dmc-translation",
+      "url": "https://tomeocam.vn/game/devil-may-cry-5/"
+    },
+    {
+      "id": "ffmpeg",
+      "url": "https://ffmpeg.org/ffprobe.html"
+    },
+    {
+      "id": "fluffy",
+      "url": "https://www.fluffyquack.com/"
+    },
+    {
+      "id": "mov-handler",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/mov/mov_handler.py#L10"
+    },
+    {
+      "id": "msg-converter",
+      "url": "https://github.com/dtlnor/REMSG_Converter"
+    },
+    {
+      "id": "msg-layout",
+      "url": "https://github.com/dtlnor/REMSG_Converter/blob/4289554cd0bdd8eba8c61fa0addbcbe9726a7c0f/src/REMSG.py"
+    },
+    {
+      "id": "msg-strings",
+      "url": "https://github.com/dtlnor/REMSG_Converter/blob/4289554cd0bdd8eba8c61fa0addbcbe9726a7c0f/src/REWString.py#L67"
+    },
+    {
+      "id": "pak-hash",
+      "url": "https://github.com/kagenocookie/RE-Engine-Lib/blob/9fe1901968d6b2aff91c6ef34ac2a3b7af714cff/REE-Lib/Common/MurMur3HashUtils.cs#L52"
+    },
+    {
+      "id": "pak-order",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/pak/resolution.py#L60"
+    },
+    {
+      "id": "pak-reader",
+      "url": "https://github.com/kagenocookie/RE-Engine-Lib/blob/9fe1901968d6b2aff91c6ef34ac2a3b7af714cff/REE-Lib/Pak/PakFile.cs"
+    },
+    {
+      "id": "pak-tool",
+      "url": "https://github.com/Ekey/REE.PAK.Tool"
+    },
+    {
+      "id": "pck-codec",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/pck_codec.py"
+    },
+    {
+      "id": "qt-spec",
+      "url": "https://developer.apple.com/documentation/quicktime-file-format"
+    },
+    {
+      "id": "re4-language",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/8165767404572-Resident-Evil-4-2023-Supported-languages"
+    },
+    {
+      "id": "re4-release",
+      "url": "https://www.capcom.co.jp/ir/english/news/html/e230329.html"
+    },
+    {
+      "id": "re4-sound",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/re4_profile.py#L14"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "reframework",
+      "url": "https://github.com/praydog/REFramework"
+    },
+    {
+      "id": "vgmstream",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/wwise.c"
+    },
+    {
+      "id": "wwise-media",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/sound_media.py"
+    },
+    {
+      "id": "wwise-wrapper",
+      "url": "https://github.com/seifhassine/REasy/blob/fb824f2d99526bbf293093fb35217d2a9045e712/file_handlers/sound/sound_handler.py#L16"
+    },
+    {
+      "id": "wwiser",
+      "url": "https://github.com/bnnm/wwiser/blob/master/doc/WWISER.md"
+    }
+  ]
+}

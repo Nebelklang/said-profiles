@@ -1,0 +1,169 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-cs1",
+          "trCSVoice"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-cs1",
+        "launch-cs1"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ed8.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "538680"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Older releases predate XSEED's Japanese voice PC update."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trCSVoice"
+        ]
+      },
+      "id": "pre-dual-audio-pc-builds",
+      "platform_group": "pc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trSen"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/538680/?l=english"
+      },
+      {
+        "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+      },
+      {
+        "url": "https://www.xseedgames.com/2018/11/05/xseed-games-delivers-a-legendary-update-for-the-legend-of-heroes-trails-of-cold-steel-1-2-on-pc/"
+      },
+      {
+        "url": "https://steamdb.info/app/538680/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trCSVoice"
+      ]
+    },
+    "independent_text_voice": true,
+    "mechanism": "PC launcher configuration voice-language selection"
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-cs1"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "ja"
+    ],
+    "switching": "PC launcher configuration voice-language selection",
+    "text": [
+      "en",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "trails-of-cold-steel-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-cs1",
+      "url": "https://steamdb.info/app/538680/config/"
+    },
+    {
+      "id": "steam-cs1",
+      "url": "https://store.steampowered.com/app/538680/?l=english"
+    },
+    {
+      "id": "trCSVoice",
+      "url": "https://www.xseedgames.com/2018/11/05/xseed-games-delivers-a-legendary-update-for-the-legend-of-heroes-trails-of-cold-steel-1-2-on-pc/"
+    },
+    {
+      "id": "trSen",
+      "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+    }
+  ],
+  "title": {
+    "display_name": "Trails of Cold Steel",
+    "game_id": "trails-of-cold-steel",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "rush-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "579490",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-rush-steam-579490",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "rush"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/579490/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-rush-steam-579490",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "rush-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "rush"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/579490/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The crossover draws on six Pixar films including Up and Finding Dory."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "rush-fact-tasks",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "rush"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/rush-ein-disneypixar-abenteuer/9p3pl76n0kwz"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tasks",
+        "type": "term"
+      },
+      "text_en": "Players cooperate with film characters to solve puzzles and uncover secrets."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "rush",
+    "level": "work",
+    "parents": [
+      "rush-setting",
+      "rush-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/579490/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "rush-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "rush-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/579490/"
+        },
+        "status": "confirmed",
+        "title_en": "RUSH: A Disney Pixar Adventure (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "pixar-rush"
+    ],
+    "id": "rush",
+    "lines": [
+      "rush-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/579490/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/579490/"
+    },
+    "status": "confirmed",
+    "title_en": "RUSH: A Disney Pixar Adventure",
+    "year": 2018
+  }
+}

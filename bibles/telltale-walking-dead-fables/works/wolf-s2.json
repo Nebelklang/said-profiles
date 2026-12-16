@@ -1,0 +1,189 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "voice-wolf-s2-en",
+      "kind": "voice_edition",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "recording_channel": "game_voice",
+      "release_state": "announced",
+      "source": {
+        "url": "https://store.steampowered.com/app/1884870/The_Wolf_Among_Us_2?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:wolf-s2",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:adam-harrington",
+      "credit_state": "announced",
+      "evidence": "source_backed",
+      "id": "cast-bigby-wolf-s2-adam-harrington",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "source": {
+        "url": "https://www.telltale.com/wolf-2-press-release/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:bigby",
+        "type": "character"
+      },
+      "voice_edition": "voice-wolf-s2-en"
+    },
+    {
+      "actor": "actor:erin-yvette",
+      "credit_state": "announced",
+      "evidence": "source_backed",
+      "id": "cast-snow-white-wolf-s2-erin-yvette",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "source": {
+        "url": "https://www.telltale.com/wolf-2-press-release/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:snow-white",
+        "type": "character"
+      },
+      "voice_edition": "voice-wolf-s2-en"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-oz-gang",
+      "kind": "term",
+      "source": {
+        "url": "https://telltale.com/games/the-wolf-among-us-2"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:oz-gang",
+        "label_en": "Oz Gang",
+        "type": "concept"
+      },
+      "term_type": "organization"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-wolf2-advertised-interval",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://telltale.com/news/the-big-bad-wolf-returns/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:wolf-s2",
+        "type": "work"
+      },
+      "text_en": "The June 2026 announcement places the sequel five months after the original."
+    },
+    {
+      "conflict_type": "prerelease_revision",
+      "evidence": "source_backed",
+      "id": "conflict-wolf2-interval",
+      "kind": "conflict",
+      "related": [
+        "work:wolf-s1"
+      ],
+      "review_status": "open",
+      "source": {
+        "url": "https://telltale.com/news/the-big-bad-wolf-returns/"
+      },
+      "sources": [
+        {
+          "url": "https://www.gamespot.com/articles/here-are-some-new-details-on-the-wolf-among-us-2/1100-6499225/"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "work:wolf-s2",
+        "type": "work"
+      },
+      "text_en": "Earlier coverage cites six months after the original, while Telltale's 2026 announcement cites five."
+    },
+    {
+      "conflict_type": "branch_transfer",
+      "evidence": "inference",
+      "id": "conflict-wolf2-edition-choice",
+      "kind": "conflict",
+      "related": [
+        "edition:wolf-remastered-2026"
+      ],
+      "review_status": "open",
+      "source": {
+        "url": "https://www.telltale.com/news/the-big-bad-wolf-is-back/"
+      },
+      "sources": [
+        {
+          "url": "https://telltale.com/news/the-big-bad-wolf-returns/"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "work:wolf-s2",
+        "type": "work"
+      },
+      "text_en": "The remaster announcement allows an imported choice set or a selected backstory. The public list of individual carry-forward choices is incomplete."
+    }
+  ],
+  "layer": {
+    "id": "work-wolf-s2",
+    "level": "work",
+    "parents": [
+      "fables-game-canon",
+      "fables-telltale-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "wolf-s2"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "fables-game-canon"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "field_evidence": {
+      "planned_release_year": {
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://telltale.com/news/the-big-bad-wolf-returns/"
+        },
+        "status": "confirmed"
+      },
+      "release_state": {
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://store.steampowered.com/app/1884870/The_Wolf_Among_Us_2?l=german"
+        },
+        "status": "confirmed"
+      }
+    },
+    "franchises": [
+      "telltale-walking-dead-fables"
+    ],
+    "id": "wolf-s2",
+    "lines": [
+      "fables-telltale-games"
+    ],
+    "medium": "game",
+    "planned_release_year": 2027,
+    "property": "fables",
+    "release_order": 17,
+    "release_state": "unreleased",
+    "source": {
+      "url": "https://telltale.com/news/the-big-bad-wolf-returns/"
+    },
+    "status": "confirmed",
+    "title_en": "The Wolf Among Us 2"
+  }
+}

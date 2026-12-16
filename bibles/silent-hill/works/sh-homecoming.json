@@ -1,0 +1,240 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:sh-homecoming-en",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "sh-homecoming"
+      },
+      "scope": {
+        "continuities": [
+          "games-core"
+        ]
+      },
+      "source": {
+        "url": "https://www.silenthillmemories.net/sh5/credits_en.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition:sh-homecoming-en",
+        "label_en": "Original English voice track",
+        "type": "voice_edition"
+      },
+      "text_en": "A distinct voice-performance edition used to scope casting.",
+      "voice_edition": {
+        "edition_label_en": "Original English voice track",
+        "locale": "en",
+        "work": "sh-homecoming"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice_cast:alex-shepherd-sh-homecoming-en-brian-bloom",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "sh-homecoming"
+      },
+      "scope": {
+        "continuities": [
+          "games-core"
+        ]
+      },
+      "source": {
+        "url": "https://www.silenthillmemories.net/sh5/credits_en.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_cast:alex-shepherd-sh-homecoming-en-brian-bloom",
+        "type": "voice_cast"
+      },
+      "text_en": "Public role credit for this specific performance edition.",
+      "voice_cast": {
+        "actor_id": "actor:brian-bloom",
+        "character_id": "character:alex-shepherd",
+        "credit_basis": "credits_transcription",
+        "locale": "en",
+        "localization_line": "en:game-voice",
+        "voice_edition": "voice-edition:sh-homecoming-en",
+        "work": "sh-homecoming"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-shepherds-glen",
+      "kind": "world_fact",
+      "scope": {
+        "continuities": [
+          "games-core"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/19000/Silent_Hill_Homecoming/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:shepherds-glen",
+        "label_en": "Shepherd's Glen",
+        "type": "place"
+      },
+      "text_en": "Alex Shepherd returns here while investigating his brother's disappearance."
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "layer-sh-homecoming",
+    "level": "work",
+    "parents": [
+      "franchise-silent-hill",
+      "games-core",
+      "mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "silent-hill",
+      "works": [
+        "sh-homecoming"
+      ]
+    },
+    "source": {
+      "url": "https://www.konami.com/games/eu/en/products/shhc/"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "games-core"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.konami.com/games/eu/en/products/shhc/"
+      },
+      "status": "candidate",
+      "text_en": "Editorial isolation or grouping for source-scoped localization; it is not an official declaration of canon."
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "edition-homecoming-console",
+        "platforms": [
+          "PlayStation 3",
+          "Xbox 360"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
+        },
+        "status": "candidate",
+        "title_en": "PlayStation 3 and Xbox 360 release",
+        "work_status": "released",
+        "year": 2008
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-homecoming-windows",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
+        },
+        "status": "candidate",
+        "title_en": "Windows original release",
+        "work_status": "released",
+        "year": 2008
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-homecoming-europe",
+        "platforms": [
+          "PlayStation 3",
+          "Xbox 360"
+        ],
+        "source": {
+          "url": "https://www.konami.com/games/eu/en/products/shhc/"
+        },
+        "status": "confirmed",
+        "title_en": "European console release",
+        "work_status": "released",
+        "year": 2009
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-homecoming-steam",
+        "platforms": [
+          "Windows"
+        ],
+        "release_date": "2009-03-02",
+        "source": {
+          "url": "https://store.steampowered.com/app/19000/Silent_Hill_Homecoming/"
+        },
+        "status": "confirmed",
+        "title_en": "Steam edition",
+        "work_status": "released",
+        "year": 2009
+      }
+    ],
+    "evidence": "source_backed",
+    "field_evidence": [
+      {
+        "evidence": "source_backed",
+        "fields": [
+          "year",
+          "release_date"
+        ],
+        "source": {
+          "url": "https://www.silenthillmemories.net/lore/releases_en.htm"
+        },
+        "status": "candidate"
+      },
+      {
+        "evidence": "source_backed",
+        "fields": [
+          "text_en"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/19000/Silent_Hill_Homecoming/"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "franchises": [
+      "silent-hill"
+    ],
+    "id": "sh-homecoming",
+    "line_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.konami.com/games/eu/en/products/shhc/"
+      },
+      "status": "candidate",
+      "text_en": "Product lines organize the catalogue and are not an assertion of shared fictional canon."
+    },
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_date": "2008-09-30",
+    "release_order_basis": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.konami.com/games/eu/en/products/shhc/"
+      },
+      "status": "candidate",
+      "text_en": "Derived from the cited publication dates within the known-year catalogue; overlapping date precision yields bounds instead of an invented rank."
+    },
+    "release_order_bounds": {
+      "earliest": 26,
+      "latest": 27
+    },
+    "source": {
+      "url": "https://www.konami.com/games/eu/en/products/shhc/"
+    },
+    "status": "confirmed",
+    "text_en": "Alex Shepherd investigates his brother's disappearance and the troubles of Shepherd's Glen.",
+    "title_en": "Silent Hill: Homecoming",
+    "work_status": "released",
+    "year": 2008
+  }
+}

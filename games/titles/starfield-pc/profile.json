@@ -1,0 +1,471 @@
+{
+  "assets": {
+    "audio_voice": {
+      "additional_depot_evidence": {
+        "evidence": {
+          "claim_type": "inference",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "sf_dmx",
+            "sf_des"
+          ]
+        },
+        "matching_path_set_locale": "es-ES",
+        "steam_depot": 1716746,
+        "steam_locale": "es-419"
+      },
+      "archive_format": "ba2",
+      "authoring_runtime_path": "Data/Sound/Voice/<plugin filename>/<VoiceType>/<Voice Filename ID>.wem",
+      "engine_finding_ref": "wwise-encoded-media",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_base",
+          "sf_depots",
+          "sf_ckvoice",
+          "sf_wwise"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sf_dde"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_de01.ba2",
+            "Data/Starfield - Voices_de02.ba2",
+            "Data/Starfield - Voices_de_Patch.ba2"
+          ],
+          "steam_depot": 1716743
+        },
+        "en-US": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sf_base"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices01.ba2",
+            "Data/Starfield - Voices02.ba2",
+            "Data/Starfield - VoicesPatch.ba2"
+          ],
+          "steam_depot": 1716742
+        },
+        "es-ES": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sf_des"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_es01.ba2",
+            "Data/Starfield - Voices_es02.ba2",
+            "Data/Starfield - Voices_es_Patch.ba2"
+          ],
+          "steam_depot": 1716747
+        },
+        "fr-FR": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sf_dfr"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_fr01.ba2",
+            "Data/Starfield - Voices_fr02.ba2",
+            "Data/Starfield - Voices_fr_Patch.ba2"
+          ],
+          "steam_depot": 1716745
+        },
+        "ja-JP": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "sf_ja"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_ja01.ba2",
+            "Data/Starfield - Voices_ja02.ba2",
+            "Data/Starfield - Voices_ja_Patch.ba2"
+          ],
+          "steam_depot": 1716744
+        }
+      }
+    },
+    "lip_face_data": {
+      "authoring_input_directory": "Data/Sound/Voice/<plugin filename>/<VoiceType>/",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_ckface",
+          "sf_ck_menu"
+        ]
+      },
+      "format": "ffxanim",
+      "note": "The Creation Kit FaceFX compiler generates facial animation from the response's matching WAV and facial rig. Retail placement remains unresolved."
+    },
+    "subtitles": {
+      "authoring_field": "Response Text",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_cktext"
+        ]
+      },
+      "note": "Quest dialogue export retains context such as speaker and voice type. Appearance order cannot be recovered from string ID order alone.",
+      "same_container_as": "text"
+    },
+    "text": {
+      "authoring_output_directory": "Data/Strings/",
+      "containers": [
+        {
+          "format": "ba2",
+          "paths": [
+            "Data/Starfield - Localization.ba2"
+          ],
+          "role": "base game localization package"
+        },
+        {
+          "format": "ba2",
+          "paths": [
+            "Data/Starfield - Interface.ba2"
+          ],
+          "role": "interface archive"
+        },
+        {
+          "format": "esm",
+          "paths": [
+            "Data/Starfield.esm"
+          ],
+          "role": "base records"
+        }
+      ],
+      "engine_finding_ref": "creation-localized-plugin-strings",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_base",
+          "sf_cktext"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "Data/video/*.bk2"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_base"
+        ]
+      },
+      "note": "The base depot lists logo, vision and ending movies. Embedded speech and audio tracks require a media inventory."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "sf_exe",
+        "sf_base",
+        "sf_store"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Starfield.exe",
+      "Data/Starfield.esm",
+      "Data/Starfield - Localization.ba2"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1716740"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "asset_paths": null,
+      "differences": {
+        "note": "The base game does not establish expansion voice delivery. Steam lists separate locale depots for Shattered Space and Terran Armada."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_depots"
+        ]
+      },
+      "id": "steam-expansions"
+    },
+    {
+      "differences": {
+        "note": "Bethesda documents console system language selection. The documented Xbox WEM output is a separate authoring target."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_locale",
+          "sf_ckvoice"
+        ]
+      },
+      "id": "console-ports"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1716742/"
+      },
+      {
+        "url": "https://starfield.creationkit.bethesda.net/Creation_Kit_Menu"
+      },
+      {
+        "url": "https://starfield.creationkit.bethesda.net/FaceFX"
+      },
+      {
+        "url": "https://starfield.creationkit.bethesda.net/Creation_Localization_Process"
+      },
+      {
+        "url": "https://starfield.creationkit.bethesda.net/Voice_Over"
+      },
+      {
+        "url": "https://steamdb.info/depot/1716743/"
+      },
+      {
+        "url": "https://steamdb.info/app/1716740/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1716747/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1716745/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1716746/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1716741/apps/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1716744/manifests/"
+      },
+      {
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/60444/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1716740/?l=english"
+      },
+      {
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/61068/"
+      },
+      {
+        "url": "https://starfield.creationkit.bethesda.net/Wwise_and_Audiokinetic_Setup"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:creation",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "sf_ckvoice"
+        ]
+      },
+      "id": "exact-owner-plugin-filename",
+      "severity": "high",
+      "summary": "Voice lookup follows the plugin filename including its extension."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "sf_store",
+        "sf_locale",
+        "sf_switch",
+        "sf_depots",
+        "sf_dmx",
+        "sf_des"
+      ]
+    },
+    "independent_text_voice": true,
+    "locale_identifier_standard": "BCP 47",
+    "note": "The Latin American Spanish and Spain Spanish depots list the same voice BA2 paths and sizes. The publicly documented menu options and a distinct Latin American Spanish dub remain unresolved.",
+    "switching": "Set menu and text language in Steam. In-game Settings > Audio > Voice Language is available for supported language combinations with the necessary files installed.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "it-IT",
+      "de-DE",
+      "es-ES",
+      "ja-JP",
+      "pl-PL",
+      "pt-BR",
+      "zh-Hans"
+    ],
+    "unconfirmed_available_text_locales": [
+      "es-419"
+    ],
+    "unconfirmed_available_voice_locales": [
+      "es-419"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "es-ES",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "sf_cktext",
+        "sf_ckvoice",
+        "sf_ck_menu"
+      ]
+    },
+    "note": "Use a separate localized plugin, its strings and matching voice assets. Creation Kit documents local archive creation and loading the Creation in-game for validation.",
+    "requires_repack": null,
+    "strategy": "creation_kit_localized_plugin_and_owned_asset_archive"
+  },
+  "profile_id": "starfield-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "sf_base",
+      "url": "https://steamdb.info/depot/1716742/"
+    },
+    {
+      "id": "sf_ck_menu",
+      "url": "https://starfield.creationkit.bethesda.net/Creation_Kit_Menu"
+    },
+    {
+      "id": "sf_ckface",
+      "url": "https://starfield.creationkit.bethesda.net/FaceFX"
+    },
+    {
+      "id": "sf_cktext",
+      "url": "https://starfield.creationkit.bethesda.net/Creation_Localization_Process"
+    },
+    {
+      "id": "sf_ckvoice",
+      "url": "https://starfield.creationkit.bethesda.net/Voice_Over"
+    },
+    {
+      "id": "sf_dde",
+      "url": "https://steamdb.info/depot/1716743/"
+    },
+    {
+      "id": "sf_depots",
+      "url": "https://steamdb.info/app/1716740/depots/"
+    },
+    {
+      "id": "sf_des",
+      "url": "https://steamdb.info/depot/1716747/"
+    },
+    {
+      "id": "sf_dfr",
+      "url": "https://steamdb.info/depot/1716745/"
+    },
+    {
+      "id": "sf_dmx",
+      "url": "https://steamdb.info/depot/1716746/"
+    },
+    {
+      "id": "sf_exe",
+      "url": "https://steamdb.info/depot/1716741/apps/"
+    },
+    {
+      "id": "sf_ja",
+      "url": "https://steamdb.info/depot/1716744/manifests/"
+    },
+    {
+      "id": "sf_locale",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/60444/"
+    },
+    {
+      "id": "sf_store",
+      "url": "https://store.steampowered.com/app/1716740/?l=english"
+    },
+    {
+      "id": "sf_switch",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/61068/"
+    },
+    {
+      "id": "sf_wwise",
+      "url": "https://starfield.creationkit.bethesda.net/Wwise_and_Audiokinetic_Setup"
+    }
+  ],
+  "title": {
+    "display_name": "Starfield",
+    "game_id": "starfield",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "vanquish-pc-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "460810",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-vanquish-pc-steam-460810",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "vanquish-pc"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/460810/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-vanquish-pc-steam-460810",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vanquish-pc-fact-shortage",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "vanquish-pc"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/vanquish/9N15CB2JX4VZ"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "shortage",
+        "type": "term"
+      },
+      "text_en": "Resource shortages on Earth make the solar colony important."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vanquish-pc-fact-occupation",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "vanquish-pc"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/vanquish/9N15CB2JX4VZ"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "occupation",
+        "type": "term"
+      },
+      "text_en": "Mutineers take control of Providence."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vanquish-pc-fact-mission",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "vanquish-pc"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/vanquish/9N15CB2JX4VZ"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mission",
+        "type": "term"
+      },
+      "text_en": "Sam Gideon enters the colony as a DARPA operative."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "vanquish-pc",
+    "level": "work",
+    "parents": [
+      "vanquish-pc-setting",
+      "vanquish-pc-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/460810/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "vanquish-pc-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "vanquish-pc-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/460810/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Vanquish (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "vanquish"
+    ],
+    "id": "vanquish-pc",
+    "lines": [
+      "vanquish-pc-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.sega.jp/game/detail/vanquish/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/460810/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Vanquish",
+    "year": 2017
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "video_delivery",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "hdr-transfer",
+        "scope": "BT.2100 transfer functions",
+        "sources": [
+          "https://www.itu.int/rec/R-REC-BT.2100-3-202502-I/en"
+        ],
+        "value": {
+          "check_alongside": [
+            "primaries",
+            "matrix",
+            "range",
+            "bit depth"
+          ],
+          "transfers": [
+            "PQ",
+            "HLG"
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "hdr10plus-scenes",
+        "scope": "Dynamic HDR metadata",
+        "sources": [
+          "https://hdr10plus.org/wp-content/uploads/2023/11/HDR10_WhitePaper.pdf"
+        ],
+        "value": {
+          "static_and_dynamic_metadata_separate": true
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "dolby-vision-profile",
+        "scope": "Dolby Vision profile signalling",
+        "sources": [
+          "https://ott.dolby.com/OnDelKits/Dolby_Vision_Online_Delivery_Kit/v1/Documentation/Specs/Visio_Profiles/help_files/topics/c_dovi_profiles_public.html",
+          "https://mp4ra.org/registered-types/boxes"
+        ],
+        "value": {
+          "inspect": [
+            "codec sample entry",
+            "configuration record",
+            "profile and compatibility identifier",
+            "frame metadata and enhancement layer indication"
+          ],
+          "limit": "Track tags alone leave per-frame signalling and presentation unverified."
+        }
+      }
+    ]
+  },
+  "file_extensions": [],
+  "format_id": "hdr-video-signalling",
+  "name": "HDR transfer and metadata preservation",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://www.itu.int/rec/R-REC-BT.2100-3-202502-I/en",
+    "https://hdr10plus.org/wp-content/uploads/2023/11/HDR10_WhitePaper.pdf",
+    "https://ott.dolby.com/OnDelKits/Dolby_Vision_Online_Delivery_Kit/v1/Documentation/Specs/Visio_Profiles/help_files/topics/c_dovi_profiles_public.html",
+    "https://mp4ra.org/registered-types/boxes"
+  ]
+}

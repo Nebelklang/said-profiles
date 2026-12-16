@@ -1,0 +1,951 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "integer_quantity",
+        "examples": [
+          {
+            "spoken": "zero",
+            "written": "0"
+          },
+          {
+            "spoken": "uno",
+            "written": "1"
+          },
+          {
+            "spoken": "ventuno",
+            "written": "21"
+          },
+          {
+            "spoken": "ventotto",
+            "written": "28"
+          },
+          {
+            "spoken": "quarantatré",
+            "written": "43"
+          },
+          {
+            "spoken": "mille",
+            "written": "1000"
+          },
+          {
+            "spoken": "duemila",
+            "written": "2000"
+          },
+          {
+            "spoken": "due milioni e trecentomila",
+            "written": "2300000"
+          }
+        ],
+        "operation": "spell_cardinal",
+        "parameters": {
+          "agreement": {
+            "feminine_one": "una",
+            "masculine_marked_one": "uno",
+            "masculine_one": "un",
+            "standalone_one": "uno"
+          },
+          "million_exact_before_noun": "di"
+        }
+      },
+      "id": "it-pron-numbers-cardinal",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/numerali_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "it-IT_number_with_three_digit_groups",
+        "examples": [
+          {
+            "spoken": "milleduecentocinquanta",
+            "written": "1.250"
+          },
+          {
+            "spoken": "due milioni e trecentomila",
+            "written": "2.300.000"
+          }
+        ],
+        "operation": "strip_grouping_then_cardinal",
+        "parameters": {
+          "group_separator": "."
+        }
+      },
+      "id": "it-pron-numbers-grouped-cardinal",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/verify/numbers/it.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "numeric_quantity_with_decimal_comma",
+        "examples": [
+          {
+            "spoken": "uno virgola zero cinque",
+            "written": "1,05"
+          },
+          {
+            "spoken": "zero virgola cinque zero",
+            "written": "0,50"
+          }
+        ],
+        "operation": "cardinal_then_marker_then_fraction_digits",
+        "parameters": {
+          "marker": "virgola",
+          "separator": ","
+        }
+      },
+      "id": "it-pron-numbers-decimal",
+      "source": {
+        "url": "https://docs.italia.it/italia/designers-italia/writing-toolkit/it/bozza/suggerimenti-di-scrittura/numeri-e-date.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "signed_quantity",
+        "examples": [
+          {
+            "spoken": "meno due virgola cinque",
+            "written": "−2,5"
+          },
+          {
+            "spoken": "più dodici",
+            "written": "+12"
+          }
+        ],
+        "operation": "prefix_then_normalize_magnitude",
+        "parameters": {
+          "sign_map": {
+            "+": "più",
+            "-": "meno",
+            "−": "meno"
+          }
+        }
+      },
+      "id": "it-pron-numbers-signed",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/simboli-matematici_%28La-grammatica-italiana%29/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "ordinal_marker_and_agreement",
+        "examples": [
+          {
+            "spoken": "primo",
+            "written": "1º"
+          },
+          {
+            "spoken": "prima",
+            "written": "1ª"
+          },
+          {
+            "spoken": "ventitreesima",
+            "written": "23ª"
+          },
+          {
+            "spoken": "centotreesimo",
+            "written": "103º"
+          }
+        ],
+        "operation": "spell_gendered_ordinal",
+        "parameters": {
+          "lexical_ordinals_through": 10,
+          "markers": {
+            "feminine_singular": [
+              "ª"
+            ],
+            "masculine_singular": [
+              "º",
+              "°"
+            ]
+          }
+        }
+      },
+      "id": "it-pron-numbers-ordinal",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/numerali_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "partitive_fraction",
+        "examples": [
+          {
+            "spoken": "un mezzo",
+            "written": "1/2"
+          },
+          {
+            "spoken": "due terzi",
+            "written": "2/3"
+          },
+          {
+            "spoken": "sette dodicesimi",
+            "written": "7/12"
+          }
+        ],
+        "operation": "cardinal_numerator_then_denominator",
+        "parameters": {
+          "denominator_min": 2
+        }
+      },
+      "id": "it-pron-numbers-fraction",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/numerali-prontuario_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "written_date_with_month_name",
+        "examples": [
+          {
+            "spoken": "primo maggio duemilaventicinque",
+            "written": "1° maggio 2025"
+          },
+          {
+            "spoken": "otto dicembre duemilaventisei",
+            "written": "8 dicembre 2026"
+          }
+        ],
+        "operation": "day_then_month_then_cardinal_year",
+        "parameters": {
+          "day_one": "primo",
+          "months": [
+            "gennaio",
+            "febbraio",
+            "marzo",
+            "aprile",
+            "maggio",
+            "giugno",
+            "luglio",
+            "agosto",
+            "settembre",
+            "ottobre",
+            "novembre",
+            "dicembre"
+          ]
+        }
+      },
+      "id": "it-pron-numbers-date-named",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/date-prontuario_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "validated_date_with_explicit_format",
+        "examples": [
+          {
+            "spoken": "primo dicembre duemilaventisei",
+            "written": "01/12/2026"
+          },
+          {
+            "spoken": "otto dicembre duemilaventisei",
+            "written": "2026-12-08"
+          }
+        ],
+        "operation": "normalize_to_named_date",
+        "parameters": {
+          "formats": [
+            "d/M/yyyy",
+            "dd/MM/yyyy",
+            "yyyy-MM-dd"
+          ]
+        }
+      },
+      "id": "it-pron-numbers-date-numeric",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/date-prontuario_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "clock_time_at_zero_minutes",
+        "examples": [
+          {
+            "context": "lexical_noon_or_midnight",
+            "spoken": "mezzanotte",
+            "written": "00:00"
+          },
+          {
+            "spoken": "l'una",
+            "written": "01:00"
+          },
+          {
+            "context": "lexical_noon_or_midnight",
+            "spoken": "mezzogiorno",
+            "written": "12:00"
+          },
+          {
+            "spoken": "le diciannove",
+            "written": "19:00"
+          }
+        ],
+        "operation": "cardinal_hour_and_context_article",
+        "parameters": {
+          "adposition_example": {
+            "spoken": "all'una",
+            "written": "alle 01:00"
+          },
+          "when_cued": {
+            "midnight": "mezzanotte",
+            "noon": "mezzogiorno"
+          }
+        }
+      },
+      "id": "it-pron-numbers-clock-exact",
+      "source": {
+        "url": "https://docs.italia.it/italia/designers-italia/writing-toolkit/it/bozza/suggerimenti-di-scrittura/numeri-e-date.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "clock_time_with_minutes",
+        "examples": [
+          {
+            "spoken": "le otto e cinque",
+            "written": "08:05"
+          },
+          {
+            "spoken": "le quattordici e trenta",
+            "written": "14:30"
+          },
+          {
+            "spoken": "le ventitré e quarantacinque",
+            "written": "23:45"
+          }
+        ],
+        "operation": "hour_then_conjunction_then_minutes",
+        "parameters": {
+          "conjunction": "e",
+          "hour_range": [
+            0,
+            23
+          ],
+          "minute_range": [
+            0,
+            59
+          ],
+          "one_hour": "l'una"
+        }
+      },
+      "id": "it-pron-numbers-clock-minutes",
+      "source": {
+        "url": "https://docs.italia.it/italia/designers-italia/writing-toolkit/it/bozza/suggerimenti-di-scrittura/numeri-e-date.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "clock_time_with_quarter_or_half_hour",
+        "examples": [
+          {
+            "spoken": "le quattro e mezzo",
+            "written": "04:30"
+          },
+          {
+            "spoken": "le nove e un quarto",
+            "written": "09:15"
+          }
+        ],
+        "operation": "use_brief_time_phrase"
+      },
+      "id": "it-pron-numbers-clock-conversational",
+      "source": {
+        "url": "https://docs.italia.it/italia/designers-italia/writing-toolkit/it/bozza/suggerimenti-di-scrittura/numeri-e-date.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "timer_minutes_seconds",
+        "examples": [
+          {
+            "spoken": "tre minuti e un secondo",
+            "written": "03:01"
+          },
+          {
+            "spoken": "dodici secondi",
+            "written": "00:12"
+          }
+        ],
+        "operation": "announce_with_unit_agreement",
+        "parameters": {
+          "layout": "MM:SS"
+        }
+      },
+      "id": "it-pron-numbers-elapsed-clock",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/numerali_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "amount_explicit_EUR",
+        "examples": [
+          {
+            "spoken": "un euro",
+            "written": "€1,00"
+          },
+          {
+            "spoken": "un euro e cinque centesimi",
+            "written": "1,05 €"
+          },
+          {
+            "spoken": "cinquanta centesimi",
+            "written": "0,50 €"
+          },
+          {
+            "spoken": "due euro e cinquanta centesimi",
+            "written": "2,50 EUR"
+          }
+        ],
+        "operation": "major_then_nonzero_minor_units",
+        "parameters": {
+          "fraction_digits": 2,
+          "major": [
+            "euro",
+            "euro"
+          ],
+          "minor": [
+            "centesimo",
+            "centesimi"
+          ]
+        }
+      },
+      "id": "it-pron-numbers-currency-eur",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/50/verify/numbers/it.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "explicit_ISO_currency_code",
+        "examples": [
+          {
+            "spoken": "un dollaro statunitense",
+            "written": "1 USD"
+          },
+          {
+            "spoken": "dodici sterline britanniche",
+            "written": "12 GBP"
+          },
+          {
+            "spoken": "cento yen",
+            "written": "100 JPY"
+          }
+        ],
+        "operation": "cardinal_amount_then_currency"
+      },
+      "id": "it-pron-numbers-currency-named",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/numerali_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "percentage",
+        "examples": [
+          {
+            "spoken": "dodici per cento",
+            "written": "12%"
+          },
+          {
+            "spoken": "uno virgola cinque per cento",
+            "written": "1,5%"
+          }
+        ],
+        "operation": "normalize_quantity_then_suffix",
+        "parameters": {
+          "suffix": "per cento",
+          "symbol": "%"
+        }
+      },
+      "id": "it-pron-numbers-percent",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/per-cento-percento_%28Dizionario-delle-Scienze-Fisiche%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "quantity_with_case_sensitive_unit",
+        "examples": [
+          {
+            "spoken": "un chilometro",
+            "written": "1 km"
+          },
+          {
+            "spoken": "otto chilogrammi",
+            "written": "8 kg"
+          },
+          {
+            "spoken": "dodici metri quadrati",
+            "written": "12 m²"
+          },
+          {
+            "spoken": "venti gradi Celsius",
+            "written": "20 °C"
+          },
+          {
+            "spoken": "sei chilometri orari",
+            "written": "6 km/h"
+          },
+          {
+            "spoken": "tre millisecondi",
+            "written": "3 ms"
+          }
+        ],
+        "operation": "normalize_quantity_then_agree_unit",
+        "parameters": {
+          "symbols": {
+            "A": [
+              "ampere",
+              "ampere"
+            ],
+            "GHz": [
+              "gigahertz",
+              "gigahertz"
+            ],
+            "Hz": [
+              "hertz",
+              "hertz"
+            ],
+            "L": [
+              "litro",
+              "litri"
+            ],
+            "MHz": [
+              "megahertz",
+              "megahertz"
+            ],
+            "V": [
+              "volt",
+              "volt"
+            ],
+            "W": [
+              "watt",
+              "watt"
+            ],
+            "cm": [
+              "centimetro",
+              "centimetri"
+            ],
+            "dB": [
+              "decibel",
+              "decibel"
+            ],
+            "g": [
+              "grammo",
+              "grammi"
+            ],
+            "h": [
+              "ora",
+              "ore"
+            ],
+            "kHz": [
+              "chilohertz",
+              "chilohertz"
+            ],
+            "kg": [
+              "chilogrammo",
+              "chilogrammi"
+            ],
+            "km": [
+              "chilometro",
+              "chilometri"
+            ],
+            "km/h": [
+              "chilometro orario",
+              "chilometri orari"
+            ],
+            "l": [
+              "litro",
+              "litri"
+            ],
+            "m": [
+              "metro",
+              "metri"
+            ],
+            "m/s": [
+              "metro al secondo",
+              "metri al secondo"
+            ],
+            "mL": [
+              "millilitro",
+              "millilitri"
+            ],
+            "min": [
+              "minuto",
+              "minuti"
+            ],
+            "ml": [
+              "millilitro",
+              "millilitri"
+            ],
+            "mm": [
+              "millimetro",
+              "millimetri"
+            ],
+            "ms": [
+              "millisecondo",
+              "millisecondi"
+            ],
+            "m²": [
+              "metro quadrato",
+              "metri quadrati"
+            ],
+            "m³": [
+              "metro cubo",
+              "metri cubi"
+            ],
+            "s": [
+              "secondo",
+              "secondi"
+            ],
+            "°C": [
+              "grado Celsius",
+              "gradi Celsius"
+            ]
+          }
+        }
+      },
+      "id": "it-pron-numbers-si",
+      "source": {
+        "url": "https://iupac.org/wp-content/uploads/2019/01/GB-Italian20190110.pdf#page=99"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "byte_or_bit_quantity",
+        "examples": [
+          {
+            "spoken": "otto gigabyte",
+            "written": "8 GB"
+          },
+          {
+            "spoken": "centoventi megabit al secondo",
+            "written": "120 Mb/s"
+          },
+          {
+            "spoken": "centoventi megabyte al secondo",
+            "written": "120 MB/s"
+          },
+          {
+            "spoken": "quattro kibibyte",
+            "written": "4 KiB"
+          }
+        ],
+        "operation": "expand_case_sensitive_unit",
+        "parameters": {
+          "symbols": {
+            "B": "byte",
+            "GB": "gigabyte",
+            "GiB": "gibibyte",
+            "KiB": "kibibyte",
+            "MB": "megabyte",
+            "MB/s": "megabyte al secondo",
+            "Mb/s": "megabit al secondo",
+            "MiB": "mebibyte",
+            "TB": "terabyte",
+            "b": "bit",
+            "kB": "kilobyte"
+          }
+        }
+      },
+      "id": "it-pron-numbers-digital-units",
+      "source": {
+        "url": "https://rog.asus.com/it/gaming-handhelds/rog-ally-series/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "frame_rate_unit",
+        "examples": [
+          {
+            "spoken": "sessanta fotogrammi al secondo",
+            "written": "60 fps"
+          },
+          {
+            "spoken": "un fotogramma al secondo",
+            "written": "1 fps"
+          }
+        ],
+        "operation": "normalize_quantity_then_expanded_rate"
+      },
+      "id": "it-pron-numbers-frames",
+      "source": {
+        "url": "https://www.lg.com/it/magazine/termini-gamer/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "roman_century_regnal_or_named_section_ordinal",
+        "examples": [
+          {
+            "spoken": "diciannovesimo secolo",
+            "written": "XIX secolo"
+          },
+          {
+            "spoken": "Titolo quarto",
+            "written": "Titolo IV"
+          },
+          {
+            "spoken": "Capitolo terzo",
+            "written": "Capitolo III"
+          }
+        ],
+        "operation": "parse_roman_then_agree_ordinal",
+        "parameters": {
+          "roman_values": {
+            "C": 100,
+            "D": 500,
+            "I": 1,
+            "L": 50,
+            "M": 1000,
+            "V": 5,
+            "X": 10
+          }
+        }
+      },
+      "id": "it-pron-numbers-roman-ordinal",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/numeri-romani_%28La-grammatica-italiana%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "known_title_with_localized_number",
+        "examples": [
+          {
+            "spoken": "Final Fantasy sette",
+            "written": "Final Fantasy VII"
+          }
+        ],
+        "operation": "use_title_entry_then_cardinal",
+        "parameters": {
+          "lookup": "names.json"
+        }
+      },
+      "id": "it-pron-numbers-roman-sequel",
+      "source": {
+        "url": "https://blog.it.playstation.com/2020/03/03/final-fantasy-vii-remake-il-ritorno-della-leggenda/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "explicit_dotted_version",
+        "examples": [
+          {
+            "spoken": "uno punto zero punto due",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "due punto dieci punto zero",
+            "written": "2.10.0"
+          },
+          {
+            "spoken": "versione uno punto due punto tre, erre ci punto uno",
+            "written": "v1.2.3-rc.1"
+          }
+        ],
+        "operation": "cardinal_components_joined_by_marker",
+        "parameters": {
+          "marker": "punto",
+          "non_numeric_component": "letter_names",
+          "prefix_v": "versione",
+          "prerelease_boundary": "pause"
+        }
+      },
+      "id": "it-pron-numbers-version",
+      "source": {
+        "url": "https://semver.org/lang/it/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "scoreboard_or_commentary",
+        "examples": [
+          {
+            "spoken": "tre a uno",
+            "written": "3:1"
+          },
+          {
+            "spoken": "tre a zero",
+            "written": "3-0"
+          },
+          {
+            "spoken": "zero a zero",
+            "written": "0:0"
+          }
+        ],
+        "operation": "cardinal_to_cardinal",
+        "parameters": {
+          "connective": "a",
+          "preserve_side_order": true
+        }
+      },
+      "id": "it-pron-numbers-score",
+      "source": {
+        "url": "https://www.figc.it/media/261845/festa_del_calcio_giovanile.pdf#page=8"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "proportion_or_scale",
+        "examples": [
+          {
+            "spoken": "sedici a nove",
+            "written": "16:9"
+          },
+          {
+            "spoken": "uno a cento",
+            "written": "1:100"
+          }
+        ],
+        "operation": "cardinal_to_cardinal",
+        "parameters": {
+          "connective": "a"
+        }
+      },
+      "id": "it-pron-numbers-ratio",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/numerali_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "room_code_phone_or_other_digit_identifier",
+        "examples": [
+          {
+            "spoken": "zero zero sette",
+            "written": "007"
+          },
+          {
+            "spoken": "zero due zero quattro",
+            "written": "0204"
+          }
+        ],
+        "operation": "read_digits_with_leading_zeroes",
+        "parameters": {
+          "digits": [
+            "zero",
+            "uno",
+            "due",
+            "tre",
+            "quattro",
+            "cinque",
+            "sei",
+            "sette",
+            "otto",
+            "nove"
+          ]
+        }
+      },
+      "id": "it-pron-numbers-digit-identifier",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/nomi-delle-prontuario-lettere_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "explicit_localized_game_stat",
+        "examples": [
+          {
+            "spoken": "cinquanta punti vita",
+            "written": "50 HP"
+          },
+          {
+            "spoken": "un punto vita",
+            "written": "1 HP"
+          },
+          {
+            "source": {
+              "url": "https://www.playstation.com/it-it/support/games/add-on-dlc-in-game-currency-support/"
+            },
+            "spoken": "duecentocinquanta punti esperienza",
+            "written": "250 XP"
+          }
+        ],
+        "operation": "cardinal_then_expanded_stat",
+        "parameters": {
+          "match_case": true
+        }
+      },
+      "id": "it-pron-numbers-stat-shorthand",
+      "source": {
+        "url": "https://accademiadellacrusca.it/it/contenuti/emil-gergo-dei-giochi-di-ruolo-onlineem/85"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "width_by_height_in_pixels",
+        "examples": [
+          {
+            "spoken": "millenovecentoventi per milleottanta",
+            "written": "1920×1080"
+          },
+          {
+            "spoken": "quattro cappa",
+            "written": "4K"
+          }
+        ],
+        "operation": "cardinal_times_cardinal",
+        "parameters": {
+          "multiplication_marker": "per"
+        }
+      },
+      "id": "it-pron-numbers-resolution",
+      "source": {
+        "url": "https://rog.asus.com/it/gaming-handhelds/rog-ally-series/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "numeric_range",
+        "examples": [
+          {
+            "spoken": "da tre a cinque",
+            "written": "3-5"
+          },
+          {
+            "spoken": "da uno a quattro",
+            "written": "1–4"
+          }
+        ],
+        "operation": "expand_both_ends"
+      },
+      "id": "it-pron-numbers-interval",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/trattino_%28La-grammatica-italiana%29/"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "it-IT",
+  "schema": "said.locale.pronunciation.v1"
+}

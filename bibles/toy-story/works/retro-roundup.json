@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "retro-roundup-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "4049170",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-retro-roundup-steam-4049170",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "retro-roundup"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/4049170/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-retro-roundup-steam-4049170",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "retro-roundup-fact-scope",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "retro-roundup"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Disney-Pixar-Toy-Story-Retro-Roundup--3157689.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "scope",
+        "type": "term"
+      },
+      "text_en": "The collection gathers early Toy Story titles alongside A Bug’s Life."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "retro-roundup-fact-formats",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "retro-roundup"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/4049170/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "formats",
+        "type": "term"
+      },
+      "text_en": "Console and handheld versions account for eleven versions in total."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "retro-roundup-fact-rewind",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "retro-roundup"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Disney-Pixar-Toy-Story-Retro-Roundup--3157689.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rewind",
+        "type": "term"
+      },
+      "text_en": "Rewind lets players retry missed jumps in the older games."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "retro-roundup",
+    "level": "work",
+    "parents": [
+      "retro-roundup-setting",
+      "retro-roundup-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/4049170/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "retro-roundup-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "retro-roundup-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/4049170/"
+        },
+        "status": "confirmed",
+        "title_en": "Toy Story: Retro Roundup! (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "toy-story"
+    ],
+    "id": "retro-roundup",
+    "lines": [
+      "retro-roundup-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/4049170/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/4049170/"
+    },
+    "status": "confirmed",
+    "title_en": "Toy Story: Retro Roundup!",
+    "year": 2026
+  }
+}

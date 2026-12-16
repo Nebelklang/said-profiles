@@ -1,0 +1,109 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "alignment": "language_specific_alignment_model",
+        "transcription": "whisper_checkpoint"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://pypi.org/project/whisperx/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "method": "forced_alignment_after_vad_and_asr",
+        "missing_span": "unalignable_characters",
+        "output": "word_spans_seconds"
+      },
+      "id": "word-timing",
+      "source": [
+        {
+          "url": "https://pypi.org/project/whisperx/"
+        },
+        {
+          "url": "https://www.isca-archive.org/interspeech_2023/bain23_interspeech.pdf"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "TED-LIUM 3 long-form",
+        "metric": "wer_pct",
+        "values": {
+          "en": 9.7
+        }
+      },
+      "id": "quality-1",
+      "source": [
+        {
+          "url": "https://www.isca-archive.org/interspeech_2023/bain23_interspeech.pdf"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Kincaid46",
+        "metric": "wer_pct",
+        "values": {
+          "en": 11.8
+        }
+      },
+      "id": "quality-2",
+      "source": [
+        {
+          "url": "https://www.isca-archive.org/interspeech_2023/bain23_interspeech.pdf"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "collar_ms": 200,
+        "dataset": "AMI",
+        "metric": "precision_recall_pct",
+        "values": {
+          "en": [
+            84.1,
+            60.3
+          ]
+        }
+      },
+      "id": "timing-quality-1",
+      "source": [
+        {
+          "url": "https://www.isca-archive.org/interspeech_2023/bain23_interspeech.pdf"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "collar_ms": 200,
+        "dataset": "Switchboard",
+        "metric": "precision_recall_pct",
+        "values": {
+          "en": [
+            93.2,
+            65.4
+          ]
+        }
+      },
+      "id": "timing-quality-2",
+      "source": [
+        {
+          "url": "https://www.isca-archive.org/interspeech_2023/bain23_interspeech.pdf"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "whisperx",
+  "schema": "said.model.registry.v1"
+}

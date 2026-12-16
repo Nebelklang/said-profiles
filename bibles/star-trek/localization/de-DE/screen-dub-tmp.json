@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:st-tmp-de-de-screen-dub-tmp",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-tmp",
+      "scope": {
+        "works": [
+          "st-tmp"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/3096"
+      },
+      "status": "candidate"
+    },
+    {
+      "alternatives": [
+        "cast-james-t-kirk-de-de-screen-dub-tmp-gert-gunther-hoffmann",
+        "cast-james-t-kirk-de-de-screen-dub-tmp-inserts-2002-klaus-sonnenschein-added-scenes",
+        "cast-james-t-kirk-de-de-screen-dub-tmp-inserts-2022-andreas-neumann-added-scenes"
+      ],
+      "category": "voice_edition_variant",
+      "evidence": "inference",
+      "id": "conflict-cast-tmp-kirk-inserts",
+      "kind": "conflict",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/3096"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:james-t-kirk",
+        "type": "voice_cast"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub-tmp",
+    "level": "localization_line",
+    "parents": [
+      "franchise-star-trek"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-tmp"
+    },
+    "source": {
+      "url": "https://www.synchronkartei.de/film/3096"
+    },
+    "status": "candidate"
+  },
+  "localization": {
+    "locale": "de-DE",
+    "works": [
+      "st-tmp"
+    ]
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,242 @@
+{
+  "assets": {
+    "text": {
+      "format": "re-msg"
+    }
+  },
+  "build_identity": {
+    "archives": {
+      "layout_ref": "re-pak-split"
+    },
+    "required_relative_paths": [
+      "re9.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "3764200"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "3764201"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "3764203"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps5",
+          "xbox-series",
+          "switch-2"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claims": {
+      "assets.text.format": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-editor"
+        ]
+      },
+      "build_identity": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-content",
+          "re9-win"
+        ]
+      },
+      "editions": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-release"
+        ]
+      },
+      "inherits.middleware:wwise": {
+        "assessment": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-win",
+          "re-wwise"
+        ]
+      },
+      "locales": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-faq",
+          "re9-languages"
+        ]
+      },
+      "mod_injection.encryption_or_drm.product": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-languages"
+        ]
+      },
+      "mod_injection.strategy": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-mod"
+        ]
+      },
+      "title": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "re9-languages",
+          "re9-release"
+        ]
+      }
+    },
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "re9-languages",
+        "url": "https://store.steampowered.com/api/appdetails?appids=3764200&l=english"
+      },
+      {
+        "ref": "re9-release",
+        "url": "https://www.capcom.co.jp/ir/english/news/html/e260304.html"
+      },
+      {
+        "ref": "re9-content",
+        "url": "https://steamdb.info/depot/3764201/manifests/"
+      },
+      {
+        "ref": "re9-win",
+        "url": "https://steamdb.info/depot/3764203/manifests/"
+      },
+      {
+        "ref": "re9-faq",
+        "url": "https://www.capcom-support.com/hc/en-us/articles/25720747505436-Resident-Evil-Requiem-Frequently-Asked-Questions-Steam"
+      },
+      {
+        "ref": "re9-editor",
+        "url": "https://www.nexusmods.com/residentevilrequiem/mods/17"
+      },
+      {
+        "ref": "re-wwise",
+        "url": "https://media.gdcvault.com/gdc2017/Presentations/Usami_Ken_The_Sound_of.pdf#page=12"
+      },
+      {
+        "ref": "re9-mod",
+        "url": "https://www.nexusmods.com/site/mods/1653"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "independent_text_voice": true,
+      "menu_path": [
+        "Main Menu",
+        "Settings",
+        "Language"
+      ]
+    },
+    "text": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "product": "Denuvo Anti-tamper"
+    },
+    "strategy": "fluffy_loose_override"
+  },
+  "profile_id": "resident-evil-requiem-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "re-wwise",
+      "url": "https://media.gdcvault.com/gdc2017/Presentations/Usami_Ken_The_Sound_of.pdf#page=12"
+    },
+    {
+      "id": "re9-content",
+      "url": "https://steamdb.info/depot/3764201/manifests/"
+    },
+    {
+      "id": "re9-editor",
+      "url": "https://www.nexusmods.com/residentevilrequiem/mods/17"
+    },
+    {
+      "id": "re9-faq",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/25720747505436-Resident-Evil-Requiem-Frequently-Asked-Questions-Steam"
+    },
+    {
+      "id": "re9-languages",
+      "url": "https://store.steampowered.com/api/appdetails?appids=3764200&l=english"
+    },
+    {
+      "id": "re9-mod",
+      "url": "https://www.nexusmods.com/site/mods/1653"
+    },
+    {
+      "id": "re9-release",
+      "url": "https://www.capcom.co.jp/ir/english/news/html/e260304.html"
+    },
+    {
+      "id": "re9-win",
+      "url": "https://steamdb.info/depot/3764203/manifests/"
+    },
+    {
+      "id": "ref",
+      "url": "https://reframework.praydog.com/"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil Requiem",
+    "game_id": "resident-evil-requiem",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ]
+  }
+}

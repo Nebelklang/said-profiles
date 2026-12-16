@@ -1,0 +1,444 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "cry-pak",
+      "evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": [
+          "c1-archive",
+          "c2-files",
+          "c3-files"
+        ]
+      },
+      "middleware_runtime": "FMOD Ex",
+      "paths_ref": "editions[].localization_archives",
+      "runtime_evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": [
+          "c1-files",
+          "c2-files",
+          "c3-files"
+        ]
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "scope": "Crysis Remastered and Crysis 3 Remastered",
+        "source": [
+          "c1-archive",
+          "c3-patch"
+        ]
+      },
+      "shares_containers_with": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "cry-pak",
+          "paths_ref": "editions[].localization_archives"
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "source": [
+          "c1-files",
+          "c2-files",
+          "c3-files"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "container": "cry-pak",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": [
+          "c1-files",
+          "c2-files",
+          "c3-files"
+        ]
+      },
+      "paths_ref": "editions[].video_archives"
+    }
+  },
+  "build_identity": {
+    "components_ref": "editions",
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": "cry-steam"
+    }
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "source": "c1-files"
+          },
+          "required_relative_paths": [
+            "Bin64/CrysisRemastered.exe"
+          ],
+          "version_markers": [
+            {
+              "evidence": "c1-config",
+              "source": "steam_app_id",
+              "value": "1715130"
+            },
+            {
+              "evidence": "c1-files",
+              "source": "steam_depot_manifest",
+              "value": "1715131:4229129126705849415"
+            }
+          ]
+        },
+        "display_name": "Crysis Remastered",
+        "localization_archives": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source": "c1-files"
+          },
+          "path_template": "Game/Localized/{stem}.pak",
+          "stems_ref": "localization_archive_stems"
+        },
+        "mod_injection": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "community_reported",
+            "source": "c1-archive"
+          },
+          "non_destructive": false,
+          "requires_repack": true,
+          "strategy": "replace_localization_pak"
+        },
+        "switching": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "community_reported",
+            "source": "c1-switch"
+          },
+          "mechanism": "first_run_language_selector"
+        },
+        "text_types": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "community_reported",
+            "source": "c1-archive"
+          },
+          "extensions": [
+            ".xml",
+            ".gfx"
+          ]
+        },
+        "video_archives": [
+          "Game/videos.pak"
+        ]
+      },
+      "id": "crysis-remastered"
+    },
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "source": "c2-files"
+          },
+          "required_relative_paths": [
+            "Bin64/Crysis2Remastered.exe"
+          ],
+          "version_markers": [
+            {
+              "evidence": "c2-config",
+              "source": "steam_app_id",
+              "value": "2096600"
+            },
+            {
+              "evidence": "c2-files",
+              "source": "steam_depot_manifest",
+              "value": "2096601:2149007021608283017"
+            }
+          ]
+        },
+        "display_name": "Crysis 2 Remastered",
+        "localization_archives": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source": "c2-files"
+          },
+          "patch_paths": [
+            "Patch/localized/german1.pak"
+          ],
+          "path_template": "GameCrysis2/localized/{stem}.pak",
+          "stems_ref": "localization_archive_stems"
+        },
+        "mod_injection": null,
+        "video_archives": [
+          "GameCrysis2/videos.pak",
+          "GameCrysis2/videos_chk0.pak"
+        ]
+      },
+      "id": "crysis-2-remastered"
+    },
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "source": "c3-files"
+          },
+          "required_relative_paths": [
+            "Bin64/Crysis3Remastered.exe"
+          ],
+          "version_markers": [
+            {
+              "evidence": "c3-config",
+              "source": "steam_app_id",
+              "value": "2096610"
+            },
+            {
+              "evidence": "c3-files",
+              "source": "steam_depot_manifest",
+              "value": "2096611:9150515189597169922"
+            }
+          ]
+        },
+        "display_name": "Crysis 3 Remastered",
+        "localization_archives": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source": "c3-files"
+          },
+          "patch_path_template": "Patch/localization/{stem}1.pak",
+          "path_template": "Localization/{stem}.pak",
+          "stem_case": "uppercase_initial_after_locale_lookup",
+          "stem_overrides": {
+            "zh-Hant": "ChineseT"
+          },
+          "stems_ref": "localization_archive_stems"
+        },
+        "mod_injection": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "community_reported",
+            "source": "c3-patch"
+          },
+          "non_destructive": false,
+          "requires_repack": true,
+          "sample_path": "Patch/localization/English1.pak",
+          "strategy": "replace_patch_localization_pak"
+        },
+        "switching": {
+          "config_path": "system.cfg",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "community_reported",
+            "source": "c3-switch"
+          },
+          "language_key": "g_language",
+          "mechanism": "first_run_selector_or_system_cfg"
+        },
+        "video_archives": [
+          "C3/Videos-part0.pak",
+          "C3/Videos-part1.pak"
+        ]
+      },
+      "id": "crysis-3-remastered"
+    },
+    {
+      "differences": {
+        "note": "PlayStation 4/5, Xbox One/Series and Nintendo Switch releases."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": "cry-launch"
+      },
+      "id": "console-trilogy"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "sources_reviewed",
+    "sources": [
+      {
+        "ref": "cry-launch",
+        "url": "https://press.crytek.com/crysis-remastered-trilogy-is-out-now"
+      },
+      {
+        "ref": "cry-steam",
+        "url": "https://www.crytek.com/news/crysis-remastered-trilogy-out-now-on-steam"
+      },
+      {
+        "ref": "c1-config",
+        "url": "https://steamdb.info/app/1715130/config/"
+      },
+      {
+        "ref": "c2-config",
+        "url": "https://steamdb.info/app/2096600/config/"
+      },
+      {
+        "ref": "c3-config",
+        "url": "https://steamdb.info/app/2096610/config/"
+      },
+      {
+        "ref": "c1-files",
+        "url": "https://steamdb.info/depot/1715131/"
+      },
+      {
+        "ref": "c2-files",
+        "url": "https://steamdb.info/depot/2096601/"
+      },
+      {
+        "ref": "c3-files",
+        "url": "https://steamdb.info/depot/2096611/"
+      },
+      {
+        "ref": "c1-archive",
+        "url": "https://steamcommunity.com/app/1715130/discussions/0/3279195573095947197/"
+      },
+      {
+        "ref": "c1-switch",
+        "url": "https://steamcommunity.com/app/1715130/discussions/0/5315953514616683310/"
+      },
+      {
+        "ref": "c3-switch",
+        "url": "https://steamcommunity.com/app/2096610/discussions/0/3549427890062909168/"
+      },
+      {
+        "ref": "c3-patch",
+        "url": "https://www.youtube.com/watch?v=vgL1WipAxR0"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:cryengine",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": [
+        "c1-config",
+        "c2-config",
+        "c3-config"
+      ]
+    },
+    "text": [
+      "cs",
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "pl",
+      "ru",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ru",
+      "tr"
+    ]
+  },
+  "localization_archive_stems": {
+    "cs": "czech",
+    "de": "german",
+    "en": "english",
+    "es-ES": "spanish",
+    "fr": "french",
+    "it": "italian",
+    "ja": "japanese",
+    "pl": "polish",
+    "ru": "russian",
+    "tr": "turkish",
+    "zh-Hans": "chineses",
+    "zh-Hant": "chineset"
+  },
+  "mod_injection": {
+    "components_ref": "editions"
+  },
+  "profile_id": "crysis-remastered-trilogy-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "c1-archive",
+      "url": "https://steamcommunity.com/app/1715130/discussions/0/3279195573095947197/"
+    },
+    {
+      "id": "c1-config",
+      "url": "https://steamdb.info/app/1715130/config/"
+    },
+    {
+      "id": "c1-files",
+      "url": "https://steamdb.info/depot/1715131/"
+    },
+    {
+      "id": "c1-switch",
+      "url": "https://steamcommunity.com/app/1715130/discussions/0/5315953514616683310/"
+    },
+    {
+      "id": "c2-config",
+      "url": "https://steamdb.info/app/2096600/config/"
+    },
+    {
+      "id": "c2-files",
+      "url": "https://steamdb.info/depot/2096601/"
+    },
+    {
+      "id": "c3-config",
+      "url": "https://steamdb.info/app/2096610/config/"
+    },
+    {
+      "id": "c3-files",
+      "url": "https://steamdb.info/depot/2096611/"
+    },
+    {
+      "id": "c3-patch",
+      "url": "https://www.youtube.com/watch?v=vgL1WipAxR0"
+    },
+    {
+      "id": "c3-switch",
+      "url": "https://steamcommunity.com/app/2096610/discussions/0/3549427890062909168/"
+    },
+    {
+      "id": "cry-launch",
+      "url": "https://press.crytek.com/crysis-remastered-trilogy-is-out-now"
+    },
+    {
+      "id": "cry-pak",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756813/pages/23306406"
+    },
+    {
+      "id": "cry-steam",
+      "url": "https://www.crytek.com/news/crysis-remastered-trilogy-out-now-on-steam"
+    }
+  ],
+  "title": {
+    "display_name": "Crysis Remastered Trilogy",
+    "game_id": "crysis-remastered-trilogy",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "epic"
+    ]
+  }
+}

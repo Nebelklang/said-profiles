@@ -1,0 +1,168 @@
+{
+  "assets": {
+    "audio_nonvoice": {
+      "containers": [
+        {
+          "format": "fmod-bank",
+          "paths": [
+            "Night in the Woods_Data/StreamingAssets/Master.bank"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "nitw.depot"
+        ]
+      }
+    },
+    "text": {
+      "authoring_format": "yarn",
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "nitw.yarn"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "nitw.depot"
+      ]
+    },
+    "required_relative_paths": [
+      "Night in the Woods_Data/resources.assets"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "nitw.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 481510
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "nitw.tech",
+        "nitw.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "nitw.depot",
+        "url": "https://steamdb.info/depot/481511/"
+      },
+      {
+        "ref": "nitw.jp.depot",
+        "url": "https://steamdb.info/app/481510/depots/"
+      },
+      {
+        "ref": "nitw.store",
+        "url": "https://store.steampowered.com/app/481510/?l=english"
+      },
+      {
+        "ref": "nitw.tech",
+        "url": "https://steamdb.info/app/481510/info/#technologies"
+      },
+      {
+        "ref": "nitw.yarn",
+        "url": "https://yarnspinner.dev/showcase/night-in-the-woods/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "nitw.store"
+      ]
+    },
+    "german_voice": "none_listed",
+    "subtitles": [
+      "en",
+      "ja"
+    ],
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "source_refs": [
+          "nitw.jp.depot"
+        ]
+      },
+      "mechanism": "Steam Japanese language depot"
+    },
+    "text": [
+      "en",
+      "ja"
+    ],
+    "voice": []
+  },
+  "profile_id": "night-in-the-woods-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "nitw.depot",
+      "url": "https://steamdb.info/depot/481511/"
+    },
+    {
+      "id": "nitw.jp.depot",
+      "url": "https://steamdb.info/app/481510/depots/"
+    },
+    {
+      "id": "nitw.store",
+      "url": "https://store.steampowered.com/app/481510/?l=english"
+    },
+    {
+      "id": "nitw.tech",
+      "url": "https://steamdb.info/app/481510/info/#technologies"
+    },
+    {
+      "id": "nitw.yarn",
+      "url": "https://yarnspinner.dev/showcase/night-in-the-woods/"
+    }
+  ],
+  "title": {
+    "display_name": "Night in the Woods",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "nitw.store"
+      ]
+    },
+    "game_id": "night-in-the-woods",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

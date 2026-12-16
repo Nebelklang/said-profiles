@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "blackguards-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "249650",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-blackguards-steam-249650",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "blackguards"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/249650/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-blackguards-steam-249650",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "blackguards-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "blackguards"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/249650/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The fate of the world rests with a group of criminals."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "blackguards-fact-size",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "blackguards"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/249650/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "size",
+        "type": "term"
+      },
+      "text_en": "The party can include up to five characters."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "blackguards-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "blackguards"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/sub/44166/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The publisher groups Blackguards with other Dark Eye games."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "blackguards",
+    "level": "work",
+    "parents": [
+      "blackguards-setting",
+      "blackguards-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/249650/?l=german"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "blackguards-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "blackguards-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/249650/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Blackguards (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dark-eye"
+    ],
+    "id": "blackguards",
+    "lines": [
+      "blackguards-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/249650/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/249650/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Blackguards",
+    "year": 2014
+  }
+}

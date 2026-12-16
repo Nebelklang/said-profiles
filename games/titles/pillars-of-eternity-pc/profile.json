@@ -1,0 +1,340 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "poe_legacy",
+          "poe_legacy_path"
+        ]
+      },
+      "note": "Current English speech storage is unconfirmed. Reports distinguish historical player WAV files from the active voice path in newer patches."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "XML .stringtable (conversation text)",
+          "paths": [
+            "PillarsOfEternity_Data/data/localized/en/text/conversations"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "poe_console"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "Locale directory, table filename and entry ID.",
+      "containers": [
+        {
+          "format": "XML .stringtable",
+          "paths": [
+            "PillarsOfEternity_Data/data/localized/en/text"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "poe_console",
+          "poe_tool",
+          "poe_wiki"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "poe_depot",
+        "store_291650"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "PillarsOfEternity_Data"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "291650"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "291652"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Parts I and II have separate Windows depots."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "poe_ed"
+        ]
+      },
+      "id": "white-march"
+    },
+    {
+      "differences": {
+        "note": "Korean localization has separate optional depots and is outside the base Steam matrix."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "poe_ed"
+        ]
+      },
+      "id": "korean-localization-dlc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "poe_depot",
+        "poe_tool"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://pillarsofeternity.fandom.com/wiki/Console"
+      },
+      {
+        "url": "https://steamdb.info/depot/291652/"
+      },
+      {
+        "url": "https://steamdb.info/app/291650/depots/"
+      },
+      {
+        "url": "https://forums.obsidian.net/topic/134913-since-the-2024-update-it-is-not-clear-how-to-make-custom-voice-packs/"
+      },
+      {
+        "url": "https://www.reddit.com/r/projecteternity/comments/1h1c9ns"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=i7uvi56fzxw"
+      },
+      {
+        "url": "https://pillarsofeternity.fandom.com/wiki/Modding"
+      },
+      {
+        "url": "https://store.steampowered.com/app/291650/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "poe_legacy_path"
+        ]
+      },
+      "id": "legacy-voice-files",
+      "summary": "Player WAV files have been reported to persist even when later builds use another runtime source."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "poe_console"
+      ]
+    },
+    "mechanism": "Game-selected language resolves the corresponding localized string-table directory."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_291650"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_291650"
+        ]
+      },
+      "voice": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_291650"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "switching": "Game-selected language resolves the corresponding localized string-table directory.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ru",
+      "pl"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "poe_tool"
+      ]
+    },
+    "strategy": "Use Obsidian's Localization Builder workflow for text. Current-build overlay precedence is unconfirmed."
+  },
+  "profile_id": "pillars-of-eternity-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "poe_console",
+      "url": "https://pillarsofeternity.fandom.com/wiki/Console"
+    },
+    {
+      "id": "poe_depot",
+      "url": "https://steamdb.info/depot/291652/"
+    },
+    {
+      "id": "poe_ed",
+      "url": "https://steamdb.info/app/291650/depots/"
+    },
+    {
+      "id": "poe_legacy",
+      "url": "https://forums.obsidian.net/topic/134913-since-the-2024-update-it-is-not-clear-how-to-make-custom-voice-packs/"
+    },
+    {
+      "id": "poe_legacy_path",
+      "url": "https://www.reddit.com/r/projecteternity/comments/1h1c9ns"
+    },
+    {
+      "id": "poe_tool",
+      "url": "https://www.youtube.com/watch?v=i7uvi56fzxw"
+    },
+    {
+      "id": "poe_wiki",
+      "url": "https://pillarsofeternity.fandom.com/wiki/Modding"
+    },
+    {
+      "id": "store_291650",
+      "url": "https://store.steampowered.com/app/291650/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Pillars of Eternity",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "poe_depot",
+        "store_291650"
+      ]
+    },
+    "game_id": "pillars-of-eternity",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

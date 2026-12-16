@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "kakarot-bardock-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2163850",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-kakarot-bardock-steam-2163850",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "kakarot-bardock"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2163850/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-kakarot-bardock-steam-2163850",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-bardock-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-bardock"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2163850/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "Bardock is the father of Goku."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-bardock-fact-warning",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-bardock"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2163850/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "warning",
+        "type": "term"
+      },
+      "text_en": "An incident on Kanassa warns Bardock of danger to his home planet."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "kakarot-bardock",
+    "level": "work",
+    "parents": [
+      "kakarot-bardock-setting",
+      "kakarot-bardock-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2163850/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "kakarot-bardock-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "kakarot-bardock-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2163850/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "kakarot",
+    "franchises": [
+      "dragon-ball"
+    ],
+    "id": "kakarot-bardock",
+    "lines": [
+      "kakarot-bardock-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2163850/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2163850/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "KAKAROT - BARDOCK - Alone Against Fate",
+    "work_type": "story_expansion",
+    "year": 2023
+  }
+}

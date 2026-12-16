@@ -1,0 +1,137 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "handling_en": "Keep each sourced claim within its stated scope; no canonical winner is selected.",
+      "id": "conflict-evercold-schedule",
+      "kind": "canon_or_metadata_conflict",
+      "preserve_ambiguity": true,
+      "scope": {
+        "continuities": [
+          "continuity:ff-xiv"
+        ],
+        "works": [
+          "ff-xiv-evercold"
+        ]
+      },
+      "source": {
+        "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+      },
+      "sources": [
+        {
+          "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+        },
+        {
+          "url": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/f614b50997ea4024e9efc3125af15363dbe100a6"
+        },
+        {
+          "url": "https://store.steampowered.com/app/4634220/FINAL_FANTASY_XIV_Evercold/"
+        }
+      ],
+      "status": "candidate",
+      "text_en": "The press schedule lists January 2027, while the Lodestone and publisher Steam page list 23 February 2027. Source-specific plans remain visible without selecting a final release date.",
+      "title_en": "Inconsistent official planned release dates"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work:ff-xiv-evercold",
+    "level": "work",
+    "parents": [
+      "franchise-final-fantasy",
+      "continuity:ff-xiv",
+      "line:mmo-expansions"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "final-fantasy",
+      "works": [
+        "ff-xiv-evercold"
+      ]
+    },
+    "source": {
+      "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+    },
+    "status": "confirmed",
+    "title_en": "Final Fantasy XIV: Evercold"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "additional_sources": [
+      {
+        "url": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/f614b50997ea4024e9efc3125af15363dbe100a6"
+      },
+      {
+        "url": "https://store.steampowered.com/app/4634220/FINAL_FANTASY_XIV_Evercold/"
+      }
+    ],
+    "catalog_order": 290,
+    "continuities": [
+      "continuity:ff-xiv"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+      },
+      "status": "candidate",
+      "text_en": "The partition is an editorial fact-inheritance scope, not a publisher ruling on canon."
+    },
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "final-fantasy"
+    ],
+    "id": "ff-xiv-evercold",
+    "line_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+      },
+      "status": "candidate",
+      "text_en": "Editorial grouping by the evidenced title, medium or product family; shared membership does not establish a shared world."
+    },
+    "lines": [
+      "line:mmo-expansions"
+    ],
+    "medium": "game",
+    "parent_work": "ff-xiv-a-realm-reborn",
+    "planned_release_claims": [
+      {
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+        },
+        "status": "confirmed",
+        "window": "January 2027"
+      },
+      {
+        "date": "2027-02-23",
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://eu.finalfantasyxiv.com/lodestone/topics/detail/f614b50997ea4024e9efc3125af15363dbe100a6"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "release_order_basis": {
+      "evidence": "inference",
+      "population": "released_catalogued_works_with_known_year",
+      "population_size": 286,
+      "source": {
+        "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+      },
+      "status": "candidate",
+      "text_en": "Calculated among released records with a known year using their regional date intervals; unknown-year records and announcements are excluded, and overlapping intervals remain unordered."
+    },
+    "source": {
+      "url": "https://press.na.square-enix.com/Items/Schedule?period=ComingSoon"
+    },
+    "status": "confirmed",
+    "text_en": "An officially listed future expansion; no unreleased story assertions are included.",
+    "title_en": "Final Fantasy XIV: Evercold",
+    "work_status": "announced",
+    "work_type": "expansion",
+    "year": 2027
+  }
+}

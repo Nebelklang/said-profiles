@@ -1,0 +1,483 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "wwise",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re7_rt"
+        ],
+        "status": "source_supported"
+      },
+      "extra_catalog_tokens": [
+        "zhcn"
+      ],
+      "locale_evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re7_rt"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "de": {
+          "path_suffix_token": "de"
+        },
+        "en": {
+          "path_suffix_token": "en"
+        },
+        "es-ES": {
+          "path_suffix_token": "es"
+        },
+        "fr": {
+          "path_suffix_token": "fr"
+        },
+        "it": {
+          "path_suffix_token": "it"
+        },
+        "ja": {
+          "path_suffix_token": "ja"
+        }
+      },
+      "note": "RT filename list has zhcn entries beyond the Steam advertised full-audio matrix.",
+      "path_groups": [
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".bnk.2.stm.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/sound/wwise",
+          "filename_suffix": ".pck.3.stm.{locale_token}"
+        },
+        {
+          "directory": "natives/stm/streaming/sound/wwise",
+          "filename_suffix": ".pck.3.stm.{locale_token}"
+        }
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "re-motlist",
+          "paths": [
+            "natives/stm/animation/enemy/em2050/motlist/facialbasic.motlist.524"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re7_rt"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/ch*_scenario_mes.msg.17"
+          ],
+          "role": "dialogue text candidate"
+        }
+      ],
+      "evidence": {
+        "source_refs": [
+          "paths-re7_rt"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename_versions": [
+            17
+          ],
+          "format": "re-msg",
+          "paths": [
+            "natives/stm/message/*.msg.17"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re7_rt"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "re-mov",
+          "paths": [
+            "natives/stm/movie/gamemovie/**/*.mov.1.x64",
+            "natives/stm/streaming/movie/gamemovie/**/*.mov.1.x64"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re7_rt"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-418370",
+        "paths-re7_rt"
+      ],
+      "status": "source_supported"
+    },
+    "filename_catalog": "paths-re7_rt",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "418370"
+      },
+      {
+        "source": "retail-filename-catalog",
+        "value": "RE7_RT_STM_Release"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Public legacy DirectX 11 branch. Capcom ended technical support on July 12, 2023."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "capcom-dx11-support",
+          "capcom-dx11-restore",
+          "paths-re7"
+        ],
+        "status": "source_supported"
+      },
+      "id": "steam-dx11-non-rt",
+      "platform": "pc-windows",
+      "resource_overrides": {
+        "facial_motlist_version": 60,
+        "natives_platform_directory": "natives/x64",
+        "observed_voice_tokens": [
+          "de",
+          "en",
+          "es",
+          "fr",
+          "it",
+          "ja"
+        ],
+        "text_filename_version": 12,
+        "voice_platform_suffix": "x64"
+      }
+    },
+    {
+      "differences": {
+        "note": "The ch8 branch has separate scenario message and movie assets."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "paths-re7_rt"
+        ],
+        "status": "source_supported"
+      },
+      "id": "not-a-hero-dlc",
+      "resource_overrides": {
+        "movie_path": "natives/stm/ch8/movie/*.mov.1.x64",
+        "subtitles_path": "natives/stm/ch8/message/ch8_scenario_mes.msg.17"
+      }
+    },
+    {
+      "differences": {
+        "note": "Xbox Play Anywhere includes a Windows PC edition."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "microsoft-re7"
+        ],
+        "status": "source_supported"
+      },
+      "id": "microsoft-store-windows",
+      "platform": "pc-windows",
+      "resource_overrides": null,
+      "store": "microsoft-store",
+      "store_product_id": "BVFDTJ1XF6CS"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamcommunity.com/games/883710/announcements/detail/3680045594774528911?l=english"
+      },
+      {
+        "url": "https://steamcommunity.com/games/418370/announcements/detail/5148191896085662008"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE7_STM_Release.list"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE7_RT_STM_Release.list"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/resident-evil-7-biohazard/BVFDTJ1XF6CS"
+      },
+      {
+        "url": "https://store.steampowered.com/app/418370/?l=english&cc=us"
+      },
+      {
+        "url": "https://store.steampowered.com/oldnews/?appids=418370&feed=steam_community_announcements"
+      },
+      {
+        "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+      },
+      {
+        "url": "https://github.com/kagenocookie/REE-Content-Editor"
+      },
+      {
+        "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+      },
+      {
+        "url": "https://github.com/seifhassine/REasy"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "source_refs": [
+        "re7-capcom-news"
+      ],
+      "status": "source_supported"
+    },
+    "mechanism": "steam_language_seeds_initial_in_game_display_language"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-418370"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ar",
+      "ko",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "pl",
+      "th",
+      "es-419"
+    ],
+    "switching": "steam_language_seeds_initial_in_game_display_language",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ar",
+      "ko",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "pl",
+      "th",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fluffy-manager",
+        "fluffy-re-guide",
+        "ree-content-editor"
+      ],
+      "status": "source_supported"
+    },
+    "strategy": "inherit:re-offline-overrides"
+  },
+  "profile_id": "resident-evil-7-biohazard-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "capcom-dx11-restore",
+      "url": "https://steamcommunity.com/games/418370/announcements/detail/5148191896085662008"
+    },
+    {
+      "id": "capcom-dx11-support",
+      "url": "https://steamcommunity.com/games/883710/announcements/detail/3680045594774528911?l=english"
+    },
+    {
+      "id": "fluffy-manager",
+      "url": "https://www.patreon.com/FluffyQuack/posts/fluffy-mod-36745578"
+    },
+    {
+      "id": "fluffy-re-guide",
+      "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+    },
+    {
+      "id": "microsoft-re7",
+      "url": "https://www.xbox.com/en-us/games/store/resident-evil-7-biohazard/BVFDTJ1XF6CS"
+    },
+    {
+      "id": "paths-re7",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE7_STM_Release.list"
+    },
+    {
+      "id": "paths-re7_rt",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/Projects/RE7_RT_STM_Release.list"
+    },
+    {
+      "id": "re-filename-catalog",
+      "url": "https://github.com/Ekey/REE.PAK.Tool/blob/d22c15314e84eecd31480acfe692092c48043ac0/README.md"
+    },
+    {
+      "id": "re7-capcom-news",
+      "url": "https://store.steampowered.com/oldnews/?appids=418370&feed=steam_community_announcements"
+    },
+    {
+      "id": "reasy",
+      "url": "https://github.com/seifhassine/REasy"
+    },
+    {
+      "id": "ree-content-editor",
+      "url": "https://github.com/kagenocookie/REE-Content-Editor"
+    },
+    {
+      "id": "steam-418370",
+      "url": "https://store.steampowered.com/app/418370/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil 7 Biohazard",
+    "game_id": "resident-evil-7-biohazard",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam",
+      "microsoft-store"
+    ]
+  }
+}

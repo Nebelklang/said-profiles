@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "connections-hagoromo-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2171326",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-connections-hagoromo-steam-2171326",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "connections-hagoromo"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2171326/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-connections-hagoromo-steam-2171326",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "connections-hagoromo-fact-partners",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "connections-hagoromo"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2171326/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "partners",
+        "type": "term"
+      },
+      "text_en": "Hagoromo performs the combination with Indra and Ashura."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "connections-hagoromo",
+    "level": "work",
+    "parents": [
+      "connections-hagoromo-setting",
+      "connections-hagoromo-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2171326/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "connections-hagoromo-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "connections-hagoromo-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2171326/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NBUNSC -  DLC Pack 1 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "storm-connections",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "connections-hagoromo",
+    "lines": [
+      "connections-hagoromo-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2171326/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2171326/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NBUNSC -  DLC Pack 1",
+    "year": 2024
+  }
+}

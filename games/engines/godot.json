@@ -1,0 +1,412 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "resource URI with optional locale remap",
+      "containers": [
+        {
+          "codec_scope": "Godot 4.5 built-in audio import/runtime options",
+          "codecs": [
+            "PCM WAV",
+            "IMA ADPCM",
+            "Quite OK Audio",
+            "Ogg Vorbis",
+            "MP3"
+          ],
+          "format": "imported AudioStream resource in PCK/ZIP",
+          "path_scope": "virtual root",
+          "paths": [
+            "res://"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "GD-AUDIO",
+          "GD-I18N",
+          "GD-PACK"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "project-authored translated UI or dialogue resource",
+          "note": "Reuse translation resources where the project implements subtitles.",
+          "paths": [
+            "res://"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "GD-I18N"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "translation key, locale and optional gettext context",
+      "containers": [
+        {
+          "authoring_formats": [
+            "CSV",
+            "gettext PO",
+            "gettext MO"
+          ],
+          "format": "Godot translation resources in PCK or ZIP",
+          "path_scope": "virtual root",
+          "paths": [
+            "res://"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "GD-CSV",
+          "GD-PO",
+          "GD-I18N",
+          "GD-PACK"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codec": "Ogg Vorbis",
+          "extension": ".ogv",
+          "format": "Ogg Theora",
+          "note": "Optional embedded audio; extensions can add other formats.",
+          "paths": [
+            "res://"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "GD-VIDEO"
+        ]
+      }
+    }
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "GD-ENGINE",
+        "GD-PACK",
+        "GD-READ",
+        "CB-DEV"
+      ]
+    },
+    "names": [
+      "Godot",
+      "GDRE Tools"
+    ],
+    "status": "Official export and resource APIs with a community PCK reader and writer. Pack compatibility depends on Godot major version and title customizations."
+  },
+  "engine": {
+    "display_name": "Godot",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "GD-ENGINE",
+        "GD-PACK"
+      ]
+    },
+    "family": "godot",
+    "runtime": "Godot 4.5 reference runtime"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.godotengine.org/en/3.5/tutorials/assets_pipeline/importing_translations.html"
+        ]
+      },
+      "id": "godot3_translation_import",
+      "summary": "Godot 3.5 imports UTF-8 CSV with a key column and locale columns to .translation resources. Gettext .po is also supported."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.godotengine.org/en/3.5/classes/class_translationserver.html"
+        ]
+      },
+      "id": "godot3_translation_runtime",
+      "summary": "Godot 3.5 TranslationServer.set_locale selects the active locale. TranslationServer.add_translation registers the resource."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.godotengine.org/en/3.5/tutorials/export/exporting_pcks.html"
+        ]
+      },
+      "id": "godot3_resource_pack",
+      "summary": "ProjectSettings.load_resource_pack mounts resource packs. Shared resource paths can be replaced when a later pack loads."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.godotengine.org/en/3.5/tutorials/assets_pipeline/importing_audio_samples.html"
+        ]
+      },
+      "id": "godot3_audio",
+      "summary": "Godot 3.5 imports WAV, Ogg Vorbis and MP3. WAV can use PCM or IMA-ADPCM."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.godotengine.org/en/3.5/classes/class_videoplayer.html"
+        ]
+      },
+      "id": "godot3_video",
+      "summary": "Godot 3.5 VideoPlayer supports WebM, Ogg Theora and GDNative video backends. Its documented locale-remap limitation affects video."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "resource-cache",
+      "severity": "high",
+      "source": [
+        "GD-PACK",
+        "CB-DEV"
+      ],
+      "summary": "A mount may occur after a resource has already been loaded."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "GD-I18N"
+      ]
+    },
+    "mechanism": "TranslationServer locale plus project-configured translation and resource remaps",
+    "note": "Projects decide whether text and audio share a selector or use separate preferences."
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "GD-PACK",
+        "GD-LOAD"
+      ]
+    },
+    "load_order": "Resource-path collisions use the mounted pack's copy when replacement is enabled. Mount sequence belongs to the project. Already loaded resources can require an earlier mount.",
+    "non_destructive": true,
+    "paths": [
+      "<mod>.pck",
+      "<mod>.zip"
+    ],
+    "requires_repack": true,
+    "strategy": "Project opts into loading PCK or ZIP overlays"
+  },
+  "profile_id": "godot",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "No published byte-identical no-op comparison was identified. Scope is Godot 4.5 imported audio resources.",
+        "source": [
+          "GD-AUDIO",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "No measured same-length replacement was identified. Scope is Godot 4.5 imported audio resources.",
+        "source": [
+          "GD-AUDIO",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "No measured shorter replacement was identified. Scope is Godot 4.5 imported audio resources.",
+        "source": [
+          "GD-AUDIO",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "Authoring and patch mounting are documented. Exact-shape playback and timing were not measured. Scope is Godot 4.5 imported audio resources.",
+        "source": [
+          "GD-AUDIO",
+          "GD-PACK"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "No measured longer replacement was identified. Scope is Godot 4.5 imported audio resources.",
+        "source": [
+          "GD-AUDIO",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "No published byte-identical no-op comparison was identified. Scope is Godot 4.5 translation resources.",
+        "source": [
+          "GD-CSV",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "No measured same-length replacement was identified. Scope is Godot 4.5 translation resources.",
+        "source": [
+          "GD-CSV",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "No measured shorter replacement was identified. Scope is Godot 4.5 translation resources.",
+        "source": [
+          "GD-CSV",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The editor records import and overlay packaging of source-owned translations. No replay was run. Scope is Godot 4.5 translation resources.",
+        "source": [
+          "GD-CSV",
+          "GD-PACK"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "No measured longer replacement was identified. Scope is Godot 4.5 translation resources.",
+        "source": [
+          "GD-CSV",
+          "GD-PACK"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "CB-DEV",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+    },
+    {
+      "id": "GD-AUDIO",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_audio_samples.html"
+    },
+    {
+      "id": "GD-CSV",
+      "url": "https://docs.godotengine.org/en/4.5/classes/class_resourceimportercsvtranslation.html"
+    },
+    {
+      "id": "GD-ENGINE",
+      "url": "https://github.com/godotengine/godot"
+    },
+    {
+      "id": "GD-I18N",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/i18n/internationalizing_games.html"
+    },
+    {
+      "id": "GD-LOAD",
+      "url": "https://docs.godotengine.org/en/4.5/classes/class_projectsettings.html#class-projectsettings-method-load-resource-pack"
+    },
+    {
+      "id": "GD-PACK",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/export/exporting_pcks.html"
+    },
+    {
+      "id": "GD-PO",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/i18n/localization_using_gettext.html"
+    },
+    {
+      "id": "GD-READ",
+      "url": "https://github.com/GDRETools/gdsdecomp"
+    },
+    {
+      "id": "GD-VIDEO",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/animation/playing_videos.html"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CB-DEV",
+      "url": "https://wiki.cassettebeasts.com/wiki/Modding:Mod_Developer_Guide"
+    },
+    {
+      "id": "GD-AUDIO",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_audio_samples.html"
+    },
+    {
+      "id": "GD-CSV",
+      "url": "https://docs.godotengine.org/en/4.5/classes/class_resourceimportercsvtranslation.html"
+    },
+    {
+      "id": "GD-ENGINE",
+      "url": "https://github.com/godotengine/godot"
+    },
+    {
+      "id": "GD-I18N",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/i18n/internationalizing_games.html"
+    },
+    {
+      "id": "GD-LOAD",
+      "url": "https://docs.godotengine.org/en/4.5/classes/class_projectsettings.html#class-projectsettings-method-load-resource-pack"
+    },
+    {
+      "id": "GD-PACK",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/export/exporting_pcks.html"
+    },
+    {
+      "id": "GD-PO",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/i18n/localization_using_gettext.html"
+    },
+    {
+      "id": "GD-READ",
+      "url": "https://github.com/GDRETools/gdsdecomp"
+    },
+    {
+      "id": "GD-VIDEO",
+      "url": "https://docs.godotengine.org/en/4.5/tutorials/animation/playing_videos.html"
+    }
+  ]
+}

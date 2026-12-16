@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "i-am-setsuna-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "441830",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-i-am-setsuna-steam-441830",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "i-am-setsuna"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/441830/I_am_Setsuna/?curator_clanid=4501411"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-i-am-setsuna-steam-441830",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "i-am-setsuna-fact-cycle",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "i-am-setsuna"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/I-am-Setsuna-1176688.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "cycle",
+        "type": "term"
+      },
+      "text_en": "The islanders traditionally make an offering every ten years to preserve peace."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "i-am-setsuna-fact-choice",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "i-am-setsuna"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/I-am-Setsuna-1176688.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "choice",
+        "type": "term"
+      },
+      "text_en": "When the demon grows angry early, the islanders select Setsuna for her magical abilities."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "i-am-setsuna-fact-travel",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "i-am-setsuna"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/I-am-Setsuna-1176688.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "travel",
+        "type": "term"
+      },
+      "text_en": "The ceremony is to take place far from the village."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "i-am-setsuna",
+    "level": "work",
+    "parents": [
+      "i-am-setsuna-setting",
+      "i-am-setsuna-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.jp.square-enix.com/setsuna/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "i-am-setsuna-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "i-am-setsuna-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/441830/I_am_Setsuna/?curator_clanid=4501411"
+        },
+        "status": "confirmed",
+        "title_en": "I am Setsuna (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "i-am-setsuna"
+    ],
+    "id": "i-am-setsuna",
+    "lines": [
+      "i-am-setsuna-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.jp.square-enix.com/setsuna/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.jp.square-enix.com/setsuna/"
+    },
+    "status": "confirmed",
+    "title_en": "I am Setsuna",
+    "year": 2016
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "God of War"
+      },
+      "evidence": "source_backed",
+      "id": "loc-comic-2010-title-de-comic",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:comic",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/God_of_War_(franchise)"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:gow-comic-2010",
+        "label_en": "God of War (2010 DC/WildStorm Comic)",
+        "type": "title"
+      },
+      "target": "God of War",
+      "text_en": "Published in German by Panini Comics (2011), retaining the English franchise title."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "God of War"
+      },
+      "evidence": "source_backed",
+      "id": "loc-comic-2018-title-de-comic",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:comic",
+      "source": {
+        "url": "https://www.cross-cult.de/titel/god-of-war.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:gow-comic-2018",
+        "label_en": "God of War (2018 Dark Horse Comic)",
+        "type": "title"
+      },
+      "target": "God of War",
+      "text_en": "Published in German by Cross Cult (2019), retaining the English franchise title."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Der gefallene Gott"
+      },
+      "evidence": "source_backed",
+      "id": "loc-comic-fallen-god-title-de-comic",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:comic",
+      "source": {
+        "url": "https://www.cross-cult.de/titel/god-of-war-der-gefallene-gott.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:gow-fallen-god-2021",
+        "label_en": "God of War: Fallen God",
+        "type": "title"
+      },
+      "target": "God of War: Der gefallene Gott",
+      "text_en": "Published in German by Cross Cult (2021) with localized subtitle 'Der gefallene Gott'."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Chaosklingen"
+      },
+      "evidence": "source_backed",
+      "id": "loc-comic-fallen-god-blades-de-comic",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:comic",
+      "source": {
+        "url": "https://www.cross-cult.de/titel/god-of-war-der-gefallene-gott.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:blades-of-chaos",
+        "label_en": "Blades of Chaos",
+        "type": "term"
+      },
+      "target": "Chaosklingen",
+      "text_en": "Cross Cult German comic synopsis and edition align with game-l10n terminology 'Chaosklingen'."
+    }
+  ],
+  "layer": {
+    "id": "loc-de-DE-comic",
+    "level": "localization_line",
+    "parents": [
+      "franchise-god-of-war",
+      "loc-de-DE-game-l10n"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "god-of-war",
+      "locale": "de-DE",
+      "localization_line": "de-DE:comic"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,35 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.fluffyquack.com/",
+          "https://www.patreon.com/FluffyQuack/posts/arctool-modding-36746106"
+        ]
+      },
+      "format": "mt-arc",
+      "id": "mt-arc",
+      "summary": "ARCtool documents unpacking and rebuilding ARC containers across multiple MT Framework games.",
+      "topic": "packaging"
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/LuBuCake/MTF.SoundTool"
+        ]
+      },
+      "id": "mt-audio-variants",
+      "summary": "MT Framework audio uses several title-specific variants. The documented RE5 and RE6 PC sound packs both use SPC, with FWSE and XSEW respectively. STQ metadata can carry sample counts, rate, channels and loop information.",
+      "topic": "audio"
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "mt-framework",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

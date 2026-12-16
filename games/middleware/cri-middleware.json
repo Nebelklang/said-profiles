@@ -1,0 +1,233 @@
+{
+  "evidence": {
+    "source": "format_registry"
+  },
+  "format_facts": {
+    "cri": {
+      "assets": {
+        "audio_voice": {
+          "codecs": [
+            {
+              "codec": "CRI ADX ADPCM",
+              "extensions": [
+                ".adx"
+              ],
+              "format": "adx",
+              "id": "adx-codec",
+              "source_refs": [
+                "vgaudio",
+                "cri-audio-codecs"
+              ]
+            },
+            {
+              "codec": "CRI HCA, MDCT-based",
+              "extensions": [
+                ".hca"
+              ],
+              "format": "hca",
+              "id": "hca-and-hca-mx",
+              "source_refs": [
+                "vgaudio",
+                "cri-audio-codecs"
+              ]
+            }
+          ],
+          "containers": [
+            {
+              "extensions": [
+                ".acb"
+              ],
+              "format": "acb",
+              "id": "acb-cuesheet",
+              "source_refs": [
+                "cri-acb",
+                "cri-acb-api"
+              ]
+            },
+            {
+              "extensions": [
+                ".awb"
+              ],
+              "format": "awb-afs2",
+              "id": "awb-waveform-bank",
+              "source_refs": [
+                "cri-awb",
+                "vgmstream-awb"
+              ]
+            }
+          ],
+          "source_refs": [
+            "cri-acb",
+            "cri-awb",
+            "cri-audio-codecs"
+          ]
+        },
+        "lip_face_data": {
+          "id": "lip-face-integration",
+          "source_refs": [
+            "cri-lipsync"
+          ]
+        },
+        "packaging": {
+          "containers": [
+            {
+              "extensions": [
+                ".cpk"
+              ],
+              "format": "cpk",
+              "id": "cpk-archive",
+              "source_refs": [
+                "cri-cpk-info",
+                "cri-cpk-build",
+                "cripaktools-cpk"
+              ]
+            }
+          ],
+          "source_refs": [
+            "cri-cpk-info",
+            "cri-cpk-build",
+            "cripaktools-cpk"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "usm-embedded-subtitle-channel"
+            }
+          ],
+          "id": "usm-subtitles",
+          "source_refs": [
+            "cri-usm-subtitles",
+            "cri-usm-player"
+          ]
+        },
+        "text": {
+          "id": "game-text-unknown",
+          "source_refs": [
+            "supplied-brief"
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "extensions": [
+                ".usm"
+              ],
+              "format": "usm",
+              "id": "usm-container",
+              "source_refs": [
+                "cri-usm-overview",
+                "cri-usm-video-codecs",
+                "cri-usm-encoder"
+              ]
+            }
+          ],
+          "source_refs": [
+            "cri-usm-overview",
+            "cri-usm-video-codecs"
+          ]
+        }
+      },
+      "engine": {
+        "source_refs": [
+          "cri-acb",
+          "cri-usm-overview",
+          "cri-binder-unity"
+        ]
+      },
+      "language_switching": {
+        "audio_banks": {
+          "id": "localized-banks",
+          "source_refs": [
+            "cri-language-banks",
+            "cri-language-tracks",
+            "cri-build-output"
+          ]
+        },
+        "movies": {
+          "id": "movie-track-selection",
+          "source_refs": [
+            "cri-usm-player"
+          ]
+        },
+        "source_refs": [
+          "cri-language-banks",
+          "cri-language-tracks",
+          "cri-usm-player"
+        ]
+      },
+      "sources": [
+        "https://docs.unity3d.com/2022.3/Documentation/Manual/StreamingAssets.html",
+        "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Application-dataPath.html",
+        "https://game.criware.jp/manual/adx2_tool_en/latest/criatom_tools_atomcraft_build.html",
+        "https://game.criware.jp/manual/adx2_tool_en/latest/criatom_tools_atomcraft_cuesheet_setting.html",
+        "https://game.criware.jp/manual/adx2_tool_en/latest/criatom_tools_atomcraft_language_setting_outputfolder.html",
+        "https://game.criware.jp/manual/csharp_plugin/latest/api_reference/CriWare.CriFsBinder.html",
+        "https://game.criware.jp/manual/native/adx2_en/latest/criatom_basics_acb.html",
+        "https://game.criware.jp/manual/native/adx2_en/latest/criatom_feat_voice_codec.html",
+        "https://game.criware.jp/manual/native/adx2_en/latest/criatom_tools_atomcraft_awb_file.html",
+        "https://game.criware.jp/manual/native/adx2_en/latest/criatom_tools_atomcraft_multi_language_switch_track.html",
+        "https://game.criware.jp/manual/native/adx2_en/latest/criatom_tools_atomcraft_streaming_type.html",
+        "https://game.criware.jp/manual/native/adx2_en/latest/group__ATOMEXLIB__ACB.html",
+        "https://game.criware.jp/manual/native/sofdec2/latest/usr_cmew_data3.html",
+        "https://game.criware.jp/manual/native/sofdec2/latest/usr_console_encoder.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/addon4u_assetsupport_assets_import.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/classCriWare_1_1CriFsBinder.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/classCriWare_1_1CriMana_1_1Player.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/cri4u_samples_crifs_basic_scene04.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/exp4u_adxlipsync.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/fs4u_qstart_data.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_overview.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/mana4u_usr_cmew_codec.html",
+        "https://game.criware.jp/manual/unity_plugin_en/latest/contents/structCriWare_1_1CriFsBinder_1_1ContentsFileInfo.html",
+        "https://github.com/Sewer56/CriFsV2Lib",
+        "https://github.com/Thealexbarney/VGAudio",
+        "https://github.com/Thealexbarney/VGAudio/blob/master/src/VGAudio/Codecs/CriHca/CriHcaDecoder.cs",
+        "https://github.com/blueskythlikesclouds/SonicAudioTools",
+        "https://github.com/donmai-me/WannaCRI",
+        "https://github.com/esperknight/CriPakTools/blob/master/CriPakTools/CPK.cs",
+        "https://github.com/mosamadeeb/CpkPatcher",
+        "https://github.com/t-wy/PyCriCodecs",
+        "https://github.com/vgmstream/vgmstream/blob/master/src/meta/awb.c"
+      ],
+      "typical_paths": [
+        {
+          "id": "conditional-unity-layout",
+          "patterns": [
+            "<ExecutableName>_Data/StreamingAssets/**/*.acb",
+            "<ExecutableName>_Data/StreamingAssets/**/*.awb",
+            "<ExecutableName>_Data/StreamingAssets/**/*.usm",
+            "<ExecutableName>_Data/StreamingAssets/**/*.cpk"
+          ],
+          "source_refs": [
+            "cri-unity-deploy",
+            "unity-streaming",
+            "unity-data-path"
+          ]
+        },
+        {
+          "id": "format-discovery-patterns",
+          "patterns": [
+            "**/*.acb",
+            "**/*.awb",
+            "**/*.adx",
+            "**/*.hca",
+            "**/*.usm",
+            "**/*.cpk"
+          ],
+          "source_refs": [
+            "cri-acb",
+            "cri-awb",
+            "cri-usm-encoder",
+            "cri-cpk-build",
+            "vgaudio"
+          ]
+        }
+      ]
+    }
+  },
+  "kind": "middleware",
+  "profile_id": "cri-middleware",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

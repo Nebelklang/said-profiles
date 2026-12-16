@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "picnic-panic-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1107180",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-picnic-panic-steam-1107180",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "picnic-panic"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1107180/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-picnic-panic-steam-1107180",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "picnic-panic-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "picnic-panic"
+        ]
+      },
+      "source": {
+        "url": "https://sabotagestudio.com/presskits/the-messenger-picnic-panic/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "A holiday on Voodkin Island turns into a rescue mission."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "picnic-panic-fact-cause",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "picnic-panic"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1107180/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "cause",
+        "type": "term"
+      },
+      "text_en": "Barma’thazël wants to use the captured creatures in rituals."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "picnic-panic-fact-return",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "picnic-panic"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1107180/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "return",
+        "type": "term"
+      },
+      "text_en": "The expansion adds stories involving the Shopkeeper."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "picnic-panic",
+    "level": "work",
+    "parents": [
+      "picnic-panic-setting",
+      "picnic-panic-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1107180/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "picnic-panic-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "picnic-panic-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1107180/"
+        },
+        "status": "confirmed",
+        "title_en": "The Messenger - Picnic Panic (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "the-messenger",
+    "franchises": [
+      "the-messenger"
+    ],
+    "id": "picnic-panic",
+    "lines": [
+      "picnic-panic-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1107180/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1107180/"
+    },
+    "status": "confirmed",
+    "title_en": "The Messenger - Picnic Panic",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

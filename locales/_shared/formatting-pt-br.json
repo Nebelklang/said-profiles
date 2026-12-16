@@ -1,0 +1,46 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "measurement": {
+          "speed": "kilometer-per-hour",
+          "system": "metric",
+          "weather_temperature": "celsius"
+        }
+      },
+      "id": "measurement",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/measurementData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/unitPreferenceData.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "plural": {
+          "cardinal": {
+            "many": "e = 0 and i != 0 and i % 1000000 = 0 and v = 0 or e != 0..5",
+            "one": "i = 0..1"
+          }
+        }
+      },
+      "id": "plural",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/ordinals.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/plurals.json"
+        }
+      ]
+    }
+  ],
+  "id": "formatting",
+  "locale": "pt-BR",
+  "schema": "said.locale.research.v1"
+}

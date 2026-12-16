@@ -1,0 +1,186 @@
+{
+  "conflicts": [
+    {
+      "claims": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "source_id": "source-c839445b8cf2",
+            "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+          },
+          "status": "confirmed",
+          "value": "2004-10-24"
+        },
+        {
+          "evidence": "source_backed",
+          "source": {
+            "ref": "Grand Theft Auto Advance — game database",
+            "source_id": "source-5e4d25d05654"
+          },
+          "status": "candidate",
+          "value": "2004-10-26"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-advance-date",
+      "source": {
+        "source_id": "source-c839445b8cf2",
+        "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+      },
+      "status": "candidate",
+      "text_en": "The official catalogue gives 24 October 2004; the fan database gives 26 October. Ordering relative to San Andreas is therefore not treated as an established day-level fact.",
+      "type": "release_metadata",
+      "work": "grand-theft-auto-advance"
+    }
+  ],
+  "entries": [
+    {
+      "domain": "catalogue_metadata",
+      "evidence": "source_backed",
+      "id": "catalogue-grand-theft-auto-advance",
+      "kind": "world_fact",
+      "source": {
+        "source_id": "source-c839445b8cf2",
+        "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:grand-theft-auto-advance",
+        "label_en": "Grand Theft Auto Advance",
+        "type": "work"
+      },
+      "text_en": "A separately catalogued game release."
+    },
+    {
+      "character": {
+        "id": "character:mike-advance",
+        "name_en": "Mike",
+        "voice_cast_unknown_locales": [
+          "de-DE",
+          "ja-JP"
+        ]
+      },
+      "evidence": "source_backed",
+      "id": "character-mike-advance",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "grand-theft-auto-advance"
+      },
+      "source": {
+        "locator": "Opening identification and appearance list",
+        "ref": "Mike — Grand Theft Auto Wiki",
+        "source_id": "source-c3a88c9bbfa8"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:mike-advance",
+        "label_en": "Mike",
+        "type": "character"
+      },
+      "text_en": "Protagonist of Grand Theft Auto Advance."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-grand-theft-auto-advance",
+    "level": "work",
+    "parents": [
+      "continuity-3d-universe",
+      "line-handheld-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "3d-universe"
+      ],
+      "franchise": "grand-theft-auto",
+      "lines": [
+        "handheld-games"
+      ],
+      "works": [
+        "grand-theft-auto-advance"
+      ]
+    },
+    "source": {
+      "source_id": "source-c839445b8cf2",
+      "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "3d-universe"
+    ],
+    "editions": [
+      {
+        "domain": "production_metadata",
+        "evidence": "source_backed",
+        "id": "grand-theft-auto-advance-edition-gba",
+        "platforms": [
+          "Game Boy Advance"
+        ],
+        "release_date": null,
+        "source": {
+          "source_id": "source-c839445b8cf2",
+          "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+        },
+        "status": "confirmed",
+        "title_en": "Game Boy Advance release",
+        "year": 2004
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "grand-theft-auto"
+    ],
+    "id": "grand-theft-auto-advance",
+    "known_predecessors_within_group": [],
+    "lines": [
+      "handheld-games"
+    ],
+    "medium": "game",
+    "publication_interval": {
+      "basis": "range_of_retained_source_claims",
+      "earliest": "2004-10-24",
+      "evidence": "inference",
+      "latest": "2004-10-26",
+      "source": {
+        "source_id": "source-c839445b8cf2",
+        "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+      },
+      "status": "candidate"
+    },
+    "release_order": 5,
+    "release_order_basis": "Conservative publication-interval group; equal ordinals mean unresolved ordering, not simultaneous release.",
+    "release_order_evidence": {
+      "evidence": "inference",
+      "source": {
+        "source_id": "source-c839445b8cf2",
+        "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+      },
+      "status": "candidate"
+    },
+    "release_order_group": "publication-group-005",
+    "release_order_is_uncertain": true,
+    "release_order_uncertainty_group": "2004-october-san-andreas-advance",
+    "scope_evidence": {
+      "evidence": "inference",
+      "source": {
+        "ref": "Grand Theft Auto — franchise overview",
+        "source_id": "source-b752b78fc5ed"
+      },
+      "status": "candidate",
+      "text_en": "Continuity membership and editorial-line assignment are research modeling choices informed by the cited franchise classification."
+    },
+    "source": {
+      "source_id": "source-c839445b8cf2",
+      "url": "https://www.rockstargames.com/games/grandtheftauto-gba"
+    },
+    "standalone": true,
+    "status": "confirmed",
+    "title_en": "Grand Theft Auto Advance",
+    "work_type": "standalone_game",
+    "year": 2004
+  }
+}

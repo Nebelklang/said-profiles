@@ -1,0 +1,195 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "disney-afternoon-collection-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "525040",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-disney-afternoon-collection-steam-525040",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "disney-afternoon-collection"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/525040/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-disney-afternoon-collection-steam-525040",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "disney-afternoon-collection-fact-collection",
+      "kind": "world_fact",
+      "scope": {
+        "editions": [
+          "disney-afternoon-collection-steam"
+        ],
+        "works": [
+          "disney-afternoon-collection"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/525040/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "collection",
+        "type": "term"
+      },
+      "text_en": "The original collection includes six games, among them two DuckTales titles."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "disney-afternoon-collection-fact-chip",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "disney-afternoon-collection"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/x/C43QQ48KM38G"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "chip",
+        "type": "term"
+      },
+      "text_en": "The German Xbox page names Al Katzone as the duo’s opponent."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "disney-afternoon-collection-fact-museum",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "disney-afternoon-collection"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/x/C43QQ48KM38G"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "museum",
+        "type": "term"
+      },
+      "text_en": "The museum preserves concept artwork from the original releases."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "disney-afternoon-collection-fact-switch",
+      "kind": "world_fact",
+      "scope": {
+        "editions": [
+          "disney-afternoon-collection-switch"
+        ],
+        "works": [
+          "disney-afternoon-collection"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/The-Disney-Afternoon-Collection-3020629.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "collection",
+        "type": "term"
+      },
+      "text_en": "The Switch edition adds Bonkers and Goof Troop for a total of eight games."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "disney-afternoon-collection",
+    "level": "work",
+    "parents": [
+      "disney-afternoon-collection-setting",
+      "disney-afternoon-collection-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/525040/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "disney-afternoon-collection-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "disney-afternoon-collection-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/525040/"
+        },
+        "status": "confirmed",
+        "title_en": "The Disney Afternoon Collection (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "disney-afternoon-collection-switch",
+        "platforms": [
+          "Nintendo Switch"
+        ],
+        "source": {
+          "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/The-Disney-Afternoon-Collection-3020629.html"
+        },
+        "status": "confirmed",
+        "title_en": "Nintendo Switch",
+        "year": 2026
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "disney-afternoon"
+    ],
+    "id": "disney-afternoon-collection",
+    "lines": [
+      "disney-afternoon-collection-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/525040/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/525040/"
+    },
+    "status": "confirmed",
+    "title_en": "The Disney Afternoon Collection",
+    "year": 2017
+  }
+}

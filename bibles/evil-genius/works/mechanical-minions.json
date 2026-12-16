@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "mechanical-minions-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1531606",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mechanical-minions-steam-1531606",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mechanical-minions"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1531606/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mechanical-minions-steam-1531606",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mechanical-minions-fact-recruit",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mechanical-minions"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1531606/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "recruit",
+        "type": "term"
+      },
+      "text_en": "Mechanical minions come directly from assembly lines."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mechanical-minions-fact-care",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mechanical-minions"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1531606/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "care",
+        "type": "term"
+      },
+      "text_en": "They need regular charging instead of food or wages."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mechanical-minions",
+    "level": "work",
+    "parents": [
+      "mechanical-minions-setting",
+      "mechanical-minions-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1531606/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mechanical-minions-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mechanical-minions-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1531606/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Evil Genius 2: Mechanical Minions Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "world-domination",
+    "franchises": [
+      "evil-genius"
+    ],
+    "id": "mechanical-minions",
+    "lines": [
+      "mechanical-minions-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1531606/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1531606/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Evil Genius 2: Mechanical Minions Pack",
+    "year": 2021
+  }
+}

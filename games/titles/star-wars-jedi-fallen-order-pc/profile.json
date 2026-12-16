@@ -1,0 +1,323 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "claim_status": "inference",
+        "sources": [
+          "jo-locales",
+          "jo-en",
+          "jo-steam"
+        ]
+      },
+      "locales": {
+        "de": {
+          "steam_depot_id": "1172385"
+        },
+        "en": {
+          "paths": [
+            "SwGame/Content/Paks/pakchunk2-WindowsNoEditor.pak"
+          ],
+          "steam_depot_id": "1172382"
+        },
+        "es-419": {
+          "steam_depot_id": "1178731"
+        },
+        "es-ES": {
+          "steam_depot_id": "1172387"
+        },
+        "fr": {
+          "steam_depot_id": "1172384"
+        },
+        "it": {
+          "steam_depot_id": "1172386"
+        },
+        "ja": {
+          "steam_depot_id": "1178732"
+        },
+        "pl": {
+          "steam_depot_id": "1172388"
+        },
+        "pt-BR": {
+          "steam_depot_id": "1178733"
+        },
+        "ru": {
+          "steam_depot_id": "1172389"
+        }
+      },
+      "note": "Depot IDs identify matching language packages. The English PAK path is confirmed by its manifest. Package names alone do not identify their individual voice assets.",
+      "path_scope": "install_relative"
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "mp4",
+          "note": "Documented loose skill-preview videos. Audio streams and cinematic movie locations are unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "SwGame/Content/Movies/Skill tree/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "jo-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "jo-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "SwGame/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "jo-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "1172380"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "jo-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "1172381"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1172381/"
+      },
+      {
+        "url": "https://help.ea.com/en/articles/platforms/ea-app-change-language-settings/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1172382/"
+      },
+      {
+        "url": "https://steamdb.info/app/1172380/depots/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1172380/?l=english"
+      },
+      {
+        "url": "https://www.nexusmods.com/starwarsjedifallenorder/mods/798"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "jo-locales",
+          "jo-steam"
+        ]
+      },
+      "id": "locale-depot-is-not-dub",
+      "severity": "medium",
+      "summary": "A named Korean depot exists although the publisher's Steam table does not list a Korean full dub."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "jo-locales",
+        "jo-ea"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "Steam distributes separate language depots. The EA app documents selecting a game language during installation for supported games. Independent selection and the exact Steam in-game controls remain unresolved."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "jo-steam"
+      ]
+    },
+    "note": "Steam leaves its subtitle column empty. Korean has a named language depot but lacks a Full Audio checkmark. The depot name alone does not establish a localized Korean dub.",
+    "scope": "steam_pc",
+    "switching": "Steam distributes separate language depots. The EA app documents selecting a game language during installation for supported games. Independent selection and the exact Steam in-game controls remain unresolved.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pl",
+      "pt-BR",
+      "ru",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "jo-translation-pak"
+      ]
+    },
+    "path": "SwGame/Content/Paks/",
+    "requires_repack": true,
+    "strategy": "pak_overlay"
+  },
+  "profile_id": "star-wars-jedi-fallen-order-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Star Wars Jedi: Fallen Order",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "jo-steam"
+      ]
+    },
+    "game_id": "star-wars-jedi-fallen-order",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

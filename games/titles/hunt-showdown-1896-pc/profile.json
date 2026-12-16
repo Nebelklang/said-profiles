@@ -1,0 +1,146 @@
+{
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": "hunt-config"
+    },
+    "required_relative_paths": [
+      "hunt.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "hunt-config",
+        "source": "steam_app_id",
+        "value": "594650"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 5 and Xbox Series X|S editions."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": "hunt-launch"
+      },
+      "id": "ps5-xbox-series-1896"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "classification": "source_supported",
+      "source": "hunt-launch"
+    },
+    "runtime": "CRYENGINE 5.11"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "sources_reviewed",
+    "sources": [
+      {
+        "ref": "hunt-config",
+        "url": "https://steamdb.info/app/594650/config/"
+      },
+      {
+        "ref": "hunt-launch",
+        "url": "https://www.huntshowdown.com/news/introducing-hunt-showdown-1896-out-now-on-pc-ps5-xbox-series-x-s"
+      },
+      {
+        "ref": "hunt-eac",
+        "url": "https://www.huntshowdown.com/legal-terms/en_US/privacy-policy/4"
+      },
+      {
+        "ref": "hunt-25",
+        "url": "https://www.reddit.com/user/HuntShowdownOfficial/comments/1np9fiv/update_25_web_of_the_empress_now_live_pc_consoles/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:cryengine"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": "hunt-config"
+    },
+    "limited_voice": [
+      {
+        "evidence": {
+          "classification": "source_supported",
+          "confidence": "community_reported",
+          "source": "hunt-25"
+        },
+        "locale": "zh",
+        "scope": "basic_tutorial",
+        "since": "2.5"
+      }
+    ],
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "anti_cheat": "Easy Anti-Cheat",
+    "evidence": {
+      "classification": "inference",
+      "source": [
+        "hunt-eac",
+        "hunt-launch"
+      ]
+    },
+    "strategy": "not_recommended"
+  },
+  "profile_id": "hunt-showdown-1896-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "hunt-25",
+      "url": "https://www.reddit.com/user/HuntShowdownOfficial/comments/1np9fiv/update_25_web_of_the_empress_now_live_pc_consoles/"
+    },
+    {
+      "id": "hunt-config",
+      "url": "https://steamdb.info/app/594650/config/"
+    },
+    {
+      "id": "hunt-eac",
+      "url": "https://www.huntshowdown.com/legal-terms/en_US/privacy-policy/4"
+    },
+    {
+      "id": "hunt-launch",
+      "url": "https://www.huntshowdown.com/news/introducing-hunt-showdown-1896-out-now-on-pc-ps5-xbox-series-x-s"
+    }
+  ],
+  "title": {
+    "display_name": "Hunt: Showdown 1896",
+    "game_id": "hunt-showdown-1896",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

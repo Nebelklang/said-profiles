@@ -1,0 +1,216 @@
+{
+  "build_identity": {
+    "archives": {
+      "layout_ref": "re-pak-base-patch"
+    },
+    "required_relative_paths": [
+      "EXOPRIMAL.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1286320"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "1286321"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": null,
+        "platforms": [
+          "pc-windows"
+        ],
+        "stores": [
+          "microsoft-store"
+        ]
+      },
+      "id": "microsoft-store"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "xbox-one",
+          "xbox-series"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claims": {
+      "build_identity": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "exo-faq",
+          "exo-depot"
+        ]
+      },
+      "editions": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "exo-faq",
+          "exo-pc-store"
+        ]
+      },
+      "locales": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "exo-faq",
+          "exo-languages",
+          "exo-store"
+        ]
+      },
+      "mod_injection": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "exo-store",
+          "exo-faq"
+        ]
+      },
+      "title": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "exo-store",
+          "exo-engine"
+        ]
+      }
+    },
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "exo-store",
+        "url": "https://store.steampowered.com/app/1286320/"
+      },
+      {
+        "ref": "exo-engine",
+        "url": "https://www.capcom.co.jp/ir/english/data/oar/2023/devtop.html"
+      },
+      {
+        "ref": "exo-faq",
+        "url": "https://info.exoprimal.com/en/pages/faq_230710_004/"
+      },
+      {
+        "ref": "exo-pc-store",
+        "url": "https://info.exoprimal.com/en/pages/faq_230710_002/"
+      },
+      {
+        "ref": "exo-depot",
+        "url": "https://steamdb.info/depot/1286321/manifests/"
+      },
+      {
+        "ref": "exo-languages",
+        "url": "https://store.steampowered.com/api/appdetails?appids=1286320&l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:re-engine"
+  ],
+  "kind": "title",
+  "locales": {
+    "navigation_voice": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "menu_path": [
+        "Settings",
+        "General",
+        "Gameplay",
+        "Language Settings"
+      ],
+      "navigation_voice_option": "AI Voice Language"
+    },
+    "text": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US"
+    ],
+    "voice_scope": "cutscene_and_npc"
+  },
+  "mod_injection": {
+    "anti_cheat": "Easy Anti-Cheat",
+    "online_only": true,
+    "strategy": "not_recommended"
+  },
+  "profile_id": "exoprimal-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "exo-depot",
+      "url": "https://steamdb.info/depot/1286321/manifests/"
+    },
+    {
+      "id": "exo-engine",
+      "url": "https://www.capcom.co.jp/ir/english/data/oar/2023/devtop.html"
+    },
+    {
+      "id": "exo-faq",
+      "url": "https://info.exoprimal.com/en/pages/faq_230710_004/"
+    },
+    {
+      "id": "exo-languages",
+      "url": "https://store.steampowered.com/api/appdetails?appids=1286320&l=english"
+    },
+    {
+      "id": "exo-pc-store",
+      "url": "https://info.exoprimal.com/en/pages/faq_230710_002/"
+    },
+    {
+      "id": "exo-store",
+      "url": "https://store.steampowered.com/app/1286320/"
+    },
+    {
+      "id": "ref",
+      "url": "https://reframework.praydog.com/"
+    }
+  ],
+  "title": {
+    "display_name": "Exoprimal",
+    "game_id": "exoprimal",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

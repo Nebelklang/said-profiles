@@ -1,0 +1,138 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "mad-dash-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1048020",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mad-dash-steam-1048020",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mad-dash"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1048020/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mad-dash-steam-1048020",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mad-dash-fact-goal",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mad-dash"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1048020/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "goal",
+        "type": "term"
+      },
+      "text_en": "Friends can work together to restore a ruined lighthouse."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mad-dash-fact-work",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mad-dash"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1048020/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work",
+        "type": "term"
+      },
+      "text_en": "The group harvests crops and catches fish to fill orders."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mad-dash",
+    "level": "work",
+    "parents": [
+      "mad-dash-setting",
+      "mad-dash-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1048020/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mad-dash-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mad-dash-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1048020/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Harvest Moon: Mad Dash (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "harvest-moon-natsume"
+    ],
+    "id": "mad-dash",
+    "lines": [
+      "mad-dash-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1048020/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1048020/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Harvest Moon: Mad Dash",
+    "year": 2019
+  }
+}

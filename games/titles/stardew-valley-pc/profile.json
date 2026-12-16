@@ -1,0 +1,277 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sdv-store"
+        ]
+      },
+      "scope": "no_full_dialogue_voice_listed"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sdv-xnb",
+          "sdv-dialog"
+        ]
+      },
+      "note": "The portrait directory is established. Separate voice-driven animation tracks remain unknown.",
+      "paths": [
+        "Content/Portraits/*.xnb"
+      ],
+      "type": "portrait_sprites"
+    },
+    "subtitles": {
+      "binding": "npc_dialogue_and_speech_bubbles",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sdv-dialog"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "localized_asset_name_plus_key",
+      "containers": [
+        {
+          "format": "xnb",
+          "member_format": "keyed_strings",
+          "paths": [
+            "Content/Characters/Dialogue/*.xnb",
+            "Content/Data/ExtraDialogue.xnb",
+            "Content/Strings/Characters.xnb",
+            "Content/Strings/Events.xnb",
+            "Content/Strings/SpeechBubbles.xnb",
+            "Content/Strings/StringsFromCSFiles.xnb"
+          ],
+          "token_profile": "stardew-dialogue-control-codes"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sdv-dialog",
+          "sdv-xnb",
+          "sdv-api"
+        ]
+      },
+      "note": "The base paths include the English assets. Localized suffixes are handled by the content loader."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sdv-dialog",
+        "sdv-xnb"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Content/Characters/Dialogue/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "sdv-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "413150"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The legacy Windows compatibility branch uses XNA. The modern branch uses MonoGame."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sdv-mono"
+        ]
+      },
+      "id": "steam-compatibility"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sdv-mono"
+      ]
+    },
+    "runtime": "MonoGame"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://stardewvalleywiki.com/Modding%3AModder_Guide/APIs/Content"
+      },
+      {
+        "url": "https://stardewvalleywiki.com/Modding%3AContent_Patcher"
+      },
+      {
+        "url": "https://stardewvalleywiki.com/Modding%3ADialogue"
+      },
+      {
+        "url": "https://github.com/Pathoschild/SMAPI/blob/develop/docs/release-notes-archived.md"
+      },
+      {
+        "url": "https://store.steampowered.com/app/413150/?l=english"
+      },
+      {
+        "url": "https://stardewvalleywiki.com/Modding%3AConsole_commands"
+      },
+      {
+        "url": "https://stardewvalleywiki.com/Modding%3AEditing_XNB_files"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:xna-fna"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sdv-store"
+      ]
+    },
+    "switching": "title_screen_language_menu",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "sdv-switch",
+          "sdv-api"
+        ]
+      },
+      "mechanism": "title_screen_language_menu"
+    },
+    "text": [
+      "en",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "fr",
+      "it",
+      "hu",
+      "ko",
+      "tr"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "sdv-store",
+        "sdv-cp"
+      ]
+    },
+    "non_destructive": true,
+    "note": "For offline play, apply keyed EditData changes in a Content Patcher pack. The base XNB files remain the clean comparison input.",
+    "offline_strategy": "smapi_content_patcher_edit_data",
+    "requires_repack": false,
+    "strategy": "not_recommended_online"
+  },
+  "profile_id": "stardew-valley-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "sdv-api",
+      "url": "https://stardewvalleywiki.com/Modding%3AModder_Guide/APIs/Content"
+    },
+    {
+      "id": "sdv-cp",
+      "url": "https://stardewvalleywiki.com/Modding%3AContent_Patcher"
+    },
+    {
+      "id": "sdv-dialog",
+      "url": "https://stardewvalleywiki.com/Modding%3ADialogue"
+    },
+    {
+      "id": "sdv-mono",
+      "url": "https://github.com/Pathoschild/SMAPI/blob/develop/docs/release-notes-archived.md"
+    },
+    {
+      "id": "sdv-store",
+      "url": "https://store.steampowered.com/app/413150/?l=english"
+    },
+    {
+      "id": "sdv-switch",
+      "url": "https://stardewvalleywiki.com/Modding%3AConsole_commands"
+    },
+    {
+      "id": "sdv-xnb",
+      "url": "https://stardewvalleywiki.com/Modding%3AEditing_XNB_files"
+    },
+    {
+      "id": "xnb",
+      "url": "https://docs.monogame.net/articles/getting_started/content_pipeline/content_builder/index.html"
+    }
+  ],
+  "title": {
+    "display_name": "Stardew Valley",
+    "edition": "Steam Windows modern desktop branch, offline",
+    "game_id": "stardew-valley",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

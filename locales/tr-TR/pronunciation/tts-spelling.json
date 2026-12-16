@@ -1,0 +1,76 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "input": "NPC’ye",
+            "spoken": "ne pe ceye"
+          },
+          {
+            "input": "USB’yi",
+            "spoken": "u se beyi"
+          },
+          {
+            "input": "AI’ya",
+            "spoken": "yapay zekâya"
+          }
+        ],
+        "operation": "inflect_final_spoken_unit",
+        "scope": "known_turkish_affix"
+      },
+      "id": "tr-tts-suffix",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "operation": "normalization_language",
+        "scope": "s2.1-pro/s2-pro/s1",
+        "value": "tr-TR"
+      },
+      "id": "tr-tts-fish-s2-normalization",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech.md#supported-normalization-languages"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "operation": "turkish_transport",
+        "scope": "s3-pro",
+        "value": "as_written"
+      },
+      "id": "tr-tts-fish-s3-normalization",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech.md#supported-normalization-languages"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "ipa": "review_only",
+        "operation": "compare_rendered_variants",
+        "review": "pending",
+        "scope": "drama-3",
+        "signals": [
+          "word_identity",
+          "syllable_count",
+          "stress",
+          "duration",
+          "suffix"
+        ]
+      },
+      "id": "tr-tts-fish-drama-review",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3.md"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "tr-TR",
+  "schema": "said.locale.pronunciation.v1"
+}

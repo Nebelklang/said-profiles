@@ -1,0 +1,265 @@
+{
+  "assets": {
+    "audio_voice": {
+      "available": false,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ct-steam",
+          "ct-ext"
+        ]
+      }
+    },
+    "subtitles": {
+      "fmv_variant": {
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "ct-fmv-subtitle"
+          ]
+        },
+        "locale": "en",
+        "path": "007-en.dat"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Chrono Trigger resource archive",
+          "paths": [
+            "resources.bin"
+          ],
+          "text_format": {
+            "evidence": {
+              "confidence": "community_reported",
+              "sources": [
+                "ct-text-report"
+              ]
+            },
+            "value": "txt"
+          }
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ct-viewer",
+          "ct-mod",
+          "ct-depot"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ct-fmv",
+              "ct-depot"
+            ]
+          },
+          "format": "MP4 payload in DAT wrapper",
+          "locale_variant_candidates": {
+            "classification": "inference",
+            "en": "007-en.dat",
+            "evidence": {
+              "confidence": "documented_unverified",
+              "sources": [
+                "ct-depot"
+              ]
+            }
+          },
+          "paths": [
+            "001.dat",
+            "002.dat",
+            "003.dat",
+            "004.dat",
+            "005.dat",
+            "006.dat",
+            "007.dat",
+            "007-en.dat",
+            "008.dat"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ct-fmv",
+          "ct-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ct-depot",
+        "ct-steam"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Chrono Trigger.exe",
+      "resources.bin",
+      "libcocos2d.dll"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "613830"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "613831"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ct-depot",
+        "url": "https://steamdb.info/depot/613831/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ct-ext",
+        "url": "https://github.com/TheRealBiggs/ctext/blob/main/README.md"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ct-fmv",
+        "url": "https://github.com/davidluzgouveia/ct-fmv"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ct-fmv-subtitle",
+        "url": "https://steamcommunity.com/app/613830/discussions/0/1696040635910037783/?ctp=17&l=koreana"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ct-lang",
+        "url": "https://steamcommunity.com/app/613830/discussions/0/1696048879958997095/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ct-mod",
+        "url": "https://github.com/jimzrt/ChronoMod/blob/main/README.md"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ct-steam",
+        "url": "https://store.steampowered.com/app/613830/?l=english"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ct-text-report",
+        "url": "https://steamcommunity.com/app/613830/discussions/0/1698294337779837538/?ctp=10"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ct-viewer",
+        "url": "https://github.com/GitExl/CTViewer"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:cocos2d-x"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ct-steam"
+      ]
+    },
+    "switching": "steam_game_language",
+    "switching_evidence": {
+      "confidence": "community_reported",
+      "sources": [
+        "ct-lang"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ct-mod"
+      ]
+    },
+    "non_destructive": false,
+    "requires_repack": true,
+    "strategy": "ChronoMod CTP resource patch",
+    "tool": "ChronoMod"
+  },
+  "profile_id": "chrono-trigger-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ct-depot",
+      "url": "https://steamdb.info/depot/613831/"
+    },
+    {
+      "id": "ct-ext",
+      "url": "https://github.com/TheRealBiggs/ctext/blob/main/README.md"
+    },
+    {
+      "id": "ct-fmv",
+      "url": "https://github.com/davidluzgouveia/ct-fmv"
+    },
+    {
+      "id": "ct-fmv-subtitle",
+      "url": "https://steamcommunity.com/app/613830/discussions/0/1696040635910037783/?ctp=17&l=koreana"
+    },
+    {
+      "id": "ct-lang",
+      "url": "https://steamcommunity.com/app/613830/discussions/0/1696048879958997095/"
+    },
+    {
+      "id": "ct-mod",
+      "url": "https://github.com/jimzrt/ChronoMod/blob/main/README.md"
+    },
+    {
+      "id": "ct-steam",
+      "url": "https://store.steampowered.com/app/613830/?l=english"
+    },
+    {
+      "id": "ct-text-report",
+      "url": "https://steamcommunity.com/app/613830/discussions/0/1698294337779837538/?ctp=10"
+    },
+    {
+      "id": "ct-viewer",
+      "url": "https://github.com/GitExl/CTViewer"
+    }
+  ],
+  "title": {
+    "display_name": "Chrono Trigger",
+    "game_id": "chrono-trigger",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

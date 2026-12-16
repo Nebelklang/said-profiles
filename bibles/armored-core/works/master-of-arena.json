@@ -1,0 +1,200 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-lana-neilson",
+      "kind": "character",
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21312_00-ARMOREDCOREMOA00"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:lana-neilson",
+        "label_en": "Lana Neilson",
+        "type": "character"
+      },
+      "text_en": "Operator who sponsors the player’s entry into the Arena."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-hustler-one",
+      "kind": "character",
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21312_00-ARMOREDCOREMOA00"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:hustler-one",
+        "label_en": "Hustler One",
+        "type": "character"
+      },
+      "text_en": "Top-ranked Raven and pilot associated with Nine-Ball."
+    },
+    {
+      "category": "machine",
+      "evidence": "source_backed",
+      "id": "term-nine-ball",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21312_00-ARMOREDCOREMOA00"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:nine-ball",
+        "label_en": "Nine-Ball",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-personas-reveal",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "related_subjects": [
+        "character:lana-neilson",
+        "term:nine-ball"
+      ],
+      "revealed_in": {
+        "event": "Final factory confrontation",
+        "work": "master-of-arena"
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Armored_Core%3A_Master_of_Arena"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:hustler-one",
+        "type": "character"
+      },
+      "text_en": "Hustler One and Lana are personas of the AI that controls the Nine-Ball units."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-lana-spelling",
+      "items": [
+        {
+          "source": {
+            "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21312_00-ARMOREDCOREMOA00"
+          },
+          "value": "Lana Neilson"
+        },
+        {
+          "source": {
+            "url": "https://gamefaqs.gamespot.com/ps/196635-armored-core-master-of-arena/faqs/11523"
+          },
+          "value": "Lana Nielsen"
+        }
+      ],
+      "kind": "conflict",
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21312_00-ARMOREDCOREMOA00"
+      },
+      "sources": [
+        {
+          "url": "https://gamefaqs.gamespot.com/ps/196635-armored-core-master-of-arena/faqs/11523"
+        }
+      ],
+      "state": "open",
+      "status": "candidate",
+      "subject": {
+        "id": "issue:lana-spelling",
+        "label_en": "Lana surname spelling",
+        "type": "issue"
+      },
+      "text_en": "The current store and a legacy English walkthrough record different spellings."
+    }
+  ],
+  "layer": {
+    "id": "work-master-of-arena",
+    "level": "work",
+    "parents": [
+      "continuity-classic",
+      "line-console-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "master-of-arena"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "classic"
+    ],
+    "continuity_evidence": {
+      "evidence": "source_backed",
+      "source": {
+        "url": "https://blog.playstation.com/2025/03/12/armored-core-a-history-of-from-softwares-mech-saga/"
+      },
+      "status": "confirmed"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "moa-game-archives",
+        "market": "Japan",
+        "platforms": [
+          "PlayStation Network"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Armored_Core%3A_Master_of_Arena"
+        },
+        "status": "candidate",
+        "type": "reissue",
+        "year": 2007
+      },
+      {
+        "evidence": "source_backed",
+        "id": "moa-classics",
+        "market": "Germany",
+        "platforms": [
+          "PlayStation 4",
+          "PlayStation 5"
+        ],
+        "source": {
+          "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21312_00-ARMOREDCOREMOA00"
+        },
+        "status": "confirmed",
+        "type": "emulated_reissue",
+        "year": 2025
+      }
+    ],
+    "evidence": "source_backed",
+    "first_release_platforms": [
+      "PlayStation"
+    ],
+    "franchises": [
+      "armored-core"
+    ],
+    "id": "master-of-arena",
+    "language_evidence": [
+      {
+        "edition": "moa-classics",
+        "evidence": "source_backed",
+        "full_audio": [
+          "en"
+        ],
+        "screen": [
+          "en"
+        ],
+        "source": {
+          "url": "https://store.playstation.com/de-de/product/UP0506-PPSA21312_00-ARMOREDCOREMOA00"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "console-games"
+    ],
+    "medium": "game",
+    "release_order": 3,
+    "source": {
+      "url": "https://www.fromsoftware.jp/jp/pressrelease/20180710_armoredcore_20thA.html"
+    },
+    "status": "confirmed",
+    "title_en": "Armored Core: Master of Arena",
+    "year": 1999
+  }
+}

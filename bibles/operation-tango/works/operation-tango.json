@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "operation-tango-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1335790",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-operation-tango-steam-1335790",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "operation-tango"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1335790/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-operation-tango-steam-1335790",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "operation-tango-fact-agent",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "operation-tango"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1335790/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "agent",
+        "type": "term"
+      },
+      "text_en": "An agent and a hacker work together in a near-future setting."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "operation-tango-fact-hacker",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "operation-tango"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/operation-tango/9p937rkzlh9f"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "hacker",
+        "type": "term"
+      },
+      "text_en": "The partners communicate by voice from distinct perspectives."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "operation-tango-fact-mode",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "operation-tango"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/operation-tango/9p937rkzlh9f"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mode",
+        "type": "term"
+      },
+      "text_en": "The challenge update adds a new area and puzzles."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "operation-tango",
+    "level": "work",
+    "parents": [
+      "operation-tango-setting",
+      "operation-tango-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1335790/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "operation-tango-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "operation-tango-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1335790/"
+        },
+        "status": "confirmed",
+        "title_en": "Operation: Tango (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "operation-tango"
+    ],
+    "id": "operation-tango",
+    "lines": [
+      "operation-tango-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1335790/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1335790/"
+    },
+    "status": "confirmed",
+    "title_en": "Operation: Tango",
+    "year": 2021
+  }
+}

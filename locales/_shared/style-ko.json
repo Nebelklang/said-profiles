@@ -1,0 +1,86 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "- ",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false
+        },
+        "language": "Korean",
+        "lines": {
+          "count": {
+            "applies_to": "line_length",
+            "latin": 0.5,
+            "punctuation": 0.5,
+            "space": 0.5
+          },
+          "early_wrap_conditions": [
+            "three_or_more_punctuation_marks",
+            "quoted_sentence"
+          ],
+          "max_chars_per_line": 16,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "clock": "12h_except_military",
+          "representation": [
+            "words",
+            "digits"
+          ]
+        },
+        "open": {
+          "quotes.nested": {
+            "evidence": "unverified",
+            "id": "QUOTE-NESTING"
+          }
+        },
+        "quotes": {
+          "multi_cue": "each_cue",
+          "on_screen_text": "double_curly",
+          "outer": "single_curly",
+          "voiceover": "unquoted"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 12,
+              "children": 9
+            },
+            "sdh": {
+              "adult": 14,
+              "children": 11
+            }
+          }
+        },
+        "sdh": {
+          "avoid_repeated_speaker_ids": true,
+          "dub_basis": "dub_audio_or_script",
+          "id_component_separator": "/",
+          "label_delimiter": "square_brackets",
+          "label_metadata_fields": [
+            "source",
+            "speech_style",
+            "language"
+          ],
+          "language_component_order": "last",
+          "plot_significant_silence": true,
+          "plot_significant_sound": "caption",
+          "speaker_id_trigger": "speaker_unclear_at_onset"
+        }
+      },
+      "id": "ko",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/216001127-Korean-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "ko",
+  "schema": "said.locale.research.v1"
+}

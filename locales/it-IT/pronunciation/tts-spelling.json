@@ -1,0 +1,163 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "perché",
+            "written": "perché"
+          },
+          {
+            "spoken": "caffè",
+            "written": "caffè"
+          },
+          {
+            "spoken": "ventitré",
+            "written": "ventitré"
+          }
+        ],
+        "operation": "preserve_written_accents",
+        "scope": "it-IT"
+      },
+      "id": "it-pron-tts-spelling-standard-accents",
+      "source": {
+        "url": "https://accademiadellacrusca.it/it/consulenza/vademecum-sull-accento-quando-indicarlo-e-dove-pronunciarlo/34"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "anchor_noun",
+            "spoken": "àncora",
+            "written": "ancora"
+          },
+          {
+            "context": "still_adverb",
+            "spoken": "ancóra",
+            "written": "ancora"
+          }
+        ],
+        "operation": "mark_stressed_vowel_if_selected",
+        "render_review": "pending",
+        "scope": "it-IT_synthesis_alias",
+        "vowels": {
+          "a": "à",
+          "e": "é",
+          "i": "ì",
+          "o": "ó",
+          "u": "ù",
+          "ɔ": "ò",
+          "ɛ": "è"
+        }
+      },
+      "id": "it-pron-tts-spelling-stress-hint",
+      "source": {
+        "url": "https://www.treccani.it/magazine/lingua_italiana/articoli/scritto_e_parlato/punteggiatura11.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "l'una",
+            "written": "l’una"
+          }
+        ],
+        "operation": "preserve_elision_boundary",
+        "scope": "it-IT",
+        "text_layer": "synthesis_only"
+      },
+      "id": "it-pron-tts-spelling-apostrophe",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/date-prontuario_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "u esse bi",
+            "written": "USB"
+          }
+        ],
+        "operation": "join_italian_letter_names_with_spaces",
+        "scope": "it-IT_synthesis_alias",
+        "separator": " "
+      },
+      "id": "it-pron-tts-spelling-spell-letters",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/nomi-delle-prontuario-lettere_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ef bi ài",
+            "written": "FBI"
+          }
+        ],
+        "operation": "use_entry_language_and_reading",
+        "scope": "it-IT_synthesis_alias"
+      },
+      "id": "it-pron-tts-spelling-foreign-initialism",
+      "source": {
+        "url": "https://www.treccani.it/enciclopedia/sigle_%28Enciclopedia-dell%27Italiano%29/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ghèimer",
+            "written": "gamer"
+          },
+          {
+            "spoken": "lutàre",
+            "written": "lootare"
+          }
+        ],
+        "operation": "use_entry_spoken_when_present",
+        "render_review": "pending",
+        "scope": "it-IT_synthesis_alias",
+        "text_layer": "synthesis_only"
+      },
+      "id": "it-pron-tts-spelling-italianized-loan",
+      "source": {
+        "url": "https://tieulgnu.s3.amazonaws.com/ebf/6891c8d101794e05b33f00d57ab54a45.pdf#page=121"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "close": "<|phoneme_end|>",
+        "examples": [
+          {
+            "spoken": "<|phoneme_start|>kafˈfɛ<|phoneme_end|>.",
+            "written": "caffè."
+          }
+        ],
+        "ipa_delimiters": false,
+        "italian_render_status": "pending",
+        "open": "<|phoneme_start|>",
+        "operation": "wrap_one_word_of_ipa",
+        "punctuation_position": "outside",
+        "scope": "Fish Audio Drama 3"
+      },
+      "id": "it-pron-tts-spelling-drama3-inline",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/english"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "it-IT",
+  "schema": "said.locale.pronunciation.v1"
+}

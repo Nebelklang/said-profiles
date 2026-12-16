@@ -1,0 +1,247 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "term-painkillers",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:painkillers",
+        "label_en": "Painkillers",
+        "type": "concept"
+      },
+      "term_type": "item",
+      "text_en": "Restore health."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-shootdodge",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:shootdodge",
+        "label_en": "Shootdodge",
+        "type": "concept"
+      },
+      "term_type": "ability"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-new-york-minute",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:new-york-minute",
+        "label_en": "New York Minute",
+        "type": "concept"
+      },
+      "term_type": "mode"
+    },
+    {
+      "actor_id": "actor:james-mccaffrey",
+      "evidence": "source_backed",
+      "id": "cast-mp2-max-payne-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:max-payne",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:wendy-hoopes",
+      "evidence": "source_backed",
+      "id": "cast-mp2-mona-sax-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:mona-sax",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:jonathan-davis",
+      "evidence": "source_backed",
+      "id": "cast-mp2-vladimir-lem-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:vladimir-lem",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:fred-berman",
+      "evidence": "source_backed",
+      "id": "cast-mp2-vinnie-gognitti-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:vinnie-gognitti",
+        "type": "character"
+      }
+    },
+    {
+      "audio": false,
+      "edition": "mp2-windows-steam",
+      "evidence": "source_backed",
+      "id": "language-mp2-windows-steam-de-de",
+      "kind": "language_availability",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://store.steampowered.com/app/12150/?cc=&l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mp2",
+        "type": "work"
+      },
+      "subtitles": false,
+      "text": false
+    },
+    {
+      "edition": "mp2-windows-german-retail",
+      "evidence": "source_backed",
+      "id": "language-mp2-windows-german-retail-de-de",
+      "kind": "language_availability",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://www.mogelpower.de/manuals/Max_Payne_2_Handbuch.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mp2",
+        "type": "work"
+      },
+      "text": true
+    }
+  ],
+  "layer": {
+    "id": "mp2",
+    "level": "work",
+    "parents": [
+      "mp-game",
+      "mp-main"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "mp2"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "mp-game": {
+        "evidence": "source_backed",
+        "relation": "after",
+        "relative_to": "mp1",
+        "source": {
+          "url": "https://www.remedygames.com/games/max-payne-2"
+        },
+        "status": "confirmed"
+      }
+    },
+    "continuities": [
+      "mp-game"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mp2-windows",
+        "source": {
+          "url": "https://www.remedygames.com/games/max-payne-2"
+        },
+        "status": "confirmed",
+        "year": 2003
+      },
+      {
+        "evidence": "source_backed",
+        "id": "mp2-windows-steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/12150/?cc=&l=german"
+        },
+        "status": "confirmed",
+        "year": null
+      },
+      {
+        "evidence": "source_backed",
+        "id": "mp2-ps2",
+        "source": {
+          "url": "https://www.remedygames.com/games/max-payne-2"
+        },
+        "status": "confirmed",
+        "year": 2003
+      },
+      {
+        "evidence": "source_backed",
+        "id": "mp2-xbox",
+        "source": {
+          "url": "https://www.remedygames.com/games/max-payne-2"
+        },
+        "status": "confirmed",
+        "year": 2003
+      },
+      {
+        "evidence": "source_backed",
+        "id": "mp2-windows-german-retail",
+        "source": {
+          "url": "https://support.rockstargames.com/articles/7umw67avUPX2KuCKdTD9tP/patch-info-max-payne-2-the-fall-of-max-payne"
+        },
+        "status": "confirmed",
+        "year": 2003
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "franchise-max-payne"
+    ],
+    "id": "mp2",
+    "lines": [
+      "mp-main"
+    ],
+    "medium": "game",
+    "release_order": 2,
+    "source": {
+      "url": "https://www.remedygames.com/games/max-payne-2"
+    },
+    "status": "confirmed",
+    "text_en": "Sequel to Max Payne.",
+    "title_en": "Max Payne 2: The Fall of Max Payne",
+    "year": 2003
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "codec": "XMA2",
+          "format": "RIFF WAVE",
+          "format_struct": "XMA2WAVEFORMATEX",
+          "format_struct_bytes": 52,
+          "seek_chunk": "seek",
+          "wave_format_tag": "0x0166"
+        },
+        {
+          "codecs": [
+            "WMAUDIO2",
+            "WMAUDIO3"
+          ],
+          "format": "RIFF XWMA",
+          "packet_table_chunk": "dpds",
+          "packet_table_units": "cumulative_decoded_bytes"
+        }
+      ],
+      "evidence": {
+        "source": [
+          "gdk-audio",
+          "gdk-wave-reader",
+          "xwma-packets"
+        ]
+      },
+      "runtime": "XAudio2"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "MicrosoftGame.config XML",
+          "locale_declaration": "Game/Resources/Resource/@Language",
+          "locale_format": "BCP-47",
+          "paths": [
+            "MicrosoftGame.config"
+          ],
+          "reference": "ms-resource:<id>"
+        },
+        {
+          "example_source_paths": [
+            "Strings/resources.resw",
+            "Strings/<locale>/resources.resw"
+          ],
+          "format": "RESW"
+        },
+        {
+          "format": "PRI",
+          "paths": [
+            "resources.pri"
+          ]
+        }
+      ],
+      "evidence": {
+        "source": [
+          "gdk-shell"
+        ]
+      },
+      "scope": "shell_visuals"
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "gdk-xvc",
+        "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/overviews/packaging?view=gdk-2610"
+      },
+      {
+        "ref": "gdk-chunk",
+        "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/deployment/deployment-element-chunk?view=gdk-2604"
+      },
+      {
+        "ref": "gdk-id",
+        "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/overviews/streaming_install-intelligent_delivery?view=gdk-2610"
+      },
+      {
+        "ref": "gdk-shell",
+        "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/game-config/microsoftgameconfig-localization?view=gdk-2604"
+      },
+      {
+        "ref": "gdk-audio",
+        "url": "https://github.com/microsoft/DirectXTK/wiki/WaveBank#content-support"
+      },
+      {
+        "ref": "gdk-wave-reader",
+        "url": "https://github.com/microsoft/DirectXTK/blob/main/Audio/WAVFileReader.cpp"
+      },
+      {
+        "ref": "xwma-packets",
+        "url": "https://learn.microsoft.com/en-us/windows/win32/api/xaudio2/ns-xaudio2-xaudio2_buffer_wma"
+      },
+      {
+        "ref": "gdk-locale",
+        "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/reference/system/xpackage/functions/xpackagegetuserlocale?view=gdk-2604"
+      },
+      {
+        "ref": "gdk-makepkg",
+        "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/deployment/makepkg?view=gdk-2610"
+      }
+    ]
+  },
+  "kind": "platform",
+  "language_switching": {
+    "delivery": "Intelligent Delivery",
+    "evidence": {
+      "source": [
+        "gdk-id",
+        "gdk-locale"
+      ]
+    },
+    "runtime_locale_api": "XPackageGetUserLocale"
+  },
+  "mod_injection": {
+    "routes": [
+      {
+        "evidence": {
+          "source": [
+            "gdk-makepkg",
+            "gdk-id"
+          ]
+        },
+        "scope": "gdk_development",
+        "strategy": "package_loose_build",
+        "test_deployment": "xbapp install",
+        "tool": "makepkg"
+      }
+    ]
+  },
+  "packaging": {
+    "containers": [
+      {
+        "encrypted_payload_contexts": [
+          "optical_disc",
+          "cdn",
+          "console_install",
+          "external_console_install"
+        ],
+        "evidence": {
+          "source": [
+            "gdk-xvc"
+          ]
+        },
+        "extensions": [
+          ".xvc"
+        ],
+        "format": "XVC",
+        "parts": [
+          "executable",
+          "game_data",
+          "configuration_metadata"
+        ]
+      }
+    ],
+    "layout": {
+      "evidence": {
+        "source": [
+          "gdk-xvc",
+          "gdk-chunk",
+          "gdk-id"
+        ]
+      },
+      "example_path": "layout.xml",
+      "file_mapping": "Package/Chunk/FileGroup",
+      "format": "XML",
+      "launch_marker": "Chunk/@Marker=Launch",
+      "registration_chunk": [
+        "MicrosoftGame.config",
+        "resources.pri",
+        "referenced_shell_images"
+      ],
+      "selectors": [
+        "Chunk/@Languages",
+        "Chunk/@Devices"
+      ]
+    }
+  },
+  "platform": {
+    "display_name": "Xbox One / Xbox Series X|S"
+  },
+  "profile_id": "xbox-one-series",
+  "profile_version": "0.2.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "gdk-audio",
+      "url": "https://github.com/microsoft/DirectXTK/wiki/WaveBank#content-support"
+    },
+    {
+      "id": "gdk-chunk",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/deployment/deployment-element-chunk?view=gdk-2604"
+    },
+    {
+      "id": "gdk-id",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/overviews/streaming_install-intelligent_delivery?view=gdk-2610"
+    },
+    {
+      "id": "gdk-locale",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/reference/system/xpackage/functions/xpackagegetuserlocale?view=gdk-2604"
+    },
+    {
+      "id": "gdk-makepkg",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/deployment/makepkg?view=gdk-2610"
+    },
+    {
+      "id": "gdk-shell",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/game-config/microsoftgameconfig-localization?view=gdk-2604"
+    },
+    {
+      "id": "gdk-wave-reader",
+      "url": "https://github.com/microsoft/DirectXTK/blob/main/Audio/WAVFileReader.cpp"
+    },
+    {
+      "id": "gdk-xvc",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/overviews/packaging?view=gdk-2610"
+    },
+    {
+      "id": "xwma-packets",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/xaudio2/ns-xaudio2-xaudio2_buffer_wma"
+    },
+    {
+      "id": "gdk-scarlett",
+      "url": "https://learn.microsoft.com/en-us/samples/microsoft/xbox-gdk-samples/cmakegdkexample/"
+    },
+    {
+      "id": "gdk-device-selectors",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/packaging/intelligentdelivery-device?view=gdk-2604"
+    }
+  ],
+  "variants": {
+    "xbox-series": {
+      "device_selectors": [
+        "Xbox-Anaconda",
+        "Xbox-Lockhart"
+      ],
+      "display_name": "Xbox Series X|S",
+      "gdk_target": "Gaming.Xbox.Scarlett.x64",
+      "manifest": "MicrosoftGame.Config",
+      "source": [
+        "gdk-scarlett",
+        "gdk-device-selectors"
+      ],
+      "target_device_family": "Scarlett"
+    }
+  }
+}

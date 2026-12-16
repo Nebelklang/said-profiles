@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "fellowship-evil-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "306670",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-fellowship-evil-steam-306670",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "fellowship-evil"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/306670/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-fellowship-evil-steam-306670",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fellowship-evil-fact-return",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fellowship-evil"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/306670/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "return",
+        "type": "term"
+      },
+      "text_en": "Four undead servants return because there is no true Overlord."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fellowship-evil-fact-master",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fellowship-evil"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/306670/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "master",
+        "type": "term"
+      },
+      "text_en": "Gnarl leads the minions."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fellowship-evil-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fellowship-evil"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/306670/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The heroes seek to restore evil in a world dominated by good."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "fellowship-evil",
+    "level": "work",
+    "parents": [
+      "fellowship-evil-setting",
+      "fellowship-evil-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/306670/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "fellowship-evil-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "fellowship-evil-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/306670/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Overlord: Fellowship of Evil (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "overlord-triumph"
+    ],
+    "id": "fellowship-evil",
+    "lines": [
+      "fellowship-evil-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/306670/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/306670/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Overlord: Fellowship of Evil",
+    "year": 2015
+  }
+}

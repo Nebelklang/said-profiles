@@ -1,0 +1,202 @@
+{
+  "entries": [
+    {
+      "alias_type": "codename",
+      "evidence": "source_backed",
+      "id": "alias-futaba-p5-strikers-oracle",
+      "kind": "world_fact",
+      "label_en": "Oracle",
+      "relation": "alias",
+      "revealed_in": {
+        "work": "p5-strikers"
+      },
+      "scope": {
+        "works": [
+          "p5-strikers"
+        ]
+      },
+      "source": {
+        "url": "https://atlus.com/p5s/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:futaba",
+        "type": "character"
+      }
+    },
+    {
+      "alias_type": "codename",
+      "evidence": "source_backed",
+      "id": "alias-haru-p5-strikers-noir",
+      "kind": "world_fact",
+      "label_en": "Noir",
+      "relation": "alias",
+      "revealed_in": {
+        "work": "p5-strikers"
+      },
+      "scope": {
+        "works": [
+          "p5-strikers"
+        ]
+      },
+      "source": {
+        "url": "https://atlus.com/p5s/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:haru",
+        "type": "character"
+      }
+    },
+    {
+      "category": "ability",
+      "evidence": "source_backed",
+      "id": "term-all-out-attack",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "p5-strikers"
+        ]
+      },
+      "source": {
+        "url": "https://atlus.com/p5s/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:all-out-attack",
+        "label_en": "All-Out Attack",
+        "type": "concept"
+      },
+      "text_en": "Team finisher following a knockdown."
+    },
+    {
+      "category": "place",
+      "evidence": "source_backed",
+      "id": "term-jail",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "p5-strikers"
+        ]
+      },
+      "source": {
+        "url": "https://atlus.com/p5s/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:jail",
+        "label_en": "Jail",
+        "type": "concept"
+      },
+      "text_en": "Location where people are held and their desires stolen."
+    },
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 117731
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "scope": {
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1382330",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-p5-strikers-steam-1382330",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "p5-strikers"
+        ]
+      },
+      "source": {
+        "listed_title": "Persona 5 Strikers",
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1382330/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-p5-strikers-steam-1382330",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "work-p5-strikers",
+    "level": "work",
+    "parents": [
+      "franchise-persona",
+      "game-core",
+      "action"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "work": "p5-strikers"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "game-core"
+    ],
+    "continuity_evidence": "inference",
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "first_release": "2021-02-23",
+        "id": "p5-strikers-west",
+        "kind": "regional_release",
+        "locales": [
+          "en-US",
+          "de-DE",
+          "ja-JP"
+        ],
+        "platforms": [
+          "PS4",
+          "Switch",
+          "Windows"
+        ],
+        "region": "west",
+        "source": {
+          "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Persona-5-Strikers-1892623.html"
+        },
+        "status": "confirmed",
+        "title_en": "Persona 5 Strikers",
+        "year": 2021
+      }
+    ],
+    "evidence": "source_backed",
+    "first_release": "2020-02-20",
+    "franchises": [
+      "persona"
+    ],
+    "id": "p5-strikers",
+    "lines": [
+      "action"
+    ],
+    "medium": "game",
+    "release_order": 80,
+    "source": {
+      "url": "https://p-ch.jp/titles/"
+    },
+    "status": "confirmed",
+    "title_en": "Persona 5 Strikers",
+    "year": 2020
+  }
+}

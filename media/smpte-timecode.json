@@ -1,0 +1,51 @@
+{
+  "category": "timecode",
+  "facts": {
+    "carriers": [
+      "LTC",
+      "VITC"
+    ],
+    "counts": [
+      "frames",
+      "frame_pairs"
+    ],
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "tc01",
+        "sources": [
+          "https://pub.smpte.org/latest/st12-1/st0012-1-2014.pdf"
+        ],
+        "value": {
+          "nominal_23_976": [
+            24000,
+            1001
+          ],
+          "nominal_29_97": [
+            30000,
+            1001
+          ],
+          "nominal_59_94": [
+            60000,
+            1001
+          ]
+        }
+      }
+    ]
+  },
+  "format_id": "smpte-timecode",
+  "name": "SMPTE timecode, frame rates and drop-frame counting",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://developer.apple.com/library/archive/technotes/tn2310/_index.html",
+    "https://pub.smpte.org/latest/st12-1/st0012-1-2014.pdf",
+    "https://tech.ebu.ch/files/live/sites/tech/files/shared/tech/tech3285.pdf",
+    "https://www.ffmpeg.org/doxygen/trunk/timecode_8c_source.html",
+    "https://www.noblurway.com/en/products/mosaic-studio-en"
+  ],
+  "spec": {
+    "owner": "SMPTE",
+    "url": "https://pub.smpte.org/latest/st12-1/st0012-1-2014.pdf",
+    "version": "ST 12-1:2014"
+  }
+}

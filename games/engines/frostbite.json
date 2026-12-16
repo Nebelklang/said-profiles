@@ -1,0 +1,476 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "sound resource variation to chunk GUID and segment sample offset",
+      "containers": [
+        {
+          "codec_scope": "Frosty SoundWave decoder branches only",
+          "codecs": [
+            "PCM16 big-endian",
+            "EA XAS1",
+            "EA Layer3 variants"
+          ],
+          "format": "frostbite-sb-toc-and-cat-cas",
+          "path_scope": "Mass Effect: Andromeda example",
+          "paths": [
+            "Data/Win32/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "FB-SOUND",
+          "FB-EXEC",
+          "MEA-DATA"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    },
+    "text": {
+      "addressing": "locale plus unsigned 32-bit text ID, displayed in hexadecimal by the plugin",
+      "containers": [
+        {
+          "encoding": "Huffman-coded text in the documented BioWare resource variant",
+          "format": "frostbite-localized-string-resource"
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": [
+          "FB-LOC",
+          "FB-TEXT-CODE"
+        ]
+      },
+      "variant_scope": "BioWare Frostbite localization plugin targets"
+    },
+    "video_with_audio": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    }
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "FB-TOOLS",
+        "FB-RELEASE"
+      ]
+    },
+    "names": [
+      "Frosty Editor",
+      "Frosty Mod Manager"
+    ],
+    "status": "Established community editor and overlay manager with title-specific profiles. Sound import and localized string editing are documented features."
+  },
+  "engine": {
+    "display_name": "Frostbite",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "FB-ENGINE",
+        "FB-TOOLS"
+      ]
+    },
+    "family": "frostbite",
+    "runtime": "EA Frostbite, scoped to the Frosty 1.0.6 BioWare-era variants"
+  },
+  "findings": [
+    {
+      "asset_addressing": [
+        "EBX",
+        "RES",
+        "chunk_guid"
+      ],
+      "bundle_index": ".toc",
+      "catalog": ".cat",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.veniceunleashed.net/vext/guides/data/",
+          "https://github.com/NicknineTheEagle/Frostbite-Scripts"
+        ]
+      },
+      "id": "bundle-addressing",
+      "note": "Physical layout varies by game and Frostbite revision.",
+      "payload": ".cas",
+      "scope": "engine",
+      "superbundle": ".sb"
+    },
+    {
+      "bundle_index": "manifest",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://frostytoolsuitedev.gitlab.io/news.html"
+        ]
+      },
+      "id": "manifest-layout",
+      "observed_in": [
+        "star-wars-battlefront-ii-2017"
+      ],
+      "scope": "variant"
+    },
+    {
+      "addressing": "uint32_text_id",
+      "editor": "Frosty BioWare Localization Plugin",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/Plugins/BiowareLocalizationPlugin/LocalizedResources/LocalizedStringResource.cs",
+          "https://www.nexusmods.com/masseffectandromeda/mods/1029"
+        ]
+      },
+      "format": "bioware-huffman-res",
+      "id": "bioware-localized-string-resource",
+      "observed_in": [
+        "mass-effect-andromeda",
+        "dragon-age-inquisition"
+      ],
+      "resource": "LocalizedStringResource",
+      "scope": "variant"
+    },
+    {
+      "addressing": "uint32_string_hash",
+      "encoding_dependency": "histogram_chunk_on_documented_layouts",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/VNNCC/FbLocalization/blob/master/README.md",
+          "https://github.com/gideon-pol/Localicer",
+          "https://github.com/mstww/NFSToolHB"
+        ]
+      },
+      "format": "frostbite-localization-chunk",
+      "id": "binary-localization-chunk",
+      "observed_in": [
+        "need-for-speed-unbound",
+        "star-wars-battlefront-ii-2017"
+      ],
+      "scope": "variant"
+    },
+    {
+      "LocalizedWaveAsset": {
+        "addressing": "chunk_guid",
+        "resource": "NewWaveResource"
+      },
+      "NewWaveAsset": {
+        "addressing": "chunk_guid",
+        "banks": [
+          "SBR",
+          "SBS"
+        ],
+        "resource": "NewWaveResource"
+      },
+      "SoundWaveAsset": {
+        "addressing": "chunk_guid_and_segment_offset",
+        "payload": "SPS"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/NicknineTheEagle/Frostbite-Scripts",
+          "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ea_eaac_sbr.c"
+        ]
+      },
+      "id": "wave-asset-routing",
+      "scope": "variant"
+    },
+    {
+      "codec_examples": [
+        "EA Layer 3",
+        "EA XAS",
+        "PCM16BE"
+      ],
+      "codec_selection": "header_codec_id",
+      "containers": [
+        "SPS",
+        "SNR+SNS",
+        "SBR/SBS"
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ea_eaac.c",
+          "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ea_eaac_sbr.c"
+        ]
+      },
+      "id": "ea-audiocore",
+      "implementation": "vgmstream",
+      "scope": "variant"
+    },
+    {
+      "MovieTexture2Asset": {
+        "addressing": "chunk_guid",
+        "formats": [
+          "WebM"
+        ]
+      },
+      "MovieTextureAsset": {
+        "addressing": "chunk_guid",
+        "formats": [
+          "EA VP6",
+          "VP8"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/NicknineTheEagle/Frostbite-Scripts/blob/master/frostbite3/ebx.py#L2979"
+        ]
+      },
+      "id": "movie-asset-routing",
+      "scope": "variant"
+    },
+    {
+      "display_name": "Frostbite",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://steamdb.info/depot/1222691/",
+          "https://steamdb.info/depot/1238001/"
+        ]
+      },
+      "id": "bioware-locale-bundle-splits",
+      "scope": "Andromeda and Inquisition only. Target build and locale determine membership.",
+      "summary": "The documented BioWare Windows releases split loc, loctext and locfacefx into parallel SB/TOC bundle families."
+    },
+    {
+      "display_name": "Frostbite",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/Plugins/BiowareLocalizationPlugin/ExportImport/XmlExporter.cs",
+          "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=description"
+        ]
+      },
+      "id": "bioware-localized-string-ids",
+      "scope": "BioWare branch used by Inquisition and Andromeda.",
+      "summary": "Frosty's BioWare localization plugin reads and edits localized tables by string ID. Its XML output is interchange."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "profile-specific-layout",
+      "severity": "high",
+      "source": [
+        "FB-SOUND",
+        "FB-LOC"
+      ],
+      "summary": "Frosty decoder support and its BioWare string plugin have different applicability boundaries."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "FB-ENGINE",
+        "MEA-DE"
+      ]
+    },
+    "note": "The engine overview describes configurable subsystems. See the retail profile for one distribution's locale packs."
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "FB-EXEC",
+        "FB-LOC"
+      ]
+    },
+    "load_order": "Applied mods are processed into an overlay. The executor distinguishes direct EBX/RES/chunk replacements from custom handlers. Resource-specific conflict behavior depends on the handler.",
+    "non_destructive": true,
+    "paths": [
+      "ModData/"
+    ],
+    "requires_repack": false,
+    "strategy": "Frosty applied-mod overlay under ModData"
+  },
+  "profile_id": "frostbite",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "FB-RELEASE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "FB-RELEASE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "FB-RELEASE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "FB-RELEASE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "FB-RELEASE",
+          "FB-SOUND"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The plugin records editing existing text IDs and merging their modified resources. No byte or playthrough comparison is available. Scope is the BioWare text-resource mod path.",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "FB-LOC"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "FB-ENGINE",
+      "url": "https://www.ea.com/frostbite/engine"
+    },
+    {
+      "id": "FB-EXEC",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/FrostyModSupport/FrostyModExecutor.cs"
+    },
+    {
+      "id": "FB-LOC",
+      "url": "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=docs"
+    },
+    {
+      "id": "FB-RELEASE",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/releases"
+    },
+    {
+      "id": "FB-SOUND",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/Plugins/SoundEditorPlugin/FrostySoundWaveEditor.cs"
+    },
+    {
+      "id": "FB-TEXT-CODE",
+      "url": "https://github.com/KrrKsThunder/FrostyToolsuite/blob/BWLoclizationPlugin_DAI_BugFixes/Plugins/BiowareLocalizationPlugin/LocalizedResources/LocalizedStringResource.cs"
+    },
+    {
+      "id": "FB-TOOLS",
+      "url": "https://github.com/FrostyToolsuite/FrostyToolsuite"
+    },
+    {
+      "id": "MEA-DATA",
+      "url": "https://steamdb.info/depot/1238001/"
+    },
+    {
+      "id": "MEA-DE",
+      "url": "https://steamdb.info/depot/1238004/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "FB-ENGINE",
+      "url": "https://www.ea.com/frostbite/engine"
+    },
+    {
+      "id": "FB-EXEC",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/FrostyModSupport/FrostyModExecutor.cs"
+    },
+    {
+      "id": "FB-LOC",
+      "url": "https://www.nexusmods.com/masseffectandromeda/mods/1029?tab=docs"
+    },
+    {
+      "id": "FB-RELEASE",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/releases"
+    },
+    {
+      "id": "FB-SOUND",
+      "url": "https://github.com/CadeEvs/FrostyToolsuite/blob/1.0.6.3/Plugins/SoundEditorPlugin/FrostySoundWaveEditor.cs"
+    },
+    {
+      "id": "FB-TEXT-CODE",
+      "url": "https://github.com/KrrKsThunder/FrostyToolsuite/blob/BWLoclizationPlugin_DAI_BugFixes/Plugins/BiowareLocalizationPlugin/LocalizedResources/LocalizedStringResource.cs"
+    },
+    {
+      "id": "FB-TOOLS",
+      "url": "https://github.com/FrostyToolsuite/FrostyToolsuite"
+    },
+    {
+      "id": "MEA-DATA",
+      "url": "https://steamdb.info/depot/1238001/"
+    },
+    {
+      "id": "MEA-DE",
+      "url": "https://steamdb.info/depot/1238004/"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Hashed bundle filenames; individual AudioClip names have a community-reported actor/location/ID convention.",
+      "detail_evidence": [
+        {
+          "claim": "The Addressables directory and bundle filenames appear in the Windows depot.",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "de_depot"
+          ]
+        },
+        {
+          "claim": "Unity AudioClips use actor/location/ID names in a community inspection.",
+          "confidence": "community_reported",
+          "source_refs": [
+            "de_clip"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "de_clip",
+          "de_depot"
+        ]
+      },
+      "format": "Unity Addressables bundles",
+      "locales": {
+        "en": {
+          "container": "Unity AssetBundle",
+          "paths": [
+            "disco_Data/StreamingAssets/aa/StandaloneWindows64"
+          ]
+        }
+      },
+      "note": "The Windows English depot lists dialogue-associated bundle groups, including the hq_ and ice_ groups. The attribution to dialogue and individual clip naming are reported by community users."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Dialogue database (bundle location reported)"
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "de_dialog"
+        ]
+      },
+      "reported_path_pattern": "disco_Data/StreamingAssets/aa/StandaloneWindows64/dialoguebundle_assets_all_*.bundle"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "I2 localization runtime"
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "de_hook",
+          "de_manager"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "de_faq"
+        ]
+      },
+      "note": "The Final Cut adds cutscenes; their installed representation and audio tracks are unestablished."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "de_depot",
+        "store_632470"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "disco_Data/StreamingAssets/aa/StandaloneWindows64"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "632470"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "632471"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The 2019 PC edition predates The Final Cut's expanded voice coverage. Scope these paths to The Final Cut."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "de_faq"
+        ]
+      },
+      "id": "original-pc"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "de_depot",
+        "de_hook"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.reddit.com/r/DiscoElysium/comments/tuyqju/where_to_find_dialogue_sfx_files/"
+      },
+      {
+        "url": "https://steamdb.info/depot/632471/"
+      },
+      {
+        "url": "https://www.reddit.com/r/DiscoElysium/comments/oi0nnq/narrators_voice_lines/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/632470/discussions/0/3175526477766541689/"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Gianxs/DiscoTranslatorFinalCut/main/Translator/TranslatorHook.cs"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Gianxs/DiscoTranslatorFinalCut/main/Translator/TranslatorManager.cs"
+      },
+      {
+        "url": "https://store.steampowered.com/app/632470/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "de_faq"
+        ]
+      },
+      "id": "coverage-modes",
+      "summary": "The player can reduce voice coverage without changing spoken language."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "de_faq",
+        "de_manager"
+      ]
+    },
+    "mechanism": "Game text and voice coverage are configurable: the publisher documents Classic, Psychological and Full voice coverage modes. The translation hook follows the current game text language."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_632470"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_632470"
+        ]
+      },
+      "voice": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_632470"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "switching": "Game text and voice coverage are configurable: the publisher documents Classic, Psychological and Full voice coverage modes. The translation hook follows the current game text language.",
+    "text": [
+      "en",
+      "zh-Hans",
+      "es-ES",
+      "ko",
+      "pt-BR",
+      "fr",
+      "de",
+      "zh-Hant",
+      "ru",
+      "pl",
+      "ja",
+      "tr",
+      "ar"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "de_hook",
+        "de_manager"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "DiscoTranslatorFinalCut shows a BepInEx/Harmony hook on I2.Loc.LocalizationManager.GetTranslation for custom text."
+  },
+  "profile_id": "disco-elysium-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "de_clip",
+      "url": "https://www.reddit.com/r/DiscoElysium/comments/tuyqju/where_to_find_dialogue_sfx_files/"
+    },
+    {
+      "id": "de_depot",
+      "url": "https://steamdb.info/depot/632471/"
+    },
+    {
+      "id": "de_dialog",
+      "url": "https://www.reddit.com/r/DiscoElysium/comments/oi0nnq/narrators_voice_lines/"
+    },
+    {
+      "id": "de_faq",
+      "url": "https://steamcommunity.com/app/632470/discussions/0/3175526477766541689/"
+    },
+    {
+      "id": "de_hook",
+      "url": "https://raw.githubusercontent.com/Gianxs/DiscoTranslatorFinalCut/main/Translator/TranslatorHook.cs"
+    },
+    {
+      "id": "de_manager",
+      "url": "https://raw.githubusercontent.com/Gianxs/DiscoTranslatorFinalCut/main/Translator/TranslatorManager.cs"
+    },
+    {
+      "id": "store_632470",
+      "url": "https://store.steampowered.com/app/632470/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Disco Elysium",
+    "edition": "The Final Cut",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "de_depot",
+        "store_632470"
+      ]
+    },
+    "game_id": "disco-elysium",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

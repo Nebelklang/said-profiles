@@ -1,0 +1,88 @@
+{
+  "entries": [
+    {
+      "attestation": "release_title",
+      "evidence": "source_backed",
+      "id": "loc-fr-fr-game-enhanced-westwood-br-westwood",
+      "kind": "localization_decision",
+      "locale": "fr-FR",
+      "localization_line": "fr-FR:game-enhanced",
+      "overrides": [
+        {
+          "reason": "edition_title",
+          "target_id": "loc-fr-fr-game-l10n-westwood-br-westwood"
+        }
+      ],
+      "scope": {
+        "editions": [
+          "br22-enhanced",
+          "br22-enhanced-patch-1",
+          "br23-enhanced-patch-1-2-1075"
+        ],
+        "works": [
+          "br-westwood"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1678420/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "br-westwood",
+        "type": "work"
+      },
+      "target": "Blade Runner: Enhanced Edition"
+    }
+  ],
+  "layer": {
+    "channel": "game_audio_and_text",
+    "evidence": "source_backed",
+    "id": "fr-FR:game-enhanced",
+    "level": "localization_line",
+    "parents": [
+      "fr-FR:game-l10n"
+    ],
+    "related_sources": [
+      {
+        "url": "https://steamcommunity.com/app/1678420/allnews/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/1678420/discussions/0/3419936083025374366/"
+      }
+    ],
+    "release_editions": [
+      {
+        "evidence": "source_backed",
+        "id": "br22-enhanced-patch-1",
+        "source": {
+          "url": "https://steamcommunity.com/app/1678420/allnews/"
+        },
+        "status": "confirmed",
+        "tracks": [
+          "game_dub",
+          "localized_text"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "id": "br23-enhanced-patch-1-2-1075",
+        "source": {
+          "url": "https://steamcommunity.com/app/1678420/allnews/"
+        },
+        "status": "confirmed",
+        "tracks": [
+          "localized_video_audio"
+        ]
+      }
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1678420/"
+    },
+    "status": "confirmed",
+    "works": [
+      "br-westwood"
+    ]
+  },
+  "schema": "said.bible.layer.v1"
+}

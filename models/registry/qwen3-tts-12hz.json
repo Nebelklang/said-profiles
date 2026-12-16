@@ -1,0 +1,180 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "reference_prosody_on_base",
+          "natural_language_on_1.7b_customvoice_and_voicedesign",
+          "streaming"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2601.15621"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-Tokenizer-12Hz/raw/main/config.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "de",
+            "en",
+            "es",
+            "fr",
+            "it",
+            "ja",
+            "ko",
+            "pt",
+            "ru",
+            "zh"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "qwen-tts",
+          "PyTorch",
+          "vLLM"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "backend": "internal vLLM V0",
+            "first_packet_ms": 97,
+            "rtf": 0.288,
+            "size_b": 0.6,
+            "streams": 1
+          },
+          {
+            "backend": "internal vLLM V0",
+            "first_packet_ms": 101,
+            "rtf": 0.313,
+            "size_b": 1.7,
+            "streams": 1
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2601.15621"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "variants": {
+          "0.6B-Base": {
+            "mode": "reference_clone"
+          },
+          "0.6B-CustomVoice": {
+            "mode": "preset_speaker",
+            "presets": 9
+          },
+          "1.7B-Base": {
+            "mode": "reference_clone"
+          },
+          "1.7B-CustomVoice": {
+            "mode": "instruction_conditioned_preset_speaker",
+            "presets": 9
+          },
+          "1.7B-VoiceDesign": {
+            "mode": "instruction_conditioned_voice_design"
+          }
+        }
+      },
+      "id": "variants",
+      "source": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio_on_base",
+          "reference_seconds_example": 3,
+          "reference_transcript": "optional_embedding_only"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "qwen3-tts-12hz",
+  "schema": "said.model.registry.v1"
+}

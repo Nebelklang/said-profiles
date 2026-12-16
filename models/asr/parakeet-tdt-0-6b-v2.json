@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "en"
+        ],
+        "namespace": "language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "aggregation": "reported_mean",
+        "dataset": "HF Open ASR Leaderboard",
+        "decoding": "greedy",
+        "metric": "wer_pct",
+        "values": {
+          "en": 6.05
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "parakeet-tdt-0-6b-v2",
+  "schema": "said.model.registry.v1"
+}

@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "raven-remastered-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "736810",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-raven-remastered-steam-736810",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "raven-remastered"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/736810/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-raven-remastered-steam-736810",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raven-remastered-fact-case",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raven-remastered"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/736810/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "case",
+        "type": "term"
+      },
+      "text_en": "The museum theft raises the possibility of a copycat."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raven-remastered-fact-role",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raven-remastered"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/736810/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "role",
+        "type": "term"
+      },
+      "text_en": "Zellner encounters a murder mystery like those in his favorite books."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "raven-remastered-fact-journey",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "raven-remastered"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/736810/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "journey",
+        "type": "term"
+      },
+      "text_en": "Locations include a train in the Swiss Alps and a museum in Cairo."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "raven-remastered",
+    "level": "work",
+    "parents": [
+      "raven-remastered-setting",
+      "raven-remastered-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/736810/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "raven-remastered-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "raven-remastered-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/736810/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Raven Remastered (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "the-raven"
+    ],
+    "id": "raven-remastered",
+    "lines": [
+      "raven-remastered-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/736810/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/736810/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The Raven Remastered",
+    "year": 2018
+  }
+}

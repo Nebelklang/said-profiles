@@ -1,0 +1,344 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [
+          "mtf-sound-tool"
+        ],
+        "status": "unverified"
+      },
+      "related_sound_format": {
+        "documented_usage": "Sound effects",
+        "evidence": {
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "mtf-sound-tool"
+          ],
+          "status": "source_supported"
+        },
+        "media": "FWSE",
+        "pack": "SPC"
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "mt-arc",
+          "paths": [
+            "nativePC_MT/Image/Archive/MsgResource_*.arc",
+            "nativePC_MT/Image/Archive/Msg2Resource_*.arc"
+          ],
+          "role": "message archive candidates"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-21692"
+        ],
+        "status": "inference"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "mt-arc",
+          "paths": [
+            "nativePC_MT/Image/Archive/MsgResource_*.arc",
+            "nativePC_MT/Image/Archive/Msg2Resource_*.arc"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-21692"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "wmv"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-21692"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-21690",
+        "depot-21692"
+      ],
+      "status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "nativePC_MT/Image/Archive/MsgResource_e.arc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "21690"
+      },
+      {
+        "source": "steam-content-depot-id",
+        "value": "21692"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The Steam Untold Stories Bundle is the Gold Edition upgrade."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-21690"
+        ],
+        "status": "source_supported"
+      },
+      "id": "gold-untold-stories"
+    },
+    {
+      "differences": {
+        "note": "The original Windows GFWL version precedes the Steam non-GFWL content depot. Build fingerprints are separate."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-21690",
+          "depot-21692"
+        ],
+        "status": "source_supported"
+      },
+      "id": "legacy-gfwl"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/21690/?l=english&cc=us"
+      },
+      {
+        "url": "https://steamdb.info/depot/21692/"
+      },
+      {
+        "url": "https://github.com/LuBuCake/MTF.SoundTool"
+      },
+      {
+        "url": "https://www.capcom.co.jp/ir/english/data/pdf/2009annual/e2009annual.pdf"
+      },
+      {
+        "url": "https://www.fluffyquack.com/"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2610620121"
+      },
+      {
+        "url": "https://store.steampowered.com/oldnews/?appids=21690&feed=steam_community_announcements"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:mt-framework"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "confidence": "unknown",
+      "source_refs": [],
+      "status": "unverified"
+    }
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-21690"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "it",
+      "ja",
+      "es-ES",
+      "cs",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "it",
+      "ja",
+      "es-ES",
+      "cs",
+      "pl",
+      "ru"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-21690"
+      ],
+      "status": "inference"
+    },
+    "note": "Steam advertises online co-op. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "resident-evil-5-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "capcom-mt-re5",
+      "url": "https://www.capcom.co.jp/ir/english/data/pdf/2009annual/e2009annual.pdf"
+    },
+    {
+      "id": "depot-21692",
+      "url": "https://steamdb.info/depot/21692/"
+    },
+    {
+      "id": "fluffy-tools",
+      "url": "https://www.fluffyquack.com/"
+    },
+    {
+      "id": "mtf-sound-tool",
+      "url": "https://github.com/LuBuCake/MTF.SoundTool"
+    },
+    {
+      "id": "re5-capcom-news",
+      "url": "https://store.steampowered.com/oldnews/?appids=21690&feed=steam_community_announcements"
+    },
+    {
+      "id": "re5-mod-layout",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2610620121"
+    },
+    {
+      "id": "steam-21690",
+      "url": "https://store.steampowered.com/app/21690/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil 5",
+    "game_id": "resident-evil-5",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2009,
+    "stores": [
+      "steam"
+    ]
+  }
+}

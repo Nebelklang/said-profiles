@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "heros-hour-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "heros_hour",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-heros-hour-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "heros-hour"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/heros_hour"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-heros-hour-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "text"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "heros-hour-fact-quests",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "heros-hour"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1656780/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "quests",
+        "type": "term"
+      },
+      "text_en": "Obelisks initiate journeys through the world."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "heros-hour-fact-factions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "heros-hour"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1656780/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "factions",
+        "type": "term"
+      },
+      "text_en": "The overview lists eleven factions with distinct traits."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "heros-hour-fact-classes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "heros-hour"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1656780/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "classes",
+        "type": "term"
+      },
+      "text_en": "Each hero class has a special skill."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "heros-hour",
+    "level": "work",
+    "parents": [
+      "heros-hour-setting",
+      "heros-hour-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1656780/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "heros-hour-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "heros-hour-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/heros_hour"
+        },
+        "status": "confirmed",
+        "title_en": "Hero’s Hour (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "heros-hour"
+    ],
+    "id": "heros-hour",
+    "lines": [
+      "heros-hour-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1656780/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1656780/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Hero’s Hour",
+    "year": 2022
+  }
+}

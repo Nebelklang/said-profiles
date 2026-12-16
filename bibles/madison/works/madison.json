@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "madison-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1670870",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-madison-steam-1670870",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "madison"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1670870/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-madison-steam-1670870",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "madison-fact-room",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "madison"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1670870/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "room",
+        "type": "term"
+      },
+      "text_en": "Luca awakens confined in a dark room."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "madison-fact-coercion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "madison"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1670870/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "coercion",
+        "type": "term"
+      },
+      "text_en": "MADiSON forces Luca to resume a decades-old ritual."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "madison-fact-images",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "madison"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1670870/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "images",
+        "type": "term"
+      },
+      "text_en": "Luca can develop photographs taken with the instant camera."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "madison",
+    "level": "work",
+    "parents": [
+      "madison-setting",
+      "madison-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1670870/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "madison-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "madison-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1670870/"
+        },
+        "status": "confirmed",
+        "title_en": "MADiSON (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "madison"
+    ],
+    "id": "madison",
+    "lines": [
+      "madison-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1670870/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1670870/"
+    },
+    "status": "confirmed",
+    "title_en": "MADiSON",
+    "year": 2022
+  }
+}

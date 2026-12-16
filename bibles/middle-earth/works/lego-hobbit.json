@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-hobbit-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "285160",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-hobbit-steam-285160",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-hobbit"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/285160/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-hobbit-steam-285160",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-hobbit-fact-gandalf",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-hobbit"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/lego-the-hobbit/bxzsx21x0s7x"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "gandalf",
+        "type": "term"
+      },
+      "text_en": "Gandalf asks Bilbo to help Thorin and the dwarves."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-hobbit-fact-mount",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-hobbit"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/285160/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mount",
+        "type": "term"
+      },
+      "text_en": "The company seeks to reclaim the Lonely Mountain."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-hobbit-fact-shire",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-hobbit"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/285160/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "shire",
+        "type": "term"
+      },
+      "text_en": "Locations include the Shire and Goblin-town."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-hobbit",
+    "level": "work",
+    "parents": [
+      "lego-hobbit-setting",
+      "lego-hobbit-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/285160/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-hobbit-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-hobbit-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/285160/"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO The Hobbit (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "middle-earth"
+    ],
+    "id": "lego-hobbit",
+    "lines": [
+      "lego-hobbit-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/285160/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/285160/"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO The Hobbit",
+    "year": 2014
+  }
+}

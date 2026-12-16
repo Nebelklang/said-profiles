@@ -1,0 +1,226 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_finding": "snowdrop-sdf",
+      "install_root": "helix/sdf/pc/data",
+      "locale_ids": {
+        "de": "de-DE",
+        "en": "en-US",
+        "es-ES": "es-ES",
+        "fr": "fr-FR",
+        "ja": "ja-JP",
+        "pt-BR": "pt-BR"
+      },
+      "path_pattern": "sdf-C-*-{locale_id}.sdfdata"
+    },
+    "lip_face_data": {
+      "runtime_lip_sync": true
+    },
+    "subtitles": {
+      "finding": "snowdrop-locpack"
+    },
+    "text": {
+      "finding": "snowdrop-locpack"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Outlaws.exe",
+      "helix/sdf/pc/data/sdf.sdftoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2842040"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate PS5 and Xbox Series builds."
+      },
+      "id": "consoles"
+    }
+  ],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "outlaws-steam",
+        "url": "https://store.steampowered.com/app/2842040/?l=english&cc=us"
+      },
+      {
+        "ref": "outlaws-main",
+        "url": "https://steamdb.info/depot/2842041/"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "outlaws-ui",
+        "url": "https://vulkk.com/2024/08/27/star-wars-outlaws-settings-and-ui-guide-what-should-you-change/"
+      },
+      {
+        "ref": "outlaws-settings",
+        "url": "https://www.ubisoft.com/en-gb/help/star-wars-outlaws/gameplay/article/language-options-in-star-wars-outlaws/000109459"
+      },
+      {
+        "ref": "outlaws-lips",
+        "url": "https://www.ubisoft.com/en-sg/game/star-wars/outlaws/news-updates/1Kq2ABlTdHgkdbGRQZ20he/star-wars-outlaws-title-update-12"
+      },
+      {
+        "ref": "snowdrop-audio",
+        "url": "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+      },
+      {
+        "ref": "outlaws-fr",
+        "url": "https://steamdb.info/depot/2842042/"
+      },
+      {
+        "ref": "outlaws-de",
+        "url": "https://steamdb.info/depot/2842043/apps/"
+      },
+      {
+        "ref": "outlaws-es",
+        "url": "https://steamdb.info/depot/2842044/manifests/"
+      },
+      {
+        "ref": "outlaws-pt",
+        "url": "https://steamdb.info/depot/2842045/manifests/"
+      },
+      {
+        "ref": "snowdrop-loc",
+        "url": "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
+      },
+      {
+        "ref": "snowdrop-loader",
+        "url": "https://github.com/patrickmollohan/Universal-Snowdrop-Modloader"
+      },
+      {
+        "ref": "outlaws-faq",
+        "url": "https://www.ubisoft.com/en-au/game/star-wars/outlaws/news-updates/2IR062oHAAtJNmnlj34wsM/faq"
+      },
+      {
+        "ref": "outlaws-ja",
+        "url": "https://steamdb.info/depot/2842046/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:snowdrop",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitles": "same_as_text",
+    "switching": {
+      "additional_language_packs": true,
+      "independent_text_voice": true,
+      "menu": "Settings / Language and Subtitles",
+      "text": "UI Language",
+      "voice": "Voice Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "install_relative_root": "helix/localization/packages/{language}",
+    "requires_repack": false,
+    "resource_format_ref": "snowdrop-locpack",
+    "strategy": "relative_loose_override",
+    "tool": "Universal Snowdrop Modloader"
+  },
+  "profile_id": "star-wars-outlaws-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "outlaws-de",
+      "url": "https://steamdb.info/depot/2842043/apps/"
+    },
+    {
+      "id": "outlaws-es",
+      "url": "https://steamdb.info/depot/2842044/manifests/"
+    },
+    {
+      "id": "outlaws-faq",
+      "url": "https://www.ubisoft.com/en-au/game/star-wars/outlaws/news-updates/2IR062oHAAtJNmnlj34wsM/faq"
+    },
+    {
+      "id": "outlaws-fr",
+      "url": "https://steamdb.info/depot/2842042/"
+    },
+    {
+      "id": "outlaws-ja",
+      "url": "https://steamdb.info/depot/2842046/"
+    },
+    {
+      "id": "outlaws-lips",
+      "url": "https://www.ubisoft.com/en-sg/game/star-wars/outlaws/news-updates/1Kq2ABlTdHgkdbGRQZ20he/star-wars-outlaws-title-update-12"
+    },
+    {
+      "id": "outlaws-main",
+      "url": "https://steamdb.info/depot/2842041/"
+    },
+    {
+      "id": "outlaws-pt",
+      "url": "https://steamdb.info/depot/2842045/manifests/"
+    },
+    {
+      "id": "outlaws-settings",
+      "url": "https://www.ubisoft.com/en-gb/help/star-wars-outlaws/gameplay/article/language-options-in-star-wars-outlaws/000109459"
+    },
+    {
+      "id": "outlaws-steam",
+      "url": "https://store.steampowered.com/app/2842040/?l=english&cc=us"
+    },
+    {
+      "id": "outlaws-ui",
+      "url": "https://vulkk.com/2024/08/27/star-wars-outlaws-settings-and-ui-guide-what-should-you-change/"
+    },
+    {
+      "id": "snowdrop-audio",
+      "url": "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+    },
+    {
+      "id": "snowdrop-loader",
+      "url": "https://github.com/patrickmollohan/Universal-Snowdrop-Modloader"
+    },
+    {
+      "id": "snowdrop-loc",
+      "url": "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
+    }
+  ],
+  "title": {
+    "display_name": "Star Wars Outlaws",
+    "game_id": "star-wars-outlaws",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-azure"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-azure",
+        "trAzureDep",
+        "launch-azure"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "ao.exe",
+      "data/apl/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1668520"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trAureole",
+        "zeroArcs",
+        "ysPort"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1668520/?l=english"
+      },
+      {
+        "url": "https://github.com/Aureole-Suite"
+      },
+      {
+        "url": "https://github.com/Kyuuhachi/TrailsDoc"
+      },
+      {
+        "url": "https://games.ph3.at/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1668521/"
+      },
+      {
+        "url": "https://steamdb.info/app/1668520/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-azure",
+          "ysPort",
+          "zeroArcs"
+        ]
+      },
+      "id": "crossbell-pc-port",
+      "severity": "medium",
+      "summary": "NIS America and PH3 PC compatibility depends on the title and release. Modding documentation also covers other platform ports."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-azure"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "ja"
+    ],
+    "voice": [
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trAureole",
+        "zeroArcs"
+      ]
+    },
+    "strategy": "Aureole scenario recompilation as an authoring route. Release-specific override directory and injection behavior remain open."
+  },
+  "profile_id": "trails-to-azure-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-azure",
+      "url": "https://steamdb.info/app/1668520/config/"
+    },
+    {
+      "id": "steam-azure",
+      "url": "https://store.steampowered.com/app/1668520/?l=english"
+    },
+    {
+      "id": "trAureole",
+      "url": "https://github.com/Aureole-Suite"
+    },
+    {
+      "id": "trAzureDep",
+      "url": "https://steamdb.info/depot/1668521/"
+    },
+    {
+      "id": "ysPort",
+      "url": "https://games.ph3.at/"
+    },
+    {
+      "id": "zeroArcs",
+      "url": "https://github.com/Kyuuhachi/TrailsDoc"
+    }
+  ],
+  "title": {
+    "display_name": "Trails to Azure",
+    "game_id": "trails-to-azure",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

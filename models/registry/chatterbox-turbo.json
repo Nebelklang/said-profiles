@@ -1,0 +1,97 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "paralinguistic_tags"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox-turbo"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors",
+            "onnx"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox-turbo-ONNX"
+        },
+        {
+          "url": "https://huggingface.co/api/models/ResembleAI/chatterbox-turbo"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "en"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox-turbo"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "chatterbox-tts",
+          "PyTorch",
+          "ONNX Runtime"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox-turbo"
+        },
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox-turbo-ONNX"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "not_required"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox-turbo"
+        },
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox-turbo-ONNX"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "chatterbox-turbo",
+  "schema": "said.model.registry.v1"
+}

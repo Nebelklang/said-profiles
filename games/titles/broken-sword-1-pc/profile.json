@@ -1,0 +1,816 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "disc + room-local ID; seek to header byte length plus entry offset",
+      "channels": 1,
+      "codec": "signed 16-bit RLE samples in RIFF-like records",
+      "media_relative_cd_path": "SPEECH/SPEECH.CLU",
+      "paths": [
+        "Original/SPEECH/SPEECH1.CLU",
+        "Original/SPEECH/SPEECH2.CLU"
+      ],
+      "sample_rate_hz": 11025,
+      "scummvm_codec_extensions": {
+        "flac": ".clf",
+        "mp3": ".cl3",
+        "vorbis": ".clv"
+      },
+      "sources": [
+        "A1",
+        "D1"
+      ]
+    },
+    "lip_face_data": {
+      "mouth_trigger": "speech sample activity gate",
+      "sources": [
+        "L1",
+        "A1"
+      ]
+    },
+    "subtitles": {
+      "cutscene_sidecar": "<movie-stem>.txt",
+      "row_layout": [
+        "start_frame",
+        "end_frame",
+        "optional @color",
+        "text"
+      ],
+      "runtime": "ScummVM",
+      "sources": [
+        "V1"
+      ],
+      "timing": "nonoverlapping frame ranges"
+    },
+    "text": {
+      "addressing": "section and local string ID; language selects resource; RIF indexes CLU offsets and lengths",
+      "paths": [
+        "Original/TEXT.CLU",
+        "Original/SWORDRES.RIF"
+      ],
+      "sources": [
+        "T1",
+        "O1",
+        "D1"
+      ]
+    },
+    "video_with_audio": {
+      "paths": [
+        "Original/SMACKSHI/*.SMK"
+      ],
+      "scope": "Steam original depot 580430",
+      "sources": [
+        "D1"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Original/SWORDRES.RIF",
+      "Original/TEXT.CLU",
+      "Original/SPEECH/SPEECH1.CLU"
+    ],
+    "sources": [
+      "D1",
+      "I1"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": 580430
+      },
+      {
+        "source": "scummvm-game-id",
+        "value": "sword1"
+      }
+    ]
+  },
+  "community_tools": [
+    {
+      "evidence": "source_backed",
+      "name": "Broken Sword 1 .clu tools 1.0.0",
+      "read": [
+        "TEXT.CLU",
+        "SWORDRES.RIF"
+      ],
+      "sources": [
+        "W1"
+      ],
+      "status": "author-reported tests on GOG 2.0.0.8 and Steam Reforged classic DLC",
+      "url": "https://reshax.com/files/file/2778-broken-sword-shadow-of-the-templars-1996-clu-tools/",
+      "write": [
+        "TEXT.CLU",
+        "SWORDRES.RIF"
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "codec": "Ogg Vorbis",
+            "container": "speech DAT",
+            "locale_paths": {
+              "de-DE": "speech_g.dat",
+              "en": "speech_e.dat",
+              "es-ES": "speech_s.dat",
+              "fr-FR": "speech_f.dat",
+              "it-IT": "speech_i.dat"
+            },
+            "sources": [
+              "DC",
+              "DT"
+            ]
+          },
+          "lip_face_data": {
+            "evidence": "unverified",
+            "sources": [
+              "DC",
+              "DT"
+            ]
+          },
+          "subtitles": {
+            "evidence": "unverified",
+            "sources": [
+              "DC",
+              "DT"
+            ]
+          },
+          "text": {
+            "archive": "bs1dc.dat",
+            "evidence": "inference",
+            "format": "DAT numeric resource IDs, zlib entries",
+            "sources": [
+              "DC",
+              "DT"
+            ]
+          },
+          "video_with_audio": {
+            "audio_codec": "Vorbis",
+            "evidence": "inference",
+            "format": "Ogg",
+            "locale_suffixes": {
+              "de-DE": "g",
+              "en": "e",
+              "es-ES": "s",
+              "fr-FR": "f",
+              "it-IT": "i"
+            },
+            "paths": [
+              "movies/*.ogv"
+            ],
+            "sources": [
+              "DC"
+            ],
+            "video_codec": "Theora"
+          }
+        },
+        "build_identity": {
+          "negative_guards": [
+            "text.vt7a"
+          ],
+          "required_relative_paths": [
+            "bs1dc.exe",
+            "bs1dc.dat",
+            "speech_e.dat"
+          ],
+          "sources": [
+            "DC"
+          ],
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": 57640
+            },
+            {
+              "source": "steam-depot-id",
+              "value": 57641
+            }
+          ]
+        },
+        "community_tools": [
+          {
+            "evidence": "source_backed",
+            "name": "sword1-dc",
+            "read": [
+              "DAT",
+              "text resources"
+            ],
+            "sources": [
+              "DT"
+            ],
+            "status": "experimental source scripts",
+            "url": "https://github.com/vpelletier/sword1-dc",
+            "write": []
+          }
+        ],
+        "language_switching": {
+          "evidence": "unverified",
+          "independent_text_voice": null,
+          "sources": [
+            "DC"
+          ]
+        },
+        "mod_injection": {
+          "evidence": "unverified",
+          "sources": [
+            "DT"
+          ]
+        },
+        "roundtrip_status": {
+          "audio_voice": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "DC",
+                "DT"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "DC",
+                "DT"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "DC",
+                "DT"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "unverified",
+              "sources": [
+                "DC",
+                "DT"
+              ],
+              "status": "unverified"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "DC",
+                "DT"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Director’s Cut speech DAT"
+          }
+        }
+      },
+      "id": "directors-cut"
+    },
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "addressing": "u32le ID, offset and size",
+            "codec": null,
+            "container": "OSA",
+            "locale_paths": {
+              "de-DE": "german.osa",
+              "en": "english.osa",
+              "es-ES": "spanish.osa",
+              "fr-FR": "french.osa",
+              "it-IT": "italian.osa"
+            },
+            "magic": "AUFS",
+            "sources": [
+              "RT",
+              "RF",
+              "RD"
+            ],
+            "stream_container": "Ogg"
+          },
+          "lip_face_data": {
+            "evidence": "unverified",
+            "sources": [
+              "RT",
+              "RD"
+            ]
+          },
+          "subtitles": {
+            "asset": "locale member of text.vt7a",
+            "sources": [
+              "RU",
+              "RD"
+            ]
+          },
+          "text": {
+            "addressing": "u32le text ID and offset",
+            "archive_versions": {
+              "2": "zlib entries",
+              "3": "zstd entries"
+            },
+            "encoding": "UTF-8",
+            "format": "VT7A / swordtext",
+            "paths": [
+              "text.vt7a"
+            ],
+            "sources": [
+              "RF",
+              "RD"
+            ],
+            "string_termination": "NUL"
+          },
+          "video_with_audio": {
+            "member_format": "WebM",
+            "paths": [
+              "movie.vt7a"
+            ],
+            "sources": [
+              "RT",
+              "RD"
+            ]
+          }
+        },
+        "build_identity": {
+          "negative_guards": [
+            "bs1dc.dat"
+          ],
+          "required_relative_paths": [
+            "BS1R.exe",
+            "text.vt7a",
+            "movie.vt7a",
+            "english.osa"
+          ],
+          "sources": [
+            "RV",
+            "RD"
+          ],
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": 2544110
+            },
+            {
+              "source": "steam-depot-id",
+              "value": 2544111
+            }
+          ]
+        },
+        "community_tools": [
+          {
+            "evidence": "source_backed",
+            "name": "vt7packer",
+            "read": [
+              "VT7A",
+              "OSA",
+              "swordtext"
+            ],
+            "sources": [
+              "RT",
+              "RU"
+            ],
+            "status": "Reforged tested by author; decode and encode",
+            "url": "https://github.com/ArcticXWolf/vt7packer",
+            "write": [
+              "VT7A",
+              "swordtext"
+            ]
+          }
+        ],
+        "language_switching": {
+          "independent_text_voice": null,
+          "mechanism": "in-game language selection",
+          "sources": [
+            "RU",
+            "RV"
+          ]
+        },
+        "locales": {
+          "sources": [
+            "RV"
+          ],
+          "text": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "it-IT",
+            "es-ES",
+            "cs-CZ",
+            "pl-PL",
+            "pt-BR",
+            "ru-RU",
+            "tr-TR",
+            "zh-Hans",
+            "zh-Hant"
+          ],
+          "voice": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "it-IT",
+            "es-ES",
+            "cs-CZ",
+            "pl-PL",
+            "ru-RU"
+          ]
+        },
+        "mod_injection": {
+          "sources": [
+            "RU"
+          ],
+          "strategy": "same-path replacement of text.vt7a"
+        },
+        "roundtrip_status": {
+          "audio_voice": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Reforged OSA"
+          },
+          "text": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "source_backed",
+              "note": "Author documents edited locale member with retained identifiers and replacement of rebuilt VT7A; build-bound structural check absent.",
+              "sources": [
+                "RU"
+              ],
+              "status": "partial"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "RT",
+                "RD"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Reforged VT7A text"
+          }
+        }
+      },
+      "id": "reforged"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "A1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sound.cpp"
+      },
+      {
+        "ref": "D1",
+        "url": "https://steamdb.info/depot/580430/"
+      },
+      {
+        "ref": "DC",
+        "url": "https://steamdb.info/depot/57641/apps/"
+      },
+      {
+        "ref": "DT",
+        "url": "https://github.com/vpelletier/sword1-dc"
+      },
+      {
+        "ref": "F1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sword1.cpp"
+      },
+      {
+        "ref": "I1",
+        "url": "https://store.steampowered.com/app/580430/Broken_Sword_1_Original_Version/"
+      },
+      {
+        "ref": "L1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/logic.cpp#L365-L414"
+      },
+      {
+        "ref": "O1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/objectman.cpp#L136-L198"
+      },
+      {
+        "ref": "RD",
+        "url": "https://steamdb.info/depot/2544111/manifests/"
+      },
+      {
+        "ref": "RF",
+        "url": "https://github.com/ArcticXWolf/vt7packer/blob/main/FORMAT_DOCUMENTATION.md"
+      },
+      {
+        "ref": "RT",
+        "url": "https://github.com/ArcticXWolf/vt7packer"
+      },
+      {
+        "ref": "RU",
+        "url": "https://github.com/ArcticXWolf/vt7packer/blob/main/USAGE.md"
+      },
+      {
+        "ref": "RV",
+        "url": "https://store.steampowered.com/app/2544110/Broken_Sword__Shadow_of_the_Templars_Reforged/?l=english"
+      },
+      {
+        "ref": "T1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/resman.cpp#L87-L138"
+      },
+      {
+        "ref": "V1",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/animation.cpp"
+      },
+      {
+        "ref": "W1",
+        "url": "https://reshax.com/files/file/2778-broken-sword-shadow-of-the-templars-1996-clu-tools/"
+      },
+      {
+        "ref": "bs1-depot",
+        "url": "https://steamdb.info/depot/3361990/"
+      },
+      {
+        "ref": "bs1-dev",
+        "url": "https://revolution.co.uk/games_catalog/broken-sword-1/"
+      },
+      {
+        "ref": "bs1-gog",
+        "url": "https://www.gog.com/en/game/broken_sword_directors_cut"
+      },
+      {
+        "ref": "bs1-steam",
+        "url": "https://store.steampowered.com/app/3361990/"
+      },
+      {
+        "ref": "svm-settings",
+        "url": "https://docs.scummvm.org/en/v2026.3.0/settings/game.html"
+      },
+      {
+        "ref": "sword-smk",
+        "url": "https://lists.scummvm.org/pipermail/scummvm-git-logs/2020-August/083659.html"
+      },
+      {
+        "ref": "sword-tools",
+        "url": "https://sources.debian.org/src/scummvm-tools/2.2.0-1/README"
+      },
+      {
+        "ref": "sword1-audio",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/sound.cpp"
+      },
+      {
+        "ref": "sword1-logic",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/logic.cpp"
+      },
+      {
+        "ref": "sword1-runtime",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/sword1.cpp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:revolution-sword"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "sword1-speech-tail",
+      "sources": [
+        "A1"
+      ],
+      "summary": "Decoder zero-fills declared PCM size; expanded blocks may be shorter."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sword1-payload-addressing",
+      "sources": [
+        "A1",
+        "W1"
+      ],
+      "summary": "Speech offsets use the header as base; changing text resource sizes also changes RIF indexes."
+    }
+  ],
+  "language_switching": {
+    "independent_text_voice": true,
+    "runtime": "ScummVM",
+    "sources": [
+      "F1",
+      "O1",
+      "A1"
+    ],
+    "text": "target language indexes per-section text resources",
+    "voice": "current disc and installed speech bank"
+  },
+  "locales": {
+    "evidence": "source_backed",
+    "sources": [
+      "I1"
+    ],
+    "text": [
+      "en",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ru-RU"
+    ],
+    "voice": [
+      "en",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ru-RU"
+    ]
+  },
+  "mod_injection": {
+    "search_subdirectories": [
+      "speech",
+      "smackshi",
+      "music"
+    ],
+    "sources": [
+      "F1",
+      "A1"
+    ],
+    "speech_filename_precedence": "disc-numbered before speech.clu for native CLU"
+  },
+  "profile_id": "broken-sword-1-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "A1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sound.cpp"
+    },
+    {
+      "id": "D1",
+      "url": "https://steamdb.info/depot/580430/"
+    },
+    {
+      "id": "DC",
+      "url": "https://steamdb.info/depot/57641/apps/"
+    },
+    {
+      "id": "DT",
+      "url": "https://github.com/vpelletier/sword1-dc"
+    },
+    {
+      "id": "F1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/sword1.cpp"
+    },
+    {
+      "id": "I1",
+      "url": "https://store.steampowered.com/app/580430/Broken_Sword_1_Original_Version/"
+    },
+    {
+      "id": "L1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/logic.cpp#L365-L414"
+    },
+    {
+      "id": "O1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/objectman.cpp#L136-L198"
+    },
+    {
+      "id": "RD",
+      "url": "https://steamdb.info/depot/2544111/manifests/"
+    },
+    {
+      "id": "RF",
+      "url": "https://github.com/ArcticXWolf/vt7packer/blob/main/FORMAT_DOCUMENTATION.md"
+    },
+    {
+      "id": "RT",
+      "url": "https://github.com/ArcticXWolf/vt7packer"
+    },
+    {
+      "id": "RU",
+      "url": "https://github.com/ArcticXWolf/vt7packer/blob/main/USAGE.md"
+    },
+    {
+      "id": "RV",
+      "url": "https://store.steampowered.com/app/2544110/Broken_Sword__Shadow_of_the_Templars_Reforged/?l=english"
+    },
+    {
+      "id": "T1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/resman.cpp#L87-L138"
+    },
+    {
+      "id": "V1",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword1/animation.cpp"
+    },
+    {
+      "id": "W1",
+      "url": "https://reshax.com/files/file/2778-broken-sword-shadow-of-the-templars-1996-clu-tools/"
+    },
+    {
+      "id": "bs1-depot",
+      "url": "https://steamdb.info/depot/3361990/"
+    },
+    {
+      "id": "bs1-dev",
+      "url": "https://revolution.co.uk/games_catalog/broken-sword-1/"
+    },
+    {
+      "id": "bs1-gog",
+      "url": "https://www.gog.com/en/game/broken_sword_directors_cut"
+    },
+    {
+      "id": "bs1-steam",
+      "url": "https://store.steampowered.com/app/3361990/"
+    },
+    {
+      "id": "svm-settings",
+      "url": "https://docs.scummvm.org/en/v2026.3.0/settings/game.html"
+    },
+    {
+      "id": "sword-smk",
+      "url": "https://lists.scummvm.org/pipermail/scummvm-git-logs/2020-August/083659.html"
+    },
+    {
+      "id": "sword-tools",
+      "url": "https://sources.debian.org/src/scummvm-tools/2.2.0-1/README"
+    },
+    {
+      "id": "sword1-audio",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/sound.cpp"
+    },
+    {
+      "id": "sword1-logic",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/logic.cpp"
+    },
+    {
+      "id": "sword1-runtime",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword1/sword1.cpp"
+    }
+  ],
+  "title": {
+    "display_name": "Broken Sword: The Shadow of the Templars",
+    "evidence": "source_backed",
+    "game_id": "broken-sword-1",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1996,
+    "sources": [
+      "I1"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

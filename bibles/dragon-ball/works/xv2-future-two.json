@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "xv2-future-two-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3188680",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-xv2-future-two-steam-3188680",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "xv2-future-two"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3188680/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-xv2-future-two-steam-3188680",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "xv2-future-two-fact-voice",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "xv2-future-two"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3188680/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice",
+        "type": "term"
+      },
+      "text_en": "The publisher specifies Japanese speech only for Mini Goku in this chapter."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "xv2-future-two-fact-team",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "xv2-future-two"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3188680/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "team",
+        "type": "term"
+      },
+      "text_en": "Belmod and a full power Jiren variant join the second chapter."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "xv2-future-two",
+    "level": "work",
+    "parents": [
+      "xv2-future-two-setting",
+      "xv2-future-two-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3188680/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "xv2-future-two-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "xv2-future-two-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3188680/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "xenoverse-2",
+    "franchises": [
+      "dragon-ball"
+    ],
+    "id": "xv2-future-two",
+    "lines": [
+      "xv2-future-two-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3188680/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3188680/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "XENOVERSE 2 - FUTURE SAGA Chapter 2",
+    "work_type": "story_expansion",
+    "year": 2024
+  }
+}

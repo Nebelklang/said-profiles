@@ -1,0 +1,356 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-en",
+          "dishonored-de",
+          "dishonored-depots",
+          "dishonored-fr",
+          "dishonored-it",
+          "dishonored-es"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "dishonored-localized-wwise-bank",
+          "paths": [
+            "DishonoredGame/CookedPCConsole/Bk_*.DEU"
+          ]
+        },
+        "en-US": {
+          "container": "dishonored-localized-wwise-bank",
+          "paths": [
+            "DishonoredGame/CookedPCConsole/Bk_*.INT"
+          ]
+        },
+        "es-ES": {
+          "container": "dishonored-localized-wwise-bank",
+          "paths": [
+            "DishonoredGame/CookedPCConsole/Bk_*.ESN"
+          ]
+        },
+        "fr-FR": {
+          "container": "dishonored-localized-wwise-bank",
+          "paths": [
+            "DishonoredGame/CookedPCConsole/Bk_*.FRA"
+          ]
+        },
+        "it-IT": {
+          "container": "dishonored-localized-wwise-bank",
+          "paths": [
+            "DishonoredGame/CookedPCConsole/Bk_*.ITA"
+          ]
+        }
+      },
+      "note": "Depot metadata directly shows locale-coded Bk_<GUID> files. Interpreting this family as candidate localized Wwise banks follows from the detected Wwise SDK and file layout. The bank-to-dialogue inventory is unresolved."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "DishonoredGame/Localization/DEU/*_Audio.deu"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-de"
+        ]
+      },
+      "note": "Localized scene audio text names are subtitle candidates. The correspondence to subtitle keys and audio IDs has not been verified."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "DishonoredGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-en",
+          "dishonored-de",
+          "dishonored-fr",
+          "dishonored-it",
+          "dishonored-es"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "es-ES": "ESN",
+        "fr-FR": "FRA",
+        "it-IT": "ITA"
+      },
+      "note": "Loose game text is distinct from the GUID-named cooked bank files, even when they share the locale extension."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "DishonoredGame/Movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-main"
+        ]
+      },
+      "note": "The observed shared movie directory includes loading clips and logos. The set with speech and its audio mappings are unresolved."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "dishonored-exe",
+        "dishonored-main"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win32/Dishonored.exe",
+      "DishonoredGame/CookedPCConsole/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "205100"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Baseline Windows Steam App 205100."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-depots"
+        ]
+      },
+      "id": "steam-international"
+    },
+    {
+      "build_identity": {
+        "version_markers": [
+          {
+            "source": "steam-app-id",
+            "value": "217980"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Separate regional Steam SKU with a different locale matrix. Do a separate install fingerprint before reusing international path bindings."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-rhcp"
+        ]
+      },
+      "id": "steam-rhcp",
+      "locales": {
+        "text": [
+          "en-US",
+          "cs-CZ",
+          "hu-HU",
+          "pl-PL",
+          "ru-RU"
+        ],
+        "voice": [
+          "en-US"
+        ]
+      }
+    },
+    {
+      "differences": {
+        "note": "Bundled DLC increases localization coverage. DLC asset mappings remain unresolved."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-store",
+          "dishonored-text-mod"
+        ]
+      },
+      "id": "steam-definitive"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/205105/"
+      },
+      {
+        "url": "https://steamdb.info/app/205100/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/205102/"
+      },
+      {
+        "url": "https://steamdb.info/depot/205106/"
+      },
+      {
+        "url": "https://steamdb.info/depot/205107/"
+      },
+      {
+        "url": "https://steamdb.info/depot/205103/"
+      },
+      {
+        "url": "https://steamdb.info/depot/205104/"
+      },
+      {
+        "url": "https://steamdb.info/depot/205101/"
+      },
+      {
+        "url": "https://steamdb.info/app/217980/depots/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/205100/?l=english"
+      },
+      {
+        "url": "https://www.nexusmods.com/dishonored/mods/144"
+      },
+      {
+        "url": "https://www.gildor.org/smf/index.php?topic=2483.0"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dishonored-en",
+          "dishonored-de",
+          "dishonored-depots"
+        ]
+      },
+      "id": "dishonored-extension-collision",
+      "severity": "medium"
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "dishonored-wwise-report"
+        ]
+      },
+      "id": "dishonored-wwise-reader",
+      "severity": "medium",
+      "summary": "A forum report identifies a Wwise extraction workflow. This is read-side evidence."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "dishonored-store",
+        "dishonored-depots"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "dishonored-depots"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "profile_id": "dishonored-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Dishonored",
+    "game_id": "dishonored",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2012,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "assets": {
+    "lip_face_data": {
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "quarry.store"
+        ]
+      },
+      "method": "facial_performance_capture"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink2",
+          "paths": [
+            "SMG026/Content/Movies/**/*.bk2"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "quarry.depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "quarry.depot"
+      ]
+    },
+    "packaging": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "quarry.depot"
+        ]
+      },
+      "format": "unreal-pak",
+      "paths": [
+        "SMG026/Content/Paks/pakchunk*-WindowsNoEditor.pak"
+      ]
+    },
+    "required_relative_paths": [
+      "SMG026/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "quarry.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 1577120
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "locales": {
+          "evidence": {
+            "source_refs": [
+              "quarry.full.access"
+            ]
+          },
+          "remove": {
+            "subtitles": [
+              "sv",
+              "es-419",
+              "zh-Hans"
+            ],
+            "text": [
+              "sv"
+            ]
+          }
+        },
+        "steam_app_id": 1891950,
+        "type": "entitlement"
+      },
+      "id": "steam-full-game-access"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "quarry.store",
+        "quarry.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "quarry.audio",
+        "url": "https://www.asoundeffect.com/the-quarry-game-audio/"
+      },
+      {
+        "ref": "quarry.depot",
+        "url": "https://steamdb.info/depot/1577122/"
+      },
+      {
+        "ref": "quarry.full.access",
+        "url": "https://store.steampowered.com/app/1891950/?l=english"
+      },
+      {
+        "ref": "quarry.languages",
+        "url": "https://support.2k.com/hc/en-us/articles/7041880106387-The-Quarry-Changing-Languages"
+      },
+      {
+        "ref": "quarry.store",
+        "url": "https://store.steampowered.com/app/1577120/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "detail": "Base app and Full Game access list different subtitle and Swedish support.",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "quarry.store",
+          "quarry.full.access"
+        ]
+      },
+      "id": "steam-catalog-matrix-variance"
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "quarry.store",
+        "quarry.audio"
+      ]
+    },
+    "german_voice": "full",
+    "subtitles": [
+      "da",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "sv",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "quarry.languages"
+        ]
+      },
+      "mechanism": "Steam game properties / Language"
+    },
+    "text": [
+      "da",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ru",
+      "sv",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "pt-BR",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "quarry.store"
+      ]
+    },
+    "scope": "offline_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "the-quarry-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "quarry.audio",
+      "url": "https://www.asoundeffect.com/the-quarry-game-audio/"
+    },
+    {
+      "id": "quarry.depot",
+      "url": "https://steamdb.info/depot/1577122/"
+    },
+    {
+      "id": "quarry.full.access",
+      "url": "https://store.steampowered.com/app/1891950/?l=english"
+    },
+    {
+      "id": "quarry.languages",
+      "url": "https://support.2k.com/hc/en-us/articles/7041880106387-The-Quarry-Changing-Languages"
+    },
+    {
+      "id": "quarry.store",
+      "url": "https://store.steampowered.com/app/1577120/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "The Quarry",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "quarry.store"
+      ]
+    },
+    "game_id": "the-quarry",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

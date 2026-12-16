@@ -1,0 +1,130 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-io-demo",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "awakens"
+      },
+      "source": {
+        "url": "https://www.unrealengine.com/blog/introducing-the-matrix-awakens-an-unreal-engine-5-experience"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:io-demo",
+        "label_en": "IO",
+        "type": "character"
+      },
+      "text_en": "Player character in the demo’s city."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-awakens-cinematic",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "awakens"
+      },
+      "source": {
+        "url": "https://www.unrealengine.com/blog/introducing-the-matrix-awakens-an-unreal-engine-5-experience"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:matrix",
+        "type": "concept"
+      },
+      "text_en": "The experience opens with Neo and Trinity performances and moves into an interactive city sequence."
+    }
+  ],
+  "layer": {
+    "id": "work-awakens",
+    "level": "work",
+    "parents": [
+      "awakens-demo",
+      "interactive-experiences"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "awakens"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "voice_cast": [
+    {
+      "actor": "actor-keanu-reeves",
+      "character": "character:neo",
+      "evidence": "source_backed",
+      "id": "cast-awakens-en-performance-capture-neo-keanu-reeves",
+      "line": "interactive-experiences",
+      "locale": "en",
+      "recording_channel": "performance_capture",
+      "source": {
+        "url": "https://www.unrealengine.com/blog/introducing-the-matrix-awakens-an-unreal-engine-5-experience"
+      },
+      "status": "confirmed"
+    },
+    {
+      "actor": "actor-carrie-anne-moss",
+      "character": "character:trinity",
+      "evidence": "source_backed",
+      "id": "cast-awakens-en-performance-capture-trinity-carrie-anne-moss",
+      "line": "interactive-experiences",
+      "locale": "en",
+      "recording_channel": "performance_capture",
+      "source": {
+        "url": "https://www.unrealengine.com/blog/introducing-the-matrix-awakens-an-unreal-engine-5-experience"
+      },
+      "status": "confirmed"
+    }
+  ],
+  "work": {
+    "continuities": [
+      "awakens-demo"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "edition-awakens-playstation-5",
+        "level": "edition",
+        "source": {
+          "url": "https://blog.playstation.com/2021/12/09/the-matrix-awakens-an-unreal-engine-5-experience-hits-ps5-today/"
+        },
+        "status": "confirmed",
+        "title_en": "PlayStation 5",
+        "year": 2021
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-awakens-xbox-series",
+        "level": "edition",
+        "source": {
+          "url": "https://www.unrealengine.com/blog/introducing-the-matrix-awakens-an-unreal-engine-5-experience"
+        },
+        "status": "confirmed",
+        "title_en": "Xbox Series X|S",
+        "year": 2021
+      }
+    ],
+    "evidence": "source_backed",
+    "format": "technical_demo",
+    "franchises": [
+      "the-matrix"
+    ],
+    "id": "awakens",
+    "lines": [
+      "interactive-experiences"
+    ],
+    "medium": "game",
+    "release_date": "2021-12-09",
+    "release_order": 16,
+    "release_order_evidence": "inference",
+    "source": {
+      "url": "https://www.unrealengine.com/blog/introducing-the-matrix-awakens-an-unreal-engine-5-experience"
+    },
+    "status": "confirmed",
+    "title_en": "The Matrix Awakens: An Unreal Engine 5 Experience",
+    "year": 2021
+  }
+}

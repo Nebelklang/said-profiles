@@ -1,0 +1,228 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-meta-tes5-skyrim",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:tes5-skyrim",
+        "label_en": "The Elder Scrolls V: Skyrim",
+        "type": "work"
+      },
+      "text_en": "The Elder Scrolls V: Skyrim (game, 2011), release order #13."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "belief-thalmor-talos",
+      "kind": "character_belief",
+      "revealed_in": {
+        "work": "tes5-skyrim"
+      },
+      "source": {
+        "url": "https://en.uesp.net/wiki/Lore:Main_Page"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "org:thalmor",
+        "type": "organization"
+      },
+      "text_en": "The Thalmor reject Talos's divinity as heresy, asserting no mortal man can ascend to Aedric godhood."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "special-edition-2016",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "489830",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-tes5-skyrim-steam-489830",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "tes5-skyrim"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-tes5-skyrim-steam-489830",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes5-skyrim-fact-sun",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes5-skyrim"
+        ]
+      },
+      "source": {
+        "url": "https://elderscrolls.bethesda.net/de-DE/skyrim"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sun",
+        "type": "term"
+      },
+      "text_en": "Harkon plans to use the Elder Scrolls to extinguish the sun."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes5-skyrim-fact-choice",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes5-skyrim"
+        ]
+      },
+      "source": {
+        "url": "https://elderscrolls.bethesda.net/en-EU/skyrim"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "choice",
+        "type": "term"
+      },
+      "text_en": "The protagonist may side with the Dawnguard or become a Vampire Lord."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes5-skyrim-fact-travel",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes5-skyrim"
+        ]
+      },
+      "source": {
+        "url": "https://elderscrolls.bethesda.net/en-EU/skyrim"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "travel",
+        "type": "term"
+      },
+      "text_en": "The voyage to Solstheim begins off the coast of Morrowind."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes5-skyrim-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes5-skyrim"
+        ]
+      },
+      "source": {
+        "url": "https://elderscrolls.bethesda.net/de-DE/skyrim"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "Home building and adoption are features of the housing add-on."
+    }
+  ],
+  "layer": {
+    "id": "work-tes5-skyrim",
+    "level": "work",
+    "parents": [
+      "franchise-the-elder-scrolls",
+      "continuity-tamriel-prime",
+      "line-mainline-games"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "franchise": "the-elder-scrolls",
+      "works": [
+        "tes5-skyrim"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "tamriel-prime": "4E 201"
+    },
+    "continuities": [
+      "tamriel-prime"
+    ],
+    "editions": [
+      {
+        "id": "base-2011",
+        "notes": "Original release (November 11, 2011); full German text and voice dub",
+        "year": 2011
+      },
+      {
+        "id": "dawnguard-hearthfire-dragonborn-2012",
+        "notes": "Official DLC expansions",
+        "year": 2012
+      },
+      {
+        "id": "legendary-2013",
+        "notes": "Legendary Edition bundling all DLC",
+        "year": 2013
+      },
+      {
+        "id": "special-edition-2016",
+        "notes": "64-bit remaster (Skyrim Special Edition)",
+        "year": 2016
+      },
+      {
+        "id": "vr-2017",
+        "notes": "The Elder Scrolls V: Skyrim VR",
+        "year": 2017
+      },
+      {
+        "id": "anniversary-edition-2021",
+        "notes": "Anniversary Edition with Creation Club bundle",
+        "year": 2021
+      }
+    ],
+    "franchises": [
+      "the-elder-scrolls"
+    ],
+    "id": "tes5-skyrim",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim/"
+        }
+      }
+    ],
+    "release_order": 13,
+    "title_en": "The Elder Scrolls V: Skyrim",
+    "year": 2011
+  }
+}

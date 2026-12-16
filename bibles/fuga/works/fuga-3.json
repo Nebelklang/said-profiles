@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "fuga-3-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3081320",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-fuga-3-steam-3081320",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "fuga-3"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3081320/Fuga_Melodies_of_Steel_3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-fuga-3-steam-3081320",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fuga-3-fact-absence",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fuga-3"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Fuga-Melodies-of-Steel-3-2817314.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "absence",
+        "type": "term"
+      },
+      "text_en": "Malt disappears and a mysterious voice draws the children towards a forbidden cave."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fuga-3-fact-destination",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fuga-3"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Fuga-Melodies-of-Steel-3-2817314.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "destination",
+        "type": "term"
+      },
+      "text_en": "The children enter the Berman Empire to rescue Malt."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fuga-3-fact-knights",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fuga-3"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Fuga-Melodies-of-Steel-3-2817314.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "knights",
+        "type": "term"
+      },
+      "text_en": "They encounter the elite knights of the empire."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "fuga-3",
+    "level": "work",
+    "parents": [
+      "fuga-3-setting",
+      "fuga-3-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.cc2.co.jp/fuga3/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "fuga-3-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "fuga-3-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3081320/Fuga_Melodies_of_Steel_3/"
+        },
+        "status": "confirmed",
+        "title_en": "Fuga: Melodies of Steel 3 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "fuga"
+    ],
+    "id": "fuga-3",
+    "lines": [
+      "fuga-3-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.cc2.co.jp/fuga3/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.cc2.co.jp/fuga3/"
+    },
+    "status": "confirmed",
+    "title_en": "Fuga: Melodies of Steel 3",
+    "year": 2025
+  }
+}

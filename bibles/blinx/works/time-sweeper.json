@@ -1,0 +1,88 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "time-sweeper-fact-repair",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "time-sweeper"
+        ]
+      },
+      "source": {
+        "url": "https://news.microsoft.com/source/2002/05/20/microsoft-announces-stellar-lineup-of-hottest-games-at-e3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "repair",
+        "type": "term"
+      },
+      "text_en": "Blinx is a cat tasked with repairing disruptions in space and time."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "time-sweeper-fact-echo",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "time-sweeper"
+        ]
+      },
+      "source": {
+        "url": "https://news.microsoft.com/source/2002/05/20/microsoft-announces-stellar-lineup-of-hottest-games-at-e3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "echo",
+        "type": "term"
+      },
+      "text_en": "Replaying recorded actions allows two versions of the character to cooperate."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "time-sweeper",
+    "level": "work",
+    "parents": [
+      "time-sweeper-setting",
+      "time-sweeper-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://news.microsoft.com/source/2002/05/20/microsoft-announces-stellar-lineup-of-hottest-games-at-e3/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "time-sweeper-setting"
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "blinx"
+    ],
+    "id": "time-sweeper",
+    "lines": [
+      "time-sweeper-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.xbox.com/ja-JP/games/store/blinx-the-time-sweeper/BRG51C5MWFSG"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://news.microsoft.com/source/2002/05/20/microsoft-announces-stellar-lineup-of-hottest-games-at-e3/"
+    },
+    "status": "confirmed",
+    "title_en": "Blinx: The Time Sweeper",
+    "year": 2002
+  }
+}

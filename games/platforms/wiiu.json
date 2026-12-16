@@ -1,0 +1,248 @@
+{
+  "assets": {
+    "archives": {
+      "containers": [
+        {
+          "addressing": "name_hash",
+          "byte_order": "big",
+          "byte_order_detection": "bom",
+          "evidence": [
+            "sarc-code",
+            "sarc-api",
+            "sarc-layout"
+          ],
+          "format": "sarc",
+          "magic": "SARC",
+          "tables": {
+            "file_allocation": "SFAT",
+            "file_names": "SFNT"
+          }
+        }
+      ]
+    },
+    "audio_voice": {
+      "containers": [
+        {
+          "byte_order": "big",
+          "codecs": [
+            "pcm8",
+            "pcm16",
+            "dsp-adpcm"
+          ],
+          "evidence": [
+            "bfstm"
+          ],
+          "extension": ".bfstm",
+          "format": "bfstm",
+          "magic": "FSTM",
+          "sections": [
+            "INFO",
+            "SEEK",
+            "DATA"
+          ]
+        }
+      ]
+    },
+    "fonts": {
+      "containers": [
+        {
+          "evidence": [
+            "nintyfont",
+            "bffnt-edit"
+          ],
+          "extension": ".bffnt",
+          "format": "bffnt"
+        }
+      ]
+    },
+    "resources": {
+      "containers": [
+        {
+          "byte_order": "big",
+          "evidence": [
+            "bfres",
+            "toolbox"
+          ],
+          "extension": ".bfres",
+          "format": "bfres",
+          "magic": "FRES"
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "control_codepoints_hex": [
+            "0E",
+            "0F"
+          ],
+          "documented_layout_version": 3,
+          "evidence": [
+            "msbt",
+            "msbt-edit"
+          ],
+          "format": "msbt",
+          "magic": "MsgStdBn",
+          "sections": {
+            "attributes": "ATR1",
+            "labels": "LBL1",
+            "strings": "TXT2"
+          }
+        }
+      ]
+    },
+    "title_container": {
+      "containers": [
+        {
+          "evidence": [
+            "cemu-title"
+          ],
+          "format": "wiiu-loose-title",
+          "roots": [
+            "code/",
+            "content/",
+            "meta/"
+          ]
+        },
+        {
+          "evidence": [
+            "cemu-title"
+          ],
+          "extension": ".wua",
+          "format": "wua",
+          "title_directory": "<title_id>_v<version>/"
+        }
+      ]
+    }
+  },
+  "display_name": "Nintendo Wii U",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "bffnt-edit",
+        "url": "https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFFNT%3A-Replacing-font-textures"
+      },
+      {
+        "ref": "bfres",
+        "url": "https://github.com/KillzXGaming/BfresLibrary/blob/master/BfresLibrary/Shared/ResFile.cs"
+      },
+      {
+        "ref": "bfstm",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/bfstm.c"
+      },
+      {
+        "ref": "cemu-pack",
+        "url": "https://github.com/cemu-project/Cemu/blob/main/src/Cafe/GraphicPack/GraphicPack2.cpp"
+      },
+      {
+        "ref": "cemu-pack-doc",
+        "url": "https://cemu-project.github.io/cemu_graphic_packs/"
+      },
+      {
+        "ref": "cemu-title",
+        "url": "https://github.com/cemu-project/Cemu/blob/main/src/Cafe/TitleList/TitleInfo.cpp"
+      },
+      {
+        "ref": "msbt",
+        "url": "https://github.com/kinnay/Nintendo-File-Formats/blob/master/src/libs/lms/msbt.md"
+      },
+      {
+        "ref": "msbt-edit",
+        "url": "https://github.com/IcySon55/3DLandMSBTeditor"
+      },
+      {
+        "ref": "nintyfont",
+        "url": "https://github.com/hadashisora/NintyFont"
+      },
+      {
+        "ref": "sarc-api",
+        "url": "https://oead.readthedocs.io/en/stable/sarc.html"
+      },
+      {
+        "ref": "sarc-code",
+        "url": "https://github.com/zeldamods/oead/blob/master/src/sarc.cpp"
+      },
+      {
+        "ref": "sarc-layout",
+        "url": "https://nintendo-formats.com/libs/sead/sarc.html"
+      },
+      {
+        "ref": "toolbox",
+        "url": "https://github.com/KillzXGaming/Switch-Toolbox"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "emulator": "Cemu",
+    "evidence": [
+      "cemu-pack",
+      "cemu-pack-doc"
+    ],
+    "manifest": "rules.txt",
+    "pack_root": "graphicPacks/<pack>/",
+    "paths": {
+      "base": "content/<relative_path>",
+      "dlc": "aoc/<relative_path>"
+    },
+    "strategy": "graphic_pack_file_redirect"
+  },
+  "profile_id": "wiiu",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bffnt-edit",
+      "url": "https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFFNT%3A-Replacing-font-textures"
+    },
+    {
+      "id": "bfres",
+      "url": "https://github.com/KillzXGaming/BfresLibrary/blob/master/BfresLibrary/Shared/ResFile.cs"
+    },
+    {
+      "id": "bfstm",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/bfstm.c"
+    },
+    {
+      "id": "cemu-pack",
+      "url": "https://github.com/cemu-project/Cemu/blob/main/src/Cafe/GraphicPack/GraphicPack2.cpp"
+    },
+    {
+      "id": "cemu-pack-doc",
+      "url": "https://cemu-project.github.io/cemu_graphic_packs/"
+    },
+    {
+      "id": "cemu-title",
+      "url": "https://github.com/cemu-project/Cemu/blob/main/src/Cafe/TitleList/TitleInfo.cpp"
+    },
+    {
+      "id": "msbt",
+      "url": "https://github.com/kinnay/Nintendo-File-Formats/blob/master/src/libs/lms/msbt.md"
+    },
+    {
+      "id": "msbt-edit",
+      "url": "https://github.com/IcySon55/3DLandMSBTeditor"
+    },
+    {
+      "id": "nintyfont",
+      "url": "https://github.com/hadashisora/NintyFont"
+    },
+    {
+      "id": "sarc-api",
+      "url": "https://oead.readthedocs.io/en/stable/sarc.html"
+    },
+    {
+      "id": "sarc-code",
+      "url": "https://github.com/zeldamods/oead/blob/master/src/sarc.cpp"
+    },
+    {
+      "id": "sarc-layout",
+      "url": "https://nintendo-formats.com/libs/sead/sarc.html"
+    },
+    {
+      "id": "toolbox",
+      "url": "https://github.com/KillzXGaming/Switch-Toolbox"
+    }
+  ]
+}

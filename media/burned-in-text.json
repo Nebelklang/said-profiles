@@ -1,0 +1,55 @@
+{
+  "category": "video_process",
+  "facts": {
+    "fields": {
+      "detection": {
+        "export": "save_to_json",
+        "fields": {
+          "dt_polys": "4×2 x/y vertices per detection",
+          "dt_scores": "detection scores",
+          "rec_polys": "recognition-filtered polygons",
+          "rec_scores": "recognition scores",
+          "rec_texts": "recognized strings"
+        },
+        "tool": "PaddleOCR"
+      },
+      "inputs": [
+        "decoded frames"
+      ],
+      "pixel_removal": "inpainting.json",
+      "planar_replacement": {
+        "inputs": [
+          "background",
+          "replacement graphic",
+          "plane track"
+        ],
+        "occlusion_input": "Occlusion Mask during tracking",
+        "operation": "Corner Pin",
+        "placement": "perspective warp"
+      },
+      "soft_typesetting": "ass.json",
+      "text_regions": [
+        "sign",
+        "insert",
+        "raster overlay"
+      ]
+    },
+    "time_base": {
+      "probe": [
+        "pts",
+        "pts_time",
+        "n"
+      ],
+      "unit": "source presentation timestamp"
+    }
+  },
+  "format_id": "burned-in-text",
+  "name": "Burned-in video text detection and replacement",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://aegisub.org/docs/latest/typesetting/",
+    "https://documents.blackmagicdesign.com/UserManuals/Fusion9_Tool_Reference.pdf?_v=1501601400000#page=672",
+    "https://ffmpeg.org/ffmpeg-filters.html",
+    "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/version3.x/pipeline_usage/OCR.en.md"
+  ]
+}

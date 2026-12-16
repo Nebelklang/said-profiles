@@ -1,0 +1,207 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "wanted-dead-or-alive-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "260730",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-wanted-dead-or-alive-steam-260730",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "wanted-dead-or-alive"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/260730/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-wanted-dead-or-alive-steam-260730",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wanted-dead-or-alive-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "wanted-dead-or-alive"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/260730/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The train robberies take place near El Paso in 1881."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wanted-dead-or-alive-fact-offer",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "wanted-dead-or-alive"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/desperados_wanted_dead_or_alive"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "offer",
+        "type": "term"
+      },
+      "text_en": "Twinnings & Co offers 15000 dollars for the leader of the robbers."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wanted-dead-or-alive-fact-reunion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "wanted-dead-or-alive"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/desperados_wanted_dead_or_alive"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reunion",
+        "type": "term"
+      },
+      "text_en": "Cooper approaches the local manager and reunites former partners."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "wanted-dead-or-alive-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "desperados_wanted_dead_or_alive",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-wanted-dead-or-alive-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "wanted-dead-or-alive"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/desperados_wanted_dead_or_alive"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-wanted-dead-or-alive-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "wanted-dead-or-alive",
+    "level": "work",
+    "parents": [
+      "wanted-dead-or-alive-setting",
+      "wanted-dead-or-alive-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/260730/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "wanted-dead-or-alive-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "wanted-dead-or-alive-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/260730/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Desperados: Wanted Dead or Alive (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "wanted-dead-or-alive-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/desperados_wanted_dead_or_alive"
+        },
+        "status": "confirmed",
+        "title_en": "Desperados: Wanted Dead or Alive (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "desperados"
+    ],
+    "id": "wanted-dead-or-alive",
+    "lines": [
+      "wanted-dead-or-alive-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/260730/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/260730/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Desperados: Wanted Dead or Alive",
+    "year": 2001
+  }
+}

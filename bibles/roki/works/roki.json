@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "roki-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1067540",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-roki-steam-1067540",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "roki"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1067540/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-roki-steam-1067540",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "roki-fact-tove",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "roki"
+        ]
+      },
+      "source": {
+        "url": "https://blog.playstation.com/?p=354812"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tove",
+        "type": "term"
+      },
+      "text_en": "Tove seeks to rescue her brother Lars from Röki."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "roki-fact-creature",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "roki"
+        ]
+      },
+      "source": {
+        "url": "https://blog.playstation.com/?p=354812"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "creature",
+        "type": "term"
+      },
+      "text_en": "Röki is a huge black creature with a mysterious smile."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "roki-fact-book",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "roki"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Roki-1621535.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "book",
+        "type": "term"
+      },
+      "text_en": "Tove records progress and maps unfamiliar regions in her journal."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "roki",
+    "level": "work",
+    "parents": [
+      "roki-setting",
+      "roki-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1067540/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "roki-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "roki-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1067540/"
+        },
+        "status": "confirmed",
+        "title_en": "Röki (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "roki"
+    ],
+    "id": "roki",
+    "lines": [
+      "roki-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1067540/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1067540/"
+    },
+    "status": "confirmed",
+    "title_en": "Röki",
+    "year": 2020
+  }
+}

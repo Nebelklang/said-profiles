@@ -1,0 +1,206 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "helldorado-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "18470",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-helldorado-steam-18470",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "helldorado"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/18470/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-helldorado-steam-18470",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "helldorado-fact-opening",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "helldorado"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/18470/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "opening",
+        "type": "term"
+      },
+      "text_en": "A kidnapping disrupts Santa Fe in 1883."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "helldorado-fact-travel",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "helldorado"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/18470/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "travel",
+        "type": "term"
+      },
+      "text_en": "The six playable characters visit locations including New Orleans."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "helldorado-fact-stakes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "helldorado"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/18470/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "stakes",
+        "type": "term"
+      },
+      "text_en": "Blackmail and revenge shape the conflict with the outlaws."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "helldorado-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "helldorado",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-helldorado-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "helldorado"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/en/game/helldorado"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-helldorado-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "helldorado",
+    "level": "work",
+    "parents": [
+      "helldorado-setting",
+      "helldorado-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/18470/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "helldorado-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "helldorado-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/18470/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Helldorado (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "helldorado-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/en/game/helldorado"
+        },
+        "status": "confirmed",
+        "title_en": "Helldorado (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "helldorado"
+    ],
+    "id": "helldorado",
+    "lines": [
+      "helldorado-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/18470/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/18470/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Helldorado",
+    "year": 2009
+  }
+}

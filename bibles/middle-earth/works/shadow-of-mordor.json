@@ -1,0 +1,172 @@
+{
+  "entries": [
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "fact-monolith-character-talion",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-mordor"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:talion",
+        "type": "character"
+      },
+      "text_en": "Ranger bound to an Elven wraith."
+    },
+    {
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "source_backed",
+      "id": "fact-monolith-character-celebrimbor",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-mordor"
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:celebrimbor",
+        "type": "character"
+      },
+      "text_en": "The wraith bound to Talion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-monolith-period",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://blog.playstation.com/2014/07/11/inside-the-story-of-middle-earth-shadow-of-mordor/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:shadow-of-mordor",
+        "type": "work"
+      },
+      "text_en": "Between The Hobbit and The Lord of the Rings."
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://www.tolkienestate.com/selected-further-reading/"
+        },
+        {
+          "url": "https://www.klett-cotta.de/beitrag/mittelerde-erklaert-die-drei-ringe-b-44"
+        }
+      ],
+      "cutoff_evidence": "inference",
+      "cutoff_status": "candidate",
+      "evidence": "inference",
+      "id": "monolith-literary-rings",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shadow-of-mordor"
+      },
+      "scope": {
+        "continuities": [
+          "continuity-monolith",
+          "continuity-tolkien-literary"
+        ]
+      },
+      "source": {
+        "url": "https://www.shadowofwar.com/characters/"
+      },
+      "status": "candidate",
+      "subjects": [
+        "character:celebrimbor",
+        "concept:one-ring"
+      ],
+      "text_en": "The game has Celebrimbor modify and wield the One Ring; inspected literary summaries identify Sauron as its maker but leave that added episode unresolved."
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "layer-shadow-of-mordor",
+    "level": "work",
+    "parents": [
+      "continuity-monolith",
+      "line-monolith"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "shadow-of-mordor"
+      ]
+    },
+    "source": {
+      "url": "https://blog.playstation.com/2014/09/30/playstation-store-update-362/"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "continuity-monolith"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "som-goty-2015",
+        "release_date": "2015-05-05",
+        "source": {
+          "url": "https://store.playstation.com/en-us/product/UP1018-CUSA01939_00-SHADOWMORDORGOTY/"
+        },
+        "status": "confirmed",
+        "territory": "US",
+        "title_en": "Game of the Year Edition",
+        "year": 2015
+      },
+      {
+        "evidence": "source_backed",
+        "id": "som-goty-de-2015",
+        "release_date": "2015-05-07",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=MadYMWQJS5Q"
+        },
+        "status": "confirmed",
+        "territory": "DE",
+        "title_en": "Game of the Year Edition",
+        "year": 2015
+      },
+      {
+        "evidence": "source_backed",
+        "id": "som-goty-mac-linux-2015",
+        "release_date": "2015-07-30",
+        "source": {
+          "url": "https://cogconnected.com/2015/07/middle-earth-shadow-of-mordor-goty-edition-now-on-mac-linux/"
+        },
+        "status": "candidate",
+        "title_en": "Game of the Year Edition: Mac / Linux",
+        "year": 2015
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "middle-earth"
+    ],
+    "id": "shadow-of-mordor",
+    "lines": [
+      "line-monolith"
+    ],
+    "medium": "game",
+    "release_date": "2014-09-30",
+    "release_order": 1,
+    "release_order_evidence": "inference",
+    "release_order_scope": "line-monolith",
+    "source": {
+      "url": "https://blog.playstation.com/2014/09/30/playstation-store-update-362/"
+    },
+    "status": "confirmed",
+    "title_en": "Middle-earth: Shadow of Mordor",
+    "year": 2014
+  }
+}

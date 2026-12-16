@@ -1,0 +1,369 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "Locale PAK family",
+      "evidence": {
+        "classification": "source_supported",
+        "source_refs": [
+          "depot-kcd1"
+        ]
+      },
+      "locales": {
+        "cs": {
+          "container": "Locale PAK family",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-kcd1"
+            ]
+          },
+          "paths": [
+            "Localization/Czech-part0.pak",
+            "Localization/Czech-part1.pak",
+            "Localization/IPL_Czech.pak"
+          ]
+        },
+        "de": {
+          "container": "Locale PAK family",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-kcd1"
+            ]
+          },
+          "paths": [
+            "Localization/German.pak",
+            "Localization/IPL_German.pak"
+          ]
+        },
+        "en": {
+          "container": "Locale PAK family",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-kcd1"
+            ]
+          },
+          "paths": [
+            "Localization/English.pak",
+            "Localization/IPL_English.pak"
+          ]
+        },
+        "fr": {
+          "container": "Locale PAK family",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-kcd1"
+            ]
+          },
+          "paths": [
+            "Localization/French.pak",
+            "Localization/IPL_French.pak"
+          ]
+        },
+        "ja": {
+          "container": "Locale PAK family",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-kcd1"
+            ]
+          },
+          "paths": [
+            "Localization/Japanese-part0.pak",
+            "Localization/Japanese-part1.pak",
+            "Localization/IPL_Japanese.pak"
+          ]
+        }
+      },
+      "note": "The depot has separate standard and IPL archive families. Confirm which streams are referenced by the target build. The retail voice codec remains unverified.",
+      "paths": [
+        "Localization/"
+      ]
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "XML in locale PAK",
+          "paths": [
+            "Localization/English_xml.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "source_refs": [
+          "depot-kcd1",
+          "kcd1-local",
+          "cry-local"
+        ]
+      },
+      "note": "Dialogue and UI data share the per-locale package. The exact subtitle/audio join is unverified."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "XML in locale PAK",
+          "paths": [
+            "Localization/English_xml.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "source_refs": [
+          "depot-kcd1",
+          "kcd1-local"
+        ]
+      },
+      "note": "Warhorse uses localized XML tables and stable row keys."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "Video PAK family",
+          "paths": [
+            "Data/videosb-part0.pak",
+            "Data/videosb-part1.pak"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-kcd1"
+        ]
+      },
+      "note": "Movie archive paths only. Inner video/audio formats are unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-kcd1"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "Localization/English_xml.pak",
+      "Data/videosb-part0.pak"
+    ],
+    "store_app_id": "379430"
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Optional English HD recordings use separate Localization/English_HD-part0.pak, Localization/English_HD-part1.pak and Localization/IPL_English_HD.pak."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-kcd1hd"
+        ]
+      },
+      "id": "hd-voice-pack-en"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "cry-local",
+        "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/25534808"
+      },
+      {
+        "ref": "depot-kcd1",
+        "url": "https://steamdb.info/depot/379432/"
+      },
+      {
+        "ref": "depot-kcd1hd",
+        "url": "https://steamdb.info/depot/836910/"
+      },
+      {
+        "ref": "kcd1-cry",
+        "url": "https://www.cryengine.com/news/view/official-modding-tools-released-for-kingdom-come-deliverance"
+      },
+      {
+        "ref": "kcd1-local",
+        "url": "https://www.nexusmods.com/kingdomcomedeliverance/articles/38"
+      },
+      {
+        "ref": "steam-kcd",
+        "url": "https://store.steampowered.com/app/379430/?l=english&cc=us"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:cryengine"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-kcd"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "cs",
+      "pl",
+      "ru",
+      "it",
+      "zh-Hans",
+      "tr",
+      "ko",
+      "uk",
+      "pt-BR",
+      "ja"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "cs",
+      "pl",
+      "ru",
+      "it",
+      "zh-Hans",
+      "tr",
+      "ko",
+      "uk",
+      "pt-BR",
+      "ja"
+    ],
+    "switching": "Use the Steam game Language property when exposed. The optional HD English pack is delivered as separate DLC.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-language",
+        "depot-kcd1hd"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "cs",
+      "pl",
+      "ru",
+      "it",
+      "zh-Hans",
+      "tr",
+      "ko",
+      "uk",
+      "pt-BR",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de",
+      "cs",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "source_refs": [
+        "kcd1-cry",
+        "kcd1-local"
+      ]
+    },
+    "note": "Use a separate mod's Localization directory and XML PAK.",
+    "requires_repack": true,
+    "strategy": "warhorse_separate_localization_pak"
+  },
+  "profile_id": "kingdom-come-deliverance-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cry-local",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/25534808"
+    },
+    {
+      "id": "depot-kcd1",
+      "url": "https://steamdb.info/depot/379432/"
+    },
+    {
+      "id": "depot-kcd1hd",
+      "url": "https://steamdb.info/depot/836910/"
+    },
+    {
+      "id": "kcd1-cry",
+      "url": "https://www.cryengine.com/news/view/official-modding-tools-released-for-kingdom-come-deliverance"
+    },
+    {
+      "id": "kcd1-local",
+      "url": "https://www.nexusmods.com/kingdomcomedeliverance/articles/38"
+    },
+    {
+      "id": "steam-kcd",
+      "url": "https://store.steampowered.com/app/379430/?l=english&cc=us"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Kingdom Come: Deliverance",
+    "edition": "Base game (Steam Windows)",
+    "game_id": "kingdom-come-deliverance",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "source_refs": [
+      "steam-kcd"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

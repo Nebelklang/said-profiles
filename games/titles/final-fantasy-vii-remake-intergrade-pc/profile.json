@@ -1,0 +1,326 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "ff-audio-report",
+          "audiomog"
+        ]
+      },
+      "note": "A community PC audio discussion reports AudioMog use on asset pairs. The exact speech format, media codec and per-language coverage are unresolved.",
+      "related_audio_asset_container": "ue4-uasset-uexp"
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": {
+      "containers": [
+        {
+          "archive_paths": [
+            "End/Content/Paks/pakchunk0_s24-WindowsNoEditor.pak"
+          ],
+          "format": "ff7r-cooked-text-resource",
+          "note": "Resident text resource pair from the tool author's PC tutorial. US is an internal directory token.",
+          "path_scope": "mounted_archive",
+          "paths": [
+            "End/Content/GameContents/Text/"
+          ],
+          "sample_paths": [
+            "End/Content/GameContents/Text/US/Resident_TxtRes.uasset",
+            "End/Content/GameContents/Text/US/Resident_TxtRes.uexp"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "ff-text"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "ff7r-emov",
+          "note": "Steam lists loose .emov files, including entries with a _US suffix. Codec and audio multiplexing are unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "End/Content/GameContents/Movie/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "ff-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "End/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "ff-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "1462040"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "ff-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "1462041"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Steam PC Intergrade includes the INTERmission episode."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff-steam"
+        ]
+      },
+      "id": "steam-intergrade"
+    },
+    {
+      "differences": {
+        "note": "Intergrade first reached PC on Epic in 2021. The language matrix is scoped to the Steam edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff-epic"
+        ]
+      },
+      "id": "epic-intergrade",
+      "store": "epic-games-store"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/Yoraiz0r/AudioMog"
+      },
+      {
+        "url": "https://zenhax.com/viewtopic.php@t=17486.html"
+      },
+      {
+        "url": "https://github.com/jordanbtucker/ff7r-data-editor/wiki/Getting-Started"
+      },
+      {
+        "url": "https://steamdb.info/depot/1462041/"
+      },
+      {
+        "url": "https://www.square-enix-games.com/en_US/news/final-fantasy-vii-remake-pc"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1462040/?l=english"
+      },
+      {
+        "url": "https://github.com/matyamod/FF7R_text_mod_tools/wiki/Text-Mod-Tutorial"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4"
+  ],
+  "kind": "title",
+  "language_switching": null,
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff-steam"
+      ]
+    },
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "es-419",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "es-419",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "ff-text",
+        "ff-data"
+      ]
+    },
+    "note": "The tool author documented a removable text PAK.",
+    "path": "End/Content/Paks/",
+    "requires_repack": true,
+    "strategy": "pak_overlay"
+  },
+  "profile_id": "final-fantasy-vii-remake-intergrade-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Final Fantasy VII Remake Intergrade",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff-steam",
+        "ff-epic"
+      ]
+    },
+    "game_id": "final-fantasy-vii-remake-intergrade",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

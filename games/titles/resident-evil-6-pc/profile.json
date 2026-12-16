@@ -1,0 +1,377 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source_refs": [
+          "depot-221041",
+          "mtf-sound-tool",
+          "re6-mod-radio-voice"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "confidence": "community_reported",
+            "source_refs": [
+              "re6-mod-radio-voice"
+            ],
+            "status": "source_supported"
+          },
+          "paths": [
+            "nativePC/sound/se/radio/source/eng/s0302/"
+          ]
+        }
+      },
+      "related_sound_formats": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "depot-221041",
+            "mtf-sound-tool"
+          ],
+          "status": "source_supported"
+        },
+        "pack": "SPC",
+        "packed_media": "XSEW",
+        "stream_extension": "sngw"
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "community_reported",
+        "source_refs": [
+          "re6-gmd-subtitle-mod",
+          "depot-221041"
+        ],
+        "status": "inference"
+      },
+      "text_asset_ref": "assets.text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "mt-arc-with-gmd",
+          "locale_suffixes": {
+            "de": "ger",
+            "en": "eng",
+            "es-ES": "spa",
+            "fr": "fre",
+            "it": "ita",
+            "pl": "pol",
+            "pt-BR": "por",
+            "ru": "rus"
+          },
+          "paths": [
+            "nativePC/arc/DX9/Msg_*.arc"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-221041",
+          "re6-gmd-tool"
+        ],
+        "status": "inference"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "wmv"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-221041"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-221040",
+        "depot-221041"
+      ],
+      "status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "nativePC/arc/DX9/Msg_eng.arc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "221040"
+      },
+      {
+        "source": "steam-content-depot-id",
+        "value": "221041"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/221040/?l=english&cc=us"
+      },
+      {
+        "url": "https://steamdb.info/depot/221041/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/221040/discussions/0/666826250812332661/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/221040/discussions/0/35221031532138125/"
+      },
+      {
+        "url": "https://game.capcom.com/manual/bio6/nl/page-84.html"
+      },
+      {
+        "url": "https://github.com/cangyuyao/re6-research"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil6/mods/120?tab=posts"
+      },
+      {
+        "url": "https://www.playground.ru/resident_evil_6/file/resident_evil_6_rusifikator_zvuka-1698371"
+      },
+      {
+        "url": "https://github.com/LuBuCake/MTF.SoundTool"
+      },
+      {
+        "url": "https://www.fluffyquack.com/"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:mt-framework"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-221040",
+          "depot-221041"
+        ],
+        "status": "inference"
+      },
+      "id": "region-matrix",
+      "severity": "medium",
+      "summary": "The US-facing Steam matrix omits Japanese while the public content depot lists Msg_jpn.arc. Installed files alone do not establish which options are exposed by each regional entitlement."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source_refs": [
+        "re6-pc-voice-menu",
+        "re6-pc-text-language",
+        "re6-capcom-voice-manual"
+      ],
+      "status": "source_supported"
+    },
+    "independent_text_voice": true,
+    "mechanism": "steam_properties_language_for_text_and_in_game_audio_language_for_voice"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-221040"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "it",
+      "pl",
+      "pt-BR",
+      "es-ES",
+      "ru"
+    ],
+    "switching": "steam_properties_language_for_text_and_in_game_audio_language_for_voice",
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "it",
+      "pl",
+      "pt-BR",
+      "es-ES",
+      "ru"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de",
+      "it",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-221040"
+      ],
+      "status": "inference"
+    },
+    "note": "Steam advertises online co-op and multiplayer. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "resident-evil-6-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-221041",
+      "url": "https://steamdb.info/depot/221041/"
+    },
+    {
+      "id": "fluffy-tools",
+      "url": "https://www.fluffyquack.com/"
+    },
+    {
+      "id": "mtf-sound-tool",
+      "url": "https://github.com/LuBuCake/MTF.SoundTool"
+    },
+    {
+      "id": "re6-capcom-voice-manual",
+      "url": "https://game.capcom.com/manual/bio6/nl/page-84.html"
+    },
+    {
+      "id": "re6-gmd-subtitle-mod",
+      "url": "https://www.nexusmods.com/residentevil6/mods/120?tab=posts"
+    },
+    {
+      "id": "re6-gmd-tool",
+      "url": "https://github.com/cangyuyao/re6-research"
+    },
+    {
+      "id": "re6-mod-radio-voice",
+      "url": "https://www.playground.ru/resident_evil_6/file/resident_evil_6_rusifikator_zvuka-1698371"
+    },
+    {
+      "id": "re6-pc-text-language",
+      "url": "https://steamcommunity.com/app/221040/discussions/0/35221031532138125/"
+    },
+    {
+      "id": "re6-pc-voice-menu",
+      "url": "https://steamcommunity.com/app/221040/discussions/0/666826250812332661/"
+    },
+    {
+      "id": "steam-221040",
+      "url": "https://store.steampowered.com/app/221040/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Resident Evil 6",
+    "game_id": "resident-evil-6",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

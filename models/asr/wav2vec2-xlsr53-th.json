@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "th"
+        ],
+        "namespace": "locale_or_language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/airesearch/wav2vec2-large-xlsr-53-th"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Common Voice 7 test",
+        "evaluation": "author_tokenization_only",
+        "metric": "cer_pct",
+        "values": {
+          "th": 0.1623
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://huggingface.co/airesearch/wav2vec2-large-xlsr-53-th"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "wav2vec2-xlsr53-th",
+  "schema": "said.model.registry.v1"
+}

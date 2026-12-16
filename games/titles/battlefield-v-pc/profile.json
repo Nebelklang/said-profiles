@@ -1,0 +1,200 @@
+{
+  "assets": {
+    "audio_voice": {
+      "campaign_catalog_pattern": "Data/Win32/installation/sp_*pkg/cas.cat",
+      "candidate_only": true,
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source": "bfv-content"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "bfv-subtitles"
+      },
+      "supported": true
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "bfv-steam"
+      ],
+      "source": "bfv-content"
+    },
+    "required_relative_paths": [
+      "bfv.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1238810"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1238811"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "8329665566296836139"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "display_name": "Definitive Edition",
+        "store": "steam"
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "bfv-steam"
+      },
+      "id": "definitive"
+    }
+  ],
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "bf-dialogue",
+    "sources": [
+      {
+        "ref": "bfv-steam",
+        "url": "https://store.steampowered.com/app/1238810/Battlefield%E2%84%A2%20V"
+      },
+      {
+        "ref": "bfv-content",
+        "url": "https://steamdb.info/depot/1238811/"
+      },
+      {
+        "ref": "bf-dialogue",
+        "url": "https://gdcvault.com/play/1026007/-Battlefield-V-AI"
+      },
+      {
+        "ref": "bfv-en",
+        "url": "https://steamdb.info/depot/1238812/"
+      },
+      {
+        "ref": "bfv-subtitles",
+        "url": "https://www.pcgamingwiki.com/wiki/Battlefield_V"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "bfv-steam"
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pt-BR",
+      "es-419",
+      "ru"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "steam-language"
+        ],
+        "source": "bfv-en"
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pt-BR",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "anti_cheat": "EA Javelin Anticheat",
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source": "bfv-steam"
+    },
+    "scope": "offline_localization_structure",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "battlefield-v-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bf-dialogue",
+      "url": "https://gdcvault.com/play/1026007/-Battlefield-V-AI"
+    },
+    {
+      "id": "bfv-content",
+      "url": "https://steamdb.info/depot/1238811/"
+    },
+    {
+      "id": "bfv-en",
+      "url": "https://steamdb.info/depot/1238812/"
+    },
+    {
+      "id": "bfv-steam",
+      "url": "https://store.steampowered.com/app/1238810/Battlefield%E2%84%A2%20V"
+    },
+    {
+      "id": "bfv-subtitles",
+      "url": "https://www.pcgamingwiki.com/wiki/Battlefield_V"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Battlefield V",
+    "game_id": "battlefield-v",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

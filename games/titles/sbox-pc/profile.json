@@ -1,0 +1,262 @@
+{
+  "assets": {
+    "audio_voice": {
+      "api": "Sandbox.SoundEvent",
+      "event_extension": ".sound",
+      "scope": "project"
+    },
+    "lip_face_data": {
+      "api": "Sandbox.SoundHandle.LipSyncAccessor.Visemes",
+      "scope": "project",
+      "weights": 15
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "json",
+          "paths": [
+            "Localization/<api_language_code>/*.json"
+          ]
+        }
+      ],
+      "placeholder": "{name}",
+      "scope": "project",
+      "token_prefix": "#"
+    },
+    "video_with_audio": {
+      "audio_codec": "opus",
+      "containers": [
+        "webm",
+        "mp4"
+      ],
+      "player": "VideoPlayer",
+      "scope": "project"
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "sbox.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_appid",
+        "value": 590830
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sections": {
+      "assets.audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-sound"
+        ]
+      },
+      "assets.lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-lips"
+        ]
+      },
+      "assets.subtitles": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "assets.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-localization"
+        ]
+      },
+      "assets.video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-media-video",
+          "sbox-media-audio"
+        ]
+      },
+      "build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-config",
+          "sbox-store"
+        ]
+      },
+      "locales.switching": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-localization",
+          "sbox-language"
+        ]
+      },
+      "locales.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-store"
+        ]
+      },
+      "locales.voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-store"
+        ]
+      },
+      "mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-project"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "sbox-store",
+          "sbox-release",
+          "sbox-engine"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "sbox-store",
+        "url": "https://store.steampowered.com/app/590830/"
+      },
+      {
+        "ref": "sbox-release",
+        "url": "https://sbox.game/news/release-26-04-28"
+      },
+      {
+        "ref": "sbox-engine",
+        "url": "https://sbox.game/news/new-engine/new-codebase"
+      },
+      {
+        "ref": "sbox-config",
+        "url": "https://steamdb.info/app/590830/config/"
+      },
+      {
+        "ref": "sbox-localization",
+        "url": "https://sbox.game/dev/doc/ui/localization"
+      },
+      {
+        "ref": "sbox-language",
+        "url": "https://sbox.game/api/Sandbox.Language"
+      },
+      {
+        "ref": "sbox-sound",
+        "url": "https://sbox.game/dev/doc/sound/playing-sounds"
+      },
+      {
+        "ref": "sbox-media-video",
+        "url": "https://sbox.game/dev/doc/media/video"
+      },
+      {
+        "ref": "sbox-media-audio",
+        "url": "https://sbox.game/dev/doc/media/audio"
+      },
+      {
+        "ref": "sbox-lips",
+        "url": "https://sbox.game/api/Sandbox.SoundHandle.LipSyncAccessor/Visemes"
+      },
+      {
+        "ref": "sbox-project",
+        "url": "https://sbox.game/dev/doc/getting-started/project-types/addon-project"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source-2"
+  ],
+  "kind": "title",
+  "locales": {
+    "scope": "steam_platform_shell",
+    "switching": {
+      "api": "Sandbox.Language.SelectedCode",
+      "fallback": "en",
+      "mechanism": "platform_options_language",
+      "scope": "project_localized_ui"
+    },
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "scope": "target_game_project",
+    "strategy": "sbox_addon_project"
+  },
+  "profile_id": "sbox-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "sbox-config",
+      "url": "https://steamdb.info/app/590830/config/"
+    },
+    {
+      "id": "sbox-engine",
+      "url": "https://sbox.game/news/new-engine/new-codebase"
+    },
+    {
+      "id": "sbox-language",
+      "url": "https://sbox.game/api/Sandbox.Language"
+    },
+    {
+      "id": "sbox-lips",
+      "url": "https://sbox.game/api/Sandbox.SoundHandle.LipSyncAccessor/Visemes"
+    },
+    {
+      "id": "sbox-localization",
+      "url": "https://sbox.game/dev/doc/ui/localization"
+    },
+    {
+      "id": "sbox-media-audio",
+      "url": "https://sbox.game/dev/doc/media/audio"
+    },
+    {
+      "id": "sbox-media-video",
+      "url": "https://sbox.game/dev/doc/media/video"
+    },
+    {
+      "id": "sbox-project",
+      "url": "https://sbox.game/dev/doc/getting-started/project-types/addon-project"
+    },
+    {
+      "id": "sbox-release",
+      "url": "https://sbox.game/news/release-26-04-28"
+    },
+    {
+      "id": "sbox-sound",
+      "url": "https://sbox.game/dev/doc/sound/playing-sounds"
+    },
+    {
+      "id": "sbox-store",
+      "url": "https://store.steampowered.com/app/590830/"
+    }
+  ],
+  "title": {
+    "display_name": "s&box",
+    "game_id": "sbox",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ],
+    "type": "platform"
+  }
+}

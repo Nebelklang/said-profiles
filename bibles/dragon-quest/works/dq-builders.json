@@ -1,0 +1,177 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dq-builders-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2436570",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dq-builders-steam-2436570",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dq-builders"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2436570/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dq-builders-steam-2436570",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-builders-fact-origin",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-builders"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2436570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "origin",
+        "type": "term"
+      },
+      "text_en": "The setting is Alefgard from the first Dragon Quest."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-builders-fact-premise",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-builders"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2436570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "premise",
+        "type": "term"
+      },
+      "text_en": "After the Dragonlord steals the light a young builder emerges."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-builders-fact-residents",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-builders"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2436570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "residents",
+        "type": "term"
+      },
+      "text_en": "The builder creates a base to unite the people wandering the ruins."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dq-builders-fact-edition",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dq-builders"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2436570/?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "edition",
+        "type": "term"
+      },
+      "text_en": "The Steam release incorporates features from the smartphone edition."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dq-builders",
+    "level": "work",
+    "parents": [
+      "dq-builders-setting",
+      "dq-builders-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2436570/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dq-builders-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dq-builders-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2436570/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dragon Quest Builders (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dragon-quest"
+    ],
+    "id": "dq-builders",
+    "lines": [
+      "dq-builders-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2436570/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2436570/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dragon Quest Builders",
+    "year": 2024
+  }
+}

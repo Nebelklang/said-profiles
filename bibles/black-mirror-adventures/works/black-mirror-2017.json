@@ -1,0 +1,178 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "black-mirror-2017-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "581300",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-black-mirror-2017-steam-581300",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "black-mirror-2017"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/581300/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-black-mirror-2017-steam-581300",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "black-mirror-2017-fact-separation",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "black-mirror-2017"
+        ]
+      },
+      "source": {
+        "url": "https://thqnordic.com/news/thq-nordic-announces-a-new-game-black-mirror-is-scheduled-for-release-this-november"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "separation",
+        "type": "term"
+      },
+      "text_en": "The publisher describes this as a fresh interpretation of the earlier trilogy."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "black-mirror-2017-fact-visit",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "black-mirror-2017"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/581300/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "visit",
+        "type": "term"
+      },
+      "text_en": "David visits the ancestral home for the first time after his father dies."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "black-mirror-2017-fact-belief",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "black-mirror-2017"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/581300/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "belief",
+        "type": "term"
+      },
+      "text_en": "David questions whether his father was right about a family curse."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "black-mirror-2017-fact-place",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "black-mirror-2017"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/581300/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place",
+        "type": "term"
+      },
+      "text_en": "The castle is where David’s father grew up."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "black-mirror-2017",
+    "level": "work",
+    "parents": [
+      "black-mirror-2017-setting",
+      "black-mirror-2017-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/581300/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "black-mirror-2017-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "black-mirror-2017-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/581300/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Black Mirror (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "black-mirror-adventures"
+    ],
+    "id": "black-mirror-2017",
+    "lines": [
+      "black-mirror-2017-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/581300/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/581300/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Black Mirror",
+    "year": 2017
+  }
+}

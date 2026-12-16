@@ -1,0 +1,68 @@
+{
+  "category": "video_process",
+  "facts": {
+    "fields": {
+      "methods": {
+        "lama": {
+          "checkpoint": "big-lama",
+          "input_pair": [
+            "<stem><suffix>",
+            "<stem>_maskXXX<suffix>"
+          ],
+          "model_ref": "lama_model",
+          "processing": "Fourier-convolution inpainting",
+          "scope": "single_image"
+        },
+        "opencv": {
+          "mask": "8-bit single channel; nonzero = fill",
+          "methods": {
+            "INPAINT_NS": 0,
+            "INPAINT_TELEA": 1
+          },
+          "radius_unit": "pixel",
+          "scope": "single_image"
+        },
+        "propainter": {
+          "checkpoints": [
+            "ProPainter.pth",
+            "recurrent_flow_completion.pth",
+            "raft-things.pth"
+          ],
+          "frame_order": "lexicographic for directories",
+          "input": [
+            "video or frame directory",
+            "single mask or mask directory"
+          ],
+          "mask": "binary; 1 = fill",
+          "model_ref": "pro_models",
+          "output": [
+            "inpaint_out.mp4",
+            "optional image sequence"
+          ],
+          "processing": [
+            "optical-flow completion",
+            "image/feature propagation",
+            "masked video transformer"
+          ],
+          "scope": "temporal"
+        }
+      }
+    },
+    "time_base": {
+      "input_alignment": "one mask per frame or one shared mask (ProPainter)",
+      "unit": "frame"
+    }
+  },
+  "format_id": "inpainting",
+  "name": "Masked image and video inpainting",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://docs.opencv.org/4.13.0/d7/d8b/group__photo__inpaint.html",
+    "https://github.com/advimman/lama",
+    "https://github.com/sczhou/ProPainter/blob/main/README.md",
+    "https://github.com/sczhou/ProPainter/blob/main/inference_propainter.py",
+    "https://github.com/sczhou/ProPainter/releases/tag/v0.1.0",
+    "https://huggingface.co/smartywu/big-lama",
+    "https://openaccess.thecvf.com/content/ICCV2023/papers/Zhou_ProPainter_Improving_Propagation_and_Transformer_for_Video_Inpainting_ICCV_2023_paper.pdf#page=4"
+  ]
+}

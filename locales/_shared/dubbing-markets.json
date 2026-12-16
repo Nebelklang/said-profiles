@@ -1,0 +1,635 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "conventions": {
+          "lektor": {
+            "evidence": "source_backed",
+            "label": "lektor",
+            "market": "PL",
+            "mode": "voice_over",
+            "original_dialogue": "audible",
+            "reader_count": 1,
+            "scope": "traditional_tv_fiction",
+            "sources": [
+              "pl_lektor",
+              "pl_screen"
+            ]
+          },
+          "neutral_latam_spanish": {
+            "audio_scope": "pan_latin_american_dubbing",
+            "evidence": "source_backed",
+            "label": "español neutro",
+            "locale": "es-419",
+            "netflix_animation_and_anime": [
+              "cross_region_intelligibility",
+              "contextual_colloquial_language"
+            ],
+            "observed_accent_influence": "central_mexico",
+            "sources": [
+              "latam_study",
+              "latam_guide",
+              "bcp47"
+            ]
+          },
+          "vf_vq": {
+            "evidence": "source_backed",
+            "labels": {
+              "VF": {
+                "expansion": "version française",
+                "generic_meaning": "French-language version",
+                "paired_with_VQ": "fr-FR"
+              },
+              "VFQ": {
+                "meaning": "French-language version dubbed in Québec",
+                "production_market": "CA-QC"
+              },
+              "VQ": {
+                "expansion": "version québécoise",
+                "production_market": "CA-QC"
+              }
+            },
+            "quebec_film_corpus": {
+              "finding": "high_register_formality",
+              "year": 2019
+            },
+            "scope": "screen_dubbing",
+            "sources": [
+              "qc_film",
+              "qc_labels"
+            ]
+          }
+        },
+        "full_audio": {
+          "catalog": "DubAtlas",
+          "counts_by_language_tag": {
+            "ar": 26,
+            "bg": 1,
+            "cs": 19,
+            "da": 5,
+            "de": 288,
+            "el": 7,
+            "en": 652,
+            "es-419": 107,
+            "es-ES": 232,
+            "et": 1,
+            "fa": 2,
+            "fi": 5,
+            "fil": 2,
+            "fr": 284,
+            "he": 2,
+            "hi": 3,
+            "hr": 2,
+            "hu": 9,
+            "id": 4,
+            "it": 204,
+            "ja": 265,
+            "ka": 2,
+            "kk": 2,
+            "ko": 100,
+            "lt": 1,
+            "mk": 1,
+            "nl": 19,
+            "no": 5,
+            "pl": 104,
+            "pt-BR": 160,
+            "pt-PT": 39,
+            "ro": 3,
+            "ru": 163,
+            "sk": 2,
+            "sr": 2,
+            "sv": 11,
+            "th": 6,
+            "tr": 30,
+            "uk": 19,
+            "vi": 5,
+            "zh-Hans": 171,
+            "zh-Hant": 63
+          },
+          "evidence": "source_backed",
+          "includes": [
+            "original_audio",
+            "localized_audio"
+          ],
+          "measure": "store_full_audio_flag",
+          "n_titles": 1000,
+          "platform": "Steam",
+          "selection": "most_reviewed",
+          "sources": [
+            "steam_docs",
+            "dubatlas_counts",
+            "dubatlas_scope",
+            "dubatlas_method"
+          ]
+        },
+        "game_expectations": {
+          "BR": {
+            "agree_games_should_be_dubbed_into_pt_BR_pct_gt": 93,
+            "evidence": "source_backed",
+            "sample": "online_gamer_community_thesis_survey",
+            "sources": [
+              "br_games"
+            ],
+            "year": 2018
+          },
+          "CN": {
+            "evidence": "source_backed",
+            "preferred_audio_and_text": "original_audio_with_translated_subtitles",
+            "sample": "fantasy_rpg_reception_study",
+            "sources": [
+              "cn_games"
+            ]
+          },
+          "PL": {
+            "evidence": "source_backed",
+            "n": 395,
+            "preferred_pct": {
+              "full_polish_localization": 21.8,
+              "original_audio_with_polish_text": 39.7,
+              "original_language": 35.4,
+              "polish_audio_with_foreign_subtitles": 3.0
+            },
+            "quality_priority_pct": {
+              "character_voice_fit": 64.81,
+              "lip_sync": 47.09,
+              "natural_intonation": 68.1,
+              "voice_acting": 81.01
+            },
+            "sample": "dedicated_polish_players_online",
+            "sources": [
+              "pl_games"
+            ],
+            "year": 2021
+          },
+          "french_survey": {
+            "evidence": "source_backed",
+            "foreign_developed_localized_into_french": {
+              "BE": 63.2,
+              "CA": 27.7,
+              "CH": 68.4,
+              "FR": 42.4
+            },
+            "french_developed_localized_into_other_languages": {
+              "BE": 93.4,
+              "CA": 87.3,
+              "CH": 96.5,
+              "FR": 93.4
+            },
+            "measure": "selected_french_game_language_pct_by_nationality",
+            "n_total": 726,
+            "sample": "francophone_players_canadian_group_mainly_quebec",
+            "sources": [
+              "fr_games"
+            ],
+            "year": 2018
+          },
+          "german_reader_poll": {
+            "evidence": "source_backed",
+            "measure": "game_language_choice",
+            "n": 10246,
+            "responses_pct": {
+              "german_if_available": 28,
+              "german_only": 32,
+              "original_english": 24,
+              "title_dependent": 16
+            },
+            "sample": "gamestar_reader_poll",
+            "sources": [
+              "de_games"
+            ],
+            "year": 2024
+          },
+          "spanish_survey": {
+            "evidence": "source_backed",
+            "n_total": 569,
+            "residence_pct": {
+              "ES": 88.9,
+              "latin_america": 4.6
+            },
+            "sample": "online_spanish_speaking_players",
+            "sources": [
+              "es_games"
+            ],
+            "text_heavy_game_preferred_pct": {
+              "full_localization": 44.6,
+              "original_audio_with_localized_text": 30.2
+            },
+            "year": 2022
+          }
+        },
+        "industry": {
+          "associations": [
+            {
+              "by_market": {
+                "DE": "AVÜ",
+                "DK": "FBO",
+                "ES": "ATRAE",
+                "FI": "SKTL",
+                "FR": "ATAA",
+                "IT": "AIDAC",
+                "NL": "Auteursbond Ondertitelaars Sectie",
+                "NO": "NAViO",
+                "PL": "STAW",
+                "PT": "ATAV",
+                "SE": "Medietextarna"
+              },
+              "evidence": "source_backed",
+              "sector": "audiovisual_translation_or_adaptation",
+              "sources": [
+                "avte"
+              ]
+            },
+            {
+              "by_market": {
+                "BR": "DUBLAR",
+                "CA": "ANDP",
+                "MX": "CEMID",
+                "NL": "Samen1stem"
+              },
+              "evidence": "source_backed",
+              "sector": "dubbing",
+              "sources": [
+                "dublar",
+                "qc_industry",
+                "cemid",
+                "avte"
+              ]
+            }
+          ],
+          "game_audio_studios": [
+            {
+              "evidence": "source_backed",
+              "markets": {
+                "DE": "Hamburg"
+              },
+              "name": "toneworx",
+              "sources": [
+                "toneworx"
+              ]
+            },
+            {
+              "evidence": "source_backed",
+              "markets": {
+                "CA-QC": "Montréal",
+                "CN": "Shanghai",
+                "FR": "Paris",
+                "GB": "London",
+                "JP": "Tokyo",
+                "US": "Los Angeles"
+              },
+              "name": "Side",
+              "sources": [
+                "side"
+              ]
+            },
+            {
+              "evidence": "source_backed",
+              "markets": {
+                "BR": "São Paulo",
+                "ES": "Madrid",
+                "MX": "Mexico City"
+              },
+              "name": "Keywords Studios",
+              "sources": [
+                "keywords"
+              ]
+            },
+            {
+              "evidence": "source_backed",
+              "markets": {
+                "IT": "Milan"
+              },
+              "name": "Jinglebell",
+              "sources": [
+                "jinglebell"
+              ]
+            },
+            {
+              "evidence": "source_backed",
+              "name": "Lionbridge Games",
+              "network_locations": {
+                "PL": "Warsaw"
+              },
+              "sources": [
+                "lionbridge"
+              ]
+            },
+            {
+              "evidence": "source_backed",
+              "markets": {
+                "KR": "Seoul"
+              },
+              "name": "Musai Studio",
+              "sources": [
+                "kocca"
+              ]
+            }
+          ]
+        },
+        "review_status": "public_sources_checked",
+        "screen_preference": {
+          "by_market": {
+            "AT": 36,
+            "BE": 70,
+            "BG": 48,
+            "CY": 90,
+            "CZ": 39,
+            "DE": 34,
+            "DK": 90,
+            "EE": 65,
+            "ES": 40,
+            "FI": 95,
+            "FR": 47,
+            "GR": 83,
+            "HR": 80,
+            "HU": 45,
+            "IE": 66,
+            "IT": 53,
+            "LT": 45,
+            "LU": 73,
+            "LV": 53,
+            "MT": 59,
+            "NL": 93,
+            "PL": 53,
+            "PT": 85,
+            "RO": 68,
+            "SE": 95,
+            "SI": 85,
+            "SK": 38
+          },
+          "evidence": "source_backed",
+          "fieldwork": "2023-09/2023-10",
+          "measure": "agreement_pct_prefer_subtitled_to_dubbed_foreign_films_and_programmes",
+          "sources": [
+            "eu_poll"
+          ]
+        },
+        "screen_traditions": {
+          "BR": {
+            "evidence": "source_backed",
+            "media": [
+              "cinema",
+              "television"
+            ],
+            "observed_traditions": [
+              "subtitling",
+              "dubbing"
+            ],
+            "sources": [
+              "br_screen"
+            ]
+          },
+          "CA-QC": {
+            "evidence": "source_backed",
+            "medium": "imported_films",
+            "observed": [
+              "quebec_french_dubbing",
+              "france_french_dubbing"
+            ],
+            "sources": [
+              "qc_film"
+            ]
+          },
+          "CN": {
+            "evidence": "source_backed",
+            "findings": [
+              "younger_viewers_favored_bilingual_subtitling",
+              "older_viewers_more_receptive_to_dubbing"
+            ],
+            "historical_mode": "dubbing",
+            "medium": "foreign_films",
+            "n": 877,
+            "sample": "online_mostly_mainland",
+            "sources": [
+              "cn_screen"
+            ],
+            "study_year": 2024
+          },
+          "JP": {
+            "evidence": "source_backed",
+            "n": 24476,
+            "sample": "iconit_app_foreign_film_survey",
+            "sources": [
+              "jp_screen"
+            ],
+            "viewing_style_pct": {
+              "both": 16,
+              "depends_on_film": 19,
+              "dubbing": 27,
+              "no_foreign_films": 9,
+              "subtitling": 29
+            },
+            "year": 2024
+          },
+          "KR": {
+            "evidence": "source_backed",
+            "medium": "foreign_tv",
+            "reported_typical_mode": "subtitling",
+            "sample_n": 500,
+            "sources": [
+              "kr_screen"
+            ],
+            "watched_subtitled_foreign_tv_previous_month_pct": 36,
+            "year": 2018
+          },
+          "MX": {
+            "estimated_admissions_pct": {
+              "dubbing": 78,
+              "original_version": 4,
+              "subtitling": 18
+            },
+            "evidence": "source_backed",
+            "sample": "commercial_cinema_releases_reported_to_comscore",
+            "sources": [
+              "mx_cinema"
+            ],
+            "year": 2022
+          },
+          "PL": {
+            "cities_over_500000_residents_pct": 66.8,
+            "evidence": "source_backed",
+            "n": 1282,
+            "preferred_pct": {
+              "dubbing": 7.6,
+              "subtitling": 79.6,
+              "voice_over": 12.8
+            },
+            "sample": "adult_online_survey",
+            "sources": [
+              "pl_screen"
+            ],
+            "strongest_subtitling_preference": [
+              "millennials",
+              "gen_z"
+            ],
+            "year": 2024
+          },
+          "RU": {
+            "evidence": "source_backed",
+            "historical_modes": {
+              "1980s": "voice_over",
+              "soviet_era": "dubbing"
+            },
+            "medium": "foreign_films",
+            "sources": [
+              "ru_screen"
+            ]
+          },
+          "UA": {
+            "evidence": "source_backed",
+            "medium": "tv_fiction",
+            "sources": [
+              "pl_lektor"
+            ],
+            "traditional_voice_over_reader_count": 2
+          },
+          "US": {
+            "evidence": "source_backed",
+            "medium": "foreign_language_television",
+            "n": 1000,
+            "preferred_pct": {
+              "dubbing": 17,
+              "subtitling": 41,
+              "watches_only_known_languages": 38
+            },
+            "sample": "yougov_weighted_adult_citizen_poll",
+            "sources": [
+              "us_screen"
+            ],
+            "year": 2023
+          },
+          "europe": {
+            "cinema": {
+              "dubbing": [
+                "AT",
+                "DE",
+                "ES",
+                "fr-BE",
+                "fr-CH",
+                "IT",
+                "it-CH"
+              ],
+              "dubbing_and_subtitling": [
+                "FR"
+              ],
+              "subtitling": [
+                "BG",
+                "CY",
+                "CZ",
+                "de-CH",
+                "DK",
+                "EE",
+                "FI",
+                "GB",
+                "GR",
+                "HR",
+                "HU",
+                "IE",
+                "IS",
+                "LI",
+                "LT",
+                "LU",
+                "LV",
+                "MT",
+                "nl-BE",
+                "NL",
+                "NO",
+                "PL",
+                "PT",
+                "RO",
+                "SE",
+                "SI",
+                "SK",
+                "TR"
+              ]
+            },
+            "evidence": "source_backed",
+            "sources": [
+              "eu_avt"
+            ],
+            "television": {
+              "dubbing": [
+                "AT",
+                "CH",
+                "CZ",
+                "DE",
+                "ES",
+                "FR",
+                "fr-BE",
+                "HU",
+                "IT",
+                "SK",
+                "TR"
+              ],
+              "multilingual_broadcast": [
+                "LU",
+                "MT"
+              ],
+              "subtitling": [
+                "CY",
+                "DK",
+                "FI",
+                "GB",
+                "GR",
+                "HR",
+                "IE",
+                "IS",
+                "nl-BE",
+                "NL",
+                "NO",
+                "PT",
+                "RO",
+                "SE",
+                "SI"
+              ],
+              "subtitling_and_voice_over": [
+                "EE"
+              ],
+              "unclassified": {
+                "evidence": "unverified",
+                "markets": [
+                  "LI"
+                ],
+                "question": "Q4"
+              },
+              "voice_over": [
+                "BG",
+                "LT",
+                "LV",
+                "PL"
+              ]
+            },
+            "year": 2011
+          }
+        },
+        "unknowns": {
+          "Q1": {
+            "evidence": "unverified"
+          },
+          "Q2": {
+            "evidence": "unverified",
+            "sources": [
+              "steam_languages"
+            ]
+          },
+          "Q3": {
+            "evidence": "unverified"
+          },
+          "Q4": {
+            "evidence": "unverified"
+          },
+          "Q5": {
+            "evidence": "unverified"
+          }
+        }
+      },
+      "id": "dubbing-markets",
+      "source": {
+        "url": "https://publications.europa.eu/resource/cellar/e4d5cbf4-a839-4a8a-81d0-7b19a22cc5ce.0003.01/DOC_1#page=6"
+      }
+    }
+  ],
+  "id": "dubbing-markets",
+  "schema": "said.locale.research.v1"
+}

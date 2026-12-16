@@ -1,0 +1,238 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-meta-tes4-oblivion",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/22330/The_Elder_Scrolls_IV_Oblivion_Game_of_the_Year_Edition/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:tes4-oblivion",
+        "label_en": "The Elder Scrolls IV: Oblivion",
+        "type": "work"
+      },
+      "text_en": "The Elder Scrolls IV: Oblivion (game, 2006), release order #9."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "belief-mankar-camoran-tamriel",
+      "kind": "character_belief",
+      "revealed_in": {
+        "work": "tes4-oblivion"
+      },
+      "source": {
+        "url": "https://en.uesp.net/wiki/Lore:Main_Page"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:mankar-camoran",
+        "type": "character"
+      },
+      "text_en": "Mankar Camoran preaches that Tamriel is actually Lorkhan's stolen Daedric realm and rightfully belongs to Mehrunes Dagon."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-oblivion-2006-de-dub-studio",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.gamestar.de/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "rec:oblivion-2006-de",
+        "label_en": "Oblivion (2006) German Voice Dub",
+        "type": "recording_channel"
+      },
+      "text_en": "The 2006 German release featured full German voice acting alongside notorious initial text localization defects."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "goty-2007",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "22330",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-tes4-oblivion-steam-22330",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "tes4-oblivion"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/22330/The_Elder_Scrolls_IV_Oblivion_/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-tes4-oblivion-steam-22330",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes4-oblivion-fact-prince",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes4-oblivion"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/shivering-isles/BV5HJ854SN4F"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "prince",
+        "type": "term"
+      },
+      "text_en": "Sheogorath is the Daedric Prince of Madness."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes4-oblivion-fact-realm",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes4-oblivion"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/elder_scrolls_iv_oblivion_game_of_the_year_edition_deluxe_the?countryCode=PM&currencyCode=EUR"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "realm",
+        "type": "term"
+      },
+      "text_en": "The Shivering Isles reflect the imagination of Sheogorath."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes4-oblivion-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes4-oblivion"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/elder_scrolls_iv_oblivion_game_of_the_year_edition_deluxe_the?countryCode=PM&currencyCode=EUR"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The player can restore the honor of the disbanded Knights of the Nine."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes4-oblivion-fact-edition",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes4-oblivion"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/22330/The_Elder_Scrolls_IV_Oblivion_/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "edition",
+        "type": "term"
+      },
+      "text_en": "The Game of the Year edition bundles both major expansions."
+    }
+  ],
+  "layer": {
+    "id": "work-tes4-oblivion",
+    "level": "work",
+    "parents": [
+      "franchise-the-elder-scrolls",
+      "continuity-tamriel-prime",
+      "line-mainline-games"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "franchise": "the-elder-scrolls",
+      "works": [
+        "tes4-oblivion"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "tamriel-prime": "3E 433"
+    },
+    "continuities": [
+      "tamriel-prime"
+    ],
+    "editions": [
+      {
+        "id": "base-2006",
+        "notes": "Original PC/Xbox 360 release (March 20, 2006); full German voice dub",
+        "year": 2006
+      },
+      {
+        "id": "knights-of-the-nine-2006",
+        "notes": "Official expansion / compilation",
+        "year": 2006
+      },
+      {
+        "id": "shivering-isles-2007",
+        "notes": "Major expansion: Shivering Isles",
+        "year": 2007
+      },
+      {
+        "id": "goty-2007",
+        "notes": "Game of the Year Edition (Base + Knights of the Nine + Shivering Isles)",
+        "year": 2007
+      },
+      {
+        "id": "remastered-2025",
+        "notes": "Remastered edition by Virtuos/BGS; also tracked as work tes4-oblivion-remastered due to distinct audio/l10n profile",
+        "year": 2025
+      }
+    ],
+    "franchises": [
+      "the-elder-scrolls"
+    ],
+    "id": "tes4-oblivion",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/22330/The_Elder_Scrolls_IV_Oblivion_/"
+        }
+      }
+    ],
+    "release_order": 9,
+    "title_en": "The Elder Scrolls IV: Oblivion",
+    "year": 2006
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "assets": {
+    "audio_voice": {
+      "format_ref": "engine:source-2#compiled-sound",
+      "locales": {
+        "en": {
+          "entry_paths": [
+            "sounds/vo/<character>/"
+          ],
+          "paths": [
+            "game/hlvr/pak01_dir.vpk"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "scene_archive": "game/hlvr/pak01_dir.vpk"
+    },
+    "subtitles": {
+      "format_ref": "engine:source-2#compiled-captions",
+      "paths": [
+        "game/hlvr/resource/subtitles/closecaption_<steam_language>.dat"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "json",
+          "paths": [
+            "game/hlvr/webui/localization/hlvr_english.json"
+          ],
+          "scope": "webui"
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "game/hlvr/panorama/videos/*.webm"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "game/hlvr/gameinfo.gi",
+      "game/hlvr/pak01_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_appid",
+        "value": 546560
+      },
+      {
+        "source": "steam_depot_manifest",
+        "value": "546561:8549600223822564366"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Standalone headset runtime."
+      },
+      "evidence": "alyx-frame",
+      "id": "steam-frame-standalone"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sections": {
+      "assets.audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-assets",
+          "alyx-store"
+        ]
+      },
+      "assets.lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "alyx-vpk",
+          "s2-formats"
+        ]
+      },
+      "assets.subtitles": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-depot"
+        ]
+      },
+      "assets.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-depot"
+        ]
+      },
+      "assets.video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-depot"
+        ]
+      },
+      "build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-depot"
+        ]
+      },
+      "editions": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-frame"
+        ]
+      },
+      "locales.switching": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-patch"
+        ]
+      },
+      "locales.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-store",
+          "steam-locales"
+        ]
+      },
+      "locales.voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-store"
+        ]
+      },
+      "mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-store",
+          "s2-addons"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "alyx-store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "alyx-store",
+        "url": "https://store.steampowered.com/app/546560/HalfLife_Alyx/?l=english"
+      },
+      {
+        "ref": "alyx-frame",
+        "url": "https://steamcommunity.com/games/546560/announcements/detail/679635225181947034"
+      },
+      {
+        "ref": "alyx-depot",
+        "url": "https://steamdb.info/depot/546561/"
+      },
+      {
+        "ref": "steam-locales",
+        "url": "https://partner.steamgames.com/doc/store/localization/languages"
+      },
+      {
+        "ref": "alyx-patch",
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1790838000&feed=steam_community_announcements&headlines=0"
+      },
+      {
+        "ref": "alyx-assets",
+        "url": "https://s2v.app/ValveResourceFormat/games/half-life-alyx.html"
+      },
+      {
+        "ref": "alyx-vpk",
+        "url": "https://steamdb.info/depot/546561/?vpk=2556"
+      },
+      {
+        "ref": "s2-formats",
+        "url": "https://s2v.app/ValveResourceFormat/guides/format-support.html"
+      },
+      {
+        "ref": "s2-addons",
+        "url": "https://www.source2.wiki/Basics/working-on-content/addons"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source-2"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": {
+      "subtitles": "steam_language",
+      "unsupported_subtitle_fallback": "en"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "no",
+      "nl",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "compiled_root": "game/hlvr_addons/<addon>/",
+    "scope": "custom_content",
+    "source_root": "content/hlvr_addons/<addon>/",
+    "strategy": "workshop_addon"
+  },
+  "profile_id": "half-life-alyx-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "alyx-assets",
+      "url": "https://s2v.app/ValveResourceFormat/games/half-life-alyx.html"
+    },
+    {
+      "id": "alyx-depot",
+      "url": "https://steamdb.info/depot/546561/"
+    },
+    {
+      "id": "alyx-frame",
+      "url": "https://steamcommunity.com/games/546560/announcements/detail/679635225181947034"
+    },
+    {
+      "id": "alyx-patch",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1790838000&feed=steam_community_announcements&headlines=0"
+    },
+    {
+      "id": "alyx-store",
+      "url": "https://store.steampowered.com/app/546560/HalfLife_Alyx/?l=english"
+    },
+    {
+      "id": "alyx-vpk",
+      "url": "https://steamdb.info/depot/546561/?vpk=2556"
+    },
+    {
+      "id": "s2-addons",
+      "url": "https://www.source2.wiki/Basics/working-on-content/addons"
+    },
+    {
+      "id": "s2-formats",
+      "url": "https://s2v.app/ValveResourceFormat/guides/format-support.html"
+    },
+    {
+      "id": "steam-locales",
+      "url": "https://partner.steamgames.com/doc/store/localization/languages"
+    }
+  ],
+  "title": {
+    "display_name": "Half-Life: Alyx",
+    "game_id": "half-life-alyx",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

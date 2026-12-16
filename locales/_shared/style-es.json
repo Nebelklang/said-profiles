@@ -1,0 +1,85 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "- ",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "adjacent_punctuation_matches": true,
+          "use_for": [
+            "work_titles",
+            "unfamiliar_foreign_words",
+            "electronic_media_speaker_absent",
+            "narration_or_voiceover",
+            "sung_lyrics",
+            "inner_monologue",
+            "recited_poetry"
+          ]
+        },
+        "language": "Spanish (Latin America & Spain)",
+        "lines": {
+          "early_wrap_conditions": [
+            "speaker_change",
+            "creative_intent"
+          ],
+          "max_chars_per_line": 42,
+          "pyramid_for_bottom": "bottom_heavy",
+          "pyramid_for_top": "top_heavy"
+        },
+        "numbers": {
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ],
+          "suppress_grouping_at_digits": 4
+        },
+        "quotes": {
+          "final_period_after_question_or_exclamation": true,
+          "gloss": "single_straight",
+          "multi_cue": "whole_quote",
+          "nested": "single_straight",
+          "outer": "double_straight",
+          "punctuation": "period_outside"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "both": {
+              "adult": 17,
+              "children": 13
+            }
+          }
+        },
+        "sdh": {
+          "accuracy": "preserve_spoken_dialect",
+          "dub_basis": "dub_audio_or_script",
+          "label_case": "lowercase_except_proper_nouns",
+          "label_delimiter": "square_brackets",
+          "label_italics": false,
+          "label_punctuation": "only_if_needed",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "plot_significant_sound": "caption_unless_clear_from_visuals",
+          "separate_hyphens_for_distinct_sources": true
+        },
+        "variants": {
+          "es-419": "Latin America",
+          "es-ES": "Spain"
+        }
+      },
+      "id": "es",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217349997-Spanish-Latin-America-Spain-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "es",
+  "schema": "said.locale.research.v1"
+}

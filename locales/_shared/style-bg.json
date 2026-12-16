@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "-",
+          "prefix_on": "second"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "use_for": [
+            "electronic_media_speaker_absent",
+            "narration_or_voiceover",
+            "sung_lyrics"
+          ]
+        },
+        "language": "Bulgarian",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "max_chars_per_line": 42,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "double_straight",
+          "outer": "double_straight",
+          "outer_alternatives": [
+            "double_low_left",
+            "double_curly"
+          ],
+          "punctuation": "inside_independent_clause"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 17,
+              "children": 13
+            },
+            "sdh": {
+              "adult": 20,
+              "children": 17
+            }
+          }
+        },
+        "sdh": {
+          "dub_basis": "dub_audio_or_script",
+          "label_case": "lowercase_except_proper_nouns",
+          "label_delimiter": "square_brackets",
+          "label_italics": false,
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪"
+        }
+      },
+      "id": "bg",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/115002941367-Bulgarian-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "bg",
+  "schema": "said.locale.research.v1"
+}

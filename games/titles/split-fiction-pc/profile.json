@@ -1,0 +1,202 @@
+{
+  "assets": {
+    "subtitles": {
+      "implementation_path": "Split/Script/Core/Subtitles/SubtitleManagerComponent.as"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "Split/Content/Movies/*.bk2"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "archive_families": [
+      "pak",
+      "io-store"
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Split/Content/Paks/pakchunk0-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2001120"
+      },
+      {
+        "source": "steam-depot-manifest",
+        "value": "2001121:4899075162680269256"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sections": {
+      "assets.subtitles": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "layout"
+        ]
+      },
+      "assets.video_with_audio": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "layout"
+        ]
+      },
+      "build_identity": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "layout"
+        ]
+      },
+      "inherits": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "engine",
+          "audio-engine",
+          "layout"
+        ]
+      },
+      "locales.subtitle_coverage": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "locales.text": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "locales.voice": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "mod_injection": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "title": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2001120/?l=english"
+      },
+      {
+        "ref": "engine",
+        "url": "https://www.unrealengine.com/developer-interviews/sci-fi-and-fantasy-worlds-collide-in-ue5-powered-co-op-adventure-split-fiction"
+      },
+      {
+        "ref": "audio-engine",
+        "url": "https://www.asoundeffect.com/splitfictiongameaudio/"
+      },
+      {
+        "ref": "layout",
+        "url": "https://steamdb.info/depot/2001121/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitle_coverage": "same_as_text",
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "scope": "online",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "split-fiction-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "assets",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-localization-in-unreal-engine"
+    },
+    {
+      "id": "audio-engine",
+      "url": "https://www.asoundeffect.com/indiana-jones-great-circle-game-audio/"
+    },
+    {
+      "id": "engine",
+      "url": "https://www.unrealengine.com/blog/battle-testing-unreal-engine-5-1-s-new-features-on-fortnite-battle-royale-chapter-4"
+    },
+    {
+      "id": "layout",
+      "url": "https://forums.unrealengine.com/t/corrupted-fortnite-install-with-the-new-launcher/2840742"
+    },
+    {
+      "id": "store",
+      "url": "https://store.epicgames.com/p/fortnite?lang=en-US"
+    },
+    {
+      "id": "subtitles",
+      "url": "https://docs.ficsit.app/satisfactory-modding/v3.8.0/Development/Satisfactory/AdaMessages.html"
+    }
+  ],
+  "title": {
+    "display_name": "Split Fiction",
+    "game_id": "split-fiction",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "off-the-grid-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1196150",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-off-the-grid-steam-1196150",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "off-the-grid"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1196150/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-off-the-grid-steam-1196150",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "off-the-grid-fact-polls",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "off-the-grid"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1196150/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "polls",
+        "type": "term"
+      },
+      "text_en": "Environmental concerns top the polls in Two Point County."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "off-the-grid-fact-politics",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "off-the-grid"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1196150/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "politics",
+        "type": "term"
+      },
+      "text_en": "Tabitha Windsock wants to remain in office and backs a new environmental department."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "off-the-grid",
+    "level": "work",
+    "parents": [
+      "off-the-grid-setting",
+      "off-the-grid-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1196150/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "off-the-grid-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "off-the-grid-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1196150/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Two Point Hospital: Off the Grid (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "two-point-hospital",
+    "franchises": [
+      "two-point"
+    ],
+    "id": "off-the-grid",
+    "lines": [
+      "off-the-grid-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1196150/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1196150/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Two Point Hospital: Off the Grid",
+    "work_type": "story_expansion",
+    "year": 2020
+  }
+}

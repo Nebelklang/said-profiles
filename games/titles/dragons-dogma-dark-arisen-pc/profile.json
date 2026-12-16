@@ -1,0 +1,363 @@
+{
+  "assets": {
+    "audio_voice": {
+      "codec": "Ogg Vorbis",
+      "container_family": "ddda-pck",
+      "evidence": {
+        "confidence": "community_reported",
+        "source_refs": [
+          "ddda-voice-layout-report",
+          "ddda-arisen-tools",
+          "depot-367501"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "en": {
+          "paths": [
+            "nativePC/rom/sound/"
+          ]
+        }
+      },
+      "note": "Community evidence identifies Ogg voice payloads for three pack groups. Confirm exact filenames and stream codec by build.",
+      "reported_stems": [
+        "npc_base_talk",
+        "npc_quest_talk",
+        "pwn"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "addressing": "GMD records in a DDDA-specific PCK",
+          "archive_name": "message.pck",
+          "format": "ddda-pck-with-gmd"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ddda-text-guide",
+          "ddda-arisen-tools"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "wmv",
+          "paths": [
+            "nativePC/movie/event/*.wmv",
+            "nativePC/movie/title/*.wmv"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-367501"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-367500",
+        "depot-367501"
+      ],
+      "status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "nativePC/movie/event/st100ev00.wmv"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "367500"
+      },
+      {
+        "source": "steam-content-depot-id",
+        "value": "367501"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "build_identity": {
+        "required_relative_paths": null,
+        "structure_hashes": null
+      },
+      "differences": {
+        "note": "GOG Windows edition has its own language listing. Steam content metadata describes the main profile. GOG lists English full audio and six text languages. Traditional Chinese appears in the Steam matrix."
+      },
+      "distribution_drm_free": true,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gog-dragons_dogma_dark_arisen"
+        ],
+        "status": "source_supported"
+      },
+      "id": "gog-windows",
+      "locale_overrides": {
+        "subtitles": null,
+        "text": [
+          "en",
+          "de",
+          "es",
+          "fr",
+          "it",
+          "ja"
+        ],
+        "voice": [
+          "en"
+        ]
+      },
+      "platform": "pc-windows",
+      "store": "gog"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.gog.com/en/game/dragons_dogma_dark_arisen"
+      },
+      {
+        "url": "https://store.steampowered.com/app/367500/?l=english&cc=us"
+      },
+      {
+        "url": "https://steamdb.info/depot/367501/"
+      },
+      {
+        "url": "https://www.nexusmods.com/dragonsdogma/mods/1181"
+      },
+      {
+        "url": "https://github.com/mhvuze/ArisenTools"
+      },
+      {
+        "url": "https://steamcommunity.com/app/367500/discussions/8/451850849193460620/"
+      },
+      {
+        "url": "https://www.fluffyquack.com/"
+      },
+      {
+        "url": "https://items.gog.com/dragons_dogma_faq/Dragons_Dogma_Dark_Arisen_GOG_FAQ.pdf"
+      }
+    ],
+    "status": "source_supported"
+  },
+  "inherits": [
+    "engine:mt-framework"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "ddda-arisen-tools"
+        ],
+        "status": "source_supported"
+      },
+      "id": "ddda-pck-family",
+      "severity": "medium",
+      "summary": "DDDApck handles this title's PCK containers."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "unknown",
+      "source_refs": [],
+      "status": "unverified"
+    }
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-367500"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hant"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-367500"
+      ],
+      "status": "inference"
+    },
+    "note": "The PC release supports asynchronous online pawn exchange. Research scope is local, offline-relevant assets.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "dragons-dogma-dark-arisen-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ddda-arisen-tools",
+      "url": "https://github.com/mhvuze/ArisenTools"
+    },
+    {
+      "id": "ddda-gog-faq",
+      "url": "https://items.gog.com/dragons_dogma_faq/Dragons_Dogma_Dark_Arisen_GOG_FAQ.pdf"
+    },
+    {
+      "id": "ddda-text-guide",
+      "url": "https://www.nexusmods.com/dragonsdogma/mods/1181"
+    },
+    {
+      "id": "ddda-voice-layout-report",
+      "url": "https://steamcommunity.com/app/367500/discussions/8/451850849193460620/"
+    },
+    {
+      "id": "depot-367501",
+      "url": "https://steamdb.info/depot/367501/"
+    },
+    {
+      "id": "fluffy-tools",
+      "url": "https://www.fluffyquack.com/"
+    },
+    {
+      "id": "gog-dragons_dogma_dark_arisen",
+      "url": "https://www.gog.com/en/game/dragons_dogma_dark_arisen"
+    },
+    {
+      "id": "steam-367500",
+      "url": "https://store.steampowered.com/app/367500/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Dragon's Dogma: Dark Arisen",
+    "game_id": "dragons-dogma-dark-arisen",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

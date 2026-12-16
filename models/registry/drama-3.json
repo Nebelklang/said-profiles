@@ -1,0 +1,234 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "inline_point_tags",
+          "scoped_delivery_tags",
+          "natural_language_direction",
+          "speaker_turn_tags",
+          "language_hint",
+          "duration_hint_audio_tokens",
+          "audio_editing",
+          "multi_speaker_16"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2610.18010"
+        },
+        {
+          "url": "https://huggingface.co/fishaudio/drama-3"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors",
+            "pth"
+          ],
+          "output": "wav",
+          "output_hz": 44100
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2610.18010"
+        },
+        {
+          "url": "https://huggingface.co/fishaudio/drama-3/tree/main"
+        },
+        {
+          "url": "https://huggingface.co/ggml-org/drama-3-GGUF"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "af",
+            "am",
+            "ar",
+            "as",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "bo",
+            "br",
+            "bs",
+            "ca",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fo",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "ht",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jw",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "la",
+            "lt",
+            "lv",
+            "mi",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "nn",
+            "no",
+            "pa",
+            "pl",
+            "ps",
+            "pt",
+            "ro",
+            "ru",
+            "sa",
+            "sd",
+            "si",
+            "sk",
+            "sl",
+            "sn",
+            "sq",
+            "sr",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "uk",
+            "ur",
+            "vi",
+            "yi",
+            "yo",
+            "zh"
+          ],
+          "scope": "publisher_metadata"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/api/models/fishaudio/drama-3"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "sglang-omni",
+          "vllm-omni"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/fishaudio/drama-3"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "backend": "SGLang-Omni",
+            "gpu": "H200",
+            "rtf": 0.131,
+            "streams": 1,
+            "ttfa_p50_ms": 88.9
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://huggingface.co/fishaudio/drama-3"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "variants": {
+          "audio_cpp": {
+            "format": "gguf",
+            "profiles": [
+              "Q3_K_S",
+              "Q4_K_S"
+            ],
+            "runtime": "audio.cpp fish_drama3"
+          },
+          "llama_cpp": {
+            "format": "gguf",
+            "runtime": "llama.cpp llama-tts",
+            "zero_shot": false
+          }
+        }
+      },
+      "id": "variants",
+      "source": [
+        {
+          "url": "https://huggingface.co/aevionlabs/Drama-3-GGUF"
+        },
+        {
+          "url": "https://huggingface.co/ggml-org/drama-3-GGUF"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "used_by_documented_path"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/fishaudio/drama-3"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "drama-3",
+  "schema": "said.model.registry.v1"
+}

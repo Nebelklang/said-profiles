@@ -1,0 +1,185 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "warrior-within-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "13500",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-warrior-within-steam-13500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "warrior-within"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/13500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-warrior-within-steam-13500",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "warrior-within-fact-enemy",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "warrior-within"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/13500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "enemy",
+        "type": "term"
+      },
+      "text_en": "Dahaka is an immortal manifestation of Fate pursuing the prince."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "warrior-within-fact-island",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "warrior-within"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/13500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "island",
+        "type": "term"
+      },
+      "text_en": "The prince seeks a way to evade his foretold death on a cursed island."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "warrior-within-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "prince_of_persia_warrior_within",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-warrior-within-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "warrior-within"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/prince_of_persia_warrior_within"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-warrior-within-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "warrior-within",
+    "level": "work",
+    "parents": [
+      "sands-of-time-continuity",
+      "warrior-within-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/13500/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sands-of-time-continuity"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "warrior-within-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/13500/"
+        },
+        "status": "confirmed",
+        "title_en": "Prince of Persia: Warrior Within (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "warrior-within-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/prince_of_persia_warrior_within"
+        },
+        "status": "confirmed",
+        "title_en": "Prince of Persia: Warrior Within (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "prince-of-persia"
+    ],
+    "id": "warrior-within",
+    "lines": [
+      "warrior-within-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/13500/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/13500/"
+    },
+    "status": "confirmed",
+    "title_en": "Prince of Persia: Warrior Within",
+    "year": 2004
+  }
+}

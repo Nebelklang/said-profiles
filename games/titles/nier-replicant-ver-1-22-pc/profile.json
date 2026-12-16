@@ -1,0 +1,246 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "format": "wwise-pck",
+          "paths": [
+            "data/sound/info.pck",
+            "data/sound/stream.pck",
+            "data/sound/stream2.pck"
+          ],
+          "scope": "documented English voice replacement set"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "nier-pck",
+          "nier-depot",
+          "nier-gestalt",
+          "nier-wwise"
+        ]
+      }
+    },
+    "subtitles": {
+      "available": true,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "nier-steam",
+          "nier-gestalt"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "arc",
+          "member_key": "snow/text/talk_all"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "nier-arc",
+          "nier-text"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "arc",
+          "paths": [
+            "data/movie/*.arc"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "nier-depot",
+          "nier-arc"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "nier-depot",
+        "nier-steam"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "data/init.arc",
+      "data/stream.arc",
+      "data/sound/stream.pck"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1113560"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "1113561"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-arc",
+        "url": "https://github.com/ifa-ifa/Lunar-Tear/blob/master/readme.md"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-depot",
+        "url": "https://steamdb.info/depot/1113561/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-gestalt",
+        "url": "https://www.nexusmods.com/nierreplicant/mods/111"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "nier-lang",
+        "url": "https://steamcommunity.com/app/1113560/discussions/0/3132792921900560750/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-loader",
+        "url": "https://www.nexusmods.com/nierreplicant/mods/87"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-pck",
+        "url": "https://www.nexusmods.com/nierreplicant/mods/20"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-steam",
+        "url": "https://store.steampowered.com/app/1113560/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-text",
+        "url": "https://www.nexusmods.com/nierreplicant/mods/139"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "nier-wwise",
+        "url": "https://github.com/f1ac/Wwise-Audio-Unpacker"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "nier-steam"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ],
+    "voice_selection": {
+      "available": true,
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "nier-lang"
+        ]
+      }
+    }
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "nier-text",
+        "nier-loader"
+      ]
+    },
+    "non_destructive": true,
+    "path": "LunarTear/",
+    "requires_repack": false,
+    "strategy": "Lunar Tear loose-resource override",
+    "tool": "Lunar Tear"
+  },
+  "profile_id": "nier-replicant-ver-1-22-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "nier-arc",
+      "url": "https://github.com/ifa-ifa/Lunar-Tear/blob/master/readme.md"
+    },
+    {
+      "id": "nier-depot",
+      "url": "https://steamdb.info/depot/1113561/"
+    },
+    {
+      "id": "nier-gestalt",
+      "url": "https://www.nexusmods.com/nierreplicant/mods/111"
+    },
+    {
+      "id": "nier-lang",
+      "url": "https://steamcommunity.com/app/1113560/discussions/0/3132792921900560750/"
+    },
+    {
+      "id": "nier-loader",
+      "url": "https://www.nexusmods.com/nierreplicant/mods/87"
+    },
+    {
+      "id": "nier-pck",
+      "url": "https://www.nexusmods.com/nierreplicant/mods/20"
+    },
+    {
+      "id": "nier-steam",
+      "url": "https://store.steampowered.com/app/1113560/?l=english"
+    },
+    {
+      "id": "nier-text",
+      "url": "https://www.nexusmods.com/nierreplicant/mods/139"
+    },
+    {
+      "id": "nier-wwise",
+      "url": "https://github.com/f1ac/Wwise-Audio-Unpacker"
+    }
+  ],
+  "title": {
+    "display_name": "NieR Replicant ver.1.22474487139",
+    "game_id": "nier-replicant-ver-1-22",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam"
+    ]
+  }
+}

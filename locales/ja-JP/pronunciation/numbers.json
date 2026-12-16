@@ -1,0 +1,946 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "れい",
+            "written": "0"
+          },
+          {
+            "spoken": "よん",
+            "written": "4"
+          },
+          {
+            "spoken": "なな",
+            "written": "7"
+          },
+          {
+            "spoken": "きゅう",
+            "written": "9"
+          },
+          {
+            "spoken": "じゅう",
+            "written": "10"
+          },
+          {
+            "spoken": "にじゅういち",
+            "written": "21"
+          },
+          {
+            "spoken": "ひゃく",
+            "written": "100"
+          },
+          {
+            "spoken": "さんびゃく",
+            "written": "300"
+          },
+          {
+            "spoken": "ろっぴゃく",
+            "written": "600"
+          },
+          {
+            "spoken": "はっぴゃく",
+            "written": "800"
+          },
+          {
+            "spoken": "せん",
+            "written": "1000"
+          },
+          {
+            "spoken": "さんぜん",
+            "written": "3000"
+          },
+          {
+            "spoken": "はっせん",
+            "written": "8000"
+          }
+        ],
+        "rule": "Compose decimal place values and apply hundred and thousand allomorphs.",
+        "when": "cardinal_quantity"
+      },
+      "id": "ja-number-cardinal",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=57"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "いちまん",
+            "written": "10,000"
+          },
+          {
+            "spoken": "じゅうにまんさんぜんよんひゃくごじゅうろく",
+            "written": "123,456"
+          },
+          {
+            "spoken": "いちおく",
+            "written": "100,000,000"
+          }
+        ],
+        "rule": "Group by powers of ten thousand.",
+        "when": "cardinal_four_digit_groups"
+      },
+      "id": "ja-number-large",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=57"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "いっちょう",
+            "written": "1,000,000,000,000"
+          }
+        ],
+        "rule": "Use the trillion unit for 10^12.",
+        "when": "cardinal_trillion"
+      },
+      "id": "ja-number-trillion",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ja.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "マイナスじゅうに",
+            "written": "-12"
+          },
+          {
+            "spoken": "プラスさん",
+            "written": "+3"
+          },
+          {
+            "spoken": "マイナスれいてんご",
+            "written": "−0.5"
+          }
+        ],
+        "rule": "Read a mathematical sign before the magnitude.",
+        "when": "signed_quantity"
+      },
+      "id": "ja-number-signed",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ja.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "れいてんれいよん",
+            "written": "0.04"
+          },
+          {
+            "spoken": "にてんごれい",
+            "written": "2.50"
+          },
+          {
+            "spoken": "さんてんいちよん",
+            "written": "3.14"
+          }
+        ],
+        "rule": "Read the integer part, then the decimal point and each fractional digit.",
+        "when": "decimal_quantity"
+      },
+      "id": "ja-number-decimal",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ja.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "よんぶんのさん",
+            "written": "3/4"
+          },
+          {
+            "spoken": "にぶんのいち",
+            "written": "1/2"
+          }
+        ],
+        "rule": "Read denominator first and numerator last using the fraction construction.",
+        "when": "mathematical_fraction"
+      },
+      "id": "ja-number-fraction",
+      "source": {
+        "url": "https://e-words.jp/p/r-pronounce.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "さんメートルからごメートルまで",
+            "written": "3–5 m"
+          }
+        ],
+        "rule": "Read the contextual endpoints with the range connector.",
+        "when": "closed_range"
+      },
+      "id": "ja-number-range",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ja.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "さんばんめ",
+            "written": "3rd in order"
+          },
+          {
+            "spoken": "だいさんしょう",
+            "written": "Chapter 3"
+          },
+          {
+            "spoken": "さんい",
+            "written": "3rd place"
+          }
+        ],
+        "rule": "Use the ordinal suffix for item order or the ordinal prefix for labels. Resolve whether the number denotes rank, sequence or a chapter.",
+        "when": "ordinal_index"
+      },
+      "id": "ja-number-order",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "いっぴき",
+            "written": "1匹"
+          },
+          {
+            "spoken": "にひき",
+            "written": "2匹"
+          },
+          {
+            "spoken": "さんびき",
+            "written": "3匹"
+          },
+          {
+            "spoken": "ろっぴき",
+            "written": "6匹"
+          },
+          {
+            "spoken": "はっぴき",
+            "written": "8匹"
+          },
+          {
+            "spoken": "じゅっぴき",
+            "written": "10匹"
+          }
+        ],
+        "when": "counter_quantity"
+      },
+      "id": "ja-number-counter",
+      "source": {
+        "url": "https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-225/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ひとり",
+            "written": "1人"
+          },
+          {
+            "spoken": "ふたり",
+            "written": "2人"
+          },
+          {
+            "spoken": "さんにん",
+            "written": "3人"
+          },
+          {
+            "spoken": "よにん",
+            "written": "4人"
+          },
+          {
+            "spoken": "ななにん",
+            "written": "7人"
+          }
+        ],
+        "rule": "Use the irregular readings for one and two people. Use the person counter for higher quantities.",
+        "when": "person_count"
+      },
+      "id": "ja-number-people",
+      "source": {
+        "url": "https://www.kyozai.jpf.go.jp/kyozai/material/BTS00010/ja/render.do"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ひとつ",
+            "written": "1つ"
+          },
+          {
+            "spoken": "ふたつ",
+            "written": "2つ"
+          },
+          {
+            "spoken": "みっつ",
+            "written": "3つ"
+          },
+          {
+            "spoken": "よっつ",
+            "written": "4つ"
+          },
+          {
+            "spoken": "いつつ",
+            "written": "5つ"
+          },
+          {
+            "spoken": "むっつ",
+            "written": "6つ"
+          },
+          {
+            "spoken": "ななつ",
+            "written": "7つ"
+          },
+          {
+            "spoken": "やっつ",
+            "written": "8つ"
+          },
+          {
+            "spoken": "ここのつ",
+            "written": "9つ"
+          },
+          {
+            "spoken": "とお",
+            "written": "10 items"
+          }
+        ],
+        "when": "native_general_item_count"
+      },
+      "id": "ja-number-native-count",
+      "source": {
+        "url": "https://www.kyozai.jpf.go.jp/kyozai/material/BTS00010/ja/render.do"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "しがつ",
+            "written": "4月"
+          },
+          {
+            "spoken": "しちがつ",
+            "written": "7月"
+          },
+          {
+            "spoken": "くがつ",
+            "written": "9月"
+          },
+          {
+            "spoken": "じゅうにがつ",
+            "written": "12月"
+          }
+        ],
+        "rule": "Use Japanese calendar month forms, including the fixed readings for 4, 7 and 9.",
+        "when": "calendar_month"
+      },
+      "id": "ja-number-month",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=40"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ついたち",
+            "written": "1日"
+          },
+          {
+            "spoken": "ふつか",
+            "written": "2日"
+          },
+          {
+            "spoken": "みっか",
+            "written": "3日"
+          },
+          {
+            "spoken": "よっか",
+            "written": "4日"
+          },
+          {
+            "spoken": "いつか",
+            "written": "5日"
+          },
+          {
+            "spoken": "むいか",
+            "written": "6日"
+          },
+          {
+            "spoken": "なのか",
+            "written": "7日"
+          },
+          {
+            "spoken": "ようか",
+            "written": "8日"
+          },
+          {
+            "spoken": "ここのか",
+            "written": "9日"
+          },
+          {
+            "spoken": "とおか",
+            "written": "10日"
+          },
+          {
+            "spoken": "じゅうよっか",
+            "written": "14日"
+          },
+          {
+            "spoken": "じゅうしちにち",
+            "written": "17日"
+          },
+          {
+            "spoken": "じゅうくにち",
+            "written": "19日"
+          },
+          {
+            "spoken": "はつか",
+            "written": "20日"
+          },
+          {
+            "spoken": "にじゅうよっか",
+            "written": "24日"
+          },
+          {
+            "spoken": "にじゅうくにち",
+            "written": "29日"
+          },
+          {
+            "spoken": "さんじゅういちにち",
+            "written": "31日"
+          }
+        ],
+        "rule": "Use the calendar-day reading table. Day one has a separate duration reading.",
+        "when": "calendar_day_of_month"
+      },
+      "id": "ja-number-day",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=40"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "にせんにじゅうろくねんしがつついたち",
+            "written": "2026-04-01"
+          },
+          {
+            "spoken": "にせんにじゅうろくねんしちがつにじゅうよっか",
+            "written": "2026-07-24"
+          }
+        ],
+        "rule": "Resolve date order from metadata. Speak year, month and day in that order.",
+        "when": "known_gregorian_full_date"
+      },
+      "id": "ja-number-date",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/verify/dates/ja.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "03/04/05"
+          }
+        ],
+        "rule": "Resolve calendar and date order before speech.",
+        "when": "date_order_unknown"
+      },
+      "id": "ja-number-ambiguous-date",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/verify/dates/ja.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "いちにち",
+            "written": "1 day"
+          },
+          {
+            "spoken": "ふつかかん",
+            "written": "2 days"
+          }
+        ],
+        "rule": "Use duration forms in elapsed-time context.",
+        "when": "elapsed_days"
+      },
+      "id": "ja-number-duration-days",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=40"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "れいわがんねん",
+            "written": "令和元年"
+          }
+        ],
+        "when": "japanese_era_date"
+      },
+      "id": "ja-number-era",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/verify/dates/ja.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "よじ",
+            "written": "4:00"
+          },
+          {
+            "spoken": "しちじ",
+            "written": "7:00"
+          },
+          {
+            "spoken": "くじ",
+            "written": "9:00"
+          },
+          {
+            "spoken": "じゅうにじ",
+            "written": "12:00"
+          }
+        ],
+        "rule": "Read the hour with the clock counter, including fixed 4, 7 and 9 forms.",
+        "when": "clock_hour"
+      },
+      "id": "ja-number-clock-hour",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L09.pdf#page=1"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "いっぷん",
+            "written": "1分"
+          },
+          {
+            "spoken": "にふん",
+            "written": "2分"
+          },
+          {
+            "spoken": "さんぷん",
+            "written": "3分"
+          },
+          {
+            "spoken": "よんぷん",
+            "written": "4分"
+          },
+          {
+            "spoken": "ごふん",
+            "written": "5分"
+          },
+          {
+            "spoken": "ろっぷん",
+            "written": "6分"
+          },
+          {
+            "spoken": "ななふん",
+            "written": "7分"
+          },
+          {
+            "spoken": "はっぷん",
+            "written": "8分"
+          },
+          {
+            "spoken": "きゅうふん",
+            "written": "9分"
+          },
+          {
+            "spoken": "じゅっぷん",
+            "written": "10分"
+          }
+        ],
+        "rule": "Use the minute counter alongside the hour rule.",
+        "when": "clock_or_elapsed_minutes"
+      },
+      "id": "ja-number-clock-minutes",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=45"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ごぜんしちじよんぷん",
+            "written": "7:04 AM"
+          },
+          {
+            "spoken": "じゅうくじはっぷん",
+            "written": "19:08"
+          },
+          {
+            "spoken": "れいじごふん",
+            "written": "00:05"
+          }
+        ],
+        "rule": "Combine the hour and minute rules and preserve AM, PM or 24-hour intent.",
+        "when": "clock_with_minutes"
+      },
+      "id": "ja-number-clock",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L09.pdf#page=1"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "さんぷんいちびょう",
+            "written": "3:01 elapsed"
+          }
+        ],
+        "rule": "Disambiguate a clock face from elapsed minutes and seconds.",
+        "when": "elapsed_timer"
+      },
+      "id": "ja-number-duration-clock",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=45"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ごひゃくえん",
+            "written": "¥500"
+          },
+          {
+            "spoken": "せんにひゃくはちじゅうえん",
+            "written": "1,280円"
+          }
+        ],
+        "rule": "Read a cardinal amount followed by the yen unit.",
+        "when": "jpy_amount"
+      },
+      "id": "ja-number-yen",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=57"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "さんドルにじゅうごセント",
+            "written": "USD 3.25"
+          },
+          {
+            "spoken": "じゅうにユーロ",
+            "written": "EUR 12"
+          }
+        ],
+        "rule": "Resolve currency by metadata and preserve minor units when demanded by context.",
+        "when": "resolved_iso_currency"
+      },
+      "id": "ja-number-money-other",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ja.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "$20"
+          },
+          {
+            "written": "¥20"
+          }
+        ],
+        "rule": "Resolve the currency code before converting a bare symbol.",
+        "when": "unresolved_currency_symbol"
+      },
+      "id": "ja-number-money-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/49/verify/numbers/ja.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ごキロメートル",
+            "written": "5 km"
+          },
+          {
+            "spoken": "にじゅうキログラム",
+            "written": "20 kg"
+          },
+          {
+            "spoken": "さんへいほうメートル",
+            "written": "3 m²"
+          },
+          {
+            "spoken": "びょうそくにメートル",
+            "written": "2 m/s"
+          },
+          {
+            "spoken": "ろくじゅうヘルツ",
+            "written": "60 Hz"
+          },
+          {
+            "spoken": "せっしにじゅうごど",
+            "written": "25 °C"
+          },
+          {
+            "spoken": "じゅうミリびょう",
+            "written": "10 ms"
+          }
+        ],
+        "rule": "Resolve the case-sensitive unit. Read the quantity, then the localized unit and any power or per-unit denominator.",
+        "when": "measurement"
+      },
+      "id": "ja-number-units",
+      "source": {
+        "url": "https://unit.aist.go.jp/nmij/library/si-units/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ごメガバイト",
+            "written": "5 MB"
+          },
+          {
+            "spoken": "ごメガビット",
+            "written": "5 Mb"
+          },
+          {
+            "spoken": "よんじゅうはちキロヘルツ",
+            "written": "48 kHz"
+          }
+        ],
+        "rule": "Read prefixes and preserve unit case and bit versus byte.",
+        "when": "tech_measurement"
+      },
+      "id": "ja-number-tech-units",
+      "source": {
+        "url": "https://www.aist.go.jp/aist_j/magazine/20221005.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "じゅうにてんごパーセント",
+            "written": "12.5%"
+          },
+          {
+            "spoken": "プラスにパーセントポイント",
+            "written": "+2 pp"
+          }
+        ],
+        "rule": "Read the cardinal or decimal quantity before the percent unit. Distinguish a percentage-point change.",
+        "when": "percentage"
+      },
+      "id": "ja-number-percent",
+      "source": {
+        "url": "https://e-words.jp/p/r-pronounce.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "ファイナルファンタジーエイト",
+            "written": "Final Fantasy VIII"
+          }
+        ],
+        "rule": "Resolve the full title against names.json before matching a numeral token.",
+        "when": "catalogued_title_numeral"
+      },
+      "id": "ja-number-roman-title",
+      "source": {
+        "url": "https://web.jp.square-enix.com/company/ja/news/pdf/f2659c628009dbebacfe1e6cd39db466.pdf#page=1"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "Example IV"
+          }
+        ],
+        "rule": "Resolve the specific title reading before substitution.",
+        "when": "unbound_title_numeral"
+      },
+      "id": "ja-number-roman-unknown",
+      "source": {
+        "url": "https://web.jp.square-enix.com/company/ja/news/pdf/f2659c628009dbebacfe1e6cd39db466.pdf#page=1"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "なな",
+            "written": "VII"
+          },
+          {
+            "spoken": "じゅう",
+            "written": "X"
+          }
+        ],
+        "rule": "Convert a parsed numeral to a cardinal only in explicit numeric context.",
+        "when": "roman_numeral_as_number"
+      },
+      "id": "ja-number-roman-numeric",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=57"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "いちてんゼロてんに",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "にてんじゅうてんさん",
+            "written": "2.10.3"
+          },
+          {
+            "spoken": "バージョンにてんゼロ",
+            "written": "v2.0"
+          }
+        ],
+        "rule": "Read each component and dot. Read a zero component as a number and preserve any prerelease text separately.",
+        "when": "dot_delimited_version"
+      },
+      "id": "ja-number-version",
+      "source": {
+        "url": "https://semver.org/lang/ja/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "さんたい いち",
+            "written": "3:1"
+          },
+          {
+            "spoken": "れいたい れい",
+            "written": "0-0"
+          },
+          {
+            "spoken": "にたい に",
+            "written": "2–2"
+          }
+        ],
+        "rule": "Read each side in display order with the score connector.",
+        "when": "match_score"
+      },
+      "id": "ja-number-score",
+      "source": {
+        "url": "https://www.jfa.jp/national_team/u16_2018/news/00018410/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "にたい さん",
+            "written": "2:3"
+          }
+        ],
+        "rule": "Read the left and right terms in order with the ratio connector.",
+        "when": "numeric_ratio"
+      },
+      "id": "ja-number-ratio",
+      "source": {
+        "url": "https://e-words.jp/p/r-pronounce.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "アイディー ゼロゼロなな",
+            "written": "ID 007"
+          },
+          {
+            "spoken": "ピン ゼロよんにいち",
+            "written": "PIN 0421"
+          }
+        ],
+        "rule": "Read separators only when the delivery calls for them.",
+        "when": "digitwise_identifier"
+      },
+      "id": "ja-number-identifier",
+      "source": {
+        "url": "https://www.irodori.jpf.go.jp/assets/data/wordlist_X.pdf#page=57"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "ja-JP",
+  "schema": "said.locale.pronunciation.v1"
+}

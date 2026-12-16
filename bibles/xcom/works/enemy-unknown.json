@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "enemy-unknown-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "200510",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-enemy-unknown-steam-200510",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "enemy-unknown"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/200510/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-enemy-unknown-steam-200510",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "enemy-unknown-fact-premise",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "enemy-unknown"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/200510/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "premise",
+        "type": "term"
+      },
+      "text_en": "The commander leads a secret organization during an alien invasion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "enemy-unknown-fact-politics",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "enemy-unknown"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/200510/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "politics",
+        "type": "term"
+      },
+      "text_en": "The player negotiates with governments worldwide."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "enemy-unknown-fact-continuity",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "enemy-unknown"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/200510/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "continuity",
+        "type": "term"
+      },
+      "text_en": "The game introduces a new invasion story based on the earlier strategy game."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "enemy-unknown",
+    "level": "work",
+    "parents": [
+      "enemy-unknown-setting",
+      "enemy-unknown-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/200510/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "enemy-unknown-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "enemy-unknown-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/200510/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "XCOM: Enemy Unknown (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "xcom"
+    ],
+    "id": "enemy-unknown",
+    "lines": [
+      "enemy-unknown-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/200510/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/200510/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "XCOM: Enemy Unknown",
+    "year": 2012
+  }
+}

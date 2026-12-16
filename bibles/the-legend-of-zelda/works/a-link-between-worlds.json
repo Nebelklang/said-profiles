@@ -1,0 +1,97 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-meta-a-link-between-worlds",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zelda.nintendo.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:a-link-between-worlds",
+        "label_en": "The Legend of Zelda: A Link Between Worlds",
+        "type": "work"
+      },
+      "text_en": "The Legend of Zelda: A Link Between Worlds (2013, game); release_order 17."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "utterance-albw-ravio-merchant",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "a-link-between-worlds"
+      },
+      "source": {
+        "url": "https://zeldawiki.wiki/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:ravio",
+        "speaker": "char:ravio",
+        "type": "character"
+      },
+      "text_en": "Ravio presents himself solely as a traveling shopkeeper renting equipment; keep his Lorulean Link identity hidden until the ending reveal."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-albw-zelda-jp",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zeldawiki.wiki/wiki/List_of_Voice_Actors"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Ayumi Fujimura",
+        "character": "char:zelda",
+        "locale": "ja-JP",
+        "localization_line": "ja-JP:game-l10n",
+        "recording_channel": "game_vocalizations",
+        "type": "voice_cast",
+        "voice_edition": "original"
+      },
+      "text_en": "Ayumi Fujimura voices Princess Zelda in A Link Between Worlds."
+    }
+  ],
+  "layer": {
+    "id": "work-a-link-between-worlds",
+    "level": "work",
+    "parents": [
+      "franchise-the-legend-of-zelda",
+      "continuity-fallen-hero-timeline",
+      "line-mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "the-legend-of-zelda",
+      "work": "a-link-between-worlds"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "fallen-hero-timeline": 5
+    },
+    "continuities": [
+      "fallen-hero-timeline"
+    ],
+    "editions": [
+      {
+        "id": "3ds-2013",
+        "label": "Nintendo 3DS (2013-11-22)"
+      }
+    ],
+    "franchises": [
+      "the-legend-of-zelda"
+    ],
+    "id": "a-link-between-worlds",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_order": 17,
+    "title_en": "The Legend of Zelda: A Link Between Worlds",
+    "year": 2013
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "actor:joan-buddenhagen",
+      "kind": "actor",
+      "name": "Joan Buddenhagen",
+      "source": {
+        "url": "https://gaming.trekcore.com/eliteforceexpansion/credits.html"
+      },
+      "status": "candidate"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:st-elite-force-en-us-game-original",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "localization_line": "en-US:game-original",
+      "scope": {
+        "works": [
+          "st-elite-force"
+        ]
+      },
+      "source": {
+        "url": "https://gaming.trekcore.com/eliteforceexpansion/credits.html"
+      },
+      "status": "candidate"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:st-elite-force-en-us-game-original-original-retail",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "localization_line": "en-US:game-original",
+      "scope": {
+        "works": [
+          "st-elite-force"
+        ]
+      },
+      "source": {
+        "url": "https://gaming.trekcore.com/eliteforceexpansion/credits.html"
+      },
+      "status": "candidate",
+      "variant": "original-retail"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:st-elite-force-en-us-game-original-patch-1-2",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "localization_line": "en-US:game-original",
+      "scope": {
+        "works": [
+          "st-elite-force"
+        ]
+      },
+      "source": {
+        "url": "https://www.mobygames.com/game/2536/star-trek-voyager-elite-force/credits/windows/"
+      },
+      "status": "candidate",
+      "variant": "patch-1-2"
+    },
+    {
+      "alternatives": [
+        "cast-seven-of-nine-en-us-game-original-joan-buddenhagen-original-retail",
+        "cast-seven-of-nine-en-us-game-original-jeri-ryan-patch-1-2"
+      ],
+      "category": "voice_edition_variant",
+      "evidence": "inference",
+      "id": "conflict-cast-seven-elite-force",
+      "kind": "conflict",
+      "source": {
+        "url": "https://gaming.trekcore.com/eliteforceexpansion/credits.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:seven-of-nine",
+        "type": "voice_cast"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "en-US:game-original",
+    "level": "localization_line",
+    "parents": [
+      "franchise-star-trek"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "en-US",
+      "localization_line": "en-US:game-original"
+    },
+    "source": {
+      "url": "https://gaming.trekcore.com/eliteforceexpansion/credits.html"
+    },
+    "status": "candidate"
+  },
+  "localization": {
+    "locale": "en-US",
+    "works": [
+      "st-elite-force"
+    ]
+  },
+  "schema": "said.bible.layer.v1"
+}

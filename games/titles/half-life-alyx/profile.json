@@ -1,0 +1,600 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Named Source 2 sound event or choreography reference to compiled sound resource path.",
+      "evidence": {
+        "claim": "source-supported",
+        "source": "alyx-store",
+        "source_refs": [
+          "alyx-store",
+          "alyx-tool",
+          "vrf-sound"
+        ],
+        "sources": [
+          "alyx-vpk",
+          "vrf-alyx",
+          "alyx-tools",
+          "vrf-formats"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "vpk/source-2-vsnd_c",
+          "depot_id": 546561,
+          "entry_paths": [
+            "sounds/vo/**/*.vsnd_c"
+          ],
+          "evidence": "source_backed",
+          "member_roots": [
+            "sounds/vo/"
+          ],
+          "paths": [
+            "game/hlvr/pak01_dir.vpk"
+          ],
+          "resource_type": "vsnd_c",
+          "source": "vrf-alyx",
+          "sources": [
+            "alyx-store",
+            "alyx-vpk"
+          ],
+          "steam_token": "english"
+        }
+      },
+      "note": "Valve lists English as the sole Full Audio locale. The per-resource codec, sample rate and channels require inspection. Package and scene discovery may include map VPKs and commentary separately.",
+      "soundscripts": {
+        "entry_paths": [
+          "soundevents/*.vsndevts_c"
+        ],
+        "format": "Source 2 compiled sound events",
+        "note": "The title package lists that resource type. Valve's addon example establishes the soundevents/ convention and a compile path from authored files.",
+        "paths": [
+          "game/hlvr/pak01_dir.vpk"
+        ],
+        "source_extension": ".vsndevts"
+      }
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "source-2-vcdlist_c",
+          "paths": [
+            "game/hlvr/pak01_dir.vpk"
+          ]
+        },
+        {
+          "entry_paths": [
+            "sounds/vo/**/*.vsnd_c"
+          ],
+          "format": "source-2-vsnd_c-phonemes",
+          "paths": [
+            "game/hlvr/pak01_dir.vpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "alyx-vpk",
+        "source_refs": [
+          "alyx-vpk",
+          "vrf-format",
+          "vrf-sound"
+        ],
+        "sources": [
+          "vrf-formats",
+          "vrf-alyx"
+        ]
+      },
+      "note": "The public index reports compiled scene lists. VRF records extraction of scene events, flex curves and sound phoneme sidecars when present. Confirm which scenes drive the released character rigs and which voice resources contain phonemes.",
+      "packed_choreography_paths_are_inventory_patterns": true,
+      "phoneme_resource_ref": "source2-compiled-sounds"
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "compiled-closecaption-dat",
+          "format_family": "vccd",
+          "paths": [
+            "game/hlvr/resource/subtitles/closecaption_<language>.dat"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "alyx-base",
+        "source_refs": [
+          "alyx-base",
+          "alyx-locales-update"
+        ],
+        "sources": [
+          "alyx-store",
+          "vrf-formats"
+        ]
+      },
+      "language_path_template": "game/hlvr/resource/subtitles/closecaption_<steam_language>.dat",
+      "note": "The depot exposes loose compiled caption files. Original keyed TXT and a build-matched caption compiler/load path remain open. The Source 2 Viewer reader is documented for VCCD."
+    },
+    "text": {
+      "containers": [
+        {
+          "entry_paths": [
+            "panorama/localization/hlvr_<language>.txt"
+          ],
+          "format": "panorama-localization-txt",
+          "observed_entry_paths": [
+            "panorama/localization/hlvr_english.txt"
+          ],
+          "paths": [
+            "game/hlvr/pak01_dir.vpk"
+          ],
+          "pattern_evidence": "inference",
+          "token_profile": "valve-localization"
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "alyx-text",
+        "source_refs": [
+          "alyx-base",
+          "alyx-ui-update"
+        ],
+        "sources": [
+          "alyx-base"
+        ]
+      },
+      "note": "The exact English member is visible in an October public depot diff. The language placeholder is an inventory pattern whose other matches remain to be checked."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "webm",
+          "paths": [
+            "game/hlvr/panorama/videos/*.webm"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "alyx-base",
+        "source_refs": [
+          "alyx-base"
+        ],
+        "sources": [
+          "ffmpeg"
+        ]
+      },
+      "note": "The depot proves that WebM files ship. Spoken audio and playback paths remain unverified."
+    }
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      546561
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "alyx-base",
+      "source_refs": [
+        "alyx-base",
+        "alyx-app"
+      ],
+      "sources": [
+        "alyx-app"
+      ]
+    },
+    "file_size_observations": [
+      {
+        "displayed_size": "10.15 KiB",
+        "evidence": "source_backed",
+        "path": "game/hlvr/gameinfo.gi",
+        "source": "alyx-base"
+      },
+      {
+        "displayed_size": "2.00 MiB",
+        "evidence": "source_backed",
+        "path": "game/hlvr/pak01_dir.vpk",
+        "source": "alyx-base"
+      }
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_status": "candidate",
+    "required_relative_paths": [
+      "game/hlvr/gameinfo.gi",
+      "game/hlvr/pak01_dir.vpk",
+      "game/hlvr/resource/subtitles/closecaption_english.dat"
+    ],
+    "structure_hashes": [
+      {
+        "evidence": "unverified",
+        "kind": "relative_tree_manifest_sha256",
+        "note": "Paths and sizes only. A complete local install tree was not measured.",
+        "source": "alyx-base"
+      }
+    ],
+    "version_markers": [
+      {
+        "evidence": "source_backed",
+        "reference": "alyx-app",
+        "source": "Steam public branch build ID",
+        "value": "26446291"
+      },
+      {
+        "evidence": "source_backed",
+        "reference": "alyx-base",
+        "source": "Steam public content depot manifest ID",
+        "value": "8549600223822564366"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Valve ships a separate PC Workshop Tools depot for authoring Alyx add-ons."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "alyx-workshop"
+        ]
+      },
+      "id": "workshop-tools",
+      "steam_depot_id": 1295040
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": "vrf-alyx"
+    },
+    "runtime": "source-2"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/app/546560/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/546561/"
+      },
+      {
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1743490800&feed=steam_community_announcements"
+      },
+      {
+        "url": "https://store.steampowered.com/app/546560/?l=english"
+      },
+      {
+        "url": "https://s2v.app/ValveResourceFormat/games/half-life-alyx.html"
+      },
+      {
+        "url": "https://steamdb.info/patchnotes/25275747/"
+      },
+      {
+        "url": "https://steamdb.info/depot/546561/?vpk=2556"
+      },
+      {
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1609488000&feed=steam_community_announcements&headlines=0"
+      },
+      {
+        "url": "https://github.com/ValveResourceFormat/ValveResourceFormat/blob/master/docs/guides/format-support.md"
+      },
+      {
+        "url": "https://s2v.app/ValveResourceFormat/guides/exporting-sounds"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source-2"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "compiled-resource",
+      "severity": "high",
+      "source": "vrf-formats",
+      "summary": "The Source 2 runtime sound asset is a compiled resource. A media export is a stream or reconstructed WAVE."
+    },
+    {
+      "evidence": "inference",
+      "id": "caption-hash-and-source",
+      "severity": "high",
+      "source": "vrf-formats",
+      "summary": "A compiled VCCD reader can recover text by hash. A complete named token inventory remains a separate input."
+    },
+    {
+      "evidence": "inference",
+      "id": "addon-scope",
+      "severity": "high",
+      "source": "alyx-tools-news",
+      "summary": "An audio example proves an addon can introduce its own resources. Title-wide voice override precedence is an open runtime question."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "source": "alyx-store",
+      "sources": [
+        "steam-language",
+        "alyx-base"
+      ]
+    },
+    "mechanism": "steam_per_game_language_for_localized_text_with_english_voice",
+    "note": "Valve's table records distinct interface and subtitle locales with English-only full audio. The store table does not establish a separate caption selector or fallback order."
+  },
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "alyx-store"
+      ]
+    },
+    "subtitles": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "source-supported",
+      "source": "alyx-tools",
+      "source_refs": [
+        "alyx-workshop",
+        "alyx-tool"
+      ]
+    },
+    "library_relative_workshop_root": "steamapps/workshop/content/546560/<item-id>/",
+    "load_order": null,
+    "note": "A shipped audio example provides authored and compiled addon roots. Build and enable a local addon for its own map or content. Base archive repacking is unnecessary for that route. Caption replacement, same-path base campaign voice overrides and conflicts between enabled addons need separate tests.",
+    "path_evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "alyx-tools",
+      "sources": [
+        "alyx-tools-news",
+        "vrf-alyx",
+        "vrf-mount",
+        "alyx-mount-report"
+      ]
+    },
+    "paths": [
+      "content/hlvr_addons/<addon>/sounds/",
+      "content/hlvr_addons/<addon>/soundevents/",
+      "game/hlvr_addons/<addon>/sounds/",
+      "game/hlvr_addons/<addon>/soundevents/",
+      "game/hlvr/gameinfo.gi"
+    ],
+    "requires_repack": false,
+    "strategy": "local_workshop_tools_addon"
+  },
+  "profile_id": "half-life-alyx",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "alyx-vpk",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "alyx-vpk",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Try a shorter take.",
+        "source": "alyx-vpk",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "alyx-vpk",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Try a longer take.",
+        "source": "alyx-vpk",
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "Rebuild an untouched package and compare the directory file and every numbered archive byte for byte.",
+        "source": "alyx-base",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Replace one member with an equally sized payload.",
+        "source": "alyx-base",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Replace one member with a shorter payload. Recheck offsets, lengths, integrity and the effective mount.",
+        "source": "alyx-base",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Replace an asset with an equivalent record layout.",
+        "source": "alyx-base",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Replace one member with a longer payload.",
+        "source": "alyx-base",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "alyx-app",
+      "url": "https://steamdb.info/app/546560/depots/"
+    },
+    {
+      "id": "alyx-base",
+      "url": "https://steamdb.info/depot/546561/"
+    },
+    {
+      "id": "alyx-mount-report",
+      "url": "https://www.source2.wiki/Basics/content-mounting"
+    },
+    {
+      "id": "alyx-store",
+      "url": "https://store.steampowered.com/app/546560/HalfLife_Alyx/"
+    },
+    {
+      "id": "alyx-text",
+      "url": "https://steamdb.info/patchnotes/26227071/"
+    },
+    {
+      "id": "alyx-tools",
+      "url": "https://steamdb.info/depot/1295040/"
+    },
+    {
+      "id": "alyx-tools-news",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1592349047&feed=steam_community_announcements"
+    },
+    {
+      "id": "alyx-vpk",
+      "url": "https://steamdb.info/depot/546561/?vpk=2556"
+    },
+    {
+      "id": "ffmpeg",
+      "url": "https://www.ffmpeg.org/general.html"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "vrf-alyx",
+      "url": "https://s2v.app/ValveResourceFormat/games/half-life-alyx.html"
+    },
+    {
+      "id": "vrf-formats",
+      "url": "https://s2v.app/ValveResourceFormat/guides/format-support.html"
+    },
+    {
+      "id": "vrf-mount",
+      "url": "https://s2v.app/ValveResourceFormat/guides/game-search-paths.html"
+    },
+    {
+      "id": "alyx-locales-update",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1743490800&feed=steam_community_announcements"
+    },
+    {
+      "id": "alyx-store",
+      "url": "https://store.steampowered.com/app/546560/?l=english"
+    },
+    {
+      "id": "alyx-tool",
+      "url": "https://s2v.app/ValveResourceFormat/games/half-life-alyx.html"
+    },
+    {
+      "id": "alyx-ui-update",
+      "url": "https://steamdb.info/patchnotes/25275747/"
+    },
+    {
+      "id": "alyx-workshop",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=Half-Life%3A+Alyx&appids=546560&enddate=1609488000&feed=steam_community_announcements&headlines=0"
+    },
+    {
+      "id": "vrf-format",
+      "url": "https://github.com/ValveResourceFormat/ValveResourceFormat/blob/master/docs/guides/format-support.md"
+    },
+    {
+      "id": "vrf-sound",
+      "url": "https://s2v.app/ValveResourceFormat/guides/exporting-sounds"
+    }
+  ],
+  "title": {
+    "display_name": "Half-Life: Alyx",
+    "distribution": "steam",
+    "edition": "Steam public PC VR branch",
+    "evidence": "source_backed",
+    "game_id": "half-life-alyx",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "source": "alyx-store",
+    "steam_app_id": 546560,
+    "stores": [
+      "steam"
+    ]
+  }
+}

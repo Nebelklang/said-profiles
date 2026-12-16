@@ -1,0 +1,436 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-nolan-gotham-knight-canon",
+      "positions": [
+        {
+          "claim": "Marketed by Warner Bros. and DC as a bridge between Batman Begins and The Dark Knight with contributions from David S. Goyer and Emma Thomas.",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Batman:_Gotham_Knight"
+          },
+          "works": [
+            "batman-gotham-knight"
+          ]
+        },
+        {
+          "claim": "Stylized anime visuals and fantastical elements (e.g. Killer Croc, advanced force-field tech) diverge from the strict grounded realism of the live-action films; treated by creators/fans as loose companion rather than strict canon.",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Batman:_Gotham_Knight"
+          },
+          "works": [
+            "batman-gotham-knight",
+            "the-dark-knight"
+          ]
+        }
+      ],
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman:_Gotham_Knight"
+      },
+      "status": "unresolved",
+      "topic": "Canon status of Batman: Gotham Knight within Christopher Nolan's trilogy"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "nolan-canon-overview",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_trilogy"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "continuity:nolan-dark-knight",
+        "label_en": "The Dark Knight Trilogy",
+        "type": "concept"
+      },
+      "text_en": "Grounded live-action film continuity directed by Christopher Nolan (2005-2012) plus the loosely tied anthology film Batman: Gotham Knight."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "nolan-term-league-of-shadows",
+      "kind": "world_fact",
+      "overrides": [
+        {
+          "reason": "continuity_rename",
+          "target_id": "term-league-of-assassins"
+        }
+      ],
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "org:league-of-assassins",
+        "label_en": "League of Shadows",
+        "type": "organization"
+      },
+      "text_en": "In Nolan's continuity, Ra's al Ghul's organization is named the League of Shadows rather than the League of Assassins."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "nolan-spoiler-ducard-ras",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "batman-begins"
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:ras-al-ghul",
+        "label_en": "Henri Ducard is the true Ra's al Ghul",
+        "type": "character"
+      },
+      "text_en": "Bruce Wayne's mentor Henri Ducard (Liam Neeson) is revealed to be the real Ra's al Ghul while the figure killed in the mountain monastery was a decoy."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "nolan-claim-decoy-ras",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "scope": {
+        "works": [
+          "batman-begins"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:ras-al-ghul",
+        "label_en": "Decoy Ra's al Ghul identity",
+        "type": "character"
+      },
+      "text_en": "During Bruce Wayne's training in Bhutan, the decoy (Ken Watanabe) is presented as Ra's al Ghul and Liam Neeson's character introduces himself as Henri Ducard; preserve ambiguity until the Wayne Manor reveal."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "nolan-spoiler-miranda-talia",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "the-dark-knight-rises"
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:talia-al-ghul",
+        "label_en": "Miranda Tate is Talia al Ghul",
+        "type": "character"
+      },
+      "text_en": "Wayne Enterprises board member Miranda Tate (Marion Cotillard) is revealed to be Talia al Ghul, the true mastermind behind Bane's occupation of Gotham."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "nolan-spoiler-blake-robin",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "the-dark-knight-rises"
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:dick-grayson",
+        "label_en": "John Blake's legal name is Robin",
+        "type": "character"
+      },
+      "text_en": "At the close of The Dark Knight Rises, Gotham officer John Blake is revealed to have the legal given name Robin and inherits access to the Batcave."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-batman-bale",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_trilogy"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Christian Bale",
+        "id": "char:bruce-wayne",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-alfred-caine",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_trilogy"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Michael Caine",
+        "id": "char:alfred-pennyworth",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-gordon-oldman",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_trilogy"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Gary Oldman",
+        "id": "char:james-gordon",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-lucius-freeman",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_trilogy"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Morgan Freeman",
+        "id": "char:lucius-fox",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-ras-neeson",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-begins",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Liam Neeson",
+        "id": "char:ras-al-ghul",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-scarecrow-murphy",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Cillian Murphy",
+        "id": "char:scarecrow",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-falcone-wilkinson",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-begins"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Tom Wilkinson",
+        "id": "char:carmine-falcone",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-joker-ledger",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Heath Ledger",
+        "id": "char:joker",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-twoface-eckhart",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Aaron Eckhart",
+        "id": "char:two-face",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-bane-hardy",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Tom Hardy",
+        "id": "char:bane",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-catwoman-hathaway",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Anne Hathaway",
+        "id": "char:selina-kyle",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-nolan-talia-cotillard",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Marion Cotillard",
+        "id": "char:talia-al-ghul",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-en-gothamknight-batman-conroy",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "scope": {
+        "works": [
+          "batman-gotham-knight"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Batman:_Gotham_Knight"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Kevin Conroy",
+        "id": "char:bruce-wayne",
+        "type": "voice_cast"
+      }
+    }
+  ],
+  "layer": {
+    "id": "continuity-nolan-dark-knight",
+    "level": "continuity",
+    "parents": [
+      "franchise-batman-arkham"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "nolan-dark-knight"
+      ],
+      "franchise": "batman-arkham"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

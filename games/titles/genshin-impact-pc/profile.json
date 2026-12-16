@@ -1,0 +1,239 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "wwise-pck",
+      "evidence": {
+        "confidence": "community_reported",
+        "source": "genshin-pck"
+      },
+      "locales": {
+        "en": {
+          "paths": [
+            "GenshinImpact_Data/StreamingAssets/AudioAssets/English(US)/"
+          ]
+        }
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "source": "genshin-faq"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_tracks": "multiple_language_tracks_reported",
+          "format": "cri-usm",
+          "paths": [
+            "GenshinImpact_Data/StreamingAssets/VideoAssets/StandaloneWindows64/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "source": "genshin-usm"
+      },
+      "path_evidence": {
+        "confidence": "community_reported",
+        "source": "genshin-video-dir"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source": "genshin-video-dir"
+    },
+    "observed_asset_root": "GenshinImpact_Data/"
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Retired console edition"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "genshin-ps4"
+      },
+      "id": "playstation-4",
+      "platforms": [
+        "ps4"
+      ]
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "genshin-faq",
+        "url": "https://genshin.hoyoverse.com/m/en/news/detail/5552"
+      },
+      {
+        "ref": "genshin-launcher",
+        "url": "https://support.hoyoverse.com/hc/en-us/articles/52089402451609-What-should-I-do-if-the-HoYoPlay-launcher-cannot-locate-my-installed-game"
+      },
+      {
+        "ref": "genshin-menu",
+        "url": "https://genshin-impact.fandom.com/wiki/Settings"
+      },
+      {
+        "ref": "genshin-pck",
+        "url": "https://gamebanana.com/tools/16325"
+      },
+      {
+        "ref": "genshin-ps4",
+        "url": "https://genshin.hoyoverse.com/m/en/news/detail/158501"
+      },
+      {
+        "ref": "genshin-store",
+        "url": "https://store.epicgames.com/p/genshin-impact?lang=en-US"
+      },
+      {
+        "ref": "genshin-usm",
+        "url": "https://git.mitgai.net/azurenekowo/ayaka#usm-file-schema-a-simplified-breakdown"
+      },
+      {
+        "ref": "genshin-video-dir",
+        "url": "https://www.reddit.com/r/Genshin_Impact/comments/1xqty0p/so_when_does_the_pc_gets_a_remove_old_quest_data/"
+      },
+      {
+        "ref": "genshin-voice",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/103918"
+      },
+      {
+        "ref": "genshin-wwise",
+        "url": "https://www.youtube.com/watch?v=jVp397t6iQg"
+      },
+      {
+        "ref": "unity-2020",
+        "url": "https://investors.unity.com/news/news-details/2020/Unity-Announces-Third-Quarter-2020-Financial-Results/default.aspx"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:wwise",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "genshin-voice"
+      },
+      "id": "separate-voice-downloads",
+      "summary": "Selected voice packs can require separate downloads."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "genshin-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source": "genshin-faq"
+      },
+      "independent_text_voice": true,
+      "supporting_sources": [
+        "genshin-menu"
+      ],
+      "text": "Settings > Language > Game Language",
+      "voice": "Settings > Language > Voice-Over Language"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt",
+      "pt-BR",
+      "ru",
+      "th",
+      "tr",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja",
+      "ko",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "source": "genshin-store"
+    },
+    "strategy": "not_recommended"
+  },
+  "profile_id": "genshin-impact-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "scope": "offline_structure",
+  "source_references": [
+    {
+      "id": "genshin-faq",
+      "url": "https://genshin.hoyoverse.com/m/en/news/detail/5552"
+    },
+    {
+      "id": "genshin-launcher",
+      "url": "https://support.hoyoverse.com/hc/en-us/articles/52089402451609-What-should-I-do-if-the-HoYoPlay-launcher-cannot-locate-my-installed-game"
+    },
+    {
+      "id": "genshin-menu",
+      "url": "https://genshin-impact.fandom.com/wiki/Settings"
+    },
+    {
+      "id": "genshin-pck",
+      "url": "https://gamebanana.com/tools/16325"
+    },
+    {
+      "id": "genshin-ps4",
+      "url": "https://genshin.hoyoverse.com/m/en/news/detail/158501"
+    },
+    {
+      "id": "genshin-store",
+      "url": "https://store.epicgames.com/p/genshin-impact?lang=en-US"
+    },
+    {
+      "id": "genshin-usm",
+      "url": "https://git.mitgai.net/azurenekowo/ayaka#usm-file-schema-a-simplified-breakdown"
+    },
+    {
+      "id": "genshin-video-dir",
+      "url": "https://www.reddit.com/r/Genshin_Impact/comments/1xqty0p/so_when_does_the_pc_gets_a_remove_old_quest_data/"
+    },
+    {
+      "id": "genshin-voice",
+      "url": "https://genshin.hoyoverse.com/en/news/detail/103918"
+    },
+    {
+      "id": "genshin-wwise",
+      "url": "https://www.youtube.com/watch?v=jVp397t6iQg"
+    },
+    {
+      "id": "unity-2020",
+      "url": "https://investors.unity.com/news/news-details/2020/Unity-Announces-Third-Quarter-2020-Financial-Results/default.aspx"
+    }
+  ],
+  "title": {
+    "display_name": "Genshin Impact",
+    "game_id": "genshin-impact",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "epic-games-store",
+      "hoyoplay"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "category": "timed_text",
+  "facts": {
+    "character_table": "CCT",
+    "fields": {
+      "cct": {
+        "00": "ISO 6937/2",
+        "01": "ISO 8859-5",
+        "02": "ISO 8859-6",
+        "03": "ISO 8859-7",
+        "04": "ISO 8859-8"
+      },
+      "display": {
+        "0": "open",
+        "1": "teletext_level_1",
+        "2": "teletext_level_2"
+      },
+      "ebn": {
+        "last_or_only": "FF",
+        "user_data": "FE"
+      },
+      "extension": ".stl",
+      "gsi": [
+        "CPN",
+        "DFC",
+        "DSC",
+        "CCT",
+        "LC",
+        "TCS",
+        "TCP",
+        "TCF"
+      ],
+      "gsi_bytes": 1024,
+      "tf_bytes": 112,
+      "tti": [
+        "SGN",
+        "SN",
+        "EBN",
+        "CS",
+        "TCI",
+        "TCO",
+        "VP",
+        "JC",
+        "CF",
+        "TF"
+      ],
+      "tti_bytes": 128
+    },
+    "fps": [
+      25,
+      30
+    ],
+    "headers": [
+      "GSI",
+      "TTI"
+    ],
+    "time_base": {
+      "clock": "HH:MM:SS:FF (four binary octets)",
+      "dfc_fps": {
+        "STL25.01": 25,
+        "STL30.01": 30
+      }
+    }
+  },
+  "file_extensions": [
+    ".stl"
+  ],
+  "format_id": "ebu-stl",
+  "name": "EBU Subtitling Data Exchange Format (EBU STL)",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://broadstream.com/WebHelp/Configuration/Configure_Export_-_EBU.htm",
+    "https://broadstream.com/WebHelp/Export/Export_a_file.htm",
+    "https://broadstream.com/WebHelp/Reference/Subtitle_file_formats_-_General.htm",
+    "https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/reference/supported-formats.md",
+    "https://tech.ebu.ch/docs/tech/tech3264.pdf",
+    "https://github.com/SubtitleEdit/subtitleedit/blob/main/src/libse/Readme.md"
+  ],
+  "spec": {
+    "owner": "European Broadcasting Union",
+    "url": "https://tech.ebu.ch/docs/tech/tech3264.pdf",
+    "version": "Tech. 3264-E, February 1991"
+  }
+}

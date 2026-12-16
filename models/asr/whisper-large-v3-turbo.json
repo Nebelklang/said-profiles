@@ -1,0 +1,77 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "value": 809
+      },
+      "id": "params-m",
+      "source": [
+        {
+          "url": "https://pypi.org/project/openai-whisper/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Open ASR Leaderboard v1.17.1, FLEURS",
+        "metric": "wer_pct",
+        "values": {
+          "de": 3.67,
+          "es": 2.72,
+          "fr": 4.92,
+          "it": 3.3,
+          "nl": 4.95,
+          "pt": 3.77
+        }
+      },
+      "id": "quality-1",
+      "source": [
+        {
+          "url": "https://huggingface.co/TheStageAI/thewhisper-large-v3-turbo/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Open ASR Leaderboard v1.17.1, FLEURS",
+        "metric": "cer_pct",
+        "values": {
+          "zh": 4.84
+        }
+      },
+      "id": "quality-2",
+      "source": [
+        {
+          "url": "https://huggingface.co/TheStageAI/thewhisper-large-v3-turbo/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "FLEURS test, WorldSpeech Table 6",
+        "metric": "cer_pct",
+        "values": {
+          "hy": 9.2,
+          "ka": 109.0,
+          "lb": 39.0,
+          "lo": 240.7,
+          "my": 126.6,
+          "sw": 9.0
+        }
+      },
+      "id": "quality-3",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2605.09167v1"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "whisper-large-v3-turbo",
+  "schema": "said.model.registry.v1"
+}

@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "testament-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "205650",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-testament-steam-205650",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "testament"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/205650/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-testament-steam-205650",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "testament-fact-time",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "testament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/205650/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "time",
+        "type": "term"
+      },
+      "text_en": "The investigation is set in London in 1898."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "testament-fact-accusation",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "testament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/205650/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "accusation",
+        "type": "term"
+      },
+      "text_en": "Holmes himself faces allegations of theft and fraud."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "testament-fact-role",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "testament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/205650/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "role",
+        "type": "term"
+      },
+      "text_en": "The player investigates as the detective who is under suspicion."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "testament",
+    "level": "work",
+    "parents": [
+      "testament-setting",
+      "testament-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/205650/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "testament-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "testament-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/205650/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Testament of Sherlock Holmes (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "testament",
+    "lines": [
+      "testament-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/205650/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/205650/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The Testament of Sherlock Holmes",
+    "year": 2012
+  }
+}

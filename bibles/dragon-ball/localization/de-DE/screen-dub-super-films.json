@@ -1,0 +1,148 @@
+{
+  "entries": [
+    {
+      "channel": "dub_audio",
+      "evidence": "source_backed",
+      "id": "recording-screen-dub-super-films",
+      "kind": "recording_channel",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super-films",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/43737"
+      },
+      "status": "candidate"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Red-Ribbon-Armee"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-films-red-ribbon-army",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super-films",
+      "scope": {
+        "works": [
+          "super-hero"
+        ]
+      },
+      "source": {
+        "url": "https://www.crunchyroll.com/de/news/features/2022/8/20/feature-die-geschichte-der-aeltesten-feinde-in-dragon-ball-die-red-ribbon-armee"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:red-ribbon-army",
+        "type": "term"
+      },
+      "target": "Red-Ribbon-Armee",
+      "usage": "distributor_synopsis"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Son Goku"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-films-goku",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super-films",
+      "scope": {
+        "works": [
+          "super-broly"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/43737"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:goku",
+        "type": "term"
+      },
+      "target": "Son Goku"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Broly"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-films-broly-super",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super-films",
+      "scope": {
+        "works": [
+          "super-broly"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/43737"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:broly-super",
+        "type": "term"
+      },
+      "target": "Broly"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Beerus"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-super-films-beerus",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-super-films",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-game-l10n-kakarot-beerus"
+        }
+      ],
+      "scope": {
+        "works": [
+          "super-broly"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/43737"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:beerus",
+        "type": "term"
+      },
+      "target": "Beerus"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub-super-films",
+    "label_en": "German Super feature-film dubs",
+    "level": "localization_line",
+    "locale": "de-DE",
+    "parents": [
+      "de-DE:screen-dub"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "localization_lines": [
+        "de-DE:screen-dub-super-films"
+      ],
+      "works": [
+        "super-broly",
+        "super-hero"
+      ]
+    },
+    "source": {
+      "url": "https://www.crunchyroll.com/de/news/latest/2023/11/26/dragon-ball-super-super-hero-4k-collectors-edition-blu-ray-release-details-crunchyroll"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

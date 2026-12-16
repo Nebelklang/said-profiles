@@ -1,0 +1,201 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character:beyond-paladin",
+      "kind": "character",
+      "source": {
+        "url": "https://divinity.com/beyond-divinity"
+      },
+      "sources": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219760/manuals/Beyond_manual_english_UK.pdf?t=1765504804#page=45"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:beyond-paladin",
+        "label_en": "Divine Paladin",
+        "type": "character"
+      },
+      "text_en": "Player character soul-bound to a Deathknight by Samuel."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:deathknight",
+      "kind": "character",
+      "source": {
+        "url": "https://divinity.com/beyond-divinity"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:deathknight",
+        "label_en": "Deathknight",
+        "type": "character"
+      },
+      "text_en": "The player's unwilling soul-bound companion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:samuel",
+      "kind": "character",
+      "source": {
+        "url": "https://divinity.com/beyond-divinity"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:samuel",
+        "label_en": "Samuel",
+        "type": "character"
+      },
+      "text_en": "Daemon lord who binds the two souls."
+    },
+    {
+      "alias_en": "Deathknight",
+      "evidence": "source_backed",
+      "id": "alias-damian-deathknight",
+      "kind": "alias",
+      "persona": "character:deathknight",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": "Final encounter",
+        "work": "beyond-divinity"
+      },
+      "source": {
+        "url": "https://www.gamebanshee.com/beyonddivinity/walkthrough/academylevel4.php"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:damian",
+        "type": "character"
+      }
+    },
+    {
+      "distribution_channel": "steam_gog",
+      "evidence": "source_backed",
+      "id": "audio-beyond-pc",
+      "kind": "language_availability",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "text": true
+        },
+        "en": {
+          "text": true
+        }
+      },
+      "scope": {
+        "editions": [
+          "beyond-divinity-pc"
+        ],
+        "works": [
+          "beyond-divinity"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/219760/Beyond_Divinity/?l=german"
+      },
+      "sources": [
+        {
+          "url": "https://www.gog.com/de/game/beyond_divinity"
+        }
+      ],
+      "status": "confirmed",
+      "text_en": "Stores list German text. GOG lists English audio; Steam leaves full audio unmarked."
+    },
+    {
+      "distribution_channel": "historical_retail",
+      "evidence": "source_backed",
+      "id": "audio-beyond-retail-intro",
+      "kind": "language_availability",
+      "languages": {
+        "de-DE": {
+          "text": true
+        },
+        "en": {
+          "text": true
+        }
+      },
+      "scope": {
+        "editions": [
+          "beyond-divinity-pc"
+        ],
+        "works": [
+          "beyond-divinity"
+        ]
+      },
+      "source": {
+        "url": "https://www.mobygames.com/game/13465/beyond-divinity/credits/windows/"
+      },
+      "sources": [
+        {
+          "url": "https://www.gog.com/forum/divinity_series/language_packs_for_dd/page1"
+        }
+      ],
+      "status": "candidate",
+      "text_en": "A German voice actor is credited. A community report places German speech in the intro; retail audio scope is open."
+    }
+  ],
+  "layer": {
+    "id": "work-beyond-divinity",
+    "level": "work",
+    "parents": [
+      "continuity-rivellon",
+      "line-classic-rpg"
+    ],
+    "revision": 1
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "rivellon": {
+        "after": [
+          "divine-divinity"
+        ],
+        "before": [
+          "divinity-ii"
+        ],
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://forums.larian.com/ubbthreads.php?Number=562750&ubb=showflat"
+        },
+        "status": "confirmed"
+      }
+    },
+    "continuities": [
+      "rivellon"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "beyond-divinity-pc",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/beyond_divinity"
+        },
+        "status": "confirmed",
+        "title_en": "Beyond Divinity",
+        "type": "original",
+        "year": 2004
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "divinity"
+    ],
+    "id": "beyond-divinity",
+    "lines": [
+      "classic-rpg"
+    ],
+    "medium": "game",
+    "release_order": 2,
+    "source": {
+      "url": "https://divinity.com/beyond-divinity"
+    },
+    "status": "confirmed",
+    "title_en": "Beyond Divinity",
+    "year": 2004
+  }
+}

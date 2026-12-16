@@ -1,0 +1,398 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "bank_basename_plus_named_cue_and_zero_based_sample_index",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h2-faq",
+          "h2-voice",
+          "h2-depot"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "fmod-fsb",
+          "mapping_paths": [
+            "Content/Audio/Desktop/VO/*.txt"
+          ],
+          "paths": [
+            "Content/Audio/Desktop/VO/*.fsb"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h2-store",
+          "h2-depot"
+        ]
+      },
+      "note": "The Steam matrix confirms subtitles. The depot lists localized narrative SJSON, while the exact gameplay and song subtitle bindings remain open."
+    },
+    "text": {
+      "addressing": "localized_string_id",
+      "containers": [
+        {
+          "format": "sjson",
+          "locales": [
+            "en"
+          ],
+          "paths": [
+            "Content/Game/Text/en/*.sjson"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h2-depot",
+          "h2-mod"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "companions": [
+            "Content/Movies/1080p/*.bik_atlas"
+          ],
+          "format": "bink",
+          "paths": [
+            "Content/Movies/1080p/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h2-depot",
+          "h2-mod"
+        ]
+      },
+      "note": "The depot lists this video directory and companions. Game-dialogue or embedded audio tracks are unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h2-depot",
+        "h2-voice"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Content/Game/Text/en/",
+      "Content/Audio/Desktop/VO/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "h2-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "1145350"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate console releases. The desktop Content layout and Hell2Modding path cover the PC edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h2-faq"
+        ]
+      },
+      "id": "switch-ports"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h2-depot",
+        "h2-mod"
+      ]
+    },
+    "runtime": "Supergiant custom engine"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/app/1145350/config/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1145352/subs/"
+      },
+      {
+        "url": "https://www.supergiantgames.com/blog/hades2-faq/"
+      },
+      {
+        "url": "https://github.com/SGG-Modding/Hades2ModWiki/blob/main/docs/creating-mods/first-mod-guide/1-mod-template.md"
+      },
+      {
+        "url": "https://www.theseus.fi/bitstream/handle/10024/901228/2/Yli-Paavalniemi_Alex.pdf#page=21"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1145350/?l=english"
+      },
+      {
+        "url": "https://sgg-modding.github.io/Hades2ModWiki/docs/creating-mods/audio/adding-voicelines"
+      }
+    ]
+  },
+  "format_facts": {
+    "hades-ii-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "fmod-fsb",
+              "paths": [
+                "Content/Audio/Desktop/VO/<speaker>.fsb"
+              ]
+            },
+            {
+              "format": "voice cue-to-index text companion",
+              "paths": [
+                "Content/Audio/Desktop/VO/<speaker>.txt"
+              ]
+            },
+            {
+              "format": "fmod-studio-bank",
+              "paths": [
+                "Content/Audio/Desktop/*.bank"
+              ]
+            }
+          ],
+          "locales": {
+            "en": {
+              "container": "fmod-fsb",
+              "paths": [
+                "Content/Audio/Desktop/VO/*.fsb"
+              ]
+            }
+          }
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "SJSON translation tables",
+              "paths": [
+                "Content/Game/Text/<locale>/*.<locale>.sjson"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Content/Audio/Desktop/VO/",
+          "Content/Audio/Desktop/"
+        ]
+      },
+      "sources": [
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://github.com/SGG-Modding/Hades2ModWiki/blob/main/docs/creating-mods/first-mod-guide/1-mod-template.md",
+        "https://sgg-modding.github.io/Hades2ModWiki/docs/creating-mods/audio/adding-sounds-music",
+        "https://sgg-modding.github.io/Hades2ModWiki/docs/creating-mods/audio/adding-voicelines",
+        "https://store.steampowered.com/app/1145350/Hades_II/",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:fmod",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h2-mod",
+          "h2-voice"
+        ]
+      },
+      "id": "same_name_voice_banks",
+      "severity": "high",
+      "summary": "The documented loader checks reject a mod voice bank or companion with a vanilla filename."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h2-store",
+        "h2-faq",
+        "h2-config"
+      ]
+    },
+    "independent_text_voice": false,
+    "switching": "in_game_language_option",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "h2-options",
+          "h2-faq"
+        ]
+      },
+      "independent_text_voice": false,
+      "mechanism": "in_game_language_option",
+      "note": "The in-game menu exposes language selection. English is the documented voiceover language."
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "el",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "tr",
+      "uk"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "h2-mod",
+        "h2-voice"
+      ]
+    },
+    "non_destructive": true,
+    "note": "Use the loader's content overlay and separately named voice banks. This strategy does not establish replacement of an existing vanilla voice bank.",
+    "requires_repack": false,
+    "strategy": "hell2modding_sjson_and_separately_named_voice_banks"
+  },
+  "profile_id": "hades-ii-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/bink-video-for-unreal-engine"
+    },
+    {
+      "id": "h2-config",
+      "url": "https://steamdb.info/app/1145350/config/"
+    },
+    {
+      "id": "h2-depot",
+      "url": "https://steamdb.info/depot/1145352/subs/"
+    },
+    {
+      "id": "h2-faq",
+      "url": "https://www.supergiantgames.com/blog/hades2-faq/"
+    },
+    {
+      "id": "h2-mod",
+      "url": "https://github.com/SGG-Modding/Hades2ModWiki/blob/main/docs/creating-mods/first-mod-guide/1-mod-template.md"
+    },
+    {
+      "id": "h2-options",
+      "url": "https://www.theseus.fi/bitstream/handle/10024/901228/2/Yli-Paavalniemi_Alex.pdf#page=21"
+    },
+    {
+      "id": "h2-store",
+      "url": "https://store.steampowered.com/app/1145350/?l=english"
+    },
+    {
+      "id": "h2-voice",
+      "url": "https://sgg-modding.github.io/Hades2ModWiki/docs/creating-mods/audio/adding-voicelines"
+    }
+  ],
+  "title": {
+    "display_name": "Hades II",
+    "edition": "Steam Windows 1.0 retail and recorded content depot",
+    "game_id": "hades-ii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

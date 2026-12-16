@@ -1,0 +1,286 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source-backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "vita-at9",
+          "at9"
+        ]
+      },
+      "formats": [
+        {
+          "codec": "atrac9",
+          "extension": ".at9",
+          "format": "riff-wave"
+        }
+      ],
+      "scope": "codec_support"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codec": "aac",
+          "evidence": {
+            "classification": "source-backed",
+            "confidence": "documented_unverified",
+            "source": [
+              "vita-video"
+            ]
+          },
+          "format": "mp4",
+          "scope": "system_videos_app",
+          "video_codec": "h264"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "sources": [
+      {
+        "ref": "at9",
+        "url": "https://github.com/Thealexbarney/VGAudio/blob/master/docs/audio-formats/atrac9/container.md"
+      },
+      {
+        "ref": "vita-app",
+        "url": "https://vita3k.org/quickstart"
+      },
+      {
+        "ref": "vita-at9",
+        "url": "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_UserGuide_en.pdf#page=116"
+      },
+      {
+        "ref": "vita-lang",
+        "url": "https://manuals.playstation.net/document/en/psvita/settings/syslanguage.html"
+      },
+      {
+        "ref": "vita-lang-api",
+        "url": "https://docs.vitasdk.org/group__SceAppUtilUser.html"
+      },
+      {
+        "ref": "vita-lang-id",
+        "url": "https://docs.vitasdk.org/system__param_8h.html"
+      },
+      {
+        "ref": "vita-pfs",
+        "url": "https://github.com/Vita3K/psvpfsparser/blob/master/FilesDbParser.cpp"
+      },
+      {
+        "ref": "vita-pkg",
+        "url": "https://github.com/Vita3K/Vita3K/blob/master/vita3k/packages/src/pkg.cpp"
+      },
+      {
+        "ref": "vita-texture",
+        "url": "https://github.com/Vita3K/Vita3K-Android/releases"
+      },
+      {
+        "ref": "vita-unicv",
+        "url": "https://github.com/Vita3K/psvpfsparser/blob/master/UnicvDbTypes.h"
+      },
+      {
+        "ref": "vita-video",
+        "url": "https://manuals.playstation.net/document/gb/psvita/videos/filetypes.html"
+      },
+      {
+        "ref": "vpk",
+        "url": "https://github.com/vitasdk/vita-toolchain/blob/master/src/vita-pack-vpk/vita-pack-vpk.c"
+      }
+    ]
+  },
+  "kind": "platform",
+  "language_switching": {
+    "api": "sceAppUtilSystemParamGetInt",
+    "evidence": {
+      "classification": "source-backed",
+      "confidence": "documented_unverified",
+      "source": [
+        "vita-lang",
+        "vita-lang-api",
+        "vita-lang-id"
+      ]
+    },
+    "mechanism": "system_language",
+    "parameter": "SCE_SYSTEM_PARAM_ID_LANG",
+    "setting_path": [
+      "Settings",
+      "Language",
+      "System Language"
+    ]
+  },
+  "mod_injection": {
+    "runtime": "Vita3K",
+    "strategies": [
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "vpk",
+            "vita-app"
+          ]
+        },
+        "strategy": "homebrew_vpk"
+      },
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "vita-app"
+          ]
+        },
+        "path": "ux0/app/<title-id>/",
+        "scope": "emulator_storage",
+        "strategy": "loose_application_tree"
+      },
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "vita-texture"
+          ]
+        },
+        "path": "textures/import/<title-id>/",
+        "scope": "vita3k_android",
+        "strategy": "texture_import"
+      }
+    ]
+  },
+  "packaging": {
+    "containers": [
+      {
+        "endianness": "big",
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "vita-pkg"
+          ]
+        },
+        "extended_magic_hex": "7f657874",
+        "format": "pkg",
+        "item_size_bytes": 32,
+        "magic_hex": "7f504b47",
+        "sections": [
+          "header",
+          "extended_header",
+          "metadata",
+          "data"
+        ]
+      },
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "vita-pfs",
+            "vita-unicv"
+          ]
+        },
+        "format": "pfs",
+        "layout": "file_tree_with_metadata",
+        "metadata_paths": [
+          "sce_pfs/files.db",
+          "sce_pfs/unicv.db"
+        ]
+      },
+      {
+        "container": "zip",
+        "entries": [
+          "eboot.bin",
+          "sce_sys/param.sfo"
+        ],
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "vpk"
+          ]
+        },
+        "format": "vpk",
+        "scope": "homebrew"
+      }
+    ]
+  },
+  "platform": {
+    "display_name": "PlayStation Vita"
+  },
+  "profile_id": "psvita",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      },
+      "evidence": {
+        "classification": "unverified",
+        "source": "ANTWORT.md#verification"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "at9",
+      "url": "https://github.com/Thealexbarney/VGAudio/blob/master/docs/audio-formats/atrac9/container.md"
+    },
+    {
+      "id": "vita-app",
+      "url": "https://vita3k.org/quickstart"
+    },
+    {
+      "id": "vita-at9",
+      "url": "https://www.audiokinetic.com/files/?get=2015.1.9_5624%2FWwise_UserGuide_en.pdf#page=116"
+    },
+    {
+      "id": "vita-lang",
+      "url": "https://manuals.playstation.net/document/en/psvita/settings/syslanguage.html"
+    },
+    {
+      "id": "vita-lang-api",
+      "url": "https://docs.vitasdk.org/group__SceAppUtilUser.html"
+    },
+    {
+      "id": "vita-lang-id",
+      "url": "https://docs.vitasdk.org/system__param_8h.html"
+    },
+    {
+      "id": "vita-pfs",
+      "url": "https://github.com/Vita3K/psvpfsparser/blob/master/FilesDbParser.cpp"
+    },
+    {
+      "id": "vita-pkg",
+      "url": "https://github.com/Vita3K/Vita3K/blob/master/vita3k/packages/src/pkg.cpp"
+    },
+    {
+      "id": "vita-texture",
+      "url": "https://github.com/Vita3K/Vita3K-Android/releases"
+    },
+    {
+      "id": "vita-unicv",
+      "url": "https://github.com/Vita3K/psvpfsparser/blob/master/UnicvDbTypes.h"
+    },
+    {
+      "id": "vita-video",
+      "url": "https://manuals.playstation.net/document/gb/psvita/videos/filetypes.html"
+    },
+    {
+      "id": "vpk",
+      "url": "https://github.com/vitasdk/vita-toolchain/blob/master/src/vita-pack-vpk/vita-pack-vpk.c"
+    }
+  ]
+}

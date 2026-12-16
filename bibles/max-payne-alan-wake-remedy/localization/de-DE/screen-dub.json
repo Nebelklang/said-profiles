@@ -1,0 +1,91 @@
+{
+  "entries": [
+    {
+      "attestation": "screen_release_title",
+      "evidence": "source_backed",
+      "id": "loc-mp-film",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "works": [
+          "mp-film"
+        ]
+      },
+      "source": {
+        "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mp-film",
+        "type": "title"
+      },
+      "target": "Max Payne"
+    },
+    {
+      "attestation": "screen_credit",
+      "evidence": "source_backed",
+      "id": "loc-mp-film-film-max",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "works": [
+          "mp-film"
+        ]
+      },
+      "source": {
+        "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:film-max",
+        "type": "character"
+      },
+      "target": "Max Payne"
+    },
+    {
+      "attestation": "screen_credit",
+      "evidence": "source_backed",
+      "id": "loc-mp-film-film-mona",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "works": [
+          "mp-film"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/14418"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:film-mona",
+        "type": "character"
+      },
+      "target": "Mona Sax"
+    }
+  ],
+  "layer": {
+    "id": "de-DE:screen-dub",
+    "level": "localization_line",
+    "parents": [
+      "max-payne-alan-wake-remedy"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "localization_line": "de-DE:screen-dub"
+    }
+  },
+  "localization_line": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub",
+    "locale": "de-DE",
+    "source": {
+      "url": "https://tv.apple.com/de/movie/max-payne/umc.cmc.fp3k20uo8je1f25hzf0hawt?playableId=tvs.sbd.9001%3A309868023"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,136 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-cs3"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-cs3",
+        "launch-cs3"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bin/x64/ed8_3_PC.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "991270"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trSen"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/991270/?l=english"
+      },
+      {
+        "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+      },
+      {
+        "url": "https://steamdb.info/app/991270/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-cs3"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "ja"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "ja"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "profile_id": "trails-of-cold-steel-iii-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-cs3",
+      "url": "https://steamdb.info/app/991270/config/"
+    },
+    {
+      "id": "steam-cs3",
+      "url": "https://store.steampowered.com/app/991270/?l=english"
+    },
+    {
+      "id": "trSen",
+      "url": "https://github.com/AdmiralCurtiss/SenPatcher"
+    }
+  ],
+  "title": {
+    "display_name": "Trails of Cold Steel III",
+    "game_id": "trails-of-cold-steel-iii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "assets": {
+    "text": {
+      "dialogue_presentation": "pictorial",
+      "evidence": {
+        "source": [
+          "h_store",
+          "h_port",
+          "h_narrative"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "evidence": {
+            "source": [
+              "h_depot"
+            ]
+          },
+          "format": "webm",
+          "paths": [
+            "Videos/IntroCinematic.webm",
+            "Videos/MidCinematic.webm",
+            "Videos/FinaleCinematic.webm"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "source": [
+        "h_depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "HyperLightDrifter.exe",
+      "data.win"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_depot_id",
+        "value": 257851
+      },
+      {
+        "source": "steam_observed_manifest_id",
+        "value": "1411175085556622330"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Switch Special Edition adds content."
+      },
+      "evidence": {
+        "source": [
+          "h_port"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "inherits": {
+        "confidence": "documented_unverified",
+        "source": [
+          "h_engine"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "source": [
+          "h_store"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "h_depot",
+        "url": "https://steamdb.info/depot/257851/"
+      },
+      {
+        "ref": "h_engine",
+        "url": "https://gamemaker.io/en/showcase"
+      },
+      {
+        "ref": "h_narrative",
+        "url": "https://www.theseus.fi/bitstream/handle/10024/903655/2/Berger_Sina.pdf#page=43"
+      },
+      {
+        "ref": "h_port",
+        "url": "https://abylightstudios.com/hyper-light-drifter-special-edition-conceptualization-and-creation-of-the-additional-content/"
+      },
+      {
+        "ref": "h_store",
+        "url": "https://store.steampowered.com/app/257850/Hyper_Light_Drifter/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamemaker"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "source": [
+        "h_store",
+        "h_port",
+        "h_narrative"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja"
+    ],
+    "voice": []
+  },
+  "profile_id": "hyper-light-drifter-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "h_depot",
+      "url": "https://steamdb.info/depot/257851/"
+    },
+    {
+      "id": "h_engine",
+      "url": "https://gamemaker.io/en/showcase"
+    },
+    {
+      "id": "h_narrative",
+      "url": "https://www.theseus.fi/bitstream/handle/10024/903655/2/Berger_Sina.pdf#page=43"
+    },
+    {
+      "id": "h_port",
+      "url": "https://abylightstudios.com/hyper-light-drifter-special-edition-conceptualization-and-creation-of-the-additional-content/"
+    },
+    {
+      "id": "h_store",
+      "url": "https://store.steampowered.com/app/257850/Hyper_Light_Drifter/"
+    }
+  ],
+  "title": {
+    "display_name": "Hyper Light Drifter",
+    "game_id": "hyper-light-drifter",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-totooria-helmold",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:totooria-helmold",
+        "label_en": "Totooria Helmold",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-totooria-helmold",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:totooria-helmold",
+        "type": "character"
+      },
+      "value_en": "adventurer and alchemist"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-totooria-helmold-totori",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "revealed_in": {
+        "work": "totori"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:totooria-helmold",
+        "type": "character"
+      },
+      "value_en": "Totori"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-totooria-helmold",
+      "kind": "pronunciation",
+      "label": "Totori",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:totooria-helmold",
+        "type": "character"
+      },
+      "value": "Totori"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-totori-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "totori",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:kaori-nazuka",
+      "evidence": "source_backed",
+      "id": "cast-totori-totooria-helmold-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:totooria-helmold",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-totori-ja-credits"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-totori-en-credits",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "role": "dub",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Totooria_Helmold"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "totori",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:cassandra-lee-morris",
+      "evidence": "source_backed",
+      "id": "cast-totori-totooria-helmold-en",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Totooria_Helmold"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:totooria-helmold",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-totori-en-credits"
+    }
+  ],
+  "layer": {
+    "id": "work-totori",
+    "level": "work",
+    "parents": [
+      "continuity-arland",
+      "line-arland-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "totori"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "arland": 2
+    },
+    "continuities": [
+      "arland"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "totori-plus",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/form/atelier-enquete-2024-en"
+        },
+        "sources": [
+          {
+            "url": "https://backlodge.games/franchises/atelier"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "Atelier Totori Plus: The Adventurer of Arland",
+        "type": "enhanced_port",
+        "year": 2012
+      },
+      {
+        "evidence": "source_backed",
+        "id": "totori-dx",
+        "source": {
+          "url": "https://www.koeitecmoamerica.com/arlanddx/"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/936180/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Totori: The Adventurer of Arland DX",
+        "type": "dx",
+        "year": 2018
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "totori",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "totori-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/936180/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "arland-games"
+    ],
+    "medium": "game",
+    "release_order": 24,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/arlanddx/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Totori: The Adventurer of Arland",
+    "year": 2010
+  }
+}

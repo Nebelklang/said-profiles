@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "wippra-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1811740",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-wippra-steam-1811740",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "wippra"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1811740/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-wippra-steam-1811740",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wippra-fact-period",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "wippra"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1811740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "period",
+        "type": "term"
+      },
+      "text_en": "Keller works in medieval Germany during a plague outbreak."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wippra-fact-conflict",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "wippra"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1811740/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "conflict",
+        "type": "term"
+      },
+      "text_en": "Local superstition obstructs the investigation."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "wippra",
+    "level": "work",
+    "parents": [
+      "wippra-setting",
+      "wippra-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1811740/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "wippra-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "wippra-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1811740/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Plague Doctor of Wippra (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "wippra"
+    ],
+    "id": "wippra",
+    "lines": [
+      "wippra-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1811740/?l=german"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1811740/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The Plague Doctor of Wippra",
+    "year": 2022
+  }
+}

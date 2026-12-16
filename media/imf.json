@@ -1,0 +1,74 @@
+{
+  "category": "master_package",
+  "facts": {
+    "fields": {
+      "audio": {
+        "essence": "signed 24-bit PCM",
+        "labels": [
+          "AudioChannelLabelSubDescriptor",
+          "SoundfieldGroupLabelSubDescriptor",
+          "GroupOfSoundfieldGroupsLabelSubDescriptor"
+        ],
+        "sample_rate_hz": [
+          48000,
+          96000
+        ],
+        "sequence": "MainAudioSequence"
+      },
+      "cpl": [
+        "EditRate",
+        "SegmentList",
+        "SequenceList",
+        "TrackId",
+        "ResourceList",
+        "TrackFileId",
+        "SourceEncoding",
+        "IntrinsicDuration",
+        "EntryPoint",
+        "SourceDuration",
+        "RepeatCount"
+      ],
+      "package": [
+        "AssetMap",
+        "PackingList",
+        "CompositionPlaylist",
+        "MXF track files"
+      ],
+      "timed_text": {
+        "ancillary": [
+          "image/png",
+          "font/otf"
+        ],
+        "descriptor_fields": [
+          "NamespaceURI",
+          "RFC 5646 Language Tag List"
+        ],
+        "document_profile": "imsc-1-1",
+        "sequence": [
+          "SubtitlesSequence",
+          "HearingImpairedCaptionsSequence",
+          "VisuallyImpairedTextSequence",
+          "CommentarySequence",
+          "KaraokeSequence",
+          "ForcedNarrativeSequence"
+        ]
+      }
+    },
+    "time_base": {
+      "audio_resource": "audio samples",
+      "composition": "rational picture edit units",
+      "timed_text_essence": "media timeline (imsc-1-1)",
+      "timed_text_resource": "independent rational edit rate"
+    }
+  },
+  "format_id": "imf",
+  "name": "imf",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/IMFTool/IMFTool",
+    "https://github.com/netflix/photon",
+    "https://pub.smpte.org/pub/st2067-2/st2067-2-2020.pdf",
+    "https://pub.smpte.org/pub/st2067-3/st2067-3-2020.pdf",
+    "https://www.drastic.tv/images/documentation/st429-5-2017.pdf"
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gears-launch",
+        "gears-store"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "source": "microsoft-store-product-id",
+        "value": "9NBLGGH3SHM5"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Windows Store retail baseline released on 1 March 2016."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gears-launch",
+          "gears-store"
+        ]
+      },
+      "id": "windows-10"
+    },
+    {
+      "differences": {
+        "note": "Earlier console release noted for identification only."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gears-launch"
+        ]
+      },
+      "id": "xbox-one",
+      "platform": "xbox-one"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gears-engine-list",
+        "gears-launch"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://docs.unrealengine.com/udk/Three/LocalizationReference.html"
+      },
+      {
+        "url": "https://www.pcgamingwiki.com/wiki/List_of_games_that_use_Unreal_Engine_3"
+      },
+      {
+        "url": "https://news.xbox.com/en-us/2016/03/01/gears-of-war-ultimate-edition-now-available-windows-10/"
+      },
+      {
+        "url": "https://www.xbox.com/en-us/games/store/Gears-of-War-Ultimate-Edition-for-Windows-10/9NBLGGH3SHM5"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gears-launch",
+          "epic-ue3-localization",
+          "gears-engine-list"
+        ]
+      },
+      "id": "gears-pc-edition-scope",
+      "severity": "high",
+      "summary": "Windows Ultimate Edition has a rebuilt Unreal renderer. The original game's UE3 localization case study cannot establish the shipped remaster's asset paths."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gears-store"
+      ]
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "es-MX",
+      "pt-BR",
+      "ko-KR",
+      "pl-PL",
+      "ru-RU",
+      "zh-TW"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "es-MX",
+      "pt-BR",
+      "ko-KR",
+      "ru-RU"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "gears-store"
+      ]
+    },
+    "scope": "offline_localization_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "gears-of-war-ultimate-edition-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Gears of War: Ultimate Edition",
+    "game_id": "gears-of-war-ultimate-edition",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "microsoft-store"
+    ]
+  }
+}

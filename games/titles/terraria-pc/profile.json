@@ -1,0 +1,265 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "terr-store"
+        ]
+      },
+      "scope": "no_full_dialogue_voice_listed"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "terr-store"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "culture_plus_localization_key",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "terr-pack",
+          "terr-code",
+          "terr-resources"
+        ]
+      },
+      "note": "The official wiki identifies the English resource namespace. The exact on-disk executable and resource partitions must be bound per build.",
+      "reported_base_resource": {
+        "evidence": {
+          "claim_status": "inference",
+          "confidence": "unknown",
+          "sources": []
+        },
+        "format": "json",
+        "namespace": "Terraria.Localization.Content.en-US"
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "terr-depots",
+        "terr-lang"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "terr-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "105600"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Japanese, Korean and Traditional Chinese enter the base desktop locale roster in 1.4.5."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "terr-lang"
+        ]
+      },
+      "id": "steam-before-1-4-5"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "terr-depots"
+      ]
+    },
+    "runtime": "XNA-family"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/tModLoader/tModLoader/blob/1.4.5/patches/tModLoader/Terraria/Localization/LanguageManager.tML.cs"
+      },
+      {
+        "url": "https://steamdb.info/app/105600/depots/"
+      },
+      {
+        "url": "https://terraria.wiki.gg/wiki/1.4.5.0"
+      },
+      {
+        "url": "https://terraria.wiki.gg/wiki/Resource_Pack"
+      },
+      {
+        "url": "https://terraria.wiki.gg/es/wiki/M%C3%B3dulo%3AGameText/db-en"
+      },
+      {
+        "url": "https://store.steampowered.com/app/105600/?l=english"
+      },
+      {
+        "url": "https://github.com/tModLoader/tModLoader/wiki/Localization"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:xna-fna"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "terr-store"
+      ]
+    },
+    "switching": "game_language_selection",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "terr-pack",
+          "terr-lang"
+        ]
+      },
+      "mechanism": "game_language_selection",
+      "note": "The game language selects the matching pack culture. The exact menu path is unverified."
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "ja",
+      "ko",
+      "zh-Hant"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "terr-store",
+        "terr-pack",
+        "terr-tml"
+      ]
+    },
+    "formats": [
+      "json",
+      "csv"
+    ],
+    "non_destructive": true,
+    "note": "Enable the pack in the desktop resource-pack interface. tModLoader HJSON describes a separate mod path.",
+    "offline_strategy": "desktop_localization_resource_pack",
+    "path_scope": "resource-pack root",
+    "paths": [
+      "Content/Localization/"
+    ],
+    "requires_repack": false,
+    "strategy": "not_recommended_online"
+  },
+  "profile_id": "terraria-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "terr-code",
+      "url": "https://github.com/tModLoader/tModLoader/blob/1.4.5/patches/tModLoader/Terraria/Localization/LanguageManager.tML.cs"
+    },
+    {
+      "id": "terr-depots",
+      "url": "https://steamdb.info/app/105600/depots/"
+    },
+    {
+      "id": "terr-lang",
+      "url": "https://terraria.wiki.gg/wiki/1.4.5.0"
+    },
+    {
+      "id": "terr-pack",
+      "url": "https://terraria.wiki.gg/wiki/Resource_Pack"
+    },
+    {
+      "id": "terr-resources",
+      "url": "https://terraria.wiki.gg/es/wiki/M%C3%B3dulo%3AGameText/db-en"
+    },
+    {
+      "id": "terr-store",
+      "url": "https://store.steampowered.com/app/105600/?l=english"
+    },
+    {
+      "id": "terr-tml",
+      "url": "https://github.com/tModLoader/tModLoader/wiki/Localization"
+    }
+  ],
+  "title": {
+    "display_name": "Terraria",
+    "edition": "Steam Windows desktop 1.4.5 localization floor, offline",
+    "game_id": "terraria",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2011,
+    "stores": [
+      "steam"
+    ]
+  }
+}

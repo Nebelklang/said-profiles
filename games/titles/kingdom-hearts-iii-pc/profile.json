@@ -1,0 +1,366 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Battle voices use per-character assets and numbered entries.",
+      "container": "ue4-uasset",
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "kh-voice"
+        ]
+      },
+      "locales": {
+        "en": {
+          "paths": [
+            "KINGDOM HEARTS III/Content/Sound/VOICE/Localization/en/battle/"
+          ],
+          "scope": "battle voices"
+        }
+      },
+      "note": "The source's /Game mount maps to project Content. This is the documented battle-voice family. Full story voice payload format is unresolved.",
+      "path_scope": "mounted_archive",
+      "paths": [
+        "KINGDOM HEARTS III/Content/Sound/VOICE/Localization/"
+      ]
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "ue4-character-animation",
+          "note": "Character anm trees include localization animation for cutscenes and rt body and face animation for gameplay. Per-line package links and facial curves are unresolved.",
+          "path_scope": "mounted_archive",
+          "paths": [
+            "KINGDOM HEARTS III/Content/Character/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "kh-animation"
+        ]
+      }
+    },
+    "subtitles": null,
+    "text": {
+      "containers": [
+        {
+          "format": "ue4-locres",
+          "note": "English system-text target. The guide also identifies language directories, with German given as an example.",
+          "path_scope": "mounted_archive",
+          "paths": [
+            "KINGDOM HEARTS III/Content/Localization/en/kh3_system.locres"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "kh-text"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "note": "Separate en and ja folders occur for localized movies. File-level audio tracks require inspection.",
+          "path_scope": "install_relative",
+          "paths": [
+            "KINGDOM HEARTS III/Content/CriMovie/main/",
+            "KINGDOM HEARTS III/Content/CriMovie/main/en/",
+            "KINGDOM HEARTS III/Content/CriMovie/main/ja/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "kh-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "kh-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "KINGDOM HEARTS III/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "kh-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "2552450"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "kh-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "2552452"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Steam PC edition bundles Re Mind."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kh-steam"
+        ]
+      },
+      "id": "steam-re-mind"
+    },
+    {
+      "differences": {
+        "note": "The 2021 Epic PC release bundles Re Mind. Use the Epic storefront language data for this edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kh-epic"
+        ]
+      },
+      "id": "epic-re-mind",
+      "store": "epic-games-store"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/KH3-Modding-Org/OpenKH3Modding/blob/main/Tutorials/Custom%20Animation%20Swapping.md"
+      },
+      {
+        "url": "https://steamdb.info/depot/2552452/"
+      },
+      {
+        "url": "https://store.epicgames.com/p/kingdom-hearts-iii?lang=en-US"
+      },
+      {
+        "url": "https://store.steampowered.com/app/2552450/?l=english"
+      },
+      {
+        "url": "https://www.pcgamingwiki.com/wiki/Kingdom_Hearts_III"
+      },
+      {
+        "url": "https://gamebanana.com/tuts/14056"
+      },
+      {
+        "url": "https://openkh.dev/kh3/battlequotes.html"
+      },
+      {
+        "url": "https://www.nexusmods.com/site/mods/226"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kh-animation"
+        ]
+      },
+      "id": "separate-facial-animation",
+      "severity": "medium",
+      "summary": "The animation guide distinguishes localized cutscene variants and gameplay face animation."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "kh-switch"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "Steam Properties language selector is documented for the Japanese game-language variant. Independent text and voice selection is unresolved."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "kh-steam"
+      ]
+    },
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hant"
+    ],
+    "switching": "Steam Properties language selector is documented for the Japanese game-language variant. Independent text and voice selection is unresolved.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "kh-vortex"
+      ]
+    },
+    "path": "KINGDOM HEARTS III/Content/Paks/~mods/",
+    "requires_repack": true,
+    "strategy": "pak_overlay"
+  },
+  "profile_id": "kingdom-hearts-iii-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Kingdom Hearts III",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "kh-steam",
+        "kh-epic"
+      ]
+    },
+    "game_id": "kingdom-hearts-iii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

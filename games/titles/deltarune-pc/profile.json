@@ -1,0 +1,436 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "dt-store",
+          "dt-depot",
+          "dt-video"
+        ]
+      },
+      "note": "Chapter media and nonverbal effects can still contain audio. See the separate video entry.",
+      "scope": "no_full_dialogue_voice_listed"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "binding": "chapter_dialogue_text",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dt-store",
+          "dt-text"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "chapter_plus_localization_key",
+      "containers": [
+        {
+          "format": "json",
+          "locales": [
+            "en"
+          ],
+          "paths": [
+            "chapter1_windows/lang/lang_en.json"
+          ]
+        },
+        {
+          "format": "json",
+          "locales": [
+            "ja"
+          ],
+          "paths": [
+            "chapter1_windows/lang/lang_ja.json",
+            "chapter2_windows/lang/lang_ja.json",
+            "chapter3_windows/lang/lang_ja.json",
+            "chapter4_windows/lang/lang_ja.json",
+            "chapter5_windows/lang/lang_ja.json"
+          ]
+        },
+        {
+          "format": "gamemaker-data",
+          "locales": [
+            "en"
+          ],
+          "member_format": "embedded_game_text",
+          "paths": [
+            "chapter2_windows/data.win",
+            "chapter3_windows/data.win",
+            "chapter4_windows/data.win",
+            "chapter5_windows/data.win"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dt-depot",
+          "dt-text"
+        ]
+      },
+      "note": "The current Chapter 1 depot uses lang_en.json. Chapter 2+ English support is documented by a translation project's source."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio_present": true,
+          "evidence": {
+            "claim_status": "inference",
+            "confidence": "community_reported",
+            "sources": [
+              "dt-video"
+            ]
+          },
+          "format": "mp4",
+          "locales": [
+            "en"
+          ],
+          "paths": [
+            "chapter3_windows/vid/tennaIntroF1_compressed_28.mp4"
+          ]
+        },
+        {
+          "evidence": {
+            "claim_status": "inference",
+            "confidence": "unknown",
+            "sources": []
+          },
+          "format": "mp4",
+          "locales": [
+            "ja"
+          ],
+          "paths": [
+            "chapter3_windows/vid/tennaIntroJPf1_compressed_28.mp4"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "dt-depot",
+          "dt-video"
+        ]
+      },
+      "note": "The locale assignment follows the filenames. The reported audio stream applies to the English file only."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dt-depot",
+        "dt-patch"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "chapter1_windows/data.win",
+      "chapter5_windows/data.win"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "dt-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "1671210"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The free demo has two chapters. It has a distinct layout and build identity."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dt-help",
+          "dt-patch"
+        ]
+      },
+      "id": "public-chapters-1-2-demo"
+    },
+    {
+      "differences": {
+        "note": "Switch and PlayStation builds have platform-specific distribution. This mapping is for Steam Windows only."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dt-help"
+        ]
+      },
+      "id": "console-ports"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "gmt",
+        "gmt-builds"
+      ]
+    },
+    "runtime": "GameMaker"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1671212/"
+      },
+      {
+        "url": "https://deltarune.com/help/"
+      },
+      {
+        "url": "https://steamdb.info/patchnotes/23736632/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1671210/?l=english"
+      },
+      {
+        "url": "https://gist.github.com/nthung-2k5/66ce083b8f6734900fb4664cf6fe27c1"
+      },
+      {
+        "url": "https://www.reddit.com/r/Deltarune/comments/1tiud4t/tenna_intro_1225_frames_long/"
+      },
+      {
+        "url": "https://github.com/UnderminersTeam/UndertaleModTool"
+      },
+      {
+        "url": "https://underminersteam.github.io/reference/undertale-deltarune-versions/"
+      },
+      {
+        "ref": "d_config",
+        "url": "https://deltarune.wiki/w/Config"
+      },
+      {
+        "ref": "d_cue",
+        "url": "https://deltarune.wiki/w/Flowery/Voice_Clips"
+      },
+      {
+        "ref": "d_cue_ids",
+        "url": "https://sounds.spriters-resource.com/pc_computer/deltarune/asset/569150/page-1/"
+      },
+      {
+        "ref": "d_depot",
+        "url": "https://steamdb.info/depot/1671212/"
+      },
+      {
+        "ref": "d_extract",
+        "url": "https://gist.github.com/nthung-2k5/66ce083b8f6734900fb4664cf6fe27c1"
+      },
+      {
+        "ref": "d_patch",
+        "url": "https://github.com/NegativKelvin/DeltaruneWebEditor"
+      },
+      {
+        "ref": "d_release",
+        "url": "https://deltarune.com/"
+      },
+      {
+        "ref": "d_store",
+        "url": "https://store.steampowered.com/app/1671210/DELTARUNE/"
+      },
+      {
+        "ref": "d_switch",
+        "url": "https://github.com/0505Keitan/DELTARUNE/blob/master/SAVE_EN.md"
+      },
+      {
+        "ref": "d_video3",
+        "url": "https://deltarune.wiki/w/Feature_Presentation"
+      },
+      {
+        "ref": "d_video5",
+        "url": "https://github.com/WolffsRoom/DeltaruneVita/releases"
+      },
+      {
+        "ref": "d_voice_ids",
+        "url": "https://www.youtube.com/watch?v=jPZBj335ySE"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamemaker"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dt-store"
+      ]
+    },
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dt-store",
+          "dt-help"
+        ]
+      },
+      "note": "Official locale inventory is English and Japanese. The chapter selector's language setting is unverified here."
+    },
+    "text": [
+      "en",
+      "ja"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "gmt",
+        "dt-text",
+        "dt-depot"
+      ]
+    },
+    "non_destructive": false,
+    "note": "Embedded text needs a patch matched to the specific chapter data file.",
+    "strategy": "chapter_scoped_json_overlay_or_copy_patch"
+  },
+  "profile_id": "deltarune-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "text": {
+      "R0_byte_identical": {
+        "note": "The tool maintainer documents byte-identical reconstruction for supported builds. No local receipt binds that capability to this install.",
+        "source": "gmt",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dt-depot",
+      "url": "https://steamdb.info/depot/1671212/"
+    },
+    {
+      "id": "dt-help",
+      "url": "https://deltarune.com/help/"
+    },
+    {
+      "id": "dt-patch",
+      "url": "https://steamdb.info/patchnotes/23736632/"
+    },
+    {
+      "id": "dt-store",
+      "url": "https://store.steampowered.com/app/1671210/?l=english"
+    },
+    {
+      "id": "dt-text",
+      "url": "https://gist.github.com/nthung-2k5/66ce083b8f6734900fb4664cf6fe27c1"
+    },
+    {
+      "id": "dt-video",
+      "url": "https://www.reddit.com/r/Deltarune/comments/1tiud4t/tenna_intro_1225_frames_long/"
+    },
+    {
+      "id": "gmt",
+      "url": "https://github.com/UnderminersTeam/UndertaleModTool"
+    },
+    {
+      "id": "gmt-builds",
+      "url": "https://underminersteam.github.io/reference/undertale-deltarune-versions/"
+    },
+    {
+      "id": "d_config",
+      "url": "https://deltarune.wiki/w/Config"
+    },
+    {
+      "id": "d_cue",
+      "url": "https://deltarune.wiki/w/Flowery/Voice_Clips"
+    },
+    {
+      "id": "d_cue_ids",
+      "url": "https://sounds.spriters-resource.com/pc_computer/deltarune/asset/569150/page-1/"
+    },
+    {
+      "id": "d_depot",
+      "url": "https://steamdb.info/depot/1671212/"
+    },
+    {
+      "id": "d_extract",
+      "url": "https://gist.github.com/nthung-2k5/66ce083b8f6734900fb4664cf6fe27c1"
+    },
+    {
+      "id": "d_patch",
+      "url": "https://github.com/NegativKelvin/DeltaruneWebEditor"
+    },
+    {
+      "id": "d_release",
+      "url": "https://deltarune.com/"
+    },
+    {
+      "id": "d_store",
+      "url": "https://store.steampowered.com/app/1671210/DELTARUNE/"
+    },
+    {
+      "id": "d_switch",
+      "url": "https://github.com/0505Keitan/DELTARUNE/blob/master/SAVE_EN.md"
+    },
+    {
+      "id": "d_video3",
+      "url": "https://deltarune.wiki/w/Feature_Presentation"
+    },
+    {
+      "id": "d_video5",
+      "url": "https://github.com/WolffsRoom/DeltaruneVita/releases"
+    },
+    {
+      "id": "d_voice_ids",
+      "url": "https://www.youtube.com/watch?v=jPZBj335ySE"
+    }
+  ],
+  "title": {
+    "display_name": "DELTARUNE",
+    "edition": "Public Windows Steam Chapters 1–5",
+    "game_id": "deltarune",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "conflicts": [
+    {
+      "automatic_override": false,
+      "evidence": "source_backed",
+      "id": "conflict-billy-re0-english-cast",
+      "preserve_ambiguity": true,
+      "reveal_precision": "work_completion",
+      "revealed_in": {
+        "work": "re0"
+      },
+      "scope": {
+        "works": [
+          "re0"
+        ]
+      },
+      "source": {
+        "source_id": "cc-classic-re0",
+        "url": "https://gamefaqs.gamespot.com/gamecube/198460-resident-evil-0/credit"
+      },
+      "status": "candidate",
+      "subject": {
+        "character": "character:game:billy-coen",
+        "locale": "en-US",
+        "type": "voice_cast",
+        "work": "re0"
+      },
+      "text_en": "The inspected databases disagree on Billy’s English performer. Withhold a selected mapping until a role-specific primary credit or participant confirmation resolves the disagreement.",
+      "type": "identity_or_performance_conflict",
+      "variants": [
+        {
+          "actor_label": "David Webster",
+          "evidence": "source_backed",
+          "source": {
+            "source_id": "cc-classic-re0",
+            "url": "https://gamefaqs.gamespot.com/gamecube/198460-resident-evil-0/credit"
+          },
+          "status": "candidate",
+          "text_en": "The GameFAQs role list assigns Billy to David Webster."
+        },
+        {
+          "actor_label": "James Kee",
+          "evidence": "source_backed",
+          "source": {
+            "source_id": "cc-re0-billy-imdb",
+            "url": "https://www.imdb.com/title/tt0232531/characters/nm0444339/"
+          },
+          "status": "candidate",
+          "text_en": "The current IMDb character page assigns Billy to James Kee."
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "fact-character-character-game-billy-coen",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "re0"
+      },
+      "scope": {
+        "continuities": [
+          "continuity-game-canon"
+        ]
+      },
+      "source": {
+        "source_id": "cc-billy",
+        "url": "https://news.capcomusa.com/lets/browse/resident-evil-archives-resident-evil-zero-unleashes-terror-in-december"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:game:billy-coen",
+        "label_en": "Billy Coen",
+        "type": "character"
+      },
+      "text_en": "A prisoner who teams up with Rebecca in RE0."
+    },
+    {
+      "actor": "actor:riva-di-paola",
+      "actor_label": "Riva Di Paola",
+      "character": "character:game:rebecca-chambers",
+      "evidence": "source_backed",
+      "id": "cast:re0:game:rebecca-chambers:en-US:voice:gamecube-2002",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "localization_line": "en-US:game-l10n",
+      "revealed_in": {
+        "work": "re0"
+      },
+      "role": "voice",
+      "scope": {
+        "continuities": [
+          "continuity-game-canon"
+        ]
+      },
+      "source": {
+        "source_id": "cc-re0-riva",
+        "url": "https://www.residentevildatabase.com/entrevista-riva-di-paola-resident-evil-zero/"
+      },
+      "status": "candidate",
+      "voice_edition": "voice-edition:re0:en-US:gamecube-2002",
+      "work": "re0"
+    },
+    {
+      "actor": "actor:richard-waugh",
+      "actor_label": "Richard Waugh",
+      "character": "character:game:albert-wesker",
+      "evidence": "source_backed",
+      "id": "cast:re0:game:albert-wesker:en-US:voice:gamecube-2002",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "localization_line": "en-US:game-l10n",
+      "revealed_in": {
+        "work": "re0"
+      },
+      "role": "voice",
+      "scope": {
+        "continuities": [
+          "continuity-game-canon"
+        ]
+      },
+      "source": {
+        "source_id": "cc-classic-re0",
+        "url": "https://gamefaqs.gamespot.com/gamecube/198460-resident-evil-0/credit"
+      },
+      "status": "candidate",
+      "voice_edition": "voice-edition:re0:en-US:gamecube-2002",
+      "work": "re0"
+    },
+    {
+      "edition_label_en": "gamecube 2002",
+      "evidence": "source_backed",
+      "id": "voice-edition:re0:en-US:gamecube-2002",
+      "inheritance_policy_en": "Applies only to the named language edition; no automatic carryover to every port or redub.",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "localization_line": "en-US:game-l10n",
+      "source": {
+        "source_id": "cc-re0-riva",
+        "url": "https://www.residentevildatabase.com/entrevista-riva-di-paola-resident-evil-zero/"
+      },
+      "status": "candidate",
+      "work": "re0"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "layer-work-re0",
+    "label_en": "Resident Evil 0",
+    "level": "work",
+    "parents": [
+      "franchise-resident-evil",
+      "continuity-game-canon",
+      "line-mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "resident-evil",
+      "works": [
+        "re0"
+      ]
+    },
+    "source": {
+      "source_id": "gc-financial2004",
+      "url": "https://www.capcom.co.jp/ir/english/data/pdf/fy2004e1.pdf#page=8"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "catalogue_order": 15,
+    "continuities": [
+      "continuity-game-canon"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "note_en": "Editorial membership only; differing versions do not automatically share scene facts.",
+      "source": {
+        "source_id": "gc-timeline",
+        "url": "https://game.capcom.com/residentevil/en/re-history.html"
+      },
+      "status": "candidate"
+    },
+    "continuity_status": "assigned",
+    "date_precision": "day",
+    "editions": [
+      {
+        "date_precision": "year",
+        "edition_kind": "platform_edition",
+        "evidence": "source_backed",
+        "id": "edition-re0-gamecube",
+        "platforms": [
+          "GameCube"
+        ],
+        "release_date": null,
+        "source": {
+          "source_id": "gc-financial2004",
+          "url": "https://www.capcom.co.jp/ir/english/data/pdf/fy2004e1.pdf#page=8"
+        },
+        "status": "confirmed",
+        "title_en": "Original GameCube edition",
+        "work_status": "released",
+        "year": 2002
+      },
+      {
+        "date_precision": "day",
+        "edition_kind": "hd_remaster",
+        "evidence": "source_backed",
+        "id": "edition-re0-hd",
+        "platforms": [
+          "PlayStation 3",
+          "PlayStation 4",
+          "Xbox 360",
+          "Xbox One",
+          "Windows"
+        ],
+        "region": "Date reported by cited publisher/store; territory-specific exceptions not enumerated",
+        "release_date": "2016-01-19",
+        "source": {
+          "source_id": "gc-zero-hd",
+          "url": "https://news.capcomusa.com/tag/playstation/page/84"
+        },
+        "status": "confirmed",
+        "title_en": "HD Remaster",
+        "work_status": "released",
+        "year": 2016
+      },
+      {
+        "date_precision": "day",
+        "edition_kind": "platform_edition",
+        "evidence": "source_backed",
+        "id": "edition-re0-switch",
+        "platforms": [
+          "Nintendo Switch"
+        ],
+        "region": "Date reported by cited publisher/store; territory-specific exceptions not enumerated",
+        "release_date": "2019-05-21",
+        "source": {
+          "source_id": "gc-switch014",
+          "url": "https://news.capcomusa.com/lets/browse/resident-evil-0-1-and-4-are-out-now-for-nintendo-switch"
+        },
+        "status": "confirmed",
+        "title_en": "Switch HD edition",
+        "work_status": "released",
+        "year": 2019
+      },
+      {
+        "date_precision": "day",
+        "edition_kind": "platform_edition",
+        "evidence": "source_backed",
+        "id": "edition-re0-gog",
+        "platforms": [
+          "Windows"
+        ],
+        "region": "Date reported by cited publisher/store; territory-specific exceptions not enumerated",
+        "release_date": "2025-10-30",
+        "source": {
+          "source_id": "gc-gog-remasters",
+          "url": "https://www.gog.com/pressroom/resident-evil-hd-remaster-and-resident-evil-0-are-now-on-gog-get-the-ultimate-classic-bundle/"
+        },
+        "status": "confirmed",
+        "title_en": "GOG HD edition",
+        "work_status": "released",
+        "year": 2025
+      },
+      {
+        "date_precision": "day",
+        "edition_kind": "platform_edition",
+        "evidence": "source_backed",
+        "id": "edition-re0-wii-jp",
+        "platforms": [
+          "Wii"
+        ],
+        "region": "Japan",
+        "release_date": "2008-07-10",
+        "source": {
+          "source_id": "gc-zero-wii-jp",
+          "url": "https://www.nintendo.co.jp/wii/software/rbhj/index.html"
+        },
+        "status": "confirmed",
+        "title_en": "Wii edition",
+        "work_status": "released",
+        "year": 2008
+      },
+      {
+        "date_precision": "day",
+        "edition_kind": "platform_edition",
+        "evidence": "source_backed",
+        "id": "edition-re0-wii-archives",
+        "platforms": [
+          "Wii"
+        ],
+        "region": "North Am.",
+        "release_date": "2009-12-01",
+        "source": {
+          "source_id": "gc-zero-wii-na",
+          "url": "https://news.capcomusa.com/lets/browse/resident-evil-archives-resident-evil-zero-unleashes-terror-in-december"
+        },
+        "status": "confirmed",
+        "title_en": "Resident Evil Archives: Resident Evil Zero",
+        "work_status": "released",
+        "year": 2009
+      }
+    ],
+    "editorial_line_assignment": {
+      "evidence": "inference",
+      "source": {
+        "source_id": "gc-financial2004",
+        "url": "https://www.capcom.co.jp/ir/english/data/pdf/fy2004e1.pdf#page=8"
+      },
+      "status": "candidate"
+    },
+    "evidence": "source_backed",
+    "franchises": [
+      "resident-evil"
+    ],
+    "id": "re0",
+    "lines": [
+      "line-mainline-games"
+    ],
+    "medium": "game",
+    "metadata_evidence": [
+      {
+        "evidence": "source_backed",
+        "fields": [
+          "title_en",
+          "medium",
+          "year"
+        ],
+        "source": {
+          "source_id": "gc-financial2004",
+          "url": "https://www.capcom.co.jp/ir/english/data/pdf/fy2004e1.pdf#page=8"
+        },
+        "status": "confirmed"
+      },
+      {
+        "evidence": "source_backed",
+        "fields": [
+          "release_date"
+        ],
+        "source": {
+          "source_id": "gc-mainlist",
+          "url": "https://residentevil.fandom.com/wiki/Resident_Evil_games"
+        },
+        "status": "candidate"
+      }
+    ],
+    "relations": [],
+    "release_date": "2002-11-12",
+    "release_order": 6,
+    "release_order_basis": {
+      "evidence": "inference",
+      "note_en": "Dense rank of the recorded first-release year; equal ranks do not assert an order within that year.",
+      "source": {
+        "source_id": "gc-financial2004",
+        "url": "https://www.capcom.co.jp/ir/english/data/pdf/fy2004e1.pdf#page=8"
+      },
+      "status": "candidate"
+    },
+    "release_order_precision": "year_group",
+    "release_region": "North Am.",
+    "scope_policy_en": "Work and edition scopes constrain all facts; continuity membership does not merge incompatible versions.",
+    "source": {
+      "source_id": "gc-financial2004",
+      "url": "https://www.capcom.co.jp/ir/english/data/pdf/fy2004e1.pdf#page=8"
+    },
+    "status": "confirmed",
+    "title_en": "Resident Evil 0",
+    "voice_edition_ids": [
+      "voice-edition:re0:en-US:gamecube-2002"
+    ],
+    "work_status": "released",
+    "year": 2002
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": "SCI variants",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/resource/resource.cpp",
+          "https://scicompanion.com/Documentation/anatomy.html"
+        ]
+      },
+      "id": "sci-mapped-resources",
+      "summary": "SCI maps direct lookup into resource volumes. Some later editions split messages, digital audio and effects into separate volumes. Use detected resource-map generation when opening a title."
+    },
+    {
+      "applies_to": "SCI1.1 and later message resources",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/resource/resource.cpp",
+          "https://scicompanion.com/Documentation/intro.html",
+          "https://scicompanion.com/Documentation/messages.html"
+        ]
+      },
+      "id": "sci-message",
+      "summary": "Messages use noun, verb, condition and sequence identity, with speaker metadata. Related speech and sync support depends on version and title."
+    },
+    {
+      "applies_to": "SCI1.1 audio and mouth events",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://scicompanion.com/Documentation/importexport.html",
+          "https://scicompanion.com/Documentation/intro.html"
+        ]
+      },
+      "id": "sci-sync",
+      "summary": "SCI supports paired audio36 and sync36 resources. Loose resource patch naming depends on version and resource type."
+    },
+    {
+      "applies_to": "SCI titles that use VMD video",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.ffmpeg.org/doxygen/7.1/vmdaudio_8c.html"
+        ]
+      },
+      "id": "sierra-vmd-audio",
+      "summary": "VMD can hold frame-interleaved audio handled by the dedicated Sierra VMD audio decoder."
+    }
+  ],
+  "format_facts": {
+    "sierra-sci": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "sci-audio-volume",
+              "paths": [
+                "RESOURCE.AUD",
+                "RESOURCE.SFX"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-004",
+            "SI-005",
+            "SI-006"
+          ]
+        },
+        "lip_face_data": {
+          "containers": [
+            {
+              "format": "sci-sync-or-sync36",
+              "paths": [
+                "RESOURCE.0??",
+                "*.SYN"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-009",
+            "SI-015"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "sci-message-resource",
+              "paths": [
+                "RESOURCE.0??",
+                "RESSCI.0??",
+                "*.MSG"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-013",
+            "SI-027"
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "sci-resource-map-and-volumes",
+              "paths": [
+                "RESOURCE.MAP",
+                "RESOURCE.0??"
+              ]
+            },
+            {
+              "format": "sci21-resource-map-and-volumes",
+              "paths": [
+                "RESMAP.0??",
+                "RESSCI.0??"
+              ]
+            },
+            {
+              "format": "optional-sci-message-volume",
+              "paths": [
+                "MESSAGE.MAP",
+                "RESOURCE.MSG"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-012",
+            "SI-013",
+            "SI-018"
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "sierra-seq-animation",
+              "paths": [
+                "SEQ/*.SEQ"
+              ]
+            },
+            {
+              "format": "avi",
+              "paths": [
+                "AVI/*.AVI"
+              ]
+            },
+            {
+              "format": "sierra-vmd",
+              "paths": [
+                "MOVIES/*.VMD",
+                "MOVIE/*.VMD",
+                "VMD/*.VMD"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-019",
+            "SI-020",
+            "SI-021",
+            "SI-023"
+          ]
+        }
+      },
+      "engine": {
+        "runtime": "scummvm-or-original-sierra-interpreter",
+        "source_ids": [
+          "SI-001",
+          "SI-018"
+        ],
+        "versions_in_scope": [
+          "SCI0",
+          "SCI1",
+          "SCI1.1",
+          "SCI2",
+          "SCI2.1",
+          "SCI3"
+        ]
+      },
+      "language_switching": {
+        "source_ids": [
+          "SI-007"
+        ]
+      },
+      "sources": [
+        "https://doxygen.scummvm.org/d4/d72/class_sci_1_1_v_m_d_player.html",
+        "https://doxygen.scummvm.org/d9/d80/class_sci_1_1_a_v_i_player.html",
+        "https://doxygen.scummvm.org/d9/dea/class_sci_1_1_s_e_q_player.html",
+        "https://github.com/scummvm/scummvm/blob/master/engines/sci/detection.cpp",
+        "https://github.com/scummvm/scummvm/blob/master/engines/sci/engine/message.cpp",
+        "https://lists.scummvm.org/pipermail/scummvm-git-logs/2017-April/074407.html",
+        "https://scicompanion.com/Documentation/anatomy.html",
+        "https://scicompanion.com/Documentation/gameversion.html",
+        "https://scicompanion.com/Documentation/importexport.html",
+        "https://scicompanion.com/Documentation/lipsync.html",
+        "https://scicompanion.com/Documentation/messages.html",
+        "https://scicompanion.com/Documentation/overview.html",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/resource/resource.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/resource/resource_audio.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sci.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sound/audio32.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sound/decoders/sol.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sound/sync.cpp",
+        "https://www.ffmpeg.org/general.html",
+        "https://www.scummvm.org/compatibility/2026.4.0/sci:gk1/",
+        "https://www.scummvm.org/compatibility/2026.4.0/sci:gk2/"
+      ]
+    }
+  },
+  "kind": "engine",
+  "profile_id": "sci",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

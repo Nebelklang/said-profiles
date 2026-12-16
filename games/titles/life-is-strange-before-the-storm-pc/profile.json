@@ -1,0 +1,412 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "opaque_bank_names",
+      "evidence": {
+        "review_status": "inference",
+        "source_refs": [
+          "bts.depot"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "cri-acb+awb",
+          "paths": [
+            "Life is Strange - Before the Storm_Data/StreamingAssets/Audio/PC/Episode1/"
+          ]
+        }
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "review_status": "inference",
+        "source_refs": [
+          "bts.depot"
+        ]
+      },
+      "text_container_ref": "assets.text"
+    },
+    "text": {
+      "containers": [
+        {
+          "addressing": "global_and_scene_tables",
+          "format": "deck-nine-lsb",
+          "locale_ids": {
+            "de": "DE",
+            "en": "EN"
+          },
+          "paths": [
+            "Life is Strange - Before the Storm_Data/StreamingAssets/Localization/<locale>/*.lsb"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "bts.depot"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "paths": [
+            "Life is Strange - Before the Storm_Data/StreamingAssets/Video/*.usm"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "bts.depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "bts.depot"
+      ]
+    },
+    "required_relative_paths": [
+      "Life is Strange - Before the Storm_Data/StreamingAssets/Localization/EN/global.lsb"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "bts.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 554620
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "steam_app_id": 763780,
+        "type": "bonus_episode"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "bts.farewell"
+        ]
+      },
+      "id": "farewell"
+    },
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "evidence": {
+              "review_status": "source_supported",
+              "source_refs": [
+                "bts.jp.depot"
+              ]
+            },
+            "locales": {
+              "ja": {
+                "container": "cri-acb+awb",
+                "paths": [
+                  "DLC/LanguagePack/Audio/"
+                ]
+              }
+            }
+          }
+        },
+        "locales": {
+          "add": {
+            "subtitles": [
+              "ja"
+            ],
+            "text": [
+              "ja"
+            ],
+            "voice": [
+              "ja"
+            ]
+          },
+          "evidence": {
+            "source_refs": [
+              "bts.jp.store"
+            ]
+          }
+        },
+        "steam_app_id": 824500,
+        "type": "language_dlc"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "bts.jp.depot",
+          "bts.jp.store"
+        ]
+      },
+      "id": "japanese-language-pack"
+    },
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "addressing": "per_scene_Dialogue_and_J_Dialogue_ACB",
+            "evidence": {
+              "source_refs": [
+                "btsr.depot"
+              ]
+            },
+            "locales": {
+              "en": {
+                "filename": "Dialogue.acb"
+              },
+              "ja": {
+                "filename": "J_Dialogue.acb"
+              }
+            },
+            "paths": [
+              "Life is Strange - Before the Storm_Data/StreamingAssets/Audio/PC/"
+            ]
+          },
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "cri-usm",
+                "paths": [
+                  "Life is Strange - Before the Storm_Data/StreamingAssets/Video/PC/**/*.usm"
+                ]
+              }
+            ],
+            "evidence": {
+              "source_refs": [
+                "btsr.depot"
+              ]
+            }
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "source_refs": [
+              "btsr.depot"
+            ]
+          },
+          "version_markers": [
+            {
+              "evidence": {
+                "confidence": "documented_unverified",
+                "review_status": "source_supported",
+                "source_refs": [
+                  "btsr.store"
+                ]
+              },
+              "source": "steam_app_id",
+              "value": 1265930
+            }
+          ]
+        },
+        "includes": [
+          "farewell"
+        ],
+        "locales": {
+          "add": {
+            "subtitles": [
+              "es-419",
+              "ja",
+              "ru"
+            ],
+            "text": [
+              "es-419",
+              "ja",
+              "ru"
+            ],
+            "voice": [
+              "ja"
+            ]
+          },
+          "evidence": {
+            "source_refs": [
+              "btsr.store"
+            ]
+          }
+        },
+        "release_year": 2022
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "btsr.store",
+          "btsr.depot",
+          "btsr.tech",
+          "lis.remaster.announce"
+        ]
+      },
+      "id": "remastered-2022"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "bts.tech",
+        "bts.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "bts.depot",
+        "url": "https://steamdb.info/depot/554621/"
+      },
+      {
+        "ref": "bts.farewell",
+        "url": "https://steamdb.info/depot/763780/"
+      },
+      {
+        "ref": "bts.jp.depot",
+        "url": "https://steamdb.info/depot/824500/"
+      },
+      {
+        "ref": "bts.jp.store",
+        "url": "https://store.steampowered.com/app/824500/?cc=jp&l=english"
+      },
+      {
+        "ref": "bts.store",
+        "url": "https://store.steampowered.com/app/554620/?l=english"
+      },
+      {
+        "ref": "bts.tech",
+        "url": "https://steamdb.info/app/554620/info/#technologies"
+      },
+      {
+        "ref": "btsr.depot",
+        "url": "https://steamdb.info/depot/1265931/"
+      },
+      {
+        "ref": "btsr.store",
+        "url": "https://store.steampowered.com/app/1265930/?l=english"
+      },
+      {
+        "ref": "btsr.tech",
+        "url": "https://steamdb.info/app/1265930/info/#technologies"
+      },
+      {
+        "ref": "lis.remaster.announce",
+        "url": "https://press.na.square-enix.com/LIFE-IS-STRANGE-REMASTERED-COLLECTION-OUT-NOW"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:cri-adx2",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "bts.store"
+      ]
+    },
+    "german_voice": "none_listed",
+    "subtitles": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "pt-BR",
+      "zh-Hans"
+    ],
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "pt-BR",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "life-is-strange-before-the-storm-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bts.depot",
+      "url": "https://steamdb.info/depot/554621/"
+    },
+    {
+      "id": "bts.farewell",
+      "url": "https://steamdb.info/depot/763780/"
+    },
+    {
+      "id": "bts.jp.depot",
+      "url": "https://steamdb.info/depot/824500/"
+    },
+    {
+      "id": "bts.jp.store",
+      "url": "https://store.steampowered.com/app/824500/?cc=jp&l=english"
+    },
+    {
+      "id": "bts.store",
+      "url": "https://store.steampowered.com/app/554620/?l=english"
+    },
+    {
+      "id": "bts.tech",
+      "url": "https://steamdb.info/app/554620/info/#technologies"
+    },
+    {
+      "id": "btsr.depot",
+      "url": "https://steamdb.info/depot/1265931/"
+    },
+    {
+      "id": "btsr.store",
+      "url": "https://store.steampowered.com/app/1265930/?l=english"
+    },
+    {
+      "id": "btsr.tech",
+      "url": "https://steamdb.info/app/1265930/info/#technologies"
+    },
+    {
+      "id": "lis.remaster.announce",
+      "url": "https://press.na.square-enix.com/LIFE-IS-STRANGE-REMASTERED-COLLECTION-OUT-NOW"
+    }
+  ],
+  "title": {
+    "display_name": "Life is Strange: Before the Storm",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "bts.store"
+      ]
+    },
+    "game_id": "life-is-strange-before-the-storm",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

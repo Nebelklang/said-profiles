@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "fantasy-finds-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3592600",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-fantasy-finds-steam-3592600",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "fantasy-finds"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3592600/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-fantasy-finds-steam-3592600",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fantasy-finds-fact-staff",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fantasy-finds"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3592600/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "staff",
+        "type": "term"
+      },
+      "text_en": "The museum recruits fantasy specialists from four adventuring classes."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fantasy-finds-fact-items",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "fantasy-finds"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3592600/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "items",
+        "type": "term"
+      },
+      "text_en": "Magical equipment can be worn on expeditions or displayed in the museum."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "fantasy-finds",
+    "level": "work",
+    "parents": [
+      "fantasy-finds-setting",
+      "fantasy-finds-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3592600/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "fantasy-finds-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "fantasy-finds-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3592600/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Two Point Museum: Fantasy Finds (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "two-point-museum",
+    "franchises": [
+      "two-point"
+    ],
+    "id": "fantasy-finds",
+    "lines": [
+      "fantasy-finds-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3592600/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3592600/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Two Point Museum: Fantasy Finds",
+    "year": 2025
+  }
+}

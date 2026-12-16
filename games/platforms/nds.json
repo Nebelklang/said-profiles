@@ -1,0 +1,178 @@
+{
+  "assets": {
+    "archives": {
+      "containers": [
+        {
+          "addressing": [
+            "file_id",
+            "optional_fnt_path"
+          ],
+          "evidence": [
+            "nds-narc"
+          ],
+          "format": "narc",
+          "magic": "NARC",
+          "member_alignment_bytes": 4,
+          "sections": {
+            "file_allocation": "BTAF",
+            "file_data": "GMIF",
+            "file_names": "BTNF"
+          }
+        }
+      ]
+    },
+    "audio_voice": {
+      "containers": [
+        {
+          "addressing": "file_id",
+          "evidence": [
+            "nds-sdat"
+          ],
+          "format": "sdat",
+          "members_include": [
+            "SWAR",
+            "STRM"
+          ]
+        }
+      ]
+    },
+    "filesystem": {
+      "addressing": "fnt_path_to_file_id_to_fat_range",
+      "evidence": [
+        "nds-header",
+        "nds-rom"
+      ],
+      "format": "nitrofs"
+    },
+    "fonts": {
+      "containers": [
+        {
+          "evidence": [
+            "nintyfont"
+          ],
+          "format": "nftr"
+        }
+      ]
+    },
+    "rom_image": {
+      "containers": [
+        {
+          "evidence": [
+            "nds-header",
+            "nds-rom"
+          ],
+          "extension": ".nds",
+          "format": "nds-cartridge-rom",
+          "header_offsets": {
+            "arm7": "0x30",
+            "arm9": "0x20",
+            "fat": "0x48",
+            "fnt": "0x40"
+          }
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "additional_sections": [
+            "FLW1",
+            "FLI1"
+          ],
+          "base_format": "platform:gamecube#bmg",
+          "control_codepoint_hex": "1A",
+          "evidence": [
+            "nds-bmg"
+          ],
+          "format": "bmg"
+        }
+      ]
+    }
+  },
+  "display_name": "Nintendo DS",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "melonds",
+        "url": "https://github.com/melonDS-emu/melonDS/blob/master/src/frontend/qt_sdl/main.cpp"
+      },
+      {
+        "ref": "nds-bmg",
+        "url": "https://github.com/RoadrunnerWMC/ndspy/blob/master/ndspy/bmg.py"
+      },
+      {
+        "ref": "nds-header",
+        "url": "https://problemkaputt.de/gbatek.htm#dscartridgeheader"
+      },
+      {
+        "ref": "nds-narc",
+        "url": "https://github.com/RoadrunnerWMC/ndspy/blob/master/ndspy/narc.py"
+      },
+      {
+        "ref": "nds-rom",
+        "url": "https://ndspy.readthedocs.io/en/latest/api/rom.html"
+      },
+      {
+        "ref": "nds-sdat",
+        "url": "https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html"
+      },
+      {
+        "ref": "ndstool",
+        "url": "https://github.com/devkitPro/ndstool/blob/master/source/ndstool.cpp"
+      },
+      {
+        "ref": "nintyfont",
+        "url": "https://github.com/hadashisora/NintyFont"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "classification": "inference",
+    "emulator": "melonDS",
+    "evidence": [
+      "nds-rom",
+      "ndstool",
+      "melonds"
+    ],
+    "strategy": "offline_nitrofs_repack_then_load_rom"
+  },
+  "profile_id": "nds",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "melonds",
+      "url": "https://github.com/melonDS-emu/melonDS/blob/master/src/frontend/qt_sdl/main.cpp"
+    },
+    {
+      "id": "nds-bmg",
+      "url": "https://github.com/RoadrunnerWMC/ndspy/blob/master/ndspy/bmg.py"
+    },
+    {
+      "id": "nds-header",
+      "url": "https://problemkaputt.de/gbatek.htm#dscartridgeheader"
+    },
+    {
+      "id": "nds-narc",
+      "url": "https://github.com/RoadrunnerWMC/ndspy/blob/master/ndspy/narc.py"
+    },
+    {
+      "id": "nds-rom",
+      "url": "https://ndspy.readthedocs.io/en/latest/api/rom.html"
+    },
+    {
+      "id": "nds-sdat",
+      "url": "https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html"
+    },
+    {
+      "id": "ndstool",
+      "url": "https://github.com/devkitPro/ndstool/blob/master/source/ndstool.cpp"
+    },
+    {
+      "id": "nintyfont",
+      "url": "https://github.com/hadashisora/NintyFont"
+    }
+  ]
+}

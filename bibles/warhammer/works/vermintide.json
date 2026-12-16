@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-vermintide",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "source": {
+        "url": "https://store.steampowered.com/app/235540/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "vermintide",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:david-rintoul",
+      "evidence": "source_backed",
+      "id": "cast-bardin-goreksson-david-rintoul-en-vermintide",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "scope": {
+        "works": [
+          "vermintide"
+        ]
+      },
+      "source": {
+        "url": "https://www.mobygames.com/game/81175/warhammer-the-end-times-vermintide/credits/windows/?autoplatform=true"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:bardin-goreksson",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-vermin-ubersreik",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/235540/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:fantasy-ubersreik",
+        "label_en": "Ubersreik",
+        "type": "term"
+      },
+      "text_en": "The Skaven overrun Ubersreik during the End Times."
+    },
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 9181
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "scope": {
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "235540",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-vermintide-steam-235540",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "vermintide"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/235540/?cc=nl&l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-vermintide-steam-235540",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "work-vermintide",
+    "level": "work",
+    "parents": [
+      "continuity-vermintide-end-times",
+      "line-vermintide"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "work": "vermintide"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "vermintide-end-times"
+    ],
+    "editions": [
+      {
+        "edition_kind": "edition",
+        "evidence": "source_backed",
+        "id": "edition-vermintide-collectors",
+        "platform": "Windows",
+        "source": {
+          "url": "https://store.steampowered.com/app/235540/?l=german"
+        },
+        "status": "confirmed",
+        "title_en": "Collector's Edition"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "warhammer"
+    ],
+    "id": "vermintide",
+    "lines": [
+      "vermintide"
+    ],
+    "medium": "game",
+    "release_date": "2015-10-23",
+    "release_order": 9,
+    "source": {
+      "url": "https://store.steampowered.com/app/235540/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Warhammer: End Times - Vermintide",
+    "year": 2015
+  }
+}

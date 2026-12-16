@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "evil-within-2-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "601430",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-evil-within-2-steam-601430",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "evil-within-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/601430/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-evil-within-2-steam-601430",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-within-2-fact-lily",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-within-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/601430/TheEvilWithin2/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lily",
+        "type": "term"
+      },
+      "text_en": "Lily is Sebastian Castellanos’s daughter."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-within-2-fact-stem",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-within-2"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/The-Evil-Within-2/C40860J5R2MP"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "stem",
+        "type": "term"
+      },
+      "text_en": "Sebastian returns to STEM when he learns he might save the daughter he believed dead."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "evil-within-2",
+    "level": "work",
+    "parents": [
+      "evil-within-2-setting",
+      "evil-within-2-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/601430/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "evil-within-2-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "evil-within-2-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/601430/"
+        },
+        "status": "confirmed",
+        "title_en": "The Evil Within 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "evil-within"
+    ],
+    "id": "evil-within-2",
+    "lines": [
+      "evil-within-2-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/601430/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/601430/"
+    },
+    "status": "confirmed",
+    "title_en": "The Evil Within 2",
+    "year": 2017
+  }
+}

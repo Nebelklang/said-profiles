@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "en"
+        ],
+        "namespace": "language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/openai/whisper-medium.en"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "value": 769
+      },
+      "id": "params-m",
+      "source": [
+        {
+          "url": "https://pypi.org/project/openai-whisper/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "LibriSpeech test",
+        "decoding": "beam_with_temperature_fallback",
+        "language": "en",
+        "metric": "wer_pct",
+        "values": {
+          "test-clean": 3,
+          "test-other": 5.7
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://cdn.openai.com/papers/whisper.pdf"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "whisper-medium-en",
+  "schema": "said.model.registry.v1"
+}

@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "striker-momoshiki-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3601250",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-striker-momoshiki-steam-3601250",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "striker-momoshiki"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3601250/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-striker-momoshiki-steam-3601250",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "striker-momoshiki-fact-training",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "striker-momoshiki"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3601250/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "training",
+        "type": "term"
+      },
+      "text_en": "Momoshiki teaches ranged skills including Inukai Takeruno Mikoto."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "striker-momoshiki",
+    "level": "work",
+    "parents": [
+      "striker-momoshiki-setting",
+      "striker-momoshiki-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3601250/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "striker-momoshiki-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "striker-momoshiki-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3601250/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NTBSS: Master Character Training Pack - Momoshiki Otsutsuki (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "shinobi-striker",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "striker-momoshiki",
+    "lines": [
+      "striker-momoshiki-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3601250/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3601250/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NTBSS: Master Character Training Pack - Momoshiki Otsutsuki",
+    "year": 2025
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "foxVoice",
+          "foxSpeech",
+          "steam-mgs"
+        ]
+      },
+      "observed_containers": [
+        "Fox SBP with Wwise media"
+      ],
+      "sample_bank": {
+        "archive": "chunk0.dat",
+        "virtual_path": "Assets/tpp/sound/asset/vox_sna.sbp"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Fox SUBP",
+          "resolver": "SubtitlesPackage dataset in a peer FPKD, with package or streamed path resolution",
+          "virtual_paths": [
+            "Assets/tpp/ui/Subtitles/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "foxLoc"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Fox LNG/LNG2",
+          "paths": [
+            "chunk0.dat"
+          ],
+          "virtual_paths": [
+            "Assets/tpp/pack/ui/lang/lang_default_data_<language>.fpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "foxLang",
+          "foxLoc"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "finding_refs": [
+        "fox-fsm-cutscene"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-mgs",
+        "foxEng",
+        "foxLang"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "mgsvtpp.exe",
+      "chunk0.dat"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "287700"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Bundle containing the separately profiled Ground Zeroes and The Phantom Pain commercial games."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-mgs",
+          "foxGZ"
+        ]
+      },
+      "id": "definitive-experience",
+      "related_title_id": "metal-gear-solid-v-ground-zeroes"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "foxEng",
+        "foxFormats"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/287700/?l=english"
+      },
+      {
+        "url": "https://mgsvmoddingwiki.github.io/Fox/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/File_Formats/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/Lang_Files/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/Localization/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/How_To_Find_%26_Change_Audio_Files/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/SPCH/"
+      },
+      {
+        "url": "https://mgsvmodding.wiki/FSM/"
+      },
+      {
+        "url": "https://www.konami.com/mg/mgs5/gz/jp/products/steam.php"
+      },
+      {
+        "url": "https://eu-support.konami.com/hc/en-gb/articles/9669826055191-Metal-Gear-Solid-V-Starting-the-Game-Main-Menu"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:fox-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "foxLoc"
+        ]
+      },
+      "id": "existing-locale-slots",
+      "severity": "medium",
+      "summary": "The localization project documents existing language slots and executable-bound language pieces."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-mgs"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "ja",
+      "pt-BR",
+      "ru",
+      "es-419"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "ja",
+      "pt-BR",
+      "ru",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "foxTPP",
+        "steam-mgs"
+      ]
+    },
+    "scope": "offline localization structure only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "metal-gear-solid-v-the-phantom-pain-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "foxEng",
+      "url": "https://mgsvmoddingwiki.github.io/Fox/"
+    },
+    {
+      "id": "foxFSM",
+      "url": "https://mgsvmodding.wiki/FSM/"
+    },
+    {
+      "id": "foxFormats",
+      "url": "https://mgsvmodding.wiki/File_Formats/"
+    },
+    {
+      "id": "foxGZ",
+      "url": "https://www.konami.com/mg/mgs5/gz/jp/products/steam.php"
+    },
+    {
+      "id": "foxLang",
+      "url": "https://mgsvmodding.wiki/Lang_Files/"
+    },
+    {
+      "id": "foxLoc",
+      "url": "https://mgsvmodding.wiki/Localization/"
+    },
+    {
+      "id": "foxSpeech",
+      "url": "https://mgsvmodding.wiki/SPCH/"
+    },
+    {
+      "id": "foxTPP",
+      "url": "https://eu-support.konami.com/hc/en-gb/articles/9669826055191-Metal-Gear-Solid-V-Starting-the-Game-Main-Menu"
+    },
+    {
+      "id": "foxVoice",
+      "url": "https://mgsvmodding.wiki/How_To_Find_%26_Change_Audio_Files/"
+    },
+    {
+      "id": "steam-mgs",
+      "url": "https://store.steampowered.com/app/287700/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Metal Gear Solid V: The Phantom Pain",
+    "game_id": "metal-gear-solid-v-the-phantom-pain",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

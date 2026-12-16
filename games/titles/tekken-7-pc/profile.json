@@ -1,0 +1,290 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Character fight soundbank plus media ID.",
+      "bank_name_pattern": "AkBankVoice???.bnk",
+      "container": "wwise-bnk-wem",
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "tk-banks",
+          "tk-voices"
+        ]
+      },
+      "note": "Character banks cover match voices. AkBankBattle.bnk carries announcer and other shared sounds.",
+      "path_scope": "mounted_archive",
+      "paths": [
+        "TekkenGame/Content/WwiseAudio/Windows/"
+      ]
+    },
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "note": "Story and gallery USM families. Track languages and external audio binding are unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "TekkenGame/Content/Movies/Story/",
+            "TekkenGame/Content/Movies/Gallery/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "tk-depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tk-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "TekkenGame/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "tk-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "389730"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "tk-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "389731"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://tekkenmods.com/article/2"
+      },
+      {
+        "url": "https://steamdb.info/depot/389731/"
+      },
+      {
+        "url": "https://www.unrealengine.com/developer-interviews/bandai-namco-goes-for-the-ko-with-unreal-engine-4-in-tekken-7"
+      },
+      {
+        "url": "https://www.pcgamingwiki.com/wiki/Tekken_7"
+      },
+      {
+        "url": "https://store.steampowered.com/app/389730/?l=english"
+      },
+      {
+        "url": "https://tekkenmods.com/mod/7566/tekken-7-voice-editor-v1-0-6"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "tk-language",
+          "tk-banks",
+          "tk-steam"
+        ]
+      },
+      "id": "character-voice-language",
+      "severity": "medium",
+      "summary": "Individual characters have their own spoken languages. The Steam full-audio list alone cannot classify their banks."
+    }
+  ],
+  "language_switching": null,
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tk-steam"
+      ]
+    },
+    "note": "The full-audio column lists English. The game also contains multilingual character performances and that column is not an inventory of them.",
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hant"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ],
+    "voice_basis": "steam_full_audio"
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "tk-steam"
+      ]
+    },
+    "non_destructive": null,
+    "reason": "The Steam title supports online PvP.",
+    "scope": "offline_localization_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "tekken-7-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Tekken 7",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "tk-steam",
+        "tk-engine"
+      ]
+    },
+    "game_id": "tekken-7",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

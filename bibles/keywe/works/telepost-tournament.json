@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "telepost-tournament-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1873760",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-telepost-tournament-steam-1873760",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "telepost-tournament"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1873760/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-telepost-tournament-steam-1873760",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "telepost-tournament-fact-title",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "telepost-tournament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1873760/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "title",
+        "type": "term"
+      },
+      "text_en": "The tournament requires the base game KeyWe."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "telepost-tournament-fact-rank",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "telepost-tournament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1873760/keywe?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rank",
+        "type": "term"
+      },
+      "text_en": "Jeff and Debra enter the annual tournament to qualify for promotion."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "telepost-tournament-fact-team",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "telepost-tournament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1873760/keywe?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "team",
+        "type": "term"
+      },
+      "text_en": "Zoey, Buck and the cassowaries offer encouragement and challenges."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "telepost-tournament",
+    "level": "work",
+    "parents": [
+      "telepost-tournament-setting",
+      "telepost-tournament-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1873760/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "telepost-tournament-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "telepost-tournament-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1873760/"
+        },
+        "status": "confirmed",
+        "title_en": "KeyWe - The 100th Grand Ol' Telepost Tournament (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "keywe"
+    ],
+    "id": "telepost-tournament",
+    "lines": [
+      "telepost-tournament-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1873760/"
+        }
+      }
+    ],
+    "parent_work": "keywe",
+    "source": {
+      "url": "https://store.steampowered.com/app/1873760/"
+    },
+    "status": "confirmed",
+    "title_en": "KeyWe - The 100th Grand Ol' Telepost Tournament",
+    "work_type": "dlc_maps",
+    "year": 2022
+  }
+}

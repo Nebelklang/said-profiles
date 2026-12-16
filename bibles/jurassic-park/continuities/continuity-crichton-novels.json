@@ -1,0 +1,75 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-malcolm-novel-fate",
+      "predicate": "reported_fate",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "tlw-novel"
+      },
+      "source": {
+        "ref": "S030",
+        "url": "https://michaelcrichton.com/works/the-lost-world/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:ian-malcolm",
+        "type": "character"
+      },
+      "type": "sequel_revision",
+      "variants": [
+        {
+          "evidence": "source_backed",
+          "revealed_in": {
+            "work": "jp-novel"
+          },
+          "scope": {
+            "works": [
+              "jp-novel"
+            ]
+          },
+          "source": {
+            "ref": "S134",
+            "url": "https://www.syfy.com/syfy-wire/the-lost-world-jurassic-park-movie-changes-from-the-novel"
+          },
+          "status": "candidate",
+          "value": "death_reported"
+        },
+        {
+          "evidence": "source_backed",
+          "revealed_in": {
+            "work": "tlw-novel"
+          },
+          "scope": {
+            "works": [
+              "tlw-novel"
+            ]
+          },
+          "source": {
+            "ref": "S030",
+            "url": "https://michaelcrichton.com/works/the-lost-world/"
+          },
+          "status": "confirmed",
+          "value": "alive"
+        }
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "continuity-crichton-novels",
+    "label_en": "Michael Crichton novels",
+    "level": "continuity",
+    "parents": [
+      "jurassic-park"
+    ],
+    "revision": 1,
+    "source": {
+      "ref": "S027",
+      "url": "https://michaelcrichton.com/work/books/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

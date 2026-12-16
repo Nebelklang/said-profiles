@@ -1,0 +1,62 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "-",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "allowed": false,
+          "work_titles_style": "quotes"
+        },
+        "language": "Kannada",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "max_chars_per_line": 42,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "numerals_from": 11,
+          "sentence_initial": "spell_out_where_applicable",
+          "spell_out_range": [
+            1,
+            10
+          ]
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "single_straight",
+          "outer": "double_straight"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "both": {
+              "adult": 22,
+              "children": 18
+            }
+          }
+        },
+        "sdh": {
+          "dub_basis": "dub_audio_or_script",
+          "label_case": "lowercase_except_proper_nouns",
+          "label_delimiter": "square_brackets",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "plot_significant_sound": "caption_unless_clear_from_visuals",
+          "speaker_id_with_dialogue": "same_line_preferred"
+        }
+      },
+      "id": "kn",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/4482685308819-Kannada-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "kn",
+  "schema": "said.locale.research.v1"
+}

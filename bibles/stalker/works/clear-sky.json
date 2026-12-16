@@ -1,0 +1,901 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "term-limansk",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://cs.stalker-game.com/mainlink/en/?item=47&page=news"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:limansk",
+        "label_en": "Limansk",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-faction-wars",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.stalker-game.com/en/?page=gameplay"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:faction-wars",
+        "label_en": "Faction Wars",
+        "type": "system"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-scar",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "clear-sky",
+          "heart-of-chornobyl"
+        ]
+      },
+      "source": {
+        "url": "https://www.stalker-game.com/en/?page=gameplay"
+      },
+      "sources": [
+        {
+          "url": "https://www.stalker2.com/news/scar-trailer"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:scar",
+        "label_en": "Scar",
+        "type": "character"
+      },
+      "text_en": "Mercenary and prequel protagonist who survives an emission."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-lebedev",
+      "kind": "character",
+      "source": {
+        "url": "https://stalker.fandom.com/wiki/S.T.A.L.K.E.R.%3A_Clear_Sky"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lebedev",
+        "label_en": "Lebedev",
+        "type": "character"
+      },
+      "text_en": "Leader of Clear Sky."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-forester",
+      "kind": "character",
+      "source": {
+        "url": "https://stalker.fandom.com/wiki/S.T.A.L.K.E.R.%3A_Clear_Sky"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:forester",
+        "label_en": "Forester",
+        "type": "character"
+      },
+      "text_en": "Longtime Zone resident in the Red Forest."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-sakharov",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "clear-sky",
+          "shadow-of-chernobyl"
+        ]
+      },
+      "source": {
+        "url": "https://stalker.fandom.com/wiki/S.T.A.L.K.E.R.%3A_Clear_Sky"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:sakharov",
+        "label_en": "Professor Sakharov",
+        "type": "character"
+      },
+      "text_en": "Zone researcher."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "belief-lebedev-emissions",
+      "kind": "character_belief",
+      "preserve_ambiguity": true,
+      "source": {
+        "url": "https://stalker.fandom.com/wiki/S.T.A.L.K.E.R.%3A_Clear_Sky"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:lebedev",
+        "type": "character"
+      },
+      "text_en": "Lebedev believes reaching the Zone's center is provoking the stronger emissions."
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-scar-survival",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "heart-of-chornobyl"
+      },
+      "source": {
+        "url": "https://www.stalker2.com/news/scar-trailer"
+      },
+      "sources": [
+        {
+          "url": "https://stalker.fandom.com/wiki/S.T.A.L.K.E.R.%3A_Clear_Sky"
+        },
+        {
+          "url": "https://stalker.fandom.com/wiki/Clear_Sky"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:scar-survival",
+        "type": "conflict"
+      },
+      "text_en": "The prequel leaves Scar's immediate fate ambiguous. His return establishes survival by the sequel, with the transition left open here."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-neil-kaplan",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-neil-kaplan",
+        "label_en": "Neil Kaplan",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-steve-blum",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-steve-blum",
+        "label_en": "Steve Blum",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-jim-ward",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-jim-ward",
+        "label_en": "Jim Ward",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-anthony-pulcini",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-anthony-pulcini",
+        "label_en": "Anthony Pulcini",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-james-horan",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-james-horan",
+        "label_en": "James Horan",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-david-agranov",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-david-agranov",
+        "label_en": "David Agranov",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-robin-atkin-downes",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-robin-atkin-downes",
+        "label_en": "Robin Atkin Downes",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-philip-proctor",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-philip-proctor",
+        "label_en": "Philip Proctor",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-stephen-stanton",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-stephen-stanton",
+        "label_en": "Stephen Stanton",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-keith-szarabajka",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-keith-szarabajka",
+        "label_en": "Keith Szarabajka",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-jennifer-hale",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-jennifer-hale",
+        "label_en": "Jennifer Hale",
+        "type": "actor"
+      }
+    },
+    {
+      "actor_ids": [
+        "actor-neil-kaplan",
+        "actor-steve-blum",
+        "actor-jim-ward",
+        "actor-anthony-pulcini",
+        "actor-james-horan",
+        "actor-david-agranov",
+        "actor-robin-atkin-downes",
+        "actor-philip-proctor",
+        "actor-stephen-stanton",
+        "actor-j-grant-albrecht",
+        "actor-keith-szarabajka",
+        "actor-yuri-lowenthal",
+        "actor-jennifer-hale"
+      ],
+      "credit_kind": "ensemble",
+      "evidence": "source_backed",
+      "id": "cast-cs-en-ensemble",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-l10n",
+      "scope": {
+        "editions": [
+          "clear-sky-pc-original"
+        ]
+      },
+      "source": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:clear-sky",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-achim-barrenstein",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-achim-barrenstein",
+        "label_en": "Achim Barrenstein",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-nick-benjamin",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-nick-benjamin",
+        "label_en": "Nick Benjamin",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-michael-betz",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-michael-betz",
+        "label_en": "Michael Betz",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-erik-borner",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-erik-borner",
+        "label_en": "Erik Borner",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-stefan-evertz",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-stefan-evertz",
+        "label_en": "Stefan Evertz",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-susanne-hauf",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-susanne-hauf",
+        "label_en": "Susanne Hauf",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-helge-heynold",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-helge-heynold",
+        "label_en": "Helge Heynold",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-wolff-von-lindenau",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-wolff-von-lindenau",
+        "label_en": "Wolff von Lindenau",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-martin-schafer",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-martin-schafer",
+        "label_en": "Martin Schäfer",
+        "type": "actor"
+      }
+    },
+    {
+      "actor_ids": [
+        "actor-achim-barrenstein",
+        "actor-nick-benjamin",
+        "actor-michael-betz",
+        "actor-erik-borner",
+        "actor-stefan-evertz",
+        "actor-susanne-hauf",
+        "actor-helge-heynold",
+        "actor-wolff-von-lindenau",
+        "actor-martin-schafer",
+        "actor-andreas-grober",
+        "actor-ozgur-karadeniz",
+        "actor-gero-wachholz"
+      ],
+      "credit_kind": "ensemble",
+      "evidence": "source_backed",
+      "id": "cast-cs-de-ensemble",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "editions": [
+          "clear-sky-pc-original"
+        ]
+      },
+      "source": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "sources": [
+        {
+          "url": "https://www.mobygames.com/game/242030/stalker-clear-sky-enhanced-edition/credits/windows/"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "work:clear-sky",
+        "type": "work"
+      }
+    },
+    {
+      "distribution": "Steam",
+      "evidence": "source_backed",
+      "id": "voice-edition-cs-pc",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": [
+          "interface",
+          "full_audio_listed"
+        ],
+        "en": [
+          "interface",
+          "full_audio_listed"
+        ]
+      },
+      "scope": {
+        "editions": [
+          "clear-sky-pc-original"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/20510/?l=german"
+      },
+      "sources": [
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "clear-sky-pc-original",
+        "type": "edition"
+      },
+      "text_en": "Store flag. Spoken scene coverage remains open."
+    },
+    {
+      "distribution": "Steam",
+      "evidence": "source_backed",
+      "id": "voice-edition-cs-ee",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": [
+          "interface",
+          "full_audio_listed",
+          "subtitles"
+        ],
+        "en": [
+          "interface",
+          "full_audio_listed",
+          "subtitles"
+        ],
+        "ja-JP": [
+          "interface",
+          "subtitles"
+        ]
+      },
+      "scope": {
+        "editions": [
+          "clear-sky-enhanced-2025"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2427420/stalker_clear_sky_enhanced_edition?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "clear-sky-enhanced-2025",
+        "type": "edition"
+      }
+    },
+    {
+      "channel": "game_dialogue",
+      "evidence": "source_backed",
+      "id": "recording-cs-en",
+      "kind": "recording_channel",
+      "locale": "en",
+      "scope": {
+        "editions": [
+          "clear-sky-pc-original"
+        ]
+      },
+      "source": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "studio": "VoiceWorks Productions, Inc.",
+      "subject": {
+        "id": "work:clear-sky",
+        "type": "work"
+      }
+    },
+    {
+      "channel": "game_dialogue",
+      "evidence": "source_backed",
+      "id": "recording-cs-de",
+      "kind": "recording_channel",
+      "locale": "de-DE",
+      "localization_studio": "Studio Umlaut",
+      "scope": {
+        "editions": [
+          "clear-sky-pc-original"
+        ]
+      },
+      "source": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "studio": "MSM GmbH",
+      "subject": {
+        "id": "work:clear-sky",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-andreas-grober",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-andreas-grober",
+        "label_en": "Andreas Gröber",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-ozgur-karadeniz",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-ozgur-karadeniz",
+        "label_en": "Özgür Karadeniz",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-gero-wachholz",
+      "kind": "actor",
+      "source": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor-gero-wachholz",
+        "label_en": "Gero Wachholz",
+        "type": "actor"
+      }
+    },
+    {
+      "actor_ids": [
+        "actor-j-grant-albrecht"
+      ],
+      "credit_kind": "voice_cast",
+      "evidence": "source_backed",
+      "id": "cast-cs-en-sidorovich",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-l10n",
+      "scope": {
+        "editions": [
+          "clear-sky-pc-original"
+        ]
+      },
+      "source": {
+        "url": "https://www.imdb.com/title/tt1243616/fullcredits/"
+      },
+      "sources": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20510/manuals/manual_english.pdf?t=1747756044#page=14"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:sidorovich",
+        "type": "character"
+      }
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "clear-sky-enhanced-2025",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2427420",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-de-clear-sky-steam-2427420",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "editions": [
+          "clear-sky-enhanced-2025"
+        ],
+        "works": [
+          "clear-sky"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2427420/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-de-clear-sky-steam-2427420",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "clear-sky-enhanced-2025",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2427420",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-uk-clear-sky-steam-2427420",
+      "kind": "voice_edition",
+      "locale": "uk",
+      "localization_line": "uk:game-l10n",
+      "scope": {
+        "editions": [
+          "clear-sky-enhanced-2025"
+        ],
+        "works": [
+          "clear-sky"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2427420/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-uk-clear-sky-steam-2427420",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-clear-sky",
+    "level": "work",
+    "parents": [
+      "continuity-game-canon",
+      "line-mainline-games",
+      "line-legends-of-the-zone"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "work": "clear-sky"
+    },
+    "source": {
+      "url": "https://www.gog.com/de/game/stalker_clear_sky"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "game-canon": {
+        "evidence": "source_backed",
+        "order": 1,
+        "source": {
+          "url": "https://cs.stalker-game.com/mainlink/en/?item=47&page=news"
+        },
+        "status": "confirmed",
+        "year": 2011
+      }
+    },
+    "continuities": [
+      "game-canon"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "clear-sky-pc-original",
+        "kind": "original",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/stalker_clear_sky"
+        },
+        "status": "confirmed",
+        "year": 2008
+      },
+      {
+        "collection": "Legends of the Zone Trilogy",
+        "evidence": "source_backed",
+        "id": "clear-sky-console-2024",
+        "kind": "port",
+        "label_en": "S.T.A.L.K.E.R.: Clear Sky",
+        "platforms": [
+          "Xbox One",
+          "PlayStation 4"
+        ],
+        "source": {
+          "url": "https://news.xbox.com/en-us/2024/03/06/xbox-partner-preview-stalker-trilogy/"
+        },
+        "sources": [
+          {
+            "url": "https://store.playstation.com/en-us/product/UB0046-PPSA24602_00-0388055963388374/"
+          },
+          {
+            "url": "https://www.stalker-game.com/en/?page=gameplay"
+          }
+        ],
+        "status": "confirmed",
+        "year": 2024
+      },
+      {
+        "collection": "Legends of the Zone Trilogy",
+        "evidence": "source_backed",
+        "id": "clear-sky-switch-2024",
+        "kind": "port",
+        "label_en": "S.T.A.L.K.E.R.: Clear Sky",
+        "platforms": [
+          "Nintendo Switch"
+        ],
+        "source": {
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/S-T-A-L-K-E-R-Legends-of-the-Zone-Trilogy-2688994.html"
+        },
+        "status": "confirmed",
+        "year": 2024
+      },
+      {
+        "evidence": "source_backed",
+        "id": "clear-sky-enhanced-2025",
+        "kind": "remaster",
+        "label_en": "S.T.A.L.K.E.R.: Clear Sky - Enhanced Edition",
+        "platforms": [
+          "Windows",
+          "Xbox Series X|S",
+          "PlayStation 5"
+        ],
+        "release_date": "2025-05-20",
+        "source": {
+          "url": "https://store.steampowered.com/app/2427420/stalker_clear_sky_enhanced_edition?l=german"
+        },
+        "sources": [
+          {
+            "url": "https://support.stalker-game.com/en-US/kb/article/116/faq-stalker-legends-of-the-zone-enhanced-edition"
+          },
+          {
+            "url": "https://store.playstation.com/en-us/product/UB0046-PPSA24602_00-0388055963388374/"
+          }
+        ],
+        "status": "confirmed",
+        "year": 2025
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "stalker"
+    ],
+    "id": "clear-sky",
+    "lines": [
+      "mainline-games",
+      "legends-of-the-zone"
+    ],
+    "medium": "game",
+    "release_order": 3,
+    "source": {
+      "url": "https://www.gog.com/de/game/stalker_clear_sky"
+    },
+    "status": "confirmed",
+    "title_en": "S.T.A.L.K.E.R.: Clear Sky",
+    "year": 2008
+  }
+}

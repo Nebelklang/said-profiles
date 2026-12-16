@@ -1,0 +1,206 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sixty-three-days-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2202120",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sixty-three-days-steam-2202120",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sixty-three-days"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2202120/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sixty-three-days-steam-2202120",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sixty-three-days-fact-generation",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sixty-three-days"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2202120/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "generation",
+        "type": "term"
+      },
+      "text_en": "The narrator belongs to the first generation born in a free Poland after 123 years of foreign rule."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sixty-three-days-fact-city",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sixty-three-days"
+        ]
+      },
+      "source": {
+        "url": "https://destructivecreations.com/games/63-days"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "city",
+        "type": "term"
+      },
+      "text_en": "Young residents try to free Warsaw during a sixty-three-day uprising."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sixty-three-days-fact-solidarity",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sixty-three-days"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2202120/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "solidarity",
+        "type": "term"
+      },
+      "text_en": "The group compares its solidarity to that of siblings."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "sixty-three-days-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "63_days",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sixty-three-days-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sixty-three-days"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/63_days"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sixty-three-days-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sixty-three-days",
+    "level": "work",
+    "parents": [
+      "sixty-three-days-setting",
+      "sixty-three-days-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2202120/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sixty-three-days-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sixty-three-days-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2202120/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "63 Days (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "sixty-three-days-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/63_days"
+        },
+        "status": "confirmed",
+        "title_en": "63 Days (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sixty-three-days"
+    ],
+    "id": "sixty-three-days",
+    "lines": [
+      "sixty-three-days-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2202120/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2202120/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "63 Days",
+    "year": 2024
+  }
+}

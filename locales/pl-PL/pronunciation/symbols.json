@@ -1,0 +1,424 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "prose_conjunction",
+        "examples": [
+          {
+            "spoken": "audio i wideo",
+            "written": "audio & wideo"
+          }
+        ],
+        "rule": "Speak the conjunction in prose; use the registered alias for a name.",
+        "spoken": "i",
+        "written": "&"
+      },
+      "id": "pl-sym-ampersand-conjunction",
+      "source": {
+        "url": "https://zpe.gov.pl/a/odmiana-liczebnika-i-zaimka/DlpSOS6eM"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "verbatim",
+        "examples": [
+          {
+            "spoken": "ampersand",
+            "written": "&"
+          }
+        ],
+        "rule": "Name the glyph in technical readout.",
+        "spoken": "ampersand",
+        "written": "&"
+      },
+      "id": "pl-sym-ampersand-literal",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "email_address",
+        "examples": [
+          {
+            "spoken": "ola małpa host kropka test",
+            "written": "ola@host.test"
+          }
+        ],
+        "rule": "Speak the address separator; read DNS dots in exact readout.",
+        "spoken": "małpa",
+        "written": "@"
+      },
+      "id": "pl-sym-at-email",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/31504/malpa/4472719/znak"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "social_handle",
+        "examples": [
+          {
+            "spoken": "małpa ola",
+            "written": "@ola"
+          }
+        ],
+        "rule": "Name the leading glyph only in handle dictation.",
+        "spoken": "małpa",
+        "written": "@"
+      },
+      "id": "pl-sym-at-handle",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/31504/malpa/4472719/znak"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "social_hashtag",
+        "examples": [
+          {
+            "spoken": "hasztag nagranie",
+            "written": "#nagranie"
+          }
+        ],
+        "spoken": "hasztag",
+        "written": "#"
+      },
+      "id": "pl-sym-hash-tag",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/86506/hasztag"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "enumerator",
+        "examples": [
+          {
+            "spoken": "numer cztery",
+            "written": "#4"
+          }
+        ],
+        "spoken": "numer",
+        "written": "#"
+      },
+      "id": "pl-sym-hash-number",
+      "source": {
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "verbatim",
+        "examples": [
+          {
+            "spoken": "kratka",
+            "written": "#"
+          }
+        ],
+        "rule": "Name the key or glyph.",
+        "spoken": "kratka",
+        "written": "#"
+      },
+      "id": "pl-sym-hash-literal",
+      "source": {
+        "url": "https://support.microsoft.com/pl-pl/accessibility/windows/keyboard-shortcuts-in-windows"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "percentage",
+        "examples": [
+          {
+            "spoken": "sześć procent",
+            "written": "6%"
+          }
+        ],
+        "rule": "Delegate to the percentage rule.",
+        "written": "%"
+      },
+      "id": "pl-sym-percent",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/8810/procent/4622874/calosci"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "math_or_signed_modifier",
+        "examples": [
+          {
+            "spoken": "dwa plus trzy",
+            "written": "2+3"
+          },
+          {
+            "spoken": "plus trzy do ataku",
+            "written": "+3 do ataku"
+          }
+        ],
+        "rule": "Read arithmetic or a signed modifier.",
+        "spoken": "plus",
+        "written": "+"
+      },
+      "id": "pl-sym-plus-math",
+      "source": {
+        "url": "https://zpe.gov.pl/a/obliczanie-wartosci-wyrazen-arytmetycznych/DkekPwnIe"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "key_chord",
+        "examples": [
+          {
+            "spoken": "alt plus ef cztery",
+            "written": "Alt+F4"
+          }
+        ],
+        "rule": "Read as a simultaneous key chord in instructional dialogue.",
+        "spoken": "plus",
+        "written": "+"
+      },
+      "id": "pl-sym-plus-key",
+      "source": {
+        "url": "https://support.microsoft.com/pl-pl/accessibility/windows/keyboard-shortcuts-in-windows"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "alternatives",
+        "examples": [
+          {
+            "spoken": "tak lub nie",
+            "written": "tak/nie"
+          }
+        ],
+        "rule": "Read as a conjunction when alternatives are explicit.",
+        "spoken": "lub",
+        "written": "/"
+      },
+      "id": "pl-sym-slash-or",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/76870/ukosnik"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "verbatim",
+        "examples": [
+          {
+            "spoken": "ukośnik",
+            "written": "/"
+          }
+        ],
+        "rule": "Name the glyph in path dictation.",
+        "spoken": "ukośnik",
+        "written": "/"
+      },
+      "id": "pl-sym-slash-literal",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/76870/ukosnik"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "quantity_rate",
+        "examples": [
+          {
+            "spoken": "kilometry na godzinę",
+            "written": "km/h"
+          }
+        ],
+        "rule": "Delegate a compound unit to number rules.",
+        "spoken": "na",
+        "written": "/"
+      },
+      "id": "pl-sym-slash-rate",
+      "source": {
+        "url": "https://www.gum.gov.pl/pl/wiedza/redefinicja-si/publikacje-o-si/tablice-z-ukladem-si/3269%2CNowe-tablice-z-ukladem-SI-po-redefinicji-juz-dostepne.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "math_division",
+        "examples": [
+          {
+            "spoken": "osiem podzielone przez dwa",
+            "written": "8/2"
+          }
+        ],
+        "spoken": "podzielone przez",
+        "written": "/"
+      },
+      "id": "pl-sym-slash-division",
+      "source": {
+        "url": "https://zpe.gov.pl/a/obliczanie-wartosci-wyrazen-arytmetycznych/DkekPwnIe"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "math_or_signed_modifier",
+        "examples": [
+          {
+            "spoken": "minus pięć",
+            "written": "−5"
+          },
+          {
+            "spoken": "osiem minus dwa",
+            "written": "8-2"
+          }
+        ],
+        "rule": "Maintain separate range and punctuation handling.",
+        "spoken": "minus",
+        "written": "− -"
+      },
+      "id": "pl-sym-minus",
+      "source": {
+        "url": "https://zpe.gov.pl/a/obliczanie-wartosci-wyrazen-arytmetycznych/DkekPwnIe"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "prose_punctuation",
+        "examples": [
+          {
+            "spoken": "Gotowe — ruszamy.",
+            "written": "Gotowe — ruszamy."
+          }
+        ],
+        "written": "– —"
+      },
+      "id": "pl-sym-dash-punctuation",
+      "source": {
+        "url": "https://zpe.gov.pl/watek/LPGbfKT7Mg/10/a/chytre-szyfry---w-kregu-skrotow-skrotowcow-i-emotikonow/D16mzmi00"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "verbatim",
+        "examples": [
+          {
+            "spoken": "a łącznik jeden",
+            "written": "A-1"
+          }
+        ],
+        "rule": "Name lexical and identifier hyphens in exact readout.",
+        "spoken": "łącznik",
+        "written": "-"
+      },
+      "id": "pl-sym-hyphen-literal",
+      "source": {
+        "url": "https://zpe.gov.pl/watek/LPGbfKT7Mg/10/a/chytre-szyfry---w-kregu-skrotow-skrotowcow-i-emotikonow/D16mzmi00"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "math_multiplication",
+        "examples": [
+          {
+            "spoken": "trzy razy cztery",
+            "written": "3×4"
+          }
+        ],
+        "rule": "Read mathematical multiplication.",
+        "spoken": "razy",
+        "written": "×"
+      },
+      "id": "pl-sym-times-math",
+      "source": {
+        "url": "https://zpe.gov.pl/a/obliczanie-wartosci-wyrazen-arytmetycznych/DkekPwnIe"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "screen_dimensions",
+        "examples": [
+          {
+            "spoken": "tysiąc dziewięćset dwadzieścia na tysiąc osiemdziesiąt",
+            "written": "1920×1080"
+          }
+        ],
+        "rule": "Read dimensions in width-to-height order.",
+        "spoken": "na",
+        "written": "×"
+      },
+      "id": "pl-sym-times-dimensions",
+      "source": {
+        "url": "https://www.gum.gov.pl/pl/wiedza/redefinicja-si/publikacje-o-si/tablice-z-ukladem-si/3269%2CNowe-tablice-z-ukladem-SI-po-redefinicji-juz-dostepne.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "game_multiplier",
+        "examples": [
+          {
+            "spoken": "dwa razy",
+            "written": "×2"
+          }
+        ],
+        "rule": "Read number first for a standalone multiplier badge.",
+        "spoken": "razy",
+        "written": "×"
+      },
+      "id": "pl-sym-times-multiplier",
+      "source": {
+        "url": "https://zpe.gov.pl/a/obliczanie-wartosci-wyrazen-arytmetycznych/DkekPwnIe"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "decoration",
+        "examples": [
+          {
+            "spoken": "Tak!",
+            "written": "Tak! 👍"
+          }
+        ],
+        "written": "<emoji>"
+      },
+      "id": "pl-sym-decorative-emoji",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "explicit_emoji_readout",
+        "examples": [
+          {
+            "spoken": "kciuk w górę",
+            "written": "👍"
+          }
+        ],
+        "rule": "Resolve the full sequence to its Polish CLDR short name; defer unsupported sequences.",
+        "written": "<emoji>"
+      },
+      "id": "pl-sym-meaningful-emoji",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/pl.html#22_Emoji"
+      }
+    }
+  ],
+  "id": "symbols",
+  "locale": "pl-PL",
+  "schema": "said.locale.pronunciation.v1"
+}

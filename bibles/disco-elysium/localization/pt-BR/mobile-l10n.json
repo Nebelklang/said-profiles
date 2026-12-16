@@ -1,0 +1,109 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-pt-mobile-cabinet",
+      "kind": "conflict",
+      "reason": "mobile_store_listing_vs_game_reference",
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=com.ZAUM.M0_stable"
+      },
+      "sources": [
+        {
+          "url": "https://discoelysium.wiki/pt-br/guias/regras-do-gabinete-de-reflex%C3%A3o"
+        }
+      ],
+      "status": "candidate",
+      "subjects": [
+        "loc-pt-mobile-thought-cabinet",
+        "loc-pt-game-thought-cabinet"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-pt-mobile-revachol",
+      "kind": "localization_decision",
+      "locale": "pt-BR",
+      "localization_line": "pt-BR:mobile-l10n",
+      "scope": {
+        "usage": "store_listing"
+      },
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=com.ZAUM.M0_stable"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place:revachol",
+        "type": "term"
+      },
+      "target": "Revachol"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-pt-mobile-thought-cabinet",
+      "kind": "localization_decision",
+      "locale": "pt-BR",
+      "localization_line": "pt-BR:mobile-l10n",
+      "overrides": [
+        {
+          "reason": "store_listing_policy",
+          "target_id": "loc-pt-game-thought-cabinet"
+        }
+      ],
+      "scope": {
+        "usage": "store_listing"
+      },
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=com.ZAUM.M0_stable"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mechanic:thought-cabinet",
+        "type": "term"
+      },
+      "target": "Armário de Pensamentos"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-pt-mobile-disco-elysium-android",
+      "kind": "localization_decision",
+      "locale": "pt-BR",
+      "localization_line": "pt-BR:mobile-l10n",
+      "scope": {
+        "usage": "store_listing"
+      },
+      "source": {
+        "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=com.ZAUM.M0_stable"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "disco-elysium-android",
+        "type": "work"
+      },
+      "target": "Disco Elysium"
+    }
+  ],
+  "layer": {
+    "id": "pt-BR:mobile-l10n",
+    "level": "localization_line",
+    "parents": [
+      "work-disco-elysium-android"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "pt-BR",
+      "localization_line": "pt-BR:mobile-l10n"
+    }
+  },
+  "localization_line": {
+    "evidence": "source_backed",
+    "mode": "text",
+    "source": {
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=com.ZAUM.M0_stable"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

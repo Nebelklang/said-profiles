@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "striker-jiraiya-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "4467460",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-striker-jiraiya-steam-4467460",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "striker-jiraiya"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/4467460/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-striker-jiraiya-steam-4467460",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "striker-jiraiya-fact-training",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "striker-jiraiya"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/4467460/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "training",
+        "type": "term"
+      },
+      "text_en": "The Sage Mode form of Jiraiya grants two defensive sage arts."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "striker-jiraiya",
+    "level": "work",
+    "parents": [
+      "striker-jiraiya-setting",
+      "striker-jiraiya-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/4467460/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "striker-jiraiya-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "striker-jiraiya-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/4467460/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NTBSS: Master Character Training Pack - Jiraiya (Sage Mode) (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "shinobi-striker",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "striker-jiraiya",
+    "lines": [
+      "striker-jiraiya-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/4467460/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/4467460/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NTBSS: Master Character Training Pack - Jiraiya (Sage Mode)",
+    "year": 2026
+  }
+}

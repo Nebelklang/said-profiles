@@ -1,0 +1,134 @@
+{
+  "build_identity": {
+    "version_markers": [
+      {
+        "source": "steam_appid",
+        "value": 1422450
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sections": {
+      "assets": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "deadlock-store"
+        ]
+      },
+      "locales.switching": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "locales.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "deadlock-store",
+          "steam-locales"
+        ]
+      },
+      "locales.voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "deadlock-store"
+        ]
+      },
+      "mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "deadlock-store"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "deadlock-store",
+          "s2-games"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "deadlock-store",
+        "url": "https://store.steampowered.com/app/1422450/Deadlock/?l=english"
+      },
+      {
+        "ref": "s2-games",
+        "url": "https://s2v.app/ValveResourceFormat/guides/finding-files.html"
+      },
+      {
+        "ref": "steam-locales",
+        "url": "https://partner.steamgames.com/doc/store/localization/languages"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source-2"
+  ],
+  "kind": "title",
+  "locales": {
+    "text": [
+      "cs",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "th",
+      "tr",
+      "uk",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "scope": "public_store_metadata",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "deadlock-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "deadlock-store",
+      "url": "https://store.steampowered.com/app/1422450/Deadlock/?l=english"
+    },
+    {
+      "id": "s2-games",
+      "url": "https://s2v.app/ValveResourceFormat/guides/finding-files.html"
+    },
+    {
+      "id": "steam-locales",
+      "url": "https://partner.steamgames.com/doc/store/localization/languages"
+    }
+  ],
+  "title": {
+    "display_name": "Deadlock",
+    "game_id": "deadlock",
+    "platforms": [
+      "pc-windows"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

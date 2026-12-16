@@ -1,0 +1,254 @@
+{
+  "assets": {
+    "audio_voice": {
+      "codec_evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "format_evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "locales": {
+        "de": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-201831"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/default/Localized/german/2_JurassicPark101_pc_localized_voice_german.ttarch",
+            "Pack/JP102/Localized/german/2_JurassicPark102_pc_localized_voice_german.ttarch",
+            "Pack/JP103/Localized/german/2_JurassicPark103_pc_localized_voice_german.ttarch",
+            "Pack/JP104/Localized/german/2_JurassicPark104_pc_localized_voice_german.ttarch"
+          ]
+        },
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-201831"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/default/2_JurassicPark101_english_pc_voice.ttarch",
+            "Pack/JP102/2_JurassicPark102_english_pc_voice.ttarch",
+            "Pack/JP103/2_JurassicPark103_english_pc_voice.ttarch",
+            "Pack/JP104/2_JurassicPark104_english_pc_voice.ttarch"
+          ]
+        }
+      },
+      "resource_format": "vox"
+    },
+    "lip_face_data": {
+      "de": {
+        "evidence": {
+          "classification": "inference",
+          "confidence": "documented_unverified",
+          "refs": [
+            "depot-201831"
+          ]
+        },
+        "format": "ttarch",
+        "paths": [
+          "Pack/default/Localized/german/3_JurassicPark101_pc_localized_chores_german.ttarch",
+          "Pack/JP102/Localized/german/3_JurassicPark102_pc_localized_chores_german.ttarch",
+          "Pack/JP103/Localized/german/3_JurassicPark103_pc_localized_chores_german.ttarch",
+          "Pack/JP104/Localized/german/3_JurassicPark104_pc_localized_chores_german.ttarch"
+        ]
+      }
+    },
+    "text": {
+      "locales": {
+        "de": {
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-201831"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/default/Localized/german/1_JurassicPark101_pc_localized_data_german.ttarch",
+            "Pack/JP102/Localized/german/1_JurassicPark102_pc_localized_data_german.ttarch",
+            "Pack/JP103/Localized/german/1_JurassicPark103_pc_localized_data_german.ttarch",
+            "Pack/JP104/Localized/german/1_JurassicPark104_pc_localized_data_german.ttarch"
+          ]
+        },
+        "en": {
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-201831"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/default/1_JurassicPark101_english_pc_data.ttarch",
+            "Pack/JP102/1_JurassicPark102_english_pc_data.ttarch",
+            "Pack/JP103/1_JurassicPark103_english_pc_data.ttarch",
+            "Pack/JP104/1_JurassicPark104_english_pc_data.ttarch"
+          ]
+        },
+        "fr": {
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-201831"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/default/Localized/french/1_JurassicPark101_pc_localized_data_french.ttarch",
+            "Pack/JP102/Localized/french/1_JurassicPark102_pc_localized_data_french.ttarch",
+            "Pack/JP103/Localized/french/1_JurassicPark103_pc_localized_data_french.ttarch",
+            "Pack/JP104/Localized/french/1_JurassicPark104_pc_localized_data_french.ttarch"
+          ]
+        }
+      }
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "JurassicPark100.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steamdb-201830",
+        "source": "steam-app",
+        "value": "201830"
+      },
+      {
+        "evidence": "depot-201831",
+        "source": "steam-windows-depot",
+        "value": "201831"
+      },
+      {
+        "evidence": "depot-201831",
+        "source": "steam-build",
+        "value": "25987"
+      },
+      {
+        "depot_id": 201831,
+        "evidence": "depot-201831",
+        "source": "steam-depot-manifest",
+        "value": "7870947293038820915"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-201830",
+        "depot-201831"
+      ]
+    },
+    "middleware": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "depots-201830"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-201831",
+        "url": "https://steamdb.info/depot/201831/"
+      },
+      {
+        "ref": "depots-201830",
+        "url": "https://steamdb.info/app/201830/depots/"
+      },
+      {
+        "ref": "jurassic-community-faq",
+        "url": "https://community.telltalegames.com/discussion/23142/jurassic-park-unofficial-faq-please-read-before-creating-threads"
+      },
+      {
+        "ref": "speech-extractor",
+        "url": "https://quickandeasysoftware.net/readmes/TelltaleSpeechExtractor.html"
+      },
+      {
+        "ref": "steamdb-201830",
+        "url": "https://steamdb.info/app/201830/info/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "refs": [
+          "steamdb-201830",
+          "depot-201831",
+          "jurassic-community-faq"
+        ]
+      },
+      "id": "french-dub-metadata-conflict",
+      "summary": "Steam metadata flags French full audio. The Windows manifest has French data and no French voice-labeled packs. The community FAQ reports French subtitles."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-201830",
+        "depot-201831",
+        "jurassic-community-faq"
+      ]
+    },
+    "german": "full",
+    "subtitles": "same_as_text",
+    "text": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "voice": [
+      "en",
+      "de"
+    ],
+    "voice_unknown": [
+      "fr"
+    ]
+  },
+  "profile_id": "jurassic-park-the-game-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Jurassic Park: The Game",
+    "game_id": "jurassic-park-the-game",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2011,
+    "stores": [
+      "steam"
+    ]
+  }
+}

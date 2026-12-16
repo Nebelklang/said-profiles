@@ -1,0 +1,53 @@
+{
+  "category": "media_container",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "matroska-ticks",
+        "scope": "Segment and track timestamp scales",
+        "sources": [
+          "https://www.rfc-editor.org/rfc/rfc9559.html"
+        ],
+        "value": {
+          "block_timestamp": "Signed offset relative to its cluster timestamp",
+          "default_timestamp_scale_ns": 1000000,
+          "default_track_scale": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "matroska-dub-copy",
+        "scope": "Audio replacement or addition",
+        "sources": [
+          "https://www.rfc-editor.org/rfc/rfc9559.html",
+          "https://ffmpeg.org/ffprobe.html"
+        ],
+        "value": {
+          "clock_conversion": "A destination clock must represent the preserved times exactly.",
+          "verify": [
+            "retained track clocks and packet payloads",
+            "chapters",
+            "attachments",
+            "codec delay and discard padding where present"
+          ]
+        }
+      }
+    ],
+    "standard": "RFC 9559"
+  },
+  "file_extensions": [
+    ".mkv",
+    ".mka"
+  ],
+  "format_id": "matroska",
+  "name": "Matroska container and timed streams",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://www.rfc-editor.org/rfc/rfc9559.html",
+    "https://ffmpeg.org/ffprobe.html"
+  ]
+}

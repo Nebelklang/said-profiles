@@ -1,0 +1,1551 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-de-league-name",
+      "positions": [
+        {
+          "claim": "'Liga der Assassinen' in de-DE:game-l10n (Batman: Arkham City / Knight).",
+          "lines": [
+            "de-DE:game-l10n"
+          ],
+          "source": {
+            "url": "https://batman.fandom.com/de/wiki/Batman_Wiki"
+          }
+        },
+        {
+          "claim": "'Gesellschaft der Schatten' in de-DE:screen-dub (Nolan's Batman Begins / The Dark Knight Rises).",
+          "lines": [
+            "de-DE:screen-dub"
+          ],
+          "source": {
+            "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+          }
+        }
+      ],
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "unresolved",
+      "topic": "German name of Ra's al Ghul's organization across game-l10n vs screen-dub"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-de-fear-toxin",
+      "positions": [
+        {
+          "claim": "'Furchttoxin' / 'Furchtgas' in de-DE:game-l10n (Arkham series).",
+          "lines": [
+            "de-DE:game-l10n"
+          ],
+          "source": {
+            "url": "https://batman.fandom.com/de/wiki/Batman_Wiki"
+          }
+        },
+        {
+          "claim": "'Angstgas' in de-DE:screen-dub (Nolan's Batman Begins).",
+          "lines": [
+            "de-DE:screen-dub"
+          ],
+          "source": {
+            "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+          }
+        }
+      ],
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "unresolved",
+      "topic": "German rendering of Scarecrow's Fear Toxin across lines"
+    }
+  ],
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Gesellschaft der Schatten"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-league-of-shadows",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "continuity_and_medium_localization_policy",
+          "target_id": "loc-de-game-league-of-assassins"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "org:league-of-assassins",
+        "type": "term"
+      },
+      "target": "Gesellschaft der Schatten",
+      "text_en": "Nolan trilogy translates League of Shadows as 'Gesellschaft der Schatten', contrasting with Arkham's 'Liga der Assassinen'."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Angstgas"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-fear-toxin",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-de-game-fear-toxin"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:fear-toxin",
+        "type": "term"
+      },
+      "target": "Angstgas"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Arkham State Hospital"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-arkham-state",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "continuity_rename",
+          "target_id": "loc-de-game-arkham-asylum"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Penguin"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:arkham-asylum",
+        "type": "term"
+      },
+      "target": "Arkham State Hospital"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Arkham Asylum"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-arkham-asylum-nolan",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:arkham-asylum",
+        "type": "term"
+      },
+      "target": "Arkham Asylum"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Angewandte Wissenschaften"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-applied-sciences",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "org:applied-sciences",
+        "type": "term"
+      },
+      "target": "Angewandte Wissenschaften"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "The Narrows"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-the-narrows",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:the-narrows",
+        "type": "term"
+      },
+      "target": "The Narrows"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Tumbler"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-tumbler",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/Batman_Begins"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:tumbler",
+        "type": "term"
+      },
+      "target": "Tumbler"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Batpod"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-batpod",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Dark_Knight"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:batpod",
+        "type": "term"
+      },
+      "target": "Batpod"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "The Bat"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-the-bat",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Dark_Knight_Rises"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:the-bat",
+        "type": "term"
+      },
+      "target": "The Bat"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Bat-Signal"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-bat-signal",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight",
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Dark_Knight"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:bat-signal",
+        "type": "term"
+      },
+      "target": "Bat-Signal"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Batmobil"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-batmobile",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/The_Batman_(film)"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:batmobile",
+        "type": "term"
+      },
+      "target": "Batmobil"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Drops"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-drops",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Penguin"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:drops",
+        "type": "term"
+      },
+      "target": "Drops"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Bliss"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-bliss",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Penguin"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:bliss",
+        "type": "term"
+      },
+      "target": "Bliss"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Crown Point"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-crown-point",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Penguin"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:crown-point",
+        "type": "term"
+      },
+      "target": "Crown Point"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Falcone-Familie"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-falcone-family",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight",
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Penguin"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "org:falcone-crime-family",
+        "type": "term"
+      },
+      "target": "Falcone-Familie"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Maroni-Familie"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-maroni-family",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight",
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Penguin"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "org:maroni-crime-family",
+        "type": "term"
+      },
+      "target": "Maroni-Familie"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Oswald „Oz“ Cobb"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-oz-cobb",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "continuity_rename",
+          "target_id": "loc-de-game-char-penguin"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/57827"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:penguin",
+        "type": "term"
+      },
+      "target": "Oswald „Oz“ Cobb"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Riddler"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-riddler",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:riddler",
+        "type": "term"
+      },
+      "target": "Riddler"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Scarecrow"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-scarecrow",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:scarecrow",
+        "type": "term"
+      },
+      "target": "Scarecrow"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Two-Face"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-two-face",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/10777"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:two-face",
+        "type": "term"
+      },
+      "target": "Two-Face"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Catwoman"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-catwoman",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight",
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/17260"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:selina-kyle",
+        "type": "term"
+      },
+      "target": "Catwoman"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Iceberg Lounge"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-iceberg-lounge",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Penguin"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:iceberg-lounge",
+        "type": "term"
+      },
+      "target": "Iceberg Lounge"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Dunkler Ritter"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-screen-dark-knight-epithet",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://de.wikipedia.org/wiki/The_Dark_Knight"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:bruce-wayne",
+        "type": "term"
+      },
+      "target": "Dunkler Ritter",
+      "text_en": "Film titles stay English ('The Dark Knight'), while the epithet in dialogue is translated as 'Der dunkle Ritter'."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-batman-nathan",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "David Nathan",
+        "id": "char:bruce-wayne",
+        "type": "voice_cast"
+      },
+      "target": "David Nathan",
+      "text_en": "RC Production Berlin; same German voice as Arkham Batman."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-alfred-thormann",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Jürgen Thormann",
+        "id": "char:alfred-pennyworth",
+        "type": "voice_cast"
+      },
+      "target": "Jürgen Thormann"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-gordon-schenk",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Udo Schenk",
+        "id": "char:james-gordon",
+        "type": "voice_cast"
+      },
+      "target": "Udo Schenk"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-lucius-sonnenschein",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Klaus Sonnenschein",
+        "id": "char:lucius-fox",
+        "type": "voice_cast"
+      },
+      "target": "Klaus Sonnenschein"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-ras-rumpf",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Bernd Rumpf",
+        "id": "char:ras-al-ghul",
+        "type": "voice_cast"
+      },
+      "target": "Bernd Rumpf"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-scarecrow-matt",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight",
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Norman Matt",
+        "id": "char:scarecrow",
+        "type": "voice_cast"
+      },
+      "target": "Norman Matt"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-falcone-riedel",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/9869"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Lutz Riedel",
+        "id": "char:carmine-falcone",
+        "type": "voice_cast"
+      },
+      "target": "Lutz Riedel"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-joker-jaeger",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/10777"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Simon Jäger",
+        "id": "char:joker",
+        "type": "voice_cast"
+      },
+      "target": "Simon Jäger"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-twoface-vogt",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/10777"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Tom Vogt",
+        "id": "char:two-face",
+        "type": "voice_cast"
+      },
+      "target": "Tom Vogt"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-bane-kluckert",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/17260"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Tobias Kluckert",
+        "id": "char:bane",
+        "type": "voice_cast"
+      },
+      "target": "Tobias Kluckert"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-catwoman-bierstedt",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/17260"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Marie Bierstedt",
+        "id": "char:selina-kyle",
+        "type": "voice_cast"
+      },
+      "target": "Marie Bierstedt",
+      "text_en": "Later voices Sofia Falcone in The Penguin (2024)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-nolan-talia-ackermann",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "the-dark-knight-rises"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/17260"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Maud Ackermann",
+        "id": "char:talia-al-ghul",
+        "type": "voice_cast"
+      },
+      "target": "Maud Ackermann"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-batman-raspe",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "reboot_actor_recast",
+          "target_id": "vc-de-screen-nolan-batman-nathan"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Johannes Raspe",
+        "id": "char:bruce-wayne",
+        "type": "voice_cast"
+      },
+      "target": "Johannes Raspe"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-catwoman-bauer",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "reboot_actor_recast",
+          "target_id": "vc-de-screen-nolan-catwoman-bierstedt"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Alice Bauer",
+        "id": "char:selina-kyle",
+        "type": "voice_cast"
+      },
+      "target": "Alice Bauer"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-riddler-niesner",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Timmo Niesner",
+        "id": "char:riddler",
+        "type": "voice_cast"
+      },
+      "target": "Timmo Niesner",
+      "text_en": "Later voices Dr. Jonathan Crane in Batman: Arkham Shadow (2024)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-gordon-siebeck",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "reboot_actor_recast",
+          "target_id": "vc-de-screen-nolan-gordon-schenk"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Oliver Siebeck",
+        "id": "char:james-gordon",
+        "type": "voice_cast"
+      },
+      "target": "Oliver Siebeck"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-alfred-roeth",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "reboot_actor_recast",
+          "target_id": "vc-de-screen-nolan-alfred-thormann"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Frank Röth",
+        "id": "char:alfred-pennyworth",
+        "type": "voice_cast"
+      },
+      "target": "Frank Röth",
+      "text_en": "Previously voiced Batman in Batman: Assault on Arkham (2014)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-penguin-halm",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022",
+          "the-penguin-2024"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/57827"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Florian Halm",
+        "id": "char:penguin",
+        "type": "voice_cast"
+      },
+      "target": "Florian Halm",
+      "text_en": "Consistent across film and HBO miniseries (Interopa Film, Berlin)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-falcone-fredrich",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "reboot_actor_recast",
+          "target_id": "vc-de-screen-nolan-falcone-riedel"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Stefan Fredrich",
+        "id": "char:carmine-falcone",
+        "type": "voice_cast"
+      },
+      "target": "Stefan Fredrich",
+      "text_en": "Also served as German dubbing director on The Penguin (2024)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-reeves-joker-boesherz",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "reboot_actor_recast",
+          "target_id": "vc-de-screen-nolan-joker-jaeger"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "reeves-epic-crime-saga"
+        ],
+        "works": [
+          "the-batman-2022"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/52485"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Konrad Bösherz",
+        "id": "char:joker",
+        "type": "voice_cast"
+      },
+      "target": "Konrad Bösherz",
+      "text_en": "Also voices Tim Drake / Robin in Arkham City and Knight."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-assault-batman-roeth",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "dtv_animated_film_dub_studio",
+          "target_id": "vc-de-game-batman-nathan"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "arkhamverse"
+        ],
+        "works": [
+          "batman-assault-on-arkham"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/30706"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Frank Röth",
+        "id": "char:bruce-wayne",
+        "type": "voice_cast"
+      },
+      "target": "Frank Röth"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-assault-joker-iwannek",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "dtv_animated_film_dub_studio",
+          "target_id": "vc-de-game-joker-wolf"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "arkhamverse"
+        ],
+        "works": [
+          "batman-assault-on-arkham"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/30706"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Michael Iwannek",
+        "id": "char:joker",
+        "type": "voice_cast"
+      },
+      "target": "Michael Iwannek"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-assault-harley-nath",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "arkhamverse"
+        ],
+        "works": [
+          "batman-assault-on-arkham"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/30706"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Rubina Nath",
+        "id": "char:harley-quinn",
+        "type": "voice_cast"
+      },
+      "target": "Rubina Nath"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-assault-alfred-prueter",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "dtv_animated_film_dub_studio",
+          "target_id": "vc-de-game-alfred-thormann"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "arkhamverse"
+        ],
+        "works": [
+          "batman-assault-on-arkham"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/30706"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Eberhard Prüter",
+        "id": "char:alfred-pennyworth",
+        "type": "voice_cast"
+      },
+      "target": "Eberhard Prüter"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-screen-assault-gordon-tessmann",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "overrides": [
+        {
+          "reason": "dtv_animated_film_dub_studio",
+          "target_id": "vc-de-game-gordon-spitzer"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "arkhamverse"
+        ],
+        "works": [
+          "batman-assault-on-arkham"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/30706"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Boris Tessmann",
+        "id": "char:james-gordon",
+        "type": "voice_cast"
+      },
+      "target": "Boris Tessmann"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Sie"
+      },
+      "evidence": "source_backed",
+      "id": "addr-de-screen-alfred-to-bruce",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.filmzitate.net/filme/batman-begins/"
+      },
+      "status": "candidate",
+      "subject": {
+        "addressee": "char:bruce-wayne",
+        "form": "Sie",
+        "id": "address:alfred-to-bruce",
+        "speaker": "char:alfred-pennyworth",
+        "type": "address"
+      },
+      "target": "Sie",
+      "text_en": "Default polite butler form ('Master Wayne' / 'Sir' + 'Sie'); rare intimate 'du' exceptions occur in deeply emotional scenes."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "du"
+      },
+      "evidence": "source_backed",
+      "id": "addr-de-screen-bruce-to-alfred",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins"
+        ]
+      },
+      "source": {
+        "url": "https://www.filmzitate.net/filme/batman-begins/"
+      },
+      "status": "candidate",
+      "subject": {
+        "addressee": "char:alfred-pennyworth",
+        "form": "du",
+        "id": "address:bruce-to-alfred",
+        "speaker": "char:bruce-wayne",
+        "type": "address"
+      },
+      "target": "du",
+      "text_en": "Asymmetric pair: Bruce uses familiar 'du' toward Alfred while Alfred defaults to formal 'Sie'."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Sie"
+      },
+      "evidence": "source_backed",
+      "id": "addr-de-screen-lucius-bruce",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "batman-begins",
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.filmzitate.net/filme/batman-begins/"
+      },
+      "status": "candidate",
+      "subject": {
+        "addressee": "char:bruce-wayne",
+        "form": "Sie",
+        "id": "address:lucius-to-bruce",
+        "speaker": "char:lucius-fox",
+        "type": "address"
+      },
+      "target": "Sie",
+      "text_en": "Mutual formal 'Sie' ('Mr. Wayne' / 'Mr. Fox') in corporate and R&D exchanges."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "du"
+      },
+      "evidence": "source_backed",
+      "id": "addr-de-screen-joker-batman",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.filmzitate.net/filme/the-dark-knight/"
+      },
+      "status": "candidate",
+      "subject": {
+        "addressee": "char:bruce-wayne",
+        "form": "du",
+        "id": "address:joker-to-batman",
+        "speaker": "char:joker",
+        "type": "address"
+      },
+      "target": "du",
+      "text_en": "Mutual informal 'du' in the GCPD interrogation scene."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "du"
+      },
+      "evidence": "source_backed",
+      "id": "addr-de-screen-batman-joker",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "scope": {
+        "continuities": [
+          "nolan-dark-knight"
+        ],
+        "works": [
+          "the-dark-knight"
+        ]
+      },
+      "source": {
+        "url": "https://www.filmzitate.net/filme/the-dark-knight/"
+      },
+      "status": "candidate",
+      "subject": {
+        "addressee": "char:joker",
+        "form": "du",
+        "id": "address:batman-to-joker",
+        "speaker": "char:bruce-wayne",
+        "type": "address"
+      },
+      "target": "du",
+      "text_en": "Mutual informal 'du' in the GCPD interrogation scene."
+    }
+  ],
+  "layer": {
+    "id": "loc-de-DE-screen-dub",
+    "level": "localization_line",
+    "parents": [
+      "franchise-batman-arkham",
+      "continuity-nolan-dark-knight",
+      "continuity-reeves-epic-crime-saga"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "batman-arkham",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

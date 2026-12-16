@@ -1,0 +1,383 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "de-DE": {
+          "depot": 976625,
+          "paths": [
+            "Data/L - Voices.bsa"
+          ]
+        },
+        "en-US": {
+          "depot": 1574103,
+          "paths": [
+            "Data/L - Voices.bsa"
+          ]
+        }
+      },
+      "master_name_candidates": [
+        "Skyrim.esm",
+        "Enderal - Forgotten Stories.esm"
+      ]
+    },
+    "lip_face_data": {
+      "container_ref": "/assets/audio_voice"
+    },
+    "subtitles": {
+      "container_ref": "/assets/text/containers/0",
+      "localized_movie_variants": true
+    },
+    "text": {
+      "containers": [
+        {
+          "paths": [
+            "Data/Strings/{skyrim,enderal - forgotten stories}_<language-name>.*strings"
+          ]
+        },
+        {
+          "paths": [
+            "Data/Interface/translate_<language-name>.txt"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "paths": [
+            "Data/Video/EnderalIntro.bik",
+            "Data/Video/Enderal_Credits.bik",
+            "Data/Video/MQ17BlackGuardian.bik",
+            "Data/Video/MQP03NearDeathExperience.bik"
+          ]
+        }
+      ],
+      "locale_depot_overlays": true
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/Enderal - Forgotten Stories.esm",
+      "Data/E - Meshes.bsa"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "976620"
+      },
+      {
+        "source": "steam_depot_manifest:976623",
+        "value": "8744577126264013138"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "store_title": "Enderal: Forgotten Stories",
+        "text_locale_delta": {
+          "adds": [
+            "hu-HU"
+          ],
+          "omits": [
+            "cs-CZ"
+          ]
+        }
+      },
+      "id": "gog-se"
+    },
+    {
+      "differences": {
+        "host": "Skyrim Classic",
+        "release_year": 2019,
+        "runtime": "32-bit",
+        "steam_app_id": 933480
+      },
+      "id": "steam-classic"
+    }
+  ],
+  "engine": {
+    "variant": "skyrim-se"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sections": {
+      "/assets/audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-languages",
+          "en-de",
+          "en-steam",
+          "en-shared",
+          "au-voice"
+        ]
+      },
+      "/assets/audio_voice/master_name_candidates": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "en-shared",
+          "au-voice"
+        ]
+      },
+      "/assets/lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "en-steam",
+          "en-languages",
+          "au-voice"
+        ]
+      },
+      "/assets/subtitles": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-localize",
+          "en-shared",
+          "en-languages",
+          "en-text-pl",
+          "en-text-cs"
+        ]
+      },
+      "/assets/text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-shared",
+          "en-localize"
+        ]
+      },
+      "/assets/video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-languages",
+          "en-de",
+          "en-text-pl",
+          "en-text-cs",
+          "rad-bink"
+        ]
+      },
+      "/build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-shared",
+          "en-depots"
+        ]
+      },
+      "/editions": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-gog",
+          "en-classic",
+          "en-depots"
+        ]
+      },
+      "/engine": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-steam",
+          "en-modding"
+        ]
+      },
+      "/known_pitfalls/0": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-languages",
+          "en-de"
+        ]
+      },
+      "/known_pitfalls/1": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-modding",
+          "en-classic",
+          "en-shared"
+        ]
+      },
+      "/locales": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-steam",
+          "en-depots",
+          "steam-language"
+        ]
+      },
+      "/locales/switching/ini_key": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "en-localize",
+          "en-de",
+          "en-shared"
+        ]
+      },
+      "/mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-modding",
+          "en-localize"
+        ]
+      },
+      "/roundtrip_status": {
+        "confidence": "unknown",
+        "review_status": "unverified"
+      },
+      "/title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "en-steam",
+          "en-gog"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "en-steam",
+        "url": "https://store.steampowered.com/app/976620/Enderal_Forgotten_Stories_Special_Edition/"
+      },
+      {
+        "ref": "en-gog",
+        "url": "https://www.gog.com/en/game/enderal_forgotten_stories"
+      },
+      {
+        "ref": "en-modding",
+        "url": "https://mod.pub/enderal-se/38-enderal-se"
+      },
+      {
+        "ref": "en-classic",
+        "url": "https://store.steampowered.com/app/933480/?l=english"
+      },
+      {
+        "ref": "en-depots",
+        "url": "https://steamdb.info/app/976620/depots/"
+      },
+      {
+        "ref": "en-shared",
+        "url": "https://steamdb.info/depot/976623/"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "en-localize",
+        "url": "https://wiki.en.sureai.net/index.php?title=Enderal%3ALocalization"
+      },
+      {
+        "ref": "en-de",
+        "url": "https://steamdb.info/depot/976625/"
+      },
+      {
+        "ref": "en-languages",
+        "url": "https://steamdb.info/depot/1574103/"
+      },
+      {
+        "ref": "en-text-pl",
+        "url": "https://steamdb.info/depot/1574104/"
+      },
+      {
+        "ref": "en-text-cs",
+        "url": "https://steamdb.info/depot/1574106/"
+      },
+      {
+        "ref": "rad-bink",
+        "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+      },
+      {
+        "ref": "au-voice",
+        "url": "https://wiki.beyondskyrim.org/wiki/Arcane_University%3AVoice_Line_Implementation"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:creation",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "voice-archive-shared-name",
+      "severity": "high",
+      "summary": "English and German depots use the same voice archive path."
+    },
+    {
+      "id": "enderal-master-substitution",
+      "severity": "high",
+      "summary": "Enderal replaces Skyrim.esm. Classic Enderal plugins and Skyrim Anniversary Creation Club content need separate compatibility checks."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "ini_key": "sLanguage",
+      "steam": "Steam Properties > Language"
+    },
+    "text": [
+      "en-US",
+      "de-DE",
+      "fr-FR",
+      "it-IT",
+      "es-ES",
+      "ja-JP",
+      "ru-RU",
+      "zh-Hans",
+      "ko-KR",
+      "pl-PL",
+      "cs-CZ"
+    ],
+    "voice": [
+      "en-US",
+      "de-DE"
+    ]
+  },
+  "mod_injection": {
+    "manager_profile": "Mod Organizer 2 > Enderal Special Edition",
+    "master_dependency": "Enderal SE masters",
+    "strategy": "enderal_se_plugin_or_asset_overlay"
+  },
+  "profile_id": "enderal-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Enderal: Forgotten Stories (Special Edition)",
+    "game_id": "enderal",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

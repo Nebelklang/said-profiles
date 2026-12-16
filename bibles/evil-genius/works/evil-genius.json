@@ -1,0 +1,138 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "evil-genius-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3720",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-evil-genius-steam-3720",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "evil-genius"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3720/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-evil-genius-steam-3720",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-genius-fact-choice",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-genius"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3720/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "choice",
+        "type": "term"
+      },
+      "text_en": "The player chooses between three masterminds."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "evil-genius-fact-followers",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "evil-genius"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3720/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "followers",
+        "type": "term"
+      },
+      "text_en": "The mastermind recruits staff and trains followers at a secret base."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "evil-genius",
+    "level": "work",
+    "parents": [
+      "evil-genius-setting",
+      "evil-genius-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3720/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "evil-genius-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "evil-genius-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3720/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Evil Genius (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "evil-genius"
+    ],
+    "id": "evil-genius",
+    "lines": [
+      "evil-genius-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3720/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3720/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Evil Genius",
+    "year": 2004
+  }
+}

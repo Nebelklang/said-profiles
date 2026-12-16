@@ -1,0 +1,51 @@
+{
+  "category": "timed_text",
+  "facts": {
+    "addressing": "service",
+    "carriage": "DTVCC",
+    "fields": {
+      "alternate_carriage": "Caption Distribution Packet (CDP)",
+      "display": [
+        "windows",
+        "pen attributes"
+      ],
+      "packet": "DTVCC",
+      "service": [
+        "service number",
+        "service block"
+      ],
+      "transport": "cc_data()",
+      "triplet": [
+        "cc_valid",
+        "cc_type",
+        "cc_data_1",
+        "cc_data_2"
+      ]
+    },
+    "time_base": {
+      "clock": "video-picture cadence (ATSC MPEG-2 carriage)"
+    }
+  },
+  "format_id": "cea-708",
+  "name": "CEA-708 / CTA-708 digital caption coding",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://ccextractor.org/public/general/command_line_usage/",
+    "https://ccextractor.org/public/gsoc/olegkisselef_cea_708/",
+    "https://comcast.github.io/caption-inspector/html/docs-page.html",
+    "https://indico.freedesktop.org/event/5/contributions/227/attachments/106/234/2023%20Closed%20Captions%20-%20What%20GStreamer%20Can%20Do%20-%20Matthew%20Waters.pdf",
+    "https://www.atsc.org/wp-content/uploads/2021/04/A_53-Part-4-2009.pdf",
+    "https://www.cta.tech/standards/ansicta-708-e-s-2023-errata/",
+    "https://www.telestream.net/pdfs/user-guides/CaptionMaker-UserGuide-8.0.1.pdf",
+    "https://github.com/CCExtractor/ccextractor/blob/master/src/lib_ccx/ccx_decoders_708.c",
+    "https://gstreamer.freedesktop.org/documentation/closedcaption/index.html",
+    "https://gstreamer.freedesktop.org/documentation/rsclosedcaption/",
+    "https://gstreamer.freedesktop.org/documentation/video/gstvideoanc.html",
+    "https://shop.cta.tech/products/cta-708"
+  ],
+  "spec": {
+    "owner": "Consumer Technology Association",
+    "url": "https://www.cta.tech/standards/ansicta-708-e-s-2023-errata/",
+    "version": "ANSI/CTA-708-E S-2023 & Errata (catalogue identification)"
+  }
+}

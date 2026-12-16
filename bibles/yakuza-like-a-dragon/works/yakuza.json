@@ -1,0 +1,459 @@
+{
+  "entries": [
+    {
+      "channel": "dub",
+      "edition": "yakuza-west",
+      "evidence": "source_backed",
+      "id": "voice-edition-yakuza-west-en-us",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "source": {
+        "url": "https://iactorpub.sagaftra.org/iactor/DarrylKurylo.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-edition:yakuza-west-en-us",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:darryl-kurylo",
+      "edition": "yakuza-west",
+      "evidence": "source_backed",
+      "id": "voice-cast-yakuza-west-en-us-kazuma-kiryu",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://iactorpub.sagaftra.org/iactor/DarrylKurylo.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:kazuma-kiryu",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:yakuza-west-en-us"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-mizuki-sawamura",
+      "kind": "world_fact",
+      "object": "character:yumi-sawamura",
+      "preserve_ambiguity": true,
+      "relation": "alias_of",
+      "revealed_in": {
+        "chapter": 12,
+        "work": "yakuza"
+      },
+      "source": {
+        "url": "https://yakuza.fandom.com/wiki/Yakuza"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:mizuki-sawamura",
+        "label_en": "Mizuki Sawamura",
+        "type": "alias"
+      }
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-kazuma-kiryu",
+      "ipa": "/kazɯma kiɾʲɯː/",
+      "kind": "pronunciation",
+      "locale": "ja-JP",
+      "method": "publisher_kana_to_phonemic_ipa",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-one/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:kazuma-kiryu",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-akira-nishikiyama",
+      "ipa": "/akiɾa niɕikijama/",
+      "kind": "pronunciation",
+      "locale": "ja-JP",
+      "method": "publisher_kana_to_phonemic_ipa",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-one/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:akira-nishikiyama",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-shintaro-kazama",
+      "ipa": "/ɕintaɾoː kazama/",
+      "kind": "pronunciation",
+      "locale": "ja-JP",
+      "method": "publisher_kana_to_phonemic_ipa",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-one/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:shintaro-kazama",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-haruka-game-parentage",
+      "kind": "world_fact",
+      "other_sources": [
+        {
+          "url": "https://yakuza.fandom.com/wiki/Yakuza"
+        }
+      ],
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": 12,
+        "work": "yakuza"
+      },
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-six/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:haruka-sawamura",
+        "type": "character"
+      },
+      "text_en": "Yumi is Haruka’s mother."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mizuki-sister-claim",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "chapter": 4,
+        "edition": "kiwami",
+        "work": "yakuza"
+      },
+      "scope": {
+        "editions": [
+          "kiwami"
+        ]
+      },
+      "source": {
+        "url": "https://yakuza.fandom.com/wiki/Yakuza_Kiwami/Chapter_4"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:yumi-sawamura",
+        "type": "character"
+      },
+      "text_en": "Mizuki is presented as Yumi’s sister."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-kiwami-brawler",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://ryu-ga-gotoku.com/kiwami/asia_en/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "category": "fighting_style",
+        "id": "term:kiwami-brawler",
+        "label_en": "Brawler",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-kiwami-rush",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://ryu-ga-gotoku.com/kiwami/asia_en/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "category": "fighting_style",
+        "id": "term:kiwami-rush",
+        "label_en": "Rush",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-kiwami-beast",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://ryu-ga-gotoku.com/kiwami/asia_en/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "category": "fighting_style",
+        "id": "term:kiwami-beast",
+        "label_en": "Beast",
+        "type": "term"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-kiwami-dragon",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://ryu-ga-gotoku.com/kiwami/asia_en/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "category": "fighting_style",
+        "id": "term:kiwami-dragon",
+        "label_en": "Dragon of Dojima",
+        "type": "term"
+      }
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "kiwami-2025",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3717330",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-de-yakuza-kiwami-steam",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "yakuza"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://store.steampowered.com/app/3717330/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-de-yakuza-kiwami-steam",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "kiwami",
+          "platform": "ps4",
+          "store": "playstation",
+          "store_product_id": "JP0177-PPSA31334_00-MAINGAME000000EU",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-de-yakuza-kiwami-ps4",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "yakuza"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://store.playstation.com/de-de/product/JP0177-PPSA31334_00-MAINGAME000000EU"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-de-yakuza-kiwami-ps4",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "kiwami-2025",
+          "platform": "ps5",
+          "store": "playstation",
+          "store_product_id": "JP0177-PPSA31334_00-MAINGAME000000EU",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-de-yakuza-kiwami-ps5",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "yakuza"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://store.playstation.com/de-de/product/JP0177-PPSA31334_00-MAINGAME000000EU"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-de-yakuza-kiwami-ps5",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "screen_text"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "work-yakuza",
+    "level": "work",
+    "parents": [
+      "continuity-games",
+      "line-mainline"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "works": [
+        "yakuza"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "games": {
+        "anchor_years": [
+          1995,
+          2005
+        ],
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/asia_en/story/one/"
+        },
+        "status": "confirmed"
+      }
+    },
+    "continuities": [
+      "games"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "yakuza-west",
+        "source": {
+          "url": "https://www.gamespot.com/reviews/yakuza-review/1900-6157009/"
+        },
+        "status": "confirmed",
+        "title_en": "Yakuza",
+        "type": "western_release",
+        "year": 2006
+      },
+      {
+        "evidence": "source_backed",
+        "id": "yakuza-hd-ps3",
+        "platforms": [
+          "PlayStation 3"
+        ],
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/asia_en/lineup/"
+        },
+        "status": "confirmed",
+        "title_en": "Yakuza 1 & 2 HD",
+        "type": "remaster",
+        "year": 2012
+      },
+      {
+        "evidence": "source_backed",
+        "id": "yakuza-hd-wii-u",
+        "platforms": [
+          "Wii U"
+        ],
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/asia_en/lineup/"
+        },
+        "status": "confirmed",
+        "title_en": "Yakuza 1 & 2 HD for Wii U",
+        "type": "port",
+        "year": 2013
+      },
+      {
+        "evidence": "source_backed",
+        "id": "kiwami",
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/kiwami/asia_en/"
+        },
+        "status": "confirmed",
+        "title_en": "Yakuza Kiwami",
+        "type": "remake",
+        "year": 2016
+      },
+      {
+        "evidence": "source_backed",
+        "id": "kiwami-switch",
+        "platforms": [
+          "Nintendo Switch"
+        ],
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/asia_en/lineup/"
+        },
+        "status": "confirmed",
+        "title_en": "Yakuza Kiwami",
+        "type": "port",
+        "year": 2024
+      },
+      {
+        "evidence": "source_backed",
+        "id": "kiwami-2025",
+        "localization_lines": [
+          "de-DE:game-l10n"
+        ],
+        "platforms": [
+          "Nintendo Switch 2",
+          "PlayStation 5",
+          "Xbox Series X|S",
+          "Steam"
+        ],
+        "source": {
+          "url": "https://sega.prezly.com/rgg-studio-celebrates-the-like-a-dragon--yakuza-series-20th-anniversary-with-three-releases"
+        },
+        "status": "confirmed",
+        "title_en": "Yakuza Kiwami",
+        "type": "updated_edition",
+        "year": 2025
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "yakuza-like-a-dragon"
+    ],
+    "id": "yakuza",
+    "lines": [
+      "mainline"
+    ],
+    "medium": "game",
+    "other_sources": [
+      {
+        "url": "https://ryu-ga-gotoku.com/asia_en/story/one/"
+      }
+    ],
+    "release_order": 1,
+    "source": {
+      "url": "https://ryu-ga-gotoku.com/asia_en/lineup/"
+    },
+    "status": "confirmed",
+    "title_en": "Yakuza",
+    "year": 2005
+  }
+}

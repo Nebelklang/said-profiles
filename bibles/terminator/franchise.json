@@ -1,0 +1,587 @@
+{
+  "conflicts": [
+    {
+      "claims": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+          },
+          "status": "candidate",
+          "value": "Skynet starts nuclear war after the 1997 date was averted",
+          "work": "terminator-3-rise-of-the-machines"
+        },
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.paramount.com/movies/terminator-dark-fate"
+          },
+          "status": "candidate",
+          "value": "Sarah prevented Judgment Day; a changed future supplies the new threat",
+          "work": "terminator-dark-fate"
+        }
+      ],
+      "evidence": "inference",
+      "id": "conflict-t3-dark-fate-judgment-day",
+      "issue": "judgment_day_outcome",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "terminator-dark-fate"
+      },
+      "source": {
+        "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+      },
+      "status": "candidate"
+    },
+    {
+      "claims": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+          },
+          "status": "candidate",
+          "value": "Sarah died before the film's present",
+          "work": "terminator-3-rise-of-the-machines"
+        },
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.paramount.com/movies/terminator-dark-fate"
+          },
+          "status": "candidate",
+          "value": "Sarah remains alive decades after T2",
+          "work": "terminator-dark-fate"
+        }
+      ],
+      "evidence": "inference",
+      "id": "conflict-t3-dark-fate-sarah",
+      "issue": "sarah_connor_survival",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "terminator-dark-fate"
+      },
+      "source": {
+        "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+      },
+      "status": "candidate"
+    },
+    {
+      "claims": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.schwarzenegger.com/filmography/movie/the-terminator"
+          },
+          "status": "candidate",
+          "value": "Kyle protects Sarah from a Terminator",
+          "work": "terminator-1984"
+        },
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.paramount.com/movies/terminator-genisys"
+          },
+          "status": "candidate",
+          "value": "Kyle arrives in an altered 1984; Sarah has a Guardian",
+          "work": "terminator-genisys"
+        }
+      ],
+      "evidence": "inference",
+      "id": "conflict-genisys-original-1984",
+      "issue": "changed_past",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "terminator-genisys"
+      },
+      "source": {
+        "url": "https://www.paramount.com/movies/terminator-genisys"
+      },
+      "status": "candidate"
+    },
+    {
+      "claims": [
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.awn.com/animationworld/t2-3d"
+          },
+          "status": "candidate",
+          "value": "Skynet has a central core",
+          "work": "t2-3d-battle-across-time"
+        },
+        {
+          "evidence": "source_backed",
+          "source": {
+            "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+          },
+          "status": "candidate",
+          "value": "Skynet has no central core",
+          "work": "terminator-3-rise-of-the-machines"
+        }
+      ],
+      "evidence": "inference",
+      "id": "conflict-skynet-core",
+      "issue": "central_core",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "terminator-3-rise-of-the-machines"
+      },
+      "source": {
+        "url": "https://www.awn.com/animationworld/t2-3d"
+      },
+      "status": "candidate"
+    },
+    {
+      "entries": [
+        "loc-game-store-judgment-day-survivors-a",
+        "loc-game-store-judgment-day-survivors-b",
+        "loc-game-store-judgment-day-annihilation"
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-game-store-judgment-day",
+      "source": {
+        "url": "https://store.steampowered.com/app/2617340/Terminator_Survivors/?l=german"
+      },
+      "status": "confirmed",
+      "type": "localization"
+    },
+    {
+      "entries": [
+        "loc-game-store-future-war",
+        "loc-game-store-future-war-enhanced"
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-game-store-future-war",
+      "source": {
+        "url": "https://store.playstation.com/de-de/concept/10001332"
+      },
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/954740/Terminator_Resistance/?l=german"
+        },
+        {
+          "url": "https://store.playstation.com/de-de/concept/10001332"
+        }
+      ],
+      "status": "confirmed",
+      "type": "localization"
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-game-resistance-canon",
+      "scope": {
+        "continuities": [
+          "resistance",
+          "original-future"
+        ]
+      },
+      "source": {
+        "url": "https://teyon.com/games/terminator-resistance/"
+      },
+      "status": "candidate",
+      "text_en": "Officially based on the first two films; film-canon authority is not established by that description.",
+      "type": "canon_status"
+    },
+    {
+      "entries": [
+        "cast-gen-guardian-genisys-de-de-thomas-danneberg",
+        "cast-dark-carl-de-de-bernd-egger"
+      ],
+      "evidence": "inference",
+      "id": "conflict-german-schwarzenegger-voices",
+      "source": {
+        "url": "https://www.berndegger.de/faqs"
+      },
+      "status": "candidate",
+      "type": "casting_variation"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-jacob-rivers",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-resistance"
+      },
+      "scope": {
+        "works": [
+          "terminator-resistance",
+          "terminator-resistance-annihilation-line"
+        ]
+      },
+      "source": {
+        "url": "https://teyon.com/games/terminator-resistance/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:jacob-rivers",
+        "label_en": "Jacob Rivers",
+        "type": "character"
+      },
+      "text_en": "Resistance soldier."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-jessica-baron",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-resistance"
+      },
+      "scope": {
+        "works": [
+          "terminator-resistance",
+          "terminator-resistance-annihilation-line"
+        ]
+      },
+      "source": {
+        "url": "https://www.terminatorvideogame.com/post/terminator-resistance-complete-edition-is-coming-to-xbox-series-x-s-27-october"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:jessica-baron",
+        "label_en": "Jessica Baron",
+        "type": "character"
+      },
+      "text_en": "Resistance South Division commander."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-sarah-connor",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-1984"
+      },
+      "scope": {
+        "works": [
+          "terminator-1984",
+          "terminator-2-judgment-day",
+          "terminator-sarah-connor-chronicles",
+          "terminator-salvation",
+          "terminator-genisys",
+          "terminator-dark-fate"
+        ]
+      },
+      "source": {
+        "url": "https://catalog.afi.com/Film/57224-THE-TERMINATOR"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:sarah-connor",
+        "label_en": "Sarah Connor",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-john-connor",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-1984"
+      },
+      "scope": {
+        "works": [
+          "terminator-1984",
+          "terminator-2-judgment-day",
+          "terminator-3-rise-of-the-machines",
+          "terminator-sarah-connor-chronicles",
+          "terminator-salvation",
+          "terminator-genisys",
+          "terminator-resistance"
+        ]
+      },
+      "source": {
+        "url": "https://catalog.afi.com/Film/57224-THE-TERMINATOR"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:john-connor",
+        "label_en": "John Connor",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-kyle-reese",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-1984"
+      },
+      "scope": {
+        "works": [
+          "terminator-1984",
+          "terminator-2-judgment-day",
+          "terminator-salvation",
+          "terminator-genisys",
+          "terminator-resistance-annihilation-line"
+        ]
+      },
+      "source": {
+        "url": "https://catalog.afi.com/Film/57224-THE-TERMINATOR"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:kyle-reese",
+        "label_en": "Kyle Reese",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-kate-brewster",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-3-rise-of-the-machines"
+      },
+      "scope": {
+        "works": [
+          "terminator-3-rise-of-the-machines",
+          "terminator-salvation"
+        ]
+      },
+      "source": {
+        "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:kate-brewster",
+        "label_en": "Kate Brewster",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-blair-williams",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-salvation-machinima"
+      },
+      "scope": {
+        "works": [
+          "terminator-salvation-machinima",
+          "terminator-salvation"
+        ]
+      },
+      "source": {
+        "url": "https://www.awn.com/news/wb-revives-terminator-salvation-machinima-series"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:blair-williams",
+        "label_en": "Blair Williams",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-peter-silberman",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "terminator-1984"
+      },
+      "scope": {
+        "works": [
+          "terminator-1984",
+          "terminator-2-judgment-day",
+          "terminator-3-rise-of-the-machines"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/3231"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:peter-silberman",
+        "label_en": "Peter Silberman",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-linda-hamilton",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.paramount.com/movies/terminator-dark-fate"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:linda-hamilton",
+        "label_en": "Linda Hamilton",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-joseline-gassen",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/3231"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:joseline-gassen",
+        "label_en": "Joseline Gassen",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-michael-biehn",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://catalog.afi.com/Film/57224-THE-TERMINATOR"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:michael-biehn",
+        "label_en": "Michael Biehn",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-arnold-schwarzenegger",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.schwarzenegger.com/filmography/movie/terminator-3"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:arnold-schwarzenegger",
+        "label_en": "Arnold Schwarzenegger",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-thomas-danneberg",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/3231"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:thomas-danneberg",
+        "label_en": "Thomas Danneberg",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-earl-boen",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://catalog.afi.com/Film/67074-TERMINATOR-2JUDGMENTDAY"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:earl-boen",
+        "label_en": "Earl Boen",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-jurgen-thormann",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/3232"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:jurgen-thormann",
+        "label_en": "Jürgen Thormann",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-tobias-kluckert",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/14946"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:tobias-kluckert",
+        "label_en": "Tobias Kluckert",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-moon-bloodgood",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://sony.mediaroom.com/2009-04-20-Sony-Pictures-Releasing-International-Unveils-Its-First-Major-Feature-Film-Online-Twitter-Game-for-Terminator-Salvation"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:moon-bloodgood",
+        "label_en": "Moon Bloodgood",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-bernd-egger",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.berndegger.de/faqs"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:bernd-egger",
+        "label_en": "Bernd Egger",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-christopher-ragland",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://christopherragland.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:christopher-ragland",
+        "label_en": "Christopher Ragland",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-kosha-engler",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koshaenglervoice.com/credits"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "actor:kosha-engler",
+        "label_en": "Kosha Engler",
+        "type": "actor"
+      }
+    }
+  ],
+  "franchise": {
+    "id": "terminator",
+    "title_en": "Terminator"
+  },
+  "layer": {
+    "evidence": "source_backed",
+    "id": "franchise:terminator",
+    "level": "franchise",
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "terminator"
+    },
+    "source": {
+      "url": "https://www.netflix.com/tudum/articles/terminator-anime-release-date-photos-news"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

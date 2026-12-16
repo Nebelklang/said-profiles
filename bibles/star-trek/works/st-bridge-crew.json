@@ -1,0 +1,216 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "st-bridge-crew-campaign-setting",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "st-bridge-crew"
+      },
+      "scope": {
+        "continuities": [
+          "st-bridge-crew-continuity"
+        ],
+        "mode": "campaign"
+      },
+      "setting_continuity": "st-kelvin",
+      "source": {
+        "url": "https://www.startrek.com/news/go-behind-the-scenes-of-star-trek-bridge-crew"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting:bridge-crew-campaign",
+        "type": "setting"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "st-bridge-crew-tos-mode",
+      "kind": "world_fact",
+      "scope": {
+        "continuities": [
+          "st-bridge-crew-continuity"
+        ],
+        "mode": "additional_modes"
+      },
+      "setting_work": "st-tos",
+      "source": {
+        "url": "https://www.startrek.com/news/go-behind-the-scenes-of-star-trek-bridge-crew"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting:bridge-crew-tos-mode",
+        "type": "setting"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "st-bridge-crew-tng-mode",
+      "kind": "world_fact",
+      "scope": {
+        "continuities": [
+          "st-bridge-crew-continuity"
+        ],
+        "editions": [
+          "st-bridge-crew-tng-2018",
+          "st-bridge-crew-quest-2019"
+        ],
+        "mode": "additional_modes"
+      },
+      "setting_work": "st-tng",
+      "source": {
+        "url": "https://www.startrek.com/news/go-behind-the-scenes-of-star-trek-bridge-crew"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting:bridge-crew-tng-mode",
+        "type": "setting"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "concept-uss-aegis",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "st-bridge-crew"
+      },
+      "scope": {
+        "continuities": [
+          "st-bridge-crew-continuity"
+        ]
+      },
+      "source": {
+        "url": "https://www.startrek.com/news/go-behind-the-scenes-of-star-trek-bridge-crew"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:uss-aegis",
+        "label_en": "U.S.S. Aegis",
+        "type": "ship"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "concept-the-trench",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "st-bridge-crew"
+      },
+      "scope": {
+        "continuities": [
+          "st-bridge-crew-continuity"
+        ]
+      },
+      "source": {
+        "url": "https://www.startrek.com/news/go-behind-the-scenes-of-star-trek-bridge-crew"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:the-trench",
+        "label_en": "The Trench",
+        "type": "place"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-st-bridge-crew",
+    "level": "work",
+    "parents": [
+      "continuity-st-bridge-crew-continuity",
+      "st-licensed-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "st-bridge-crew"
+      ]
+    },
+    "source": {
+      "url": "https://store.steampowered.com/app/527100/Star_Trek_Bridge_Crew/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "st-bridge-crew-continuity"
+    ],
+    "continuity_assertion": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://store.steampowered.com/app/527100/Star_Trek_Bridge_Crew/"
+      },
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "edition_type": "feature_update",
+        "evidence": "source_backed",
+        "id": "st-bridge-crew-desktop-2017",
+        "release_date": "2017-12-21",
+        "source": {
+          "url": "https://news.ubisoft.com/en-us/article/3vz996eixVluvKQRK7aVqf/star-trek-bridge-crew-now-playable-without-vr-after-free-update"
+        },
+        "status": "confirmed",
+        "title_en": "Desktop-mode update",
+        "year": 2017
+      },
+      {
+        "edition_type": "expansion",
+        "evidence": "source_backed",
+        "id": "st-bridge-crew-tng-2018",
+        "source": {
+          "url": "https://www.startrek.com/news/bridge-crew-beams-up-tng-with-new-expansion"
+        },
+        "status": "confirmed",
+        "supporting_sources": [
+          {
+            "url": "https://www.startrek.com/news/go-behind-the-scenes-of-star-trek-bridge-crew"
+          }
+        ],
+        "title_en": "The Next Generation expansion",
+        "year": 2018
+      },
+      {
+        "evidence": "source_backed",
+        "id": "st-bridge-crew-quest-2019",
+        "includes": [
+          "st-bridge-crew-tng-2018"
+        ],
+        "platform": "Oculus Quest",
+        "source": {
+          "url": "https://www.startrek.com/news/go-behind-the-scenes-of-star-trek-bridge-crew"
+        },
+        "status": "confirmed",
+        "title_en": "Oculus Quest bundle",
+        "year": 2019
+      }
+    ],
+    "evidence": "source_backed",
+    "field_evidence": {
+      "lines": "inference",
+      "release_order": "inference"
+    },
+    "franchises": [
+      "star-trek"
+    ],
+    "id": "st-bridge-crew",
+    "lines": [
+      "st-licensed-games"
+    ],
+    "localization_lines": [
+      "de-DE:game-l10n:bridge-crew",
+      "de-DE:game-marketing:bridge-crew"
+    ],
+    "medium": "game",
+    "release_date": "2017-05-30",
+    "release_order": 23,
+    "source": {
+      "url": "https://store.steampowered.com/app/527100/Star_Trek_Bridge_Crew/"
+    },
+    "status": "confirmed",
+    "title_en": "Star Trek: Bridge Crew",
+    "year": 2017
+  }
+}

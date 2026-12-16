@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "kakarot-new-power-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1292130",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-kakarot-new-power-steam-1292130",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "kakarot-new-power"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1292130/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-kakarot-new-power-steam-1292130",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-new-power-fact-sequence",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-new-power"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1292130/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "sequence",
+        "type": "term"
+      },
+      "text_en": "Part two requires completing both the main story and part one."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-new-power-fact-transformation",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-new-power"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1292130/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "transformation",
+        "type": "term"
+      },
+      "text_en": "Goku and Vegeta gain access to new forms."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "kakarot-new-power",
+    "level": "work",
+    "parents": [
+      "kakarot-new-power-setting",
+      "kakarot-new-power-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1292130/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "kakarot-new-power-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "kakarot-new-power-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1292130/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "kakarot",
+    "franchises": [
+      "dragon-ball"
+    ],
+    "id": "kakarot-new-power",
+    "lines": [
+      "kakarot-new-power-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1292130/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1292130/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "KAKAROT - A NEW POWER AWAKENS SET",
+    "work_type": "story_expansion",
+    "year": 2020
+  }
+}

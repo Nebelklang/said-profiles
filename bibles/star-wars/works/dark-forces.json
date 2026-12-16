@@ -1,0 +1,153 @@
+{
+  "entries": [
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 157
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "atlas_audio_status": "de",
+        "audio_languages": [
+          "Deutsch"
+        ],
+        "cast_conflict": false,
+        "cast_source_ids": [
+          31945
+        ],
+        "scope": {
+          "type": "work"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dark-forces-igdb-157",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dark-forces"
+        ]
+      },
+      "source": {
+        "additional_voice_credits": 0,
+        "match_method": "exact_normalized_title",
+        "member": "Spielestimmen-Daten/database/spielestimmen-spiele.csv",
+        "named_role_credits": 7,
+        "official_localization": "unspecified",
+        "platform_ids": [],
+        "selector": {
+          "source_id": 31945
+        },
+        "sha256": "10fae0b9883a496eeb6c895f17880e4a1ca44ed4df2167476f40cd2f05619f31",
+        "type": "community-reviewed-cast-database",
+        "url": "https://spielestimmen.de/spiele/star-wars-dark-forces/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-evidence-de-dark-forces-igdb-157",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 262973
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        }
+      ],
+      "availability": {
+        "atlas_audio_status": "unknown",
+        "audio_languages": [
+          "Deutsch"
+        ],
+        "cast_conflict": false,
+        "cast_source_ids": [],
+        "scope": {
+          "edition": "dark-forces-remaster-2024",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2292260",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dark-forces-igdb-262973",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "editions": [
+          "dark-forces-remaster-2024"
+        ],
+        "works": [
+          "dark-forces"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2292260/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dark-forces-igdb-262973",
+        "type": "voice_edition"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dark-forces",
+    "level": "work",
+    "parents": [
+      "jedi-knight",
+      "legends"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://www.starwars.com/news/dark-forces-remaster"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "legends"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dark-forces-remaster-2024",
+        "source": {
+          "url": "https://www.starwars.com/news/dark-forces-remaster"
+        },
+        "status": "confirmed",
+        "title_en": "Dark Forces Remaster",
+        "year": 2024
+      }
+    ],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "dark-forces",
+    "lines": [
+      "jedi-knight"
+    ],
+    "medium": "game",
+    "release_order": 10,
+    "title_en": "Star Wars: Dark Forces",
+    "year": 1995
+  }
+}

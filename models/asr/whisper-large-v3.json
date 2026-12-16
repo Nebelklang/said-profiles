@@ -1,0 +1,79 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "value": 1550
+      },
+      "id": "params-m",
+      "source": [
+        {
+          "url": "https://pypi.org/project/openai-whisper/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "FLEURS, Table 11",
+        "metric": "wer_pct",
+        "values": {
+          "bg": 12.86,
+          "cs": 11.33,
+          "da": 12.57,
+          "de": 4.3,
+          "el": 27.03,
+          "en": 4.25,
+          "es": 3.12,
+          "et": 19.12,
+          "fi": 7.7,
+          "fr": 6.31,
+          "hr": 11.07,
+          "hu": 14.11,
+          "it": 2.31,
+          "lt": 22.34,
+          "lv": 18.29,
+          "mt": 68.89,
+          "nl": 5.57,
+          "pl": 4.74,
+          "pt": 3.65,
+          "ro": 8.24,
+          "ru": 4.17,
+          "sk": 8.4,
+          "sl": 19.93,
+          "sv": 7.88,
+          "uk": 6.51
+        }
+      },
+      "id": "quality-1",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2509.14128v1"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "FLEURS, Qwen3-ASR public benchmark",
+        "metric": "cer_pct",
+        "values": {
+          "yue": 9.18,
+          "zh": 4.09
+        }
+      },
+      "id": "quality-2",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2601.21337#S4.SS1"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B/blob/main/README.md"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "whisper-large-v3",
+  "schema": "said.model.registry.v1"
+}

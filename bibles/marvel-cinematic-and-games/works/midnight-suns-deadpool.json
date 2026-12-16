@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "midnight-suns-deadpool-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1922631",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-midnight-suns-deadpool-steam-1922631",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "midnight-suns-deadpool"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1922631/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-midnight-suns-deadpool-steam-1922631",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "midnight-suns-deadpool-fact-search",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "midnight-suns-deadpool"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1922631/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "search",
+        "type": "term"
+      },
+      "text_en": "Wade Wilson seeks an ancient artifact for a mysterious benefactor."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "midnight-suns-deadpool-fact-collision",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "midnight-suns-deadpool"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1922631/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "collision",
+        "type": "term"
+      },
+      "text_en": "Hydra pursues the same object and the Midnight Suns intervene."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "midnight-suns-deadpool",
+    "level": "work",
+    "parents": [
+      "midnight-suns-deadpool-setting",
+      "midnight-suns-deadpool-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1922631/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "midnight-suns-deadpool-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "midnight-suns-deadpool-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1922631/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Marvel's Midnight Suns: The Good, the Bad, and the Undead (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "midnight-suns",
+    "franchises": [
+      "marvel-cinematic-and-games"
+    ],
+    "id": "midnight-suns-deadpool",
+    "lines": [
+      "midnight-suns-deadpool-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1922631/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1922631/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Marvel's Midnight Suns: The Good, the Bad, and the Undead",
+    "work_type": "story_expansion",
+    "year": 2023
+  }
+}

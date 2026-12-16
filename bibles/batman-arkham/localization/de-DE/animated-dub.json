@@ -1,0 +1,912 @@
+{
+  "conflicts": [
+    {
+      "evidence": "source_backed",
+      "id": "conflict-de-scarecrow-name",
+      "positions": [
+        {
+          "claim": "'Vogelscheuche' in de-DE:animated-dub (Batman: The Animated Series).",
+          "lines": [
+            "de-DE:animated-dub"
+          ],
+          "source": {
+            "url": "https://www.synchronkartei.de/serie/2600"
+          }
+        },
+        {
+          "claim": "'Scarecrow' retained in English in de-DE:game-l10n (Arkham) and de-DE:screen-dub (Nolan).",
+          "lines": [
+            "de-DE:game-l10n",
+            "de-DE:screen-dub"
+          ],
+          "source": {
+            "url": "https://spielestimmen.de/spiel/batman-arkham-knight/"
+          }
+        }
+      ],
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "unresolved",
+      "topic": "German name of Scarecrow across animated-dub vs game-l10n and screen-dub"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-de-arkham-asylum-name",
+      "positions": [
+        {
+          "claim": "'Irrenanstalt Arkham' in de-DE:animated-dub (BTAS).",
+          "lines": [
+            "de-DE:animated-dub"
+          ],
+          "source": {
+            "url": "https://batman.fandom.com/de/wiki/Batman_Wiki"
+          }
+        },
+        {
+          "claim": "'Arkham Asylum' in de-DE:game-l10n (Arkham games) and Nolan de-DE:screen-dub.",
+          "lines": [
+            "de-DE:game-l10n",
+            "de-DE:screen-dub"
+          ],
+          "source": {
+            "url": "https://store.steampowered.com/app/35140/Batman_Arkham_Asylum_Game_of_the_Year_Edition/"
+          }
+        },
+        {
+          "claim": "'Arkham State Hospital' in Reeves' continuity (de-DE:screen-dub).",
+          "lines": [
+            "de-DE:screen-dub"
+          ],
+          "source": {
+            "url": "https://de.wikipedia.org/wiki/The_Penguin"
+          }
+        }
+      ],
+      "source": {
+        "url": "https://store.steampowered.com/app/35140/Batman_Arkham_Asylum_Game_of_the_Year_Edition/"
+      },
+      "status": "unresolved",
+      "topic": "German name of Arkham Asylum across lines and continuities"
+    }
+  ],
+  "entries": [
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Vogelscheuche"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-scarecrow",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "overrides": [
+        {
+          "reason": "1990s_tv_dub_translation",
+          "target_id": "loc-de-game-char-scarecrow"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "dcau"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:scarecrow",
+        "type": "term"
+      },
+      "target": "Vogelscheuche",
+      "text_en": "Translated as 'Vogelscheuche' in BTAS German dub, whereas Arkham and Nolan keep 'Scarecrow'."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Rätselkönig"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-riddler",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "overrides": [
+        {
+          "reason": "1990s_tv_dub_translation",
+          "target_id": "loc-de-game-char-riddler"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "dcau"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:riddler",
+        "type": "term"
+      },
+      "target": "Rätselkönig",
+      "text_en": "Attested as 'Rätselkönig' alongside 'Riddler' in German BTAS dubbing records."
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Irrenanstalt Arkham"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-arkham-asylum",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "overrides": [
+        {
+          "reason": "1990s_tv_dub_translation",
+          "target_id": "loc-de-game-arkham-asylum"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "dcau"
+        ]
+      },
+      "source": {
+        "url": "https://batman.fandom.com/de/wiki/Batman_Wiki"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:arkham-asylum",
+        "type": "term"
+      },
+      "target": "Irrenanstalt Arkham"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Pinguin"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-penguin",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:penguin",
+        "type": "term"
+      },
+      "target": "Pinguin"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Poison Ivy"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-poison-ivy",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:poison-ivy",
+        "type": "term"
+      },
+      "target": "Poison Ivy"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Bathöhle"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-batcave",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ]
+      },
+      "source": {
+        "url": "https://batman.fandom.com/de/wiki/Batman_Wiki"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "loc:batcave",
+        "type": "term"
+      },
+      "target": "Bathöhle"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Batmobil"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-batmobile",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ]
+      },
+      "source": {
+        "url": "https://batman.fandom.com/de/wiki/Batman_Wiki"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "item:batmobile",
+        "type": "term"
+      },
+      "target": "Batmobil"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Batman: Die Zeichentrickserie"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-title-btas",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "works": [
+          "batman-the-animated-series"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:batman-the-animated-series",
+        "type": "term"
+      },
+      "target": "Batman: Die Zeichentrickserie"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Batman und das Phantom"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-title-phantasm",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "works": [
+          "batman-mask-of-the-phantasm"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/4908"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:batman-mask-of-the-phantasm",
+        "type": "term"
+      },
+      "target": "Batman und das Phantom"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Batman & Mr. Freeze: Eiszeit"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-title-subzero",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "works": [
+          "batman-and-mr-freeze-subzero"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/6060"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:batman-and-mr-freeze-subzero",
+        "type": "term"
+      },
+      "target": "Batman & Mr. Freeze: Eiszeit"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Batman of the Future"
+      },
+      "evidence": "source_backed",
+      "id": "loc-de-anim-title-beyond",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "works": [
+          "batman-beyond"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/5387"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:batman-beyond",
+        "type": "term"
+      },
+      "target": "Batman of the Future",
+      "text_en": "Pseudo-English German market title replacing 'Batman Beyond'."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-batman-haar",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "batman-mask-of-the-phantasm",
+          "the-new-batman-adventures",
+          "batman-beyond"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Eberhard Haar",
+        "id": "char:bruce-wayne",
+        "type": "voice_cast"
+      },
+      "target": "Eberhard Haar",
+      "text_en": "Studio Hamburg Synchron GmbH."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-joker-sievers",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "batman-mask-of-the-phantasm",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Hans Sievers",
+        "id": "char:joker",
+        "type": "voice_cast"
+      },
+      "target": "Hans Sievers"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-alfred-schuelke",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "batman-mask-of-the-phantasm",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Achim Schülke",
+        "id": "char:alfred-pennyworth",
+        "type": "voice_cast"
+      },
+      "target": "Achim Schülke"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-gordon-liebig",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "batman-mask-of-the-phantasm",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Helgo Liebig",
+        "id": "char:james-gordon",
+        "type": "voice_cast"
+      },
+      "target": "Helgo Liebig"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-harley-kreissler",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Micaëla Kreißler",
+        "id": "char:harley-quinn",
+        "type": "voice_cast"
+      },
+      "target": "Micaëla Kreißler"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-harley-nitzsche",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "overrides": [
+        {
+          "reason": "season_4_recast",
+          "target_id": "vc-de-anim-harley-kreissler"
+        }
+      ],
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Ela Nitzsche",
+        "id": "char:harley-quinn",
+        "type": "voice_cast"
+      },
+      "target": "Ela Nitzsche"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-twoface-lakenmacher",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Peter Lakenmacher",
+        "id": "char:two-face",
+        "type": "voice_cast"
+      },
+      "target": "Peter Lakenmacher"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-freeze-schumacher",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Werner Schumacher",
+        "id": "char:mr-freeze",
+        "type": "voice_cast"
+      },
+      "target": "Werner Schumacher"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-catwoman-stresemann",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Angela Stresemann",
+        "id": "char:selina-kyle",
+        "type": "voice_cast"
+      },
+      "target": "Angela Stresemann"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-riddler-reddemann",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Manfred Reddemann",
+        "id": "char:riddler",
+        "type": "voice_cast"
+      },
+      "target": "Manfred Reddemann"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-penguin-becker",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Rolf Becker",
+        "id": "char:penguin",
+        "type": "voice_cast"
+      },
+      "target": "Rolf Becker"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-ivy-stengel",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Marion von Stengel",
+        "id": "char:poison-ivy",
+        "type": "voice_cast"
+      },
+      "target": "Marion von Stengel"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-scarecrow-meden",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Andreas von der Meden",
+        "id": "char:scarecrow",
+        "type": "voice_cast"
+      },
+      "target": "Andreas von der Meden",
+      "text_en": "Season 1 voice; later voiced by Sven Dahlem (S2) and Klaus-Peter Kaehler (S4)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-ras-rudnick",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Franz Rudnick",
+        "id": "char:ras-al-ghul",
+        "type": "voice_cast"
+      },
+      "target": "Franz Rudnick"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-dick-stark",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Christian Stark",
+        "id": "char:dick-grayson",
+        "type": "voice_cast"
+      },
+      "target": "Christian Stark"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-tim-kaulbarsch",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Tammo Kaulbarsch",
+        "id": "char:tim-drake",
+        "type": "voice_cast"
+      },
+      "target": "Tammo Kaulbarsch"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-batgirl-pappert",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Christine Pappert",
+        "id": "char:barbara-gordon",
+        "type": "voice_cast"
+      },
+      "target": "Christine Pappert"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-clayface-maslo",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series",
+          "the-new-batman-adventures"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Karl Maslo",
+        "id": "char:clayface",
+        "type": "voice_cast"
+      },
+      "target": "Karl Maslo"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-croc-haar",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-the-animated-series"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/2600"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Eberhard Haar",
+        "id": "char:killer-croc",
+        "type": "voice_cast"
+      },
+      "target": "Eberhard Haar",
+      "text_en": "Season 1 voice; later Ben Hecker (S2) and Thomas Wenke (S4)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vc-de-anim-terry-stark",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub",
+      "scope": {
+        "continuities": [
+          "dcau"
+        ],
+        "works": [
+          "batman-beyond",
+          "batman-beyond-return-of-the-joker"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/5387"
+      },
+      "status": "candidate",
+      "subject": {
+        "actor": "Christian Stark",
+        "id": "char:terry-mcginnis",
+        "type": "voice_cast"
+      },
+      "target": "Christian Stark",
+      "text_en": "Same German voice actor as Dick Grayson in BTAS."
+    }
+  ],
+  "layer": {
+    "id": "loc-de-DE-animated-dub",
+    "level": "localization_line",
+    "parents": [
+      "franchise-batman-arkham",
+      "continuity-dcau"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "batman-arkham",
+      "locale": "de-DE",
+      "localization_line": "de-DE:animated-dub"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

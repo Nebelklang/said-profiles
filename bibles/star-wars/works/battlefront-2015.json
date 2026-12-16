@@ -1,0 +1,110 @@
+{
+  "entries": [
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 2113
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        },
+        {
+          "additional_voice_credits": 37,
+          "match_method": "exact_normalized_title_with_title_year",
+          "member": "Spielestimmen-Daten/database/spielestimmen-spiele.csv",
+          "named_role_credits": 13,
+          "official_localization": "unspecified",
+          "platform_ids": [],
+          "selector": {
+            "source_id": 14387
+          },
+          "sha256": "10fae0b9883a496eeb6c895f17880e4a1ca44ed4df2167476f40cd2f05619f31",
+          "type": "community-reviewed-cast-database",
+          "url": "https://spielestimmen.de/spiele/star-wars-battlefront-2015/"
+        }
+      ],
+      "availability": {
+        "atlas_audio_status": "unknown",
+        "audio_languages": [],
+        "cast_conflict": true,
+        "cast_source_ids": [
+          14387
+        ],
+        "scope": {
+          "observed_store": {
+            "platform": "windows",
+            "store": "steam",
+            "store_app_id": "1237980"
+          },
+          "type": "conflict"
+        },
+        "state": "unknown"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-battlefront-2015-igdb-2113",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "battlefront-2015"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-07",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1237980/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-evidence-de-battlefront-2015-igdb-2113",
+        "type": "voice_edition"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "battlefront-2015",
+    "level": "work",
+    "parents": [
+      "battlefront-ea",
+      "canon"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://news.ea.com/press-releases/press-releases-details/2015/Lets-Play-Star-Wars-Star-Wars-Battlefront-Begins-Launching-across-the-Galaxy-Today/default.aspx"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "canon"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://news.ea.com/press-releases/press-releases-details/2015/Lets-Play-Star-Wars-Star-Wars-Battlefront-Begins-Launching-across-the-Galaxy-Today/default.aspx"
+      },
+      "status": "candidate"
+    },
+    "continuity_scope": {
+      "canon": "setting_and_reference_material"
+    },
+    "editions": [],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "battlefront-2015",
+    "lines": [
+      "battlefront-ea"
+    ],
+    "medium": "game",
+    "release_date": "2015-11-17",
+    "release_order": 30,
+    "title_en": "Star Wars Battlefront",
+    "year": 2015
+  }
+}

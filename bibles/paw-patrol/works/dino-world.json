@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dino-world-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3525790",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dino-world-steam-3525790",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dino-world"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3525790/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dino-world-steam-3525790",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dino-world-fact-danger",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dino-world"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/PAW-Patrol-Helfer-auf-vier-Pfoten-Dinowelt-3113973.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "danger",
+        "type": "term"
+      },
+      "text_en": "The mayor causes chaos and frightened dinosaurs run loose."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dino-world-fact-race",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dino-world"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3525790/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "race",
+        "type": "term"
+      },
+      "text_en": "Rex and Timmy help the team reach the volcano before it erupts."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dino-world-fact-care",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dino-world"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/PAW-Patrol-Helfer-auf-vier-Pfoten-Dinowelt-3113973.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "care",
+        "type": "term"
+      },
+      "text_en": "The team looks after dinosaurs at the Paleo Center."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dino-world",
+    "level": "work",
+    "parents": [
+      "dino-world-setting",
+      "dino-world-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3525790/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dino-world-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dino-world-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3525790/"
+        },
+        "status": "confirmed",
+        "title_en": "PAW Patrol: Dino World (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "paw-patrol"
+    ],
+    "id": "dino-world",
+    "lines": [
+      "dino-world-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3525790/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3525790/"
+    },
+    "status": "confirmed",
+    "title_en": "PAW Patrol: Dino World",
+    "year": 2026
+  }
+}

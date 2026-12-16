@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dead-space-2008-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "dead_space",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dead-space-2008-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dead-space-2008"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/dead_space"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dead-space-2008-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dead-space-2008-fact-isaac",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dead-space-2008"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/17470/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "isaac",
+        "type": "term"
+      },
+      "text_en": "Isaac Clarke is an engineer on a repair mission."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dead-space-2008-fact-ship",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dead-space-2008"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/dead-space/brjlj6rplqtj"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ship",
+        "type": "term"
+      },
+      "text_en": "Communication with the Ishimura fails after contact with an alien artifact."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dead-space-2008-fact-enemy",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dead-space-2008"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/dead_space"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "enemy",
+        "type": "term"
+      },
+      "text_en": "The original German GOG synopsis uses Necromorphs for the reanimated dead."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dead-space-2008",
+    "level": "work",
+    "parents": [
+      "dead-space-2008-setting",
+      "dead-space-2008-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/17470/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dead-space-2008-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dead-space-2008-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/dead_space"
+        },
+        "status": "confirmed",
+        "title_en": "Dead Space (2008) (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "dead-space"
+    ],
+    "id": "dead-space-2008",
+    "lines": [
+      "dead-space-2008-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/17470/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/17470/"
+    },
+    "status": "confirmed",
+    "title_en": "Dead Space (2008)",
+    "year": 2008
+  }
+}

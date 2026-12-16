@@ -1,0 +1,97 @@
+{
+  "category": "media_package",
+  "facts": {
+    "audio_container": "MXF",
+    "metadata": "XML",
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "pcm",
+        "sources": [
+          "https://documents.dcimovies.com/CTP/51a170ff30fd8553b07d517ae1e022ed13ef6028/Digital%20Cinema%20System%20Specification%3A%20Compliance%20Test%20Plan.pdf"
+        ],
+        "value": {
+          "quantization_bits": 24,
+          "sample_rates_hz": [
+            48000,
+            96000
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "51-map",
+        "sources": [
+          "https://files.isdcf.com/papers/ISDCF-Doc4-Audio-channel-recommendations.pdf"
+        ],
+        "value": {
+          "1": "L",
+          "2": "R",
+          "3": "C",
+          "4": "LFE",
+          "5": "Ls",
+          "6": "Rs"
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "71ds-map",
+        "sources": [
+          "https://files.isdcf.com/papers/ISDCF-Doc4-Audio-channel-recommendations.pdf"
+        ],
+        "value": {
+          "11": "Lrs",
+          "12": "Rrs",
+          "5": "Lss",
+          "6": "Rss"
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "accessibility",
+        "sources": [
+          "https://files.isdcf.com/papers/ISDCF-Doc4-Audio-channel-recommendations.pdf"
+        ],
+        "value": {
+          "7": "HI",
+          "8": "VI-N"
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "sample-arithmetic",
+        "sources": [
+          "https://pub.smpte.org/pub/st428-2/st0428-2-2006.pdf"
+        ],
+        "value": {
+          "frame_rate": "24/1",
+          "sample_rate_hz": 48000,
+          "samples_per_frame": 2000
+        }
+      }
+    ],
+    "timing_unit": "picture_edit_units"
+  },
+  "file_extensions": [
+    ".mxf",
+    ".xml"
+  ],
+  "format_id": "dcp-audio",
+  "name": "DCP sound track files and cinema channel mapping",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://dcpomatic.com/manual-2.18.x/pdf/dcpomatic.pdf",
+    "https://documents.dcimovies.com/CTP/51a170ff30fd8553b07d517ae1e022ed13ef6028/Digital%20Cinema%20System%20Specification%3A%20Compliance%20Test%20Plan.pdf",
+    "https://documents.dcimovies.com/DCSS/42cfeb997ae72dd484f7b027547e6e0bfad43ecf/Digital%20Cinema%20System%20Specification.pdf",
+    "https://files.isdcf.com/papers/ISDCF-Doc4-Audio-channel-recommendations.pdf",
+    "https://pub.smpte.org/pub/st428-2/st0428-2-2006.pdf",
+    "https://www.dcimovies.com/dci-specification/",
+    "https://www.isdcf.com/registry/audioconfigs/",
+    "https://www.isdcf.com/registry/dcncintro/"
+  ],
+  "spec": {
+    "owner": "SMPTE / Digital Cinema Initiatives; ISDCF compatibility guidance",
+    "url": "https://documents.dcimovies.com/DCSS/42cfeb997ae72dd484f7b027547e6e0bfad43ecf/Digital%20Cinema%20System%20Specification.pdf",
+    "version": "Technical text inspected: DCSS 1.4.4 (2024); official catalogue lists 1.5.1 (2026), full current text not inspected"
+  }
+}

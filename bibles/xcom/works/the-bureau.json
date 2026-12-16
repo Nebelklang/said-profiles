@@ -1,0 +1,140 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "the-bureau-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "65930",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-the-bureau-steam-65930",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "the-bureau"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/65930/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-the-bureau-steam-65930",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-bureau-fact-period",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-bureau"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/65930/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "period",
+        "type": "term"
+      },
+      "text_en": "The Bureau investigates unexplained events in 1962."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-bureau-fact-position",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-bureau"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/65930/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "position",
+        "type": "term"
+      },
+      "text_en": "Carter leads a team within a secret government organization."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "the-bureau",
+    "level": "work",
+    "parents": [
+      "the-bureau-setting",
+      "the-bureau-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/65930/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "the-bureau-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "the-bureau-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/65930/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "The Bureau: XCOM Declassified (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "xcom"
+    ],
+    "id": "the-bureau",
+    "lines": [
+      "the-bureau-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/65930/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/65930/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "The Bureau: XCOM Declassified",
+    "year": 2013
+  }
+}

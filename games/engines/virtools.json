@@ -1,0 +1,263 @@
+{
+  "archive_layout": {
+    "evidence": "source_backed",
+    "extensions": [
+      ".CMO",
+      ".NMO",
+      ".VMO",
+      ".NMS"
+    ],
+    "family": "NeMo",
+    "magic_prefix": "Nemo Fi",
+    "sources": [
+      "VL",
+      "VS"
+    ]
+  },
+  "assets": {
+    "audio_voice": {
+      "evidence": "unverified",
+      "sources": [
+        "VV",
+        "VN"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": "source_backed",
+      "format": "scene and object animation data",
+      "sources": [
+        "VV",
+        "VN"
+      ]
+    },
+    "subtitles": {
+      "evidence": "unverified",
+      "sources": [
+        "VV"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "coverage": "script and parameter data; title-specific localized tables",
+          "extensions": [
+            ".cmo",
+            ".nmo"
+          ],
+          "format": "Virtools scene or object container"
+        }
+      ],
+      "evidence": "inference",
+      "sources": [
+        "VV",
+        "VL"
+      ]
+    },
+    "video_with_audio": {
+      "evidence": "unverified",
+      "sources": [
+        "VV"
+      ]
+    }
+  },
+  "community_tools": [
+    {
+      "evidence": "source_backed",
+      "name": "LibCmo21",
+      "read": [
+        "CMO",
+        "NMO",
+        "VMO",
+        "NMS"
+      ],
+      "sources": [
+        "VL"
+      ],
+      "status": "archived 2026-04-28",
+      "url": "https://github.com/yyc12345/libcmo21",
+      "write": [
+        "CMO",
+        "NMO",
+        "VMO",
+        "NMS"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "NeMo2",
+      "read": [
+        "CMO",
+        "NMO"
+      ],
+      "sources": [
+        "VN"
+      ],
+      "status": "open-source runtime core reimplementation",
+      "url": "https://github.com/doyaGu/NeMo2",
+      "write": [
+        "CMO",
+        "NMO"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "name": "virtools-script-dump",
+      "read": [
+        "CMO/NMO/VMO behavior graphs"
+      ],
+      "sources": [
+        "VS"
+      ],
+      "status": "read-only graph export",
+      "url": "https://github.com/DoubtfulHermit/virtools-script-dump",
+      "write": []
+    }
+  ],
+  "engine": {
+    "family": "virtools",
+    "name": "Virtools"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "SB",
+        "url": "https://www.ctpax-x.org/?goto=files&softpage=17"
+      },
+      {
+        "ref": "VL",
+        "url": "https://github.com/yyc12345/libcmo21"
+      },
+      {
+        "ref": "VN",
+        "url": "https://github.com/doyaGu/NeMo2"
+      },
+      {
+        "ref": "VS",
+        "url": "https://github.com/DoubtfulHermit/virtools-script-dump"
+      },
+      {
+        "ref": "VV",
+        "url": "https://few.vu.nl/~eliens/multimedia/design/%40archive/games/gameprototyping.pdf"
+      },
+      {
+        "url": "https://www.ggmania.com/?smsid=syberia-interview-11201"
+      },
+      {
+        "url": "https://www.pcgamingwiki.com/wiki/Syberia"
+      }
+    ]
+  },
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "virtools-generation",
+      "sources": [
+        "VL",
+        "VS"
+      ],
+      "summary": "Reader compatibility is tied to container generation and object support."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "syb-extension-reuse",
+      "sources": [
+        "SB"
+      ],
+      "summary": "Microids .syb is Bink in Syberia and VXBG archive in Syberia II."
+    }
+  ],
+  "language_switching": {
+    "evidence": "unverified",
+    "sources": [
+      "VV"
+    ]
+  },
+  "mod_injection": {
+    "evidence": "unverified",
+    "sources": [
+      "VV",
+      "VN"
+    ]
+  },
+  "new_ids": [
+    "virtools"
+  ],
+  "profile_id": "virtools",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "scene_containers": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "sources": [
+          "VL",
+          "VN"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "sources": [
+          "VL",
+          "VN"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "sources": [
+          "VL",
+          "VN"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "sources": [
+          "VL",
+          "VN"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "sources": [
+          "VL",
+          "VN"
+        ],
+        "status": "unverified"
+      },
+      "scope": "Virtools CMO/NMO parser and writer capability"
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "SB",
+      "url": "https://www.ctpax-x.org/?goto=files&softpage=17"
+    },
+    {
+      "id": "VL",
+      "url": "https://github.com/yyc12345/libcmo21"
+    },
+    {
+      "id": "VN",
+      "url": "https://github.com/doyaGu/NeMo2"
+    },
+    {
+      "id": "VS",
+      "url": "https://github.com/DoubtfulHermit/virtools-script-dump"
+    },
+    {
+      "id": "VV",
+      "url": "https://few.vu.nl/~eliens/multimedia/design/%40archive/games/gameprototyping.pdf"
+    }
+  ],
+  "typical_paths": {
+    "evidence": "unverified",
+    "sources": [
+      "VV"
+    ]
+  }
+}

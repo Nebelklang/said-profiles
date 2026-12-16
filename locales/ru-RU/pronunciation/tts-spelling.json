@@ -1,0 +1,45 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Separate spoken letter names with spaces. Use the same alphabet within a sequence unless the row specifies a mixed reading.",
+        "context": "letterSequence",
+        "examples": [
+          {
+            "spoken": "ю эс би",
+            "written": "USB"
+          },
+          {
+            "spoken": "и и",
+            "written": "ИИ"
+          }
+        ]
+      },
+      "id": "tts-letters",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-sokrashchat-slova"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Keep explicit yo when it controls stress or distinguishes homographs.",
+        "context": "RussianText",
+        "examples": [
+          {
+            "spoken": "Все всё слышат.",
+            "written": "Все всё слышат."
+          }
+        ]
+      },
+      "id": "tts-yo",
+      "source": {
+        "url": "https://orfo.ruslang.ru/docs/biblio/russkoe_pravopisanie_s_kommentariiami_1.pdf#page=20"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "ru-RU",
+  "schema": "said.locale.pronunciation.v1"
+}

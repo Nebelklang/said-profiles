@@ -1,0 +1,276 @@
+{
+  "assets": {
+    "video_with_audio": {
+      "audio_sidecars": [
+        "MK12/Content/Movies/*_audiometa.txt"
+      ],
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "MK12/Content/Movies/*.bk2"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "archive_families": [
+      "pak",
+      "io-store"
+    ],
+    "distribution": "steam",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "MK12.exe",
+      "MK12/Content/Paks/pakchunk0-WindowsNoEditor.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1971870"
+      },
+      {
+        "source": "steam-depot-manifest",
+        "value": "1971874:512005367846038723"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Optional Steam depot 2615191 with higher-resolution Bink cinematics"
+      },
+      "id": "pc-4k-cinematic-pack"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps5",
+          "xbox-series-xs",
+          "switch"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "engine": {
+    "variant": "netherrealm-custom"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sections": {
+      "assets.video_with_audio": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "movies"
+        ]
+      },
+      "build_identity": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "layout",
+          "runtime"
+        ]
+      },
+      "editions": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "languages",
+          "movies-4k"
+        ]
+      },
+      "engine": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "engine"
+        ]
+      },
+      "inherits": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "engine",
+          "runtime",
+          "movies"
+        ]
+      },
+      "locales.subtitle_coverage": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "languages"
+        ]
+      },
+      "locales.switching": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "languages"
+        ]
+      },
+      "locales.text": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "languages"
+        ]
+      },
+      "locales.voice": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "languages"
+        ]
+      },
+      "mod_injection": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store"
+        ]
+      },
+      "title": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "languages"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1971870/Mortal_Kombat_1/"
+      },
+      {
+        "ref": "engine",
+        "url": "https://www.tecmundo.com.br/voxel/265084-mortal-kombat-1-nao-usa-unreal-engine-5-veja-graficos-feitos.htm"
+      },
+      {
+        "ref": "languages",
+        "url": "https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/19307493790995-Supported-Language-Options-in-Mortal-Kombat-1"
+      },
+      {
+        "ref": "layout",
+        "url": "https://steamdb.info/depot/1971874/"
+      },
+      {
+        "ref": "runtime",
+        "url": "https://steamdb.info/depot/1971872/"
+      },
+      {
+        "ref": "movies",
+        "url": "https://steamdb.info/depot/1971875/"
+      },
+      {
+        "ref": "movies-4k",
+        "url": "https://steamdb.info/depot/2615191/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitle_coverage": "same_as_text",
+    "switching": {
+      "mechanism": "pc_system_language",
+      "source_scope": "publisher_pc_sku"
+    },
+    "text": [
+      "ar",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "scope": "online",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "mortal-kombat-1-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "assets",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-localization-in-unreal-engine"
+    },
+    {
+      "id": "engine",
+      "url": "https://www.unrealengine.com/blog/battle-testing-unreal-engine-5-1-s-new-features-on-fortnite-battle-royale-chapter-4"
+    },
+    {
+      "id": "languages",
+      "url": "https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/19307493790995-Supported-Language-Options-in-Mortal-Kombat-1"
+    },
+    {
+      "id": "layout",
+      "url": "https://forums.unrealengine.com/t/corrupted-fortnite-install-with-the-new-launcher/2840742"
+    },
+    {
+      "id": "movies",
+      "url": "https://steamdb.info/depot/1971875/"
+    },
+    {
+      "id": "movies-4k",
+      "url": "https://steamdb.info/depot/2615191/"
+    },
+    {
+      "id": "runtime",
+      "url": "https://steamdb.info/depot/1971872/"
+    },
+    {
+      "id": "store",
+      "url": "https://store.epicgames.com/p/fortnite?lang=en-US"
+    },
+    {
+      "id": "subtitles",
+      "url": "https://docs.ficsit.app/satisfactory-modding/v3.8.0/Development/Satisfactory/AdaMessages.html"
+    }
+  ],
+  "title": {
+    "display_name": "Mortal Kombat 1",
+    "game_id": "mortal-kombat-1",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

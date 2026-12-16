@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sunset-overdrive-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "847370",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sunset-overdrive-steam-847370",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sunset-overdrive"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/847370/a/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sunset-overdrive-steam-847370",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sunset-overdrive-fact-city",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sunset-overdrive"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/sunset-overdrive/9nnlbl0t2z43"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "city",
+        "type": "term"
+      },
+      "text_en": "The city is under siege in 2027."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sunset-overdrive-fact-drink",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sunset-overdrive"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/sunset-overdrive/9nnlbl0t2z43"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "drink",
+        "type": "term"
+      },
+      "text_en": "A contaminated drink turns most residents into mutants."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sunset-overdrive",
+    "level": "work",
+    "parents": [
+      "sunset-overdrive-setting",
+      "sunset-overdrive-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://news.xbox.com/en-us/2014/10/28/games-sunset-overdrive-launches/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sunset-overdrive-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sunset-overdrive-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/847370/a/"
+        },
+        "status": "confirmed",
+        "title_en": "Sunset Overdrive (Steam)",
+        "year": 2018
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sunset-overdrive"
+    ],
+    "id": "sunset-overdrive",
+    "lines": [
+      "sunset-overdrive-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://news.xbox.com/en-us/2014/10/28/games-sunset-overdrive-launches/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://news.xbox.com/en-us/2014/10/28/games-sunset-overdrive-launches/"
+    },
+    "status": "confirmed",
+    "title_en": "Sunset Overdrive",
+    "year": 2014
+  }
+}

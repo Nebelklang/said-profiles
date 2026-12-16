@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-en-us-book-nt-warrior-title",
+      "kind": "localization_decision",
+      "locale": "en-US",
+      "localization_line": "en-US:book",
+      "overrides": [
+        {
+          "reason": "locale_naming_system",
+          "target_id": "loc-ja-jp-book-nt-warrior-title"
+        }
+      ],
+      "scope": {
+        "works": [
+          "nt-warrior-manga"
+        ]
+      },
+      "source": {
+        "url": "https://www.viz.com/copyrights"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "nt-warrior-manga",
+        "type": "work"
+      },
+      "target": "MegaMan NT Warrior"
+    }
+  ],
+  "layer": {
+    "id": "localization-en-us-book",
+    "level": "localization_line",
+    "parents": [
+      "franchise-mega-man"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "locale": "en-US",
+      "localization_line": "en-US:book"
+    }
+  },
+  "localization_line": {
+    "category": "book",
+    "evidence": "source_backed",
+    "id": "en-US:book",
+    "label_en": "English print localization",
+    "locale": "en-US",
+    "source": {
+      "url": "https://www.viz.com/copyrights"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,454 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "ogg",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-631511",
+          "dmc3-hd-localizer"
+        ],
+        "status": "source_supported"
+      },
+      "locales": {
+        "en": {
+          "paths": [
+            "data/dmc3/afs/sound/*.ogg"
+          ]
+        }
+      },
+      "note": "This folder contains a mixture of speech and other audio. Speech mapping is per cue.",
+      "scope": "DMC3 Special Edition HD module only"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "confirmed_subset": {
+            "audio_codec": "Opus",
+            "audio_embedded": true,
+            "channels": 2,
+            "evidence": {
+              "confidence": "documented_unverified",
+              "source_refs": [
+                "dmc3-hd-localizer"
+              ],
+              "status": "source_supported"
+            },
+            "sample_rate_hz": 48000,
+            "scope": "DMC3 Special Edition HD module"
+          },
+          "format": "webm",
+          "paths": [
+            "data/dmc1/Video/*.webm",
+            "data/dmc2/Video/*.webm",
+            "data/dmc3/Video/*.webm"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-631511"
+        ],
+        "status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-631510",
+        "depot-631511"
+      ],
+      "status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "dmc1.exe",
+      "dmc2.exe",
+      "dmc3.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "631510"
+      },
+      {
+        "source": "steam-content-depot-id",
+        "value": "631511"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate executable and resource namespace inside the collection."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-631511"
+        ],
+        "status": "source_supported"
+      },
+      "id": "dmc1-hd-module",
+      "resource_overrides": {
+        "audio_voice": null,
+        "lip_face_data": null,
+        "movie_path": "data/dmc1/Video/*.webm",
+        "text": null
+      }
+    },
+    {
+      "differences": {
+        "note": "Separate executable and resource namespace inside the collection."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-631511"
+        ],
+        "status": "source_supported"
+      },
+      "id": "dmc2-hd-module",
+      "resource_overrides": {
+        "audio_voice": null,
+        "lip_face_data": null,
+        "movie_path": "data/dmc2/Video/*.webm",
+        "text": null
+      }
+    },
+    {
+      "differences": {
+        "note": "Collection version of Devil May Cry 3 Special Edition."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-631511",
+          "dmc3-hd-localizer",
+          "dmc3-hd-formats"
+        ],
+        "status": "source_supported"
+      },
+      "id": "dmc3-se-hd-module",
+      "resource_overrides": {
+        "mod_scope": "dmc3_localizer_documented_media_replacement_with_backups",
+        "movie_path": "data/dmc3/Video/*.webm",
+        "voice_path": "data/dmc3/afs/sound/*.ogg"
+      }
+    },
+    {
+      "build_identity": {
+        "required_relative_paths": null,
+        "structure_hashes": null
+      },
+      "differences": {
+        "note": "GOG Preservation Program edition. File layout and runtime injection compatibility are unverified on this edition. GOG lists the same language names as Steam. Runtime equivalence remains unverified."
+      },
+      "distribution_drm_free": true,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gog-devil_may_cry_hd_collection"
+        ],
+        "status": "source_supported"
+      },
+      "id": "gog-windows",
+      "locale_overrides": {
+        "subtitles": null,
+        "text": [
+          "en",
+          "de",
+          "es",
+          "fr",
+          "it",
+          "zh-Hans",
+          "zh-Hant",
+          "ja"
+        ],
+        "voice": [
+          "en"
+        ]
+      },
+      "platform": "pc-windows",
+      "store": "gog"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/631511/"
+      },
+      {
+        "url": "https://github.com/adw1zz/dmc3-hd-collection-localizer"
+      },
+      {
+        "url": "https://vruacom.github.io/dmc-rengine-cpp/formats/"
+      },
+      {
+        "url": "https://www.gog.com/en/game/devil_may_cry_hd_collection"
+      },
+      {
+        "url": "https://store.steampowered.com/app/631510/?l=english&cc=us"
+      },
+      {
+        "url": "https://steamcommunity.com/app/631510/discussions/0/2949168687323651992/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/631510/discussions/2/1698293255137885224"
+      },
+      {
+        "url": "https://www.nexusmods.com/devilmaycryhdcollection/mods/15?tab=posts"
+      },
+      {
+        "url": "https://github.com/serpentiem/ddmk"
+      }
+    ],
+    "status": "inference"
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "community_reported",
+        "source_refs": [
+          "dmc-hd-text-report"
+        ],
+        "status": "source_supported"
+      },
+      "id": "text-hints",
+      "severity": "medium",
+      "summary": "Community posts suggest FSD with common.msg and st_init.dat in parts of the collection. Exact game/module paths and retail text coverage require verification."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-631511",
+          "dmc-hd-ddmk",
+          "dmc3-hd-formats"
+        ],
+        "status": "inference"
+      },
+      "id": "module-boundaries",
+      "severity": "medium",
+      "summary": "The collection has separate game executables and resource layouts. DMC3 HD mod findings cannot establish the DMC1 or DMC2 layout."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "community_reported",
+      "source_refs": [
+        "dmc-hd-language-menu",
+        "dmc-hd-capcom-faq"
+      ],
+      "status": "source_supported"
+    },
+    "mechanism": "launcher_common_settings_or_in_game_language_settings"
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-631510"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "switching": "launcher_common_settings_or_in_game_language_settings",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "dmc3-hd-localizer"
+      ],
+      "status": "source_supported"
+    },
+    "non_destructive": false,
+    "requires_repack": false,
+    "scope": "Steam DMC3 HD module documented by tool author",
+    "strategy": "dmc3_media_replacement_with_localizer_backups"
+  },
+  "profile_id": "devil-may-cry-hd-collection-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "depot-631511",
+      "url": "https://steamdb.info/depot/631511/"
+    },
+    {
+      "id": "dmc-hd-capcom-faq",
+      "url": "https://steamcommunity.com/app/631510/discussions/2/1698293255137885224"
+    },
+    {
+      "id": "dmc-hd-ddmk",
+      "url": "https://github.com/serpentiem/ddmk"
+    },
+    {
+      "id": "dmc-hd-language-menu",
+      "url": "https://steamcommunity.com/app/631510/discussions/0/2949168687323651992/"
+    },
+    {
+      "id": "dmc-hd-text-report",
+      "url": "https://www.nexusmods.com/devilmaycryhdcollection/mods/15?tab=posts"
+    },
+    {
+      "id": "dmc3-hd-formats",
+      "url": "https://vruacom.github.io/dmc-rengine-cpp/formats/"
+    },
+    {
+      "id": "dmc3-hd-localizer",
+      "url": "https://github.com/adw1zz/dmc3-hd-collection-localizer"
+    },
+    {
+      "id": "gog-devil_may_cry_hd_collection",
+      "url": "https://www.gog.com/en/game/devil_may_cry_hd_collection"
+    },
+    {
+      "id": "steam-631510",
+      "url": "https://store.steampowered.com/app/631510/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Devil May Cry HD Collection",
+    "game_id": "devil-may-cry-hd-collection",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

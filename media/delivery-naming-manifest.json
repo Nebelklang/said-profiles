@@ -1,0 +1,49 @@
+{
+  "category": "delivery_metadata",
+  "facts": {
+    "alignment_fields": [
+      "picture_rate",
+      "timecode_mode",
+      "sample_alignment"
+    ],
+    "rules": [
+      {
+        "evidence": "inference",
+        "id": "delivery-record",
+        "sources": [
+          "https://tech.ebu.ch/files/live/sites/tech/files/shared/r/r099.pdf",
+          "https://www.rfc-editor.org/rfc/rfc5646",
+          "https://www.rfc-editor.org/rfc/rfc8493"
+        ],
+        "value": [
+          "asset_id",
+          "picture_version",
+          "language",
+          "role",
+          "channel_labels",
+          "sample_rate_hz",
+          "bit_depth",
+          "start_samples",
+          "duration_samples",
+          "picture_rate",
+          "drop_frame",
+          "loudness_measurement_method",
+          "loudness_result",
+          "true_peak_result",
+          "tool_version",
+          "checksum"
+        ]
+      }
+    ]
+  },
+  "format_id": "delivery-naming-manifest",
+  "name": "Delivery naming, identity and sidecar manifests",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://tech.ebu.ch/files/live/sites/tech/files/shared/r/r099.pdf",
+    "https://www.isdcf.com/registry/dcncintro/",
+    "https://www.isdcf.com/registry/general/",
+    "https://www.rfc-editor.org/rfc/rfc5646",
+    "https://www.rfc-editor.org/rfc/rfc8493"
+  ]
+}

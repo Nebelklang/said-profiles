@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "kakarot-world-tournament-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2290790",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-kakarot-world-tournament-steam-2290790",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "kakarot-world-tournament"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2290790/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-kakarot-world-tournament-steam-2290790",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-world-tournament-fact-interval",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-world-tournament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2290790/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "interval",
+        "type": "term"
+      },
+      "text_en": "Three years separate the earlier battle from the encounter with Ma Junior."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kakarot-world-tournament-fact-revenge",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "kakarot-world-tournament"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2290790/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "revenge",
+        "type": "term"
+      },
+      "text_en": "The reincarnation of King Piccolo enters the tournament to avenge his defeat."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "kakarot-world-tournament",
+    "level": "work",
+    "parents": [
+      "kakarot-world-tournament-setting",
+      "kakarot-world-tournament-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2290790/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "kakarot-world-tournament-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "kakarot-world-tournament-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2290790/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "kakarot",
+    "franchises": [
+      "dragon-ball"
+    ],
+    "id": "kakarot-world-tournament",
+    "lines": [
+      "kakarot-world-tournament-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2290790/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2290790/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "KAKAROT - 23rd World Tournament",
+    "work_type": "story_expansion",
+    "year": 2023
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "category": "receiver_audio_delivery",
+  "facts": {
+    "container": "BWAV_ADM",
+    "roles": [
+      "dialogue",
+      "M&E"
+    ],
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "target",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing"
+        ],
+        "value": {
+          "target_lkfs": -27
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "limiter",
+        "sources": [
+          "https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing"
+        ],
+        "value": {
+          "recommended_setting": -2.3
+        }
+      }
+    ]
+  },
+  "format_id": "netflix-audio-delivery",
+  "name": "Netflix dubbing audio: publicly verified subset",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing",
+    "https://studiopartner.netflix.net/studio/branded-sound-mix-spec-and-best-practices"
+  ],
+  "spec": {
+    "owner": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-sound-mix-spec-and-best-practices"
+  }
+}

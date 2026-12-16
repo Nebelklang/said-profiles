@@ -1,0 +1,97 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "cont-toei-films-overview",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/List_of_One_Piece_films"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "continuity:toei-films",
+        "label_en": "Toei Theatrical Films Continuity",
+        "type": "continuity"
+      },
+      "text_en": "Non-canon / parallel continuity covering the 15 theatrical feature films and associated promotional prologues."
+    },
+    {
+      "conflicts": [
+        {
+          "reason": "canon_character_non_canon_film_plot",
+          "target_id": "cont-manga-prime-overview"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-strong-world-shiki",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://comicbook.com/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:strong-world-shiki",
+        "label_en": "Shiki & Strong World Canon Paradox",
+        "type": "conflict"
+      },
+      "text_en": "Golden Lion Shiki and Chapter 0 are canonical to the manga's past, but the Straw Hats' battle with him in Film: Strong World does not fit manga canon."
+    },
+    {
+      "conflicts": [
+        {
+          "reason": "canon_character_timeline_contradiction",
+          "target_id": "cont-manga-prime-overview"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-film-red-uta",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.themarysue.com/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:film-red-uta",
+        "label_en": "Uta & Film: Red Timeline Contradiction",
+        "type": "conflict"
+      },
+      "text_en": "Uta's existence and childhood link to Shanks and Luffy are canon (silhouette in Ch 1055), but Film: Red's Elegia events contradict the post-Wano manga timeline."
+    },
+    {
+      "conflicts": [
+        {
+          "reason": "unreferenced_film_character_and_plot",
+          "target_id": "cont-manga-prime-overview"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-film-z-zephyr",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://comicbook.com/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:film-z-zephyr",
+        "label_en": "Zephyr (Film: Z) Canon Status",
+        "type": "conflict"
+      },
+      "text_en": "Former Admiral Zephyr was designed by Oda with Marine-consistent backstory, but neither Zephyr nor Film: Z events appear in the main manga."
+    }
+  ],
+  "layer": {
+    "id": "continuity-toei-films",
+    "level": "continuity",
+    "parents": [
+      "franchise-one-piece"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "toei-films"
+      ],
+      "franchise": "one-piece"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

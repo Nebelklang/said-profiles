@@ -1,0 +1,385 @@
+{
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "archive_paths": {
+              "character_soundset_path": "Sounds/<set>/*.wav",
+              "evidence": "source_backed",
+              "paths": [
+                "Data/SNDVO.bif",
+                "CD2/Data/SNDVO.bif",
+                "Data/eSFXvoH.bif",
+                "CD3/Data/eSFXvo.bif"
+              ],
+              "scope": {
+                "depot": 206941,
+                "manifest": "3020122361594887165",
+                "store": "Steam"
+              },
+              "sources": [
+                "iwd-classic-depot"
+              ]
+            },
+            "other_locale_paths": {
+              "evidence": "unverified",
+              "open_question": "Q-CLASSIC-VOICE"
+            }
+          },
+          "text": {
+            "additional_install_file": "Language.ini",
+            "dialogue_archive_paths": [
+              "Data/DLGfile.bif",
+              "Data/eDLG.bif",
+              "Data/zDLG.bif"
+            ],
+            "evidence": "source_backed",
+            "open_question": "Q-IWD-INI",
+            "scope": {
+              "depot": 206941,
+              "manifest": "3020122361594887165",
+              "store": "Steam"
+            },
+            "sources": [
+              "iwd-classic-depot",
+              "ni-resources"
+            ]
+          },
+          "video_with_audio": {
+            "evidence": "source_backed",
+            "paths": [
+              "Data/MVEfileL.bif",
+              "CD2/Data/MVEfile1.bif",
+              "CD2/Data/MVEfile2.bif",
+              "CD3/Data/eMOV1.bif",
+              "CD3/Data/eMOV2.bif"
+            ],
+            "scope": {
+              "depot": 206941,
+              "manifest": "3020122361594887165",
+              "store": "Steam"
+            },
+            "sources": [
+              "iwd-classic-depot"
+            ]
+          }
+        },
+        "build_identity": {
+          "config_path": "icewind.ini",
+          "evidence": "source_backed",
+          "negative_guards": [
+            "movies/howseer.wbm"
+          ],
+          "required_relative_paths": [
+            "IDMain.exe"
+          ],
+          "sources": [
+            "ni-layout",
+            "iwd-classic-depot"
+          ],
+          "version_markers": [
+            {
+              "source": "steam_depot_manifest",
+              "value": "3020122361594887165"
+            }
+          ]
+        },
+        "locales": {
+          "complete_release_matrix": {
+            "evidence": "unverified",
+            "open_question": "Q-CLASSIC-LOCALE"
+          },
+          "observed_english_build": {
+            "evidence": "inference",
+            "scope": {
+              "depot": 206941,
+              "manifest": "3020122361594887165",
+              "store": "Steam"
+            },
+            "sources": [
+              "iwd-classic-depot"
+            ],
+            "text": [
+              "en-US"
+            ],
+            "voice": [
+              "en-US"
+            ]
+          }
+        },
+        "packaging": {
+          "evidence": "source_backed",
+          "payload": "zlib-compressed BIFF V1",
+          "scope": "classic IWD compressed archive variant",
+          "signature": "BIF ",
+          "sources": [
+            "ies-biff",
+            "gem-biff",
+            "iwd-classic-depot"
+          ],
+          "suffix": ".cbf",
+          "version": "V1.0"
+        },
+        "stores": [
+          "gog"
+        ],
+        "variant": "classic"
+      },
+      "evidence": "source_backed",
+      "id": "original",
+      "sources": [
+        "iwd-gog-support",
+        "ni-layout",
+        "iwd-classic-depot"
+      ]
+    },
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "evidence": "source_backed",
+            "locales": {
+              "de-DE": [
+                "lang/de_DE/data/SNDVO.bif"
+              ],
+              "en-US": [
+                "data/SNDVO.bif"
+              ],
+              "es-ES": [
+                "lang/es_ES/data/SNDVO.bif"
+              ],
+              "fr-FR": [
+                "lang/fr_FR/data/SNDVO.bif"
+              ],
+              "it-IT": [
+                "lang/it_IT/data/SNDVO.bif"
+              ],
+              "pl-PL": [
+                "lang/pl_PL/data/SNDVO.bif"
+              ]
+            },
+            "open_question": "Q-IWD-VOICE",
+            "scope": {
+              "depot": 321804,
+              "manifest": "8449802400019866517",
+              "store": "Steam"
+            },
+            "sources": [
+              "iwd-depot",
+              "iwd-steam"
+            ]
+          },
+          "video_with_audio": {
+            "evidence": "source_backed",
+            "localized_movie_directories": [
+              "lang/de_DE/movies/",
+              "lang/es_ES/movies/",
+              "lang/fr_FR/movies/",
+              "lang/pl_PL/movies/"
+            ],
+            "scope": {
+              "depot": 321804,
+              "manifest": "8449802400019866517",
+              "store": "Steam"
+            },
+            "sources": [
+              "iwd-depot"
+            ]
+          }
+        },
+        "build_identity": {
+          "evidence": "source_backed",
+          "required_relative_paths": [
+            "movies/howseer.wbm"
+          ],
+          "sources": [
+            "ni-layout",
+            "iwd-depot"
+          ],
+          "version_markers": [
+            {
+              "source": "steam_depot_manifest",
+              "value": "8449802400019866517"
+            }
+          ]
+        },
+        "known_pitfalls": [
+          {
+            "evidence": "source_backed",
+            "id": "steam-audio-label",
+            "sources": [
+              "iwd-steam",
+              "iwd-depot"
+            ],
+            "summary": "Steam Full Audio labels for Korean and Turkish, with no matching locale WAV/BIF entry exposed by the cited data manifest."
+          }
+        ],
+        "locales": {
+          "evidence": "source_backed",
+          "sources": [
+            "iwd-steam"
+          ],
+          "store": "Steam",
+          "subtitles": [
+            "en-US",
+            "cs-CZ",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "hu-HU",
+            "it-IT",
+            "ja-JP",
+            "ko-KR",
+            "pl-PL",
+            "pt-BR",
+            "ru-RU",
+            "tr-TR",
+            "zh-CN"
+          ],
+          "text": [
+            "en-US",
+            "cs-CZ",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "hu-HU",
+            "it-IT",
+            "ja-JP",
+            "ko-KR",
+            "pl-PL",
+            "pt-BR",
+            "ru-RU",
+            "tr-TR",
+            "zh-CN"
+          ],
+          "voice": [
+            "en-US",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "it-IT",
+            "ko-KR",
+            "pl-PL",
+            "tr-TR"
+          ],
+          "voice_label": "Full Audio"
+        },
+        "stores": [
+          "steam",
+          "gog"
+        ],
+        "variant": "enhanced"
+      },
+      "evidence": "source_backed",
+      "id": "enhanced-edition",
+      "sources": [
+        "iwd-steam",
+        "beamdog-27",
+        "iwd-gog"
+      ]
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "beamdog-27",
+        "url": "https://forums.beamdog.com/discussion/90724/2-7-baldur-039-s-gate-icewind-dale-ees-update-new-languages-improved-cloud-support-mobile-modding"
+      },
+      {
+        "ref": "gem-biff",
+        "url": "https://github.com/gemrb/gemrb/blob/edb30a6ec11fc0a91f11e14b6ddf8ec0a48f7d7b/gemrb/plugins/BIFImporter/BIFImporter.cpp"
+      },
+      {
+        "ref": "ies-biff",
+        "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bif_v1.htm"
+      },
+      {
+        "ref": "iwd-classic-depot",
+        "url": "https://steamdb.info/depot/206941/"
+      },
+      {
+        "ref": "iwd-depot",
+        "url": "https://steamdb.info/depot/321804/"
+      },
+      {
+        "ref": "iwd-gog",
+        "url": "https://www.gog.com/en/game/icewind_dale_enhanced_edition"
+      },
+      {
+        "ref": "iwd-gog-support",
+        "url": "https://support.gog.com/hc/en-us/articles/9002914056989-Icewind-Dale-Complete-how-to-access-the-classic-version"
+      },
+      {
+        "ref": "iwd-steam",
+        "url": "https://store.steampowered.com/app/321800/Icewind_Dale_Enhanced_Edition/?curator_clanid=43941312"
+      },
+      {
+        "ref": "ni-layout",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+      },
+      {
+        "ref": "ni-resources",
+        "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/ResourceFactory.java"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:infinity-engine"
+  ],
+  "kind": "title",
+  "profile_id": "icewind-dale-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "beamdog-27",
+      "url": "https://forums.beamdog.com/discussion/90724/2-7-baldur-039-s-gate-icewind-dale-ees-update-new-languages-improved-cloud-support-mobile-modding"
+    },
+    {
+      "id": "gem-biff",
+      "url": "https://github.com/gemrb/gemrb/blob/edb30a6ec11fc0a91f11e14b6ddf8ec0a48f7d7b/gemrb/plugins/BIFImporter/BIFImporter.cpp"
+    },
+    {
+      "id": "ies-biff",
+      "url": "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/bif_v1.htm"
+    },
+    {
+      "id": "iwd-classic-depot",
+      "url": "https://steamdb.info/depot/206941/"
+    },
+    {
+      "id": "iwd-depot",
+      "url": "https://steamdb.info/depot/321804/"
+    },
+    {
+      "id": "iwd-gog",
+      "url": "https://www.gog.com/en/game/icewind_dale_enhanced_edition"
+    },
+    {
+      "id": "iwd-gog-support",
+      "url": "https://support.gog.com/hc/en-us/articles/9002914056989-Icewind-Dale-Complete-how-to-access-the-classic-version"
+    },
+    {
+      "id": "iwd-steam",
+      "url": "https://store.steampowered.com/app/321800/Icewind_Dale_Enhanced_Edition/?curator_clanid=43941312"
+    },
+    {
+      "id": "ni-layout",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/Profile.java"
+    },
+    {
+      "id": "ni-resources",
+      "url": "https://github.com/Argent77/NearInfinity/blob/d6be4c8e3a26b80d56eecac459c89ef22a1cf39d/src/org/infinity/resource/ResourceFactory.java"
+    }
+  ],
+  "title": {
+    "display_name": "Icewind Dale",
+    "game_id": "icewind-dale",
+    "platforms": [
+      "pc-windows"
+    ]
+  }
+}

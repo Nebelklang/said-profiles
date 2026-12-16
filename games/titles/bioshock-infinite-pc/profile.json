@@ -1,0 +1,368 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bioshock-en",
+          "bioshock-de",
+          "bioshock-wwise-tool",
+          "bioshock-fr",
+          "bioshock-it",
+          "bioshock-es",
+          "bioshock-ja"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "wwise-bnk-and-pck",
+          "paths": [
+            "XGame/Content/Audio/Packed/Windows/Banks/German/*.bnk",
+            "XGame/Content/Audio/Packed/Windows/Packs/German/CombinedStreaming_German.pck"
+          ]
+        },
+        "en-US": {
+          "container": "wwise-bnk-and-pck",
+          "paths": [
+            "XGame/Content/Audio/Packed/Windows/Banks/English(US)/*.bnk",
+            "XGame/Content/Audio/Packed/Windows/Packs/English(US)/CombinedStreaming_English(US).pck"
+          ]
+        },
+        "es-ES": {
+          "container": "wwise-bnk-and-pck",
+          "paths": [
+            "XGame/Content/Audio/Packed/Windows/Banks/Spanish(Spain)/*.bnk",
+            "XGame/Content/Audio/Packed/Windows/Packs/Spanish(Spain)/CombinedStreaming_Spanish(Spain).pck"
+          ]
+        },
+        "fr-FR": {
+          "container": "wwise-bnk-and-pck",
+          "paths": [
+            "XGame/Content/Audio/Packed/Windows/Banks/French(France)/*.bnk",
+            "XGame/Content/Audio/Packed/Windows/Packs/French(France)/CombinedStreaming_French(France).pck"
+          ]
+        },
+        "it-IT": {
+          "container": "wwise-bnk-and-pck",
+          "paths": [
+            "XGame/Content/Audio/Packed/Windows/Banks/Italian/*.bnk",
+            "XGame/Content/Audio/Packed/Windows/Packs/Italian/CombinedStreaming_Italian.pck"
+          ]
+        },
+        "ja-JP": {
+          "container": "wwise-bnk-and-pck",
+          "paths": [
+            "XGame/Content/Audio/Packed/Windows/Banks/Japanese/*.bnk",
+            "XGame/Content/Audio/Packed/Windows/Packs/Japanese/CombinedStreaming_Japanese.pck"
+          ]
+        }
+      },
+      "note": "The inspected Windows depots expose bank and streaming-pack paths for all six advertised full-audio locales."
+    },
+    "subtitles": {
+      "additional_lookup_report": {
+        "evidence": {
+          "classification": "source_supported",
+          "confidence": "community_reported",
+          "source_refs": [
+            "bioshock-text-report"
+          ]
+        },
+        "note": "A community test reports gameplay subtitle lookup from the locale's XGame/Localization tree."
+      },
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "XGame/Localization/<locale-code>/Arc_XSubtitles.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bioshock-en",
+          "bioshock-de",
+          "bioshock-fr",
+          "bioshock-it",
+          "bioshock-es",
+          "bioshock-ja"
+        ]
+      },
+      "note": "Published filenames identify a subtitle table in each full-audio locale. Other gameplay and cinematic subtitle key coverage remains unresolved."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "XGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bioshock-en",
+          "bioshock-de",
+          "bioshock-cht",
+          "bioshock-fr",
+          "bioshock-it",
+          "bioshock-es",
+          "bioshock-ja"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "es-ES": "ESN",
+        "fr-FR": "FRA",
+        "it-IT": "ITA",
+        "ja-JP": "JPN",
+        "zh-Hant": "CHT"
+      },
+      "note": "Observed localization codes include all documented voice locales and Traditional Chinese. The advertised supported languages are recorded separately."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "XGame/Movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bioshock-movies"
+        ]
+      },
+      "note": "The Windows depot shows the container files. Audio presence and IDs remain unresolved per movie."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bioshock-binaries",
+        "bioshock-en",
+        "bioshock-movies"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win32/BioShockInfinite.exe",
+      "XGame/Movies/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "8870"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Worldwide storefront language matrix with region-dependent entitlement. Language paths apply to observed Windows payloads."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bioshock-store",
+          "bioshock-depots"
+        ]
+      },
+      "id": "steam-windows"
+    },
+    {
+      "differences": {
+        "note": "2K identifies Russian, Polish and Japanese territorial releases. Their localizations are subject to entitlement and the 2K FAQ does not provide a current per-SKU build matrix."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bioshock-2k"
+        ]
+      },
+      "id": "territorial-skus"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://support.2k.com/hc/en-us/articles/205575277-BioShock-Infinite-FAQ"
+      },
+      {
+        "url": "https://steamdb.info/depot/8878/"
+      },
+      {
+        "url": "https://steamdb.info/depot/214939/"
+      },
+      {
+        "url": "https://steamdb.info/depot/224081/"
+      },
+      {
+        "url": "https://steamdb.info/app/8870/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/8875/"
+      },
+      {
+        "url": "https://steamdb.info/depot/224082/"
+      },
+      {
+        "url": "https://steamdb.info/depot/224083/"
+      },
+      {
+        "url": "https://steamdb.info/depot/224084/"
+      },
+      {
+        "url": "https://steamdb.info/depot/224085/"
+      },
+      {
+        "url": "https://steamdb.info/depot/8876/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/8870/?l=english"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=153481456"
+      },
+      {
+        "url": "https://github.com/f1ac/Wwise-Audio-Unpacker"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "format_facts": {
+    "bioshock-infinite-pc": {
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1"
+      },
+      "sources": [
+        "https://github.com/f1ac/Wwise-Audio-Unpacker/blob/master/README.md",
+        "https://store.steampowered.com/app/8870/"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bioshock-store",
+          "bioshock-2k"
+        ]
+      },
+      "id": "infinite-entitlement",
+      "severity": "medium",
+      "summary": "Storefront language availability can differ by territorial SKU. 2K documents save portability across language choices, not a universal depot entitlement."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bioshock-store",
+        "bioshock-2k"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "bioshock-2k"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "pl-PL",
+      "pt-BR",
+      "ru-RU",
+      "ja-JP",
+      "ko-KR",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ja-JP"
+    ]
+  },
+  "profile_id": "bioshock-infinite-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "BioShock Infinite",
+    "game_id": "bioshock-infinite",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

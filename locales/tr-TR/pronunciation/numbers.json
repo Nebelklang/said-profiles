@@ -1,0 +1,729 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "cardinal",
+        "examples": [
+          {
+            "input": "0",
+            "spoken": "sıfır"
+          },
+          {
+            "input": "105",
+            "spoken": "yüz beş"
+          },
+          {
+            "input": "1005",
+            "spoken": "bin beş"
+          },
+          {
+            "input": "1000000",
+            "spoken": "bir milyon"
+          }
+        ],
+        "rule": "Read base-ten groups. Omit bir before yüz or bin when that group starts with one. Retain bir before larger scale words."
+      },
+      "id": "tr-number-cardinal",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "grouped_cardinal",
+        "examples": [
+          {
+            "input": "1.234",
+            "spoken": "bin iki yüz otuz dört"
+          }
+        ],
+        "rule": "In Turkish numeric context, accept dots between complete three-digit groups."
+      },
+      "id": "tr-number-grouped-cardinal",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "signed_number",
+        "examples": [
+          {
+            "input": "−12",
+            "spoken": "eksi on iki"
+          },
+          {
+            "input": "+12",
+            "spoken": "artı on iki"
+          }
+        ],
+        "rule": "Read a unary minus or explicit positive sign before the magnitude."
+      },
+      "id": "tr-number-signed-number",
+      "source": {
+        "url": "https://sozluk.gov.tr/gts?ara=eksi"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "identifier",
+        "examples": [
+          {
+            "input": "007",
+            "spoken": "sıfır sıfır yedi"
+          },
+          {
+            "input": "0850",
+            "spoken": "sıfır sekiz beş sıfır"
+          }
+        ],
+        "rule": "Read each digit in declared PIN, serial or telephone groups."
+      },
+      "id": "tr-number-digit-string",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/tr.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "decimal_spoken",
+        "examples": [
+          {
+            "input": "27,5",
+            "spoken": "yirmi yedi virgül beş"
+          },
+          {
+            "input": "3,05",
+            "spoken": "üç virgül sıfır beş"
+          },
+          {
+            "input": "0,20",
+            "spoken": "sıfır virgül iki sıfır"
+          },
+          {
+            "input": "1.234,56",
+            "spoken": "bin iki yüz otuz dört virgül elli altı"
+          }
+        ],
+        "rule": "Read the integer, virgül and the fraction. Read the fractional digits individually when a leading or trailing zero carries precision."
+      },
+      "id": "tr-number-decimal",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "decimal_instruction",
+        "examples": [
+          {
+            "input": "3,05",
+            "spoken": "üç tam yüzde beş"
+          },
+          {
+            "input": "1,7",
+            "spoken": "bir tam onda yedi"
+          }
+        ],
+        "rule": "Use tam and a place-value denominator for classroom reading."
+      },
+      "id": "tr-number-decimal-place-value",
+      "source": {
+        "url": "https://mus.meb.gov.tr/meb_iys_dosyalar/2021_01/06134515_5SINIF_210104_154215.pdf#page=58"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "fraction",
+        "examples": [
+          {
+            "input": "5/8",
+            "spoken": "beş bölü sekiz"
+          }
+        ],
+        "rule": "Read numerator bölü denominator in a mathematical fraction."
+      },
+      "id": "tr-number-fraction",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "fraction_prose",
+        "examples": [
+          {
+            "input": "5/8",
+            "spoken": "sekizde beş"
+          },
+          {
+            "input": "1/2 saat",
+            "spoken": "yarım saat"
+          }
+        ],
+        "rule": "For prose use the denominator in the locative before the numerator."
+      },
+      "id": "tr-number-fraction-prose",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "ordinal",
+        "examples": [
+          {
+            "input": "4.",
+            "spoken": "dördüncü"
+          },
+          {
+            "input": "31.",
+            "spoken": "otuz birinci"
+          },
+          {
+            "input": "80.",
+            "spoken": "sekseninci"
+          }
+        ],
+        "rule": "In an ordinal slot, derive the ordinal from the cardinal's final word using Turkish vowel harmony and stem alternation."
+      },
+      "id": "tr-number-ordinal-dot",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "ordinal",
+        "examples": [
+          {
+            "input": "42’nci",
+            "spoken": "kırk ikinci"
+          },
+          {
+            "input": "8'inci",
+            "spoken": "sekizinci"
+          },
+          {
+            "input": "4.’üncü"
+          }
+        ],
+        "rule": "Recognize apostrophe plus an ordinal suffix. Reparse malformed dot-plus-suffix forms through review."
+      },
+      "id": "tr-number-ordinal-suffix",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "distributive",
+        "examples": [
+          {
+            "input": "3 each",
+            "spoken": "üçer"
+          },
+          {
+            "input": "6 each",
+            "spoken": "altışar"
+          }
+        ],
+        "rule": "Use the inflected word for a distributive numeric value."
+      },
+      "id": "tr-number-distributive",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "date_dmy",
+        "examples": [
+          {
+            "input": "08.12.2026",
+            "spoken": "sekiz Aralık iki bin yirmi altı"
+          },
+          {
+            "input": "8 Aralık 2026",
+            "spoken": "sekiz Aralık iki bin yirmi altı"
+          },
+          {
+            "input": "8/12/26"
+          }
+        ],
+        "rule": "Read Gregorian day, month name and full year. Parse slashes or hyphens as dates only in a declared date field or an unambiguous date context."
+      },
+      "id": "tr-number-date-dmy",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "date_ymd",
+        "examples": [
+          {
+            "input": "2026-12-08",
+            "spoken": "sekiz Aralık iki bin yirmi altı"
+          }
+        ],
+        "rule": "Resolve a declared ISO date as year-month-day. Speak day, month name and year."
+      },
+      "id": "tr-number-date-iso",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/tr.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "time_24h",
+        "examples": [
+          {
+            "input": "14:30",
+            "spoken": "on dört otuz"
+          },
+          {
+            "input": "14.05",
+            "spoken": "on dört sıfır beş"
+          },
+          {
+            "input": "09:00",
+            "spoken": "dokuz"
+          },
+          {
+            "input": "00:00",
+            "spoken": "gece yarısı"
+          }
+        ],
+        "rule": "Read hours and minutes separately. For exact hours use the hour alone, or tam plus the hour when emphasis is intended."
+      },
+      "id": "tr-number-time-24h",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/tr.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "time_conversational",
+        "examples": [
+          {
+            "input": "07:30",
+            "spoken": "yedi buçuk"
+          },
+          {
+            "input": "09:10",
+            "spoken": "dokuzu on geçiyor"
+          },
+          {
+            "input": "16:45",
+            "spoken": "beşe çeyrek var"
+          }
+        ],
+        "rule": "Use explicit present-time cues for half past, past and to forms."
+      },
+      "id": "tr-number-time-conversational",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "duration",
+        "examples": [
+          {
+            "input": "03:01",
+            "spoken": "üç dakika bir saniye"
+          },
+          {
+            "input": "01:03:01",
+            "spoken": "bir saat üç dakika bir saniye"
+          }
+        ],
+        "rule": "Resolve a typed timer to minutes:seconds or hours:minutes:seconds from field metadata. Say each labelled component."
+      },
+      "id": "tr-number-duration-clock",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/tr.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "currency_try",
+        "examples": [
+          {
+            "input": "₺12,05",
+            "spoken": "on iki lira beş kuruş"
+          },
+          {
+            "input": "0,50 TL",
+            "spoken": "elli kuruş"
+          },
+          {
+            "input": "12,00 TRY",
+            "spoken": "on iki Türk lirası"
+          }
+        ],
+        "rule": "Read lira and kuruş from the two-digit minor units."
+      },
+      "id": "tr-number-currency-lira",
+      "source": {
+        "url": "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Banka%2BHakkinda/TL%2BSimgesi/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "currency_iso",
+        "examples": [
+          {
+            "input": "12,05 EUR",
+            "spoken": "on iki avro beş sent"
+          },
+          {
+            "input": "12 USD",
+            "spoken": "on iki Amerikan doları"
+          },
+          {
+            "input": "120 JPY",
+            "spoken": "yüz yirmi Japon yeni"
+          },
+          {
+            "input": "$20"
+          },
+          {
+            "input": "¥20"
+          }
+        ],
+        "rule": "Use ISO currency context for symbol ambiguity and minor-unit scale."
+      },
+      "id": "tr-number-currency-other",
+      "source": {
+        "url": "https://www.iso.org/standard/64758.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "percentage",
+        "examples": [
+          {
+            "input": "%25",
+            "spoken": "yüzde yirmi beş"
+          },
+          {
+            "input": "%0,5",
+            "spoken": "yüzde sıfır virgül beş"
+          }
+        ],
+        "rule": "Read yüzde before the magnitude in a Turkish percentage."
+      },
+      "id": "tr-number-percent",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "permille",
+        "examples": [
+          {
+            "input": "‰5",
+            "spoken": "binde beş"
+          }
+        ],
+        "rule": "Read binde before the magnitude."
+      },
+      "id": "tr-number-permille",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "measurement",
+        "examples": [
+          {
+            "input": "36 kg",
+            "spoken": "otuz altı kilogram"
+          },
+          {
+            "input": "0,25 m",
+            "spoken": "sıfır virgül yirmi beş metre"
+          },
+          {
+            "input": "7 °C",
+            "spoken": "yedi santigrat derece"
+          },
+          {
+            "input": "120 Hz",
+            "spoken": "yüz yirmi hertz"
+          }
+        ],
+        "rule": "Read the magnitude followed by the singular unit."
+      },
+      "id": "tr-number-unit-si",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/tr.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "measurement",
+        "examples": [
+          {
+            "input": "18 m²",
+            "spoken": "on sekiz metrekare"
+          },
+          {
+            "input": "6 cm³",
+            "spoken": "altı santimetreküp"
+          }
+        ],
+        "rule": "Read squared or cubed SI units as compounds."
+      },
+      "id": "tr-number-unit-area-volume",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "measurement_rate",
+        "examples": [
+          {
+            "input": "100 km/h",
+            "spoken": "saatte yüz kilometre"
+          },
+          {
+            "input": "6 m/s",
+            "spoken": "saniyede altı metre"
+          }
+        ],
+        "rule": "Resolve slash as per-unit within a measurement."
+      },
+      "id": "tr-number-unit-rate",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/tr.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "digital_measurement",
+        "examples": [
+          {
+            "input": "8 GB",
+            "spoken": "sekiz gigabayt"
+          },
+          {
+            "input": "16 MB",
+            "spoken": "on altı megabayt"
+          },
+          {
+            "input": "32 Mb",
+            "spoken": "otuz iki megabit"
+          }
+        ],
+        "rule": "Resolve the unit before reading the number."
+      },
+      "id": "tr-number-unit-data",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/tr.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "game_performance",
+        "examples": [
+          {
+            "input": "60 FPS",
+            "spoken": "saniyede altmış kare"
+          }
+        ],
+        "rule": "Expand FPS as frames per second in numeric performance context."
+      },
+      "id": "tr-number-unit-frame-rate",
+      "source": {
+        "url": "https://www.nvidia.com/tr-tr/geforce/rtx/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "title_number",
+        "examples": [
+          {
+            "entry_id": "tr-name-final-fantasy-vii",
+            "input": "Final Fantasy VII"
+          },
+          {
+            "input": "VII"
+          }
+        ],
+        "rule": "Use a project title reading only where the title entry resolves cardinal versus ordinal."
+      },
+      "id": "tr-number-roman-title",
+      "source": {
+        "url": "https://na.store.square-enix-games.com/video-games/franchise/final-fantasy-vii"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "historical_ordinal",
+        "examples": [
+          {
+            "input": "VII. yüzyıl",
+            "spoken": "yedinci yüzyıl"
+          },
+          {
+            "input": "II. Mahmut",
+            "spoken": "ikinci Mahmut"
+          }
+        ],
+        "rule": "In regnal and century contexts, read the Roman numeral as an ordinal."
+      },
+      "id": "tr-number-roman-ordinal",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "software_version",
+        "examples": [
+          {
+            "input": "1.0.2",
+            "spoken": "bir nokta sıfır nokta iki"
+          },
+          {
+            "input": "v2.10.3",
+            "spoken": "sürüm iki nokta on nokta üç"
+          },
+          {
+            "input": "1.0.2-rc.1+47"
+          }
+        ],
+        "rule": "In a declared version field, read each numeric component with nokta as a separator. Classify prerelease/build identifiers separately."
+      },
+      "id": "tr-number-version",
+      "source": {
+        "url": "https://semver.org/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "sports_or_game_score",
+        "examples": [
+          {
+            "input": "3:1",
+            "spoken": "üç bir"
+          },
+          {
+            "input": "0-0",
+            "spoken": "sıfır sıfır"
+          },
+          {
+            "input": "12–10",
+            "spoken": "on iki on"
+          }
+        ],
+        "rule": "With a score field, read the displayed values in order. Resolve score-versus-clock ambiguity from the field."
+      },
+      "id": "tr-number-score",
+      "source": {
+        "url": "https://download.microsoft.com/download/c/7/e/c7e1f405-1a5a-418d-a56d-3a8c183cabd9/tur-tur-StyleGuide.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "score_with_result_verb",
+        "examples": [
+          {
+            "input": "3:1 kazandık",
+            "spoken": "üçe bir kazandık"
+          },
+          {
+            "input": "2:2 berabere kaldık",
+            "spoken": "iki iki berabere kaldık"
+          }
+        ],
+        "rule": "For a score integrated into a result clause, use a dative first score where required by syntax."
+      },
+      "id": "tr-number-score-inflected",
+      "source": {
+        "url": "https://download.microsoft.com/download/c/7/e/c7e1f405-1a5a-418d-a56d-3a8c183cabd9/tur-tur-StyleGuide.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "ratio",
+        "examples": [
+          {
+            "input": "3:1",
+            "spoken": "üçe bir"
+          },
+          {
+            "input": "16:9",
+            "spoken": "on altıya dokuz"
+          }
+        ],
+        "rule": "In a declared ratio, read the first value with the dative followed by the second."
+      },
+      "id": "tr-number-ratio",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "range",
+        "examples": [
+          {
+            "input": "3–5",
+            "spoken": "üç ila beş"
+          },
+          {
+            "input": "10–20 kg",
+            "spoken": "on ila yirmi kilogram"
+          }
+        ],
+        "rule": "Read both ends with ila or the ablative-to-dative construction."
+      },
+      "id": "tr-number-range",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "tr-TR",
+  "schema": "said.locale.pronunciation.v1"
+}

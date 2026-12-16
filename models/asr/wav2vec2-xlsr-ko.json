@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "ko"
+        ],
+        "namespace": "locale_or_language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/w11wo/wav2vec2-xls-r-300m-korean"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Zeroth Korean",
+        "metric": "wer_pct",
+        "values": {
+          "ko": 29.54
+        }
+      },
+      "id": "quality-1",
+      "source": [
+        {
+          "url": "https://huggingface.co/w11wo/wav2vec2-xls-r-300m-korean"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Zeroth Korean",
+        "metric": "cer_pct",
+        "values": {
+          "ko": 9.53
+        }
+      },
+      "id": "quality-2",
+      "source": [
+        {
+          "url": "https://huggingface.co/w11wo/wav2vec2-xls-r-300m-korean"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "wav2vec2-xlsr-ko",
+  "schema": "said.model.registry.v1"
+}

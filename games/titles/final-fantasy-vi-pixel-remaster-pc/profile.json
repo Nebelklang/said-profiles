@@ -1,0 +1,134 @@
+{
+  "assets": {
+    "audio_voice": {
+      "sung_vocals": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "pr-opera"
+          ]
+        },
+        "independent_of_text": false,
+        "locales": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "ja",
+          "ko"
+        ],
+        "scope": "opera scene",
+        "switching": "follows game configuration language"
+      }
+    },
+    "text": {
+      "evidence": {
+        "confidence": "community_reported",
+        "sources": [
+          "pr6-message"
+        ]
+      },
+      "member_examples": [
+        "Assets/GameAssets/Serial/Data/Message/system_en.txt"
+      ],
+      "message_group": "message"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "pr6-depot",
+        "pr6-steam"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FINAL FANTASY VI_Data/StreamingAssets/aa/StandaloneWindows64/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1173820"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "1173821"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "pr-opera",
+        "url": "https://na.finalfantasy.com/news/1926"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "pr6-depot",
+        "url": "https://steamdb.info/depot/1173821/"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "pr6-message",
+        "url": "https://www.nexusmods.com/finalfantasy6pixelremaster/mods/127?tab=posts"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "pr6-steam",
+        "url": "https://store.steampowered.com/app/1173820/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "switching": "in_game_configuration_language",
+    "switching_evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "pr-opera"
+      ]
+    }
+  },
+  "profile_id": "final-fantasy-vi-pixel-remaster-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "shared_findings": [
+    "ff-pixel-remaster-steam"
+  ],
+  "source_references": [
+    {
+      "id": "pr-opera",
+      "url": "https://na.finalfantasy.com/news/1926"
+    },
+    {
+      "id": "pr6-depot",
+      "url": "https://steamdb.info/depot/1173821/"
+    },
+    {
+      "id": "pr6-message",
+      "url": "https://www.nexusmods.com/finalfantasy6pixelremaster/mods/127?tab=posts"
+    },
+    {
+      "id": "pr6-steam",
+      "url": "https://store.steampowered.com/app/1173820/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy VI Pixel Remaster",
+    "game_id": "final-fantasy-vi-pixel-remaster",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

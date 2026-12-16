@@ -1,0 +1,205 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-meta-tes-online",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/306130/The_Elder_Scrolls_Online/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:tes-online",
+        "label_en": "The Elder Scrolls Online",
+        "type": "work"
+      },
+      "text_en": "The Elder Scrolls Online (game, 2014), release order #14."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "utterance-prophet-identity",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "tes-online"
+      },
+      "source": {
+        "url": "https://en.uesp.net/wiki/Lore:Main_Page"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:varen-aquilarios",
+        "type": "character"
+      },
+      "text_en": "The blind guide introduces himself solely as 'The Prophet' early in ESO, concealing his past as former Emperor Varen Aquilarios."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "base-2014",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "306130",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-tes-online-steam-306130",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:eso-l10n",
+      "scope": {
+        "works": [
+          "tes-online"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/306130/The_Elder_Scrolls___Online/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-tes-online-steam-306130",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes-online-fact-name",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes-online"
+        ]
+      },
+      "source": {
+        "url": "https://hilfe.elderscrollsonline.com/app/answers/detail/a_id/4283/~/wer-ist-dieser-mannimarco%2C-der-mich-anschreit%2C-dass-ich-in-meine-zelle-zur%C3%BCck"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "name",
+        "type": "term"
+      },
+      "text_en": "Mannimarco is also known as König der Würmer."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes-online-fact-service",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes-online"
+        ]
+      },
+      "source": {
+        "url": "https://hilfe.elderscrollsonline.com/app/answers/detail/a_id/4283/~/wer-ist-dieser-mannimarco%2C-der-mich-anschreit%2C-dass-ich-in-meine-zelle-zur%C3%BCck"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "service",
+        "type": "term"
+      },
+      "text_en": "The Altmer mage works for Molag Bal."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "tes-online-fact-goal",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "tes-online"
+        ]
+      },
+      "source": {
+        "url": "https://hilfe.elderscrollsonline.com/app/answers/detail/a_id/4283/~/wer-ist-dieser-mannimarco%2C-der-mich-anschreit%2C-dass-ich-in-meine-zelle-zur%C3%BCck"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "goal",
+        "type": "term"
+      },
+      "text_en": "Molag Bal wants to draw Tamriel into Kalthafen."
+    }
+  ],
+  "layer": {
+    "id": "work-tes-online",
+    "level": "work",
+    "parents": [
+      "franchise-the-elder-scrolls",
+      "continuity-tamriel-prime",
+      "line-online-mmo"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "franchise": "the-elder-scrolls",
+      "works": [
+        "tes-online"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "tamriel-prime": "2E 582"
+    },
+    "continuities": [
+      "tamriel-prime"
+    ],
+    "editions": [
+      {
+        "id": "base-2014",
+        "notes": "Initial PC launch (April 4, 2014); full German text and voice dub",
+        "year": 2014
+      },
+      {
+        "id": "tamriel-unlimited-2015",
+        "notes": "Buy-to-play relaunch & console release",
+        "year": 2015
+      },
+      {
+        "id": "chapters-2017-2024",
+        "notes": "Annual Chapters: Morrowind (2017), Summerset (2018), Elsweyr (2019), Greymoor (2020), Blackwood (2021), High Isle (2022), Necrom (2023), Gold Road (2024)",
+        "year": 2024
+      },
+      {
+        "id": "content-pass-2025",
+        "notes": "Transition from annual Chapters to 2025 Content Pass framework",
+        "year": 2025
+      },
+      {
+        "id": "seasons-2026",
+        "notes": "Quarterly Seasons model: Season Zero Dawn and Dusk (Apr 2026), Season One Return of the Thieves Guild (Jul 2026)",
+        "year": 2026
+      }
+    ],
+    "franchises": [
+      "the-elder-scrolls"
+    ],
+    "id": "tes-online",
+    "lines": [
+      "online-mmo"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/306130/The_Elder_Scrolls___Online/"
+        }
+      }
+    ],
+    "release_order": 14,
+    "title_en": "The Elder Scrolls Online",
+    "year": 2014
+  }
+}

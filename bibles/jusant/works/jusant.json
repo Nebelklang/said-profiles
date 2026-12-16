@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "jusant-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1977170",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-jusant-steam-1977170",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "jusant"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1977170/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-jusant-steam-1977170",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "jusant-fact-companion",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "jusant"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/jusant/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "companion",
+        "type": "term"
+      },
+      "text_en": "Ballast is a water creature that accompanies the climber."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "jusant-fact-nature",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "jusant"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1977170/Jusant/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "nature",
+        "type": "term"
+      },
+      "text_en": "The companion awakens nature and reveals clues to the past of the tower."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "jusant-fact-ascent",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "jusant"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1977170/Jusant/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ascent",
+        "type": "term"
+      },
+      "text_en": "Different routes lead towards the summit of a giant tower."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "jusant",
+    "level": "work",
+    "parents": [
+      "jusant-setting",
+      "jusant-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1977170/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "jusant-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "jusant-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1977170/"
+        },
+        "status": "confirmed",
+        "title_en": "Jusant (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "jusant"
+    ],
+    "id": "jusant",
+    "lines": [
+      "jusant-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1977170/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1977170/"
+    },
+    "status": "confirmed",
+    "title_en": "Jusant",
+    "year": 2023
+  }
+}

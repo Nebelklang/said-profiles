@@ -1,0 +1,104 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2410.06885"
+        },
+        {
+          "url": "https://huggingface.co/SWivid/E2-TTS"
+        },
+        {
+          "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS/blob/main/src/f5_tts/api.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "en",
+            "zh"
+          ],
+          "scope": "benchmark_subset"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2410.06885"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "f5-tts",
+          "PyTorch"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/SWivid/E2-TTS"
+        },
+        {
+          "url": "https://pypi.org/project/f5-tts/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "gpu": "RTX 3090",
+            "nfe": 32,
+            "rtf": 0.68,
+            "workload": "10 s, LibriSpeech-PC test-clean"
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2410.06885"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "user_text_or_asr"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2410.06885"
+        },
+        {
+          "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS/blob/main/src/f5_tts/api.py"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "e2-tts-swivid",
+  "schema": "said.model.registry.v1"
+}

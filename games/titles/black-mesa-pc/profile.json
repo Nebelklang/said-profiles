@@ -1,0 +1,344 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "bm-standalone",
+          "bm-base"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "source-vpk",
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "bm-standalone",
+              "bm-base"
+            ]
+          },
+          "path_kind": "documented gameinfo mount target",
+          "paths": [
+            "bms/bms_sound_vo_english.vpk"
+          ],
+          "physical_index_candidate": {
+            "evidence": {
+              "claim": "source-supported",
+              "confidence": "community_reported",
+              "source_refs": [
+                "bm-voice-report"
+              ]
+            },
+            "member_roots": [
+              "sound/vox/"
+            ],
+            "paths": [
+              "bms/bms_sound_vo_english_dir.vpk"
+            ]
+          }
+        }
+      }
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "format": "source-caption-txt-dat",
+          "member_paths": [
+            "resource/closecaption_english.txt",
+            "resource/closecaption_english.dat"
+          ],
+          "paths": [
+            "bms/bms_misc_dir.vpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "bm-misc",
+          "bm-test"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "vgui-localization-tokens",
+          "member_paths": [
+            "resource/bms_<steam_language>.txt"
+          ],
+          "paths": [
+            "bms/bms_misc_dir.vpk"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "bm-misc",
+          "bm-test"
+        ]
+      }
+    },
+    "video_with_audio": null
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      362891
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bm-base"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bms/gameinfo.txt",
+      "bms/bms_misc_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "362890"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/362891/"
+      },
+      {
+        "url": "https://steamdb.info/depot/362891/?vpk=2360"
+      },
+      {
+        "url": "https://www.blackmesagame.com/workshop/docs/how-the-game-finds-your-files"
+      },
+      {
+        "url": "https://www.blackmesagame.com/workshop/docs/making-a-standalone-mod"
+      },
+      {
+        "url": "https://store.steampowered.com/app/362890/?l=english"
+      },
+      {
+        "url": "https://www.blackmesagame.com/workshop/docs/testing-before-you-publish"
+      },
+      {
+        "url": "https://steamcommunity.com/app/362890/discussions/0/1681441347867354432/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bm-standalone",
+          "bm-test"
+        ]
+      },
+      "id": "avoid-global-campaign-strings",
+      "summary": "Crowbar Collective's Workshop checklist warns about global bms, gameui and closecaption files in ordinary add-ons."
+    }
+  ],
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bm-store"
+      ]
+    },
+    "subtitles": [
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ka",
+      "ko",
+      "lt",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ka",
+      "ko",
+      "lt",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "tr",
+      "uk",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "source-supported",
+      "source_refs": [
+        "bm-standalone",
+        "bm-mount",
+        "bm-test"
+      ]
+    },
+    "local_testing_overlay": "bms/custom/",
+    "strategy": "isolated_black_mesa_standalone_mod"
+  },
+  "profile_id": "black-mesa-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bm-base",
+      "url": "https://steamdb.info/depot/362891/"
+    },
+    {
+      "id": "bm-misc",
+      "url": "https://steamdb.info/depot/362891/?vpk=2360"
+    },
+    {
+      "id": "bm-mount",
+      "url": "https://www.blackmesagame.com/workshop/docs/how-the-game-finds-your-files"
+    },
+    {
+      "id": "bm-standalone",
+      "url": "https://www.blackmesagame.com/workshop/docs/making-a-standalone-mod"
+    },
+    {
+      "id": "bm-store",
+      "url": "https://store.steampowered.com/app/362890/?l=english"
+    },
+    {
+      "id": "bm-test",
+      "url": "https://www.blackmesagame.com/workshop/docs/testing-before-you-publish"
+    },
+    {
+      "id": "bm-voice-report",
+      "url": "https://steamcommunity.com/app/362890/discussions/0/1681441347867354432/"
+    }
+  ],
+  "title": {
+    "display_name": "Black Mesa",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bm-store"
+      ]
+    },
+    "game_id": "black-mesa",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "char-passos",
+      "kind": "character",
+      "source": {
+        "url": "https://www.mobygames.com/game/55986/max-payne-3/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:passos",
+        "label_en": "Raul Passos",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "char-rodrigo-branco",
+      "kind": "character",
+      "source": {
+        "url": "https://store.steampowered.com/app/204100/Max_Payne_3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rodrigo-branco",
+        "label_en": "Rodrigo Branco",
+        "type": "character"
+      },
+      "text_en": "São Paulo real estate magnate."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-sao-paulo",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/204100/Max_Payne_3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sao-paulo",
+        "label_en": "São Paulo",
+        "type": "concept"
+      },
+      "term_type": "place"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-comando-sombra",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.rockstargames.com/newswire/article/ak14o88387583k/max-payne-3-original-artwork-factions-series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:comando-sombra",
+        "label_en": "Comando Sombra",
+        "type": "concept"
+      },
+      "term_type": "organization"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-ufe",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.rockstargames.com/newswire/article/ak14o88387583k/max-payne-3-original-artwork-factions-series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:ufe",
+        "label_en": "Unidade de Forças Especiais",
+        "type": "concept"
+      },
+      "term_type": "organization"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-cracha-preto",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.rockstargames.com/newswire/article/ak14o88387583k/max-payne-3-original-artwork-factions-series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:cracha-preto",
+        "label_en": "Crachá Preto",
+        "type": "concept"
+      },
+      "term_type": "organization"
+    },
+    {
+      "actor_id": "actor:james-mccaffrey",
+      "evidence": "source_backed",
+      "id": "cast-mp3-max-payne-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://www.rockstargames.com/newswire/article/75o94113177534/from-nyc-to-so-paulo-behind-the-scenes-of-max-payne-3s-voiceover.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:max-payne",
+        "type": "character"
+      }
+    },
+    {
+      "actor_id": "actor:julian-rebolledo",
+      "evidence": "source_backed",
+      "id": "cast-mp3-passos-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "recording_channel": "voice_over",
+      "source": {
+        "url": "https://www.imdb.com/title/tt1407064/characters/nm8814816/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:passos",
+        "type": "character"
+      }
+    },
+    {
+      "audio": false,
+      "edition": "mp3-windows",
+      "evidence": "source_backed",
+      "id": "language-mp3-windows-de-de",
+      "kind": "language_availability",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://store.steampowered.com/app/204100/Max_Payne_3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mp3",
+        "type": "work"
+      },
+      "subtitles": true,
+      "text": true
+    },
+    {
+      "audio": false,
+      "edition": "mp3-windows",
+      "evidence": "source_backed",
+      "id": "language-mp3-windows-ja-jp",
+      "kind": "language_availability",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://store.steampowered.com/app/204100/Max_Payne_3/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mp3",
+        "type": "work"
+      },
+      "subtitles": true,
+      "text": true
+    }
+  ],
+  "layer": {
+    "id": "mp3",
+    "level": "work",
+    "parents": [
+      "mp-game",
+      "mp-main"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "mp3"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "mp-game": {
+        "evidence": "inference",
+        "relation": "after",
+        "relative_to": "mp2",
+        "source": {
+          "url": "https://store.steampowered.com/app/204100/Max_Payne_3/"
+        },
+        "status": "candidate"
+      }
+    },
+    "continuities": [
+      "mp-game"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mp3-ps3-xbox-360",
+        "source": {
+          "url": "https://www.rockstargames.com/newswire/article/o349k55254a3k7/max-payne-3-coming-to-xbox-360-playstation-3-and-pc-this-may.html"
+        },
+        "status": "confirmed",
+        "year": 2012
+      },
+      {
+        "evidence": "source_backed",
+        "id": "mp3-windows",
+        "source": {
+          "url": "https://store.steampowered.com/app/204100/Max_Payne_3/"
+        },
+        "status": "confirmed",
+        "year": 2012
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "franchise-max-payne"
+    ],
+    "id": "mp3",
+    "lines": [
+      "mp-main"
+    ],
+    "medium": "game",
+    "release_order": 13,
+    "source": {
+      "url": "https://www.rockstargames.com/newswire/article/o349k55254a3k7/max-payne-3-coming-to-xbox-360-playstation-3-and-pc-this-may.html"
+    },
+    "status": "confirmed",
+    "text_en": "Max takes a protection job in São Paulo.",
+    "title_en": "Max Payne 3",
+    "year": 2012
+  }
+}

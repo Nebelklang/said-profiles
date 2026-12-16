@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "channel": "original_audio",
+      "evidence": "source_backed",
+      "id": "voice-edition-dark-ties-ja-jp",
+      "kind": "voice_edition",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://ryu-ga-gotoku.com/kiwami3/asia_en/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-edition:dark-ties-ja-jp",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:shido-nakamura",
+      "evidence": "source_backed",
+      "id": "voice-cast-dark-ties-ja-jp-yoshitaka-mine",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://ryu-ga-gotoku.com/kiwami3/asia_en/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:yoshitaka-mine",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:dark-ties-ja-jp"
+    },
+    {
+      "actor": "actor:satoshi-tokushige",
+      "evidence": "source_backed",
+      "id": "voice-cast-dark-ties-ja-jp-daigo-dojima",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://ryu-ga-gotoku.com/kiwami3/asia_en/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:daigo-dojima",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:dark-ties-ja-jp"
+    },
+    {
+      "channel": "dub",
+      "evidence": "source_backed",
+      "id": "voice-edition-dark-ties-en-us",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "source": {
+        "url": "https://www.mobygames.com/game/255021/yakuza-kiwami-3-dark-ties/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition:dark-ties-en-us",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:daman-mills",
+      "evidence": "source_backed",
+      "id": "voice-cast-dark-ties-en-us-yoshitaka-mine",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://www.mobygames.com/game/255021/yakuza-kiwami-3-dark-ties/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:yoshitaka-mine",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:dark-ties-en-us"
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-online-dark-ties",
+      "kind": "conflict",
+      "other_sources": [
+        {
+          "url": "https://ryu-ga-gotoku.com/asia_en/info/detail/003594.html"
+        }
+      ],
+      "source": {
+        "url": "https://automaton-media.com/en/news/the-story-of-yakuza-kiwami-3s-dark-ties-spin-off-was-based-on-the-yakuza-online-mobile-game-according-to-series-producer/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:online-dark-ties",
+        "label_en": "Online story reuse",
+        "type": "conflict"
+      },
+      "text_en": "The producer identifies Online as a story basis for Dark Ties. The extent of shared continuity remains unresolved."
+    }
+  ],
+  "layer": {
+    "id": "work-dark-ties",
+    "level": "work",
+    "parents": [
+      "continuity-games",
+      "line-game-spinoffs"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "dark-ties"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "bundled_with_edition": "kiwami-3",
+    "chronology_by_continuity": {
+      "games": {
+        "anchor_years": [
+          2007
+        ],
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/asia_en/story/three/"
+        },
+        "status": "confirmed"
+      }
+    },
+    "continuities": [
+      "games"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "yakuza-like-a-dragon"
+    ],
+    "id": "dark-ties",
+    "lines": [
+      "game-spinoffs"
+    ],
+    "localization_lines": [
+      "de-DE:game-l10n"
+    ],
+    "medium": "game",
+    "other_sources": [
+      {
+        "url": "https://ryu-ga-gotoku.com/kiwami3/asia_en/"
+      }
+    ],
+    "release_order": 25,
+    "source": {
+      "url": "https://ryu-ga-gotoku.com/asia_en/info/detail/003594.html"
+    },
+    "status": "confirmed",
+    "title_en": "Dark Ties",
+    "year": 2026
+  }
+}

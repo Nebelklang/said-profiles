@@ -1,0 +1,199 @@
+{
+  "conflicts": [
+    {
+      "entry_ids": [
+        "loc-term-isla-nublar-de-book-3",
+        "loc-term-isla-nublar-de-screen-dub-1",
+        "loc-term-isla-nublar-de-game-l10n-2"
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-isla-nublar-medium-label",
+      "source": {
+        "ref": "S019",
+        "url": "https://de.readkong.com/page/jurassic-park-8976488"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:isla-nublar",
+        "type": "term"
+      },
+      "type": "localization_line_variant"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-term-ingen-de-book-2",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "scope": {
+        "editions": [
+          "jp-novel-de-2007"
+        ],
+        "works": [
+          "jp-novel"
+        ]
+      },
+      "source": {
+        "ref": "S019",
+        "url": "https://de.readkong.com/page/jurassic-park-8976488"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:ingen",
+        "type": "term"
+      },
+      "target": "InGen"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-term-isla-nublar-de-book-3",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "scope": {
+        "editions": [
+          "jp-novel-de-2007"
+        ],
+        "works": [
+          "jp-novel"
+        ]
+      },
+      "source": {
+        "ref": "S019",
+        "url": "https://de.readkong.com/page/jurassic-park-8976488"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:isla-nublar",
+        "type": "term"
+      },
+      "target": "Insel Nublar",
+      "usage": "publisher_blurb"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-title-jp-book-1991",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "scope": {
+        "editions": [
+          "jp-novel-de-1991"
+        ],
+        "works": [
+          "jp-novel"
+        ]
+      },
+      "source": {
+        "ref": "S096",
+        "url": "https://www.kaliber38.de/autoren/crichton/crichton_jurassic_park.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "jp-novel",
+        "type": "title"
+      },
+      "target": "DinoPark"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-title-jp-book-reissues",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "overrides": [
+        {
+          "reason": "edition_title",
+          "target_id": "loc-title-jp-book-1991"
+        }
+      ],
+      "scope": {
+        "editions": [
+          "jp-novel-de-2007",
+          "jp-novel-de-2013"
+        ],
+        "works": [
+          "jp-novel"
+        ]
+      },
+      "source": {
+        "ref": "S096",
+        "url": "https://www.kaliber38.de/autoren/crichton/crichton_jurassic_park.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "jp-novel",
+        "type": "title"
+      },
+      "target": "Jurassic Park"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-title-tlw-book-1996-2008",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "scope": {
+        "editions": [
+          "tlw-novel-de-1996",
+          "tlw-novel-de-2008"
+        ],
+        "works": [
+          "tlw-novel"
+        ]
+      },
+      "source": {
+        "ref": "S097",
+        "url": "https://www.kaliber38.de/autoren/crichton/crichton_vergessene_welt.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "tlw-novel",
+        "type": "title"
+      },
+      "target": "The Lost World - Vergessene Welt"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "loc-title-tlw-book-1997",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book",
+      "overrides": [
+        {
+          "reason": "edition_title",
+          "target_id": "loc-title-tlw-book-1996-2008"
+        }
+      ],
+      "scope": {
+        "editions": [
+          "tlw-novel-de-1997"
+        ],
+        "works": [
+          "tlw-novel"
+        ]
+      },
+      "source": {
+        "ref": "S097",
+        "url": "https://www.kaliber38.de/autoren/crichton/crichton_vergessene_welt.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "tlw-novel",
+        "type": "title"
+      },
+      "target": "Vergessene Welt"
+    }
+  ],
+  "layer": {
+    "id": "de-DE:book",
+    "level": "localization_line",
+    "parents": [
+      "jurassic-park"
+    ],
+    "revision": 1
+  },
+  "schema": "said.bible.layer.v1"
+}

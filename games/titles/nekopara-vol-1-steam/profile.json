@@ -1,0 +1,253 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "additional_sources": [
+          "neko-depot"
+        ],
+        "evidence": "inference",
+        "source": "neko-store"
+      },
+      "locales": {
+        "ja": {
+          "container": "xp3",
+          "evidence": {
+            "additional_sources": [
+              "neko-depot"
+            ],
+            "confidence": "documented_unverified",
+            "evidence": "inference",
+            "source": "neko-store"
+          },
+          "paths": [
+            "voice.xp3"
+          ]
+        }
+      },
+      "note": "The storefront lists Japanese full audio. Association with the named voice archive is inferred. Plugin filenames alone do not identify the codec or stream properties."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "additional_sources": [
+          "neko-depot"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "neko-store"
+      },
+      "note": "The publisher describes E-mote facial expression animation and the depot lists E-mote-named archives. The facial member schema, lip-sync control and cue binding remain unknown.",
+      "supported": true
+    },
+    "subtitles": {
+      "containers": null,
+      "evidence": {
+        "source": "neko-store"
+      },
+      "note": "Steam lists subtitles in English, Japanese and Traditional Chinese. Physical track or script mapping remains unknown."
+    },
+    "text": {
+      "containers": null,
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "neko-depot"
+      },
+      "note": "The depot lists multiple XP3 archives. The containing script members and their encoding remain unknown."
+    },
+    "video_with_audio": {
+      "containers": null,
+      "evidence": {
+        "additional_sources": [
+          "neko-depot"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "neko-store"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": "neko-depot"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "nekopara_vol1.exe",
+      "data.xp3",
+      "voice.xp3",
+      "patch.xp3",
+      "patch2.xp3"
+    ],
+    "size_patterns": [
+      {
+        "approximate_display_size": "137.18 MiB",
+        "path": "voice.xp3"
+      },
+      {
+        "approximate_display_size": "5.13 MiB",
+        "path": "patch.xp3"
+      },
+      {
+        "approximate_display_size": "8.67 KiB",
+        "path": "patch2.xp3"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "additional_sources": [
+        "krz-formats",
+        "kag-tags"
+      ],
+      "evidence": "inference",
+      "source": "neko-depot"
+    },
+    "note": "KiriKiri-family identification is inferred from XP3 and KAG-related plugin names. Exact engine build and loader variant are unknown.",
+    "runtime": null
+  },
+  "evidence": {
+    "additional_sources": [
+      "neko-depot"
+    ],
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "source": "neko-store"
+  },
+  "inherits": [
+    "engine:kirikiri"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "neko-depot"
+      },
+      "id": "signed-sidecars",
+      "severity": "high",
+      "summary": "The shipping XP3 files include signature sidecars. Public path metadata cannot determine which files are checked."
+    },
+    {
+      "evidence": {
+        "additional_sources": [
+          "kag-start"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "neko-depot"
+      },
+      "id": "patch-names",
+      "severity": "high",
+      "summary": "The shipment contains patch.xp3 and patch2.xp3. Their names alone cannot determine title precedence."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "evidence": "source_backed",
+      "source": "neko-store"
+    },
+    "note": "Advertised interface and subtitle locales are en, ja and zh-Hant. Advertised full audio is ja. The override and switch mechanism are open."
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "note": "Public file metadata lists signature sidecars for the executable and multiple XP3 files. Runtime enforcement is unknown."
+    },
+    "evidence": {
+      "confidence": "community_reported",
+      "source": "neko-depot"
+    },
+    "load_order": null,
+    "non_destructive": null,
+    "requires_repack": null,
+    "strategy": null
+  },
+  "profile_id": "nekopara-vol-1-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "additional_sources": [
+          "xp3-tool"
+        ],
+        "evidence": "unverified",
+        "note": "XP3 tooling is documented. The named voice archive has a signature sidecar and there is no authorized-build no-op receipt.",
+        "source": "neko-depot",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "additional_sources": [
+          "xp3-tool"
+        ],
+        "evidence": "unverified",
+        "source": "neko-depot",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "additional_sources": [
+          "xp3-tool"
+        ],
+        "evidence": "unverified",
+        "source": "neko-depot",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "additional_sources": [
+          "xp3-tool"
+        ],
+        "evidence": "unverified",
+        "source": "neko-depot",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "additional_sources": [
+          "xp3-tool"
+        ],
+        "evidence": "unverified",
+        "source": "neko-depot",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "kag-start",
+      "url": "https://raw.githubusercontent.com/krkrz/kag3/1f3ab309106d210e3169bbbe0fb4e066ae463b42/data/system/Initialize.tjs"
+    },
+    {
+      "id": "kag-tags",
+      "url": "https://krkrz.github.io/krkr2doc/kag3doc/contents/Tags.html"
+    },
+    {
+      "id": "krz-formats",
+      "url": "https://krkrz.github.io/docs/specification/fileformat.html"
+    },
+    {
+      "id": "neko-depot",
+      "url": "https://steamdb.info/depot/333601/"
+    },
+    {
+      "id": "neko-store",
+      "url": "https://store.steampowered.com/app/333600/NEKOPARA_Vol_1/"
+    },
+    {
+      "id": "unverified",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    },
+    {
+      "id": "xp3-tool",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    }
+  ],
+  "title": {
+    "display_name": "NEKOPARA Vol. 1",
+    "distribution": "steam",
+    "edition": "Steam Windows base game",
+    "game_id": "nekopara-vol-1",
+    "platform": "pc-windows"
+  }
+}

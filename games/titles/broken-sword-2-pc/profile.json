@@ -1,0 +1,607 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "disc and speech ID",
+      "channels": 1,
+      "codec": "s16le seed; each subsequent byte has scale in bits 7–4, sign in bit 3 and magnitude in bits 2–0",
+      "index_layout": "u32le count at 0; index at 8 with u32le absolute offset and sample count",
+      "paths": [
+        "Original/speech1.clu",
+        "Original/speech2.clu"
+      ],
+      "sample_rate_hz": 22050,
+      "scummvm_codec_extensions": {
+        "flac": ".clf",
+        "mp3": ".cl3",
+        "vorbis": ".clg"
+      },
+      "sources": [
+        "A2",
+        "H2",
+        "D2"
+      ]
+    },
+    "lip_face_data": {
+      "binding": "script animation resource ID or animation table; mode 0 lip-synced, mode 1 straight animation",
+      "sources": [
+        "L2"
+      ]
+    },
+    "subtitles": {
+      "cutscene_addressing": "script-bound text resource and local text ID, start/end frame bounds",
+      "sources": [
+        "V2"
+      ]
+    },
+    "text": {
+      "addressing": "resource ID to pair of u16le cluster and member indices via resource.tab",
+      "cluster_index": "u32le at offset 0 points to EOF table, 8 bytes per offset/size pair",
+      "line_prefix": "u16le speech line reference",
+      "paths": [
+        "Original/TEXT.CLU",
+        "Original/resource.inf",
+        "Original/resource.tab",
+        "Original/cd.inf"
+      ],
+      "sources": [
+        "T2",
+        "L2",
+        "D2"
+      ]
+    },
+    "video_with_audio": {
+      "paths": [
+        "Original/*.smk"
+      ],
+      "scope": "Steam original depot 580440",
+      "sources": [
+        "D2"
+      ]
+    }
+  },
+  "build_identity": {
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Original/resource.inf",
+      "Original/resource.tab",
+      "Original/cd.inf",
+      "Original/TEXT.CLU"
+    ],
+    "sources": [
+      "D2",
+      "I2"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": 580440
+      },
+      {
+        "source": "scummvm-game-id",
+        "value": "sword2"
+      }
+    ]
+  },
+  "community_tools": [
+    {
+      "evidence": "source_backed",
+      "name": "Broken Sword 2 Text.clu tool 1.0.0",
+      "read": [
+        "TEXT.CLU"
+      ],
+      "sources": [
+        "W2"
+      ],
+      "status": "TSV and PO import/export",
+      "url": "https://reshax.com/files/file/2800-broken-sword-2-1997-textclu-tool/",
+      "write": [
+        "TEXT.CLU"
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "codec": null,
+            "container": "speech DAT",
+            "locale_paths": {
+              "de-DE": "Audio/Speech_german.dat",
+              "en": "Audio/Speech_english.dat",
+              "es-ES": "Audio/Speech_spanish.dat",
+              "fr-FR": "Audio/Speech_french.dat",
+              "it-IT": "Audio/Speech_italian.dat"
+            },
+            "sources": [
+              "B2",
+              "S2"
+            ]
+          },
+          "lip_face_data": {
+            "format": "dialogue face panels",
+            "sources": [
+              "P2"
+            ]
+          },
+          "subtitles": {
+            "evidence": "inference",
+            "localized_intro_graphics": "runtime overlay in September 2022 update",
+            "path_pattern": "Text/Text_<locale-name>.clu",
+            "sources": [
+              "B2",
+              "P2"
+            ]
+          },
+          "text": {
+            "paths": [
+              "Text/Text_<locale-name>.clu",
+              "Data.dat"
+            ],
+            "sources": [
+              "B2"
+            ],
+            "variants": [
+              "american",
+              "brazilian",
+              "english",
+              "french",
+              "german",
+              "italian",
+              "russian",
+              "spanish"
+            ]
+          },
+          "video_with_audio": {
+            "format": "WebM",
+            "paths": [
+              "Movies/*.webm"
+            ],
+            "scope": "September 2022 Steam update and displayed base manifest",
+            "sources": [
+              "B2",
+              "P2"
+            ]
+          }
+        },
+        "build_identity": {
+          "required_relative_paths": [
+            "Data.dat",
+            "Audio/Speech_english.dat",
+            "Text/Text_english.clu"
+          ],
+          "sources": [
+            "B2",
+            "S2"
+          ],
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": 33600
+            },
+            {
+              "source": "steam-depot-id",
+              "value": 565773
+            },
+            {
+              "source": "steam-base-depot-manifest-id",
+              "value": "1540385251733154532"
+            }
+          ]
+        },
+        "community_tools": [
+          {
+            "evidence": "source_backed",
+            "name": "sword1-dc DAT extractor",
+            "read": [
+              "early Broken Sword II Remastered DAT reported by author"
+            ],
+            "sources": [
+              "DT"
+            ],
+            "status": "2022 recompression compatibility unknown",
+            "url": "https://github.com/vpelletier/sword1-dc",
+            "write": []
+          }
+        ],
+        "language_switching": {
+          "pc_support": "install-root replacement of matching speech and intro files; restart",
+          "scope": "publisher PC support; update-dependent intro layout",
+          "sources": [
+            "R2",
+            "P2"
+          ]
+        },
+        "locales": {
+          "sources": [
+            "S2"
+          ],
+          "text": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "it-IT",
+            "es-ES",
+            "pt-BR",
+            "ru-RU"
+          ],
+          "voice": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "it-IT",
+            "es-ES",
+            "pt-BR",
+            "ru-RU"
+          ]
+        },
+        "mod_injection": {
+          "sources": [
+            "R2"
+          ],
+          "strategy": "publisher-documented speech and intro file substitution"
+        },
+        "roundtrip_status": {
+          "audio_voice": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "R2",
+                "P2",
+                "B2"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "R2",
+                "P2",
+                "B2"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "R2",
+                "P2",
+                "B2"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "unverified",
+              "sources": [
+                "R2",
+                "P2",
+                "B2"
+              ],
+              "status": "unverified"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "R2",
+                "P2",
+                "B2"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Remastered speech DAT; replacement packs individually documented"
+          }
+        }
+      },
+      "id": "remastered-2010"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "A2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/music.cpp"
+      },
+      {
+        "ref": "B2",
+        "url": "https://steamdb.info/depot/565773/history/"
+      },
+      {
+        "ref": "D2",
+        "url": "https://steamdb.info/depot/580440/"
+      },
+      {
+        "ref": "DT",
+        "url": "https://github.com/vpelletier/sword1-dc"
+      },
+      {
+        "ref": "F2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/sword2.cpp"
+      },
+      {
+        "ref": "H2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/sound.h#L106-L119"
+      },
+      {
+        "ref": "I2",
+        "url": "https://store.steampowered.com/app/580440/Broken_Sword_2_Original_Version/"
+      },
+      {
+        "ref": "L2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/speech.cpp"
+      },
+      {
+        "ref": "P2",
+        "url": "https://steamcommunity.com/games/33600/announcements/detail/3283709169730015273"
+      },
+      {
+        "ref": "R2",
+        "url": "https://revolution.co.uk/games_catalog/broken-sword-2/"
+      },
+      {
+        "ref": "S2",
+        "url": "https://store.steampowered.com/app/33600?l=english"
+      },
+      {
+        "ref": "T2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/resman.cpp"
+      },
+      {
+        "ref": "V2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/animation.cpp"
+      },
+      {
+        "ref": "W2",
+        "url": "https://reshax.com/files/file/2800-broken-sword-2-1997-textclu-tool/"
+      },
+      {
+        "ref": "bs2-de",
+        "url": "https://steamdb.info/depot/33608/"
+      },
+      {
+        "ref": "bs2-depot",
+        "url": "https://steamdb.info/depot/33604/"
+      },
+      {
+        "ref": "bs2-depots",
+        "url": "https://steamdb.info/app/33600/depots/"
+      },
+      {
+        "ref": "bs2-dlc",
+        "url": "https://steamdb.info/depot/580440/"
+      },
+      {
+        "ref": "bs2-es",
+        "url": "https://steamdb.info/depot/565771/"
+      },
+      {
+        "ref": "bs2-fr",
+        "url": "https://steamdb.info/depot/33607/"
+      },
+      {
+        "ref": "bs2-gog",
+        "url": "https://www.gog.com/en/game/broken_sword_2__the_smoking_mirror"
+      },
+      {
+        "ref": "bs2-it",
+        "url": "https://steamdb.info/depot/33609/"
+      },
+      {
+        "ref": "bs2-steam",
+        "url": "https://store.steampowered.com/app/580440/"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "sword-tools",
+        "url": "https://sources.debian.org/src/scummvm-tools/2.2.0-1/README"
+      },
+      {
+        "ref": "sword2-audio",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/sound.cpp"
+      },
+      {
+        "ref": "sword2-speech",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/speech.cpp"
+      },
+      {
+        "ref": "sword2-video",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/animation.cpp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:revolution-sword"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "sword2-compressed-vorbis",
+      "sources": [
+        "A2"
+      ],
+      "summary": "ScummVM Sword2 Vorbis speech suffix is .clg."
+    }
+  ],
+  "language_switching": {
+    "runtime": "ScummVM classic DLC",
+    "sources": [
+      "I2",
+      "F2",
+      "T2",
+      "A2"
+    ],
+    "text": "installed localized text cluster",
+    "voice": "installed speech clusters"
+  },
+  "locales": {
+    "evidence": "source_backed",
+    "sources": [
+      "I2"
+    ],
+    "text": [
+      "en",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ],
+    "voice": [
+      "en",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "search_subdirectories": [
+      "clusters",
+      "sword2",
+      "video",
+      "smacks",
+      "extras"
+    ],
+    "sources": [
+      "F2",
+      "A2"
+    ],
+    "speech_filename_precedence": "disc-numbered then unnumbered within each codec"
+  },
+  "profile_id": "broken-sword-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "A2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/music.cpp"
+    },
+    {
+      "id": "B2",
+      "url": "https://steamdb.info/depot/565773/history/"
+    },
+    {
+      "id": "D2",
+      "url": "https://steamdb.info/depot/580440/"
+    },
+    {
+      "id": "DT",
+      "url": "https://github.com/vpelletier/sword1-dc"
+    },
+    {
+      "id": "F2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/sword2.cpp"
+    },
+    {
+      "id": "H2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/sound.h#L106-L119"
+    },
+    {
+      "id": "I2",
+      "url": "https://store.steampowered.com/app/580440/Broken_Sword_2_Original_Version/"
+    },
+    {
+      "id": "L2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/speech.cpp"
+    },
+    {
+      "id": "P2",
+      "url": "https://steamcommunity.com/games/33600/announcements/detail/3283709169730015273"
+    },
+    {
+      "id": "R2",
+      "url": "https://revolution.co.uk/games_catalog/broken-sword-2/"
+    },
+    {
+      "id": "S2",
+      "url": "https://store.steampowered.com/app/33600?l=english"
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/resman.cpp"
+    },
+    {
+      "id": "V2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/sword2/animation.cpp"
+    },
+    {
+      "id": "W2",
+      "url": "https://reshax.com/files/file/2800-broken-sword-2-1997-textclu-tool/"
+    },
+    {
+      "id": "bs2-de",
+      "url": "https://steamdb.info/depot/33608/"
+    },
+    {
+      "id": "bs2-depot",
+      "url": "https://steamdb.info/depot/33604/"
+    },
+    {
+      "id": "bs2-depots",
+      "url": "https://steamdb.info/app/33600/depots/"
+    },
+    {
+      "id": "bs2-dlc",
+      "url": "https://steamdb.info/depot/580440/"
+    },
+    {
+      "id": "bs2-es",
+      "url": "https://steamdb.info/depot/565771/"
+    },
+    {
+      "id": "bs2-fr",
+      "url": "https://steamdb.info/depot/33607/"
+    },
+    {
+      "id": "bs2-gog",
+      "url": "https://www.gog.com/en/game/broken_sword_2__the_smoking_mirror"
+    },
+    {
+      "id": "bs2-it",
+      "url": "https://steamdb.info/depot/33609/"
+    },
+    {
+      "id": "bs2-steam",
+      "url": "https://store.steampowered.com/app/580440/"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "sword-tools",
+      "url": "https://sources.debian.org/src/scummvm-tools/2.2.0-1/README"
+    },
+    {
+      "id": "sword2-audio",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/sound.cpp"
+    },
+    {
+      "id": "sword2-speech",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/speech.cpp"
+    },
+    {
+      "id": "sword2-video",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sword2/animation.cpp"
+    }
+  ],
+  "title": {
+    "display_name": "Broken Sword II: The Smoking Mirror",
+    "evidence": "source_backed",
+    "game_id": "broken-sword-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1997,
+    "sources": [
+      "I2"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

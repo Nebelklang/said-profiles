@@ -1,0 +1,305 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "evidence": {
+        "classification": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "lip_face_data": null,
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Localized sentences CORE",
+          "paths": [
+            "data/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "decima-cli",
+          "decima-release",
+          "depot-ds"
+        ]
+      },
+      "note": "The tool distinguishes sentence data and speaker or voice metadata. Asset IDs are build-dependent."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Localized Decima CORE resources",
+          "paths": [
+            "data/"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "decima-cli",
+          "depot-ds",
+          "decima-release"
+        ]
+      },
+      "note": "Hash-named outer BIN archives; tool documentation provides localized core resource joins."
+    },
+    "video_with_audio": null
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "decima-cli"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Documented storefront and structure markers. Exact build fingerprint requires a retail installation.",
+    "required_relative_paths": [
+      "data/59b95a781c9170b0d13773766e27ad90.bin"
+    ],
+    "store_app_id": "1190460"
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate 2022 Windows Steam app 1850570. DeciWaves documents WEM dialogue and scene-level cutscene audio for Director's Cut only."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-dsDC",
+          "deciwaves"
+        ]
+      },
+      "id": "directors-cut"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/ShadelessFox/decima-workshop/wiki/Archives"
+      },
+      {
+        "url": "https://github.com/ShadelessFox/decima-workshop/wiki/CLI"
+      },
+      {
+        "url": "https://github.com/ShadelessFox/decima-workshop/releases"
+      },
+      {
+        "url": "https://pypi.org/project/deciwaves/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1190461/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1190460/?l=english&cc=us"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1850570/?l=english&cc=us"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:decima"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-deathStranding"
+      ]
+    },
+    "interface": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "nl",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "tr",
+      "pt-BR",
+      "es-419"
+    ],
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "nl",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "tr",
+      "pt-BR",
+      "es-419"
+    ],
+    "switching": "Use the Steam game Language property when exposed for this PC build. Exact in-game controls are unverified.",
+    "switching_evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-language"
+      ]
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "cs",
+      "nl",
+      "el",
+      "hu",
+      "ja",
+      "ko",
+      "pl",
+      "pt-PT",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "tr",
+      "pt-BR",
+      "es-419"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "el",
+      "ja",
+      "pl",
+      "pt-PT",
+      "ru",
+      "pt-BR",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "encrypted": true
+    },
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-deathStranding",
+        "decima-archives"
+      ]
+    },
+    "non_destructive": null,
+    "note": "Asynchronous online features. The archive is documented as protected by the Decima Workshop format notes.",
+    "requires_repack": null,
+    "strategy": "not_recommended"
+  },
+  "profile_id": "death-stranding-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "decima-archives",
+      "url": "https://github.com/ShadelessFox/decima-workshop/wiki/Archives"
+    },
+    {
+      "id": "decima-cli",
+      "url": "https://github.com/ShadelessFox/decima-workshop/wiki/CLI"
+    },
+    {
+      "id": "decima-release",
+      "url": "https://github.com/ShadelessFox/decima-workshop/releases"
+    },
+    {
+      "id": "deciwaves",
+      "url": "https://pypi.org/project/deciwaves/"
+    },
+    {
+      "id": "depot-ds",
+      "url": "https://steamdb.info/depot/1190461/"
+    },
+    {
+      "id": "steam-deathStranding",
+      "url": "https://store.steampowered.com/app/1190460/?l=english&cc=us"
+    },
+    {
+      "id": "steam-dsDC",
+      "url": "https://store.steampowered.com/app/1850570/?l=english&cc=us"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Death Stranding",
+    "edition": "Original (Steam Windows)",
+    "game_id": "death-stranding",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "source_refs": [
+      "steam-deathStranding"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

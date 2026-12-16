@@ -1,0 +1,300 @@
+{
+  "assets": {
+    "audio_voice": null,
+    "lip_face_data": null,
+    "subtitles": null,
+    "text": null,
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "cri-usm",
+          "note": "The worldwide depot lists loose USM files. Yggdrasil documents additional synthesized and orchestral audio streams for Definitive Edition CGI scenes. File-level channel and language assignments are unresolved.",
+          "path_scope": "install_relative",
+          "paths": [
+            "Game/Content/Movies/"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "sources": [
+          "dq-depot",
+          "dq-versions"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dq-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game/Content/Paks/"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "dq-steam"
+          ]
+        },
+        "source": "steam-app-id",
+        "value": "1295510"
+      },
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "dq-depot"
+          ]
+        },
+        "source": "steam-content-depot-id",
+        "value": "1295513"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Worldwide Steam PC content depot 1295513."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dq-regions"
+        ]
+      },
+      "id": "steam-worldwide"
+    },
+    {
+      "differences": {
+        "note": "Separate Japan-region content depot 1295512. The worldwide text list is scoped to the English Steam store page."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dq-regions",
+          "dq-steam"
+        ]
+      },
+      "id": "steam-japan"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/1295513/"
+      },
+      {
+        "url": "https://sites.google.com/view/dqxi-commands/modding/tutorials/creating-mods"
+      },
+      {
+        "url": "https://steamdb.info/app/1295510/depots/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1295510/?l=english"
+      },
+      {
+        "url": "https://sites.google.com/view/dqxi-commands/faqs/version-differences"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dq-versions"
+        ]
+      },
+      "id": "definitive-edition-fork",
+      "severity": "high",
+      "summary": "The original PC release and Definitive Edition use different customized UE4 versions. Yggdrasil documents 4.18 for the Definitive Edition."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "dq-steam"
+      ]
+    },
+    "independent_text_voice": null,
+    "mechanism": "The publisher advertises switching between English and Japanese audio. The exact menu path and text-language control are unresolved."
+  },
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dq-steam"
+      ]
+    },
+    "note": "The worldwide Steam listing advertises Japanese audio with no Japanese interface or subtitle checkmark.",
+    "scope": "steam_pc",
+    "subtitle_locales": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": "The publisher advertises switching between English and Japanese audio. The exact menu path and text-language control are unresolved.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "sources": [
+        "dq-mods"
+      ]
+    },
+    "note": "The reference path is documented for a texture PAK. Localization overlay compatibility remains untested.",
+    "path": "Game/Content/Paks/",
+    "requires_repack": true,
+    "strategy": "pak_overlay"
+  },
+  "profile_id": "dragon-quest-xi-s-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dq-steam"
+      ]
+    },
+    "game_id": "dragon-quest-xi-s",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

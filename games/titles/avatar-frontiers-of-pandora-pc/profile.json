@@ -1,0 +1,201 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_finding": "snowdrop-sdf",
+      "install_root": "rogue/sdf/pc/data",
+      "locale_ids": {
+        "de": "de-DE",
+        "en": "en-US",
+        "es-ES": "es-ES",
+        "fr": "fr-FR",
+        "pt-BR": "pt-BR"
+      },
+      "path_pattern": "sdf-C-*-{locale_id}.sdfdata"
+    },
+    "subtitles": {
+      "finding": "snowdrop-locpack"
+    },
+    "text": {
+      "finding": "snowdrop-locpack"
+    },
+    "video_with_audio": {
+      "middleware_marker": "bink2w64.dll"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "afop.exe",
+      "rogue/sdf/pc/data/sdf.sdftoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2840770"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate PS5 and Xbox Series builds."
+      },
+      "id": "console-ports"
+    }
+  ],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "avatar-steam",
+        "url": "https://store.steampowered.com/app/2840770/?l=english&cc=us"
+      },
+      {
+        "ref": "avatar-main",
+        "url": "https://steamdb.info/depot/2840771/"
+      },
+      {
+        "ref": "snowdrop-loc",
+        "url": "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
+      },
+      {
+        "ref": "avatar-pt",
+        "url": "https://steamdb.info/depot/2840775/manifests/"
+      },
+      {
+        "ref": "snowdrop-audio",
+        "url": "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+      },
+      {
+        "ref": "avatar-access",
+        "url": "https://news.ubisoft.com/de-de/article/6nfyAfCp1AATJ4hztOU7C2/avatar-frontiers-of-pandora-accessibility-spotlight"
+      },
+      {
+        "ref": "avatar-store",
+        "url": "https://store.ubisoft.com/us/avatar--frontiers-of-pandora-tm-/60c30ca40d253c1914049e93.html"
+      },
+      {
+        "ref": "avatar-fr",
+        "url": "https://steamdb.info/depot/2840772/apps/"
+      },
+      {
+        "ref": "avatar-de",
+        "url": "https://steamdb.info/depot/2840773/apps/"
+      },
+      {
+        "ref": "avatar-es-es",
+        "url": "https://steamdb.info/depot/2840774/"
+      },
+      {
+        "ref": "avatar-audio",
+        "url": "https://staticctf.ubisoft.com/8aefmxkxpxwl/74nKNn2nMvP4JiQ9FF2IFt/f019f8530d4025e5c4c0b5fbe34464cd/2024_03_Ubisoft_GDC_digital_leaflet__1_.pdf#page=9"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:snowdrop",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": [
+        "avatar-main",
+        "snowdrop-loc"
+      ],
+      "id": "different-sdf-and-override-roots",
+      "summary": "Steam SDF index under rogue/sdf/pc/data. Converter documents blue for loose localization."
+    }
+  ],
+  "locales": {
+    "subtitles": "same_as_text",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "reason": "online_coop",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "avatar-frontiers-of-pandora-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "avatar-access",
+      "url": "https://news.ubisoft.com/de-de/article/6nfyAfCp1AATJ4hztOU7C2/avatar-frontiers-of-pandora-accessibility-spotlight"
+    },
+    {
+      "id": "avatar-audio",
+      "url": "https://staticctf.ubisoft.com/8aefmxkxpxwl/74nKNn2nMvP4JiQ9FF2IFt/f019f8530d4025e5c4c0b5fbe34464cd/2024_03_Ubisoft_GDC_digital_leaflet__1_.pdf#page=9"
+    },
+    {
+      "id": "avatar-de",
+      "url": "https://steamdb.info/depot/2840773/apps/"
+    },
+    {
+      "id": "avatar-es-es",
+      "url": "https://steamdb.info/depot/2840774/"
+    },
+    {
+      "id": "avatar-fr",
+      "url": "https://steamdb.info/depot/2840772/apps/"
+    },
+    {
+      "id": "avatar-main",
+      "url": "https://steamdb.info/depot/2840771/"
+    },
+    {
+      "id": "avatar-pt",
+      "url": "https://steamdb.info/depot/2840775/manifests/"
+    },
+    {
+      "id": "avatar-steam",
+      "url": "https://store.steampowered.com/app/2840770/?l=english&cc=us"
+    },
+    {
+      "id": "avatar-store",
+      "url": "https://store.ubisoft.com/us/avatar--frontiers-of-pandora-tm-/60c30ca40d253c1914049e93.html"
+    },
+    {
+      "id": "snowdrop-audio",
+      "url": "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+    },
+    {
+      "id": "snowdrop-loc",
+      "url": "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
+    }
+  ],
+  "title": {
+    "display_name": "Avatar: Frontiers of Pandora",
+    "game_id": "avatar-frontiers-of-pandora",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": {
+        "scope": "MGSV Fox Engine implementation",
+        "titles": [
+          "metal-gear-solid-v-the-phantom-pain",
+          "metal-gear-solid-v-ground-zeroes"
+        ]
+      },
+      "asset": "video_with_audio",
+      "embedded_audio": true,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://mgsvmodding.wiki/FSM/",
+          "https://mgsvmodding.wiki/File_Formats/"
+        ]
+      },
+      "format": "Fox FSM",
+      "id": "fox-fsm-cutscene",
+      "media_kind": "in_engine",
+      "summary": "FSM streams combine cutscene event or animation chunks and Wwise sound chunks. They drive in-engine scenes."
+    },
+    {
+      "applies_to": {
+        "scope": "MGSV Fox Engine implementation",
+        "titles": [
+          "metal-gear-solid-v-the-phantom-pain",
+          "metal-gear-solid-v-ground-zeroes"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://mgsvmodding.wiki/File_Formats/",
+          "https://mgsvmodding.wiki/Lang_Files/",
+          "https://mgsvmodding.wiki/Localization/"
+        ]
+      },
+      "id": "fox-text-subtitles",
+      "summary": "MGSV Fox Engine uses LNG-family keyed UI text and SUBP subtitle data, with format variations per game."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "fox-engine",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

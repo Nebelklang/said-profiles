@@ -1,0 +1,210 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "term-crucible",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://steamcommunity.com/achievements/560130?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:crucible",
+        "label_en": "The Crucible",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-kazuwari",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://steamcommunity.com/achievements/560130?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:kazuwari",
+        "label_en": "Kazuwari",
+        "type": "place"
+      }
+    },
+    {
+      "edition_type": "original_voice_track",
+      "evidence": "source_backed",
+      "id": "voice-edition-seeker-slayer-survivor-steam-en",
+      "kind": "voice_edition",
+      "locale": "en",
+      "platform": "steam",
+      "source": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=734830&l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:seeker-slayer-survivor",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "seeker-slayer-survivor-fact-stones",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "seeker-slayer-survivor"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/734830/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "stones",
+        "type": "term"
+      },
+      "text_en": "Something is corrupting the spirits within the stones of the crucible."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "seeker-slayer-survivor-fact-custom",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "seeker-slayer-survivor"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/734830/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "custom",
+        "type": "term"
+      },
+      "text_en": "The masters and worshippers celebrate victors in the arena."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "seeker-slayer-survivor-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "734830",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-seeker-slayer-survivor-steam-734830",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "seeker-slayer-survivor"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/734830/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-seeker-slayer-survivor-steam-734830",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "seeker-slayer-survivor",
+    "level": "work",
+    "parents": [
+      "franchise-pillars-of-eternity",
+      "mainline-games",
+      "eora-prime"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "works": [
+        "seeker-slayer-survivor"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "eora-prime"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "seeker-slayer-survivor-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/734830/"
+        },
+        "status": "confirmed",
+        "title_en": "Steam (Windows)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "deadfire",
+    "franchises": [
+      "pillars-of-eternity"
+    ],
+    "id": "seeker-slayer-survivor",
+    "language_support": [
+      {
+        "audio": [
+          "en"
+        ],
+        "evidence": "source_backed",
+        "interface_de": true,
+        "platforms": [
+          "steam"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/api/appdetails?appids=734830&l=english"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/api/appdetails?appids=734830&l=german"
+          }
+        ],
+        "status": "confirmed",
+        "subtitles_de": true
+      }
+    ],
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/734830/"
+        }
+      }
+    ],
+    "release_order": 25,
+    "released": "2018-09-25",
+    "source": {
+      "url": "https://store.steampowered.com/api/appdetails?appids=734830&l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Pillars of Eternity II: Deadfire - Seeker, Slayer, Survivor",
+    "work_type": "story_expansion",
+    "year": 2018
+  }
+}

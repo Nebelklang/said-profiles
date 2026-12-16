@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-dc-tv-villains-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "870271",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-dc-tv-villains-steam-870271",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-dc-tv-villains"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/870271/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-dc-tv-villains-steam-870271",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-dc-tv-villains-fact-roster",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-dc-tv-villains"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/870271/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "roster",
+        "type": "term"
+      },
+      "text_en": "This crossover adds six playable villains from DC television productions."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-dc-tv-villains",
+    "level": "work",
+    "parents": [
+      "lego-dc-tv-villains-setting",
+      "lego-dc-tv-villains-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/870271/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-dc-tv-villains-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-dc-tv-villains-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/870271/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO DC TV Series Super-Villains Character Pack (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "lego-dc-super-villains",
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "lego-dc-tv-villains",
+    "lines": [
+      "lego-dc-tv-villains-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/870271/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/870271/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO DC TV Series Super-Villains Character Pack",
+    "year": 2018
+  }
+}

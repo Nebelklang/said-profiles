@@ -1,0 +1,123 @@
+{
+  "entries": [
+    {
+      "actor": "actor:roger-moore",
+      "character": "character:james-bond",
+      "evidence": "source_backed",
+      "id": "def-screen-cast-moonraker-bond",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.aboutamazon.com/news/entertainment/james-bond-movies-watch-prime-video"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "screen-cast:moonraker-bond",
+        "type": "screen_cast"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "def-object-walther-ppk",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "moonraker"
+      },
+      "source": {
+        "url": "https://www.jamesbond.de/die-filme/filme-mit-roger-moore/moonraker-streng-geheim/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "object:walther-ppk",
+        "label_en": "Walther PPK",
+        "type": "object"
+      }
+    },
+    {
+      "actor": "actor:hartmut-neugebauer",
+      "character": "character:jaws",
+      "evidence": "source_backed",
+      "id": "def-voice-cast-de-character-jaws-hartmut-neugebauer-moonraker",
+      "kind": "world_fact",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "recording_channel": "channel:dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/2249"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-cast:de-character-jaws-hartmut-neugebauer-moonraker",
+        "type": "voice_cast"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "def-actor-hartmut-neugebauer",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/2249"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:hartmut-neugebauer",
+        "label_en": "Hartmut Neugebauer",
+        "type": "actor"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work-moonraker",
+    "level": "work",
+    "parents": [
+      "continuity-eon-classic",
+      "line-eon-films"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "moonraker"
+      ]
+    },
+    "source": {
+      "url": "https://www.aboutamazon.com/news/entertainment/james-bond-movies-watch-prime-video"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "eon-classic"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "format": "DCP",
+        "id": "moonraker-4k-dcp-2022",
+        "label_en": "60th anniversary 4K DCP",
+        "source": {
+          "url": "https://parkcircus.com/latest/P2598-60-years-of-bond"
+        },
+        "status": "confirmed",
+        "year": 2022
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "james-bond"
+    ],
+    "id": "moonraker",
+    "lines": [
+      "eon-films"
+    ],
+    "medium": "film",
+    "release_order": 11,
+    "release_order_scope": "eon-films",
+    "source": {
+      "url": "https://www.aboutamazon.com/news/entertainment/james-bond-movies-watch-prime-video"
+    },
+    "status": "confirmed",
+    "title_en": "Moonraker",
+    "year": 1979
+  }
+}

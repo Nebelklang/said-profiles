@@ -1,0 +1,333 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "fact-stick-premise",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.ubisoft.com/en-us/games/south-park-the-stick-of-truth"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:stick-of-truth",
+        "type": "work"
+      },
+      "text_en": "The New Kid joins the local children’s fantasy role-play and searches for its central relic."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "audio-stick-pc",
+      "kind": "voice_edition",
+      "localization_line": "de-DE:game-l10n",
+      "qualifier": "steam_windows",
+      "source": {
+        "url": "https://store.steampowered.com/app/213670/South_Park_The_Stick_of_Truth/"
+      },
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/app/213670/discussions/1/3060743663469404005/"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "work:stick-of-truth",
+        "type": "work"
+      },
+      "text": {
+        "interface": true,
+        "locale": "de-DE",
+        "subtitles": true
+      },
+      "voice_locales": [
+        "en-US"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "audio-stick-ps4",
+      "kind": "voice_edition",
+      "localization_line": "de-DE:game-l10n",
+      "qualifier": "playstation_store_lu",
+      "source": {
+        "url": "https://www.playstation.com/de-lu/games/south-park-the-stick-of-truth/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:stick-of-truth",
+        "type": "work"
+      },
+      "text": {
+        "interface": true,
+        "locale": "de-DE"
+      },
+      "voice_locales": [
+        "en-US"
+      ]
+    },
+    {
+      "category": "edition_content",
+      "evidence": "source_backed",
+      "id": "conflict-stick-regional-cut",
+      "kind": "conflict",
+      "review_status": "open",
+      "source": {
+        "url": "https://gfmedienwissenschaft.de/sites/default/files/pdf/2017-12/GfM2014_medienrecht_ausstellung_katalog.pdf#page=20"
+      },
+      "sources": [
+        {
+          "url": "https://forums.obsidian.net/topic/65296-support-faq-please-read-before-posting/"
+        }
+      ],
+      "status": "candidate",
+      "text_en": "Edition-specific edits affect scene coverage. The complete platform and region comparison remains open."
+    },
+    {
+      "character_id": "char-cartman",
+      "evidence": "source_backed",
+      "id": "fact-alias-s-grand-wizard",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "relation": "alias_of",
+      "revealed_in": {
+        "chapter": "Opening",
+        "work": "stick-of-truth"
+      },
+      "source": {
+        "url": "https://steamcommunity.com/achievements/213670?l=german"
+      },
+      "sources": [
+        {
+          "url": "https://www.rpguides.de/south-park-der-stab-der-wahrheit/komplettloesung/der-neue-in-der-stadt-the-new-kid-in-town.html"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "term:grand-wizard",
+        "label_en": "Grand Wizard",
+        "type": "term"
+      }
+    },
+    {
+      "character_id": "char-kyle",
+      "evidence": "source_backed",
+      "id": "fact-alias-s-high-jew-elf",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "relation": "alias_of",
+      "revealed_in": {
+        "work": "stick-of-truth"
+      },
+      "source": {
+        "url": "https://steamcommunity.com/achievements/213670?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "term:high-jew-elf",
+        "label_en": "High Jew Elf",
+        "type": "term"
+      }
+    },
+    {
+      "character_id": "char-new-kid",
+      "evidence": "source_backed",
+      "id": "fact-alias-s-douchebag",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "relation": "alias_of",
+      "revealed_in": {
+        "work": "stick-of-truth"
+      },
+      "source": {
+        "url": "https://steamcommunity.com/achievements/213670?l=german"
+      },
+      "sources": [
+        {
+          "url": "https://www.rpguides.de/south-park-der-stab-der-wahrheit/komplettloesung/der-neue-in-der-stadt-the-new-kid-in-town.html"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "term:douchebag",
+        "label_en": "Douchebag",
+        "type": "term"
+      }
+    },
+    {
+      "character_id": "char-kenny",
+      "evidence": "source_backed",
+      "id": "fact-alias-s-princess-kenny",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "relation": "alias_of",
+      "revealed_in": {
+        "work": "stick-of-truth"
+      },
+      "source": {
+        "url": "https://southpark.wiki.gg/wiki/Princess_Kenny"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:princess-kenny",
+        "label_en": "Princess Kenny",
+        "type": "term"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "stick-of-truth",
+    "level": "work",
+    "parents": [
+      "new-kid-games",
+      "new-kid-games-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.youtube.com/watch?v=07lzC87W3Xs"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "new-kid-games"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "stick-of-truth-original",
+        "listed_release_date": "2014-03-04",
+        "market": "North America",
+        "platforms": [
+          "Windows",
+          "PlayStation 3",
+          "Xbox 360"
+        ],
+        "source": {
+          "url": "https://forums.obsidian.net/topic/65296-support-faq-please-read-before-posting/"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=07lzC87W3Xs"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Original release",
+        "type": "original",
+        "year": 2014
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stick-of-truth-grand-wizard",
+        "source": {
+          "url": "https://southpark.cc.com/news/2sw4dq/south-park-the-stick-of-truth-destiny-trailer"
+        },
+        "status": "confirmed",
+        "title_en": "Grand Wizard Edition",
+        "type": "collector",
+        "year": 2014
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stick-of-truth-de-at-cut",
+        "platforms": [
+          "Windows",
+          "PlayStation 3",
+          "Xbox 360"
+        ],
+        "regions": [
+          "DE",
+          "AT"
+        ],
+        "source": {
+          "url": "https://gfmedienwissenschaft.de/sites/default/files/pdf/2017-12/GfM2014_medienrecht_ausstellung_katalog.pdf#page=20"
+        },
+        "sources": [
+          {
+            "url": "https://forums.obsidian.net/topic/65296-support-faq-please-read-before-posting/"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "German / Austrian regional cut",
+        "type": "regional_cut",
+        "year": 2014
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stick-of-truth-ps4-xb1-bonus",
+        "platforms": [
+          "PlayStation 4",
+          "Xbox One"
+        ],
+        "source": {
+          "url": "https://southpark.wiki.gg/wiki/South_Park%3A_The_Stick_of_Truth"
+        },
+        "status": "candidate",
+        "title_en": "PS4 / Xbox One preorder bonus",
+        "type": "port",
+        "year": 2016
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stick-of-truth-ps4-xb1-standalone",
+        "listed_release_date": "2018-02-13",
+        "platforms": [
+          "PlayStation 4",
+          "Xbox One"
+        ],
+        "source": {
+          "url": "https://news.ubisoft.com/en-us/article/2WUNd4e8LooMkhFjc7XtBD/south-park-the-stick-of-truth-now-available-for-ps4-and-xbox-one"
+        },
+        "status": "confirmed",
+        "title_en": "PS4 / Xbox One standalone",
+        "type": "port",
+        "year": 2018
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stick-of-truth-switch",
+        "listed_release_date": "2018-09-25",
+        "platforms": [
+          "Nintendo Switch"
+        ],
+        "source": {
+          "url": "https://news.ubisoft.com/en-us/article/3SANO1fcTcyuBgtEMSMgib/null"
+        },
+        "status": "confirmed",
+        "title_en": "Switch port",
+        "type": "port",
+        "year": 2018
+      },
+      {
+        "evidence": "source_backed",
+        "id": "stick-of-truth-ps4-double-pack",
+        "platforms": [
+          "PlayStation 4"
+        ],
+        "source": {
+          "url": "https://store.playstation.com/de-de/product/EP0001-CUSA04323_00-SP2SP1BUNDLEGER0/"
+        },
+        "status": "confirmed",
+        "title_en": "Two-game collection",
+        "type": "bundle",
+        "year": 2018
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "south-park-games"
+    ],
+    "id": "stick-of-truth",
+    "lines": [
+      "new-kid-games-line"
+    ],
+    "medium": "game",
+    "release_order": 2,
+    "source": {
+      "url": "https://www.youtube.com/watch?v=07lzC87W3Xs"
+    },
+    "status": "confirmed",
+    "title_en": "South Park: The Stick of Truth",
+    "year": 2014
+  }
+}

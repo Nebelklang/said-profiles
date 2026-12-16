@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "unexpected-dlc-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "975360",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-unexpected-dlc-steam-975360",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "unexpected-dlc"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/975360/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-unexpected-dlc-steam-975360",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "unexpected-dlc-fact-escape",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "unexpected-dlc"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/975360/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "escape",
+        "type": "term"
+      },
+      "text_en": "Surviving heroes retreat to an evergreen forest."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "unexpected-dlc-fact-queen",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "unexpected-dlc"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/975360/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "queen",
+        "type": "term"
+      },
+      "text_en": "The Queen of the Forest challenges Evil."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "unexpected-dlc",
+    "level": "work",
+    "parents": [
+      "unexpected-dlc-setting",
+      "unexpected-dlc-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/975360/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "unexpected-dlc-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "unexpected-dlc-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/975360/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Dungeons 3 - An Unexpected DLC (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "dungeons-3",
+    "franchises": [
+      "dungeons-kalypso"
+    ],
+    "id": "unexpected-dlc",
+    "lines": [
+      "unexpected-dlc-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/975360/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/975360/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Dungeons 3 - An Unexpected DLC",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

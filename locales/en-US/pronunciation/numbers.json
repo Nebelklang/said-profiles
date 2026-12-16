@@ -1,0 +1,829 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "two thousand four hundred five",
+            "written": "2,405"
+          }
+        ],
+        "operation": "cardinal_en_us",
+        "when": "integer_quantity"
+      },
+      "id": "en-us-number-cardinal-integer",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "minus zero point five",
+            "written": "−0.5"
+          }
+        ],
+        "operation": "sign_then_cardinal_or_decimal",
+        "when": "signed_quantity"
+      },
+      "id": "en-us-number-signed-number",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "six point zero two zero",
+            "written": "6.020"
+          },
+          {
+            "spoken": "zero point seven five",
+            "written": ".75"
+          }
+        ],
+        "operation": "integer_point_fraction_digits",
+        "when": "decimal_quantity"
+      },
+      "id": "en-us-number-decimal",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "twenty-first",
+            "written": "21st"
+          },
+          {
+            "spoken": "one hundred third",
+            "written": "103rd"
+          }
+        ],
+        "operation": "ordinal_last_component",
+        "when": "ordinal_quantity"
+      },
+      "id": "en-us-number-ordinal",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "zero zero four seven",
+            "written": "0047"
+          }
+        ],
+        "operation": "preserve_digits_and_leading_zeroes",
+        "when": "digit_string"
+      },
+      "id": "en-us-number-identifier",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "one half",
+            "written": "1/2"
+          },
+          {
+            "spoken": "three quarters",
+            "written": "3/4"
+          }
+        ],
+        "operation": "cardinal_numerator_ordinal_denominator_agreement",
+        "when": "fraction"
+      },
+      "id": "en-us-number-vulgar-fraction",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "five and one quarter",
+            "written": "5 1/4"
+          }
+        ],
+        "operation": "whole_and_fraction",
+        "when": "mixed_fraction"
+      },
+      "id": "en-us-number-mixed-fraction",
+      "source": {
+        "url": "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "April twenty-first, twenty twenty-six",
+            "written": "04/21/2026"
+          }
+        ],
+        "operation": "month_day_ordinal_year",
+        "when": "date_mdy_known"
+      },
+      "id": "en-us-number-date-mdy",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "March fifth, twenty twenty-six",
+            "written": "2026-03-05"
+          }
+        ],
+        "operation": "month_day_ordinal_year",
+        "when": "date_ymd_known"
+      },
+      "id": "en-us-number-date-iso",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "written": "06/07/26"
+          }
+        ],
+        "operation": "review",
+        "when": "date_order_unknown"
+      },
+      "id": "en-us-number-date-ambiguous",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "nineteen eighty-seven",
+            "written": "1987"
+          },
+          {
+            "spoken": "two thousand six",
+            "written": "2006"
+          },
+          {
+            "spoken": "twenty twenty-six",
+            "written": "2026"
+          }
+        ],
+        "operation": "split_centuries_or_thousand_form",
+        "when": "calendar_year"
+      },
+      "id": "en-us-number-year",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "six oh five A M",
+            "written": "6:05 a.m."
+          },
+          {
+            "spoken": "eight P M",
+            "written": "8:00 p.m."
+          }
+        ],
+        "operation": "hour_minute_meridiem_oh_for_single_digit_minute",
+        "when": "clock_12h"
+      },
+      "id": "en-us-number-clock-12h",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "noon",
+            "written": "12:00 noon"
+          },
+          {
+            "spoken": "midnight",
+            "written": "12:00 midnight"
+          }
+        ],
+        "operation": "lexical_boundary",
+        "when": "explicit_day_boundary"
+      },
+      "id": "en-us-number-noon-midnight",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "five forty-five P M",
+            "written": "17:45"
+          }
+        ],
+        "operation": "convert_to_12h_meridiem",
+        "when": "clock_24h_civilian_dialogue"
+      },
+      "id": "en-us-number-clock-24h",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "seventeen hundred hours",
+            "written": "17:00"
+          },
+          {
+            "spoken": "oh six thirty",
+            "written": "06:30"
+          }
+        ],
+        "operation": "preserve_24h_register",
+        "when": "clock_24h_operational_register"
+      },
+      "id": "en-us-number-clock-24h-radio",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "two minutes and nine seconds",
+            "written": "00:02:09"
+          }
+        ],
+        "operation": "unit_labels_with_agreement",
+        "when": "explicit_duration"
+      },
+      "id": "en-us-number-duration",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "one dollar and twenty-five cents",
+            "written": "$1.25"
+          },
+          {
+            "spoken": "thirty-seven cents",
+            "written": "$0.37"
+          }
+        ],
+        "operation": "dollars_and_cents_with_agreement",
+        "when": "currency_usd_known"
+      },
+      "id": "en-us-number-currency-usd",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "two pounds and forty-five pence",
+            "written": "GBP 2.45"
+          },
+          {
+            "spoken": "five hundred thirty yen",
+            "written": "JPY 530"
+          }
+        ],
+        "operation": "named_major_and_minor_units",
+        "supporting_sources": [
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+          }
+        ],
+        "when": "currency_iso_code_known"
+      },
+      "id": "en-us-number-currency-nonus",
+      "source": {
+        "url": "https://www.iso.org/iso-4217-currency-codes.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "written": "$17"
+          },
+          {
+            "written": "¥690"
+          }
+        ],
+        "operation": "review",
+        "when": "dollar_or_yen_symbol_currency_unknown"
+      },
+      "id": "en-us-number-currency-ambiguous",
+      "source": {
+        "url": "https://www.iso.org/iso-4217-currency-codes.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "one kilogram",
+            "written": "1 kg"
+          },
+          {
+            "spoken": "three centimeters",
+            "written": "3 cm"
+          },
+          {
+            "spoken": "five milliseconds",
+            "written": "5 ms"
+          },
+          {
+            "spoken": "twenty milliliters",
+            "written": "20 mL"
+          }
+        ],
+        "operation": "case_sensitive_lookup_and_inflect_name",
+        "supporting_sources": [
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+          }
+        ],
+        "when": "measurement_si"
+      },
+      "id": "en-us-number-unit-agreement",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-6-rules-and-style-conventions-printing-and-using"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "forty-five miles per hour",
+            "written": "45 mph"
+          },
+          {
+            "spoken": "one inch",
+            "written": "1 in."
+          },
+          {
+            "spoken": "six feet",
+            "written": "6 ft"
+          }
+        ],
+        "operation": "expand_and_inflect_confirmed_unit",
+        "supporting_sources": [
+          {
+            "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+          }
+        ],
+        "when": "us_customary_measurement"
+      },
+      "id": "en-us-number-unit-us-customary",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "two point four gigahertz",
+            "written": "2.4 GHz"
+          },
+          {
+            "spoken": "forty-eight kilohertz",
+            "written": "48 kHz"
+          }
+        ],
+        "operation": "expand_si_prefix_and_unit",
+        "when": "frequency"
+      },
+      "id": "en-us-number-unit-frequency",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-6-rules-and-style-conventions-printing-and-using"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "eighteen meters per second",
+            "written": "18 m/s"
+          }
+        ],
+        "operation": "numerator_per_singular_denominator",
+        "when": "measurement_rate"
+      },
+      "id": "en-us-number-unit-rate",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-6-rules-and-style-conventions-printing-and-using"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "minus seven degrees Celsius",
+            "written": "−7 °C"
+          },
+          {
+            "spoken": "seventy-two degrees Fahrenheit",
+            "written": "72 °F"
+          }
+        ],
+        "operation": "degrees_and_scale",
+        "when": "temperature_c_or_f"
+      },
+      "id": "en-us-number-unit-temperature",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "one hundred forty-four hertz",
+            "written": "144 Hz"
+          },
+          {
+            "spoken": "sixty frames per second",
+            "written": "60 fps"
+          }
+        ],
+        "operation": "use_hertz_or_frames_per_second_for_matching_unit",
+        "supporting_sources": [
+          {
+            "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-6-rules-and-style-conventions-printing-and-using"
+          }
+        ],
+        "when": "explicit_display_specification"
+      },
+      "id": "en-us-number-unit-display",
+      "source": {
+        "url": "https://www.playstation.com/en-us/editorial/playstation-ultimate-gaming-glossary/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "zero point seven five percent",
+            "written": "0.75%"
+          }
+        ],
+        "operation": "numeric_then_percent",
+        "supporting_sources": [
+          {
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/punctuation"
+          }
+        ],
+        "when": "percentage"
+      },
+      "id": "en-us-number-percent",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "plus two percentage points",
+            "written": "+2 pp"
+          }
+        ],
+        "operation": "numeric_then_percentage_points",
+        "when": "difference_of_percentages"
+      },
+      "id": "en-us-number-percent-point",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Final Fantasy seven",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "chapter nine",
+            "written": "Chapter IX"
+          }
+        ],
+        "operation": "title_lookup_then_cardinal",
+        "supporting_sources": [
+          {
+            "url": "https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Numbers/faq0064.html"
+          }
+        ],
+        "when": "confirmed_installment"
+      },
+      "id": "en-us-number-roman-title",
+      "source": {
+        "url": "https://web.jp.square-enix.com/game/detail/ff7/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Henry the eighth",
+            "written": "Henry VIII"
+          }
+        ],
+        "operation": "the_then_ordinal",
+        "when": "regnal_number"
+      },
+      "id": "en-us-number-roman-regnal",
+      "source": {
+        "url": "https://digital.va.gov/oit-brand-system/ap-styles/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "written": "IV"
+          }
+        ],
+        "operation": "review",
+        "when": "roman_lookalike_unknown"
+      },
+      "id": "en-us-number-roman-ambiguous",
+      "source": {
+        "url": "https://digital.va.gov/oit-brand-system/ap-styles/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "one point zero point two",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "three point twelve point zero",
+            "written": "3.12.0"
+          }
+        ],
+        "operation": "cardinal_segments_joined_by_point",
+        "supporting_sources": [
+          {
+            "url": "https://docs.fish.audio/features/text-to-speech"
+          }
+        ],
+        "when": "software_release_version"
+      },
+      "id": "en-us-number-version",
+      "source": {
+        "url": "https://semver.org/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "two point four point zero dash R C dot three",
+            "written": "2.4.0-rc.3"
+          }
+        ],
+        "operation": "explicit_suffix_separators_and_tokens",
+        "when": "semver_prerelease_readout"
+      },
+      "id": "en-us-number-version-prerelease",
+      "source": {
+        "url": "https://semver.org/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "three to one",
+            "written": "3:1"
+          },
+          {
+            "spoken": "two to zero",
+            "written": "2–0"
+          }
+        ],
+        "operation": "left_cardinal_to_right_cardinal",
+        "supporting_sources": [
+          {
+            "url": "https://docs.fish.audio/features/text-to-speech"
+          }
+        ],
+        "when": "match_score"
+      },
+      "id": "en-us-number-score",
+      "source": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/score"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "two all",
+            "written": "2:2"
+          }
+        ],
+        "operation": "cardinal_all",
+        "supporting_sources": [
+          {
+            "url": "https://dictionary.cambridge.org/dictionary/english/score"
+          }
+        ],
+        "when": "explicit_tied_match_score"
+      },
+      "id": "en-us-number-score-tie",
+      "source": {
+        "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "fifteen love",
+            "written": "15–0"
+          },
+          {
+            "spoken": "deuce",
+            "written": "40–40"
+          }
+        ],
+        "operation": "server_first_tennis_terms",
+        "when": "tennis_point_score"
+      },
+      "id": "en-us-number-score-tennis",
+      "source": {
+        "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "three to two",
+            "written": "3:2"
+          }
+        ],
+        "operation": "left_cardinal_to_right_cardinal",
+        "when": "ratio"
+      },
+      "id": "en-us-number-ratio",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "eight to twelve",
+            "written": "8–12"
+          }
+        ],
+        "operation": "from_to_or_to",
+        "when": "closed_numeric_range"
+      },
+      "id": "en-us-number-range",
+      "source": {
+        "url": "https://www.w3.org/TR/ssml-sayas/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "written": "3:10"
+          }
+        ],
+        "operation": "review",
+        "supporting_sources": [
+          {
+            "url": "https://dictionary.cambridge.org/dictionary/english/score"
+          }
+        ],
+        "when": "colon_context_unknown"
+      },
+      "id": "en-us-number-colon-ambiguous",
+      "source": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "nineteen twenty by ten eighty",
+            "written": "1920×1080"
+          }
+        ],
+        "operation": "width_by_height",
+        "supporting_sources": [
+          {
+            "url": "https://www.playstation.com/en-us/ps5/"
+          }
+        ],
+        "when": "display_dimensions"
+      },
+      "id": "en-us-number-resolution",
+      "source": {
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "two times",
+            "written": "×2"
+          }
+        ],
+        "operation": "cardinal_times",
+        "when": "game_multiplier"
+      },
+      "id": "en-us-number-multiplier",
+      "source": {
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/punctuation"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "en-US",
+  "schema": "said.locale.pronunciation.v1"
+}

@@ -1,0 +1,43 @@
+{
+  "engine": {
+    "family": "Disrupt"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "url": "https://pkg.go.dev/github.com/wrenchcore/disrupt"
+      },
+      {
+        "url": "https://steamdb.info/depot/2239551/"
+      },
+      {
+        "url": "https://steamdb.info/depot/447042/"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://pkg.go.dev/github.com/wrenchcore/disrupt",
+          "https://steamdb.info/depot/2239551/",
+          "https://steamdb.info/depot/447042/"
+        ]
+      },
+      "findings": {
+        "archive": {
+          "data": ".dat",
+          "index": ".fat"
+        }
+      },
+      "id": "disrupt-bigfile",
+      "scope": "Watch Dogs series PC"
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "disrupt",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

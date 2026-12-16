@@ -1,0 +1,80 @@
+{
+  "assets": {
+    "audio_music": {
+      "formats": [
+        {
+          "addressing": "rom_embedded",
+          "evidence": [
+            "agbplay"
+          ],
+          "format": "mp2k"
+        }
+      ]
+    },
+    "rom_image": {
+      "containers": [
+        {
+          "evidence": [
+            "gba-header",
+            "mgba"
+          ],
+          "extension": ".gba",
+          "format": "gba-cartridge-rom",
+          "header_bytes": 192,
+          "header_offsets": {
+            "complement_check": "0xBD",
+            "game_code": "0xAC"
+          }
+        }
+      ]
+    }
+  },
+  "display_name": "Game Boy Advance",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "agbplay",
+        "url": "https://github.com/ipatix/agbplay"
+      },
+      {
+        "ref": "gba-header",
+        "url": "https://problemkaputt.de/gbatek.htm#gbacartridgeheader"
+      },
+      {
+        "ref": "mgba",
+        "url": "https://github.com/mgba-emu/mgba"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "emulator": "mGBA",
+    "evidence": [
+      "mgba"
+    ],
+    "patch_formats": [
+      "ips",
+      "ups",
+      "bps"
+    ],
+    "strategy": "rom_patch"
+  },
+  "profile_id": "gba",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "agbplay",
+      "url": "https://github.com/ipatix/agbplay"
+    },
+    {
+      "id": "gba-header",
+      "url": "https://problemkaputt.de/gbatek.htm#gbacartridgeheader"
+    },
+    {
+      "id": "mgba",
+      "url": "https://github.com/mgba-emu/mgba"
+    }
+  ]
+}

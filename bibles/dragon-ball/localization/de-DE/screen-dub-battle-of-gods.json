@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "channel": "dub_audio",
+      "evidence": "source_backed",
+      "id": "recording-screen-dub-battle-of-gods",
+      "kind": "recording_channel",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-battle-of-gods",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/31887"
+      },
+      "status": "candidate",
+      "studio": {
+        "evidence": "source_backed",
+        "name": "EuroSync",
+        "source": {
+          "url": "https://www.synchronkartei.de/film/31887"
+        },
+        "status": "candidate"
+      }
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Beerus"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-battle-of-gods-beerus",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-battle-of-gods",
+      "overrides": [
+        {
+          "reason": "medium_localization_policy",
+          "target_id": "loc-game-l10n-kakarot-beerus"
+        }
+      ],
+      "source": {
+        "url": "https://www.synchronkartei.de/film/31887"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:beerus",
+        "type": "term"
+      },
+      "target": "Beerus"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Whis"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-battle-of-gods-whis",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-battle-of-gods",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/31887"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:whis",
+        "type": "term"
+      },
+      "target": "Whis"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Son-Goku"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-battle-of-gods-goku",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-battle-of-gods",
+      "source": {
+        "url": "https://www.synchronkartei.de/film/31887"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:goku",
+        "type": "term"
+      },
+      "target": "Son-Goku"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub-battle-of-gods",
+    "label_en": "German Battle of Gods film dub",
+    "level": "localization_line",
+    "locale": "de-DE",
+    "parents": [
+      "de-DE:screen-dub"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "localization_lines": [
+        "de-DE:screen-dub-battle-of-gods"
+      ],
+      "works": [
+        "battle-of-gods"
+      ]
+    },
+    "source": {
+      "url": "https://www.synchronkartei.de/film/31887"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "continuity-anime-au-movies-def",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_movie"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "continuity:anime-au-movies",
+        "label_en": "Alternate-Continuity Animated Films",
+        "type": "continuity"
+      },
+      "text_en": "Reboot theatrical anime timeline starring Ash Ketchum in M20 I Choose You!, M21 The Power of Us, and M23 Secrets of the Jungle."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "conflict-au-movies-reboot",
+      "kind": "world_fact",
+      "positions": [
+        "M20/M21/M23 form a separate AU continuity",
+        "M22 adapts M01 rather than the M20 AU"
+      ],
+      "resolution": "unresolved",
+      "source": {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_movie"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:conflict-au-movies-reboot",
+        "label_en": "Alternate-continuity films (M20, M21, M23) vs. main Ash TV series",
+        "type": "conflict"
+      },
+      "text_en": "I Choose You!, The Power of Us, and Secrets of the Jungle reimagine Ash's journey without Misty, Brock, or main TV events; M22 is a CGI remake of M01."
+    }
+  ],
+  "layer": {
+    "id": "continuity-anime-au-movies",
+    "level": "continuity",
+    "parents": [
+      "franchise-pokemon"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "anime-au-movies"
+      ],
+      "franchise": "pokemon"
+    }
+  },
+  "schema": "said.bible.layer.v1"
+}

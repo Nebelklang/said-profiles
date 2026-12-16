@@ -1,0 +1,179 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sirens-rest-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3465690",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sirens-rest-steam-3465690",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sirens-rest"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3465690/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sirens-rest-steam-3465690",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sirens-rest-fact-date",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sirens-rest"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3465690/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "date",
+        "type": "term"
+      },
+      "text_en": "The dive takes place in 1986 after the loss of contact in December 1975."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sirens-rest-fact-lead",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sirens-rest"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3465690/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lead",
+        "type": "term"
+      },
+      "text_en": "Mhairi leads a saturation dive to the wreck of Beira D."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sirens-rest-fact-goal",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sirens-rest"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3465690/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "goal",
+        "type": "term"
+      },
+      "text_en": "The team seeks evidence of what happened to the crew."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sirens-rest-fact-position",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sirens-rest"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3465690/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "position",
+        "type": "term"
+      },
+      "text_en": "The wreck rests beside a deep trench."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sirens-rest",
+    "level": "work",
+    "parents": [
+      "sirens-rest-setting",
+      "sirens-rest-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3465690/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sirens-rest-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sirens-rest-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3465690/"
+        },
+        "status": "confirmed",
+        "title_en": "Still Wakes the Deep: Siren’s Rest (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "still-wakes-the-deep",
+    "franchises": [
+      "still-wakes-the-deep"
+    ],
+    "id": "sirens-rest",
+    "lines": [
+      "sirens-rest-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3465690/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3465690/"
+    },
+    "status": "confirmed",
+    "title_en": "Still Wakes the Deep: Siren’s Rest",
+    "work_type": "story_expansion",
+    "year": 2025
+  }
+}

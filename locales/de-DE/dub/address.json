@@ -1,0 +1,334 @@
+{
+  "category": "address",
+  "entries": [
+    {
+      "agreement": "Second-person singular finite verb.",
+      "conditions": "Choose after the relationship and scene establish familiar singular address.",
+      "evidence": "source_backed",
+      "id": "de-address-familiar-singular",
+      "paradigm": {
+        "accusative": "dich",
+        "dative": "dir",
+        "nominative": "du"
+      },
+      "register": [
+        "familiar"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/399"
+      },
+      "spellings": [
+        "du",
+        "dich",
+        "dir"
+      ],
+      "standard": "du"
+    },
+    {
+      "agreement": "Second-person plural finite verb.",
+      "conditions": "Use for several addressees whom the speaker addresses familiarly.",
+      "evidence": "source_backed",
+      "id": "de-address-familiar-plural",
+      "paradigm": {
+        "accusative": "euch",
+        "dative": "euch",
+        "nominative": "ihr"
+      },
+      "register": [
+        "familiar",
+        "plural"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/399"
+      },
+      "spellings": [
+        "ihr",
+        "euch"
+      ],
+      "standard": "ihr"
+    },
+    {
+      "agreement": "Third-person plural regardless of addressee count.",
+      "conditions": "Resolve the number of addressees independently from the formal register.",
+      "evidence": "source_backed",
+      "id": "de-address-formal-number-neutral",
+      "paradigm": {
+        "accusative": "Sie",
+        "dative": "Ihnen",
+        "nominative": "Sie"
+      },
+      "register": [
+        "formal",
+        "distanced"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/399"
+      },
+      "spellings": [
+        "Sie",
+        "Ihnen",
+        "Ihrer"
+      ],
+      "standard": "Sie"
+    },
+    {
+      "conditions": "Update possessives together with pronouns when changing formal address.",
+      "evidence": "source_backed",
+      "id": "de-address-formal-possessive",
+      "register": [
+        "formal",
+        "possessive"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/terminologie/949"
+      },
+      "spellings": [
+        "Ihr",
+        "Ihre",
+        "Ihren",
+        "Ihrem",
+        "Ihres"
+      ],
+      "standard": "Ihr"
+    },
+    {
+      "conditions": "Permit a first name and Sie when the approved relationship calls for it.",
+      "evidence": "source_backed",
+      "id": "de-address-first-name-formal",
+      "register": [
+        "formal",
+        "first-name"
+      ],
+      "source": {
+        "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds4.html"
+      },
+      "spellings": [
+        "Sie"
+      ],
+      "standard": "Sie"
+    },
+    {
+      "conditions": "Permit the combination when it is established in the scene or relationship.",
+      "evidence": "source_backed",
+      "id": "de-address-surname-familiar",
+      "register": [
+        "familiar",
+        "surname"
+      ],
+      "source": {
+        "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds4.html"
+      },
+      "spellings": [
+        "du"
+      ],
+      "standard": "du"
+    },
+    {
+      "conditions": "Select the request construction after resolving number and relationship.",
+      "evidence": "source_backed",
+      "id": "de-address-requests-and-commands",
+      "register": [
+        "familiar",
+        "formal",
+        "command"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/290"
+      },
+      "spellings": [
+        "Komm",
+        "Kommt",
+        "Kommen Sie"
+      ]
+    },
+    {
+      "conditions": "Use the official distinction in dialogue text; handle diegetic letters under their chosen correspondence style.",
+      "evidence": "source_backed",
+      "id": "de-address-capitalization",
+      "register": [
+        "orthography"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6197"
+      },
+      "spellings": [
+        "du",
+        "ihr",
+        "Sie",
+        "Ihr",
+        "sich"
+      ]
+    },
+    {
+      "conditions": "Use historical address only when the setting and character bible explicitly establish it.",
+      "evidence": "source_backed",
+      "id": "de-address-historical-ihr",
+      "register": [
+        "historical",
+        "stylized"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6197"
+      },
+      "spellings": [
+        "Ihr",
+        "Euch",
+        "Euer"
+      ],
+      "standard": "Ihr"
+    },
+    {
+      "conditions": "A scripted offer and acceptance can provide an explicit switch point.",
+      "evidence": "inference",
+      "id": "de-address-explicit-offer",
+      "register": [
+        "transition"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/terminologie/949"
+      },
+      "spellings": [
+        "Sie",
+        "du"
+      ],
+      "standard": "Sie",
+      "transition": {
+        "from": "formal",
+        "scope": "Specified directed relationships from the selected line onward.",
+        "to": "familiar",
+        "trigger": "Approved offer and acceptance or an explicitly approved equivalent scene event."
+      }
+    },
+    {
+      "conditions": "If the scene explicitly declines a proposed switch, retain the established state.",
+      "evidence": "inference",
+      "id": "de-address-declined-offer",
+      "register": [
+        "transition",
+        "formal"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/terminologie/949"
+      },
+      "spellings": [
+        "Sie"
+      ],
+      "standard": "Sie",
+      "transition": {
+        "from": "formal",
+        "scope": "The affected relationship.",
+        "to": "formal",
+        "trigger": "Offer declined or not yet resolved."
+      }
+    },
+    {
+      "conditions": "An approved scene may use a return to Sie to mark a changed relationship.",
+      "evidence": "inference",
+      "id": "de-address-return-to-formality",
+      "register": [
+        "transition",
+        "distancing"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/terminologie/949"
+      },
+      "spellings": [
+        "du",
+        "Sie"
+      ],
+      "standard": "Sie",
+      "transition": {
+        "from": "familiar",
+        "scope": "Specified directed relationship and subsequent applicable scenes.",
+        "to": "formal",
+        "trigger": "Explicitly approved distancing event."
+      }
+    },
+    {
+      "conditions": "Preserve an approved asymmetry between the two speaking directions.",
+      "evidence": "inference",
+      "id": "de-address-asymmetric-address",
+      "register": [
+        "asymmetric",
+        "relationship-dependent"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/399"
+      },
+      "spellings": [
+        "du",
+        "Sie"
+      ]
+    },
+    {
+      "conditions": "Use distinct public and private states only when the narrative explicitly requires them.",
+      "evidence": "inference",
+      "id": "de-address-public-private-context",
+      "register": [
+        "context-dependent"
+      ],
+      "source": {
+        "url": "https://www.atlas-alltagssprache.de/r8-f6c-d-e-2/?child=runde"
+      },
+      "spellings": [
+        "du",
+        "Sie"
+      ]
+    },
+    {
+      "conditions": "A relationship-changing choice should affect only the branches that encounter it.",
+      "evidence": "inference",
+      "id": "de-address-branch-continuity",
+      "register": [
+        "game-dialogue"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/399"
+      },
+      "spellings": [
+        "du",
+        "Sie",
+        "ihr",
+        "Ihr"
+      ]
+    },
+    {
+      "conditions": "If the source line and context do not establish addressee number or relationship, keep the target choice unresolved.",
+      "evidence": "inference",
+      "id": "de-address-unresolved-source-address",
+      "register": [
+        "translation-review"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/399"
+      },
+      "value": {
+        "review_flags": [
+          "missing_addressee",
+          "missing_relationship",
+          "unknown_branch_state"
+        ]
+      }
+    },
+    {
+      "conditions": "Define interface-to-player address independently from each fictional relationship.",
+      "evidence": "inference",
+      "id": "de-address-player-versus-character",
+      "register": [
+        "game-interface",
+        "dialogue"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/399"
+      },
+      "spellings": [
+        "du",
+        "Sie",
+        "ihr"
+      ]
+    }
+  ],
+  "locale": "de-DE",
+  "schema": "said.locale.register.v1",
+  "variant": "dub"
+}

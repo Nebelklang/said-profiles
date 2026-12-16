@@ -1,0 +1,284 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "fact-ff-xv-kingsglaive-regis-perspective",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.jp.square-enix.com/kingsglaive/sp/introduction.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:ff-xv-kingsglaive",
+        "type": "work"
+      },
+      "text_en": "Square Enix describes the film as following King Regis's side of the story while the game follows his son Noctis."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "edition-ff-xv-kingsglaive-apple-tv-de",
+          "platform": "apple-tv",
+          "store": "apple-tv",
+          "store_product_id": "de:umc.cmc.68ulc7o562csqxi0edoxk101l",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-de-ff-xv-kingsglaive-apple-tv-de",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:film-l10n",
+      "scope": {
+        "works": [
+          "ff-xv-kingsglaive"
+        ]
+      },
+      "source": {
+        "fields": [
+          "Audio",
+          "Subtitles"
+        ],
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://tv.apple.com/de/movie/kingsglaive-final-fantasy-xv/umc.cmc.68ulc7o562csqxi0edoxk101l"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-de-ff-xv-kingsglaive-apple-tv-de",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "subtitles"
+      ]
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "edition-ff-xv-kingsglaive-apple-tv-us",
+          "platform": "apple-tv",
+          "store": "apple-tv",
+          "store_product_id": "us:umc.cmc.68ulc7o562csqxi0edoxk101l",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-de-ff-xv-kingsglaive-apple-tv-us",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:film-l10n",
+      "scope": {
+        "works": [
+          "ff-xv-kingsglaive"
+        ]
+      },
+      "source": {
+        "fields": [
+          "Audio",
+          "Subtitles"
+        ],
+        "observed_date": "2026-12-12",
+        "type": "distributor_store_language_table",
+        "url": "https://tv.apple.com/us/movie/kingsglaive-final-fantasy-xv/umc.cmc.68ulc7o562csqxi0edoxk101l"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-de-ff-xv-kingsglaive-apple-tv-us",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-ff-xv-kingsglaive-japan-digital-audio-versions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "ff-xv-kingsglaive"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-12",
+        "type": "publisher_distribution",
+        "url": "https://kingsglaive-jp.com/digital/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:ff-xv-kingsglaive",
+        "type": "work"
+      },
+      "text_en": "The Japanese digital release page describes separate Japanese-dub and English-audio offers. The English-audio release includes Japanese subtitles."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "work:ff-xv-kingsglaive",
+    "level": "work",
+    "parents": [
+      "franchise-final-fantasy",
+      "continuity:ff-xv",
+      "line:feature-films",
+      "line:ffxv-universe"
+    ],
+    "revision": 3,
+    "scope_defaults": {
+      "franchise": "final-fantasy",
+      "works": [
+        "ff-xv-kingsglaive"
+      ]
+    },
+    "source": {
+      "url": "https://jp.finalfantasy.com/titles/finalfantasy15/"
+    },
+    "status": "confirmed",
+    "title_en": "Kingsglaive: Final Fantasy XV"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "catalog_order": 212,
+    "continuities": [
+      "continuity:ff-xv"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://jp.finalfantasy.com/titles/finalfantasy15/"
+      },
+      "status": "candidate",
+      "text_en": "The partition is an editorial fact-inheritance scope, not a publisher ruling on canon."
+    },
+    "date_region": "JP",
+    "editions": [
+      {
+        "distributor_original_audio_locales": [
+          "en",
+          "ja",
+          "ja-JP"
+        ],
+        "edition_type": "digital",
+        "evidence": "source_backed",
+        "id": "edition-ff-xv-kingsglaive-apple-tv-de",
+        "listed_audio_locales": [
+          "de-DE",
+          "en",
+          "fr-FR"
+        ],
+        "platforms": [
+          "Apple TV"
+        ],
+        "source": {
+          "observed_date": "2026-12-12",
+          "type": "distributor_catalogue",
+          "url": "https://tv.apple.com/de/movie/kingsglaive-final-fantasy-xv/umc.cmc.68ulc7o562csqxi0edoxk101l"
+        },
+        "status": "confirmed",
+        "title_en": "Apple TV (Germany)"
+      },
+      {
+        "distributor_original_audio_locales": [
+          "en",
+          "ja",
+          "ja-JP"
+        ],
+        "edition_type": "digital",
+        "evidence": "source_backed",
+        "id": "edition-ff-xv-kingsglaive-apple-tv-us",
+        "listed_audio_locales": [
+          "en",
+          "fr-FR",
+          "es-419"
+        ],
+        "platforms": [
+          "Apple TV"
+        ],
+        "source": {
+          "observed_date": "2026-12-12",
+          "type": "distributor_catalogue",
+          "url": "https://tv.apple.com/us/movie/kingsglaive-final-fantasy-xv/umc.cmc.68ulc7o562csqxi0edoxk101l"
+        },
+        "status": "confirmed",
+        "title_en": "Apple TV (United States)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "final-fantasy"
+    ],
+    "id": "ff-xv-kingsglaive",
+    "line_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://jp.finalfantasy.com/titles/finalfantasy15/"
+      },
+      "status": "candidate",
+      "text_en": "Editorial grouping by the evidenced title, medium or product family; shared membership does not establish a shared world."
+    },
+    "lines": [
+      "line:feature-films",
+      "line:ffxv-universe"
+    ],
+    "medium": "film",
+    "original_languages": [
+      {
+        "additional_sources": [
+          {
+            "url": "https://www.filmfad.com/exclusive-kingsglaive-final-fantasy-xv-filmmakers-discuss-interactive-innovation/"
+          }
+        ],
+        "locales": [
+          "en"
+        ],
+        "note_en": "Production used an English-led performance. The director describes the Japanese performances as a dub.",
+        "role": "recording",
+        "source": {
+          "url": "https://www.gamer.ne.jp/news/201606150003/"
+        }
+      },
+      {
+        "additional_sources": [
+          {
+            "url": "https://www.filmfad.com/exclusive-kingsglaive-final-fantasy-xv-filmmakers-discuss-interactive-innovation/"
+          }
+        ],
+        "locales": [
+          "en",
+          "ja"
+        ],
+        "note_en": "The writing process included a Japanese screenplay and early English script work. The original language of individual lines is not established.",
+        "role": "source_script",
+        "source": {
+          "url": "https://wethenerdy.com/kingsglaive-final-fantasy-xv-interview/"
+        }
+      }
+    ],
+    "release_date": "2016-07-09",
+    "release_date_precision": "day",
+    "release_order_basis": {
+      "evidence": "inference",
+      "population": "released_catalogued_works_with_known_year",
+      "population_size": 286,
+      "source": {
+        "url": "https://jp.finalfantasy.com/titles/finalfantasy15/"
+      },
+      "status": "candidate",
+      "text_en": "Calculated among released records with a known year using their regional date intervals; unknown-year records and announcements are excluded, and overlapping intervals remain unordered."
+    },
+    "release_order_bounds": {
+      "earliest_ordinal": 208,
+      "latest_ordinal": 210
+    },
+    "source": {
+      "url": "https://jp.finalfantasy.com/titles/finalfantasy15/"
+    },
+    "status": "confirmed",
+    "text_en": "A computer-animated feature associated with Final Fantasy XV.",
+    "title_en": "Kingsglaive: Final Fantasy XV",
+    "work_status": "released",
+    "year": 2016
+  }
+}

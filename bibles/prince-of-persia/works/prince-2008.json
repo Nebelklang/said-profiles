@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "prince-2008-fact-elika",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "prince-2008"
+        ]
+      },
+      "source": {
+        "url": "https://www.ubisoft.com/de-de/games/prince-of-persia-2008"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "elika",
+        "type": "term"
+      },
+      "text_en": "Elika accompanies a new incarnation of the prince."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "prince-2008-fact-light",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "prince-2008"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/prince_of_persia"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "light",
+        "type": "term"
+      },
+      "text_en": "Ormazd opposes his brother Ahriman."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "prince-2008-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "prince_of_persia",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-prince-2008-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "prince-2008"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/prince_of_persia"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-prince-2008-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "prince-2008",
+    "level": "work",
+    "parents": [
+      "prince-2008-setting",
+      "prince-2008-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/19980/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "prince-2008-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "prince-2008-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/prince_of_persia"
+        },
+        "status": "confirmed",
+        "title_en": "Prince of Persia (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "prince-of-persia"
+    ],
+    "id": "prince-2008",
+    "lines": [
+      "prince-2008-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/19980/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/19980/"
+    },
+    "status": "confirmed",
+    "title_en": "Prince of Persia",
+    "year": 2008
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "category": "timed_text_delivery_rules",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "pv-general-text",
+        "scope": "Prime Video general subtitling guidance",
+        "sources": [
+          "https://videocentral.amazon.com/support/delivery-specifications/prime-video-subtitling-guidelines?language=en_US"
+        ],
+        "value": {
+          "characters_per_line": 42,
+          "max_lines": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "pv-speed",
+        "scope": "Prime Video general subtitling guidance",
+        "sources": [
+          "https://videocentral.amazon.com/support/delivery-specifications/prime-video-subtitling-guidelines?language=en_US"
+        ],
+        "value": {
+          "adult_cps_target_max": 17,
+          "children_cps_target_max": 13,
+          "last_resort_cps": 22
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "pv-duration",
+        "scope": "Prime Video general subtitling guidance",
+        "sources": [
+          "https://videocentral.amazon.com/support/delivery-specifications/prime-video-subtitling-guidelines?language=en_US"
+        ],
+        "value": {
+          "maximum_seconds": 7,
+          "minimum_gap_frames": 2,
+          "minimum_seconds_fraction": [
+            5,
+            6
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "pv-language-exceptions",
+        "scope": "Language examples in Prime Video general guidance",
+        "sources": [
+          "https://videocentral.amazon.com/support/delivery-specifications/prime-video-subtitling-guidelines?language=en_US"
+        ],
+        "value": {
+          "japanese_cps": 4,
+          "japanese_horizontal_characters_per_line": 13,
+          "japanese_vertical_characters_per_line": 11,
+          "thai_characters_per_line": 37
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "amz-studios-itt",
+        "scope": "Named Amazon Studios ITT subtitle asset classes",
+        "sources": [
+          "https://portal.amazonstudios.com/hc/en-us/articles/15986845319323-Asset-Technical-Specifications"
+        ],
+        "value": {
+          "format_label": "ITT",
+          "max_characters": 42,
+          "max_lines": 3,
+          "maximum_seconds": 8,
+          "minimum_seconds_fraction": [
+            5,
+            6
+          ]
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "amz-studios-cap",
+        "scope": "Amazon Studios Japanese Lambda CAP subtitle asset classes",
+        "sources": [
+          "https://portal.amazonstudios.com/hc/en-us/articles/15986845319323-Asset-Technical-Specifications"
+        ],
+        "value": {
+          "dialogue_max_lines": 2,
+          "forced_narrative_max_lines": 3,
+          "horizontal_characters": 13,
+          "maximum_seconds": 7,
+          "minimum_seconds": 1,
+          "vertical_characters": 11
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "pv-positioning",
+        "scope": "Prime Video playable-assets ingestion",
+        "sources": [
+          "https://videocentral.amazon.com/support/captions-and-subtitles-for-playable-assets?language=en_US"
+        ],
+        "value": {
+          "positioning_formats": [
+            "iTT"
+          ]
+        }
+      }
+    ]
+  },
+  "format_id": "prime-video-style-summary",
+  "name": "Prime Video and Amazon Studios: keep delivery workflows distinct",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://portal.amazonstudios.com/hc/en-us/articles/15986845319323-Asset-Technical-Specifications",
+    "https://videocentral.amazon.com/support/captions-and-subtitles-for-playable-assets?language=en_US",
+    "https://videocentral.amazon.com/support/delivery-specifications/prime-video-subtitling-guidelines?language=en_US"
+  ]
+}

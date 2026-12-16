@@ -1,0 +1,354 @@
+{
+  "conflicts": [
+    {
+      "evidence": "inference",
+      "id": "conflict-shallie-dx-english-audio",
+      "issue_en": "Koei Tecmo’s DX site credits an English cast. The Steam matrix lists Japanese as the sole full-audio language. Actual platform and scene coverage is unresolved.",
+      "kind": "edition_evidence",
+      "scope": {
+        "editions": [
+          "shallie-dx"
+        ],
+        "works": [
+          "shallie"
+        ]
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/1152320/?l=english"
+        }
+      ],
+      "status": "candidate"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-shallistera",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallistera",
+        "label_en": "Shallistera",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-shallistera",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallistera",
+        "type": "character"
+      },
+      "value_en": "daughter of a ship-clan chief"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-shallotte-elminus",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallotte-elminus",
+        "label_en": "Shallotte Elminus",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-shallotte-elminus",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallotte-elminus",
+        "type": "character"
+      },
+      "value_en": "Stellard alchemist"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-shallistera-shallie",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shallie"
+      },
+      "scope": {
+        "works": [
+          "shallie"
+        ]
+      },
+      "source": {
+        "url": "https://operationrainfall.com/2015/03/10/press-release-atelier-shallie-officially-released-north-america/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallistera",
+        "type": "character"
+      },
+      "value_en": "Shallie"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-shallotte-elminus-shallie",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "shallie"
+      },
+      "scope": {
+        "works": [
+          "shallie"
+        ]
+      },
+      "source": {
+        "url": "https://operationrainfall.com/2015/03/10/press-release-atelier-shallie-officially-released-north-america/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallotte-elminus",
+        "type": "character"
+      },
+      "value_en": "Shallie"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-shallie-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "shallie",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:kotori-koiwai",
+      "evidence": "source_backed",
+      "id": "cast-shallie-shallistera-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallistera",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-shallie-ja-credits"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-shallie-en-credits",
+      "kind": "voice_edition",
+      "locale": "en",
+      "role": "dub",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "shallie",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:shelby-lindley",
+      "evidence": "source_backed",
+      "id": "cast-shallie-shallistera-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallistera",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-shallie-en-credits"
+    },
+    {
+      "actor": "actor:sumire-uesaka",
+      "evidence": "source_backed",
+      "id": "cast-shallie-shallotte-elminus-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallotte-elminus",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-shallie-ja-credits"
+    },
+    {
+      "actor": "actor:sarah-williams",
+      "evidence": "source_backed",
+      "id": "cast-shallie-shallotte-elminus-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shallotte-elminus",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-shallie-en-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-stellard",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/duskdx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:stellard",
+        "label_en": "Stellard",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-shallie-skill-frames",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/duskdx/shallie/en/3600.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:shallie-skill-frames",
+        "label_en": "Skill Frames",
+        "type": "concept"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-shallie",
+    "level": "work",
+    "parents": [
+      "continuity-dusk",
+      "line-dusk-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "shallie"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "dusk": 3
+    },
+    "continuities": [
+      "dusk"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "shallie-plus",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/form/atelier-enquete-2024-en"
+        },
+        "sources": [
+          {
+            "url": "https://backlodge.games/franchises/atelier"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "Atelier Shallie Plus: Alchemists of the Dusk Sea",
+        "type": "enhanced_port",
+        "year": 2016
+      },
+      {
+        "evidence": "source_backed",
+        "id": "shallie-dx",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/atelier/duskdx/about.html"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/1152320/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Shallie: Alchemists of the Dusk Sea DX",
+        "type": "dx",
+        "year": 2019
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "shallie",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "shallie-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/1152320/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "dusk-games"
+    ],
+    "medium": "game",
+    "release_order": 33,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/duskdx/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Shallie: Alchemists of the Dusk Sea",
+    "year": 2014
+  }
+}

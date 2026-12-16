@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "stronghold-hd-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "40950",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-stronghold-hd-steam-40950",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "stronghold-hd"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/40950/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-stronghold-hd-steam-40950",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stronghold-hd-fact-unity",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stronghold-hd"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/40950/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "unity",
+        "type": "term"
+      },
+      "text_en": "Reuniting medieval England means opposing the Rat, Snake, Pig and Wolf."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stronghold-hd-fact-economy",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stronghold-hd"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/40950/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "economy",
+        "type": "term"
+      },
+      "text_en": "The economic campaign focuses on resource goals without combat."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "stronghold-hd-fact-edition",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "stronghold-hd"
+        ]
+      },
+      "source": {
+        "url": "https://fireflyworlds.com/press/sheet.php?p=Stronghold+HD"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "edition",
+        "type": "term"
+      },
+      "text_en": "The HD edition dates from November 2012."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "stronghold-hd",
+    "level": "work",
+    "parents": [
+      "stronghold-hd-setting",
+      "stronghold-hd-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://fireflyworlds.com/press/sheet.php?p=Stronghold+HD"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "stronghold-hd-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "stronghold-hd-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/40950/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Stronghold HD (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "stronghold"
+    ],
+    "id": "stronghold-hd",
+    "lines": [
+      "stronghold-hd-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/40950/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://fireflyworlds.com/press/sheet.php?p=Stronghold+HD"
+    },
+    "status": "confirmed",
+    "title_en": "Stronghold HD",
+    "year": 2012
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "portrait_emotion_driven_fmod_event",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "cel-voice",
+          "cel-audio",
+          "cel-depot"
+        ]
+      },
+      "note": "The developer describes one vocalization event per character and a text-render-controlled stop. The bank example identifies the directory family. Retail event-to-bank membership remains unverified.",
+      "related_container": {
+        "format": "fmod-studio-bank",
+        "paths": [
+          "Content/FMOD/Desktop/dlc_sfx.bank"
+        ],
+        "role": "documented_bank_example"
+      },
+      "scope": "nonverbal_character_vocalizations"
+    },
+    "lip_face_data": {
+      "binding": "dialogue_markup",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "cel-portrait",
+          "cel-voice"
+        ]
+      },
+      "note": "Dialogue markup can select a portrait and expression. Dedicated phoneme or viseme tracks remain unknown.",
+      "type": "portrait_expression_commands"
+    },
+    "subtitles": {
+      "binding": "dialogue_ids_and_textboxes",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "cel-store",
+          "cel-dialog"
+        ]
+      }
+    },
+    "text": {
+      "addressing": "dialogue_id",
+      "containers": [
+        {
+          "format": "celeste-dialog-text",
+          "paths": [
+            "Content/Dialog/English.txt"
+          ],
+          "token_profile": "celeste-fancy-text"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "cel-dialog"
+        ]
+      },
+      "note": "English is the sourced filename. Use the corresponding installed language file for localized text."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "cel-dialog"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Content/Dialog/English.txt"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "cel-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "504230"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "cel-everest"
+      ]
+    },
+    "runtime": "XNA / FNA"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html"
+      },
+      {
+        "url": "https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio"
+      },
+      {
+        "url": "https://steamdb.info/depot/504231/history/"
+      },
+      {
+        "url": "https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Dialogue"
+      },
+      {
+        "url": "https://github.com/EverestAPI/Everest/blob/dev/MiniInstaller/Program.cs"
+      },
+      {
+        "url": "https://github.com/EverestAPI/Resources/wiki/Character-Dialogues"
+      },
+      {
+        "url": "https://store.steampowered.com/app/504230/Celeste/?curator_clanid=38353809&l=english"
+      },
+      {
+        "url": "https://www.shacknews.com/article/125697/devs-share-insight-into-celestes-dialogue-design-process"
+      }
+    ]
+  },
+  "format_facts": {
+    "celeste-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "fmod-studio-bank",
+              "paths": [
+                "Content/FMOD/Desktop/*.bank"
+              ]
+            }
+          ]
+        },
+        "lip_face_data": {
+          "paths": [
+            "Content/Dialog/*.txt"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "Celeste dialogue text",
+              "paths": [
+                "Content/Dialog/*.txt"
+              ]
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "Celeste keyed dialogue text",
+              "paths": [
+                "Content/Dialog/*.txt"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Content/FMOD/Desktop/",
+          "Content/Dialog/"
+        ]
+      },
+      "sources": [
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://github.com/everestapi/resources/wiki/Adding-Custom-Audio",
+        "https://github.com/everestapi/resources/wiki/Adding-Custom-Dialogue",
+        "https://github.com/everestapi/resources/wiki/mod-structure",
+        "https://store.steampowered.com/app/504230/Celeste/",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html",
+        "https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:xna-fna",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "cel-store"
+      ]
+    },
+    "switching": "game_language_selection",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "cel-dialog"
+        ]
+      },
+      "mechanism": "game_language_selection",
+      "note": "Everest documents selected-language lookup and an English fallback."
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR",
+      "ru",
+      "zh-Hans"
+    ],
+    "voice": []
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "cel-dialog",
+        "cel-audio-mod",
+        "cel-everest"
+      ]
+    },
+    "non_destructive": true,
+    "note": "The strategy describes content overrides under Everest. Everest installation itself has separate prerequisites.",
+    "path_scope": "Mods is install-relative; Dialog and Audio are mod-root-relative",
+    "paths": [
+      "Mods/",
+      "Dialog/",
+      "Audio/"
+    ],
+    "requires_repack": false,
+    "strategy": "everest_dialog_and_audio_overlays"
+  },
+  "profile_id": "celeste-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cel-audio",
+      "url": "https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html"
+    },
+    {
+      "id": "cel-audio-mod",
+      "url": "https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio"
+    },
+    {
+      "id": "cel-depot",
+      "url": "https://steamdb.info/depot/504231/history/"
+    },
+    {
+      "id": "cel-dialog",
+      "url": "https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Dialogue"
+    },
+    {
+      "id": "cel-everest",
+      "url": "https://github.com/EverestAPI/Everest/blob/dev/MiniInstaller/Program.cs"
+    },
+    {
+      "id": "cel-portrait",
+      "url": "https://github.com/EverestAPI/Resources/wiki/Character-Dialogues"
+    },
+    {
+      "id": "cel-store",
+      "url": "https://store.steampowered.com/app/504230/Celeste/?curator_clanid=38353809&l=english"
+    },
+    {
+      "id": "cel-voice",
+      "url": "https://www.shacknews.com/article/125697/devs-share-insight-into-celestes-dialogue-design-process"
+    }
+  ],
+  "title": {
+    "display_name": "Celeste",
+    "edition": "Steam Windows vanilla, XNA/FNA branches",
+    "game_id": "celeste",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "stores": [
+      "steam"
+    ]
+  }
+}

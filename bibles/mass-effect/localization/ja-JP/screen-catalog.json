@@ -1,0 +1,99 @@
+{
+  "conflicts": [
+    {
+      "claims": [
+        {
+          "audio_locales": [
+            "ja-JP",
+            "en-US"
+          ],
+          "release": "Apple TV France catalogue",
+          "source": {
+            "url": "https://tv.apple.com/fr/movie/mass-effect-paragon-lost/umc.cmc.4v6ujx4glz7v2429a4yi8g745"
+          }
+        },
+        {
+          "audio_locales": [
+            "en-US"
+          ],
+          "edition_ref": "edition-me-paragon-lost-us-disc",
+          "source": {
+            "url": "https://www.blu-ray.com/movies/Mass-Effect-Paragon-Lost-Blu-ray/50293/"
+          }
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-ja-jp-paragon-lost-audio-metadata",
+      "scope": {
+        "works": [
+          "me-paragon-lost"
+        ]
+      },
+      "source": {
+        "url": "https://tv.apple.com/fr/movie/mass-effect-paragon-lost/umc.cmc.4v6ujx4glz7v2429a4yi8g745"
+      },
+      "status": "candidate",
+      "type": "original_audio_metadata_discrepancy"
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-paragon-lost-ja-jp-screen-catalog-me-paragon-lost",
+      "kind": "localization_decision",
+      "locale": "ja-JP",
+      "localization_line": "ja-JP:screen-catalog",
+      "reading": {
+        "evidence": "inference",
+        "kana": "マスエフェクト～うしなわれたパラゴン",
+        "romaji": "Masu Efekuto: Ushinawareta Paragon",
+        "source": {
+          "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/index2.html"
+        }
+      },
+      "scope": {
+        "works": [
+          "me-paragon-lost"
+        ]
+      },
+      "source": {
+        "url": "https://whereanime.com/anime/mass-effect-paragon-lost"
+      },
+      "source_context": "secondary_reference",
+      "status": "candidate",
+      "subject": {
+        "id": "work:me-paragon-lost",
+        "type": "work_title"
+      },
+      "target": "マスエフェクト～失われたパラゴン"
+    }
+  ],
+  "layer": {
+    "id": "localization-ja-jp-screen-catalog",
+    "level": "localization_line",
+    "parents": [
+      "franchise-mass-effect"
+    ],
+    "revision": 1
+  },
+  "localization_line": {
+    "id": "ja-JP:screen-catalog",
+    "locale": "ja-JP"
+  },
+  "open_questions": [
+    {
+      "conflict_ids": [
+        "conflict-ja-jp-paragon-lost-audio-metadata"
+      ],
+      "evidence": "unverified",
+      "id": "question-ja-jp-paragon-lost-original-audio",
+      "question_status": "open",
+      "source": {
+        "url": "https://tv.apple.com/fr/movie/mass-effect-paragon-lost/umc.cmc.4v6ujx4glz7v2429a4yi8g745"
+      },
+      "status": "candidate",
+      "text_en": "Japanese-language release, original-audio status and cast credits"
+    }
+  ],
+  "schema": "said.bible.layer.v1"
+}

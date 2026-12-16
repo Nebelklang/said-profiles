@@ -1,0 +1,61 @@
+{
+  "category": "timed_text_delivery_rules",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "apple-itt-lines",
+        "scope": "Apple standard transactional iTT; Japanese profile has a separate exception",
+        "sources": [
+          "https://help.apple.com/itc/filmspec/en.lproj/static.html"
+        ],
+        "value": {
+          "max_explicit_breaks_per_paragraph": 1,
+          "max_lines": 2
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "apple-japanese-lines",
+        "scope": "Apple Japanese iTunes Timed Text profile",
+        "sources": [
+          "https://help.apple.com/itc/filmspec/en.lproj/static.html"
+        ],
+        "value": {
+          "max_explicit_breaks_per_paragraph": 2,
+          "max_lines": 3
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "apple-itt-encoding",
+        "scope": "Apple transactional iTT",
+        "sources": [
+          "https://help.apple.com/itc/filmspec/en.lproj/static.html"
+        ],
+        "value": {
+          "bom_allowed": false,
+          "encoding": "UTF-8"
+        }
+      },
+      {
+        "evidence": "source_backed",
+        "id": "apple-itt-timebase",
+        "scope": "Apple transactional iTT",
+        "sources": [
+          "https://help.apple.com/itc/filmspec/en.lproj/static.html"
+        ],
+        "value": {
+          "time_base": "smpte"
+        }
+      }
+    ]
+  },
+  "format_id": "apple-style-summary",
+  "name": "Apple: iTT limits and delivery scope",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://help.apple.com/itc/filmspec/en.lproj/static.html",
+    "https://itunespartner.apple.com/tv-movies/support/5385-quality-control-checklists-transactional-movies"
+  ]
+}

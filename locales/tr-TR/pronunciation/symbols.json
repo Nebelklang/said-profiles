@@ -1,0 +1,405 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "say",
+        "context": "conjunction",
+        "examples": [
+          {
+            "input": "A & B",
+            "spoken": "a ve be"
+          }
+        ],
+        "rule": "Use ve in a spoken conjunction.",
+        "written": "&"
+      },
+      "id": "tr-symbol-amp-conjunction",
+      "source": {
+        "url": "https://tureng.com/tr/turkce-ingilizce/ampersand"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "lookup",
+        "context": "brand_name",
+        "examples": [
+          {
+            "input": "A&B"
+          }
+        ],
+        "rule": "Use the full-name entry for branded strings.",
+        "written": "&"
+      },
+      "id": "tr-symbol-amp-name",
+      "source": {
+        "url": "https://tureng.com/tr/turkce-ingilizce/ampersand"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "dictated_email",
+        "examples": [
+          {
+            "input": "ada@example.com",
+            "spoken": "ada et egzampıl nokta kom"
+          }
+        ],
+        "rule": "Read et between local part and domain. Read dots as nokta.",
+        "written": "@"
+      },
+      "id": "tr-symbol-at-email",
+      "source": {
+        "url": "https://tureng.com/tr/turkce-ingilizce/at%20sign"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "dictated_handle",
+        "examples": [
+          {
+            "input": "@ada",
+            "spoken": "et ada"
+          }
+        ],
+        "rule": "Read et when the handle prefix must be recoverable.",
+        "written": "@"
+      },
+      "id": "tr-symbol-at-mention",
+      "source": {
+        "url": "https://tureng.com/tr/turkce-ingilizce/at%20sign"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "telephone_key",
+        "examples": [
+          {
+            "input": "#",
+            "spoken": "kare"
+          }
+        ],
+        "rule": "Use kare for the keypad key.",
+        "written": "#"
+      },
+      "id": "tr-symbol-hash-key",
+      "source": {
+        "url": "https://tureng.com/tr/turkce-ingilizce/%23%20i%C5%9Fareti"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "spoken_hashtag",
+        "examples": [
+          {
+            "input": "#günışığı",
+            "spoken": "etiket gün ışığı"
+          }
+        ],
+        "rule": "Read etiket plus the segmented tag in a dictated tag context.",
+        "written": "#"
+      },
+      "id": "tr-symbol-hash-tag",
+      "source": {
+        "url": "https://tureng.com/tr/turkce-ingilizce/%23%20i%C5%9Fareti"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "label_number",
+        "examples": [
+          {
+            "input": "#12",
+            "spoken": "numara on iki"
+          }
+        ],
+        "rule": "Expand the number label before the value.",
+        "written": "#"
+      },
+      "id": "tr-symbol-hash-number",
+      "source": {
+        "url": "https://tureng.com/tr/turkce-ingilizce/%23%20i%C5%9Fareti"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "say",
+        "context": "symbol_name",
+        "examples": [
+          {
+            "input": "%",
+            "spoken": "yüzde işareti"
+          }
+        ],
+        "rule": "Name the symbol.",
+        "written": "%"
+      },
+      "id": "tr-symbol-percent-literal",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "say",
+        "context": "addition",
+        "examples": [
+          {
+            "input": "4+2",
+            "spoken": "dört artı iki"
+          }
+        ],
+        "rule": "Read artı between operands.",
+        "written": "+"
+      },
+      "id": "tr-symbol-plus-add",
+      "source": {
+        "url": "https://sozluk.gov.tr/gts?ara=art%C4%B1"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "benefit_label",
+        "examples": [
+          {
+            "input": "+10 puan",
+            "spoken": "artı on puan"
+          }
+        ],
+        "rule": "Read artı before a positive bonus value where it is audible information.",
+        "written": "+"
+      },
+      "id": "tr-symbol-plus-benefit",
+      "source": {
+        "url": "https://download.microsoft.com/download/c/7/e/c7e1f405-1a5a-418d-a56d-3a8c183cabd9/tur-tur-StyleGuide.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "spoken_alternative",
+        "examples": [
+          {
+            "input": "açık/kapalı",
+            "spoken": "açık veya kapalı"
+          }
+        ],
+        "rule": "Read veya where the slash expresses a choice.",
+        "written": "/"
+      },
+      "id": "tr-symbol-slash-alternative",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "say",
+        "context": "dictated_path",
+        "examples": [
+          {
+            "input": "/",
+            "spoken": "eğik çizgi"
+          }
+        ],
+        "rule": "Use eğik çizgi for the literal character.",
+        "written": "/"
+      },
+      "id": "tr-symbol-slash-literal",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "say",
+        "context": "binary_subtraction",
+        "examples": [
+          {
+            "input": "8-2",
+            "spoken": "sekiz eksi iki"
+          }
+        ],
+        "rule": "Read eksi between operands. Accept U+2212 in the same context.",
+        "written": "-"
+      },
+      "id": "tr-symbol-hyphen-minus",
+      "source": {
+        "url": "https://sozluk.gov.tr/gts?ara=eksi"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "bind",
+        "context": "word_boundary",
+        "examples": [
+          {
+            "input": "e-posta",
+            "spoken": "e-posta"
+          }
+        ],
+        "rule": "Retain the joined lexical item. Use its lexical reading.",
+        "written": "-"
+      },
+      "id": "tr-symbol-hyphen-join",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "say",
+        "context": "dictated_identifier",
+        "examples": [
+          {
+            "input": "-",
+            "spoken": "kısa çizgi"
+          }
+        ],
+        "rule": "Read kısa çizgi when the character must be recoverable.",
+        "written": "-"
+      },
+      "id": "tr-symbol-hyphen-literal",
+      "source": {
+        "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "say",
+        "context": "multiplication",
+        "examples": [
+          {
+            "input": "4×6",
+            "spoken": "dört çarpı altı"
+          }
+        ],
+        "rule": "Read çarpı between operands.",
+        "written": "×"
+      },
+      "id": "tr-symbol-times-multiply",
+      "source": {
+        "url": "https://sozluk.gov.tr/gts?ara=%C3%A7arp%C4%B1"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "dimensions_or_resolution",
+        "examples": [
+          {
+            "input": "4×6 cm",
+            "spoken": "dört çarpı altı santimetre"
+          }
+        ],
+        "rule": "Read çarpı between dimensions. Resolve the unit once when shared.",
+        "written": "×"
+      },
+      "id": "tr-symbol-times-dimension",
+      "source": {
+        "url": "https://www.bipm.org/en/web/guest/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "say",
+        "context": "item_count",
+        "examples": [
+          {
+            "input": "×3",
+            "spoken": "üç adet"
+          }
+        ],
+        "rule": "Read the count followed by adet in an inventory quantity label.",
+        "written": "×"
+      },
+      "id": "tr-symbol-times-count",
+      "source": {
+        "url": "https://download.microsoft.com/download/c/7/e/c7e1f405-1a5a-418d-a56d-3a8c183cabd9/tur-tur-StyleGuide.pdf"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "lookup",
+        "context": "dictated_emoji",
+        "examples": [
+          {
+            "input": "😀",
+            "spoken": "sırıtan yüz"
+          }
+        ],
+        "rule": "Use the Turkish CLDR TTS short name for the complete sequence.",
+        "written": "emoji"
+      },
+      "id": "tr-symbol-emoji-annotation",
+      "source": {
+        "url": "https://unicode.org/cldr/cldr-aux/charts/37/annotations/turkic.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "omit",
+        "context": "decorative_dialogue",
+        "examples": [
+          {
+            "input": "😀",
+            "spoken": ""
+          }
+        ],
+        "rule": "Omit an emoji classified as decoration by the dialogue annotation.",
+        "written": "emoji"
+      },
+      "id": "tr-symbol-emoji-decorative",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr51/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "lookup",
+        "context": "sequence_lookup",
+        "examples": [
+          {
+            "input": "👩‍⚕️",
+            "spoken": "kadın sağlık çalışanı"
+          }
+        ],
+        "rule": "Resolve ZWJ sequences, flags, keycaps and modifiers as complete emoji sequences.",
+        "written": "emoji"
+      },
+      "id": "tr-symbol-emoji-sequence",
+      "source": {
+        "url": "https://unicode.org/cldr/cldr-aux/charts/37/annotations/turkic.html"
+      }
+    }
+  ],
+  "id": "symbols",
+  "locale": "tr-TR",
+  "schema": "said.locale.pronunciation.v1"
+}

@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "vordr-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2658730",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-vordr-steam-2658730",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "vordr"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2658730/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-vordr-steam-2658730",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vordr-fact-order",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "vordr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2658730/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "order",
+        "type": "term"
+      },
+      "text_en": "Skuld is youngest, Verdandi is the middle sister and Urdr is eldest."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vordr-fact-roles",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "vordr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2658730/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "roles",
+        "type": "term"
+      },
+      "text_en": "Skuld drives expansion while Verdandi protects Yggdrasil and Urdr seeks knowledge."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "vordr-fact-leadership",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "vordr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2658730/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "leadership",
+        "type": "term"
+      },
+      "text_en": "Leadership falls to the sister best suited to the circumstances."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "vordr",
+    "level": "work",
+    "parents": [
+      "vordr-setting",
+      "vordr-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2658730/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "vordr-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "vordr-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2658730/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Northgard - Vordr, Clan of the Owl (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "northgard",
+    "franchises": [
+      "northgard"
+    ],
+    "id": "vordr",
+    "lines": [
+      "vordr-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2658730/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2658730/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Northgard - Vordr, Clan of the Owl",
+    "year": 2023
+  }
+}

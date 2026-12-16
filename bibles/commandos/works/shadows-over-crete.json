@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "shadows-over-crete-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3933550",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-shadows-over-crete-steam-3933550",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "shadows-over-crete"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3933550/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-shadows-over-crete-steam-3933550",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "shadows-over-crete-fact-timing",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "shadows-over-crete"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3933550/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "timing",
+        "type": "term"
+      },
+      "text_en": "The chapter takes place in the aftermath of Operation Mercury."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "shadows-over-crete-fact-contact",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "shadows-over-crete"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3933550/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "contact",
+        "type": "term"
+      },
+      "text_en": "Eleni Andris leads the Cretan resistance assisted by the Commandos."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "shadows-over-crete",
+    "level": "work",
+    "parents": [
+      "shadows-over-crete-setting",
+      "shadows-over-crete-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3933550/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "shadows-over-crete-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "shadows-over-crete-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3933550/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Commandos: Origins - Shadows over Crete (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "commandos-origins",
+    "franchises": [
+      "commandos"
+    ],
+    "id": "shadows-over-crete",
+    "lines": [
+      "shadows-over-crete-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3933550/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3933550/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Commandos: Origins - Shadows over Crete",
+    "work_type": "story_expansion",
+    "year": 2025
+  }
+}

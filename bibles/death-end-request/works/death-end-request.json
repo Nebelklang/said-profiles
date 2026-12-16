@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "death-end-request-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "990050",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-death-end-request-steam-990050",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "death-end-request"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/990050/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-death-end-request-steam-990050",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "death-end-request-fact-absence",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "death-end-request"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Death-end-re-Quest-1955559.html?nsuid=70010000037198"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "absence",
+        "type": "term"
+      },
+      "text_en": "Production halts when Shina disappears nearly a year before Arata receives her message."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "death-end-request-fact-inside",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "death-end-request"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Death-end-re-Quest-1955559.html?nsuid=70010000037198"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "inside",
+        "type": "term"
+      },
+      "text_en": "Shina is the only active player in the unfinished game."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "death-end-request-fact-director",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "death-end-request"
+        ]
+      },
+      "source": {
+        "url": "https://store-jp.nintendo.com/item/software/D70010000034729"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "director",
+        "type": "term"
+      },
+      "text_en": "The Japanese account identifies Shina as the game director."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "death-end-request-fact-escape",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "death-end-request"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Death-end-re-Quest-1955559.html?nsuid=70010000037198"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "escape",
+        "type": "term"
+      },
+      "text_en": "Shina needs the perfect ending to escape the game."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "death-end-request",
+    "level": "work",
+    "parents": [
+      "death-end-request-setting",
+      "death-end-request-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/990050/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "death-end-request-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "death-end-request-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/990050/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Death end re;Quest (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "death-end-request"
+    ],
+    "id": "death-end-request",
+    "lines": [
+      "death-end-request-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store-jp.nintendo.com/item/software/D70010000034729"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/990050/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Death end re;Quest",
+    "year": 2019
+  }
+}

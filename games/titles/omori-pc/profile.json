@@ -1,0 +1,231 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "format": "rpgmvo",
+          "paths": [
+            "www/audio/**/*.rpgmvo"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "omori-en"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "hero",
+          "paths": [
+            "www/languages/en/*.HERO"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": [
+          "omori-en",
+          "omori-yaml",
+          "omori-file-types"
+        ]
+      },
+      "payload_format": "yaml"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "count": 16,
+          "format": "webm"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "omori-en"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "omori-en"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "www/languages/en/",
+      "www/js/plugins/"
+    ],
+    "version_markers": [
+      {
+        "source": "omori-store",
+        "value": "1150690"
+      },
+      {
+        "source": "omori-en",
+        "value": "manifest:1684408267486790136"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Nintendo Switch edition."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "omori-switch-edition"
+      },
+      "id": "nintendo-switch"
+    }
+  ],
+  "engine": {
+    "variant": "mv"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "omori-store",
+        "url": "https://store.steampowered.com/app/1150690/"
+      },
+      {
+        "ref": "omori-en",
+        "url": "https://steamdb.info/depot/1150694/"
+      },
+      {
+        "ref": "omori-depots",
+        "url": "https://steamdb.info/app/1150690/depots/"
+      },
+      {
+        "ref": "omori-switch",
+        "url": "https://steamcommunity.com/games/1150690/announcements/detail/5446538888939096856"
+      },
+      {
+        "ref": "omori-yaml",
+        "url": "https://omori-modding.gitbook.io/wiki/rpgmaker/yaml-texts-and-dialogues"
+      },
+      {
+        "ref": "omori-file-types",
+        "url": "https://omori-modding.gitbook.io/wiki/getting-started/omori-files-guide/common-file-types"
+      },
+      {
+        "ref": "omori-loader",
+        "url": "https://omori-modding.gitbook.io/wiki/getting-started/installing-mods"
+      },
+      {
+        "ref": "omori-switch-edition",
+        "url": "https://www.nintendo.com/pt-pt/Jogos/Jogos-para-a-Nintendo-Switch/OMORI-2090487.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": "omori-depots"
+      },
+      "id": "locale-depot-identity",
+      "summary": "Windows depot IDs: en=1150694, ja=1150696, zh-Hans=1150692, ko=1150698."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": "omori-store"
+    },
+    "switching": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source": [
+          "omori-switch",
+          "omori-depots"
+        ]
+      },
+      "mechanism": "steam_per_game_language_depot"
+    },
+    "text": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "ko"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source": [
+        "omori-loader",
+        "omori-file-types"
+      ]
+    },
+    "paths": [
+      "www/mods/"
+    ],
+    "requires_repack": false,
+    "strategy": "oneloader_yaml_overlay"
+  },
+  "profile_id": "omori-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "omori-depots",
+      "url": "https://steamdb.info/app/1150690/depots/"
+    },
+    {
+      "id": "omori-en",
+      "url": "https://steamdb.info/depot/1150694/"
+    },
+    {
+      "id": "omori-file-types",
+      "url": "https://omori-modding.gitbook.io/wiki/getting-started/omori-files-guide/common-file-types"
+    },
+    {
+      "id": "omori-loader",
+      "url": "https://omori-modding.gitbook.io/wiki/getting-started/installing-mods"
+    },
+    {
+      "id": "omori-store",
+      "url": "https://store.steampowered.com/app/1150690/"
+    },
+    {
+      "id": "omori-switch",
+      "url": "https://steamcommunity.com/games/1150690/announcements/detail/5446538888939096856"
+    },
+    {
+      "id": "omori-switch-edition",
+      "url": "https://www.nintendo.com/pt-pt/Jogos/Jogos-para-a-Nintendo-Switch/OMORI-2090487.html"
+    },
+    {
+      "id": "omori-yaml",
+      "url": "https://omori-modding.gitbook.io/wiki/rpgmaker/yaml-texts-and-dialogues"
+    }
+  ],
+  "title": {
+    "display_name": "OMORI",
+    "edition": "Steam Windows",
+    "game_id": "omori",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,811 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Spell out the whole magnitude. Match the noun and numeral to gender and syntactic case. In nominative and inanimate accusative use singular with final 1 except 11, genitive singular with final 2–4 except 12–14, otherwise genitive plural.",
+        "context": "integerQuantity",
+        "examples": [
+          {
+            "spoken": "один слот",
+            "written": "1 слот"
+          },
+          {
+            "spoken": "две попытки",
+            "written": "2 попытки"
+          },
+          {
+            "spoken": "одиннадцать слотов",
+            "written": "11 слотов"
+          },
+          {
+            "spoken": "двадцать один слот",
+            "written": "21 слот"
+          },
+          {
+            "spoken": "двадцать два слота",
+            "written": "22 слота"
+          },
+          {
+            "spoken": "сто четырнадцать слотов",
+            "written": "114 слотов"
+          },
+          {
+            "spoken": "тысяча пять шагов",
+            "written": "1 005 шагов"
+          },
+          {
+            "spoken": "с сорока двумя игроками",
+            "written": "с 42 игроками"
+          }
+        ]
+      },
+      "id": "num-cardinal",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read digit by digit and preserve leading zeros within IDs or spoken codes.",
+        "context": "identifierDigits",
+        "examples": [
+          {
+            "spoken": "код ноль ноль семь",
+            "written": "код 007"
+          },
+          {
+            "spoken": "код ноль пять три",
+            "written": "код 0-5-3"
+          }
+        ]
+      },
+      "id": "num-leading-zero",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read the leading sign as a word. Read the magnitude with the governing case. Distinguish a negative quantity from a separator.",
+        "context": "signedQuantity",
+        "examples": [
+          {
+            "spoken": "минус двенадцать",
+            "written": "−12"
+          },
+          {
+            "spoken": "плюс три",
+            "written": "+3"
+          },
+          {
+            "spoken": "минус ноль целых пять десятых",
+            "written": "−0,5"
+          }
+        ]
+      },
+      "id": "num-sign",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use an inflected from–to phrase for a standalone interval. Use unit once when the bounds share a unit.",
+        "context": "quantityRange",
+        "examples": [
+          {
+            "spoken": "от трёх до пяти километров",
+            "written": "3–5 км"
+          },
+          {
+            "spoken": "от десяти до двенадцати процентов",
+            "written": "10–12 %"
+          }
+        ]
+      },
+      "id": "num-range",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Parse decimal comma and grouping spaces. For explicitly tagged machine input also accept a decimal dot. Formal reading uses feminine whole units and a fractional denominator matched to precision. A fractional quantity governs genitive singular of the counted unit.",
+        "context": "decimalQuantity",
+        "examples": [
+          {
+            "spoken": "одна целая две десятых",
+            "written": "1,2"
+          },
+          {
+            "spoken": "ноль целых пять сотых",
+            "written": "0,05"
+          },
+          {
+            "spoken": "две целых тридцать сотых",
+            "written": "2,30"
+          },
+          {
+            "spoken": "две целых семь десятых литра",
+            "written": "2,7 л"
+          }
+        ]
+      },
+      "id": "num-decimal",
+      "source": {
+        "url": "https://nbmariel.ru/neskuchnyj-russkij-chem-upravlyayut-drobnye-chislitelnye/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read the integer part and the comma, then each fractional digit. Preserve zero padding when the context announces digits.",
+        "context": "decimalDigitReadout",
+        "examples": [
+          {
+            "spoken": "ноль запятая ноль пять",
+            "written": "0,05"
+          },
+          {
+            "spoken": "два запятая три ноль",
+            "written": "2,30"
+          }
+        ]
+      },
+      "id": "num-decimal-digits",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ru.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Use a feminine cardinal numerator and an ordinal denominator. A numerator ending in 1, except 11, takes feminine singular of the denominator. Other numerators take its genitive plural.",
+        "context": "fraction",
+        "examples": [
+          {
+            "spoken": "одна вторая",
+            "written": "1/2"
+          },
+          {
+            "spoken": "две третьих",
+            "written": "2/3"
+          },
+          {
+            "spoken": "три четвёртых литра",
+            "written": "3/4 л"
+          },
+          {
+            "spoken": "полтора часа",
+            "written": "1 1/2 часа"
+          }
+        ]
+      },
+      "id": "num-fraction",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Inflect the last constituent of a compound ordinal for gender, number and case. A digit suffix or noun supplies agreement. Bare level or chapter identifiers require a context tag.",
+        "context": "ordinal",
+        "examples": [
+          {
+            "spoken": "первый раунд",
+            "written": "1-й раунд"
+          },
+          {
+            "spoken": "вторая глава",
+            "written": "2-я глава"
+          },
+          {
+            "spoken": "третье место",
+            "written": "3-е место"
+          },
+          {
+            "spoken": "к двадцать первому уровню",
+            "written": "к 21-му уровню"
+          }
+        ]
+      },
+      "id": "num-ordinal",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use cardinal in an explicit label context. Preserve title and catalog overrides.",
+        "context": "cardinalIdentifier",
+        "examples": [
+          {
+            "spoken": "глава четыре",
+            "written": "глава 4"
+          },
+          {
+            "spoken": "уровень двенадцать",
+            "written": "уровень 12"
+          }
+        ]
+      },
+      "id": "num-label",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve calendar order before speech. Use a neuter ordinal for the day in a standalone announcement, month in genitive, and year as genitive ordinal with year noun. Govern the day by sentence case in running speech.",
+        "context": "fullDate",
+        "examples": [
+          {
+            "spoken": "восьмое декабря две тысячи двадцать шестого года",
+            "written": "08.12.2026"
+          },
+          {
+            "spoken": "с восьмого декабря две тысячи двадцать шестого года",
+            "written": "с 08.12.2026"
+          },
+          {
+            "spoken": "первое мая две тысячи тридцать первого года",
+            "written": "1 мая 2031"
+          }
+        ]
+      },
+      "id": "num-date-full",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read full month name and the year in genitive ordinal form. With no day, the outer syntax governs the month.",
+        "context": "monthYear",
+        "examples": [
+          {
+            "spoken": "декабрь две тысячи двадцать шестого года",
+            "written": "12.2026"
+          },
+          {
+            "spoken": "в декабре две тысячи двадцать шестого года",
+            "written": "в 12.2026"
+          }
+        ]
+      },
+      "id": "num-date-month",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Read year as an ordinal clause with the case dictated by syntax. Distinguish exact round thousands.",
+        "context": "calendarYear",
+        "examples": [
+          {
+            "spoken": "две тысячи двадцать шестой год",
+            "written": "2026 год"
+          },
+          {
+            "spoken": "в две тысячи двадцать шестом году",
+            "written": "в 2026 г."
+          },
+          {
+            "spoken": "двухтысячный год",
+            "written": "2000 г."
+          }
+        ]
+      },
+      "id": "num-year",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "action": "Resolve date order from input locale metadata.",
+        "context": "untypedSlashDate",
+        "examples": [
+          {
+            "written": "03/04/26"
+          }
+        ]
+      },
+      "id": "num-date-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read hours and minutes as quantities in 24-hour time. Suppress zero minutes when whole-hour form is selected. Keep leading zeros only in a tagged digit readout.",
+        "context": "clock24h",
+        "examples": [
+          {
+            "spoken": "девять часов пять минут",
+            "written": "09:05"
+          },
+          {
+            "spoken": "тринадцать часов двадцать одна минута",
+            "written": "13:21"
+          },
+          {
+            "spoken": "двадцать один час",
+            "written": "21:00"
+          },
+          {
+            "spoken": "ноль часов пять минут",
+            "written": "00:05"
+          }
+        ]
+      },
+      "id": "num-clock",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve duration fields from their declared layout. Expand hours, minutes and seconds with agreement.",
+        "context": "elapsedClock",
+        "examples": [
+          {
+            "spoken": "один час две минуты три секунды",
+            "written": "01:02:03"
+          },
+          {
+            "spoken": "одна минута две секунды",
+            "written": "01:02"
+          }
+        ]
+      },
+      "id": "num-duration",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve currency by ISO code or asset context. Split fixed minor units when present. Apply gender and case separately to major and minor amounts.",
+        "context": "currencyAmount",
+        "examples": [
+          {
+            "spoken": "один рубль одна копейка",
+            "written": "1,01 ₽"
+          },
+          {
+            "spoken": "двадцать один рубль две копейки",
+            "written": "21,02 ₽"
+          },
+          {
+            "spoken": "двенадцать долларов США одиннадцать центов",
+            "written": "12,11 USD"
+          },
+          {
+            "spoken": "два евро пятьдесят центов",
+            "written": "2,50 EUR"
+          },
+          {
+            "spoken": "один фунт стерлингов",
+            "written": "1 GBP"
+          },
+          {
+            "spoken": "две иены",
+            "written": "2 JPY"
+          }
+        ]
+      },
+      "id": "num-currency",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "action": "Resolve currency identity before spelling out currency names.",
+        "context": "unresolvedCurrency",
+        "examples": [
+          {
+            "written": "$12"
+          },
+          {
+            "written": "¥5"
+          }
+        ]
+      },
+      "id": "num-currency-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve the case-sensitive unit. Inflect integer and fractional unit complements. Expand compound rates with the named denominator.",
+        "context": "physicalQuantity",
+        "examples": [
+          {
+            "spoken": "два километра",
+            "written": "2 км"
+          },
+          {
+            "spoken": "пять килограммов",
+            "written": "5 кг"
+          },
+          {
+            "spoken": "ноль целых пять десятых миллилитра",
+            "written": "0,5 мл"
+          },
+          {
+            "spoken": "три целых пять десятых километра в час",
+            "written": "3,5 км/ч"
+          },
+          {
+            "spoken": "шестьдесят герц",
+            "written": "60 Гц"
+          },
+          {
+            "spoken": "девяносто миллисекунд",
+            "written": "90 мс"
+          }
+        ]
+      },
+      "id": "num-units",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve bit versus byte and decimal versus binary prefix from exact token case. Preserve the unit identity in speech.",
+        "context": "dataQuantity",
+        "examples": [
+          {
+            "spoken": "один мегабайт",
+            "written": "1 MB"
+          },
+          {
+            "spoken": "два мегабита",
+            "written": "2 Mb"
+          },
+          {
+            "spoken": "три мебибайта",
+            "written": "3 MiB"
+          },
+          {
+            "spoken": "восемь мегабайт в секунду",
+            "written": "8 МБ/с"
+          }
+        ]
+      },
+      "id": "num-data-units",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read sign when explicit, magnitude and degree quantity, then temperature scale if supplied.",
+        "context": "temperature",
+        "examples": [
+          {
+            "spoken": "минус пять градусов Цельсия",
+            "written": "−5 °C"
+          },
+          {
+            "spoken": "плюс один градус Цельсия",
+            "written": "+1 °C"
+          },
+          {
+            "spoken": "два градуса Фаренгейта",
+            "written": "2 °F"
+          }
+        ]
+      },
+      "id": "num-temperature",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read degrees as an angular unit. The scale suffix is absent.",
+        "context": "angle",
+        "examples": [
+          {
+            "spoken": "девяносто градусов",
+            "written": "90°"
+          },
+          {
+            "spoken": "двадцать один градус",
+            "written": "21°"
+          }
+        ]
+      },
+      "id": "num-angle",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Inflect percent after integer quantities. Use genitive singular after a decimal or ordinary fraction. Distinguish per mille and percentage points.",
+        "context": "percent",
+        "examples": [
+          {
+            "spoken": "один процент",
+            "written": "1 %"
+          },
+          {
+            "spoken": "три процента",
+            "written": "3 %"
+          },
+          {
+            "spoken": "двенадцать процентов",
+            "written": "12 %"
+          },
+          {
+            "spoken": "двадцать один процент",
+            "written": "21 %"
+          },
+          {
+            "spoken": "две целых пять десятых процента",
+            "written": "2,5 %"
+          },
+          {
+            "spoken": "три промилле",
+            "written": "3 ‰"
+          },
+          {
+            "spoken": "два процентных пункта",
+            "written": "2 п. п."
+          }
+        ]
+      },
+      "id": "num-percent",
+      "source": {
+        "url": "https://nbmariel.ru/neskuchnyj-russkij-chem-upravlyayut-drobnye-chislitelnye/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve the title lexicon first. Parse Roman numerals only on a tagged installment token. A cardinal is the editorial title reading here. Preserve the rest of the canonical alias.",
+        "context": "franchiseInstallment",
+        "examples": [
+          {
+            "spoken": "файнал фэнтези семь",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "файнал фэнтези четырнадцать",
+            "written": "Final Fantasy XIV"
+          }
+        ]
+      },
+      "id": "num-roman-title",
+      "source": {
+        "url": "https://www.square-enix-games.com/en_US/games/final-fantasy-vii"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Read a Roman numeral as an agreeing ordinal in tagged century, chapter ordinal and regnal contexts.",
+        "context": "romanOrdinal",
+        "examples": [
+          {
+            "spoken": "в двадцать первом веке",
+            "written": "в XXI веке"
+          },
+          {
+            "spoken": "Людовик Четырнадцатый",
+            "written": "Людовик XIV"
+          },
+          {
+            "spoken": "десятая глава",
+            "written": "X глава"
+          }
+        ]
+      },
+      "id": "num-roman-ordinal",
+      "source": {
+        "url": "https://gramota.ru/poisk?mode=spravka&query=%D1%80%D0%B8%D0%BC%D1%81%D0%BA%D0%B8%D0%BC%D0%B8"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read each numeric component separately with a spoken dot. Preserve semantically significant suffix tokens with a project mapping. Apply SemVer validation only when explicitly declared.",
+        "context": "version",
+        "examples": [
+          {
+            "spoken": "один точка ноль точка два",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "версия два точка десять точка ноль",
+            "written": "v2.10.0"
+          },
+          {
+            "spoken": "два точка один точка ноль, бета два",
+            "written": "2.1.0-beta.2"
+          }
+        ]
+      },
+      "id": "num-version",
+      "source": {
+        "url": "https://semver.org/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read a tagged match score as two cardinals in written order with a brief separator. A score used in a running phrase takes the project phrasing.",
+        "context": "score",
+        "examples": [
+          {
+            "spoken": "три — один",
+            "written": "3:1"
+          },
+          {
+            "spoken": "ноль — ноль",
+            "written": "0:0"
+          },
+          {
+            "spoken": "со счётом два — один",
+            "written": "со счётом 2:1"
+          }
+        ]
+      },
+      "id": "num-score",
+      "source": {
+        "url": "https://www.rfs.ru/match/3106"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read the ratio as two quantities linked by the spoken ratio connector, following declared operand order.",
+        "context": "ratio",
+        "examples": [
+          {
+            "spoken": "соотношение три к одному",
+            "written": "соотношение 3:1"
+          },
+          {
+            "spoken": "масштаб один к ста",
+            "written": "масштаб 1:100"
+          }
+        ]
+      },
+      "id": "num-ratio",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "action": "Resolve time, duration, ratio or score from the field or scene.",
+        "context": "unresolvedColonSequence",
+        "examples": [
+          {
+            "written": "3:01"
+          }
+        ]
+      },
+      "id": "num-untagged-colon",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use a multiplication readout where explicit math is intended. Use a quantity construction if the multiplier has a gameplay effect noun.",
+        "context": "multiplier",
+        "examples": [
+          {
+            "spoken": "урон в два раза больше",
+            "written": "урон ×2"
+          },
+          {
+            "spoken": "три умножить на два",
+            "written": "3 × 2"
+          }
+        ]
+      },
+      "id": "num-multiplier",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read each dimension in shown order with a dimensional connector. Expand shared units once.",
+        "context": "physicalDimensions",
+        "examples": [
+          {
+            "spoken": "тысяча девятьсот двадцать на тысячу восемьдесят",
+            "written": "1920×1080"
+          },
+          {
+            "spoken": "два на три метра",
+            "written": "2×3 м"
+          }
+        ]
+      },
+      "id": "num-dimension",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Parse compact magnitude only with explicit source style and quantity field. Expand to numeral magnitude before applying the outer grammar.",
+        "context": "compactQuantity",
+        "examples": [
+          {
+            "spoken": "две тысячи",
+            "written": "2 тыс."
+          },
+          {
+            "spoken": "пять миллионов",
+            "written": "5 млн"
+          },
+          {
+            "spoken": "две тысячи пятьсот",
+            "written": "2.5K"
+          }
+        ]
+      },
+      "id": "num-compact",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/verify/numbers/ru.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read mantissa, multiplication and a ten-power exponent in order.",
+        "context": "scientificQuantity",
+        "examples": [
+          {
+            "spoken": "одна целая две десятых умножить на десять в минус третьей степени",
+            "written": "1,2×10⁻³"
+          }
+        ]
+      },
+      "id": "num-scientific",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "ru-RU",
+  "schema": "said.locale.pronunciation.v1"
+}

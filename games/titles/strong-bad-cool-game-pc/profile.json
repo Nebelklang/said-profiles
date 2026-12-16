@@ -1,0 +1,154 @@
+{
+  "assets": {
+    "audio_voice": {
+      "codec_evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "format_evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "speech-extractor"
+        ]
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-8341"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/data/sbcg4ap_pc_voice.ttarch"
+          ],
+          "scope": "episode_1"
+        }
+      },
+      "resource_format": "vox"
+    },
+    "text": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-8341"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "Pack/data/sbcg4ap_pc_data.ttarch"
+      ],
+      "scope": "episode_1"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Homestar101.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steamdb-8340",
+        "source": "steam-app",
+        "value": "8340"
+      },
+      {
+        "evidence": "depot-8341",
+        "source": "steam-windows-depot",
+        "value": "8341"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-8340",
+        "depot-8341",
+        "strong-bad-pc-localization"
+      ]
+    },
+    "middleware": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "depots-8340"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-8341",
+        "url": "https://steamdb.info/depot/8341/"
+      },
+      {
+        "ref": "depots-8340",
+        "url": "https://steamdb.info/app/8340/depots/"
+      },
+      {
+        "ref": "speech-extractor",
+        "url": "https://quickandeasysoftware.net/readmes/TelltaleSpeechExtractor.html"
+      },
+      {
+        "ref": "steamdb-8340",
+        "url": "https://steamdb.info/app/8340/info/"
+      },
+      {
+        "ref": "strong-bad-pc-localization",
+        "url": "https://www.pcgamingwiki.com/wiki/Strong_Bad%27s_Cool_Game_for_Attractive_People#Localizations"
+      },
+      {
+        "ref": "telltale-community-faq",
+        "url": "https://community.telltalegames.com/discussion/21051/telltale-general-faq"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-8340",
+        "strong-bad-pc-localization",
+        "speech-extractor",
+        "telltale-community-faq"
+      ]
+    },
+    "german": "unavailable",
+    "subtitles": "same_as_text",
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "strong-bad-cool-game-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Strong Bad's Cool Game for Attractive People",
+    "game_id": "strong-bad-cool-game",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2008,
+    "stores": [
+      "steam"
+    ]
+  }
+}

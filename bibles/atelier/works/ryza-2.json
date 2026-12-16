@@ -1,0 +1,194 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-fi",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/ryza2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:fi",
+        "label_en": "Fi",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-fi",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/ryza2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:fi",
+        "type": "character"
+      },
+      "value_en": "non-speaking creature who travels with Ryza"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-ryza-2-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/ryza2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ryza-2",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:yuri-noguchi",
+      "evidence": "source_backed",
+      "id": "cast-ryza-2-reisalin-stout-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/ryza2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:reisalin-stout",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-ryza-2-ja-credits"
+    },
+    {
+      "actor": "actor:misaki-watada",
+      "evidence": "source_backed",
+      "id": "cast-ryza-2-fi-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "performance": "nonverbal",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/ryza2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:fi",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-ryza-2-ja-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-ryza-2-three-years",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "ryza-2"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/ryza2/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ryza-2",
+        "type": "work"
+      },
+      "text_en": "Ryza’s next adventure begins three years after the first game."
+    }
+  ],
+  "layer": {
+    "id": "work-ryza-2",
+    "level": "work",
+    "parents": [
+      "continuity-secret",
+      "line-secret-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "ryza-2"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "secret": 2
+    },
+    "continuities": [
+      "secret"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "ryza-2-dx",
+        "source": {
+          "url": "https://atelier.games/secretdx/uk/features/"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/3365040/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Ryza 2: Lost Legends & the Secret Fairy DX",
+        "type": "dx",
+        "year": 2025
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "ryza-2",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/1257290/?l=english"
+        },
+        "status": "confirmed"
+      },
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "ryza-2-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/3365040/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "secret-games"
+    ],
+    "medium": "game",
+    "release_order": 45,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/ryza2/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Ryza 2: Lost Legends & the Secret Fairy",
+    "year": 2020
+  }
+}

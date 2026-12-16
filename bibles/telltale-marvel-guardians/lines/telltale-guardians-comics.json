@@ -1,0 +1,183 @@
+{
+  "editions": [
+    {
+      "corroborating_sources": [
+        {
+          "url": "https://edel-images.azureedge.net/ea/TW/pdfs/LOWRES%20MARBKPREVIEW2013014_FULL.pdf#page=76"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "edition-ttg-marvel-trade",
+      "isbn": "9781302909390",
+      "locale": "en-US",
+      "source": {
+        "url": "https://www.comics.org/issue/1777710/"
+      },
+      "status": "candidate",
+      "type": "collected_paperback",
+      "work_ids": [
+        "ttg-gotg-comic1",
+        "ttg-gotg-comic2",
+        "ttg-gotg-comic3",
+        "ttg-gotg-comic4",
+        "ttg-gotg-comic5"
+      ],
+      "year": 2018
+    },
+    {
+      "evidence": "source_backed",
+      "id": "edition-ttg-panini-trade",
+      "isbn": "9783741608193",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://www.wog.ch/en/index.cfm/details/product/73108-Guardians-of-the-Galaxy-Die-Jagd-auf-Thanos-Der-Comic-zum-Telltale-Game"
+      },
+      "status": "confirmed",
+      "type": "collected_paperback",
+      "work_ids": [
+        "ttg-gotg-comic1",
+        "ttg-gotg-comic2",
+        "ttg-gotg-comic3",
+        "ttg-gotg-comic4",
+        "ttg-gotg-comic5"
+      ],
+      "year": 2018
+    },
+    {
+      "base_edition": "edition-ttg-panini-trade",
+      "evidence": "source_backed",
+      "id": "edition-ttg-panini-convention",
+      "locale": "de-DE",
+      "print_run": 555,
+      "source": {
+        "url": "https://www.comicguide.de/book/126518/Guardians-of-the-Galaxy%3A-Die-Jagd-auf-Thanos"
+      },
+      "status": "candidate",
+      "type": "variant_cover",
+      "work_ids": [
+        "ttg-gotg-comic1",
+        "ttg-gotg-comic2",
+        "ttg-gotg-comic3",
+        "ttg-gotg-comic4",
+        "ttg-gotg-comic5"
+      ],
+      "year": 2018
+    }
+  ],
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "term-ravagers",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://edel-images.azureedge.net/ea/TW/pdfs/LOWRES%20MARBKPREVIEW2013014_FULL.pdf#page=76"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "organization:ravagers",
+        "label_en": "Ravagers",
+        "type": "organization"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-titan",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://edel-images.azureedge.net/ea/TW/pdfs/LOWRES%20MARBKPREVIEW2013014_FULL.pdf#page=76"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place:titan",
+        "label_en": "Titan",
+        "type": "place"
+      },
+      "text_en": "Saturn's moon in the prequel synopsis."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-sakaar",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://edel-images.azureedge.net/ea/TW/pdfs/LOWRES%20MARBKPREVIEW2013014_FULL.pdf#page=76"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "place:sakaar",
+        "label_en": "Sakaar",
+        "type": "place"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-blood-brothers",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.wog.ch/en/index.cfm/details/product/73108-Guardians-of-the-Galaxy-Die-Jagd-auf-Thanos-Der-Comic-zum-Telltale-Game"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "organization:blood-brothers",
+        "label_en": "Blood Brothers",
+        "type": "organization"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-alien-gladiators",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.wog.ch/en/index.cfm/details/product/73108-Guardians-of-the-Galaxy-Die-Jagd-auf-Thanos-Der-Comic-zum-Telltale-Game"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:alien-gladiators",
+        "label_en": "Alien gladiators",
+        "type": "concept"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-cosmo-telepathy",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.wog.ch/en/index.cfm/details/product/73108-Guardians-of-the-Galaxy-Die-Jagd-auf-Thanos-Der-Comic-zum-Telltale-Game"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ability:cosmo-telepathy",
+        "label_en": "Telepathy",
+        "type": "ability"
+      }
+    }
+  ],
+  "layer": {
+    "id": "telltale-guardians-comics",
+    "level": "line",
+    "parents": [
+      "telltale-guardians"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "continuities": [
+        "telltale-guardians"
+      ],
+      "franchise": "telltale-marvel-guardians",
+      "lines": [
+        "telltale-guardians-comics"
+      ]
+    }
+  },
+  "line": {
+    "evidence": "source_backed",
+    "id": "telltale-guardians-comics",
+    "medium": "comic",
+    "prequel_to": "ttg-gotg-ep1",
+    "source": {
+      "url": "https://edel-images.azureedge.net/ea/TW/pdfs/LOWRES%20MARBKPREVIEW2013014_FULL.pdf#page=76"
+    },
+    "status": "confirmed",
+    "title_en": "Guardians of the Galaxy: Telltale Games"
+  },
+  "schema": "said.bible.layer.v1"
+}

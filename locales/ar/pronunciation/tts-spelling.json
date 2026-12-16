@@ -1,0 +1,250 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "context": "nfc",
+            "input": "أ",
+            "normalized": "أ"
+          }
+        ],
+        "rule": "Normalize matching keys and TTS text to NFC; retain Arabic marks."
+      },
+      "id": "ar-tts-nfc",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr15/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "action": "preserve_order",
+            "context": "score_token",
+            "input": "2–0"
+          }
+        ],
+        "rule": "Store Latin spans, digits and punctuation in logical order for parsing."
+      },
+      "id": "ar-tts-logical-order",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr9/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "lookup",
+            "entry_id": "ar-acronym-npc",
+            "input": "NPC"
+          }
+        ],
+        "rule": "Store display text, Arabic speech spelling and IPA separately."
+      },
+      "id": "ar-tts-layer-split",
+      "source": {
+        "url": "https://www.isca-archive.org/interspeech_2025/toyin25_interspeech.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "action": "match_title",
+            "context": "whole_title",
+            "input": "Final Fantasy VII"
+          }
+        ],
+        "rule": "Resolve whole names and typed spans before matching standalone acronyms or symbols."
+      },
+      "id": "ar-tts-match-order",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr9/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "letter_groups",
+            "entry_id": "ar-acronym-usb",
+            "input": "USB"
+          }
+        ],
+        "rule": "Join the Arabic letter-name tokens with one space."
+      },
+      "id": "ar-tts-latin-chain",
+      "source": {
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/letters"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "verb_teach",
+            "input": "علم",
+            "spoken": "عَلَّم"
+          }
+        ]
+      },
+      "id": "ar-tts-disambiguate",
+      "source": {
+        "url": "https://www.isca-archive.org/interspeech_2025/toyin25_interspeech.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "consonant_preserving_candidate",
+            "input": "ڤيديو",
+            "spoken": "ڤِيديو"
+          }
+        ]
+      },
+      "id": "ar-tts-foreign-phones",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/ar.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "english_retained",
+            "input": "walkthrough",
+            "spoken": "walkthrough"
+          }
+        ],
+        "rule": "Use the original Latin form for English-retained entries; the Arabic form is an audition cue."
+      },
+      "id": "ar-tts-loanword-retention",
+      "source": {
+        "url": "https://www.riotgames.com/en/community-pact-ar"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "pause",
+            "input": "مدرسة",
+            "spoken": "مَدْرَسَة"
+          }
+        ],
+        "rule": "Use the intended pause form only at a real speech boundary; preserve case and construct pronunciation where context requires them."
+      },
+      "id": "ar-tts-pausal-form",
+      "source": {
+        "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/arabic/D54098F7BBE7821861A80617B872FA24"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "context": "voice_profile_missing",
+            "input": "API"
+          }
+        ],
+        "rule": "Accept a token override after listening in an isolated token and in its target sentence."
+      },
+      "id": "ar-tts-lexical-gate",
+      "source": {
+        "url": "https://www.isca-archive.org/interspeech_2025/toyin25_interspeech.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "control": {
+          "end": "<|phoneme_end|>",
+          "inventories": {
+            "en": "CMU Arpabet",
+            "ja": "romaji",
+            "zh": "tone-number pinyin"
+          },
+          "start": "<|phoneme_start|>"
+        },
+        "rule": "Use the documented tag pair only with the applicable documented phoneme inventory; keep Arabic IPA in QA data."
+      },
+      "id": "ar-tts-fish-phonemes",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "rule": "Arabic phoneme inventory and marker mapping."
+      },
+      "id": "ar-tts-fish-arabic-phonemes",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "rule": "A verified Drama 3 inline Arabic language tag."
+      },
+      "id": "ar-tts-fish-inline-arabic",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "control": {
+          "field": "language",
+          "syntax": "BCP-47"
+        },
+        "rule": "The API language field selects text-normalization rules and timestamp alignment."
+      },
+      "id": "ar-tts-fish-language-field",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "rule": "Dedicated Arabic API normalization coverage and Arabic voice behavior."
+      },
+      "id": "ar-tts-fish-arabic-normalizer",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "control": {
+          "field": "pronunciation_dictionary"
+        },
+        "rule": "The API supports dictionary-based text substitution."
+      },
+      "id": "ar-tts-fish-dict",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "ar",
+  "schema": "said.locale.pronunciation.v1"
+}

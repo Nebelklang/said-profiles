@@ -1,0 +1,65 @@
+{
+  "category": "audio_channel_layout",
+  "facts": {
+    "channel_count": 6,
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "roles",
+        "sources": [
+          "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ"
+        ],
+        "value": [
+          "L",
+          "R",
+          "C",
+          "LFE",
+          "Ls",
+          "Rs"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "id": "smpte-order",
+        "sources": [
+          "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ"
+        ],
+        "value": [
+          "L",
+          "R",
+          "C",
+          "LFE",
+          "Ls",
+          "Rs"
+        ]
+      },
+      {
+        "evidence": "source_backed",
+        "id": "film-order",
+        "sources": [
+          "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ"
+        ],
+        "value": [
+          "L",
+          "C",
+          "R",
+          "Ls",
+          "Rs",
+          "LFE"
+        ]
+      }
+    ]
+  },
+  "format_id": "channel-layout-51",
+  "name": "5.1 channel roles and serialization orders",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://ear.readthedocs.io/en/latest/usage.html",
+    "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ",
+    "https://learn.microsoft.com/en-us/windows/win32/api/mmreg/ns-mmreg-waveformatextensible",
+    "https://professionalsupport.dolby.com/s/article/What-channel-order-should-be-used-for-assigning-bed-audio-to-the-Renderer"
+  ],
+  "spec": {
+    "url": "https://kb.avid.com/pkb/articles/en_US/Knowledge/SMPTE-file-FAQ"
+  }
+}

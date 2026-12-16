@@ -1,0 +1,219 @@
+{
+  "assets": {
+    "audio_voice": {
+      "bank_formats": [
+        "acb",
+        "awb"
+      ],
+      "codec": "hca",
+      "coverage": "resident_voice_banks",
+      "locales": {
+        "en-US": {
+          "member": "voice_resident_ENG.SPC"
+        },
+        "ja-JP": {
+          "member": "voice_resident.SPC"
+        }
+      },
+      "paths": [
+        "data/win/partition_resident_win.cpk"
+      ]
+    },
+    "subtitles": {
+      "in_engine_dialogue": "assets.text"
+    },
+    "text": {
+      "archives_by_text_locale": {
+        "en-US": "data/win/partition_data_win_us.cpk",
+        "fr-FR": "data/win/partition_data_win_fr.cpk",
+        "ja-JP": "data/win/partition_data_win_jp.cpk",
+        "zh-Hans": "data/win/partition_data_win_cn.cpk",
+        "zh-Hant": "data/win/partition_data_win_zh.cpk"
+      },
+      "member_directory": "wrd_script/",
+      "member_formats": [
+        "stx",
+        "wrd"
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "Dangan3Win.exe",
+      "data/win/partition_data_win.cpk",
+      "data/win/partition_resident_win.cpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-appid",
+        "value": "567640"
+      },
+      {
+        "source": "steam-build-id",
+        "value": "2186010"
+      },
+      {
+        "source": "language-marker",
+        "value": "language.txt"
+      }
+    ]
+  },
+  "evidence": {
+    "claims": [
+      {
+        "fields": [
+          "title",
+          "locales.text",
+          "locales.voice"
+        ],
+        "refs": [
+          "depots"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "build_identity"
+        ],
+        "refs": [
+          "base-depot",
+          "en-depot"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "assets.text"
+        ],
+        "refs": [
+          "harmony",
+          "en-depot",
+          "fr-depot",
+          "jp-depot",
+          "hans-depot",
+          "hant-depot"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "locales.switching.text",
+          "assets.subtitles.in_engine_dialogue",
+          "assets.audio_voice.locales.ja-JP"
+        ],
+        "refs": [
+          "depots",
+          "harmony",
+          "vg-wiki"
+        ],
+        "status": "inference"
+      },
+      {
+        "fields": [
+          "assets.audio_voice"
+        ],
+        "refs": [
+          "base-depot",
+          "vg-wiki"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "fields": [
+          "mod_injection",
+          "known_pitfalls"
+        ],
+        "refs": [
+          "harmony"
+        ],
+        "status": "source_supported"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "depots",
+        "url": "https://steamdb.info/app/567640/depots/"
+      },
+      {
+        "ref": "base-depot",
+        "url": "https://steamdb.info/depot/567641/"
+      },
+      {
+        "ref": "jp-depot",
+        "url": "https://steamdb.info/depot/567642/"
+      },
+      {
+        "ref": "en-depot",
+        "url": "https://steamdb.info/depot/567643/"
+      },
+      {
+        "ref": "fr-depot",
+        "url": "https://steamdb.info/depot/567644/"
+      },
+      {
+        "ref": "hans-depot",
+        "url": "https://steamdb.info/depot/567645/"
+      },
+      {
+        "ref": "hant-depot",
+        "url": "https://steamdb.info/depot/567646/"
+      },
+      {
+        "ref": "harmony",
+        "url": "https://github-wiki-see.page/m/redssu/Harmony-Tools/wiki/Danganronpa-V3%27s-file-types-and-structure"
+      },
+      {
+        "ref": "vg-wiki",
+        "url": "https://wiki.vg-resource.com/Danganronpa_V3:_Killing_Harmony"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:cri-adx2"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "id": "stx-font-collision",
+      "summary": "Some .STX files contain SRD fonts. Paired .SRDV identifies documented font cases."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "text": "steam_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "ja-JP",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "inner_repack": "spc_if_modified_member_is_packed",
+    "requires_outer_cpk_repack": false,
+    "root": "data/win/",
+    "strategy": "loose_files_with_stock_directory_structure"
+  },
+  "profile_id": "danganronpa-v3-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Danganronpa V3: Killing Harmony",
+    "game_id": "danganronpa-v3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

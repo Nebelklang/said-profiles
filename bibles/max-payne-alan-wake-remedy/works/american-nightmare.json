@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "char-mr-scratch",
+      "kind": "character",
+      "source": {
+        "url": "https://www.remedygames.com/games/alan-wakes-american-nightmare"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:mr-scratch",
+        "label_en": "Mr. Scratch",
+        "type": "character"
+      },
+      "text_en": "Alan's hostile double in this story."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-night-springs-arizona",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/202750/Alan_Wakes_American_Nightmare/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:night-springs-arizona",
+        "label_en": "Night Springs, Arizona",
+        "type": "concept"
+      },
+      "term_type": "place"
+    },
+    {
+      "audio": false,
+      "edition": "american-nightmare-windows",
+      "evidence": "source_backed",
+      "id": "language-american-nightmare-windows-de-de",
+      "kind": "language_availability",
+      "locale": "de-DE",
+      "source": {
+        "url": "https://store.epicgames.com/p/alan-wake-american-nightmare?lang=de"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "american-nightmare",
+        "type": "work"
+      },
+      "text": true
+    },
+    {
+      "audio": false,
+      "edition": "american-nightmare-windows",
+      "evidence": "source_backed",
+      "id": "language-american-nightmare-windows-ja-jp",
+      "kind": "language_availability",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://store.epicgames.com/p/alan-wake-american-nightmare?lang=de"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "american-nightmare",
+        "type": "work"
+      },
+      "text": true
+    },
+    {
+      "additional_sources": [
+        {
+          "url": "https://www.remedygames.com/games/alan-wakes-american-nightmare"
+        }
+      ],
+      "evidence": "inference",
+      "id": "ambiguity-american-nightmare",
+      "kind": "conflict",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "alan-wake-2"
+      },
+      "scope": {
+        "works": [
+          "american-nightmare",
+          "alan-wake-2"
+        ]
+      },
+      "source": {
+        "url": "https://techstomper.com/alan-wake-2-interview-sam-lake-on-american-nightmare-and-the-wait-for-wake-2/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "conflict:ambiguity-american-nightmare",
+        "label_en": "American Nightmare continuity",
+        "type": "conflict"
+      },
+      "text_en": "The work belongs to the Alan Wake franchise. Lake's account of its story leaves the precise placement and applicability of its events open."
+    }
+  ],
+  "layer": {
+    "id": "american-nightmare",
+    "level": "work",
+    "parents": [
+      "rcu",
+      "aw-spin-offs"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "american-nightmare"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "rcu"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "american-nightmare-xbox-360",
+        "source": {
+          "url": "https://www.remedygames.com/games/alan-wakes-american-nightmare"
+        },
+        "status": "confirmed",
+        "year": 2012
+      },
+      {
+        "evidence": "source_backed",
+        "id": "american-nightmare-windows",
+        "source": {
+          "url": "https://store.steampowered.com/app/202750/Alan_Wakes_American_Nightmare/"
+        },
+        "status": "confirmed",
+        "year": 2012
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "franchise-alan-wake"
+    ],
+    "id": "american-nightmare",
+    "lines": [
+      "aw-spin-offs"
+    ],
+    "medium": "game",
+    "release_order": 10,
+    "source": {
+      "url": "https://www.remedygames.com/games/alan-wakes-american-nightmare"
+    },
+    "status": "confirmed",
+    "title_en": "Alan Wake's American Nightmare",
+    "year": 2012
+  }
+}

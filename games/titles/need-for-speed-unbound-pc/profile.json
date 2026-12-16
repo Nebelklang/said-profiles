@@ -1,0 +1,310 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "cas",
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "nfs-fr",
+          "nfs-it",
+          "nfs-de",
+          "nfs-es",
+          "nfs-ja",
+          "nfs-pl",
+          "nfs-cn"
+        ],
+        "source": "nfs-en"
+      },
+      "locales": {
+        "de": {
+          "code": "de"
+        },
+        "en": {
+          "code": "en"
+        },
+        "es-ES": {
+          "code": "es"
+        },
+        "fr": {
+          "code": "fr"
+        },
+        "it": {
+          "code": "it"
+        },
+        "ja": {
+          "code": "ja"
+        },
+        "pl": {
+          "code": "pl"
+        },
+        "zh-Hans": {
+          "code": "cn"
+        }
+      },
+      "paths": [
+        "Data/Win32/loc/<lang>.toc",
+        "Data/Win32/configurations/defaultinstallpackage/<lang>/loc/<lang>.toc",
+        "Data/Win32/configurations/defaultinstallpackage/<lang>/cas_*.cas"
+      ]
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "nfs-steam"
+      },
+      "supported": true
+    },
+    "text": {
+      "asset_type": "FsUITextDatabase",
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "nfs-histogram"
+      },
+      "format_ref": "binary-localization-chunk",
+      "size_field": "BinaryChunkSize"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "nfs-steam"
+      ],
+      "source": "nfs-content"
+    },
+    "required_relative_paths": [
+      "NeedForSpeedUnbound.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1846380"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1846381"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "7647014072852043009"
+      }
+    ]
+  },
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "nfs-engine",
+    "sources": [
+      {
+        "ref": "nfs-steam",
+        "url": "https://store.steampowered.com/app/1846380/"
+      },
+      {
+        "ref": "nfs-content",
+        "url": "https://steamdb.info/depot/1846381/"
+      },
+      {
+        "ref": "nfs-engine",
+        "url": "https://www.ea.com/games/battlefield/news/nfs-unbounds-signature-style-gdc-2023"
+      },
+      {
+        "ref": "nfs-en",
+        "url": "https://steamdb.info/depot/1846382/"
+      },
+      {
+        "ref": "nfs-switch",
+        "url": "https://forums.ea.com/discussions/need-for-speed-franchise-discussion-pt/trocar-idioma-dos-textos/9426605"
+      },
+      {
+        "ref": "nfs-fr",
+        "url": "https://steamdb.info/depot/1846384/"
+      },
+      {
+        "ref": "nfs-it",
+        "url": "https://steamdb.info/depot/1846385/"
+      },
+      {
+        "ref": "nfs-de",
+        "url": "https://steamdb.info/depot/1846383/"
+      },
+      {
+        "ref": "nfs-es",
+        "url": "https://steamdb.info/depot/1846387/"
+      },
+      {
+        "ref": "nfs-ja",
+        "url": "https://steamdb.info/depot/1958732/"
+      },
+      {
+        "ref": "nfs-pl",
+        "url": "https://steamdb.info/depot/1958733/"
+      },
+      {
+        "ref": "nfs-cn",
+        "url": "https://steamdb.info/depot/1846388/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "nfs-histogram"
+      },
+      "id": "histogram-coverage",
+      "severity": "medium",
+      "summary": "Stock character histogram has limited Cyrillic coverage."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "nfs-steam"
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pl",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "ea_app_evidence": {
+        "claim_status": "source_backed",
+        "confidence": "community_reported",
+        "source": "nfs-switch"
+      },
+      "ea_app_install": "install_language",
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "steam-language"
+        ],
+        "source": "nfs-en"
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pl",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source": "nfs-steam"
+    },
+    "scope": "offline_localization_structure",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "need-for-speed-unbound-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "nfs-cn",
+      "url": "https://steamdb.info/depot/1846388/"
+    },
+    {
+      "id": "nfs-content",
+      "url": "https://steamdb.info/depot/1846381/"
+    },
+    {
+      "id": "nfs-de",
+      "url": "https://steamdb.info/depot/1846383/"
+    },
+    {
+      "id": "nfs-en",
+      "url": "https://steamdb.info/depot/1846382/"
+    },
+    {
+      "id": "nfs-engine",
+      "url": "https://www.ea.com/games/battlefield/news/nfs-unbounds-signature-style-gdc-2023"
+    },
+    {
+      "id": "nfs-es",
+      "url": "https://steamdb.info/depot/1846387/"
+    },
+    {
+      "id": "nfs-fr",
+      "url": "https://steamdb.info/depot/1846384/"
+    },
+    {
+      "id": "nfs-histogram",
+      "url": "https://github.com/mstww/NFSToolHB"
+    },
+    {
+      "id": "nfs-it",
+      "url": "https://steamdb.info/depot/1846385/"
+    },
+    {
+      "id": "nfs-ja",
+      "url": "https://steamdb.info/depot/1958732/"
+    },
+    {
+      "id": "nfs-pl",
+      "url": "https://steamdb.info/depot/1958733/"
+    },
+    {
+      "id": "nfs-steam",
+      "url": "https://store.steampowered.com/app/1846380/"
+    },
+    {
+      "id": "nfs-switch",
+      "url": "https://forums.ea.com/discussions/need-for-speed-franchise-discussion-pt/trocar-idioma-dos-textos/9426605"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Need for Speed Unbound",
+    "game_id": "need-for-speed-unbound",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

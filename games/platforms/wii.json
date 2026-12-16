@@ -1,0 +1,230 @@
+{
+  "assets": {
+    "archives": {
+      "containers": [
+        {
+          "evidence": [
+            "u8",
+            "wszst"
+          ],
+          "format": "u8",
+          "magic_hex": "55AA382D",
+          "tables": [
+            "nodes",
+            "strings"
+          ]
+        },
+        {
+          "base_format": "platform:gamecube#rarc",
+          "evidence": [
+            "wii-explorer"
+          ],
+          "format": "rarc"
+        }
+      ]
+    },
+    "audio_voice": {
+      "containers": [
+        {
+          "codecs": [
+            "pcm8",
+            "pcm16be",
+            "dsp-adpcm"
+          ],
+          "evidence": [
+            "brstm"
+          ],
+          "extension": ".brstm",
+          "format": "brstm",
+          "magic": "RSTM"
+        }
+      ]
+    },
+    "disc_image": {
+      "containers": [
+        {
+          "evidence": [
+            "dolphin-wii"
+          ],
+          "extension": ".iso",
+          "format": "wii-disc-image",
+          "game_partition_type": 0,
+          "partition_group_table_offset": "0x40000"
+        },
+        {
+          "base_format": "platform:gamecube#rvz",
+          "evidence": [
+            "dolphin-rvz"
+          ],
+          "format": "rvz"
+        }
+      ]
+    },
+    "filesystem": {
+      "base_format": "platform:gamecube#gc-wii-fst",
+      "evidence": [
+        "dolphin-fst"
+      ],
+      "format": "gc-wii-fst",
+      "offset_unit_bytes": 4,
+      "scope": "partition"
+    },
+    "fonts": {
+      "containers": [
+        {
+          "evidence": [
+            "nintyfont"
+          ],
+          "extension": ".brfnt",
+          "format": "brfnt"
+        }
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "base_format": "platform:gamecube#bmg",
+          "encodings": [
+            "windows-1252",
+            "utf-16",
+            "shift_jis",
+            "utf-8"
+          ],
+          "evidence": [
+            "wbmgt"
+          ],
+          "format": "bmg"
+        },
+        {
+          "base_format": "platform:wiiu#msbt",
+          "byte_order": "big",
+          "evidence": [
+            "wii-msbt"
+          ],
+          "format": "msbt"
+        }
+      ]
+    }
+  },
+  "display_name": "Nintendo Wii",
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "brstm",
+        "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/brstm.c"
+      },
+      {
+        "ref": "dolphin-fst",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/FileSystemGCWii.cpp"
+      },
+      {
+        "ref": "dolphin-menu",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DolphinQt/GameList/GameList.cpp"
+      },
+      {
+        "ref": "dolphin-rvz",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/docs/WiaAndRvz.md"
+      },
+      {
+        "ref": "dolphin-wii",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/VolumeWii.cpp"
+      },
+      {
+        "ref": "nintyfont",
+        "url": "https://github.com/hadashisora/NintyFont"
+      },
+      {
+        "ref": "riivolution-boot",
+        "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/Boot/Boot.cpp"
+      },
+      {
+        "ref": "u8",
+        "url": "https://github.com/KillzXGaming/Switch-Toolbox/blob/master/File_Format_Library/FileFormats/Archives/U8.cs"
+      },
+      {
+        "ref": "wbmgt",
+        "url": "https://szs.wiimm.de/wbmgt/"
+      },
+      {
+        "ref": "wii-explorer",
+        "url": "https://github.com/SuperHackio/WiiExplorer"
+      },
+      {
+        "ref": "wii-msbt",
+        "url": "https://github.com/ssrando/ssrando/blob/main/sslib/msb.py"
+      },
+      {
+        "ref": "wszst",
+        "url": "https://szs.wiimm.de/wszst/"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "base_method": "platform:gamecube#riivolution_xml_overlay",
+    "emulator": "Dolphin",
+    "evidence": [
+      "dolphin-menu",
+      "riivolution-boot"
+    ],
+    "strategy": "riivolution_xml_overlay"
+  },
+  "profile_id": "wii",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "brstm",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/brstm.c"
+    },
+    {
+      "id": "dolphin-fst",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/FileSystemGCWii.cpp"
+    },
+    {
+      "id": "dolphin-menu",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DolphinQt/GameList/GameList.cpp"
+    },
+    {
+      "id": "dolphin-rvz",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/docs/WiaAndRvz.md"
+    },
+    {
+      "id": "dolphin-wii",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/DiscIO/VolumeWii.cpp"
+    },
+    {
+      "id": "msbt",
+      "url": "https://github.com/kinnay/Nintendo-File-Formats/blob/master/src/libs/lms/msbt.md"
+    },
+    {
+      "id": "nintyfont",
+      "url": "https://github.com/hadashisora/NintyFont"
+    },
+    {
+      "id": "riivolution-boot",
+      "url": "https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/Boot/Boot.cpp"
+    },
+    {
+      "id": "u8",
+      "url": "https://github.com/KillzXGaming/Switch-Toolbox/blob/master/File_Format_Library/FileFormats/Archives/U8.cs"
+    },
+    {
+      "id": "wbmgt",
+      "url": "https://szs.wiimm.de/wbmgt/"
+    },
+    {
+      "id": "wii-explorer",
+      "url": "https://github.com/SuperHackio/WiiExplorer"
+    },
+    {
+      "id": "wii-msbt",
+      "url": "https://github.com/ssrando/ssrando/blob/main/sslib/msb.py"
+    },
+    {
+      "id": "wszst",
+      "url": "https://szs.wiimm.de/wszst/"
+    }
+  ]
+}

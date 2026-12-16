@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "origins-initiation-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "237619",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-origins-initiation-steam-237619",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "origins-initiation"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/237619/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-origins-initiation-steam-237619",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "origins-initiation-fact-timing",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "origins-initiation"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/237619/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "timing",
+        "type": "term"
+      },
+      "text_en": "Young Bruce Wayne completes his training before becoming Batman."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "origins-initiation-fact-locations",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "origins-initiation"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/237619/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "locations",
+        "type": "term"
+      },
+      "text_en": "The training takes Bruce through a bamboo forest and a monastery in the mountains."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "origins-initiation",
+    "level": "work",
+    "parents": [
+      "origins-initiation-setting",
+      "origins-initiation-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/237619/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "origins-initiation-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "origins-initiation-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/237619/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Batman: Arkham Origins - Initiation (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "batman-arkham-origins",
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "origins-initiation",
+    "lines": [
+      "origins-initiation-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/237619/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/237619/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Batman: Arkham Origins - Initiation",
+    "year": 2013
+  }
+}

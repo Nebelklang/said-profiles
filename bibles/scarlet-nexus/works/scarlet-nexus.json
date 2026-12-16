@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "scarlet-nexus-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "775500",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-scarlet-nexus-steam-775500",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "scarlet-nexus"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/775500/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-scarlet-nexus-steam-775500",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "scarlet-nexus-fact-yuito",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "scarlet-nexus"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/775500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "yuito",
+        "type": "term"
+      },
+      "text_en": "Yuito and Kasane offer distinct starting perspectives which later intertwine."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "scarlet-nexus-fact-kasane",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "scarlet-nexus"
+        ]
+      },
+      "source": {
+        "url": "https://snx.bn-ent.net/character/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "kasane",
+        "type": "term"
+      },
+      "text_en": "The Japanese character page spells her name カサネ・ランドール."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "scarlet-nexus-fact-force",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "scarlet-nexus"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/775500/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "force",
+        "type": "term"
+      },
+      "text_en": "The AAS recruits psionics in response to the threat from the Others."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "scarlet-nexus",
+    "level": "work",
+    "parents": [
+      "scarlet-nexus-setting",
+      "scarlet-nexus-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://snx.bn-ent.net/character/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "scarlet-nexus-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "scarlet-nexus-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/775500/"
+        },
+        "status": "confirmed",
+        "title_en": "Scarlet Nexus (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "scarlet-nexus"
+    ],
+    "id": "scarlet-nexus",
+    "lines": [
+      "scarlet-nexus-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://snx.bn-ent.net/character/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://snx.bn-ent.net/character/"
+    },
+    "status": "confirmed",
+    "title_en": "Scarlet Nexus",
+    "year": 2021
+  }
+}

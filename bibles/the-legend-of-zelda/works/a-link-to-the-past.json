@@ -1,0 +1,82 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-meta-a-link-to-the-past",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://zelda.nintendo.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:a-link-to-the-past",
+        "label_en": "The Legend of Zelda: A Link to the Past",
+        "type": "work"
+      },
+      "text_en": "The Legend of Zelda: A Link to the Past (1991, game); release_order 3."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alttp-agahnim-reveal",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "a-link-to-the-past"
+      },
+      "source": {
+        "url": "https://zeldawiki.wiki/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "char:agahnim",
+        "label_en": "Agahnim",
+        "type": "character"
+      },
+      "text_en": "Wizard Agahnim is revealed to be Ganon's alter ego operating in the Light World."
+    }
+  ],
+  "layer": {
+    "id": "work-a-link-to-the-past",
+    "level": "work",
+    "parents": [
+      "franchise-the-legend-of-zelda",
+      "continuity-fallen-hero-timeline",
+      "line-mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "the-legend-of-zelda",
+      "work": "a-link-to-the-past"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "fallen-hero-timeline": 1
+    },
+    "continuities": [
+      "fallen-hero-timeline"
+    ],
+    "editions": [
+      {
+        "id": "snes-1991",
+        "label": "SNES / Super Famicom (1991-11-21)"
+      },
+      {
+        "id": "gba-2002",
+        "label": "A Link to the Past & Four Swords (GBA, 2002)"
+      }
+    ],
+    "franchises": [
+      "the-legend-of-zelda"
+    ],
+    "id": "a-link-to-the-past",
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_order": 3,
+    "title_en": "The Legend of Zelda: A Link to the Past",
+    "year": 1991
+  }
+}

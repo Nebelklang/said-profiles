@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "overlord-ii-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "overlord_ii",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-overlord-ii-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "overlord-ii"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/overlord_ii"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-overlord-ii-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "overlord-ii-fact-succession",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "overlord-ii"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/12810/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "succession",
+        "type": "term"
+      },
+      "text_en": "The Glorious Empire gained power after the fall of the previous Overlord."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "overlord-ii-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "overlord-ii"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/overlord-ii/btlbx17b0pzc"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The returning minions have a new master."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "overlord-ii-fact-blue",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "overlord-ii"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/12810/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "blue",
+        "type": "term"
+      },
+      "text_en": "Blue minions can bring dead minions back to life."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "overlord-ii",
+    "level": "work",
+    "parents": [
+      "overlord-ii-setting",
+      "overlord-ii-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/12810/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "overlord-ii-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "overlord-ii-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/overlord_ii"
+        },
+        "status": "confirmed",
+        "title_en": "Overlord II (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "overlord-triumph"
+    ],
+    "id": "overlord-ii",
+    "lines": [
+      "overlord-ii-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/12810/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/12810/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Overlord II",
+    "year": 2009
+  }
+}

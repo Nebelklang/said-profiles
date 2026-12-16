@@ -1,0 +1,97 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "id": "paired-fat-dat",
+      "sources": [
+        "https://mods.farcry.info/",
+        "https://www.nexusmods.com/farcry5/mods/259"
+      ],
+      "summary": "Dunia archive tooling treats FAT indices and DAT payloads as pairs. Supply both for archive inspection."
+    },
+    {
+      "id": "oasis-variant",
+      "sources": [
+        "https://downloads.fcmodding.com/others/fcbconverter/"
+      ],
+      "summary": "Oasis string resources have game-specific format variants. The converter produces XML interchange."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://steamdb.info/depot/220241/",
+          "https://steamdb.info/depot/298111/",
+          "https://www.nexusmods.com/farcryprimal/mods/5"
+        ]
+      },
+      "findings": {
+        "archive": {
+          "data": ".dat",
+          "index": ".fat"
+        }
+      },
+      "id": "dunia-bigfile",
+      "scope": "Far Cry 3 and Far Cry 4 PC"
+    },
+    {
+      "applies_to": [
+        "far-cry-3",
+        "far-cry-4"
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://downloads.fcmodding.com/others/fcbconverter/",
+          "https://github.com/Open-Source-Modding/FarCry3-File-Lists",
+          "https://github.com/Open-Source-Modding/FarCry4-File-Lists"
+        ]
+      },
+      "findings": {
+        "subtitles": {
+          "archive_member": "languages/bink_subtitles.xml",
+          "scope": "Bink video subtitles"
+        },
+        "text": {
+          "archive_member_pattern": "languages/{game_language}/oasisstrings_compressed.bin",
+          "format": "oasis-compressed-binary"
+        }
+      },
+      "id": "dunia-oasis"
+    },
+    {
+      "applies_to": [
+        "far-cry-3",
+        "far-cry-4"
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Open-Source-Modding/FarCry3-File-Lists",
+          "https://github.com/Open-Source-Modding/FarCry4-File-Lists",
+          "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ubi_bao.c"
+        ]
+      },
+      "findings": {
+        "audio": {
+          "addressing": "soundbinary/ + hexadecimal ID",
+          "codec": "per stream",
+          "containers": [
+            "BAO",
+            "SPK"
+          ]
+        }
+      },
+      "id": "dunia-bao"
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "dunia",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

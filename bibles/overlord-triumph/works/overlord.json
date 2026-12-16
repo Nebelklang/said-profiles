@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "overlord-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "overlord_raising_hell",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-overlord-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "overlord"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/overlord_raising_hell"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-overlord-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "audio",
+        "text"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "overlord-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "overlord"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11450/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "The Overlord commands a horde of minions."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "overlord-fact-goal",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "overlord"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11450/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "goal",
+        "type": "term"
+      },
+      "text_en": "Seven fallen heroes stand between the Overlord and world domination."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "overlord-fact-bundle",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "overlord"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/overlord_raising_hell"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "bundle",
+        "type": "term"
+      },
+      "text_en": "The GOG release includes both Overlord and Raising Hell."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "overlord",
+    "level": "work",
+    "parents": [
+      "overlord-setting",
+      "overlord-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/11450/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "overlord-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "overlord-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/overlord_raising_hell"
+        },
+        "status": "confirmed",
+        "title_en": "Overlord + Raising Hell (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "overlord-triumph"
+    ],
+    "id": "overlord",
+    "lines": [
+      "overlord-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/11450/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/11450/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Overlord",
+    "year": 2007
+  }
+}

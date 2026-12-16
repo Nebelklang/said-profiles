@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "wytchwood-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "729000",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-wytchwood-steam-729000",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "wytchwood"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/729000/wytchwood/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-wytchwood-steam-729000",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wytchwood-fact-witch",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "wytchwood"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Wytchwood-2095504.html?nsuid=70010000042327"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "witch",
+        "type": "term"
+      },
+      "text_en": "An old forest witch passes judgment on the people and creatures she meets."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "wytchwood-fact-ingredients",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "wytchwood"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Wytchwood-2095504.html?nsuid=70010000042327"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ingredients",
+        "type": "term"
+      },
+      "text_en": "The witch gathers magical ingredients to brew spells."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "wytchwood",
+    "level": "work",
+    "parents": [
+      "wytchwood-setting",
+      "wytchwood-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/729000/wytchwood/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "wytchwood-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "wytchwood-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/729000/wytchwood/"
+        },
+        "status": "confirmed",
+        "title_en": "Wytchwood (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "wytchwood"
+    ],
+    "id": "wytchwood",
+    "lines": [
+      "wytchwood-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/729000/wytchwood/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/729000/wytchwood/"
+    },
+    "status": "confirmed",
+    "title_en": "Wytchwood",
+    "year": 2021
+  }
+}

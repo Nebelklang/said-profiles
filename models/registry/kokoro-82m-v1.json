@@ -1,0 +1,123 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "preset_voice",
+          "speaking_rate"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+        },
+        {
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "pth",
+            "onnx"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+        },
+        {
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/tree/main"
+        },
+        {
+          "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "en-GB",
+            "en-US",
+            "es",
+            "fr",
+            "hi",
+            "it",
+            "ja",
+            "pt-BR",
+            "zh"
+          ],
+          "scope": "shipped_voices"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "kokoro",
+          "PyTorch",
+          "community_ONNX"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+        },
+        {
+          "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "speed": [
+          {
+            "audio_s_per_cpu_s": 0.89,
+            "backend": "ONNX Runtime default",
+            "clients": 4,
+            "cpu": "Intel Xeon Emerald Rapids",
+            "ttfa_p50_ms": 940,
+            "vcpus": 32
+          },
+          {
+            "audio_s_per_cpu_s": 2.71,
+            "backend": "OpenVINO, request sizing",
+            "clients": 4,
+            "cpu": "Intel Xeon Emerald Rapids",
+            "ttfa_p50_ms": 690,
+            "vcpus": 32
+          }
+        ]
+      },
+      "id": "speed",
+      "source": [
+        {
+          "url": "https://arxiv.org/html/2610.00063"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "kokoro-82m-v1",
+  "schema": "said.model.registry.v1"
+}

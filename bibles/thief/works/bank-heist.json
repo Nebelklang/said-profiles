@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "bank-heist-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "259900",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-bank-heist-steam-259900",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "bank-heist"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/259900/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-bank-heist-steam-259900",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bank-heist-fact-heirloom",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "bank-heist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/259900/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "heirloom",
+        "type": "term"
+      },
+      "text_en": "Local thieves covet a necklace belonging to the Hudnall family."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "bank-heist-fact-reference",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "bank-heist"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/259900/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "reference",
+        "type": "term"
+      },
+      "text_en": "The publisher describes this mission as a tribute to the bank mission in the second game."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "bank-heist",
+    "level": "work",
+    "parents": [
+      "bank-heist-setting",
+      "bank-heist-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/259900/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "bank-heist-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "bank-heist-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/259900/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Thief: The Bank Heist (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "thief-2014",
+    "franchises": [
+      "thief"
+    ],
+    "id": "bank-heist",
+    "lines": [
+      "bank-heist-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/259900/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/259900/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Thief: The Bank Heist",
+    "work_type": "story_expansion",
+    "year": 2014
+  }
+}

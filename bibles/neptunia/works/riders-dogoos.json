@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "riders-dogoos-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "3273290",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-riders-dogoos-steam-3273290",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "riders-dogoos"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/3273290/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-riders-dogoos-steam-3273290",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "riders-dogoos-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "riders-dogoos"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Neptunia-Riders-VS-Dogoos-2708178.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The adventure occurs in a dimension distinct from Gamindustri."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "riders-dogoos-fact-goal",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "riders-dogoos"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Neptunia-Riders-VS-Dogoos-2708178.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "goal",
+        "type": "term"
+      },
+      "text_en": "Uzume wants her friends to overcome their fascination with Dogoos."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "riders-dogoos-fact-group",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "riders-dogoos"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/3273290/?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "group",
+        "type": "term"
+      },
+      "text_en": "Uzume competes with the four goddesses to collect the creatures."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "riders-dogoos",
+    "level": "work",
+    "parents": [
+      "riders-dogoos-setting",
+      "riders-dogoos-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/3273290/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "riders-dogoos-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "riders-dogoos-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/3273290/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Neptunia Riders VS Dogoos (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "neptunia"
+    ],
+    "id": "riders-dogoos",
+    "lines": [
+      "riders-dogoos-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/3273290/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/3273290/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Neptunia Riders VS Dogoos",
+    "year": 2025
+  }
+}

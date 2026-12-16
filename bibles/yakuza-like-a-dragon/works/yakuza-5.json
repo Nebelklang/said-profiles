@@ -1,0 +1,186 @@
+{
+  "entries": [
+    {
+      "channel": "original_audio",
+      "evidence": "source_backed",
+      "id": "voice-edition-yakuza-5-ja-jp",
+      "kind": "voice_edition",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-five/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-edition:yakuza-5-ja-jp",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:takaya-kuroda",
+      "evidence": "source_backed",
+      "id": "voice-cast-yakuza-5-ja-jp-kazuma-kiryu",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-five/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:kazuma-kiryu",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:yakuza-5-ja-jp"
+    },
+    {
+      "actor": "actor:rikiya-koyama",
+      "evidence": "source_backed",
+      "id": "voice-cast-yakuza-5-ja-jp-taiga-saejima",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-five/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:taiga-saejima",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:yakuza-5-ja-jp"
+    },
+    {
+      "actor": "actor:koichi-yamadera",
+      "evidence": "source_backed",
+      "id": "voice-cast-yakuza-5-ja-jp-shun-akiyama",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-five/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:shun-akiyama",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:yakuza-5-ja-jp"
+    },
+    {
+      "actor": "actor:rie-kugimiya",
+      "evidence": "source_backed",
+      "id": "voice-cast-yakuza-5-ja-jp-haruka-sawamura",
+      "kind": "voice_cast",
+      "locale": "ja-JP",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-five/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:haruka-sawamura",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:yakuza-5-ja-jp"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-taichi-suzuki",
+      "kind": "world_fact",
+      "object": "character:kazuma-kiryu",
+      "preserve_ambiguity": true,
+      "relation": "alias_of",
+      "revealed_in": {
+        "chapter": 1,
+        "work": "yakuza-5"
+      },
+      "source": {
+        "url": "https://yakuza.fandom.com/wiki/Yakuza_5/Part_1_Chapter_1"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "alias:taichi-suzuki",
+        "label_en": "Taichi Suzuki",
+        "type": "alias"
+      }
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-shun-akiyama",
+      "ipa": "/ɕɯɴ akijama/",
+      "kind": "pronunciation",
+      "locale": "ja-JP",
+      "method": "publisher_kana_to_phonemic_ipa",
+      "source": {
+        "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-five/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:shun-akiyama",
+        "type": "character"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-yakuza-5",
+    "level": "work",
+    "parents": [
+      "continuity-games",
+      "line-mainline"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "yakuza-5"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "games": {
+        "anchor_years": [
+          2012
+        ],
+        "evidence": "source_backed",
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/asia_en/story/five/"
+        },
+        "status": "confirmed"
+      }
+    },
+    "continuities": [
+      "games"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "yakuza-5-remaster",
+        "source": {
+          "url": "https://ryu-ga-gotoku.com/asia_en/lineup/"
+        },
+        "status": "confirmed",
+        "title_en": "Yakuza 5 Remastered",
+        "type": "remaster",
+        "year": 2019
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "yakuza-like-a-dragon"
+    ],
+    "id": "yakuza-5",
+    "lines": [
+      "mainline"
+    ],
+    "medium": "game",
+    "other_sources": [
+      {
+        "url": "https://ryu-ga-gotoku.com/asia_en/story/five/"
+      }
+    ],
+    "release_order": 13,
+    "source": {
+      "url": "https://ryu-ga-gotoku.com/asia_en/lineup/"
+    },
+    "status": "confirmed",
+    "title_en": "Yakuza 5",
+    "year": 2012
+  }
+}

@@ -1,0 +1,743 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Named soundscript or choreography event to a resolved WAVE member under the mounted sound tree.",
+      "evidence": {
+        "claim": "source-supported",
+        "source": "portal2-store",
+        "source_refs": [
+          "p2-base",
+          "p2-vpk"
+        ],
+        "sources": [
+          "portal2-app",
+          "portal2-base",
+          "portal2-vpk",
+          "portal2-english-report",
+          "scene-runtime"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "vpk",
+          "depot_id": 626,
+          "entry_paths": [
+            "sound/vo/**/*.wav"
+          ],
+          "evidence": "source_backed",
+          "paths": [
+            "portal2_german/pak01_dir.vpk",
+            "portal2_dlc1_german/pak01_dir.vpk"
+          ],
+          "source": "portal2-depot-626",
+          "sources": [
+            "portal2-german-vo"
+          ],
+          "steam_token": "german"
+        },
+        "en": {
+          "container": "vpk",
+          "depot_id": 621,
+          "entry_path_evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "source": "portal2-english-report"
+          },
+          "entry_paths": [
+            "sound/vo/**/*.wav"
+          ],
+          "evidence": "source_backed",
+          "member_roots": [
+            "sound/vo/"
+          ],
+          "note": "The archive names are visible in the selected public common depot. The indexed VPK members are from an earlier public manifest.",
+          "paths": [
+            "portal2/pak01_dir.vpk",
+            "portal2_dlc1/pak01_dir.vpk",
+            "portal2_dlc2/pak01_dir.vpk"
+          ],
+          "source": "portal2-base",
+          "sources": [
+            "portal2-vpk",
+            "portal2-store"
+          ],
+          "steam_token": "english"
+        },
+        "es-ES": {
+          "container": "vpk",
+          "depot_id": 627,
+          "evidence": "source_backed",
+          "paths": [
+            "portal2_spanish/pak01_dir.vpk",
+            "portal2_dlc1_spanish/pak01_dir.vpk"
+          ],
+          "source": "portal2-depot-627",
+          "steam_token": "spanish"
+        },
+        "fr": {
+          "container": "vpk",
+          "depot_id": 625,
+          "evidence": "source_backed",
+          "paths": [
+            "portal2_french/pak01_dir.vpk",
+            "portal2_dlc1_french/pak01_dir.vpk"
+          ],
+          "source": "portal2-depot-625",
+          "steam_token": "french"
+        },
+        "ru": {
+          "container": "vpk",
+          "depot_id": 628,
+          "evidence": "source_backed",
+          "paths": [
+            "portal2_russian/pak01_dir.vpk",
+            "portal2_dlc1_russian/pak01_dir.vpk"
+          ],
+          "source": "portal2-depot-628",
+          "steam_token": "russian"
+        }
+      },
+      "note": "Store Full Audio covers these five languages. The four localized depots include both base and DLC 1 voice roots. The English paths are the common depot's package candidates, with the base voice tree reported by a community project.",
+      "soundscripts": [
+        "portal2/scripts/game_sounds_manifest.txt",
+        "portal2_dlc1/scripts/game_sounds_manifest.txt",
+        "portal2_dlc2/scripts/game_sounds_manifest.txt"
+      ],
+      "waveform_format": "WAV documented in the base archive"
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "source-1-scenes-image",
+          "paths": [
+            "portal2/scenes/scenes.image",
+            "portal2_dlc1/scenes/scenes.image",
+            "portal2_dlc2/scenes/scenes.image"
+          ]
+        },
+        {
+          "format": "source-1-vcd",
+          "paths": [
+            "portal2/pak01_dir.vpk"
+          ],
+          "source": "portal2-vpk"
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "portal2-base",
+        "source_refs": [
+          "p2-base"
+        ],
+        "sources": [
+          "portal2-vpk",
+          "srctools-choreo",
+          "scene-runtime"
+        ]
+      },
+      "note": "The current common depot lists separate scene images. An earlier public VPK index lists VCD members. Use the scene path and SPEAK event to resolve each cue."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "vccd",
+          "paths": [
+            "portal2/resource/closecaption_<language>.dat"
+          ]
+        },
+        {
+          "format": "valve-localization-txt",
+          "paths": [
+            "portal2/resource/closecaption_<language>.txt"
+          ]
+        },
+        {
+          "format": "vccd",
+          "paths": [
+            "portal2/resource/subtitles_<language>.dat",
+            "portal2_dlc1/resource/subtitles_<language>.dat",
+            "portal2_dlc2/resource/subtitles_<language>.dat"
+          ]
+        },
+        {
+          "format": "valve-localization-txt",
+          "paths": [
+            "portal2/resource/subtitles_<language>.txt",
+            "portal2_dlc1/resource/subtitles_<language>.txt",
+            "portal2_dlc2/resource/subtitles_<language>.txt"
+          ]
+        },
+        {
+          "format": "movie-caption-sidecar-txt",
+          "paths": [
+            "portal2/media/*_captions.txt"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source": "portal2-base",
+        "source_refs": [
+          "p2-base"
+        ],
+        "sources": [
+          "caption-format"
+        ]
+      },
+      "language_path_template": "<documented_content_root>/resource/subtitles_<steam_language>.{txt,dat}",
+      "note": "Inventory both table families and preserve the DLC layer and movie-caption association for each match. Exact per-locale table selection and fallback need runtime evidence."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "valve-localization-txt",
+          "paths": [
+            "portal2/resource/portal2_<language>.txt",
+            "portal2_dlc2/resource/portal2_<language>.txt",
+            "portal2_dlc2/resource/basemodui_<language>.txt"
+          ],
+          "token_profile": "valve-localization"
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "p2-base"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "evidence": "source_backed",
+          "format": "bink",
+          "paths": [
+            "portal2/media/*.bik",
+            "portal2_dlc1/media/*.bik"
+          ],
+          "source": "portal2-base"
+        },
+        {
+          "evidence": "source_backed",
+          "format": "bink",
+          "languages": [
+            "fr",
+            "de",
+            "es-ES",
+            "ru"
+          ],
+          "paths": [
+            "portal2_<language>/media/*.bik",
+            "portal2_dlc1_<language>/media/*.bik"
+          ],
+          "source": "portal2-depot-626",
+          "sources": [
+            "portal2-depot-625",
+            "portal2-depot-627",
+            "portal2-depot-628"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "source_refs": [
+          "p2-base",
+          "bink-doc"
+        ],
+        "sources": [
+          "portal2-depot-626",
+          "ffmpeg"
+        ]
+      },
+      "note": "Separate localized movie files are visible in the depots. Embedded tracks, spoken content and locale routing require a per-file probe."
+    }
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      621
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "portal2-base",
+      "source_refs": [
+        "p2-base",
+        "p2-app"
+      ],
+      "sources": [
+        "portal2-app"
+      ]
+    },
+    "file_size_observations": [
+      {
+        "displayed_size": "52 B",
+        "evidence": "source_backed",
+        "path": "portal2/steam.inf",
+        "source": "portal2-base"
+      },
+      {
+        "displayed_size": "3.64 MiB",
+        "evidence": "source_backed",
+        "path": "portal2/pak01_dir.vpk",
+        "source": "portal2-base"
+      }
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_status": "candidate",
+    "required_relative_paths": [
+      "portal2/gameinfo.txt",
+      "portal2/steam.inf",
+      "portal2/pak01_dir.vpk",
+      "portal2_dlc1/gameinfo.txt",
+      "portal2_dlc2/gameinfo.txt"
+    ],
+    "structure_hashes": [
+      {
+        "evidence": "unverified",
+        "kind": "relative_tree_manifest_sha256",
+        "note": "Paths and sizes only. A complete local install tree was not measured.",
+        "source": "portal2-base"
+      }
+    ],
+    "version_markers": [
+      {
+        "evidence": "source_backed",
+        "reference": "portal2-app",
+        "source": "Steam public branch build ID",
+        "value": "27196539"
+      },
+      {
+        "evidence": "source_backed",
+        "reference": "portal2-base",
+        "source": "Steam public content depot manifest ID",
+        "value": "8786616599162249757"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Official PC Puzzle Maker and Workshop flow for test chambers."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "p2-peti"
+        ]
+      },
+      "id": "perpetual-testing-initiative"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "source": "portal2-vpk"
+    },
+    "runtime": "source-1"
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+      },
+      {
+        "url": "https://steamdb.info/depot/625/"
+      },
+      {
+        "url": "https://steamdb.info/depot/626/"
+      },
+      {
+        "url": "https://steamdb.info/depot/627/"
+      },
+      {
+        "url": "https://steamdb.info/depot/628/"
+      },
+      {
+        "url": "https://steamdb.info/app/620/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/621/apps/"
+      },
+      {
+        "url": "https://github.com/ValveSoftware/portal2/issues/450"
+      },
+      {
+        "url": "https://store.steampowered.com/oldnews/?enddate=1583049600&feed=portal2_blog"
+      },
+      {
+        "url": "https://github.com/ValveSoftware/portal2/issues/481"
+      },
+      {
+        "url": "https://store.steampowered.com/app/620/?l=english"
+      },
+      {
+        "url": "https://steamdb.info/depot/621/?vpk=881"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "separate-subtitles",
+      "severity": "high",
+      "source": "portal2-base",
+      "summary": "The release contains separate subtitle and closed-caption tables and DLC-specific subtitle files."
+    },
+    {
+      "evidence": "inference",
+      "id": "language-film-overlays",
+      "severity": "high",
+      "source": "portal2-depot-626",
+      "summary": "The language depot can supply loose movies as well as voice archives."
+    },
+    {
+      "evidence": "inference",
+      "id": "retail-overlay-unknown",
+      "severity": "high",
+      "source": "portal2-mount-report",
+      "summary": "A community overlay documented on an earlier installation may behave differently on the current public build."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "sources": [
+        "portal2-store",
+        "portal2-app",
+        "steam-captions"
+      ]
+    },
+    "mechanism": "steam_per_game_language_and_language_depots",
+    "note": "Valve records a general Source caption override. Its routing across both Portal 2 table families and DLC layers needs a retail playback check."
+  },
+  "locales": {
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "p2-store"
+      ]
+    },
+    "subtitles": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language",
+      "subtitle_selector": {
+        "available": true,
+        "evidence": {
+          "claim": "source-supported",
+          "confidence": "community_reported",
+          "source_refs": [
+            "p2-norwegian"
+          ]
+        },
+        "note": "The user reports a dedicated closed-caption language choice and a current-game-language option."
+      }
+    },
+    "text": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es-419",
+      "es-ES",
+      "fi",
+      "fr",
+      "hu",
+      "it",
+      "ja",
+      "ko",
+      "nl",
+      "no",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "source-supported",
+      "source": "portal2-store",
+      "source_refs": [
+        "p2-peti"
+      ]
+    },
+    "load_order": null,
+    "note": "A community guide reports separate DLC or explicit search-path overlays. A tool-session report gives update, DLC 2, DLC 1, base, platform. Use that sequence as a probe, since the current retail order, localized layers and collision behavior are open. The game's Workshop listing establishes puzzle support.",
+    "path_evidence": {
+      "classification": "source_backed",
+      "confidence": "community_reported",
+      "source": "portal2-mount-report",
+      "sources": [
+        "portal2-tool-order",
+        "portal2-base",
+        "portal2-authoring"
+      ]
+    },
+    "paths": [
+      "portal2/gameinfo.txt",
+      "portal2_dlc1/gameinfo.txt",
+      "portal2_dlc2/gameinfo.txt",
+      "portal2_dlc3/pak01_dir.vpk"
+    ],
+    "strategy": "local_additional_dlc_or_explicit_overlay_candidate"
+  },
+  "profile_id": "portal-2",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "portal2-german-vo",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "portal2-german-vo",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Try a shorter take.",
+        "source": "portal2-german-vo",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "portal2-german-vo",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Try a longer take.",
+        "source": "portal2-german-vo",
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "Rebuild an untouched package and compare the directory file and every numbered archive byte for byte.",
+        "source": "portal2-base",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "Replace one member with an equally sized payload.",
+        "source": "portal2-base",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "Replace one member with a shorter payload. Recheck offsets, lengths, integrity and the effective mount.",
+        "source": "portal2-base",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "note": "Replace an asset with an equivalent record layout.",
+        "source": "portal2-base",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "Replace one member with a longer payload.",
+        "source": "portal2-base",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "caption-format",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/public/captioncompiler.h"
+    },
+    {
+      "id": "ffmpeg",
+      "url": "https://www.ffmpeg.org/general.html"
+    },
+    {
+      "id": "portal2-app",
+      "url": "https://steamdb.info/app/620/depots/"
+    },
+    {
+      "id": "portal2-authoring",
+      "url": "https://store.steampowered.com/news/posts/?enddate=1306345619&feed=portal2_blog"
+    },
+    {
+      "id": "portal2-base",
+      "url": "https://steamdb.info/depot/621/"
+    },
+    {
+      "id": "portal2-depot-625",
+      "url": "https://steamdb.info/depot/625/"
+    },
+    {
+      "id": "portal2-depot-626",
+      "url": "https://steamdb.info/depot/626/"
+    },
+    {
+      "id": "portal2-depot-627",
+      "url": "https://steamdb.info/depot/627/"
+    },
+    {
+      "id": "portal2-depot-628",
+      "url": "https://steamdb.info/depot/628/"
+    },
+    {
+      "id": "portal2-english-report",
+      "url": "https://github.com/Belluxx/GLaDOS-TTS/blob/main/README.md"
+    },
+    {
+      "id": "portal2-german-vo",
+      "url": "https://steamdb.info/depot/626/?vpk=895"
+    },
+    {
+      "id": "portal2-store",
+      "url": "https://store.steampowered.com/app/620/Portal_2/"
+    },
+    {
+      "id": "portal2-tool-order",
+      "url": "https://thinking.withportals.com/topic/how-to-get-a-bigger-font-in-the-developer-console"
+    },
+    {
+      "id": "portal2-vpk",
+      "url": "https://steamdb.info/depot/621/?vpk=881"
+    },
+    {
+      "id": "scene-runtime",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/source-sdk-2013/master/src/game/server/sceneentity.cpp"
+    },
+    {
+      "id": "srctools-choreo",
+      "url": "https://srctools.readthedocs.io/en/latest/modules/choreo.html"
+    },
+    {
+      "id": "steam-captions",
+      "url": "https://help.steampowered.com/en/faqs/view/73F2-8EEA-1113-69B2"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "bink-doc",
+      "url": "https://www.radgametools.com/bnkmain.htm?from=help1.5q"
+    },
+    {
+      "id": "p2-625",
+      "url": "https://steamdb.info/depot/625/"
+    },
+    {
+      "id": "p2-626",
+      "url": "https://steamdb.info/depot/626/"
+    },
+    {
+      "id": "p2-627",
+      "url": "https://steamdb.info/depot/627/"
+    },
+    {
+      "id": "p2-628",
+      "url": "https://steamdb.info/depot/628/"
+    },
+    {
+      "id": "p2-app",
+      "url": "https://steamdb.info/app/620/depots/"
+    },
+    {
+      "id": "p2-base",
+      "url": "https://steamdb.info/depot/621/apps/"
+    },
+    {
+      "id": "p2-norwegian",
+      "url": "https://github.com/ValveSoftware/portal2/issues/450"
+    },
+    {
+      "id": "p2-peti",
+      "url": "https://store.steampowered.com/oldnews/?enddate=1583049600&feed=portal2_blog"
+    },
+    {
+      "id": "p2-ru-report",
+      "url": "https://github.com/ValveSoftware/portal2/issues/481"
+    },
+    {
+      "id": "p2-store",
+      "url": "https://store.steampowered.com/app/620/?l=english"
+    },
+    {
+      "id": "p2-vpk",
+      "url": "https://steamdb.info/depot/621/?vpk=881"
+    }
+  ],
+  "title": {
+    "display_name": "Portal 2",
+    "distribution": "steam",
+    "edition": "Steam public branch with standard DLC layers",
+    "evidence": "source_backed",
+    "game_id": "portal-2",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2011,
+    "source": "portal2-store",
+    "steam_app_id": 620,
+    "stores": [
+      "steam"
+    ]
+  }
+}

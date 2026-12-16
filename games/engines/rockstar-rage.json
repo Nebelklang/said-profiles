@@ -1,0 +1,653 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Archive chain, AWC member and stored 29-bit stream ID. Preserve subsound identity or channel order where applicable.",
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "vgm-awc",
+          "redm-formats"
+        ],
+        "source": "cw-awc"
+      },
+      "locales": {
+        "en": {
+          "container": "awc",
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "corroborating_sources": [
+              "or-rdr",
+              "rg-grand-theft-auto-languages",
+              "steam-rdr"
+            ],
+            "source": "or-viewers"
+          },
+          "note": "Read format metadata and sample counts per stream."
+        }
+      }
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "ycd",
+          "role": "Clip dictionaries with clips and animation channels."
+        },
+        {
+          "format": "yed",
+          "role": "Expression dictionaries documented for rig control."
+        },
+        {
+          "format": "awc-animation-chunk",
+          "role": "Optional per-stream animation metadata documented by readers."
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "cw-awc",
+          "grand-theft-auto-animation-study",
+          "redm-formats"
+        ],
+        "source": "cw-ycd"
+      },
+      "supported": true
+    },
+    "packaging": {
+      "containers": [
+        {
+          "addressing": "Archive chain and nested member paths. The reference parser expresses file offsets in 512-byte blocks relative to the containing archive.",
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "corroborating_sources": [
+              "cw-rpf",
+              "depot-enhanced-main"
+            ],
+            "source": "or-grand-theft-auto"
+          },
+          "format": "rpf7"
+        },
+        {
+          "addressing": "Archive chain and stored entry hash. A resolved name may identify a virtual override.",
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "corroborating_sources": [
+              "depot-rdr-base",
+              "depot-rdr-update"
+            ],
+            "source": "or-rdr"
+          },
+          "format": "rpf8"
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "community_reported",
+        "corroborating_sources": [
+          "or-grand-theft-auto",
+          "or-rdr"
+        ],
+        "source": "swage"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "gxt2"
+        },
+        {
+          "format": "yldb"
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "cw-gxt2",
+          "redm-formats"
+        ],
+        "source": "grand-theft-auto-dialogue-study"
+      },
+      "note": "Resolve the local text key and scene occurrence before binding speech or timing."
+    },
+    "text": {
+      "containers": [
+        {
+          "addressing": "32-bit text key and absolute byte offset. The table stores NUL-terminated UTF-8 strings.",
+          "encoding": "utf-8",
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "documented_unverified",
+            "corroborating_sources": [
+              "cw-cache",
+              "or-grand-theft-auto"
+            ],
+            "source": "cw-gxt2"
+          },
+          "format": "gxt2"
+        },
+        {
+          "addressing": "Table and text hash.",
+          "evidence": {
+            "classification": "source_backed",
+            "confidence": "community_reported",
+            "corroborating_sources": [
+              "redm-formats"
+            ],
+            "source": "or-rdr"
+          },
+          "format": "yldb"
+        }
+      ],
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "or-rdr"
+        ],
+        "source": "cw-gxt2"
+      }
+    }
+  },
+  "engine": {
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "community_reported",
+      "source": "swage"
+    },
+    "family": "rockstar-rage",
+    "runtime": "rage",
+    "scope": "Shared RAGE structures. Format variants and reader observations do not establish compatibility across builds."
+  },
+  "extraction_recipes": {
+    "rage-awc-rsc8-rig": {
+      "adapter_status": "research_reader_only",
+      "asset": "lip_face_data",
+      "formats": [
+        "adat-opus-rsc8",
+        "rsc8-audio-8001",
+        "rig0-face"
+      ]
+    },
+    "rage-rpf9-awc-opus": {
+      "adapter_status": "research_reader_only",
+      "asset": "audio_voice",
+      "formats": [
+        "rpf9",
+        "adat-opus-rsc8"
+      ]
+    },
+    "rage-rpf9-bink-tracks": {
+      "adapter_status": "research_reader_only",
+      "asset": "video_with_audio",
+      "formats": [
+        "rpf9",
+        "bink-2"
+      ]
+    },
+    "rage-rpf9-caption-table": {
+      "adapter_status": "indexed_research_only",
+      "assets": [
+        "text",
+        "subtitles"
+      ],
+      "dispatch_status": "unregistered",
+      "formats": [
+        "rpf9",
+        "indexed_caption_table"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "applies_to": [
+        "grand-theft-auto-v",
+        "red-dead-redemption-2",
+        "max-payne-3"
+      ],
+      "asset": {
+        "category": "audio_voice",
+        "container": "awc"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/vgmstream/vgmstream/blob/master/src/meta/awc.c",
+          "https://openrage.dev/viewers/"
+        ]
+      },
+      "id": "rage-awc-codec-selection",
+      "summary": "AWC wraps one or more coded streams. Identify the codec from stream metadata and retain stream IDs and layout."
+    },
+    {
+      "applies_to": [
+        "grand-theft-auto-v",
+        "red-dead-redemption-2"
+      ],
+      "asset": {
+        "addressing": "hashed_label",
+        "category": "text"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://rpfview.app/cli",
+          "https://www.redm-forge.com/docs/"
+        ]
+      },
+      "id": "rage-hashed-labels",
+      "summary": "GXT2 and YLDB use hashed labels."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "community_reported",
+        "source": "swage"
+      },
+      "id": "distinct-rpf-variants",
+      "severity": "high",
+      "summary": "The .rpf extension occurs in RPF7 and RPF8."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": "cw-awc"
+      },
+      "id": "distinct-address-spaces",
+      "severity": "high",
+      "summary": "Text hashes, archive entry IDs and AWC stream IDs refer to different structures."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": "vgm-awc"
+      },
+      "id": "mixed-awc-layouts",
+      "severity": "high",
+      "summary": "AWC banks may contain independent sounds or an interleaved multichannel stream."
+    },
+    {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "source": "rad-tracks"
+      },
+      "id": "movie-revision-and-tracks",
+      "severity": "medium",
+      "summary": "Bink can carry multiple audio tracks and decoder support varies by revision."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "classification": "inference",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "rg-grand-theft-auto-switch",
+        "rg-rdr-switch",
+        "steam-rdr"
+      ],
+      "source": "rg-grand-theft-auto-languages"
+    },
+    "independent_text_voice": false,
+    "mechanism": "title_and_launcher_specific",
+    "note": "The scoped PC releases list English full audio. Title profiles record localization language controls."
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "encrypted": true,
+      "evidence": {
+        "classification": "source_backed",
+        "confidence": "community_reported",
+        "corroborating_sources": [
+          "or-grand-theft-auto",
+          "vgm-awc"
+        ],
+        "source": "or-rdr"
+      },
+      "note": "Encrypted RPF variants and some encrypted AWC payloads occur. RPF8 documentation also describes signature metadata."
+    },
+    "evidence": {
+      "classification": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "openrpf",
+        "lml"
+      ],
+      "source": "openiv-mods"
+    },
+    "non_destructive": true,
+    "precedence": [
+      {
+        "evidence": {
+          "classification": "inference",
+          "confidence": "documented_unverified",
+          "corroborating_sources": [
+            "openrpf",
+            "cw-cache"
+          ],
+          "source": "openiv-mods"
+        },
+        "rule": "A matching mods/ archive uses the same relative path as the requested original. Resolve base, update and DLC candidates for the asset.",
+        "titles": [
+          "grand-theft-auto-v-legacy-pc",
+          "grand-theft-auto-v-enhanced-pc"
+        ]
+      },
+      {
+        "evidence": {
+          "classification": "source_backed",
+          "confidence": "community_reported",
+          "source": "lml"
+        },
+        "rule": "LML resolves the requested virtual file in its replacement tree or handles a supported streaming asset. Its author records an update entry superseding a base entry for one data path.",
+        "titles": [
+          "rdr2-pc"
+        ]
+      }
+    ],
+    "scope": "PC Story Mode",
+    "strategy": "title_specific_archive_mirror_or_virtual_member_replacement"
+  },
+  "profile_id": "rockstar-rage",
+  "profile_version": "0.2.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "vgm-awc",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "vgm-awc",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "vgm-awc",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "vgm-awc",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "vgm-awc",
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "cw-ycd",
+        "status": "unverified"
+      }
+    },
+    "packaging": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The tool author reports archive copy, edit, readback and undo. Equivalent structure and runtime load for a localization replacement still need a receipt.",
+        "source": "or-rdr",
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "or-rdr",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "source_backed",
+        "note": "OpenRAGE records identical text-table conversion as a component check. The containing retail archive repack remains unverified.",
+        "source": "or-verify",
+        "status": "partial"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "or-verify",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": "rad-tracks",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": "rad-tracks",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": "rad-tracks",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": "rad-tracks",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": "rad-tracks",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cw-awc",
+      "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/AwcFile.cs"
+    },
+    {
+      "id": "cw-cache",
+      "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/GameFileCache.cs"
+    },
+    {
+      "id": "cw-gxt2",
+      "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/Gxt2File.cs"
+    },
+    {
+      "id": "cw-rpf",
+      "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/RpfFile.cs"
+    },
+    {
+      "id": "cw-ycd",
+      "url": "https://github.com/dexyfex/CodeWalker/blob/485d56bec00262ed7fa472261cce7bbc6202b96e/CodeWalker.Core/GameFiles/FileTypes/YcdFile.cs"
+    },
+    {
+      "id": "depot-enhanced-main",
+      "url": "https://steamdb.info/depot/3240225/"
+    },
+    {
+      "id": "depot-rdr-base",
+      "url": "https://steamdb.info/depot/1174182/apps/"
+    },
+    {
+      "id": "depot-rdr-update",
+      "url": "https://steamdb.info/depot/1174184/"
+    },
+    {
+      "id": "grand-theft-auto-dialogue-study",
+      "url": "https://icaiit.org/proceedings/13th_ICAIIT_5/3-9-ICAIIT_2025_13%285%29.pdf"
+    },
+    {
+      "id": "lml",
+      "url": "https://www.rdr2mods.com/downloads/rdr2/tools/76-lennys-mod-loader-rdr/"
+    },
+    {
+      "id": "openiv-mods",
+      "url": "https://openiv.com/?p=1132"
+    },
+    {
+      "id": "openiv-moviesubs",
+      "url": "https://openiv.com/?cat=5%5C"
+    },
+    {
+      "id": "or-rdr",
+      "url": "https://openrage.dev/rdr2/"
+    },
+    {
+      "id": "or-verify",
+      "url": "https://openrage.dev/cli/"
+    },
+    {
+      "id": "or-viewers",
+      "url": "https://openrage.dev/viewers/"
+    },
+    {
+      "id": "rad-bink",
+      "url": "https://www.radgametools.com/bnkmain.htm"
+    },
+    {
+      "id": "rad-tracks",
+      "url": "https://www.radgametools.com/binkhmab.htm"
+    },
+    {
+      "id": "redm-formats",
+      "url": "https://www.redm-forge.com/docs/"
+    },
+    {
+      "id": "rg-grand-theft-auto-languages",
+      "url": "https://support.rockstargames.com/articles/7CS7PpuQOXQwUfFLigucZw/grand-theft-auto-v-supported-languages"
+    },
+    {
+      "id": "rg-grand-theft-auto-switch",
+      "url": "https://support.rockstargames.com/articles/7iQugdk1wY2PT4x41WwkRL/how-to-change-the-language-in-grand-theft-auto-v"
+    },
+    {
+      "id": "rg-rdr-switch",
+      "url": "https://support.rockstargames.com/articles/6ZSsAaVCIBrg5m6Ovc5EDe/how-to-change-the-language-in-red-dead-redemption-2"
+    },
+    {
+      "id": "steam-rdr",
+      "url": "https://store.steampowered.com/app/1174180/?cc=de"
+    },
+    {
+      "id": "swage",
+      "url": "https://github.com/0x1F9F1/Swage/blob/201320d61ae04909f01af247c41f864a9174b691/src/games/rage/rpf.md"
+    },
+    {
+      "id": "vgm-awc",
+      "url": "https://github.com/vgmstream/vgmstream/blob/343729d237dfff911a768f05444f586e4be812ea/src/meta/awc.c"
+    },
+    {
+      "id": "vgm-releases",
+      "url": "https://github.com/vgmstream/vgmstream/releases"
+    }
+  ],
+  "variants": {
+    "adat-opus-rsc8": {
+      "byte_order": "little_endian",
+      "facial_variant": "rsc8-audio-8001",
+      "format": "awc",
+      "magic": "ADAT",
+      "observed_voice_codec": "opus",
+      "observed_voice_codec_id": 11,
+      "stream_id_bits": 29,
+      "tags": {
+        "audio": "0x55",
+        "facial": "0x5c",
+        "format": "0x76"
+      }
+    },
+    "rig0-face": {
+      "join": [
+        "track_hash",
+        "component",
+        "control_register",
+        "target_joint_hash"
+      ],
+      "program_magic": "RIG0",
+      "set_index_magic": "RBF0"
+    },
+    "rpf9": {
+      "extension": ".rpf",
+      "locator": [
+        "archive_relative_path",
+        "asset_byte_offset"
+      ],
+      "observed_magic_hex": "39465052",
+      "tool_scope": "structure_and_readable_member_probes"
+    },
+    "rsc8-audio-8001": {
+      "curve_codecs": [
+        "static_float",
+        "quantize_float",
+        "delta2_float"
+      ],
+      "format": "rsc8",
+      "tracks": [
+        "track_hash",
+        "component",
+        "frame"
+      ],
+      "version": 8001
+    }
+  }
+}

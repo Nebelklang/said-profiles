@@ -1,0 +1,257 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source-backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "at9",
+          "shad-at9"
+        ]
+      },
+      "formats": [
+        {
+          "codec": "atrac9",
+          "extension": ".at9",
+          "format": "riff-wave"
+        }
+      ],
+      "scope": "codec_support"
+    },
+    "video_with_audio": {
+      "playback": {
+        "audio_codecs": [
+          "aac"
+        ],
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "shad-av"
+          ]
+        },
+        "scope": "shadPS4 AvPlayer",
+        "video_codecs": [
+          "h264",
+          "hevc"
+        ]
+      },
+      "system_media": {
+        "containers": [
+          {
+            "audio_codecs": [
+              "aac-lc",
+              "ac3",
+              "lpcm"
+            ],
+            "format": "mp4",
+            "video_codec": "h264"
+          }
+        ],
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "console-media"
+          ]
+        },
+        "player": "Media Player"
+      }
+    }
+  },
+  "evidence": {
+    "sources": [
+      {
+        "ref": "at9",
+        "url": "https://github.com/Thealexbarney/VGAudio/blob/master/docs/audio-formats/atrac9/container.md"
+      },
+      {
+        "ref": "console-media",
+        "url": "https://www.playstation.com/en-gb/support/hardware/play-video-music-discs-usb-drives/"
+      },
+      {
+        "ref": "mkpfs",
+        "url": "https://github.com/PSBrew/MkPFS"
+      },
+      {
+        "ref": "orbis-pfs",
+        "url": "https://github.com/maxton/LibOrbisPkg/blob/master/LibOrbisPkg/PKG/PkgBuilder.cs"
+      },
+      {
+        "ref": "orbis-pkg",
+        "url": "https://github.com/maxton/LibOrbisPkg/blob/master/LibOrbisPkg/PKG/Pkg.cs"
+      },
+      {
+        "ref": "orbis-read",
+        "url": "https://github.com/maxton/LibOrbisPkg/blob/master/LibOrbisPkg/PKG/PkgReader.cs"
+      },
+      {
+        "ref": "ps4-lang",
+        "url": "https://manuals.playstation.net/document/en/ps4/settings/syslanguage.html"
+      },
+      {
+        "ref": "shad-at9",
+        "url": "https://github.com/shadps4-emu/shadPS4/releases"
+      },
+      {
+        "ref": "shad-av",
+        "url": "https://github.com/shadps4-emu/shadPS4/blob/main/src/core/libraries/avplayer/avplayer_source.cpp"
+      },
+      {
+        "ref": "shad-mount",
+        "url": "https://github.com/shadps4-emu/shadPS4/blob/main/src/emulator.cpp"
+      }
+    ]
+  },
+  "kind": "platform",
+  "language_switching": {
+    "evidence": {
+      "classification": "source-backed",
+      "confidence": "documented_unverified",
+      "source": [
+        "ps4-lang"
+      ]
+    },
+    "mechanism": "system_language",
+    "setting_path": [
+      "Settings",
+      "Language",
+      "System Language"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source-backed",
+      "confidence": "documented_unverified",
+      "source": [
+        "shad-mount"
+      ]
+    },
+    "guest_mount": "/app0",
+    "runtime": "shadPS4",
+    "strategy": "loose_application_tree"
+  },
+  "packaging": {
+    "containers": [
+      {
+        "endianness": "big",
+        "entry_size_bytes": 32,
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "orbis-pkg",
+            "orbis-read"
+          ]
+        },
+        "format": "pkg",
+        "magic_hex": "7f434e54",
+        "scope": "application_package",
+        "sections": [
+          "header",
+          "entry_table",
+          "pfs_image"
+        ]
+      },
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "orbis-pfs",
+            "mkpfs"
+          ]
+        },
+        "format": "pfs",
+        "inner_compression": "optional_pfsc",
+        "layers": [
+          "outer",
+          "inner"
+        ]
+      }
+    ],
+    "metadata": {
+      "evidence": {
+        "classification": "source-backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "shad-mount"
+        ]
+      },
+      "format": "sfo",
+      "path": "sce_sys/param.sfo",
+      "title_id_field": "TITLE_ID"
+    }
+  },
+  "platform": {
+    "display_name": "PlayStation 4"
+  },
+  "profile_id": "ps4",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      },
+      "evidence": {
+        "classification": "unverified",
+        "source": "ANTWORT.md#verification"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "at9",
+      "url": "https://github.com/Thealexbarney/VGAudio/blob/master/docs/audio-formats/atrac9/container.md"
+    },
+    {
+      "id": "console-media",
+      "url": "https://www.playstation.com/en-gb/support/hardware/play-video-music-discs-usb-drives/"
+    },
+    {
+      "id": "mkpfs",
+      "url": "https://github.com/PSBrew/MkPFS"
+    },
+    {
+      "id": "orbis-pfs",
+      "url": "https://github.com/maxton/LibOrbisPkg/blob/master/LibOrbisPkg/PKG/PkgBuilder.cs"
+    },
+    {
+      "id": "orbis-pkg",
+      "url": "https://github.com/maxton/LibOrbisPkg/blob/master/LibOrbisPkg/PKG/Pkg.cs"
+    },
+    {
+      "id": "orbis-read",
+      "url": "https://github.com/maxton/LibOrbisPkg/blob/master/LibOrbisPkg/PKG/PkgReader.cs"
+    },
+    {
+      "id": "ps4-lang",
+      "url": "https://manuals.playstation.net/document/en/ps4/settings/syslanguage.html"
+    },
+    {
+      "id": "shad-at9",
+      "url": "https://github.com/shadps4-emu/shadPS4/releases"
+    },
+    {
+      "id": "shad-av",
+      "url": "https://github.com/shadps4-emu/shadPS4/blob/main/src/core/libraries/avplayer/avplayer_source.cpp"
+    },
+    {
+      "id": "shad-mount",
+      "url": "https://github.com/shadps4-emu/shadPS4/blob/main/src/emulator.cpp"
+    }
+  ]
+}

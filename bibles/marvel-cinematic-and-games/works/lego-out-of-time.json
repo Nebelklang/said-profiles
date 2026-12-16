@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-out-of-time-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "720710",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-out-of-time-steam-720710",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-out-of-time"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/720710/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-out-of-time-steam-720710",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-out-of-time-fact-eras",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-out-of-time"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/720710/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "eras",
+        "type": "term"
+      },
+      "text_en": "The pack brings together alternate heroes from different eras, including Iron Man 2020 and Hulk 2099."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-out-of-time",
+    "level": "work",
+    "parents": [
+      "lego-out-of-time-setting",
+      "lego-out-of-time-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/720710/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-out-of-time-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-out-of-time-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/720710/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Marvel Super Heroes 2: Out of Time (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "lego-marvel-super-heroes-2",
+    "franchises": [
+      "marvel-cinematic-and-games"
+    ],
+    "id": "lego-out-of-time",
+    "lines": [
+      "lego-out-of-time-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/720710/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/720710/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO Marvel Super Heroes 2: Out of Time",
+    "year": 2017
+  }
+}

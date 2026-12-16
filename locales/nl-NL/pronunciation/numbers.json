@@ -1,0 +1,729 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "nul",
+            "written": "0"
+          },
+          {
+            "spoken": "één",
+            "written": "1"
+          },
+          {
+            "spoken": "zestien",
+            "written": "16"
+          },
+          {
+            "spoken": "twintig",
+            "written": "20"
+          }
+        ],
+        "rule": "Use Dutch cardinals. Give one contrastive stress marks when it could be read as an article.",
+        "when": "decimal integer"
+      },
+      "id": "nl-num-cardinal-basic",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/getallen-uitschrijven"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "eenentwintig",
+            "written": "21"
+          },
+          {
+            "spoken": "tweeëntwintig",
+            "written": "22"
+          },
+          {
+            "spoken": "drieëntachtig",
+            "written": "83"
+          }
+        ],
+        "rule": "Join unit, conjunction and tens. Mark vowel hiatus with a diaeresis.",
+        "when": "21–99 excluding multiples of ten"
+      },
+      "id": "nl-num-cardinal-tens",
+      "source": {
+        "url": "https://woordenlijst.org/zoeken/leidraad/6/9.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "honderdzes",
+            "written": "106"
+          },
+          {
+            "spoken": "duizend driehonderdvijf",
+            "written": "1.305"
+          },
+          {
+            "spoken": "twee miljoen vijfhonderdduizend",
+            "written": "2 500 000"
+          },
+          {
+            "spoken": "één miljard",
+            "written": "1.000.000.000"
+          }
+        ],
+        "rule": "Join through the thousands component. Space its remainder and stand-alone scale names.",
+        "when": "hundreds and larger values"
+      },
+      "id": "nl-num-cardinal-scale",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/getallen-uitschrijven"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "min tweeënveertig",
+            "written": "−42"
+          },
+          {
+            "spoken": "plus vijf",
+            "written": "+5"
+          }
+        ],
+        "rule": "Speak the leading sign and preserve the value.",
+        "when": "signed numeric value"
+      },
+      "id": "nl-num-signed",
+      "source": {
+        "url": "https://taaladvies.net/symbolen-voor-grootheden-en-eenheden-algemeen/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "nul komma nul vijf",
+            "written": "0,05"
+          },
+          {
+            "spoken": "drie komma één vier",
+            "written": "3,14"
+          },
+          {
+            "spoken": "twaalf komma nul",
+            "written": "12,0"
+          }
+        ],
+        "rule": "Read comma and fractional digits in order.",
+        "when": "decimal value with comma"
+      },
+      "id": "nl-num-decimal-digits",
+      "source": {
+        "url": "https://taaladvies.net/komma-of-punt-bij-decimale-getallen/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "duizend tweehonderdvierendertig komma vijf zes",
+            "written": "1.234,56"
+          },
+          {
+            "spoken": "twaalfduizend vijfhonderd",
+            "written": "12 500"
+          }
+        ],
+        "rule": "Interpret a grouping dot or narrow space as a grouping separator.",
+        "when": "unambiguous nl-NL numeric grouping"
+      },
+      "id": "nl-num-grouping",
+      "source": {
+        "url": "https://taaladvies.net/komma-of-punt-bij-decimale-getallen/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "een half",
+            "written": "1/2"
+          },
+          {
+            "spoken": "een kwart",
+            "written": "1/4"
+          },
+          {
+            "spoken": "twee derde",
+            "written": "2/3"
+          },
+          {
+            "spoken": "driekwart",
+            "written": "3/4"
+          },
+          {
+            "spoken": "tweeënhalf",
+            "written": "2½"
+          }
+        ],
+        "rule": "Use cardinal numerator with ordinal denominator. Handle common lexical fractions.",
+        "when": "fraction context"
+      },
+      "id": "nl-num-fraction",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/getallen-uitschrijven"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "eerste",
+            "written": "1e"
+          },
+          {
+            "spoken": "tweede",
+            "written": "2de"
+          },
+          {
+            "spoken": "derde",
+            "written": "3e"
+          },
+          {
+            "spoken": "achtste",
+            "written": "8ste"
+          },
+          {
+            "spoken": "eenentwintigste",
+            "written": "21e"
+          },
+          {
+            "spoken": "honderdderde",
+            "written": "103e"
+          }
+        ],
+        "rule": "Use lexical ordinal forms. Join the final rank component.",
+        "when": "ordinal suffix or explicit rank"
+      },
+      "id": "nl-num-ordinal",
+      "source": {
+        "url": "https://www.learndutch.org/lessons/lesson-09-diminutives-ordinal-numbers/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "negentienhonderdachtennegentig",
+            "written": "1998"
+          },
+          {
+            "spoken": "tweeduizend zes",
+            "written": "2006"
+          },
+          {
+            "spoken": "tweeduizend zesentwintig",
+            "written": "2026"
+          }
+        ],
+        "when": "explicit Dutch year"
+      },
+      "id": "nl-num-year",
+      "source": {
+        "url": "https://taaladvies.net/jaartallen-voluit/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "twintig twintig",
+            "written": "2020"
+          }
+        ],
+        "rule": "Use the attested split-year reading for this example.",
+        "when": "explicit year with split-year style"
+      },
+      "id": "nl-num-year-short",
+      "source": {
+        "url": "https://taaladvies.net/uitspraak-2020-twintig-twintig-of-tweeduizend-twintig/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "acht december tweeduizend zesentwintig",
+            "written": "08-12-2026"
+          },
+          {
+            "spoken": "vijf maart tweeduizend zesentwintig",
+            "written": "2026-03-05"
+          },
+          {
+            "spoken": "één januari",
+            "written": "1 januari"
+          }
+        ],
+        "rule": "Speak day as cardinal, month by name and year if supplied.",
+        "when": "validated Dutch or ISO date"
+      },
+      "id": "nl-num-calendar",
+      "source": {
+        "url": "https://taaladvies.net/datumnotatie/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "kwart over twee",
+            "written": "14:15"
+          },
+          {
+            "spoken": "vijf voor half drie",
+            "written": "14:25"
+          },
+          {
+            "spoken": "half drie",
+            "written": "14:30"
+          },
+          {
+            "spoken": "vijf over half drie",
+            "written": "14:35"
+          },
+          {
+            "spoken": "kwart voor drie",
+            "written": "14:45"
+          },
+          {
+            "spoken": "vijf over twaalf",
+            "written": "00:05"
+          }
+        ],
+        "rule": "Use current hour before the midpoint and next hour with half. Wrap after twelve.",
+        "when": "local conversational clock time"
+      },
+      "id": "nl-num-clock-dialogue",
+      "source": {
+        "url": "https://www.learndutch.org/lessons/how-to-say-the-time-in-dutch/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "acht uur nul vijf",
+            "written": "08:05"
+          },
+          {
+            "spoken": "veertien uur dertig",
+            "written": "14:30"
+          },
+          {
+            "spoken": "drieëntwintig uur",
+            "written": "23:00"
+          },
+          {
+            "spoken": "nul uur",
+            "written": "00:00"
+          }
+        ],
+        "rule": "Use 24-hour number and hour label. Use a zero for a zero-padded minute below ten in this rendering style.",
+        "when": "schedule, digital clock or report"
+      },
+      "id": "nl-num-clock-digital",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/tijden-noteren"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "één minuut en vijf seconden",
+            "written": "01:05"
+          },
+          {
+            "spoken": "twee uur en vijftien minuten",
+            "written": "2 h 15 min"
+          }
+        ],
+        "rule": "Expand components by their labelled units.",
+        "when": "explicit duration or timer"
+      },
+      "id": "nl-num-duration",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/tijden-noteren"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "negentien euro en vijfennegentig cent",
+            "written": "€ 19,95"
+          },
+          {
+            "spoken": "zeven cent",
+            "written": "EUR 0,07"
+          },
+          {
+            "spoken": "één euro en één cent",
+            "written": "€ 1,01"
+          },
+          {
+            "spoken": "twintig euro",
+            "written": "€ 20,00"
+          }
+        ],
+        "rule": "Use major and minor units, with the minor unit only when nonzero. Expand amounts below one euro directly in cents.",
+        "when": "monetary amount in EUR"
+      },
+      "id": "nl-num-money-euro",
+      "source": {
+        "url": "https://taaladvies.net/euro-of-eur-of-euroteken/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "tien Amerikaanse dollar en vijftig cent",
+            "written": "USD 10.50"
+          },
+          {
+            "spoken": "zeven Britse pond en één penny",
+            "written": "GBP 7.01"
+          },
+          {
+            "spoken": "duizend tweehonderd Japanse yen",
+            "written": "JPY 1200"
+          }
+        ],
+        "rule": "Use the Dutch currency name. Use the actual minor unit when required.",
+        "when": "known currency code or disambiguated symbol"
+      },
+      "id": "nl-num-money-other",
+      "source": {
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.nl.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "vier kilometer",
+            "written": "4 km"
+          },
+          {
+            "spoken": "twintig milliseconden",
+            "written": "20 ms"
+          },
+          {
+            "spoken": "drie kilogram",
+            "written": "3 kg"
+          },
+          {
+            "spoken": "één komma vijf liter",
+            "written": "1,5 L"
+          },
+          {
+            "spoken": "twee kilowattuur",
+            "written": "2 kWh"
+          }
+        ],
+        "rule": "Expand symbol and preserve prefix. Use unit-specific noun number.",
+        "when": "explicit case-sensitive unit label"
+      },
+      "id": "nl-num-measurement",
+      "source": {
+        "url": "https://taaladvies.net/symbolen-voor-grootheden-en-eenheden-algemeen/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "honderdvierenveertig hertz",
+            "written": "144 Hz"
+          },
+          {
+            "spoken": "acht gigabyte",
+            "written": "8 GB"
+          },
+          {
+            "spoken": "vijf gigabit per seconde",
+            "written": "5 Gb/s"
+          },
+          {
+            "spoken": "tachtig kilometer per uur",
+            "written": "80 km/h"
+          },
+          {
+            "spoken": "zestig frames per seconde",
+            "written": "60 fps"
+          }
+        ],
+        "rule": "Distinguish bits and bytes, and per-unit expressions.",
+        "when": "explicit data, frequency or rate unit"
+      },
+      "id": "nl-num-measurement-technical",
+      "source": {
+        "url": "https://www.bipm.org/en/web/guest/publications/si-brochure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "min vijf graden Celsius",
+            "written": "−5 °C"
+          },
+          {
+            "spoken": "één graad Celsius",
+            "written": "1 °C"
+          },
+          {
+            "spoken": "driehonderd kelvin",
+            "written": "300 K"
+          }
+        ],
+        "rule": "Expand degree and scale after the value.",
+        "when": "explicit temperature scale"
+      },
+      "id": "nl-num-temperature",
+      "source": {
+        "url": "https://taaladvies.net/symbolen-voor-grootheden-en-eenheden-algemeen/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "twaalf procent",
+            "written": "12%"
+          },
+          {
+            "spoken": "nul komma vijf procent",
+            "written": "0,5%"
+          }
+        ],
+        "rule": "Use the invariant percent unit.",
+        "when": "numeric percent"
+      },
+      "id": "nl-num-percent",
+      "source": {
+        "url": "https://taaladvies.net/enkelvoudsvorm-of-meervoudsvorm-bij-hoeveelheidsaanduidende-zelfstandige-naamwoorden-algemeen/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "twee procentpunt",
+            "written": "2 procentpunt"
+          },
+          {
+            "spoken": "nul komma vijf procentpunt",
+            "written": "0,5 procentpunt"
+          }
+        ],
+        "when": "explicit percentage-point context"
+      },
+      "id": "nl-num-percentage-point",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/nl.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Final Fantasy seven",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "deel vier",
+            "written": "Deel IV"
+          }
+        ],
+        "rule": "Parse a valid Roman numeral as a cardinal. Use the title entry for language and house reading.",
+        "when": "recognized numbered title or installment"
+      },
+      "id": "nl-num-roman-title",
+      "source": {
+        "url": "https://taaladvies.net/romeinse-cijfers-gebruik-en-notatie-algemeen/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Willem de derde",
+            "written": "Willem III"
+          },
+          {
+            "spoken": "Pius de twaalfde",
+            "written": "Pius XII"
+          }
+        ],
+        "rule": "Use article and ordinal after the name.",
+        "when": "recognized regnal or ceremonial rank"
+      },
+      "id": "nl-num-roman-rank",
+      "source": {
+        "url": "https://taaladvies.net/romeinse-cijfers-gebruik-en-notatie-algemeen/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "één punt nul punt twee",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "versie twee punt tien punt nul",
+            "written": "v2.10.0"
+          },
+          {
+            "spoken": "één punt twee punt drie streepje er cee punt één",
+            "written": "1.2.3-rc.1"
+          }
+        ],
+        "rule": "Read components in order with spoken dots.",
+        "when": "recognized software version"
+      },
+      "id": "nl-num-version",
+      "source": {
+        "url": "https://semver.org/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "drie één",
+            "written": "3:1"
+          },
+          {
+            "spoken": "nul nul",
+            "written": "0-0"
+          },
+          {
+            "spoken": "tien twee",
+            "written": "10–2"
+          },
+          {
+            "spoken": "drie tegen één",
+            "written": "3 tegen 1"
+          }
+        ],
+        "rule": "Read sides in written order. Use the versus form when required by context.",
+        "when": "confirmed match score"
+      },
+      "id": "nl-num-score",
+      "source": {
+        "url": "https://www.knvb.nl/nieuws/betaald-voetbal/uitsluitingen/20431/kwakman-en-rigo-voor-twee-duels-geschorst"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "drie staat tot één",
+            "written": "3:1"
+          },
+          {
+            "spoken": "zestien bij negen",
+            "written": "16:9"
+          }
+        ],
+        "rule": "Use an explicit ratio connector.",
+        "when": "ratio identified by context"
+      },
+      "id": "nl-num-ratio",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/schuine-streep"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "nul nul zeven",
+            "written": "007"
+          },
+          {
+            "spoken": "twee nul vier negen",
+            "written": "2049"
+          }
+        ],
+        "rule": "Read digits individually and preserve entry case where semantically significant.",
+        "when": "digit-bearing code or fixed-width label"
+      },
+      "id": "nl-num-identifier",
+      "source": {
+        "url": "https://www.learndutch.org/lessons/pronunciation-dutch-alphabet/"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "1.234"
+          },
+          {
+            "written": "03/04/05"
+          },
+          {
+            "written": "3:1"
+          },
+          {
+            "written": "$50"
+          }
+        ],
+        "rule": "Resolve token class from context.",
+        "when": "untyped or ambiguous numeric token"
+      },
+      "id": "nl-num-ambiguous",
+      "source": {
+        "url": "https://taaladvies.net/komma-of-punt-bij-decimale-getallen/"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "nl-NL",
+  "schema": "said.locale.pronunciation.v1"
+}

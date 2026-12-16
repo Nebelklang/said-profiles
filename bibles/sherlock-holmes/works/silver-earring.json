@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "silver-earring-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "11150",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-silver-earring-steam-11150",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "silver-earring"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/11150/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-silver-earring-steam-11150",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "silver-earring-fact-host",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "silver-earring"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11150/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "host",
+        "type": "term"
+      },
+      "text_en": "Bromsby has arranged a reception in honor of his daughter."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "silver-earring-fact-announcement",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "silver-earring"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11150/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "announcement",
+        "type": "term"
+      },
+      "text_en": "The host collapses during an announcement about his business."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "silver-earring-fact-contacts",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "silver-earring"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/11150/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "contacts",
+        "type": "term"
+      },
+      "text_en": "Holmes and Watson can meet Lestrade, Wiggins and Mycroft."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "silver-earring",
+    "level": "work",
+    "parents": [
+      "silver-earring-setting",
+      "silver-earring-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/11150/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "silver-earring-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "silver-earring-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/11150/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sherlock Holmes: The Silver Earring (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "silver-earring",
+    "lines": [
+      "silver-earring-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/11150/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/11150/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sherlock Holmes: The Silver Earring",
+    "year": 2004
+  }
+}

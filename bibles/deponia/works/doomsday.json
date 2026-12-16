@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "doomsday-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "421050",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-doomsday-steam-421050",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "doomsday"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/421050/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-doomsday-steam-421050",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "doomsday-fact-dream",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "doomsday"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-DE/games/store/deponia-doomsday/9PBSCTZKG0Z1"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "dream",
+        "type": "term"
+      },
+      "text_en": "The crash of Elysium occurs in a nightmare about a possible future."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "doomsday-fact-scientist",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "doomsday"
+        ]
+      },
+      "source": {
+        "url": "https://www.gog.com/de/game/deponia_doomsday"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "scientist",
+        "type": "term"
+      },
+      "text_en": "McChronicle helps Rufus identify anomalies in time."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "doomsday-fact-machine",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "doomsday"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/421050/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "machine",
+        "type": "term"
+      },
+      "text_en": "Visitors from the future leave their time machine nearby."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "doomsday",
+    "level": "work",
+    "parents": [
+      "doomsday-setting",
+      "doomsday-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.gog.com/de/game/deponia_doomsday"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "doomsday-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "doomsday-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/421050/"
+        },
+        "status": "confirmed",
+        "title_en": "Deponia Doomsday (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "deponia"
+    ],
+    "id": "doomsday",
+    "lines": [
+      "doomsday-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "de"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://www.gog.com/de/game/deponia_doomsday"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.gog.com/de/game/deponia_doomsday"
+    },
+    "status": "confirmed",
+    "title_en": "Deponia Doomsday",
+    "year": 2016
+  }
+}

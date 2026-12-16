@@ -1,0 +1,284 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": "Blade Runner Classic engine branch",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md",
+          "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/adpcm_decoder.cpp",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/aud_stream.cpp",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp"
+        ]
+      },
+      "id": "westwood-blade-runner-aud",
+      "summary": "Speech TLK archives resolve numbered AUD resources. The reference decoder reads the sample rate and compression marker from each AUD header and includes the Westwood ADPCM path for type 99."
+    },
+    {
+      "applies_to": "Blade Runner Classic under ScummVM",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp"
+        ]
+      },
+      "id": "westwood-blade-runner-mix-overlay",
+      "summary": "The subtitle add-on is loaded before STARTUP.MIX. Same-named text tables or font resources in the add-on can override base UI or dialog menu resources."
+    },
+    {
+      "applies_to": "Blade Runner Classic engine branch",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp",
+          "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/text_resource.cpp"
+        ]
+      },
+      "id": "westwood-blade-runner-trx",
+      "summary": "Localized TRx tables contain a count, string IDs and offset-addressed strings. Runtime language letters are E, F, G, I and S for English, French, German, Italian and Spanish."
+    },
+    {
+      "applies_to": "Blade Runner Classic engine branch",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md",
+          "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/adpcm_decoder.cpp"
+        ]
+      },
+      "id": "westwood-blade-runner-vqa",
+      "summary": "VQA movies have an audio path independent of the standalone TLK speech inventory. Decoder source handles audio data paired with the video stream."
+    }
+  ],
+  "format_facts": {
+    "westwood-bladerunner": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "westwood-tlk",
+              "paths": [
+                "1.TLK",
+                "2.TLK",
+                "3.TLK",
+                "A.TLK",
+                "SPCHSFX.TLK"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-006",
+            "BR-009"
+          ]
+        },
+        "lip_face_data": {
+          "source_ids": [
+            "BR-003",
+            "BR-005"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "scummvm-subtitles-mix",
+              "paths": [
+                "SUBTITLES.MIX"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-004",
+            "BR-017"
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "westwood-tre-trx-string-table",
+              "paths": [
+                "STARTUP.MIX"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-013"
+          ]
+        },
+        "video_with_audio": {
+          "codec": "westwood-vqa",
+          "containers": [
+            {
+              "format": "westwood-vqa",
+              "paths": [
+                "OUTTAKE1.MIX",
+                "OUTTAKE2.MIX",
+                "OUTTAKE3.MIX",
+                "OUTTAKE4.MIX",
+                "VQA1.MIX",
+                "VQA2.MIX",
+                "VQA3.MIX"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-005",
+            "BR-010"
+          ]
+        }
+      },
+      "container_layout": {
+        "source_ids": [
+          "BR-006"
+        ]
+      },
+      "engine": {
+        "runtime": "scummvm",
+        "scummvm_engine_id": "bladerunner",
+        "source_ids": [
+          "BR-001"
+        ]
+      },
+      "language_switching": {
+        "source_ids": [
+          "BR-002",
+          "BR-007",
+          "BR-008"
+        ]
+      },
+      "sources": [
+        "https://ffmpeg.org/doxygen/trunk/westwood__aud_8c_source.html",
+        "https://ffmpeg.org/doxygen/trunk/westwood__vqa_8c_source.html",
+        "https://ffmpeg.org/general.html",
+        "https://github.com/bdamer/br-mixer",
+        "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md",
+        "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/bladerunner.cpp",
+        "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h",
+        "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/subtitles.cpp",
+        "https://sources.debian.org/src/scummvm/2.0.0%2Bdfsg-2/engines/bladerunner/archive.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/bladerunner/bladerunner.cpp",
+        "https://www.scummvm.org/compatibility/2026.4.0/bladerunner:bladerunner/",
+        "https://www.scummvm.org/games/",
+        "https://www.scummvm.org/news/20191217"
+      ]
+    },
+    "westwood-kyra": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "Hand of Fate speech archive",
+              "paths": [
+                "ANYTALK.TLK",
+                "CH<chapter>VOC.TLK"
+              ]
+            }
+          ],
+          "source_ids": [
+            "KY-005",
+            "KY-014"
+          ]
+        },
+        "lip_face_data": {
+          "source_ids": [
+            "KY-003",
+            "KY-005"
+          ]
+        },
+        "subtitles": {
+          "source_ids": [
+            "KY-005"
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "EMC script resources",
+              "paths": [
+                "*.PAK"
+              ]
+            },
+            {
+              "format": "Hand of Fate localized string tables",
+              "paths": [
+                "*.PAK"
+              ]
+            }
+          ],
+          "source_ids": [
+            "KY-003",
+            "KY-004",
+            "KY-005"
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "Kyra VQA"
+            }
+          ],
+          "source_ids": [
+            "KY-007"
+          ]
+        }
+      },
+      "engine": {
+        "runtime": "scummvm",
+        "scummvm_game_ids": [
+          "kyra:kyra1",
+          "kyra:kyra2",
+          "kyra:kyra3"
+        ],
+        "source_ids": [
+          "KY-009",
+          "KY-010",
+          "KY-011"
+        ]
+      },
+      "language_switching": {
+        "source_ids": [
+          "KY-005",
+          "KY-006"
+        ]
+      },
+      "packaging": {
+        "containers": [
+          {
+            "format": "Westwood Kyrandia PAK"
+          },
+          {
+            "format": "Hand of Fate floppy installer volumes"
+          }
+        ],
+        "source_ids": [
+          "KY-002"
+        ]
+      },
+      "sources": [
+        "https://doxygen.scummvm.org/d4/d51/struct_kyra_1_1_e_m_c_data.html",
+        "https://doxygen.scummvm.org/d6/d38/class_kyra_1_1_v_q_a_decoder.html",
+        "https://doxygen.scummvm.org/dc/d7f/namespace_kyra.html",
+        "https://github.com/scummvm/scummvm-tools/blob/master/README",
+        "https://github.com/scummvm/scummvm/blob/master/engines/kyra/detection_tables.h",
+        "https://lists.scummvm.org/pipermail/scummvm-git-logs/2009-August/045897.html",
+        "https://lists.scummvm.org/pipermail/scummvm-git-logs/2011-April/058953.html",
+        "https://lists.scummvm.org/pipermail/scummvm-git-logs/2014-March/066665.html",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/kyra/engine/kyra_hof.cpp",
+        "https://www.scummvm.org/compatibility/2026.4.0/kyra:kyra1/",
+        "https://www.scummvm.org/compatibility/2026.4.0/kyra:kyra2/",
+        "https://www.scummvm.org/compatibility/2026.4.0/kyra:kyra3/"
+      ]
+    }
+  },
+  "kind": "engine",
+  "profile_id": "westwood",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

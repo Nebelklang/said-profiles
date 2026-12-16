@@ -1,0 +1,58 @@
+{
+  "category": "timed_text_delivery_rules",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "role-hls-accessibility",
+        "scope": "HLS accessibility signaling",
+        "sources": [
+          "https://www.rfc-editor.org/rfc/rfc8216"
+        ],
+        "value": {
+          "characteristics": [
+            "public.accessibility.transcribes-spoken-dialog",
+            "public.accessibility.describes-music-and-sound"
+          ]
+        }
+      },
+      {
+        "evidence": "inference",
+        "id": "role-metadata-record",
+        "scope": "Proposed internal research fields",
+        "sources": [
+          "https://itunespartner.apple.com/tv-movies/support/5385-quality-control-checklists-transactional-movies",
+          "https://videocentral.amazon.com/support/captions-and-subtitles-for-playable-assets?language=en_US",
+          "https://www.rfc-editor.org/rfc/rfc8216"
+        ],
+        "value": {
+          "suggested_fields": [
+            "asset_id",
+            "reference_cut_id",
+            "text_language",
+            "audio_language",
+            "track_role",
+            "contains_forced_events",
+            "burned_in",
+            "time_origin",
+            "frame_rate_rational",
+            "drop_mode",
+            "recipient_profile_revision"
+          ]
+        }
+      }
+    ]
+  },
+  "format_id": "track-roles-and-text-counting",
+  "name": "Track roles, forced narratives, SDH and counting",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://itunespartner.apple.com/tv-movies/support/5385-quality-control-checklists-transactional-movies",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/115001352212-How-is-reading-speed-measured-Do-punctuation-and-spaces-count",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351587-German-Timed-Text-Style-Guide",
+    "https://videocentral.amazon.com/support/captions-and-subtitles-for-playable-assets?language=en_US",
+    "https://www.rfc-editor.org/rfc/rfc8216",
+    "https://www.unicode.org/reports/tr29/tr29-49.html"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "assets": {
+    "audio_other": {
+      "containers": [
+        {
+          "format": "xwb",
+          "scope": "audio_payload"
+        }
+      ]
+    },
+    "package": {
+      "containers": [
+        {
+          "format": "extensionless_zip",
+          "paths": [
+            "disc"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "MMLC2.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "495050"
+      },
+      {
+        "source": "steam_depot_id",
+        "value": "495051"
+      },
+      {
+        "source": "steam_depot_manifest_id",
+        "value": "6202217455193765410"
+      }
+    ]
+  },
+  "evidence": {
+    "claims": [
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "title",
+          "locales.text",
+          "locales.voice",
+          "locales.subtitles"
+        ],
+        "sources": [
+          "m2"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "locales.switching"
+        ],
+        "sources": [
+          "m2f"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "build_identity",
+          "assets.package.containers.0.paths"
+        ],
+        "sources": [
+          "m2d"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "assets.package.containers.0.format",
+          "assets.audio_other"
+        ],
+        "sources": [
+          "m2w"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "inherits.1"
+        ],
+        "sources": [
+          "m2w",
+          "xa"
+        ],
+        "status": "inference"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "mod_injection.reported_scope"
+        ],
+        "sources": [
+          "m2m"
+        ],
+        "status": "source_supported"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "m2",
+        "url": "https://store.steampowered.com/app/495050/Mega_Man_Legacy_Collection_2/?l=english"
+      },
+      {
+        "ref": "m2f",
+        "url": "https://steamcommunity.com/app/495050/discussions/1/1471967615860599589/"
+      },
+      {
+        "ref": "m2d",
+        "url": "https://steamdb.info/depot/495051/"
+      },
+      {
+        "ref": "m2w",
+        "url": "https://wiki.vg-resource.com/Mega_Man_Legacy_Collection_2"
+      },
+      {
+        "ref": "xa",
+        "url": "https://learn.microsoft.com/en-us/previous-versions/bb206347(v=vs.85)"
+      },
+      {
+        "ref": "m2m",
+        "url": "https://gamebanana.com/mods/467319"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:xact"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitles": [
+      "en",
+      "ja"
+    ],
+    "switching": {
+      "game": "Japanese selects Rockman 7–10",
+      "interface": "Options > Change Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "reported_scope": "mega-man-8_undub"
+  },
+  "profile_id": "mega-man-legacy-collection-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "de",
+      "url": "https://www.digitaleclipse.com/page/presskit"
+    },
+    {
+      "id": "m2",
+      "url": "https://store.steampowered.com/app/495050/Mega_Man_Legacy_Collection_2/?l=english"
+    },
+    {
+      "id": "m2d",
+      "url": "https://steamdb.info/depot/495051/"
+    },
+    {
+      "id": "m2f",
+      "url": "https://steamcommunity.com/app/495050/discussions/1/1471967615860599589/"
+    },
+    {
+      "id": "m2m",
+      "url": "https://gamebanana.com/mods/467319"
+    },
+    {
+      "id": "m2w",
+      "url": "https://wiki.vg-resource.com/Mega_Man_Legacy_Collection_2"
+    },
+    {
+      "id": "xa",
+      "url": "https://learn.microsoft.com/en-us/previous-versions/bb206347%28v=vs.85%29"
+    }
+  ],
+  "title": {
+    "display_name": "Mega Man Legacy Collection 2",
+    "game_id": "mega-man-legacy-collection-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

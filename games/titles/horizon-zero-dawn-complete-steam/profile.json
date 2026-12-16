@@ -1,0 +1,557 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": [
+          "HZD-BASE",
+          "HZD-EXE",
+          "HZD-PC",
+          "DE-VOICE",
+          "DE-PLAYLIST"
+        ]
+      },
+      "locales": {
+        "ar": {
+          "container": "Decima .bin locale packs",
+          "paths": [
+            "Packed_DX12/Initial_Arabic.bin",
+            "Packed_DX12/DLC1_Arabic.bin"
+          ]
+        },
+        "en-US": {
+          "container": "Decima .bin locale packs",
+          "paths": [
+            "Packed_DX12/Initial_English.bin",
+            "Packed_DX12/Remainder_English.bin",
+            "Packed_DX12/DLC1_English.bin"
+          ]
+        }
+      },
+      "note": "Representative voice-locale pack sets inferred from language-labeled archives and the Steam full-audio matrix. Confirm member codec and cue lookup per build."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "Decima localized text resources",
+          "note": "The CLI records subtitle display metadata. Exact build-specific dialogue-key mapping is open.",
+          "paths": [
+            "Packed_DX12/"
+          ]
+        }
+      ],
+      "evidence": {
+        "source": [
+          "DE-CLI",
+          "HZD-BASE"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "extension": ".bk2",
+          "format": "RAD Bink video family",
+          "note": "The depot lists .bk2 movies.",
+          "paths": [
+            "Movies/DLC1/",
+            "Movies/Mono/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "HZD-BASE",
+          "SH-BINK"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "HZD-EXE",
+        "HZD-BASE"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_scope": "discovery_only",
+    "note": "Public structure anchors only. Rounded depot sizes are descriptive and must not be used as equality checks. Exact local build matching is pending.",
+    "required_relative_paths": [
+      "HorizonZeroDawn.exe",
+      "Packed_DX12/Initial.bin"
+    ],
+    "size_observations": [
+      {
+        "display_size": "44.78 MiB",
+        "path": "HorizonZeroDawn.exe",
+        "source": [
+          "HZD-EXE"
+        ]
+      },
+      {
+        "display_size": "632.83 MiB",
+        "path": "Packed_DX12/Initial_English.bin",
+        "source": [
+          "HZD-BASE"
+        ]
+      }
+    ]
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": [
+        "DE-TOOLS",
+        "DE-REL"
+      ]
+    },
+    "names": [
+      "Decima Workshop"
+    ],
+    "status": "Established community resource editor and pack tooling. Localization import/export and audio export are documented. Retail voice replacement remains unverified."
+  },
+  "engine": {
+    "evidence": {
+      "source": [
+        "HZD-PC",
+        "DE-ENGINE"
+      ]
+    },
+    "runtime": "Original Complete Edition PC"
+  },
+  "format_facts": {
+    "horizon-zero-dawn-pc": {
+      "assets": {
+        "audio_voice": {
+          "container": "Decima PackFile",
+          "locales": {
+            "ar": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_Arabic.bin",
+                "Packed_DX12/Remainder_Arabic.bin",
+                "Packed_DX12/DLC1_Arabic.bin"
+              ]
+            },
+            "de": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_German.bin",
+                "Packed_DX12/Remainder_German.bin",
+                "Packed_DX12/DLC1_German.bin"
+              ]
+            },
+            "en": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_English.bin",
+                "Packed_DX12/DLC1_English.bin",
+                "Packed_DX12/Remainder_English.bin"
+              ]
+            },
+            "es-419": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_LATAMSP.bin",
+                "Packed_DX12/Remainder_LATAMSP.bin",
+                "Packed_DX12/DLC1_LATAMSP.bin"
+              ]
+            },
+            "es-ES": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_Spanish.bin",
+                "Packed_DX12/Remainder_Spanish.bin",
+                "Packed_DX12/DLC1_Spanish.bin"
+              ]
+            },
+            "fr": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_French.bin",
+                "Packed_DX12/Remainder_French.bin",
+                "Packed_DX12/DLC1_French.bin"
+              ]
+            },
+            "it": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_Italian.bin",
+                "Packed_DX12/Remainder_Italian.bin",
+                "Packed_DX12/DLC1_Italian.bin"
+              ]
+            },
+            "pl": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_Polish.bin",
+                "Packed_DX12/Remainder_Polish.bin",
+                "Packed_DX12/DLC1_Polish.bin"
+              ]
+            },
+            "pt-BR": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_LATAMPOR.bin",
+                "Packed_DX12/Remainder_LATAMPOR.bin",
+                "Packed_DX12/DLC1_LATAMPOR.bin"
+              ]
+            },
+            "pt-PT": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_Portugese.bin",
+                "Packed_DX12/Remainder_Portugese.bin",
+                "Packed_DX12/DLC1_Portugese.bin"
+              ]
+            },
+            "ru": {
+              "container": "Decima PackFile",
+              "paths": [
+                "Packed_DX12/Initial_Russian.bin",
+                "Packed_DX12/Remainder_Russian.bin",
+                "Packed_DX12/DLC1_Russian.bin"
+              ]
+            }
+          },
+          "paths": [
+            "Packed_DX12/"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "Localized dialogue core resources",
+              "paths": [
+                "Packed_DX12/"
+              ]
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "Localized Decima core resources",
+              "paths": [
+                "Packed_DX12/"
+              ]
+            }
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "Bink 2",
+              "paths": [
+                "Movies/Mono/",
+                "Movies/DLC1/Mono/"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Packed_DX12/Initial.bin"
+        ]
+      },
+      "locales": {
+        "subtitles": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "ar",
+          "da",
+          "nl",
+          "fi",
+          "ja",
+          "ko",
+          "no",
+          "pl",
+          "pt-PT",
+          "pt-BR",
+          "ru",
+          "zh-Hans",
+          "es-419",
+          "sv",
+          "zh-Hant"
+        ],
+        "text": [
+          "en",
+          "fr",
+          "it",
+          "de",
+          "es-ES",
+          "ar",
+          "da",
+          "nl",
+          "fi",
+          "ja",
+          "ko",
+          "no",
+          "pl",
+          "pt-PT",
+          "pt-BR",
+          "ru",
+          "zh-Hans",
+          "es-419",
+          "sv",
+          "zh-Hant"
+        ]
+      },
+      "sources": [
+        "https://github.com/ShadelessFox/decima-workshop/wiki/Archives",
+        "https://github.com/ShadelessFox/decima-workshop/wiki/CLI",
+        "https://github.com/jonathanfox5/translate_horizon_zero_dawn",
+        "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2",
+        "https://pypi.org/project/deciwaves/",
+        "https://steamdb.info/depot/1151641/",
+        "https://steamdb.info/depot/1151642/",
+        "https://store.steampowered.com/app/1151640/?l=english&cc=us",
+        "https://store.steampowered.com/app/2561580/?l=english&cc=us"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:decima"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "edition-bounds",
+      "severity": "high",
+      "source": [
+        "HZD-PC",
+        "HZD-BASE",
+        "DE-VOICE"
+      ],
+      "summary": "The selected original PC edition is tied to Packed_DX12 and the HZD reader."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": [
+        "HZD-PC"
+      ]
+    },
+    "note": "Publisher's Steam matrix lists interface, full audio and subtitles separately. In-game controls and fallback order require verification."
+  },
+  "profile_id": "horizon-zero-dawn-complete-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "DE-VOICE",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "Decima Workshop records localization export/import and serialization. A retail equal-structure replay was not recorded. Scope is documented HZD localized resources.",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "DE-CLI",
+          "DE-REL"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "DE-CLI",
+      "url": "https://github.com/ShadelessFox/decima-workshop/wiki/CLI"
+    },
+    {
+      "id": "DE-ENGINE",
+      "url": "https://www.guerrilla-games.com/media/News/Files/DecimaSiggraph2017.pdf"
+    },
+    {
+      "id": "DE-PACK",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/packfile/PackfileManager.java"
+    },
+    {
+      "id": "DE-PLAYLIST",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-ui/src/main/java/com/shade/decima/ui/data/viewer/audio/playlists/hzd/HZDLocalizedSoundPlaylist.java"
+    },
+    {
+      "id": "DE-REL",
+      "url": "https://github.com/ShadelessFox/decima-workshop/releases"
+    },
+    {
+      "id": "DE-TOOLS",
+      "url": "https://github.com/ShadelessFox/decima-workshop"
+    },
+    {
+      "id": "DE-VOICE",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/rtti/messages/hzd/HZDLocalizedSimpleSoundResourceHandler.java"
+    },
+    {
+      "id": "HZD-BASE",
+      "url": "https://steamdb.info/depot/1151641/"
+    },
+    {
+      "id": "HZD-EXE",
+      "url": "https://steamdb.info/depot/1151642/"
+    },
+    {
+      "id": "HZD-MOD",
+      "url": "https://www.nexusmods.com/horizonzerodawn/mods/103?tab=docs"
+    },
+    {
+      "id": "HZD-PC",
+      "url": "https://store.steampowered.com/app/1151640/"
+    },
+    {
+      "id": "SH-BINK",
+      "url": "https://www.radgametools.com/binksdk.htm"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DE-CLI",
+      "url": "https://github.com/ShadelessFox/decima-workshop/wiki/CLI"
+    },
+    {
+      "id": "DE-ENGINE",
+      "url": "https://www.guerrilla-games.com/media/News/Files/DecimaSiggraph2017.pdf"
+    },
+    {
+      "id": "DE-PACK",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/packfile/PackfileManager.java"
+    },
+    {
+      "id": "DE-PLAYLIST",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-ui/src/main/java/com/shade/decima/ui/data/viewer/audio/playlists/hzd/HZDLocalizedSoundPlaylist.java"
+    },
+    {
+      "id": "DE-REL",
+      "url": "https://github.com/ShadelessFox/decima-workshop/releases"
+    },
+    {
+      "id": "DE-TOOLS",
+      "url": "https://github.com/ShadelessFox/decima-workshop"
+    },
+    {
+      "id": "DE-VOICE",
+      "url": "https://github.com/ShadelessFox/decima-workshop/blob/master/decima-model/src/main/java/com/shade/decima/model/rtti/messages/hzd/HZDLocalizedSimpleSoundResourceHandler.java"
+    },
+    {
+      "id": "HZD-BASE",
+      "url": "https://steamdb.info/depot/1151641/"
+    },
+    {
+      "id": "HZD-EXE",
+      "url": "https://steamdb.info/depot/1151642/"
+    },
+    {
+      "id": "HZD-MOD",
+      "url": "https://www.nexusmods.com/horizonzerodawn/mods/103?tab=docs"
+    },
+    {
+      "id": "HZD-PC",
+      "url": "https://store.steampowered.com/app/1151640/"
+    },
+    {
+      "id": "SH-BINK",
+      "url": "https://www.radgametools.com/binksdk.htm"
+    }
+  ],
+  "title": {
+    "display_name": "Horizon Zero Dawn Complete Edition",
+    "distribution": "steam",
+    "edition": "Original Complete Edition (2020)",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "HZD-PC",
+        "DE-ENGINE"
+      ]
+    },
+    "game_id": "horizon-zero-dawn",
+    "platform": "pc-windows",
+    "steam_app_id": 1151640
+  }
+}

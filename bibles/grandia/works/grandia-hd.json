@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "grandia-hd-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1034860",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-grandia-hd-steam-1034860",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "grandia-hd"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1034860/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-grandia-hd-steam-1034860",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "grandia-hd-fact-start",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "grandia-hd"
+        ]
+      },
+      "source": {
+        "url": "https://www.playstation.com/de-de/games/grandia/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "start",
+        "type": "term"
+      },
+      "text_en": "Justin dreams of becoming an adventurer and inherits a magical stone."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "grandia-hd-fact-friend",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "grandia-hd"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1034860?l=japanese"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "friend",
+        "type": "term"
+      },
+      "text_en": "Justin sets out with a childhood friend."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "grandia-hd-fact-rivals",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "grandia-hd"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1034860/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rivals",
+        "type": "term"
+      },
+      "text_en": "His party races the Garlyle forces to uncover the secrets of an ancient civilisation."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "grandia-hd",
+    "level": "work",
+    "parents": [
+      "grandia-hd-setting",
+      "grandia-hd-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1034860?l=japanese"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "grandia-hd-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "grandia-hd-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1034860/"
+        },
+        "status": "confirmed",
+        "title_en": "GRANDIA HD Remaster (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "grandia"
+    ],
+    "id": "grandia-hd",
+    "lines": [
+      "grandia-hd-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1034860?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1034860?l=japanese"
+    },
+    "status": "confirmed",
+    "title_en": "GRANDIA HD Remaster",
+    "year": 2019
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/UnderminersTeam/UndertaleModTool",
+          "https://underminersteam.github.io/reference/undertale-deltarune-versions/"
+        ]
+      },
+      "id": "gamemaker-build-roundtrip",
+      "summary": "UndertaleModTool documents byte-for-byte reconstruction for supported data builds. This is a maintainer capability claim and requires exact-build verification before SAID assigns an R0 result."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/UnderminersTeam/UndertaleModTool",
+          "https://underminersteam.github.io/reference/undertale-deltarune-versions/"
+        ]
+      },
+      "id": "gamemaker-pc-container",
+      "summary": "Supported GameMaker builds put runtime assets and code into platform-specific game-data containers, for example data.win. Tool support depends on the GameMaker data version."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/UnderminersTeam/UndertaleModTool",
+          "https://github.com/UnderminersTeam/UndertaleModTool/blob/master/UndertaleModLib/UndertaleData.cs",
+          "https://github.com/UnderminersTeam/UndertaleModTool/blob/master/UndertaleModTool/MainWindow.xaml.cs"
+        ]
+      },
+      "id": "studio_export",
+      "summary": "Studio data containers include data.win, game.unx and game.ios. FORM chunks include STRG, CODE, SOND and AUDO."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/UnderminersTeam/UndertaleModTool/blob/master/UndertaleModTool/MainWindow.xaml.cs",
+          "https://manual.gamemaker.io/monthly/en/Settings/Audio_Groups.htm"
+        ]
+      },
+      "id": "audio_group",
+      "summary": "Custom audio groups can export as audiogroup*.dat under the bundle root or a configured relative directory."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/UnderminersTeam/UndertaleModTool"
+        ]
+      },
+      "id": "vm_editing",
+      "summary": "UndertaleModTool edits GML VM code. YYC code editing is unsupported by that tool."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "gamemaker",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

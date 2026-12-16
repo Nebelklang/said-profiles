@@ -1,0 +1,356 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bl2-en",
+          "bl2-fr",
+          "bl2-de",
+          "bl2-it",
+          "bl2-es",
+          "bl2-ja",
+          "bl2-mod-author"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "wwise-akpk",
+          "paths": [
+            "WillowGame/CookedPCConsole/German/Audio_Banks.pck",
+            "WillowGame/CookedPCConsole/German/Audio_Streaming.pck"
+          ]
+        },
+        "en-US": {
+          "container": "wwise-akpk",
+          "paths": [
+            "WillowGame/CookedPCConsole/English(US)/Audio_Banks.pck",
+            "WillowGame/CookedPCConsole/English(US)/Audio_Streaming.pck"
+          ]
+        },
+        "es-ES": {
+          "container": "wwise-akpk",
+          "paths": [
+            "WillowGame/CookedPCConsole/Spanish(Spain)/Audio_Banks.pck",
+            "WillowGame/CookedPCConsole/Spanish(Spain)/Audio_Streaming.pck"
+          ]
+        },
+        "fr-FR": {
+          "container": "wwise-akpk",
+          "paths": [
+            "WillowGame/CookedPCConsole/French(France)/Audio_Banks.pck",
+            "WillowGame/CookedPCConsole/French(France)/Audio_Streaming.pck"
+          ]
+        },
+        "it-IT": {
+          "container": "wwise-akpk",
+          "paths": [
+            "WillowGame/CookedPCConsole/Italian/Audio_Banks.pck",
+            "WillowGame/CookedPCConsole/Italian/Audio_Streaming.pck"
+          ]
+        },
+        "ja-JP": {
+          "container": "wwise-akpk",
+          "paths": [
+            "WillowGame/CookedPCConsole/Japanese/Audio_Banks.pck",
+            "WillowGame/CookedPCConsole/Japanese/Audio_Streaming.pck"
+          ]
+        }
+      },
+      "note": "Base game paths. The author also reports DLC/<name>/Lic/Audio/<wwise-locale>/ for some DLC. DLC naming and coverage are per package."
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "ue3-ake-localization",
+          "paths": [
+            "WillowGame/Localization/<locale-code>/Ake_*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bl2-mod-author",
+          "bl2-en",
+          "bl2-fr",
+          "bl2-de",
+          "bl2-it",
+          "bl2-es",
+          "bl2-ja"
+        ]
+      },
+      "note": "Mod documentation identifies a Subtitles array with line text and timing fields."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "WillowGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bl2-en",
+          "bl2-fr",
+          "bl2-de",
+          "bl2-it",
+          "bl2-es",
+          "bl2-ja"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "es-ES": "ESN",
+        "fr-FR": "FRA",
+        "it-IT": "ITA",
+        "ja-JP": "JPN"
+      },
+      "note": "Examples include the Ake text family. The Japanese depot also shows INT text files."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "WillowGame/Movies/*.bik"
+          ]
+        }
+      ],
+      "documented_track_example": {
+        "coverage": "Sample discussed by the mod author",
+        "english_dialogue_id": 1,
+        "evidence": {
+          "classification": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "bl2-mod-author"
+          ]
+        },
+        "music_and_effects_id": 0,
+        "spanish_dialogue_id": 5
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bl2-base",
+          "bl2-mod-author"
+        ]
+      },
+      "note": "The mod author reports multilanguage tracks in the examined films."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bl2-binaries",
+        "bl2-base"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/Win32/Borderlands2.exe",
+      "WillowGame/CookedPCConsole/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "49520"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Baseline PC release. DLC audio can use separate paths and depots."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bl2-matrix",
+          "bl2-mod-author"
+        ]
+      },
+      "id": "steam-windows"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/49521/"
+      },
+      {
+        "url": "https://steamdb.info/depot/49522/"
+      },
+      {
+        "url": "https://steamdb.info/depot/49527/"
+      },
+      {
+        "url": "https://steamdb.info/depot/49524/"
+      },
+      {
+        "url": "https://steamdb.info/depot/49528/"
+      },
+      {
+        "url": "https://steamdb.info/depot/49525/"
+      },
+      {
+        "url": "https://steamdb.info/depot/49526/"
+      },
+      {
+        "url": "https://steamdb.info/depot/49530/"
+      },
+      {
+        "url": "https://steamdb.info/app/49520/depots/"
+      },
+      {
+        "url": "https://www.nexusmods.com/borderlands2/mods/739?tab=description"
+      },
+      {
+        "url": "https://store.steampowered.com/app/49520/?l=english"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "bl2-matrix",
+          "bl2-mod-author"
+        ]
+      },
+      "id": "bl2-language-depot",
+      "severity": "medium",
+      "summary": "Each Windows voice locale has its own Steam depot. Establish which voice package is installed before resolving a Wwise language alias."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bl2-matrix"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "bl2-matrix"
+        ]
+      },
+      "mechanism": "steam_per_game_language",
+      "title_notes": [
+        {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "bl2-mod-author"
+            ]
+          },
+          "note": "Mod author reports a WwiseLanguageEquivalent_ESN locale alias in WillowGame/Config/DefaultEngine.ini and its generated WillowEngine.ini. The supported Steam language selector remains the documented retail route."
+        }
+      ]
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ja-JP",
+      "ko-KR",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "bl2-store"
+      ]
+    },
+    "scope": "offline_localization_structure_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "borderlands-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Borderlands 2",
+    "game_id": "borderlands-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2012,
+    "stores": [
+      "steam"
+    ]
+  }
+}

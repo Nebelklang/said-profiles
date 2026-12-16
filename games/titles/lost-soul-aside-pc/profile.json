@@ -1,0 +1,97 @@
+{
+  "build_identity": {
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "limitations": [
+      "Build 23775630 documents these names. An exact build would need independent hash evidence.",
+      "Epic installation markers, archives, current package decoding and playback are unverified."
+    ],
+    "negative_guards": [
+      "LostSoulAsideDemo.exe"
+    ],
+    "required_relative_paths": [
+      "LostSoulAside.exe",
+      "Projectlsa/Binaries/Win64/ProjectlsaSteam-Win64-Shipping.exe",
+      "Projectlsa/Content/Paks/pakchunk0-WindowsNoEditor_0_P.pak"
+    ],
+    "scope": "Observed Windows Steam retail layout. Matching paths can identify a relocated Steam-layout copy.",
+    "sources": [
+      "steam-launch",
+      "steam-retail-patch",
+      "steam-demo-launch"
+    ]
+  },
+  "engine_identity": {
+    "display_name": "Unreal Engine 4.27",
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "retail-pc-analysis",
+        "vertical-slice"
+      ]
+    },
+    "inherits_ref": "engine:unreal-4",
+    "limitations": [
+      "Retail version reported by contemporaneous PC analysis. No local runtime test."
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4"
+  ],
+  "kind": "title",
+  "profile_id": "lost-soul-aside-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/3378960/Lost_Soul_Aside/"
+    },
+    {
+      "id": "steam-launch",
+      "url": "https://steamdb.info/app/3378960/config/"
+    },
+    {
+      "id": "steam-retail-patch",
+      "url": "https://steamdb.info/patchnotes/23775630/"
+    },
+    {
+      "id": "steam-demo-launch",
+      "url": "https://steamdb.info/app/3857710/config/"
+    },
+    {
+      "id": "ps5-de",
+      "url": "https://store.playstation.com/de-de/product/HP9000-PPSA26358_00-LOSTSOULASIDE000"
+    },
+    {
+      "id": "epic-base",
+      "url": "https://store.epicgames.com/p/lost-soul-aside-685c12?lang=de"
+    },
+    {
+      "id": "epic-unreal-showcase",
+      "url": "https://www2.unrealengine.com/events/epic-games-celebrates-unreal-engine-developers-with-dedicated-game-space-at-gdc?lang=en-US"
+    },
+    {
+      "id": "vertical-slice",
+      "url": "https://www.streamline-studios.com/case-study-posts/lost-soul-aside"
+    },
+    {
+      "id": "retail-pc-analysis",
+      "url": "https://www.computerbase.de/artikel/gaming/lost-soul-aside-benchmark-test.94146/"
+    }
+  ],
+  "title": {
+    "display_name": "Lost Soul Aside",
+    "evidence": "source_backed",
+    "game_id": "lost-soul-aside",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "sources": [
+      "steam"
+    ],
+    "steam_app_id": 3378960
+  }
+}

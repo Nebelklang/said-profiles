@@ -1,0 +1,401 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use the Russian conjunction for a semantic join.",
+        "context": "conjunction",
+        "examples": [
+          {
+            "spoken": "камера и звук",
+            "written": "Камера & звук"
+          }
+        ],
+        "written": [
+          "&"
+        ]
+      },
+      "id": "sym-amp-conjunction",
+      "source": {
+        "url": "https://unicode.org/Public/18.0.0/charts/nameslist/0000/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use the character name in spelling mode. Resolve a brand's internal join through the name register.",
+        "context": "literalCharacter",
+        "examples": [
+          {
+            "spoken": "амперсанд",
+            "written": "&"
+          }
+        ],
+        "written": [
+          "&"
+        ]
+      },
+      "id": "sym-amp-literal",
+      "source": {
+        "url": "https://unicode.org/Public/18.0.0/charts/nameslist/0000/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read the email delimiter; retain the local part and domain selected by spelling mode.",
+        "context": "emailAddress",
+        "examples": [
+          {
+            "spoken": "войс собака экзампл точка орг",
+            "written": "voice@example.org"
+          }
+        ],
+        "written": [
+          "@"
+        ]
+      },
+      "id": "sym-at-address",
+      "source": {
+        "url": "https://unicode.org/Public/18.0.0/charts/nameslist/0000/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve whether to pronounce the marker from the utterance role. For explicit spelling use the spoken marker name.",
+        "context": "socialHandle",
+        "examples": [
+          {
+            "spoken": "собака пайлот",
+            "written": "@pilot"
+          }
+        ],
+        "written": [
+          "@"
+        ]
+      },
+      "id": "sym-at-handle",
+      "source": {
+        "url": "https://unicode.org/Public/18.0.0/charts/nameslist/0000/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use a spoken semantic marker when the tag itself matters.",
+        "context": "hashtag",
+        "examples": [
+          {
+            "spoken": "хештег звук",
+            "written": "#звук"
+          }
+        ],
+        "written": [
+          "#"
+        ]
+      },
+      "id": "sym-hash-topic",
+      "source": {
+        "url": "https://orfo.ruslang.ru/search/word?query=%D1%85%D0%B5%D1%88%D1%82%D0%B5%D0%B3"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Treat the sign as a number label in a resolved enumeration.",
+        "context": "itemNumber",
+        "examples": [
+          {
+            "spoken": "номер семь",
+            "written": "#7"
+          },
+          {
+            "spoken": "номер семь",
+            "written": "№ 7"
+          }
+        ],
+        "written": [
+          "#",
+          "№"
+        ]
+      },
+      "id": "sym-hash-number",
+      "source": {
+        "url": "https://unicode.org/Public/18.0.0/charts/nameslist/0000/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read the literal character name.",
+        "context": "literalCharacter",
+        "examples": [
+          {
+            "spoken": "решётка",
+            "written": "#"
+          }
+        ],
+        "written": [
+          "#"
+        ]
+      },
+      "id": "sym-hash-literal",
+      "source": {
+        "url": "https://unicode.org/Public/18.0.0/charts/nameslist/0000/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Dispatch to num-percent for quantity agreement.",
+        "context": "numericSuffix",
+        "examples": [
+          {
+            "spoken": "двенадцать процентов",
+            "written": "12 %"
+          }
+        ],
+        "written": [
+          "%",
+          "‰"
+        ]
+      },
+      "id": "sym-percent",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Read addition or a literal sign as plus. For a signed quantity dispatch to num-sign.",
+        "context": "mathOrStandalone",
+        "examples": [
+          {
+            "spoken": "два плюс три",
+            "written": "2 + 3"
+          },
+          {
+            "spoken": "плюс",
+            "written": "+"
+          }
+        ],
+        "written": [
+          "+"
+        ]
+      },
+      "id": "sym-plus",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Apply the matching product or mode alias.",
+        "context": "withinProductName",
+        "examples": [
+          {
+            "spoken": "плейстейшен плюс",
+            "written": "PlayStation Plus"
+          }
+        ],
+        "written": [
+          "+"
+        ]
+      },
+      "id": "sym-plus-title",
+      "source": {
+        "url": "https://www.playstation.com/ru-ru/support/subscriptions/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "action": "Use the character name when dictating syntax.",
+        "context": "literalCharacter",
+        "examples": [
+          {
+            "spoken": "косая черта",
+            "written": "/"
+          }
+        ],
+        "written": [
+          "/"
+        ]
+      },
+      "id": "sym-slash-literal",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/kosaya-cherta"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Dispatch fractions to num-fraction and rates to num-units. Use a disjunction for semantically exclusive choices.",
+        "context": "fractionRateOrOption",
+        "examples": [
+          {
+            "spoken": "километров в час",
+            "written": "км/ч"
+          },
+          {
+            "spoken": "да или нет",
+            "written": "да/нет"
+          }
+        ],
+        "written": [
+          "/"
+        ]
+      },
+      "id": "sym-slash-semantic",
+      "source": {
+        "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/kosaya-cherta"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use semantic role before reading. Join word-internal hyphens silently, use a prosodic boundary for punctuation, and dispatch range and signed quantities to numbers.",
+        "context": "hyphenMinusDash",
+        "examples": [
+          {
+            "spoken": "мини-босс",
+            "written": "мини-босс"
+          },
+          {
+            "spoken": "минус три",
+            "written": "-3"
+          },
+          {
+            "spoken": "от двух до пяти",
+            "written": "2–5"
+          }
+        ],
+        "written": [
+          "-",
+          "–",
+          "—",
+          "−"
+        ]
+      },
+      "id": "sym-dash-hyphen",
+      "source": {
+        "url": "https://unicode.org/faq/punctuation_symbols.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Distinguish a hyphen, typographic dash and mathematical minus by character role.",
+        "context": "literalCharacter",
+        "examples": [
+          {
+            "spoken": "дефис",
+            "written": "дефис: -"
+          },
+          {
+            "spoken": "тире",
+            "written": "тире: —"
+          },
+          {
+            "spoken": "минус",
+            "written": "минус: −"
+          }
+        ],
+        "written": [
+          "-",
+          "–",
+          "—",
+          "−"
+        ]
+      },
+      "id": "sym-dash-literal",
+      "source": {
+        "url": "https://unicode.org/faq/punctuation_symbols.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Dispatch multiplication, effect and dimensions by semantic type. A Latin x remains a letter unless the field identifies a multiplier.",
+        "context": "mathGameMultiplierOrDimensions",
+        "examples": [
+          {
+            "spoken": "два умножить на четыре",
+            "written": "2 × 4"
+          },
+          {
+            "spoken": "экран шестнадцать на девять",
+            "written": "экран 16×9"
+          }
+        ],
+        "written": [
+          "×"
+        ]
+      },
+      "id": "sym-times",
+      "source": {
+        "url": "https://www.bipm.org/en/si-brochure-9"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Use the surrounding line to choose delivery. Preserve the grapheme in source text and omit its verbalization in the synthesis copy when it contributes only affect.",
+        "context": "expressiveDialogue",
+        "examples": [
+          {
+            "spoken": "Готово!",
+            "written": "Готово! 🙂"
+          }
+        ]
+      },
+      "id": "sym-emoji-prosody",
+      "source": {
+        "url": "https://unicode.org/reports/tr51/index.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "action": "Resolve the full emoji sequence using the Russian short label where available. Treat ZWJ and modifiers within a grapheme as one semantic unit.",
+        "context": "literalDescription",
+        "examples": [
+          {
+            "spoken": "большой палец вверх",
+            "written": "👍"
+          },
+          {
+            "spoken": "красное сердце",
+            "written": "❤️"
+          }
+        ]
+      },
+      "id": "sym-emoji-literal",
+      "source": {
+        "url": "https://unicode.org/cldr/cldr-aux/charts/29/annotations/slavic.html"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "action": "Resolve role or label for an emoji that carries the message.",
+        "context": "unresolvedSemanticEmoji",
+        "examples": [
+          {
+            "written": "🫨"
+          }
+        ]
+      },
+      "id": "sym-emoji-unknown",
+      "source": {
+        "url": "https://unicode.org/reports/tr51/index.html"
+      }
+    }
+  ],
+  "id": "symbols",
+  "locale": "ru-RU",
+  "schema": "said.locale.pronunciation.v1"
+}

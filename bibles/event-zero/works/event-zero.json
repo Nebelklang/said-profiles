@@ -1,0 +1,155 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "event-zero-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "470260",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-event-zero-steam-470260",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "event-zero"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/470260/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-event-zero-steam-470260",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    },
+    {
+      "evidence": "source_backed",
+      "id": "event-zero-fact-bond",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "event-zero"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/470260/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "bond",
+        "type": "term"
+      },
+      "text_en": "The traveller depends on a relationship with the ship computer to return to Earth."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "event-zero-fact-messages",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "event-zero"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/470260/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "messages",
+        "type": "term"
+      },
+      "text_en": "The traveller exchanges written messages with Kaizen at terminals."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "event-zero-fact-mood",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "event-zero"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/470260/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "mood",
+        "type": "term"
+      },
+      "text_en": "The sounds of the vessel change with the mood of Kaizen."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "event-zero",
+    "level": "work",
+    "parents": [
+      "event-zero-setting",
+      "event-zero-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/470260/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "event-zero-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "event-zero-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/470260/"
+        },
+        "status": "confirmed",
+        "title_en": "Event[0] (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "event-zero"
+    ],
+    "id": "event-zero",
+    "lines": [
+      "event-zero-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/470260/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/470260/"
+    },
+    "status": "confirmed",
+    "title_en": "Event[0]",
+    "year": 2016
+  }
+}

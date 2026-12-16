@@ -1,0 +1,239 @@
+{
+  "entries": [
+    {
+      "alias_en": "Darth Revan",
+      "evidence": "source_backed",
+      "id": "reveal-darth-revan",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "kotor"
+      },
+      "scope": {
+        "continuities": [
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.starwars.com/news/from-a-certain-point-of-view-whos-the-best-star-wars-games-character"
+      },
+      "sources": [
+        {
+          "url": "https://www.swtor.com/galactic-history/"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:revan",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "reveal-revan-protagonist",
+      "kind": "world_fact",
+      "predicate": "player_identity",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "kotor"
+      },
+      "scope": {
+        "continuities": [
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.starwars.com/news/from-a-certain-point-of-view-whos-the-best-star-wars-games-character"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:revan",
+        "type": "character"
+      },
+      "value": true
+    },
+    {
+      "evidence": "source_backed",
+      "id": "kotor-context",
+      "kind": "world_fact",
+      "scope": {
+        "continuities": [
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.starwars.com/games-apps/knights-of-the-old-republic"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sith",
+        "type": "concept"
+      },
+      "text_en": "The game begins millennia before the Galactic Empire during a war with the Sith."
+    },
+    {
+      "evidence": "inference",
+      "id": "lightsaber-variant",
+      "kind": "conflict",
+      "review_status": "open",
+      "scope": {
+        "works": [
+          "kotor",
+          "jedi-survivor"
+        ]
+      },
+      "source": {
+        "url": "https://device.report/m/5b6e9f862b4e039a7e676560537368692835d9fc42720f7faf879bbc68985870"
+      },
+      "sources": [
+        {
+          "url": "https://help.ea.com/de/articles/star-wars/star-wars-jedi-survivor/customization/"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "concept:lightsaber",
+        "type": "term"
+      },
+      "text_en": "German PC manual and EA customization guide use different terms.",
+      "variants": [
+        "loc-lightsaber-game-l10n-kotor",
+        "loc-lightsaber-game-l10n-jedi-survivor"
+      ]
+    },
+    {
+      "additional_sources": [
+        {
+          "member": "catalog.json",
+          "selector": {
+            "igdbId": 116
+          },
+          "sha256": "ff9872fd585f9cb49efb2cead9d78e493785291399f2ecdca9ca3e714b857a2a",
+          "source_id": "play-atlas-1.1"
+        },
+        {
+          "additional_voice_credits": 3,
+          "match_method": "reviewed_override",
+          "member": "Spielestimmen-Daten/database/spielestimmen-spiele.csv",
+          "named_role_credits": 38,
+          "official_localization": "unspecified",
+          "platform_ids": [],
+          "selector": {
+            "source_id": 17251
+          },
+          "sha256": "10fae0b9883a496eeb6c895f17880e4a1ca44ed4df2167476f40cd2f05619f31",
+          "type": "community-reviewed-cast-database",
+          "url": "https://spielestimmen.de/spiele/star-wars-knights-of-the-old-republic/"
+        }
+      ],
+      "availability": {
+        "atlas_audio_status": "de",
+        "audio_languages": [
+          "Deutsch"
+        ],
+        "cast_conflict": false,
+        "cast_source_ids": [
+          17251
+        ],
+        "scope": {
+          "distribution": "cd-rom",
+          "market": "de",
+          "platform": "windows",
+          "type": "release",
+          "year": 2003
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-kotor-igdb-116",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "kotor"
+        ]
+      },
+      "source": {
+        "label": "OGDB – Angaben zur konkreten Veröffentlichung",
+        "note": "OGDB nennt für genau diese Veröffentlichung als Sprachausgabe: Deutsch.",
+        "retrievedAt": "2026-12-07",
+        "scope": "PC · deutsche CD-ROM-Erstausgabe 2003",
+        "type": "release_database",
+        "url": "https://ogdb.eu/index.php?gameid=11&section=game"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-kotor-igdb-116",
+        "type": "voice_edition"
+      }
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "kotor",
+    "level": "work",
+    "parents": [
+      "old-republic",
+      "legends"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://www.starwars.com/news/from-a-certain-point-of-view-whos-the-best-star-wars-games-character"
+    },
+    "sources": [
+      {
+        "url": "https://www.starwars.com/games-apps/knights-of-the-old-republic"
+      },
+      {
+        "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+      }
+    ],
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "legends"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.starwars.com/news/from-a-certain-point-of-view-whos-the-best-star-wars-games-character"
+      },
+      "sources": [
+        {
+          "url": "https://www.starwars.com/games-apps/knights-of-the-old-republic"
+        },
+        {
+          "url": "https://www.starwars.com/news/the-legendary-star-wars-expanded-universe-turns-a-new-page"
+        }
+      ],
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "kotor-switch-2021",
+        "source": {
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/STAR-WARS-Knights-of-the-Old-Republic--2045655.html"
+        },
+        "status": "confirmed",
+        "title_en": "Nintendo Switch port",
+        "year": 2021
+      }
+    ],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "kotor",
+    "lines": [
+      "old-republic"
+    ],
+    "medium": "game",
+    "release_order": 16,
+    "title_en": "Star Wars: Knights of the Old Republic",
+    "year": 2003
+  }
+}

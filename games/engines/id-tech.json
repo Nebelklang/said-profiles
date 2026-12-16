@@ -1,0 +1,331 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "sound shader sample path, with a locale-specific voice path probe",
+      "containers": [
+        {
+          "codec_scope": "Supported source types. Determine each installed member's codec.",
+          "codecs": [
+            "PCM WAV",
+            "Ogg Vorbis"
+          ],
+          "format": "PK4 virtual files",
+          "internal_paths": [
+            "sound/vo/",
+            "sound/vo/<language>/"
+          ],
+          "paths": [
+            "base/"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ]
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": []
+      }
+    },
+    "text": {
+      "addressing": "language dictionary key",
+      "containers": [
+        {
+          "format": "ZIP-format PK4",
+          "internal_paths": [
+            "strings/*.lang"
+          ],
+          "paths": [
+            "base/"
+          ],
+          "token_profile": "#str_ identifiers"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "RoQ cinematic resource",
+          "note": "The classic renderer recognizes the RoQ sound chunk IDs and skips their payload. Inventory separately linked playback audio before classifying a cinematic as dubbed."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": [
+          "ID-VIDEO"
+        ]
+      }
+    }
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "ID-FS",
+        "DOOM-PORT",
+        "SH-7Z"
+      ]
+    },
+    "names": [
+      "7-Zip",
+      "dhewm3"
+    ],
+    "status": "Stable archive tooling plus public classic engine source and a maintained source port. Port playback is a separate runtime outcome."
+  },
+  "engine": {
+    "display_name": "id Tech",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "ID-FS",
+        "DOOM-PORT"
+      ]
+    },
+    "family": "id-tech",
+    "runtime": "Classic id Tech 4 (DOOM 3 GPL source)"
+  },
+  "findings": [
+    {
+      "display_name": "id Tech",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://wiki.eternalmods.com/books/eternal-reverse-engineering-file-formats/page/sound-archives-snd"
+        ]
+      },
+      "id": "versioned-snd-entries",
+      "scope": "Format evidence for DOOM Eternal and The Dark Ages. Stock voice sample names remain per title.",
+      "summary": "The documented id Tech SND voice/audio archives use distinct WEM and archive-level Opus encodings, depending on game and entry type."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "idtech-generation",
+      "severity": "high",
+      "source": [
+        "DOOM-PC",
+        "ID-FS",
+        "ID-SOUND"
+      ],
+      "summary": "The ZIP-based PK4 and sys_lang behavior are scoped to classic id Tech 4."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "ID-LOC",
+        "ID-SOUND"
+      ]
+    },
+    "independent_text_voice": false,
+    "mechanism": "sys_lang",
+    "note": "The classic dictionary loader and localized voice probing both consult sys_lang. Voice probing falls back to the original sample path when no localized candidate is found."
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "ID-FS"
+      ]
+    },
+    "load_order": "Search fs_game, then fs_game_base when set, then base. Within a game directory, descending PK4 names take priority among packs. Consult the exact build for loose-file and restricted-mode conditions.",
+    "non_destructive": true,
+    "paths": [
+      "<mod>/",
+      "base/"
+    ],
+    "requires_repack": false,
+    "strategy": "Select an install-relative mod directory with fs_game"
+  },
+  "profile_id": "id-tech",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "No published byte-identical no-op comparison was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "No measured same-length replacement was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "No measured shorter replacement was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The documented VFS can mount localized mod files. No comparison on the chosen retail build was run. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "No measured longer replacement was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "DOOM-PC",
+      "url": "https://store.steampowered.com/app/9050/"
+    },
+    {
+      "id": "DOOM-PORT",
+      "url": "https://dhewm3.org/#getting-the-game-data"
+    },
+    {
+      "id": "ID-FS",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/FileSystem.cpp"
+    },
+    {
+      "id": "ID-LOC",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/Common.cpp"
+    },
+    {
+      "id": "ID-SOUND",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/sound/snd_shader.cpp"
+    },
+    {
+      "id": "ID-VIDEO",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/renderer/Cinematic.cpp"
+    },
+    {
+      "id": "SH-7Z",
+      "url": "https://www.7-zip.org/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DOOM-PC",
+      "url": "https://store.steampowered.com/app/9050/"
+    },
+    {
+      "id": "DOOM-PORT",
+      "url": "https://dhewm3.org/#getting-the-game-data"
+    },
+    {
+      "id": "ID-FS",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/FileSystem.cpp"
+    },
+    {
+      "id": "ID-LOC",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/Common.cpp"
+    },
+    {
+      "id": "ID-SOUND",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/sound/snd_shader.cpp"
+    },
+    {
+      "id": "ID-VIDEO",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/renderer/Cinematic.cpp"
+    },
+    {
+      "id": "SH-7Z",
+      "url": "https://www.7-zip.org/"
+    }
+  ]
+}

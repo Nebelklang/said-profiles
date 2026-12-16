@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "shadow-of-the-ninja-reborn-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2543760",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-shadow-of-the-ninja-reborn-steam-2543760",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "shadow-of-the-ninja-reborn"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2543760/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-shadow-of-the-ninja-reborn-steam-2543760",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "shadow-of-the-ninja-reborn-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "shadow-of-the-ninja-reborn"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2543760/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "Hayate and Kaede face a dystopian world in 2029."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "shadow-of-the-ninja-reborn-fact-pair",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "shadow-of-the-ninja-reborn"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2543760/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "pair",
+        "type": "term"
+      },
+      "text_en": "The two heroes can be played together locally."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "shadow-of-the-ninja-reborn",
+    "level": "work",
+    "parents": [
+      "shadow-of-the-ninja-reborn-setting",
+      "shadow-of-the-ninja-reborn-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2543760/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "shadow-of-the-ninja-reborn-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "shadow-of-the-ninja-reborn-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2543760/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Shadow of the Ninja: Reborn (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "shadow-of-the-ninja"
+    ],
+    "id": "shadow-of-the-ninja-reborn",
+    "lines": [
+      "shadow-of-the-ninja-reborn-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2543760/?l=japanese"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2543760/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Shadow of the Ninja: Reborn",
+    "year": 2024
+  }
+}

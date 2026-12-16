@@ -1,0 +1,386 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        },
+        "zh-Hans": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "filename": "Game.locres",
+          "format": "unreal-locres",
+          "scope": "Chinese text tested by community mod author"
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "wuText"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot",
+        "black-myth-wukong-benchmark-distinction"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "b1/Content/Paks/pakchunk0-Windows.pak",
+          "b1/Content/Paks/pakchunk0-Windows.sig"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "b1/Binaries/Win64/b1-Win64-Shipping.exe",
+      "b1/Content/Paks/filehash.dat",
+      "b1/Content/Paks/pakchunk17-Windows.pak"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "2358720"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "2358721"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 5 edition."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "wuPS"
+        ]
+      },
+      "id": "ps5"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "wuEpic"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/2358721/"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2358720/?l=english"
+      },
+      {
+        "ref": "wuEpic",
+        "url": "https://www.unrealengine.com/developer-interviews/black-myth-wukong-wows-with-ue5-early-access-visuals"
+      },
+      {
+        "ref": "wuLang",
+        "url": "https://steamcommunity.com/app/2358720/discussions/0/4426562786225627023/"
+      },
+      {
+        "ref": "wuManager",
+        "url": "https://github.com/aloneGtz/WukongMM/blob/main/docs/MOD_LAYOUT.md"
+      },
+      {
+        "ref": "wuPS",
+        "url": "https://www.playstation.com/en-us/games/black-myth-wukong/"
+      },
+      {
+        "ref": "wuText",
+        "url": "https://ourgame520.com/games/cmoh0qczq01531d72s3ckukek"
+      },
+      {
+        "ref": "black-myth-wukong-benchmark-distinction",
+        "url": "https://steamdb.info/depot/3132991/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5"
+  ],
+  "kind": "title",
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "it",
+      "tr",
+      "th",
+      "cs"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "wuLang",
+          "wuManager"
+        ]
+      },
+      "independent_text_voice": true,
+      "mechanism": "in_game",
+      "note": "Community sources report in-game selection of text and voice language."
+    },
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant",
+      "it",
+      "tr",
+      "th",
+      "cs"
+    ],
+    "voice": [
+      "en",
+      "zh-Hans"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "drm": "Denuvo",
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "store",
+          "depot"
+        ]
+      },
+      "signature_sidecars_present": true
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "wuManager"
+      ]
+    },
+    "paths": [
+      "b1/Content/Paks/~mods/"
+    ],
+    "requires_repack": true,
+    "strategy": "community_additive_pak_overlay"
+  },
+  "profile_id": "black-myth-wukong-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "wuEpic",
+      "url": "https://www.unrealengine.com/developer-interviews/black-myth-wukong-wows-with-ue5-early-access-visuals"
+    },
+    {
+      "id": "wuLang",
+      "url": "https://steamcommunity.com/app/2358720/discussions/0/4426562786225627023/"
+    },
+    {
+      "id": "wuManager",
+      "url": "https://github.com/aloneGtz/WukongMM/blob/main/docs/MOD_LAYOUT.md"
+    },
+    {
+      "id": "wuPS",
+      "url": "https://www.playstation.com/en-us/games/black-myth-wukong/"
+    },
+    {
+      "id": "wuText",
+      "url": "https://ourgame520.com/games/cmoh0qczq01531d72s3ckukek"
+    }
+  ],
+  "title": {
+    "display_name": "Black Myth: Wukong",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "black-myth-wukong",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

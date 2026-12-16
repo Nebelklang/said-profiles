@@ -1,0 +1,88 @@
+{
+  "category": "dubbing_script_exchange",
+  "facts": {
+    "encoding": "utf-8",
+    "fields": {
+      "ars_content": [
+        "final target dialogue",
+        "speaker attribution",
+        "forced narratives"
+      ],
+      "ars_event": {
+        "forced_narrative": [
+          "tag",
+          "screen position"
+        ],
+        "indistinct_crowd_prefix": "WALLA",
+        "max_speakers": 1,
+        "source_for_screen_text": "NONE"
+      },
+      "container": "JSON",
+      "events.{id}": [
+        "start",
+        "end",
+        "characterId",
+        "characterIds",
+        "txt",
+        "transcriptionText",
+        "pivotText",
+        "dubAnnotations",
+        "onScreen",
+        "type"
+      ],
+      "events.{id}.type": [
+        "fn"
+      ],
+      "meta": [
+        "type",
+        "fps",
+        "lang",
+        "originalLanguage"
+      ],
+      "meta.type": [
+        "DUB_SCRIPT"
+      ],
+      "other_roots": [
+        "characters",
+        "loops",
+        "shotChanges"
+      ]
+    },
+    "syntax": "JSON",
+    "time_base": {
+      "ars_event_split_pause_s_approx": 2,
+      "delivery_reference": "Final video",
+      "observed_profile": "Netflix TTAL 1.1 converter",
+      "rate_examples": {
+        "FPS_2397": "24000/1001",
+        "FPS_2500": "25/1",
+        "FPS_2997": "30000/1001"
+      },
+      "rate_field": "meta.fps",
+      "unit": "Frames"
+    },
+    "timing_unit": "frames"
+  },
+  "file_extensions": [
+    ".ttal"
+  ],
+  "format_id": "netflix-ttal",
+  "name": "Netflix Timed Text Authoring Lineage (TTAL)",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://github.com/Netflix/ttal-dapt-conv",
+    "https://github.com/Netflix/ttal-dapt-conv/blob/main/ttal2dapt.js",
+    "https://netflixtechblog.com/introducing-netflix-timed-text-authoring-lineage-6fb57b72ad41",
+    "https://non-lethal-applications.com/knowledge-base/ADRMaster3/59_Exporting%20ADR%20Cues%20from%20ADR%20Master",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/4407306862611-As-Recorded-Dubbing-Script-Scope-of-Work",
+    "https://www.voiceq.com/support/technical-specifications",
+    "https://www.voiceq.com/support/voiceq-vsi",
+    "https://noblurway.com/en/products/mosaic-adaptation-en",
+    "https://raw.githubusercontent.com/Netflix/ttal-dapt-conv/main/ttal2dapt.js",
+    "https://www.voiceq.com/support/releases"
+  ],
+  "spec": {
+    "owner": "Netflix",
+    "url": "https://netflixtechblog.com/introducing-netflix-timed-text-authoring-lineage-6fb57b72ad41"
+  }
+}

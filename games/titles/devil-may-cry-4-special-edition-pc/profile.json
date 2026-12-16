@@ -1,0 +1,401 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container_family": "sngw",
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-329052",
+          "dmc4se-sngw-guide",
+          "steam-329050"
+        ],
+        "status": "inference"
+      },
+      "locales": {
+        "en": {
+          "paths": [
+            "nativeDX10/sound/demo/source/*.sngw"
+          ]
+        }
+      },
+      "note": "Cutscene audio candidates. Identify speech, music and mixed tracks by inspecting each stream."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "mt-arc",
+          "paths": [
+            "nativeDX10/rom_pc/gui/mm01_*.arc",
+            "nativeDX10/rom_pc/gui/bench_result_*.arc"
+          ],
+          "role": "localized UI archives"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-329052"
+        ],
+        "status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "confidence": "unknown",
+        "source_refs": [],
+        "status": "unverified"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-329050",
+        "depot-329052"
+      ],
+      "status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "nativeDX10/rom/demo/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "329050"
+      },
+      {
+        "source": "steam-resource-depot-id",
+        "value": "329052"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate Japanese resource depot 329064 contains Japanese-tagged cutscene audio. Worldwide Steam advertises English full audio. The regional runtime language menu remains unverified."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "depot-329064",
+          "steam-329050"
+        ],
+        "status": "source_supported"
+      },
+      "id": "steam-japan",
+      "resource_overrides": {
+        "audio_voice": {
+          "locale": "ja",
+          "path": "nativeDX10/sound/demo/source_jpn/*.sngw"
+        }
+      }
+    },
+    {
+      "build_identity": {
+        "required_relative_paths": null,
+        "structure_hashes": null
+      },
+      "differences": {
+        "note": "GOG lists a Windows release with its own packaging. The Steam path and tool profile requires validation before reuse on GOG. GOG international offers English full audio. A distinct Japanese SKU is listed by Capcom."
+      },
+      "distribution_drm_free": true,
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "gog-devil_may_cry_4_special_edition"
+        ],
+        "status": "source_supported"
+      },
+      "id": "gog-windows",
+      "locale_overrides": {
+        "subtitles": null,
+        "text": [
+          "en",
+          "de",
+          "es",
+          "fr",
+          "it",
+          "zh-Hans",
+          "zh-Hant",
+          "ja"
+        ],
+        "voice": [
+          "en"
+        ]
+      },
+      "platform": "pc-windows",
+      "store": "gog"
+    },
+    {
+      "differences": {
+        "note": "Capcom lists a distinct GOG Japanese SKU. The Steam Japanese layout has no verified GOG counterpart in this delivery."
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dmc4-capcom-gog-jp"
+        ],
+        "status": "source_supported"
+      },
+      "id": "gog-japan",
+      "store": "gog"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/329064/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/329050/?l=english&cc=us"
+      },
+      {
+        "url": "https://www.gog.com/en/game/devil_may_cry_4_special_edition"
+      },
+      {
+        "url": "https://store.captown.capcom.com/products/1384442806-jp"
+      },
+      {
+        "url": "https://steamdb.info/depot/329052/"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1xPbceu3WDY"
+      },
+      {
+        "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+      },
+      {
+        "url": "https://www.fluffyquack.com/"
+      },
+      {
+        "url": "https://www.capcom.co.jp/ir/english/news/pdf/e080911.pdf"
+      },
+      {
+        "url": "https://steamdb.info/depot/329051/"
+      }
+    ],
+    "status": "inference"
+  },
+  "inherits": [
+    "engine:mt-framework"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "dmc4se-sngw-guide"
+        ],
+        "status": "source_supported"
+      },
+      "id": "se-sngw-variant",
+      "severity": "medium",
+      "summary": "The author's SE notes report a different SNGW variant from the older PC release. Identify the actual stream codec before selecting an encoder."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "confidence": "unknown",
+      "source_refs": [],
+      "status": "unverified"
+    }
+  },
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-329050"
+      ],
+      "status": "source_supported"
+    },
+    "scope": "Steam PC base app",
+    "source_scope": "US-facing Steam listing unless scoped by an edition or an additional voice-options record.",
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fluffy-re-guide",
+        "fluffy-tools"
+      ],
+      "status": "source_supported"
+    },
+    "requires_repack": true,
+    "strategy": "title_compatible_arc_override_via_fluffy_manager"
+  },
+  "profile_id": "devil-may-cry-4-special-edition-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "source": "ANTWORT.md#verification",
+          "status": "unverified"
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "capcom-mt",
+      "url": "https://www.capcom.co.jp/ir/english/news/pdf/e080911.pdf"
+    },
+    {
+      "id": "depot-329051",
+      "url": "https://steamdb.info/depot/329051/"
+    },
+    {
+      "id": "depot-329052",
+      "url": "https://steamdb.info/depot/329052/"
+    },
+    {
+      "id": "depot-329064",
+      "url": "https://steamdb.info/depot/329064/"
+    },
+    {
+      "id": "dmc4-capcom-gog-jp",
+      "url": "https://store.captown.capcom.com/products/1384442806-jp"
+    },
+    {
+      "id": "dmc4se-sngw-guide",
+      "url": "https://www.youtube.com/watch?v=1xPbceu3WDY"
+    },
+    {
+      "id": "fluffy-re-guide",
+      "url": "https://www.nexusmods.com/residentevil22019/mods/119?tab=docs"
+    },
+    {
+      "id": "fluffy-tools",
+      "url": "https://www.fluffyquack.com/"
+    },
+    {
+      "id": "gog-devil_may_cry_4_special_edition",
+      "url": "https://www.gog.com/en/game/devil_may_cry_4_special_edition"
+    },
+    {
+      "id": "steam-329050",
+      "url": "https://store.steampowered.com/app/329050/?l=english&cc=us"
+    }
+  ],
+  "title": {
+    "display_name": "Devil May Cry 4 Special Edition",
+    "game_id": "devil-may-cry-4-special-edition",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

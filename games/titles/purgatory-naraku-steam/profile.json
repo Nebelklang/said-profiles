@@ -1,0 +1,262 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "additional_sources": [
+          "purgatory-store"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "purgatory-depot"
+      },
+      "note": "The file listing exposes .ogg_ suffixes in audio/bgm/. Steam does not mark full audio for these locales. Speech scope and storage remain unknown."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "additional_sources": [
+          "purgatory-store"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "purgatory-depot"
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "purgatory-store"
+      },
+      "note": "Steam lists subtitle support for en, ja, zh-Hans and zh-Hant. Physical subtitle asset form remains open."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "rpg-maker-mz-json",
+          "paths": [
+            "data/System.json",
+            "data/MapInfos.json",
+            "data/Map<NNN>.json"
+          ]
+        },
+        {
+          "format": "javascript-plugin",
+          "paths": [
+            "js/plugins/ConvertI18NTexts.js",
+            "js/plugins/DisplayI18NTexts.js"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "evidence": "source_backed",
+        "source": "purgatory-depot"
+      },
+      "note": "Plugin filenames identify localization candidates. Dictionary layout, keys and runtime mapping remain open."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "additional_sources": [
+          "purgatory-store"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "purgatory-depot"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "community_reported",
+      "evidence": "source_backed",
+      "source": "purgatory-depot"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "index.html",
+      "data/System.json",
+      "js/rmmz_core.js",
+      "js/rmmz_managers.js"
+    ],
+    "size_patterns": [
+      {
+        "approximate_display_size": "639 B",
+        "path": "index.html"
+      },
+      {
+        "approximate_display_size": "22.65 KiB",
+        "path": "data/System.json"
+      },
+      {
+        "approximate_display_size": "170.96 KiB",
+        "path": "js/rmmz_core.js"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "additional_sources": [
+        "mz-bundle",
+        "purgatory-depot"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "purgatory-store"
+    },
+    "runtime": "mz-nwjs-windows",
+    "variant": "mz"
+  },
+  "evidence": {
+    "additional_sources": [
+      "mz-bundle",
+      "purgatory-depot"
+    ],
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "source": "purgatory-store"
+  },
+  "inherits": [
+    "engine:rpg-maker"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "additional_sources": [
+          "mz-messages"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "purgatory-depot"
+      },
+      "id": "i18n-layer",
+      "severity": "high",
+      "summary": "The title ships localization-oriented plugins and core MZ database files."
+    },
+    {
+      "evidence": {
+        "additional_sources": [
+          "mz-assets"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "purgatory-depot"
+      },
+      "id": "audio-role",
+      "severity": "medium",
+      "summary": "Wrapped BGM paths do not identify voice assets."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "additional_sources": [
+        "purgatory-depot"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "purgatory-store"
+    },
+    "note": "Advertised interface locales are en, ja, zh-Hans and zh-Hant. Localization-oriented plugins are listed. Selector and fallback remain open."
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "note": "Wrapped audio is suggested by the deployed .ogg_ names and documented MZ encryption option. Runtime enforcement has not been checked."
+    },
+    "evidence": {
+      "additional_sources": [
+        "mz-plugins"
+      ],
+      "confidence": "unknown",
+      "evidence": "unverified",
+      "source": "purgatory-depot"
+    }
+  },
+  "profile_id": "purgatory-naraku-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "additional_sources": [
+          "mz-output"
+        ],
+        "evidence": "unverified",
+        "source": "purgatory-depot",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "additional_sources": [
+          "mz-output"
+        ],
+        "evidence": "unverified",
+        "source": "purgatory-depot",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "additional_sources": [
+          "mz-output"
+        ],
+        "evidence": "unverified",
+        "source": "purgatory-depot",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "additional_sources": [
+          "mz-output"
+        ],
+        "evidence": "unverified",
+        "source": "purgatory-depot",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "additional_sources": [
+          "mz-output"
+        ],
+        "evidence": "unverified",
+        "source": "purgatory-depot",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mz-assets",
+      "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_11_01.html"
+    },
+    {
+      "id": "mz-bundle",
+      "url": "https://store.steampowered.com/bundle/65493/RPGMZ/?l=english"
+    },
+    {
+      "id": "mz-messages",
+      "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_10_01.html"
+    },
+    {
+      "id": "mz-output",
+      "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_11_03.html"
+    },
+    {
+      "id": "mz-plugins",
+      "url": "https://rpgmakerofficial.com/product/MZ_help-en/01_11_05.html"
+    },
+    {
+      "id": "purgatory-depot",
+      "url": "https://steamdb.info/depot/2851771/"
+    },
+    {
+      "id": "purgatory-store",
+      "url": "https://store.steampowered.com/app/2851770/Purgatory__NARAKU/"
+    },
+    {
+      "id": "unverified",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    }
+  ],
+  "title": {
+    "display_name": "Purgatory -NARAKU-",
+    "distribution": "steam",
+    "edition": "Steam Windows release",
+    "game_id": "purgatory-naraku",
+    "platform": "pc-windows"
+  }
+}

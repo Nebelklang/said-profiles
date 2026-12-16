@@ -1,0 +1,160 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "mycroft-pride-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1581938",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mycroft-pride-steam-1581938",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mycroft-pride"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1581938/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mycroft-pride-steam-1581938",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mycroft-pride-fact-family",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mycroft-pride"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581938/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "family",
+        "type": "term"
+      },
+      "text_en": "Mycroft entrusts his younger brother with cases affecting national security."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mycroft-pride-fact-letter",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mycroft-pride"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581938/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "letter",
+        "type": "term"
+      },
+      "text_en": "Mycroft’s letter arrives outside the family manor."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mycroft-pride-fact-prerequisite",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mycroft-pride"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581938/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "prerequisite",
+        "type": "term"
+      },
+      "text_en": "The letter requires both the second main case and a side investigation."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mycroft-pride",
+    "level": "work",
+    "parents": [
+      "mycroft-pride-setting",
+      "mycroft-pride-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1581938/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mycroft-pride-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mycroft-pride-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1581938/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sherlock Holmes Chapter One - Mycroft’s Pride (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "holmes-chapter-one",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "mycroft-pride",
+    "lines": [
+      "mycroft-pride-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1581938/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1581938/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sherlock Holmes Chapter One - Mycroft’s Pride",
+    "work_type": "story_expansion",
+    "year": 2022
+  }
+}

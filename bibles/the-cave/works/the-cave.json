@@ -1,0 +1,138 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "the-cave-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "221810",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-the-cave-steam-221810",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "the-cave"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/221810/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-the-cave-steam-221810",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-cave-fact-party",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-cave"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/the-cave/btbwbgkpks97"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "party",
+        "type": "term"
+      },
+      "text_en": "The party consists of three out of seven adventurers with individual histories."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-cave-fact-park",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-cave"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/the-cave/btbwbgkpks97"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "park",
+        "type": "term"
+      },
+      "text_en": "The cave contains both an amusement park and a medieval castle."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "the-cave",
+    "level": "work",
+    "parents": [
+      "the-cave-setting",
+      "the-cave-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/221810/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "the-cave-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "the-cave-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/221810/"
+        },
+        "status": "confirmed",
+        "title_en": "The Cave (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "the-cave"
+    ],
+    "id": "the-cave",
+    "lines": [
+      "the-cave-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/221810/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/221810/"
+    },
+    "status": "confirmed",
+    "title_en": "The Cave",
+    "year": 2013
+  }
+}

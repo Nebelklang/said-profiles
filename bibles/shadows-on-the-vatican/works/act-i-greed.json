@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "act-i-greed-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "286360",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-act-i-greed-steam-286360",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "act-i-greed"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/286360/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-act-i-greed-steam-286360",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-i-greed-fact-professions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "act-i-greed"
+        ]
+      },
+      "source": {
+        "url": "https://www.shadowsonthevatican.com/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "professions",
+        "type": "term"
+      },
+      "text_en": "James Murphy is a former priest who works as a doctor in Chicago."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-i-greed-fact-call",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "act-i-greed"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/286360?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "call",
+        "type": "term"
+      },
+      "text_en": "Cristoforo contacts his friend James during a visit to Rome."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "act-i-greed-fact-link",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "act-i-greed"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/286360/?l=italian"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "link",
+        "type": "term"
+      },
+      "text_en": "The case recalls a traumatic episode from the past of James."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "act-i-greed",
+    "level": "work",
+    "parents": [
+      "act-i-greed-setting",
+      "act-i-greed-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/286360/?l=italian"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "act-i-greed-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "act-i-greed-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/286360/"
+        },
+        "status": "confirmed",
+        "title_en": "Shadows on the Vatican - Act I: Greed (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "shadows-on-the-vatican"
+    ],
+    "id": "act-i-greed",
+    "lines": [
+      "act-i-greed-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "it"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/286360/?l=italian"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/286360/?l=italian"
+    },
+    "status": "confirmed",
+    "title_en": "Shadows on the Vatican - Act I: Greed",
+    "year": 2014
+  }
+}

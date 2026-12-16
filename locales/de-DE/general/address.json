@@ -1,0 +1,264 @@
+{
+  "category": "address",
+  "entries": [
+    {
+      "automatic_switch": false,
+      "conditions": "Use for a singular addressee when the relationship state licenses informal address.",
+      "evidence": "source_backed",
+      "id": "de-address-du-singular",
+      "register": [
+        "informal",
+        "spoken"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6855"
+      },
+      "spellings": [
+        "du"
+      ],
+      "standard": "du"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Resolve whether the addressee is a group before choosing this form.",
+      "evidence": "source_backed",
+      "id": "de-address-ihr-plural",
+      "register": [
+        "informal",
+        "spoken"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6855"
+      },
+      "spellings": [
+        "ihr"
+      ],
+      "standard": "ihr"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Keep addressee number in metadata even though the pronoun does not distinguish it.",
+      "evidence": "source_backed",
+      "id": "de-address-sie-polite",
+      "register": [
+        "polite",
+        "spoken"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/terminologie/949"
+      },
+      "spellings": [
+        "Sie"
+      ],
+      "standard": "Sie"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Treat given-name choice and pronoun choice as separate decisions in the relationship record.",
+      "evidence": "inference",
+      "id": "de-address-firstname-du",
+      "register": [
+        "informal",
+        "spoken"
+      ],
+      "source": {
+        "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds4.html"
+      },
+      "spellings": [
+        "du"
+      ],
+      "standard": "du"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Retain the selected address title and surname when the source scene establishes them.",
+      "evidence": "source_backed",
+      "id": "de-address-title-surname-sie",
+      "register": [
+        "polite",
+        "spoken"
+      ],
+      "source": {
+        "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds4.html"
+      },
+      "spellings": [
+        "Sie"
+      ],
+      "standard": "Sie"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Keep this combination if the project explicitly chooses it; do not normalize it automatically to informal address.",
+      "evidence": "source_backed",
+      "id": "de-address-firstname-sie",
+      "register": [
+        "polite",
+        "spoken",
+        "mixed_address"
+      ],
+      "source": {
+        "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds4.html"
+      },
+      "spellings": [
+        "Sie"
+      ],
+      "standard": "Sie"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Use the surname-pronoun pairing consistently when an existing character or workplace convention establishes it.",
+      "evidence": "source_backed",
+      "id": "de-address-surname-du",
+      "register": [
+        "informal",
+        "spoken",
+        "mixed_address"
+      ],
+      "source": {
+        "url": "https://www.goethe.de/de/spr/ueb/daa/all/ds0/ds4.html"
+      },
+      "spellings": [
+        "du"
+      ],
+      "standard": "du"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Use only with deliberate context; do not merge it with bare-surname informal address.",
+      "evidence": "source_backed",
+      "id": "de-address-title-surname-du",
+      "register": [
+        "informal",
+        "spoken",
+        "mixed_address"
+      ],
+      "source": {
+        "url": "https://www.atlas-alltagssprache.de/r8-f6c-d-e-2/"
+      },
+      "spellings": [
+        "du"
+      ],
+      "standard": "du"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Record the offer, acceptance, participants and effective scene; change only the affected directed relationship.",
+      "evidence": "inference",
+      "id": "de-address-switch-to-du",
+      "register": [
+        "informal",
+        "spoken",
+        "relationship_transition"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/terminologie/949"
+      },
+      "spellings": [
+        "du"
+      ],
+      "standard": "du",
+      "transition": {
+        "evidence": "inference",
+        "from": "Sie",
+        "to": "du",
+        "trigger": "Explicitly authored invitation and uptake"
+      }
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Require a narrative reason or explicit request and retain the prior state for continuity checks.",
+      "evidence": "inference",
+      "id": "de-address-switch-to-sie",
+      "register": [
+        "polite",
+        "spoken",
+        "relationship_transition"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/terminologie/949"
+      },
+      "spellings": [
+        "Sie"
+      ],
+      "standard": "Sie",
+      "transition": {
+        "evidence": "inference",
+        "from": "du",
+        "to": "Sie",
+        "trigger": "Explicitly authored request to restore polite address"
+      }
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Store the intended group and its relationship context. If these are unknown, leave the address decision unresolved.",
+      "evidence": "inference",
+      "id": "de-address-mixed-addressee-group",
+      "register": [
+        "context_dependent",
+        "spoken"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6855"
+      },
+      "spellings": [
+        "Sie"
+      ],
+      "standard": "Sie"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Use a documented period or established fictional register; define agreement and addressee number per work.",
+      "evidence": "source_backed",
+      "id": "de-address-historical-ihr",
+      "register": [
+        "historical",
+        "stylized"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/kontrastive-grammatik/3673"
+      },
+      "spellings": [
+        "Ihr"
+      ],
+      "standard": "Ihr"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Treat as a separate historical convention; leave period, hierarchy and exact distribution unresolved without work-specific evidence.",
+      "evidence": "source_backed",
+      "id": "de-address-historical-third-person",
+      "register": [
+        "historical",
+        "stylized"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/kontrastive-grammatik/3673"
+      },
+      "spellings": [
+        "Er"
+      ],
+      "standard": "Er"
+    },
+    {
+      "automatic_switch": false,
+      "conditions": "Apply the selected address state to possessives and case forms as well as subject pronouns; keep subtitle and synthesis text aligned.",
+      "evidence": "source_backed",
+      "id": "de-address-possessive-and-capitalization",
+      "register": [
+        "polite",
+        "spoken",
+        "orthography"
+      ],
+      "source": {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6197"
+      },
+      "spellings": [
+        "Ihr"
+      ],
+      "standard": "Ihr"
+    }
+  ],
+  "locale": "de-DE",
+  "schema": "said.locale.register.v1",
+  "variant": "general"
+}

@@ -1,0 +1,373 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "ACB cue and AWB entry where paired",
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "p5Dep",
+          "p5Voice",
+          "p5Files"
+        ]
+      },
+      "locales": {
+        "en": {
+          "codec": "CRI ADX",
+          "container": "CRI CPK with ACB/AWB",
+          "paths": [
+            "CPK/SOUND_E.CPK"
+          ]
+        },
+        "ja": {
+          "codec": "CRI ADX",
+          "container": "CRI CPK with ACB/AWB",
+          "paths": [
+            "CPK/SOUND_J.CPK"
+          ]
+        }
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "BMD message resources",
+          "note": "Applies to event dialogue resources. Movie subtitle asset paths remain unconfirmed."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "p5Files",
+          "p5Editing"
+        ]
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "BMD message and BF flow assets in CPK",
+          "locale_archive_examples": [
+            "CPK/EN.CPK"
+          ],
+          "paths": [
+            "CPK/BASE.CPK"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "p5Files",
+          "p5Editing",
+          "p5Dep"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "format": "CRI USM in CPK",
+          "paths": [
+            "CPK/MOVIE_JE.CPK"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "p5Dep",
+          "p5Movie",
+          "p5Cut"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-p5",
+        "p5Dep",
+        "launch-p5"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "P5R.exe",
+      "CPK/BASE.CPK",
+      "CPK/MOVIE_JE.CPK",
+      "CPK/SOUND_E.CPK",
+      "CPK/SOUND_J.CPK"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1687950"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "p5Files",
+        "p5Mods"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1687950/?l=english"
+      },
+      {
+        "url": "https://docs.shrinefox.com/getting-started/persona-5-royal-pc-mod-support"
+      },
+      {
+        "url": "https://github.com/Sewer56/p5rpc.modloader"
+      },
+      {
+        "url": "https://personamodding.com/p5r/getting-started/making-mods/replacing-files/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1687951/"
+      },
+      {
+        "url": "https://animatedswine37.github.io/persona-modding-docs/docs/audio/audio-replacement/"
+      },
+      {
+        "url": "https://github.com/kaimeng114514/P5R-CUTSCENE-REPLACEMENT-TOOL"
+      },
+      {
+        "url": "https://shrinefox.com/blog/2025/10/16/p5r-modding-guide-2025-7-anime-cutscenes-usm/"
+      },
+      {
+        "url": "https://steamdb.info/app/1687950/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:cri-adx2",
+    "middleware:cri-usm"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "p5Files",
+          "p5Editing"
+        ]
+      },
+      "id": "royal-archive-priority",
+      "severity": "medium",
+      "summary": "Common and localized resources can shadow each other. Persona Essentials resolves overrides through its own file layout."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-p5"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "encrypted": true,
+      "scope": "documented PC ADX audio"
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "p5Mods",
+        "p5Files"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "Reloaded-II Persona Essentials file override and format-specific merges"
+  },
+  "profile_id": "persona-5-royal-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-p5",
+      "url": "https://steamdb.info/app/1687950/config/"
+    },
+    {
+      "id": "p5Cut",
+      "url": "https://shrinefox.com/blog/2025/10/16/p5r-modding-guide-2025-7-anime-cutscenes-usm/"
+    },
+    {
+      "id": "p5Dep",
+      "url": "https://steamdb.info/depot/1687951/"
+    },
+    {
+      "id": "p5Editing",
+      "url": "https://personamodding.com/p5r/getting-started/making-mods/replacing-files/"
+    },
+    {
+      "id": "p5Files",
+      "url": "https://docs.shrinefox.com/getting-started/persona-5-royal-pc-mod-support"
+    },
+    {
+      "id": "p5Mods",
+      "url": "https://github.com/Sewer56/p5rpc.modloader"
+    },
+    {
+      "id": "p5Movie",
+      "url": "https://github.com/kaimeng114514/P5R-CUTSCENE-REPLACEMENT-TOOL"
+    },
+    {
+      "id": "p5Voice",
+      "url": "https://animatedswine37.github.io/persona-modding-docs/docs/audio/audio-replacement/"
+    },
+    {
+      "id": "steam-p5",
+      "url": "https://store.steampowered.com/app/1687950/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Persona 5 Royal",
+    "game_id": "persona-5-royal",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

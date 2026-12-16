@@ -1,0 +1,144 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "en": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "refs": [
+              "depot-234711"
+            ]
+          },
+          "format": "ttarch",
+          "paths": [
+            "Pack/default/3_cpoker2_pc_voice.ttarch"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-234711"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "Pack/default/1_cpoker2_pc_anichore.ttarch"
+      ]
+    },
+    "text": {
+      "evidence": {
+        "classification": "inference",
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-234711"
+        ]
+      },
+      "format": "ttarch",
+      "paths": [
+        "Pack/default/2_cpoker2_pc_data.ttarch"
+      ]
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "PokerNight2.exe"
+    ],
+    "version_markers": [
+      {
+        "evidence": "steamdb-234710",
+        "source": "steam-app",
+        "value": "234710"
+      },
+      {
+        "evidence": "depot-234711",
+        "source": "steam-windows-depot",
+        "value": "234711"
+      },
+      {
+        "evidence": "depot-234711",
+        "source": "steam-build",
+        "value": "66417"
+      },
+      {
+        "depot_id": 234711,
+        "evidence": "depot-234711",
+        "source": "steam-depot-manifest",
+        "value": "606659319083740705"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "identity": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-234710",
+        "depot-234711"
+      ]
+    },
+    "middleware": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "depots-234710"
+      ]
+    },
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "depot-234711",
+        "url": "https://steamdb.info/depot/234711/"
+      },
+      {
+        "ref": "depots-234710",
+        "url": "https://steamdb.info/app/234710/depots/"
+      },
+      {
+        "ref": "steamdb-234710",
+        "url": "https://steamdb.info/app/234710/info/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:telltale-tool",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "steamdb-234710"
+      ]
+    },
+    "german": "unavailable",
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "profile_id": "poker-night-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Poker Night 2",
+    "game_id": "poker-night-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

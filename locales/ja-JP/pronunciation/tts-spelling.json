@@ -1,0 +1,233 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "tts": "ファイナルファンタジーセブン",
+            "written": "FINAL FANTASY Ⅶ"
+          }
+        ],
+        "operation": "resolve_title_before_component_tokens",
+        "when": "exact_catalogued_title_or_hardware"
+      },
+      "id": "ja-tts-protected-name-first",
+      "source": {
+        "url": "https://www.jp.square-enix.com/company/ja/news/pdf/6feb017b87eeb89efea2e20c65d29610.pdf#page=2"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "game health",
+            "tts": "エイチピー",
+            "written": "HP"
+          },
+          {
+            "context": "device connector",
+            "tts": "ユーエスビー",
+            "written": "USB"
+          }
+        ],
+        "operation": "emit_selected_acronym_spoken",
+        "when": "matching_case_and_semantic_scope"
+      },
+      "id": "ja-tts-scoped-acronym",
+      "source": {
+        "url": "https://rikkyo.repo.nii.ac.jp/record/21189/files/AA1155176X_20_07.pdf#page=2"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "German artificial intelligence abbreviation",
+            "tts": "ジンコーチノー",
+            "written": "KI"
+          }
+        ],
+        "operation": "resolve_source_meaning_then_emit_localized_term",
+        "when": "german_ai_only"
+      },
+      "id": "ja-tts-foreign-source-acronym",
+      "source": {
+        "url": "https://www.duden.de/rechtschreibung/KI"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "unspecified",
+            "written": "HP"
+          },
+          {
+            "context": "unspecified",
+            "written": "3:1"
+          }
+        ],
+        "operation": "hold_for_review",
+        "when": "meaning_or_reading_unresolved"
+      },
+      "id": "ja-tts-ambiguous-token",
+      "source": {
+        "url": "https://rikkyo.repo.nii.ac.jp/record/21189/files/AA1155176X_20_07.pdf#page=2"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "tts": "キャッシュ",
+            "written": "cache"
+          },
+          {
+            "tts": "ゲームスコア",
+            "written": "game score"
+          }
+        ],
+        "operation": "emit_kana_preserving_mora_length_gemination_and_small_kana",
+        "when": "japanese_integrated_loan_or_localized_brand"
+      },
+      "id": "ja-tts-integrated-kana",
+      "source": {
+        "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/honbun06.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "tts": "プレイステーションヴィータ",
+            "written": "PlayStation Vita"
+          }
+        ],
+        "operation": "preserve_attested_kana_variant",
+        "when": "catalogued_extended_kana"
+      },
+      "id": "ja-tts-rare-loan-kana",
+      "source": {
+        "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/honbun05.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "language": "en-US",
+            "tts": "resume",
+            "written": "resume"
+          }
+        ],
+        "operation": "preserve_english_spelling_in_english_speech_span",
+        "when": "confirmed_english_code_switch"
+      },
+      "id": "ja-tts-english-retention",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3.md#switch-language-mid-line-experimental"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "tts": "ユーエスビー",
+            "written": "ＵＳＢ"
+          }
+        ],
+        "operation": "normalize_width_for_lookup_only",
+        "when": "confirmed_exact_latin_token_or_numeric_context"
+      },
+      "id": "ja-tts-width-fold",
+      "source": {
+        "url": "https://e-words.jp/p/r-pronounce.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "context": "match score",
+            "tts": "さんたい いち",
+            "written": "3:1"
+          },
+          {
+            "context": "version",
+            "tts": "いちてんゼロてんに",
+            "written": "1.0.2"
+          }
+        ],
+        "operation": "resolve_numeral_context_then_symbol_role",
+        "when": "recognized_number_or_symbol_semantics"
+      },
+      "id": "ja-tts-structured-spans",
+      "source": {
+        "url": "https://semver.org/lang/ja/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "tagged": "<|phoneme_start|>ha0shi1ga1<|phoneme_end|>光る。",
+            "written": "端が光る。"
+          }
+        ],
+        "operation": "append_pitch_digit_after_vowel_bearing_mora_or_N",
+        "when": "selected_japanese_word_or_short_phrase"
+      },
+      "id": "ja-tts-drama3-pitch",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/japanese.md"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "normalized": "パーセント",
+            "written": "％"
+          }
+        ],
+        "operation": "resolve_symbol_before_openjtalk_conversion",
+        "when": "symbol_with_spoken_word_inside_phoneme_span"
+      },
+      "id": "ja-tts-drama3-symbol-preprocess",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/japanese.md"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "tts": "エヌピーシー",
+            "written": "NPC"
+          }
+        ],
+        "operation": "retain_resolved_kana_and_queue_pitch_review",
+        "when": "unresolved_accent_or_phoneme_sequence"
+      },
+      "id": "ja-tts-drama3-missing-payload",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/japanese.md"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "ja-JP",
+  "schema": "said.locale.pronunciation.v1"
+}

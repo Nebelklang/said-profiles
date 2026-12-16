@@ -1,0 +1,350 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "refs": [
+          "depot-201819",
+          "depot-201821",
+          "depot-201820",
+          "depot-201822",
+          "depot-201823"
+        ],
+        "review_status": "source_supported"
+      },
+      "finding_refs": [
+        "wolf-id5-voice"
+      ],
+      "locale_depots": {
+        "en-US": 201819,
+        "es-ES": 201821,
+        "fr-FR": 201820,
+        "it-IT": 201822,
+        "ja-JP": 201823
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "lang",
+          "internal_paths_observed": [
+            "strings/english.lang"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "refs": [
+          "wolf-tno-lang"
+        ],
+        "review_status": "source_supported"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bik",
+          "paths": [
+            "base/bink/ingame/**/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "refs": [
+          "depot-201815"
+        ],
+        "review_status": "source_supported"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-201810",
+        "depot-201811",
+        "depot-201812"
+      ],
+      "review_status": "source_supported"
+    },
+    "finding_refs": [
+      "wolf-id5-resource-layout"
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "WolfNewOrder_x64.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 201810
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "audio_voice": {
+          "finding_refs": [
+            "wolf-id5-voice"
+          ],
+          "locale_depots": {
+            "de-DE": 288577
+          }
+        },
+        "build_identity": {
+          "version_markers": [
+            {
+              "source": "steam_app_id",
+              "value": 288570
+            }
+          ]
+        },
+        "locales": {
+          "subtitles": [
+            "de-DE"
+          ],
+          "text": [
+            "de-DE"
+          ],
+          "voice": [
+            "de-DE"
+          ]
+        }
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "app-288570",
+          "depot-288577",
+          "wolf-epic-de"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "steam-german"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "refs": [
+        "wolf-id5"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "id-tech-5"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-201810",
+        "url": "https://steamdb.info/app/201810/depots/"
+      },
+      {
+        "ref": "app-288570",
+        "url": "https://steamdb.info/app/288570/depots/"
+      },
+      {
+        "ref": "depot-201811",
+        "url": "https://steamdb.info/depot/201811/"
+      },
+      {
+        "ref": "depot-201812",
+        "url": "https://steamdb.info/depot/201812/"
+      },
+      {
+        "ref": "depot-201815",
+        "url": "https://steamdb.info/depot/201815/apps/"
+      },
+      {
+        "ref": "depot-201819",
+        "url": "https://steamdb.info/depot/201819/"
+      },
+      {
+        "ref": "depot-201820",
+        "url": "https://steamdb.info/depot/201820/"
+      },
+      {
+        "ref": "depot-201821",
+        "url": "https://steamdb.info/depot/201821/"
+      },
+      {
+        "ref": "depot-201822",
+        "url": "https://steamdb.info/depot/201822/"
+      },
+      {
+        "ref": "depot-201823",
+        "url": "https://steamdb.info/depot/201823/"
+      },
+      {
+        "ref": "depot-288577",
+        "url": "https://steamdb.info/depot/288577/"
+      },
+      {
+        "ref": "tno-pcgw",
+        "url": "https://www.pcgamingwiki.com/wiki/Wolfenstein%3A_The_New_Order"
+      },
+      {
+        "ref": "wolf-epic-de",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/57732/~/how-do-i-play-the-international-version-of-wolfenstein%3A-the-new-order-or"
+      },
+      {
+        "ref": "wolf-id5",
+        "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_5"
+      },
+      {
+        "ref": "wolf-tno-lang",
+        "url": "https://forum.donanimhaber.com/wolfenstein-the-new-order-2014-ana-konu--74874169-20"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:id-tech",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "wolf-epic-de",
+          "tno-pcgw"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "mixed-language-dialogue",
+      "summary": "Worldwide contains spoken German within original dialogue. German full dub belongs to the separate German edition."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-201810"
+      ],
+      "review_status": "source_supported"
+    },
+    "subtitle_scope": "steam_store_flags",
+    "subtitles": [
+      "pl-PL",
+      "ru-RU"
+    ],
+    "switching": {
+      "finding_refs": [
+        "wolf-id5-language-launch"
+      ]
+    },
+    "text": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pl-PL",
+      "ru-RU"
+    ],
+    "voice": [
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP"
+    ]
+  },
+  "profile_id": "wolfenstein-the-new-order-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-201810",
+      "url": "https://steamdb.info/app/201810/depots/"
+    },
+    {
+      "id": "app-288570",
+      "url": "https://steamdb.info/app/288570/depots/"
+    },
+    {
+      "id": "depot-201811",
+      "url": "https://steamdb.info/depot/201811/"
+    },
+    {
+      "id": "depot-201812",
+      "url": "https://steamdb.info/depot/201812/"
+    },
+    {
+      "id": "depot-201815",
+      "url": "https://steamdb.info/depot/201815/apps/"
+    },
+    {
+      "id": "depot-201819",
+      "url": "https://steamdb.info/depot/201819/"
+    },
+    {
+      "id": "depot-201820",
+      "url": "https://steamdb.info/depot/201820/"
+    },
+    {
+      "id": "depot-201821",
+      "url": "https://steamdb.info/depot/201821/"
+    },
+    {
+      "id": "depot-201822",
+      "url": "https://steamdb.info/depot/201822/"
+    },
+    {
+      "id": "depot-201823",
+      "url": "https://steamdb.info/depot/201823/"
+    },
+    {
+      "id": "depot-288577",
+      "url": "https://steamdb.info/depot/288577/"
+    },
+    {
+      "id": "tno-pcgw",
+      "url": "https://www.pcgamingwiki.com/wiki/Wolfenstein%3A_The_New_Order"
+    },
+    {
+      "id": "wolf-epic-de",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/57732/~/how-do-i-play-the-international-version-of-wolfenstein%3A-the-new-order-or"
+    },
+    {
+      "id": "wolf-id5",
+      "url": "https://www.pcgamingwiki.com/wiki/Engine%3AId_Tech_5"
+    },
+    {
+      "id": "wolf-tno-lang",
+      "url": "https://forum.donanimhaber.com/wolfenstein-the-new-order-2014-ana-konu--74874169-20"
+    }
+  ],
+  "title": {
+    "display_name": "Wolfenstein: The New Order",
+    "game_id": "wolfenstein-the-new-order",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

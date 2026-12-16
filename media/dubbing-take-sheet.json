@@ -1,0 +1,68 @@
+{
+  "category": "dubbing_script_workflow",
+  "facts": {
+    "rules": [
+      {
+        "evidence": "inference",
+        "id": "sheet08",
+        "sources": [
+          "https://non-lethal-applications.com/knowledge-base/ADRMaster3/59_Exporting%20ADR%20Cues%20from%20ADR%20Master",
+          "https://non-lethal-applications.com/knowledge-base/ADRMaster3/60_ADR%20Recording%20with%20ADR%20Master%20and%20Pro%20Tools"
+        ],
+        "value": [
+          "project_id",
+          "picture_version",
+          "language",
+          "cue_id",
+          "character_id",
+          "take_id"
+        ]
+      },
+      {
+        "evidence": "inference",
+        "id": "sheet09",
+        "sources": [
+          "https://non-lethal-applications.com/knowledge-base/ADRMaster3/60_ADR%20Recording%20with%20ADR%20Master%20and%20Pro%20Tools"
+        ],
+        "value": [
+          "frame_rate_numerator",
+          "frame_rate_denominator",
+          "drop_frame",
+          "origin",
+          "in",
+          "out"
+        ]
+      },
+      {
+        "evidence": "inference",
+        "id": "sheet10",
+        "sources": [
+          "https://non-lethal-applications.com/knowledge-base/ADRMaster3/60_ADR%20Recording%20with%20ADR%20Master%20and%20Pro%20Tools"
+        ],
+        "value": [
+          "asset_path",
+          "selected_take_id",
+          "alternate_take_ids",
+          "recording_status",
+          "revision"
+        ]
+      }
+    ],
+    "timing": "receiver_timecode"
+  },
+  "file_extensions": [
+    ".csv",
+    ".xlsx",
+    ".docx",
+    ".pdf",
+    ".ttal"
+  ],
+  "format_id": "dubbing-take-sheet",
+  "name": "Dubbing scripts, cue sheets and take records",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://non-lethal-applications.com/knowledge-base/ADRMaster3/59_Exporting%20ADR%20Cues%20from%20ADR%20Master",
+    "https://non-lethal-applications.com/knowledge-base/ADRMaster3/60_ADR%20Recording%20with%20ADR%20Master%20and%20Pro%20Tools",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/4407306862611-As-Recorded-Dubbing-Script-Scope-of-Work"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dare-devils-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "971760",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dare-devils-steam-971760",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dare-devils"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/971760/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dare-devils-steam-971760",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dare-devils-fact-contest",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dare-devils"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/971760/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "contest",
+        "type": "term"
+      },
+      "text_en": "Rico competes against rival gangs across three vehicle challenges."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dare-devils",
+    "level": "work",
+    "parents": [
+      "dare-devils-setting",
+      "dare-devils-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/971760/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dare-devils-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dare-devils-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/971760/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Just Cause 4: Dare Devils of Destruction (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "just-cause-4",
+    "franchises": [
+      "just-cause"
+    ],
+    "id": "dare-devils",
+    "lines": [
+      "dare-devils-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/971760/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/971760/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Just Cause 4: Dare Devils of Destruction",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

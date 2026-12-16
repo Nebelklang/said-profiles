@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "uk"
+        ],
+        "namespace": "locale_or_language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/robinhad/wav2vec2-xls-r-300m-uk"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Common Voice test",
+        "metric": "wer_pct",
+        "values": {
+          "uk": 12.22
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://huggingface.co/robinhad/wav2vec2-xls-r-300m-uk"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "wav2vec2-xlsr-uk",
+  "schema": "said.model.registry.v1"
+}

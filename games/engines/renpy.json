@@ -1,0 +1,378 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "Explicit voice resource path or automatic dialogue identifier substituted into config.auto_voice. config.voice_filename_format can add a path prefix.",
+      "containers": [
+        {
+          "codecs": [
+            "Vorbis",
+            "Opus",
+            "MP3",
+            "signed PCM16 in WAV"
+          ],
+          "format": "loose-or-rpa-member",
+          "note": "Illustrative paths. Localized resource paths can mirror the source path under the language root. The voice root is title-configured.",
+          "paths": [
+            "game/audio/",
+            "game/tl/<language>/",
+            "game/*.rpa"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "ren-audio",
+          "ren-translation",
+          "ren-loader"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "ren-voice"
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "additional_sources": [
+          "ren-movie"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "ren-voice"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "renpy-dialogue-rendering",
+          "paths": [
+            "game/**/*.rpy",
+            "game/**/*.rpyc",
+            "game/*.rpa"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "ren-script"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "ren-translation"
+      },
+      "note": "Dialogue and its translation are rendered by the script. Separate timed subtitle tracks are project-dependent."
+    },
+    "text": {
+      "addressing": "Dialogue translation identifier for dialogue blocks. Source string for string translations. RPA entries use engine-relative resource names.",
+      "containers": [
+        {
+          "encoding": "UTF-8",
+          "format": "rpy-source",
+          "paths": [
+            "game/**/*.rpy"
+          ],
+          "token_profile": "renpy_script"
+        },
+        {
+          "format": "rpyc-compiled-script",
+          "paths": [
+            "game/**/*.rpyc",
+            "game/*.rpa"
+          ]
+        },
+        {
+          "encoding": "UTF-8",
+          "format": "renpy-translation-script",
+          "paths": [
+            "game/tl/<language>/**/*.rpy",
+            "game/*.rpa"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "ren-translation",
+          "ren-loader"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "ren-script"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "audio_codecs": [
+            "Opus",
+            "Vorbis"
+          ],
+          "format": "webm",
+          "paths": [
+            "game/",
+            "game/*.rpa"
+          ],
+          "video_codecs": [
+            "VP8",
+            "VP9"
+          ]
+        },
+        {
+          "format": "matroska-or-ogg",
+          "note": "See the Movie reference for codec combinations. Playback is addressed by project resource path.",
+          "paths": [
+            "game/",
+            "game/*.rpa"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "ren-loader"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "ren-movie"
+      }
+    }
+  },
+  "engine": {
+    "evidence": {
+      "additional_sources": [
+        "ren-loader"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "ren-script"
+    },
+    "family": "renpy",
+    "runtime": "renpy"
+  },
+  "evidence": {
+    "additional_sources": [
+      "ren-loader"
+    ],
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "source": "ren-script"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.renpy.org/doc/html/translation.html"
+        ]
+      },
+      "id": "translation_blocks",
+      "summary": "Ren'Py translation scripts use game/tl/<language>/ with dialogue IDs and string translations. Language() selects the active locale."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.renpy.org/doc/html/build.html"
+        ]
+      },
+      "id": "script_archives",
+      "summary": "Ren'Py distributions can package compiled scripts and resources in .rpa archives."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.renpy.org/doc/html/translation.html",
+          "https://www.renpy.org/doc/html/voice.html"
+        ]
+      },
+      "id": "dialogue_voice",
+      "summary": "Ren'Py voice statements address files. Translation resource lookup supports locale-relative paths."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.renpy.org/doc/html/translation.html"
+        ]
+      },
+      "id": "renpy-localization",
+      "summary": "The source language uses None internally. Named translations use language-scoped dialogue and string blocks and can be selected using Language actions. Projects choose their locale IDs."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.renpy.org/doc/html/build.html"
+        ]
+      },
+      "id": "renpy-script-archives",
+      "summary": "Ren’Py distributions can compile .rpy source to .rpyc and optionally place script and assets in RPA archives."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.renpy.org/doc/html/voice.html"
+        ]
+      },
+      "id": "renpy-voice-binding",
+      "summary": "Voice statements bind audio filenames to dialogue. Auto-voice configurations can map a dialogue identifier to a filename."
+    }
+  ],
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "additional_sources": [
+          "ren-voice"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "ren-translation"
+      },
+      "id": "translation-ids",
+      "severity": "high",
+      "summary": "Dialogue grouping, generated IDs and explicit IDs affect voice and translation lookup."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "ren-movie"
+      },
+      "id": "desktop-video-codecs",
+      "severity": "high",
+      "summary": "Ren'Py's native movie decoder does not support H.264 or AAC in the cited documentation."
+    },
+    {
+      "evidence": {
+        "additional_sources": [
+          "ren-build"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "ren-loader"
+      },
+      "id": "archive-rebuild",
+      "severity": "high",
+      "summary": "An overlay loading successfully supplies no evidence for a byte-identical archive rebuild."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "additional_sources": [
+        "ren-voice"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "ren-translation"
+    },
+    "mechanism": "Ren'Py translate blocks, Language(language), and localized file lookup under the selected language. None selects the original script language.",
+    "note": "The built-in localized file convention follows the selected language. Custom per-resource behavior depends on the runtime and title configuration."
+  },
+  "mod_injection": {
+    "evidence": {
+      "additional_sources": [
+        "ren-loader",
+        "ren-build"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "ren-translation"
+    },
+    "load_order": "Upstream loader: configured open callback precedes loose filesystem lookup, then archives are tried in reverse-sorted archive order. force_archives disables the loose-file branch. Translation candidates are resolved by the selected language and loader configuration. Verify the exact runtime before applying upstream order to older releases.",
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "sanctioned_translation_scripts_and_resource_overlays"
+  },
+  "profile_id": "renpy",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "additional_sources": [
+          "ren-loader",
+          "ren-build"
+        ],
+        "evidence": "unverified",
+        "source": "ren-voice",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "additional_sources": [
+          "ren-loader",
+          "ren-build"
+        ],
+        "evidence": "unverified",
+        "source": "ren-voice",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "additional_sources": [
+          "ren-loader",
+          "ren-build"
+        ],
+        "evidence": "unverified",
+        "source": "ren-voice",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "additional_sources": [
+          "ren-loader",
+          "ren-build"
+        ],
+        "evidence": "unverified",
+        "source": "ren-voice",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "additional_sources": [
+          "ren-loader",
+          "ren-build"
+        ],
+        "evidence": "unverified",
+        "source": "ren-voice",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ren-audio",
+      "url": "https://www.renpy.org/doc/html/audio.html"
+    },
+    {
+      "id": "ren-build",
+      "url": "https://www.renpy.org/doc/html/build.html"
+    },
+    {
+      "id": "ren-loader",
+      "url": "https://raw.githubusercontent.com/renpy/renpy/4eda02ec3fba3fbedf97dbf7235ffe13dbe3fd76/renpy/loader.py"
+    },
+    {
+      "id": "ren-movie",
+      "url": "https://www.renpy.org/doc/html/movie.html"
+    },
+    {
+      "id": "ren-script",
+      "url": "https://www.renpy.org/doc/html/language_basics.html"
+    },
+    {
+      "id": "ren-translation",
+      "url": "https://www.renpy.org/doc/html/translation.html"
+    },
+    {
+      "id": "ren-voice",
+      "url": "https://www.renpy.org/doc/html/voice.html"
+    },
+    {
+      "id": "unverified",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    }
+  ],
+  "title": {
+    "display_name": "Ren'Py",
+    "edition": "Windows runtime reference",
+    "game_id": "renpy",
+    "platform": "pc-windows"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "conflicts": [
+    {
+      "additional_sources": [
+        {
+          "source_id": "S196",
+          "url": "https://www.playstation.com/de-de/games/kingdom-hearts-collection-i-iii/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-collection-2026-launch-store-date",
+      "kind": "conflict",
+      "label_en": "Collection 2026: general launch and German PS5 storefront date",
+      "policy_en": "Edition records retain the publisher general-launch date with this conflict pointer; no storefront explanation is inferred.",
+      "positions": [
+        {
+          "digital_preorder_early_access_hours": 48,
+          "early_access_platforms": [
+            "PlayStation 5",
+            "Xbox Series X|S"
+          ],
+          "event": "publisher_announced_general_launch",
+          "evidence": "source_backed",
+          "release_date": "2026-10-08",
+          "source": {
+            "source_id": "S084",
+            "url": "https://press.uk.square-enix.com/en-GB/SQUARE-ENIX-UNVEILS-NEW-KINGDOM-HEARTS-ANNOUNCEMENTS-DURING-NINTENDO-D"
+          },
+          "status": "confirmed"
+        },
+        {
+          "evidence": "source_backed",
+          "platform": "PlayStation 5",
+          "release_date": "2026-10-05",
+          "source": {
+            "source_id": "S196",
+            "url": "https://www.playstation.com/de-de/games/kingdom-hearts-collection-i-iii/"
+          },
+          "status": "confirmed",
+          "territory": "Germany"
+        }
+      ],
+      "product_en": "the Disney and Square Enix crossover series Collection [I–III]",
+      "question_en": "Which release event and timezone does the German storefront date represent?",
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "scope": {
+        "works": [
+          "kh-1",
+          "kh-chain-of-memories",
+          "kh-2",
+          "kh-358-2-days",
+          "kh-birth-by-sleep",
+          "kh-coded",
+          "kh-dream-drop-distance",
+          "kh-chi-back-cover",
+          "kh-0-2-birth-by-sleep",
+          "kh-iii"
+        ]
+      },
+      "source": {
+        "source_id": "S084",
+        "url": "https://press.uk.square-enix.com/en-GB/SQUARE-ENIX-UNVEILS-NEW-KINGDOM-HEARTS-ANNOUNCEMENTS-DURING-NINTENDO-D"
+      },
+      "status": "confirmed",
+      "text_en": "The publisher announces 8 October 2026 and 48-hour digital preorder early access, while German PS5 product metadata displays 5 October. The inspected sources do not identify the release event or timezone behind the storefront date."
+    },
+    {
+      "additional_sources": [
+        {
+          "source_id": "S054",
+          "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757517158/"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "conflict-kh-ii-novel-volume2-catalogue-date",
+      "kind": "conflict",
+      "label_en": "the Disney and Square Enix crossover series II novel volume 2: publisher catalogue date and ISBN disagreement",
+      "positions": [
+        {
+          "evidence": "source_backed",
+          "release_date": "2006-07-16",
+          "reported_isbn13": "9784757515812",
+          "source": {
+            "source_id": "S046",
+            "url": "https://magazine.jp.square-enix.com/gamebooks/books/10260"
+          },
+          "status": "confirmed",
+          "text_en": "These values are transcribed as the catalogue claim, not accepted as a corrected publication record."
+        },
+        {
+          "evidence": "source_backed",
+          "release_date": "2006-07-14",
+          "reported_isbn13": "9784757517158",
+          "source": {
+            "source_id": "S054",
+            "url": "https://magazine.jp.square-enix.com/top/comics/detail/9784757517158/"
+          },
+          "status": "confirmed",
+          "text_en": "These values are transcribed as the catalogue claim, not accepted as a corrected publication record."
+        }
+      ],
+      "question_en": "Which date and ISBN are confirmed by the original Japanese printed colophon or a publisher correction?",
+      "resolution_policy": "retain_scoped_claims; no automatic winner",
+      "scope": {
+        "works": [
+          "kh-novel-2"
+        ]
+      },
+      "source": {
+        "source_id": "S046",
+        "url": "https://magazine.jp.square-enix.com/gamebooks/books/10260"
+      },
+      "status": "confirmed",
+      "text_en": "Two official Square Enix catalogue records give different July 2006 release dates and different ISBNs for this volume. Both claims are retained and the selected date and ISBN remain null."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "layer-kh-publication-conflicts",
+    "level": "franchise",
+    "parents": [
+      "franchise-kingdom-hearts"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "kingdom-hearts"
+    },
+    "source": {
+      "source_id": "S084",
+      "url": "https://press.uk.square-enix.com/en-GB/SQUARE-ENIX-UNVEILS-NEW-KINGDOM-HEARTS-ANNOUNCEMENTS-DURING-NINTENDO-D"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1"
+}

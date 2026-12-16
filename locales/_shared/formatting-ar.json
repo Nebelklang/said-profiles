@@ -1,0 +1,258 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "number": {
+          "minimum_grouping_digits": 1,
+          "native": {
+            "symbols": {
+              "decimal": "٫",
+              "group": "٬",
+              "minus": "؜-",
+              "numeric_list": "؛",
+              "percent": "٪؜",
+              "plus": "؜+"
+            },
+            "system": "arab"
+          },
+          "percent_pattern": "#,##0%",
+          "symbols": {
+            "decimal": ".",
+            "group": ",",
+            "minus": "‎-",
+            "percent": "‎%‎",
+            "plus": "‎+"
+          }
+        }
+      },
+      "id": "number",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/ar/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "currency": {
+          "native_patterns": {
+            "accounting": "standard",
+            "standard": "‏#,##0.00 ¤"
+          },
+          "patterns": {
+            "accounting": "؜#,##0.00¤;(؜#,##0.00¤)",
+            "accounting-alphaNextToNumber": "؜#,##0.00 ¤;(؜#,##0.00 ¤)",
+            "standard": "‏#,##0.00 ¤;‏-#,##0.00 ¤",
+            "standard-alphaNextToNumber": "standard"
+          }
+        }
+      },
+      "id": "currency",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/currencyData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-numbers-full@49.0.0/main/ar/numbers.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "datetime": {
+          "date": {
+            "full": "EEEE، d MMMM y",
+            "long": "d MMMM y",
+            "medium": "dd‏/MM‏/y",
+            "short": "d‏/M‏/y"
+          },
+          "date_time": {
+            "full": "{1}، {0}",
+            "long": "{1}، {0}",
+            "medium": "{1}، {0}",
+            "short": "{1}، {0}"
+          },
+          "day_periods": {
+            "am": "ص",
+            "pm": "م"
+          },
+          "time": {
+            "full": "h:mm:ss a zzzz",
+            "long": "h:mm:ss a z",
+            "medium": "h:mm:ss a",
+            "short": "h:mm a"
+          }
+        }
+      },
+      "id": "datetime",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-dates-full@49.0.0/main/ar/ca-gregorian.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "measurement": {
+          "speed": "kilometer-per-hour",
+          "system": "metric",
+          "weather_temperature": "celsius"
+        }
+      },
+      "id": "measurement",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/measurementData.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/unitPreferenceData.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "units": {
+          "duration-hour": {
+            "long": {
+              "few": "{0} ساعات",
+              "one": "ساعة",
+              "other": "{0} ساعة",
+              "two": "ساعتان"
+            },
+            "short": "{0} س"
+          },
+          "length-kilometer": {
+            "long": {
+              "few": "{0} كيلومترات",
+              "many": "{0} كيلومترًا",
+              "other": "{0} كيلومتر"
+            },
+            "short": "{0} كم"
+          },
+          "length-mile": {
+            "long": {
+              "few": "{0} أميال",
+              "many": "{0} ميلاً",
+              "one": "ميل",
+              "other": "{0} ميل",
+              "two": "ميلان"
+            },
+            "short": {
+              "one": "ميل",
+              "other": "{0} ميل"
+            }
+          },
+          "mass-kilogram": {
+            "long": "{0} كيلوغرام",
+            "short": "{0} كغم"
+          },
+          "speed-kilometer-per-hour": {
+            "long": "{0} كيلومتر في الساعة",
+            "short": "{0} كم/س"
+          },
+          "speed-mile-per-hour": {
+            "long": "{0} ميل في الساعة",
+            "short": "{0} ميل/س"
+          },
+          "temperature-celsius": {
+            "long": "{0} درجة مئوية",
+            "short": "{0}°م"
+          },
+          "temperature-fahrenheit": {
+            "long": "{0} درجة فهرنهايت",
+            "short": "{0}°ف"
+          }
+        }
+      },
+      "id": "units",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-units-full@49.0.0/main/ar/units.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "quotation": {
+          "alternate": [
+            "’",
+            "‘"
+          ],
+          "primary": [
+            "”",
+            "“"
+          ]
+        }
+      },
+      "id": "quotation",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-misc-full@49.0.0/main/ar/delimiters.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "lists": {
+          "or": {
+            "2": "{0} أو {1}",
+            "end": "{0} أو {1}",
+            "middle": "{0} أو {1}",
+            "start": "{0} أو {1}"
+          },
+          "standard": {
+            "2": "{0} و{1}",
+            "end": "{0} و{1}",
+            "middle": "{0} و{1}",
+            "start": "{0} و{1}"
+          },
+          "unit": {
+            "2": "{0} و{1}",
+            "end": "{0}، و{1}",
+            "middle": "{0}، و{1}",
+            "start": "{0}، و{1}"
+          }
+        }
+      },
+      "id": "lists",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-misc-full@49.0.0/main/ar/listPatterns.json"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "plural": {
+          "cardinal": {
+            "few": "n % 100 = 3..10",
+            "many": "n % 100 = 11..99",
+            "one": "n = 1",
+            "two": "n = 2",
+            "zero": "n = 0"
+          }
+        }
+      },
+      "id": "plural",
+      "source": [
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/ordinals.json"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/npm/cldr-core@49.0.0/supplemental/plurals.json"
+        }
+      ]
+    }
+  ],
+  "id": "formatting",
+  "locale": "ar",
+  "schema": "said.locale.research.v1"
+}

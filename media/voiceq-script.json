@@ -1,0 +1,42 @@
+{
+  "category": "script_exchange",
+  "facts": {
+    "fields": {
+      "documented_columns": [
+        "Script (language code)",
+        "Start time",
+        "End time",
+        "Character/Source",
+        "Comments"
+      ],
+      "mapping": "Configurable with Script Import Manager",
+      "output_options": [
+        "Timestamps",
+        "Checkbox status"
+      ]
+    },
+    "time_base": {
+      "frame_rate": "VoiceQ project",
+      "input_types": [
+        "HH:MM:SS:FF",
+        "MM:SS"
+      ]
+    }
+  },
+  "file_extensions": [
+    ".csv",
+    ".txt",
+    ".xls",
+    ".xlsx",
+    ".tsv"
+  ],
+  "format_id": "voiceq-script",
+  "name": "VoiceQ Script Import Manager tables",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://www.voiceq.com/support/releases",
+    "https://www.voiceq.com/support/scripting",
+    "https://www.voiceq.com/support/technical-specifications",
+    "https://www.voiceq.com/support/user-interface-overview"
+  ]
+}

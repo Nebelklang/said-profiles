@@ -1,0 +1,785 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "vingt et un",
+            "written": "21"
+          },
+          {
+            "spoken": "soixante et onze",
+            "written": "71"
+          },
+          {
+            "spoken": "soixante-douze",
+            "written": "72"
+          },
+          {
+            "spoken": "quatre-vingts",
+            "written": "80"
+          },
+          {
+            "spoken": "quatre-vingt-un",
+            "written": "81"
+          },
+          {
+            "spoken": "quatre-vingt-onze",
+            "written": "91"
+          },
+          {
+            "spoken": "quatre-vingt-dix-neuf",
+            "written": "99"
+          }
+        ],
+        "reading": "Use mainland French tens, with et at 21, 31, 41, 51, 61 and 71.",
+        "when": "cardinal"
+      },
+      "id": "fr-cardinal-france",
+      "source": {
+        "url": "https://research.jyu.fi/grfle/numeraux.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "vingt et une vies",
+            "written": "21 vies"
+          },
+          {
+            "spoken": "deux cents joueurs",
+            "written": "200 joueurs"
+          },
+          {
+            "spoken": "deux cent un joueurs",
+            "written": "201 joueurs"
+          },
+          {
+            "spoken": "quatre-vingts points",
+            "written": "80 points"
+          },
+          {
+            "spoken": "quatre-vingt mille",
+            "written": "80 000"
+          },
+          {
+            "spoken": "deux cents millions",
+            "written": "200 000 000"
+          }
+        ],
+        "reading": "Agree un with the noun. Inflect multiplied cent and vingt when terminal before a noun, including million and milliard. Keep mille invariable.",
+        "when": "cardinal"
+      },
+      "id": "fr-cardinal-agreement",
+      "source": {
+        "url": "https://www.academie-francaise.fr/questions-de-langue"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "mille",
+            "written": "1 000"
+          },
+          {
+            "spoken": "deux millions d’euros",
+            "written": "2 000 000 €"
+          },
+          {
+            "spoken": "un milliard",
+            "written": "1 000 000 000"
+          },
+          {
+            "spoken": "un billion",
+            "written": "1 000 000 000 000"
+          }
+        ],
+        "reading": "Use mille for 10³, million for 10⁶, milliard for 10⁹ and billion for 10¹². Insert de before a governed noun after a terminal scale noun.",
+        "when": "cardinal"
+      },
+      "id": "fr-cardinal-scale",
+      "source": {
+        "url": "https://research.jyu.fi/grfle/numeraux.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "ipa": "sis",
+            "spoken": "six",
+            "written": "6"
+          },
+          {
+            "ipa": "si tuʁ",
+            "spoken": "six tours",
+            "written": "6 tours"
+          },
+          {
+            "ipa": "siz ami",
+            "spoken": "six amis",
+            "written": "6 amis"
+          },
+          {
+            "ipa": "dis",
+            "spoken": "dix",
+            "written": "10"
+          },
+          {
+            "ipa": "di tuʁ",
+            "spoken": "dix tours",
+            "written": "10 tours"
+          },
+          {
+            "ipa": "diz ami",
+            "spoken": "dix amis",
+            "written": "10 amis"
+          },
+          {
+            "ipa": "nœv ɑ̃",
+            "spoken": "neuf ans",
+            "written": "9 ans"
+          }
+        ],
+        "reading": "Preserve the following noun when rendering contextual final consonants.",
+        "when": "cardinal_in_phrase"
+      },
+      "id": "fr-cardinal-liaison",
+      "source": {
+        "url": "https://research.jyu.fi/grfle/numeraux.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un virgule zéro cinq",
+            "written": "1,05"
+          },
+          {
+            "spoken": "zéro virgule zéro zéro sept",
+            "written": "0,007"
+          },
+          {
+            "spoken": "deux virgule quatre zéro",
+            "written": "2,40"
+          }
+        ],
+        "reading": "Read the integer, then virgule. Preserve significant fractional zeros. Read fractional digits individually when precision is explicit.",
+        "when": "decimal_quantity"
+      },
+      "id": "fr-decimal",
+      "source": {
+        "url": "https://research.jyu.fi/grfle/numeraux.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "douze mille trois cent quarante-cinq virgule six",
+            "written": "12 345,6"
+          }
+        ],
+        "reading": "Treat spaces, U+00A0 and U+202F between valid three-digit groups as grouping marks.",
+        "when": "grouped_quantity"
+      },
+      "id": "fr-grouped",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/fr.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "plus cinq",
+            "written": "+5"
+          },
+          {
+            "spoken": "moins quatre",
+            "written": "−4"
+          }
+        ],
+        "reading": "Read unary plus or minus. Resolve a range before expanding a dash.",
+        "when": "signed_quantity"
+      },
+      "id": "fr-signed",
+      "source": {
+        "url": "https://eduscol.education.gouv.fr/sites/default/files/document/seance-math-soutien-multiplier-mentalementannexe-fiche-elevepdf-99186.pdf#page=7"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "premier",
+            "written": "1er"
+          },
+          {
+            "spoken": "première",
+            "written": "1re"
+          },
+          {
+            "spoken": "deuxième",
+            "written": "2e"
+          },
+          {
+            "spoken": "cinquième",
+            "written": "5e"
+          },
+          {
+            "spoken": "neuvième",
+            "written": "9e"
+          },
+          {
+            "spoken": "vingt et unième",
+            "written": "21e"
+          }
+        ],
+        "reading": "Resolve grammatical gender for 1er and 1re. Read rank suffixes as ordinal words.",
+        "when": "ordinal"
+      },
+      "id": "fr-ordinal",
+      "source": {
+        "url": "https://research.jyu.fi/grfle/numeraux.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "premier juin deux mille vingt-six",
+            "written": "01/06/2026"
+          },
+          {
+            "spoken": "huit décembre deux mille vingt-six",
+            "written": "08/12/2026"
+          }
+        ],
+        "reading": "Read day, month, year. Use premier for day one and cardinals for other days.",
+        "when": "calendar_date"
+      },
+      "id": "fr-date",
+      "source": {
+        "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=8539&section=4.20"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "mille neuf cent quatre-vingt-dix-huit",
+            "written": "1998"
+          },
+          {
+            "spoken": "quinze cent quinze",
+            "written": "1515"
+          }
+        ],
+        "reading": "Allow the historical hundreds reading where idiomatic. Retain four-digit years in the input.",
+        "when": "year"
+      },
+      "id": "fr-year",
+      "source": {
+        "url": "https://www.academie-francaise.fr/questions-de-langue"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "huit décembre deux mille vingt-six",
+            "written": "2026-12-08"
+          }
+        ],
+        "reading": "Parse the ISO field order, then use the French calendar reading. Require a valid date.",
+        "when": "iso_calendar_date"
+      },
+      "id": "fr-date-iso",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/fr.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "une heure cinq",
+            "written": "01:05"
+          },
+          {
+            "spoken": "huit heures",
+            "written": "08 h 00"
+          },
+          {
+            "spoken": "dix-huit heures quarante-cinq",
+            "written": "18:45"
+          }
+        ],
+        "reading": "Read hour then minutes. Drop leading zeros in values and omit zero minutes. Use feminine une before heure.",
+        "when": "clock_24h"
+      },
+      "id": "fr-clock",
+      "source": {
+        "url": "https://apprendre.tv5monde.com/fr/aides/grammaire-dire-lheure"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "minuit",
+            "written": "00:00"
+          },
+          {
+            "spoken": "midi",
+            "written": "12:00"
+          },
+          {
+            "spoken": "midi et demi",
+            "written": "12:30"
+          },
+          {
+            "spoken": "trois heures et quart",
+            "written": "15:15"
+          },
+          {
+            "spoken": "cinq heures moins le quart",
+            "written": "16:45"
+          }
+        ],
+        "reading": "Use midi, minuit, quart and demie where the context supplies time of day.",
+        "when": "clock_conversational"
+      },
+      "id": "fr-clock-dialogue",
+      "source": {
+        "url": "https://apprendre.tv5monde.com/fr/aides/grammaire-dire-lheure"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "trois minutes et une seconde",
+            "written": "03:01"
+          },
+          {
+            "spoken": "une heure et deux minutes",
+            "written": "1 h 02 min"
+          },
+          {
+            "spoken": "quatre-vingt-cinq millisecondes",
+            "written": "85 ms"
+          }
+        ],
+        "reading": "Expand typed time units. Resolve clock versus elapsed time before parsing a colon.",
+        "when": "duration_or_countdown"
+      },
+      "id": "fr-duration",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-FR.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un euro et un centime",
+            "written": "1,01 €"
+          },
+          {
+            "spoken": "douze euros et cinq centimes",
+            "written": "12,05 €"
+          },
+          {
+            "spoken": "cinquante centimes",
+            "written": "0,50 €"
+          },
+          {
+            "spoken": "quatre euros",
+            "written": "4,00 €"
+          }
+        ],
+        "reading": "Read euro and centime as separate quantities. Drop zero minor units and use centime alone for sub-euro amounts.",
+        "when": "eur_amount"
+      },
+      "id": "fr-euro",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/fr.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "trois dollars américains",
+            "written": "3 USD"
+          },
+          {
+            "spoken": "quatre dollars canadiens",
+            "written": "4 CAD"
+          },
+          {
+            "spoken": "deux livres sterling",
+            "written": "2 GBP"
+          },
+          {
+            "spoken": "cinq cents yens",
+            "written": "500 JPY"
+          },
+          {
+            "spoken": "deux francs suisses",
+            "written": "2 CHF"
+          }
+        ],
+        "reading": "Resolve the currency code before naming the unit. Use the specified minor unit.",
+        "when": "typed_currency"
+      },
+      "id": "fr-other-currency",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/fr.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "douze pour cent",
+            "written": "12 %"
+          },
+          {
+            "spoken": "un virgule cinq pour cent",
+            "written": "1,5 %"
+          },
+          {
+            "spoken": "deux pour mille",
+            "written": "2 ‰"
+          }
+        ],
+        "reading": "Expand percent and per mille as distinct units.",
+        "when": "percentage"
+      },
+      "id": "fr-percent",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-FR.pdf"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un mètre",
+            "written": "1 m"
+          },
+          {
+            "spoken": "cinquante mètres",
+            "written": "50 m"
+          },
+          {
+            "spoken": "deux kilogrammes",
+            "written": "2 kg"
+          },
+          {
+            "spoken": "huit kilohertz",
+            "written": "8 kHz"
+          },
+          {
+            "spoken": "cinq volts",
+            "written": "5 V"
+          },
+          {
+            "spoken": "un virgule cinq litre",
+            "written": "1,5 L"
+          },
+          {
+            "spoken": "une milliseconde",
+            "written": "1 ms"
+          }
+        ],
+        "reading": "Match case-sensitive unit symbols and prefixes. Agree the expanded unit with the quantity.",
+        "when": "si_quantity"
+      },
+      "id": "fr-si",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-FR.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "quatre-vingt-dix kilomètres par heure",
+            "written": "90 km/h"
+          },
+          {
+            "spoken": "douze mètres carrés",
+            "written": "12 m²"
+          },
+          {
+            "spoken": "trois mètres cubes",
+            "written": "3 m³"
+          },
+          {
+            "spoken": "vingt-cinq degrés Celsius",
+            "written": "25 °C"
+          }
+        ],
+        "reading": "Read division as par and exponents two or three as carré or cube after a unit.",
+        "when": "derived_quantity"
+      },
+      "id": "fr-derived-units",
+      "source": {
+        "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-FR.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "soixante-quatre gigaoctets",
+            "written": "64 Go"
+          },
+          {
+            "spoken": "un gibioctet",
+            "written": "1 Gio"
+          },
+          {
+            "spoken": "cent mégabits par seconde",
+            "written": "100 Mbit/s"
+          },
+          {
+            "spoken": "quarante-huit kilobits par seconde",
+            "written": "48 kbit/s"
+          }
+        ],
+        "reading": "Distinguish bits from bytes and SI from binary prefixes. Expand French octet symbols by context.",
+        "usage_source": {
+          "url": "https://www.arcep.fr/la-regulation/grands-dossiers-reseaux-mobiles/la-qualite-des-services-mobiles.html"
+        },
+        "when": "data_size_or_rate"
+      },
+      "id": "fr-information-units",
+      "source": {
+        "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceeg1mathenseignement-scientifiquenumerisationcodageson1149397pdf-85026.pdf#page=4"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un demi",
+            "written": "1/2"
+          },
+          {
+            "spoken": "deux tiers",
+            "written": "2/3"
+          },
+          {
+            "spoken": "trois quarts",
+            "written": "3/4"
+          },
+          {
+            "spoken": "sept huitièmes",
+            "written": "7/8"
+          }
+        ],
+        "reading": "Use demi, tiers, quart and plural agreement for named fractions. Read symbolic division as a quotient in the math sense.",
+        "when": "fraction"
+      },
+      "id": "fr-fraction",
+      "source": {
+        "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra16c3mathfracdecdocmaitrev2681601pdf-76887.pdf"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "cinq à huit mètres",
+            "written": "5–8 m"
+          },
+          {
+            "spoken": "deux à quatre",
+            "written": "2-4"
+          }
+        ],
+        "reading": "Read the delimiter as à and expand any shared terminal unit once.",
+        "when": "range"
+      },
+      "id": "fr-range",
+      "source": {
+        "url": "https://research.jyu.fi/grfle/numeraux.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "Final Fantasy sept",
+            "written": "Final Fantasy VII"
+          },
+          {
+            "spoken": "Final Fantasy seize",
+            "written": "Final Fantasy XVI"
+          }
+        ],
+        "reading": "Parse a Roman suffix only in a recognized installment title. Use a French cardinal with French title delivery.",
+        "when": "installment_number"
+      },
+      "id": "fr-roman-title",
+      "source": {
+        "url": "https://www.playstation.com/fr-fr/final-fantasy/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "vingt et unième siècle",
+            "written": "XXIe siècle"
+          },
+          {
+            "spoken": "François premier",
+            "written": "François Ier"
+          },
+          {
+            "spoken": "Louis quatorze",
+            "written": "Louis XIV"
+          },
+          {
+            "spoken": "chapitre quatre",
+            "written": "chapitre IV"
+          }
+        ],
+        "reading": "Use ordinals for centuries, premier for a regnal I and cardinals for later rulers or plain numbered chapters.",
+        "when": "roman_number_by_role"
+      },
+      "id": "fr-roman-context",
+      "source": {
+        "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/25137/la-typographie/nombres/principaux-emplois-des-chiffres-romains"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "un point zéro point deux",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "deux point dix point zéro",
+            "written": "2.10.0"
+          },
+          {
+            "spoken": "un point deux point zéro, erre cé un",
+            "written": "1.2.0-rc.1"
+          }
+        ],
+        "reading": "Read each typed component as a cardinal. Say point between fields. Read suffixes only when requested.",
+        "when": "software_version"
+      },
+      "id": "fr-version",
+      "source": {
+        "url": "https://semver.org/lang/fr/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "trois à un",
+            "written": "3:1"
+          },
+          {
+            "spoken": "zéro à zéro",
+            "written": "0–0"
+          },
+          {
+            "spoken": "deux à un",
+            "written": "2-1"
+          }
+        ],
+        "reading": "Read left and right in supplied order with à. Keep the score type distinct from clocks, ratios and versions.",
+        "when": "match_score"
+      },
+      "id": "fr-score",
+      "source": {
+        "url": "https://provence.fff.fr/wp-content/uploads/sites/64/bsk-pdf-manager/df99caa1a2adfcef44d58273a759caad.pdf#page=8"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "zéro zéro sept",
+            "written": "007"
+          },
+          {
+            "spoken": "zéro trois un quatre",
+            "written": "0314"
+          }
+        ],
+        "reading": "Read digits individually for a typed PIN or identifier and retain leading zeros.",
+        "when": "digit_sequence"
+      },
+      "id": "fr-id-digits",
+      "source": {
+        "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=8539&section=4.20"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "examples": [
+          {
+            "written": "3:1"
+          },
+          {
+            "written": "1.002"
+          },
+          {
+            "written": "12 $"
+          }
+        ],
+        "when": "untyped_ambiguous_value"
+      },
+      "id": "fr-ambiguous-number",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/49/summary/fr.html"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "fr-FR",
+  "schema": "said.locale.pronunciation.v1"
+}

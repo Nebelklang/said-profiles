@@ -1,0 +1,234 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-elmerulia-frixell",
+      "kind": "character",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/lulua/characters/character01.html"
+      },
+      "sources": [
+        {
+          "url": "https://atelier.wiki.gg/wiki/Elmerulia_Frixell"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "character:elmerulia-frixell",
+        "label_en": "Elmerulia Frixell",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-elmerulia-frixell",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/lulua/characters/character01.html"
+      },
+      "sources": [
+        {
+          "url": "https://atelier.wiki.gg/wiki/Elmerulia_Frixell"
+        }
+      ],
+      "status": "confirmed",
+      "subject": {
+        "id": "character:elmerulia-frixell",
+        "type": "character"
+      },
+      "value_en": "alchemist apprenticed to Piana"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-elmerulia-frixell-lulua",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "revealed_in": {
+        "work": "lulua"
+      },
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/lulua/characters/character01.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:elmerulia-frixell",
+        "type": "character"
+      },
+      "value_en": "Lulua"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-elmerulia-frixell",
+      "kind": "pronunciation",
+      "label": "Lulua",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/lulua/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:elmerulia-frixell",
+        "type": "character"
+      },
+      "value": "Rurua"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-lulua-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/lulua/characters/character01.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lulua",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:miyuri-shimabukuro",
+      "evidence": "source_backed",
+      "id": "cast-lulua-elmerulia-frixell-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/lulua/characters/character01.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:elmerulia-frixell",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-lulua-ja-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "fact-lulua-rorona-mother",
+      "kind": "world_fact",
+      "object": "character:rorolina-frixell",
+      "predicate": "mother",
+      "revealed_in": {
+        "work": "lulua"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/games/atelier-lulua-the-scion-of-arland/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:elmerulia-frixell",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-awakened-effects",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/lulua/en/7200.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:awakened-effects",
+        "label_en": "Awakened Effects",
+        "type": "concept"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-trait-inheritance",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/lulua/en/7200.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:trait-inheritance",
+        "label_en": "Trait Inheritance",
+        "type": "concept"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-boost-items",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/manual/lulua/en/7200.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:boost-items",
+        "label_en": "Boost Items",
+        "type": "item"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-lulua",
+    "level": "work",
+    "parents": [
+      "continuity-arland",
+      "line-arland-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "lulua"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "arland": 4
+    },
+    "continuities": [
+      "arland"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "lulua",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/1045620/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "arland-games"
+    ],
+    "medium": "game",
+    "release_order": 41,
+    "source": {
+      "url": "https://www.gamecity.ne.jp/atelier/lulua/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/form/atelier2026_en"
+      },
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Lulua: The Scion of Arland",
+    "year": 2019
+  }
+}

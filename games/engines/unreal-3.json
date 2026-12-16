@@ -1,0 +1,86 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unrealengine.com/udk/Three/FaceFX.html"
+        ]
+      },
+      "id": "facefx-integration",
+      "summary": "UE3 integrates FaceFX for sound-synchronized facial animation and supports external animation sets. Each title still needs proof of its authored data and bindings."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unrealengine.com/udk/Three/LocalizationReference.html",
+          "https://www.gildor.org/projects/umodel/readme"
+        ]
+      },
+      "id": "localized-audio-cues",
+      "summary": "UE3 can separate SoundCue playback references from localized SoundNodeWave media in alternate cooked packages. Actual locale path and suffix rules depend on the title."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unrealengine.com/udk/Three/LocalizationReference.html"
+        ]
+      },
+      "id": "localized-package-fallback",
+      "summary": "Epic's UE3 case study resolves a language-suffixed package before the unsuffixed English package."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unrealengine.com/udk/Three/LocalizationReference.html"
+        ]
+      },
+      "id": "localized-text-resolution",
+      "summary": "The UE3 reference describes configurable Core.System.LocalizationPaths, an engine Language setting and INT text fallback after a missing localized entry."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://docs.unrealengine.com/udk/Three/LocalizationReference.html"
+        ]
+      },
+      "id": "movie-text-sidecars",
+      "summary": "Epic documents timed movie .txt sidecars that reference subtitle localization keys, with a tick-rate header and display intervals."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://www.gildor.org/projects/umodel/compat",
+          "https://www.gildor.org/projects/umodel/readme"
+        ]
+      },
+      "id": "package-variant-tooling",
+      "summary": "UE Viewer lists per-title compatibility and documents SoundNodeWave export."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://oldunreal.com/wiki/index.php?title=Localization"
+        ]
+      },
+      "id": "unreal-legacy-localization",
+      "parents": [
+        "engine:unreal-3"
+      ],
+      "summary": "Locale-suffixed INI-style tables support international fallback."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "unreal-3",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

@@ -1,0 +1,360 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      },
+      "locales": {
+        "en": {
+          "evidence": {
+            "claim_status": "unverified",
+            "confidence": "unknown",
+            "source_refs": []
+          }
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "avText"
+        ]
+      },
+      "note": "A community text translation is published. Retail serialization and paths remain open."
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "adjacent_audio_paths": [
+            "Alabama/Content/Movies/UI/Cinematics/Intro_Cinematic_Audio.wav",
+            "Alabama/Content/Movies/UI/Cinematics/Intro_Cinematic_Audio.uasset"
+          ],
+          "format": "bink-2",
+          "note": "Steam lists these separately. Runtime pairing is unverified.",
+          "paths": [
+            "Alabama/Content/Movies/UI/Cinematics/"
+          ],
+          "scope": "Loose intro cinematics."
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "source_refs": [
+          "depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store",
+        "depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "package_sets": [
+      {
+        "paths": [
+          "Alabama/Content/Paks/Alabama-Windows.pak",
+          "Alabama/Content/Paks/Alabama-Windows.ucas",
+          "Alabama/Content/Paks/Alabama-Windows.utoc"
+        ],
+        "scope": "Observed example set from public Steam depot metadata."
+      }
+    ],
+    "required_relative_paths": [
+      "Alabama/Content/Paks/Alabama-Windows.pak",
+      "Alabama/Content/Paks/Alabama-Windows.ucas",
+      "Alabama/Content/Paks/Alabama-Windows.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "source_ref": "store",
+        "value": "2457220"
+      },
+      {
+        "source": "steam-depot-id",
+        "source_ref": "depot",
+        "value": "2457221"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "PlayStation 5 release alongside the 2026 anniversary update."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "avEdition"
+        ]
+      },
+      "id": "ps5"
+    }
+  ],
+  "engine_findings": [],
+  "engine_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "avEngine"
+      ]
+    },
+    "inherits_ref": "engine:unreal-5"
+  },
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "scope": "Documentary retail identification and advertised locale coverage. See section evidence for format and tooling claims.",
+    "sources": [
+      {
+        "ref": "avEdition",
+        "url": "https://news.xbox.com/en-us/2026/02/17/avowed-celebrates-anniversary-with-massive-update-and-comes-to-playstation-5/"
+      },
+      {
+        "ref": "avEngine",
+        "url": "https://forums.unrealengine.com/t/talks-and-demos-avowed-a-gpu-technical-retrospective-unreal-fest-orlando-2025/2672457"
+      },
+      {
+        "ref": "avJa",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3431886983"
+      },
+      {
+        "ref": "avText",
+        "url": "https://www.nexusmods.com/avowed/mods/180"
+      },
+      {
+        "ref": "depot",
+        "url": "https://steamdb.info/depot/2457221/"
+      },
+      {
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2457220/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-5",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "catalog_scope": "Steam interface, full audio and subtitles",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "ja",
+      "ko"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "ja",
+      "ko"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "encryption_or_drm": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "avJa"
+      ]
+    },
+    "note": "The Steam Japanese translation installation guide documents a separate overlay in this folder. Voice override behavior and Steam build coverage remain unverified.",
+    "paths": [
+      "Alabama/Content/Paks/~mods/"
+    ],
+    "strategy": "community_additive_text_overlay"
+  },
+  "profile_id": "avowed-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim_status": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "avEdition",
+      "url": "https://news.xbox.com/en-us/2026/02/17/avowed-celebrates-anniversary-with-massive-update-and-comes-to-playstation-5/"
+    },
+    {
+      "id": "avEngine",
+      "url": "https://forums.unrealengine.com/t/talks-and-demos-avowed-a-gpu-technical-retrospective-unreal-fest-orlando-2025/2672457"
+    },
+    {
+      "id": "avJa",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3431886983"
+    },
+    {
+      "id": "avText",
+      "url": "https://www.nexusmods.com/avowed/mods/180"
+    }
+  ],
+  "title": {
+    "display_name": "Avowed",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "avowed",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

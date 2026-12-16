@@ -1,0 +1,572 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "speech resource ID in TLK",
+      "container": "westwood-tlk",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "br-runtime",
+          "br-subtools",
+          "br-gog"
+        ]
+      },
+      "format_ref": "westwood-blade-runner-aud",
+      "locale_layout": "The detected language build supplies the same logical bank names for the installed locale.",
+      "locales": {
+        "de": {
+          "path_ref": "audio_voice.paths"
+        },
+        "en": {
+          "path_ref": "audio_voice.paths"
+        },
+        "es-ES": {
+          "path_ref": "audio_voice.paths"
+        },
+        "fr": {
+          "path_ref": "audio_voice.paths"
+        },
+        "it": {
+          "path_ref": "audio_voice.paths"
+        }
+      },
+      "path_base": "scummvm_game_data_root",
+      "paths": [
+        "1.TLK",
+        "2.TLK",
+        "3.TLK",
+        "A.TLK"
+      ]
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "westwood-blade-runner-trx-in-mix",
+          "paths": [
+            "SUBTITLES.MIX"
+          ]
+        }
+      ],
+      "distribution": "ScummVM subtitle add-on",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "br-subtools",
+          "br-sub",
+          "br-runtime"
+        ]
+      },
+      "path_base": "scummvm_game_data_root"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "westwood-blade-runner-trx",
+          "paths": [
+            "STARTUP.MIX"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "br-text",
+          "br-runtime",
+          "br-mix-tool"
+        ]
+      },
+      "path_base": "scummvm_game_data_root"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "westwood-vqa",
+          "paths": [
+            "OUTTAKE1.MIX",
+            "OUTTAKE2.MIX",
+            "OUTTAKE3.MIX",
+            "OUTTAKE4.MIX"
+          ]
+        }
+      ],
+      "embedded_audio": {
+        "evidence": {
+          "classification": "source_supported",
+          "confidence": "documented_unverified",
+          "refs": [
+            "br-subtools",
+            "br-sub",
+            "br-adpcm"
+          ]
+        },
+        "note": "The subtitle tools identify spoken lines in some VQA resources.",
+        "some": true
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "br-runtime",
+          "br-mix-tool",
+          "br-subtools",
+          "br-adpcm"
+        ]
+      },
+      "path_base": "scummvm_game_data_root"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "br-runtime",
+        "br-detect"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "negative_guards": [
+      "BladeRunner.kpf"
+    ],
+    "note": "The ScummVM loader also checks relevant subdirectories. These are game-data identifiers.",
+    "path_base": "scummvm_game_data_root",
+    "required_relative_paths": [
+      "STARTUP.MIX",
+      "1.TLK",
+      "2.TLK",
+      "3.TLK",
+      "A.TLK"
+    ],
+    "version_markers": [
+      {
+        "source": "scummvm-game-id",
+        "value": "bladerunner"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Standalone GOG Classic. The GOG launch menu also offers a restored-content mode using the classic runtime."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "br-gog",
+          "br-gog-launch"
+        ]
+      },
+      "id": "gog-scummvm-classic"
+    },
+    {
+      "differences": {
+        "note": "Separate KEX edition with its own explicitly requested profile."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "br-ee-gog",
+          "br-patch"
+        ]
+      },
+      "id": "enhanced",
+      "profile_ref": "blade-runner-enhanced-edition-pc"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "br-gog",
+      "br-detect",
+      "br-gog-launch"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/adpcm_decoder.cpp"
+      },
+      {
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h"
+      },
+      {
+        "url": "https://www.gog.com/en/game/blade_runner_enhanced_edition"
+      },
+      {
+        "url": "https://www.gog.com/en/game/blade_runner"
+      },
+      {
+        "url": "https://support.gog.com/hc/en-us/articles/360004385498-Blade-Runner"
+      },
+      {
+        "url": "https://support.gog.com/hc/en-us/articles/360004386378-Blade-Runner-instructions-how-to-launch-with-Restored-Content"
+      },
+      {
+        "url": "https://github.com/bdamer/br-mixer"
+      },
+      {
+        "url": "https://steamcommunity.com/app/1678420/allnews/"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/subtitles.cpp"
+      },
+      {
+        "url": "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/text_resource.cpp"
+      },
+      {
+        "url": "https://docs.scummvm.org/en/v2026.3.0/settings/game.html"
+      },
+      {
+        "ref": "br-adpcm",
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/adpcm_decoder.cpp"
+      },
+      {
+        "ref": "br-detect",
+        "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h"
+      },
+      {
+        "ref": "br-ee-gog",
+        "url": "https://www.gog.com/en/game/blade_runner_enhanced_edition"
+      },
+      {
+        "ref": "br-gog",
+        "url": "https://www.gog.com/en/game/blade_runner"
+      },
+      {
+        "ref": "br-gog-lang",
+        "url": "https://support.gog.com/hc/en-us/articles/360004385498-Blade-Runner"
+      },
+      {
+        "ref": "br-gog-launch",
+        "url": "https://support.gog.com/hc/en-us/articles/360004386378-Blade-Runner-instructions-how-to-launch-with-Restored-Content"
+      },
+      {
+        "ref": "br-mix-tool",
+        "url": "https://github.com/bdamer/br-mixer"
+      },
+      {
+        "ref": "br-patch",
+        "url": "https://steamcommunity.com/app/1678420/allnews/"
+      },
+      {
+        "ref": "br-runtime",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp"
+      },
+      {
+        "ref": "br-sub",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/subtitles.cpp"
+      },
+      {
+        "ref": "br-subtools",
+        "url": "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md"
+      },
+      {
+        "ref": "br-text",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/text_resource.cpp"
+      },
+      {
+        "ref": "svm-settings",
+        "url": "https://docs.scummvm.org/en/v2026.3.0/settings/game.html"
+      }
+    ]
+  },
+  "format_facts": {
+    "blade-runner-1997-classic-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "westwood-tlk",
+              "paths": [
+                "1.TLK",
+                "2.TLK",
+                "3.TLK",
+                "A.TLK",
+                "SPCHSFX.TLK"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-006",
+            "BR-009"
+          ]
+        },
+        "lip_face_data": {
+          "source_ids": [
+            "BR-003",
+            "BR-005"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "scummvm-subtitles-mix",
+              "paths": [
+                "SUBTITLES.MIX"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-004",
+            "BR-017"
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "westwood-tre-trx-string-table",
+              "paths": [
+                "STARTUP.MIX"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-013"
+          ]
+        },
+        "video_with_audio": {
+          "codec": "westwood-vqa",
+          "containers": [
+            {
+              "format": "westwood-vqa",
+              "paths": [
+                "OUTTAKE1.MIX",
+                "OUTTAKE2.MIX",
+                "OUTTAKE3.MIX",
+                "OUTTAKE4.MIX",
+                "VQA1.MIX",
+                "VQA2.MIX",
+                "VQA3.MIX"
+              ]
+            }
+          ],
+          "source_ids": [
+            "BR-003",
+            "BR-005",
+            "BR-010"
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "STARTUP.MIX",
+          "1.TLK",
+          "2.TLK",
+          "3.TLK",
+          "A.TLK",
+          "SPCHSFX.TLK"
+        ],
+        "source_ids": [
+          "BR-005",
+          "BR-007"
+        ]
+      },
+      "engine": {
+        "runtime": "scummvm",
+        "scummvm_engine_id": "bladerunner",
+        "source_ids": [
+          "BR-001"
+        ]
+      },
+      "language_switching": {
+        "source_ids": [
+          "BR-002",
+          "BR-007",
+          "BR-008"
+        ]
+      },
+      "sources": [
+        "https://ffmpeg.org/doxygen/trunk/westwood__aud_8c_source.html",
+        "https://ffmpeg.org/doxygen/trunk/westwood__vqa_8c_source.html",
+        "https://ffmpeg.org/general.html",
+        "https://github.com/bdamer/br-mixer",
+        "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md",
+        "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/bladerunner.cpp",
+        "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h",
+        "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/subtitles.cpp",
+        "https://sources.debian.org/src/scummvm/2.0.0%2Bdfsg-2/engines/bladerunner/archive.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/bladerunner/bladerunner.cpp",
+        "https://www.scummvm.org/compatibility/2026.4.0/bladerunner:bladerunner/",
+        "https://www.scummvm.org/games/",
+        "https://www.scummvm.org/news/20191217"
+      ],
+      "typical_paths": {
+        "source_ids": [
+          "BR-005"
+        ],
+        "speech": [
+          "1.TLK",
+          "2.TLK",
+          "3.TLK",
+          "A.TLK",
+          "SPCHSFX.TLK"
+        ],
+        "text": [
+          "STARTUP.MIX"
+        ]
+      }
+    }
+  },
+  "inherits": [
+    "engine:westwood"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "br-gog-launch",
+          "br-detect"
+        ]
+      },
+      "id": "classic-restored-target",
+      "summary": "The restored-content target shares the Classic data family. Record the launch mode before testing line occurrences."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "br-gog",
+        "br-detect",
+        "svm-settings",
+        "br-gog-lang"
+      ]
+    },
+    "switching": "Select the GOG language build and match the ScummVM target language to its installed data.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "br-subtools",
+        "br-runtime"
+      ]
+    },
+    "format_ref": "westwood-blade-runner-mix-overlay",
+    "non_destructive": true,
+    "note": "Build the separate subtitle add-on using ScummVM's authoring tools. For voice banks, native replacement and repack require separate validation.",
+    "requires_repack": true,
+    "strategy": "scummvm_subtitle_addon_on_copy"
+  },
+  "profile_id": "blade-runner-1997-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "br-adpcm",
+      "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/adpcm_decoder.cpp"
+    },
+    {
+      "id": "br-detect",
+      "url": "https://github.com/scummvm/scummvm/blob/master/engines/bladerunner/detection_tables.h"
+    },
+    {
+      "id": "br-ee-gog",
+      "url": "https://www.gog.com/en/game/blade_runner_enhanced_edition"
+    },
+    {
+      "id": "br-gog",
+      "url": "https://www.gog.com/en/game/blade_runner"
+    },
+    {
+      "id": "br-gog-lang",
+      "url": "https://support.gog.com/hc/en-us/articles/360004385498-Blade-Runner"
+    },
+    {
+      "id": "br-gog-launch",
+      "url": "https://support.gog.com/hc/en-us/articles/360004386378-Blade-Runner-instructions-how-to-launch-with-Restored-Content"
+    },
+    {
+      "id": "br-mix-tool",
+      "url": "https://github.com/bdamer/br-mixer"
+    },
+    {
+      "id": "br-patch",
+      "url": "https://steamcommunity.com/app/1678420/allnews/"
+    },
+    {
+      "id": "br-runtime",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/bladerunner.cpp"
+    },
+    {
+      "id": "br-sub",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/subtitles.cpp"
+    },
+    {
+      "id": "br-subtools",
+      "url": "https://github.com/scummvm/scummvm/blob/master/devtools/create_bladerunner/subtitles/README.md"
+    },
+    {
+      "id": "br-text",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/bladerunner/text_resource.cpp"
+    },
+    {
+      "id": "svm-settings",
+      "url": "https://docs.scummvm.org/en/v2026.3.0/settings/game.html"
+    }
+  ],
+  "title": {
+    "display_name": "Blade Runner (1997)",
+    "game_id": "blade-runner-1997",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1997,
+    "stores": [
+      "gog"
+    ]
+  }
+}

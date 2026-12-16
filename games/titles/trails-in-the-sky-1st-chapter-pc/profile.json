@@ -1,0 +1,304 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trSky1Dep",
+          "steam-sky1r"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "Falcom PAC",
+          "paths": [
+            "pac/steam/voice_en.pac"
+          ]
+        },
+        "ja": {
+          "container": "Falcom PAC",
+          "paths": [
+            "pac/steam/voice.pac"
+          ]
+        }
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "Falcom PAC",
+          "paths": [
+            "pac/steam/script.pac",
+            "pac/steam/script_de.pac",
+            "pac/steam/script_en.pac",
+            "pac/steam/script_es.pac",
+            "pac/steam/script_fr.pac",
+            "pac/steam/table.pac",
+            "pac/steam/table_de.pac",
+            "pac/steam/table_en.pac",
+            "pac/steam/table_es.pac",
+            "pac/steam/table_fr.pac"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trSky1Dep",
+          "trKuro"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "Falcom PAC, video and audio payloads unknown",
+          "paths": [
+            "pac/steam/movie.pac",
+            "pac/steam/movie_en.pac"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trSky1Dep"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sky1r",
+        "trSky1Dep",
+        "launch-sky1r"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "sora_1st.exe",
+      "pac/steam/script.pac",
+      "pac/steam/table.pac",
+      "pac/steam/voice.pac"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "3375780"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "trFDK",
+        "trKuro"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/3375780/?l=english"
+      },
+      {
+        "url": "https://automaton-media.com/en/game-development/nihon-falcoms-in-house-game-engine-is-called-fdk-we-ask-ceo-toshihiro-kondo-about-the-technology-behind-trails-in-the-sky-1st-chapter/"
+      },
+      {
+        "url": "https://github.com/nnguyen259/KuroTools"
+      },
+      {
+        "url": "https://steamdb.info/depot/3375781/"
+      },
+      {
+        "url": "https://github.com/Hinkiii/sora1looseload"
+      },
+      {
+        "url": "https://github.com/Hinkiii/sora1looseload/releases"
+      },
+      {
+        "url": "https://steamdb.info/app/3375780/config/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "trKuro"
+        ]
+      },
+      "id": "script-compatibility",
+      "severity": "medium",
+      "summary": "KuroTools identifies only partial DAT compatibility for the 1st Chapter remake."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam-sky1r"
+      ]
+    },
+    "storefront_subtitle_labels": [
+      "en",
+      "fr",
+      "de",
+      "ja",
+      "es-ES"
+    ],
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "ja",
+      "es-ES"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "sky1Mod",
+        "sky1ModVersions"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "Loose-file loader with edition-appropriate locale directories."
+  },
+  "profile_id": "trails-in-the-sky-1st-chapter-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "This research delivery",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "This research delivery",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "launch-sky1r",
+      "url": "https://steamdb.info/app/3375780/config/"
+    },
+    {
+      "id": "sky1Mod",
+      "url": "https://github.com/Hinkiii/sora1looseload"
+    },
+    {
+      "id": "sky1ModVersions",
+      "url": "https://github.com/Hinkiii/sora1looseload/releases"
+    },
+    {
+      "id": "steam-sky1r",
+      "url": "https://store.steampowered.com/app/3375780/?l=english"
+    },
+    {
+      "id": "trFDK",
+      "url": "https://automaton-media.com/en/game-development/nihon-falcoms-in-house-game-engine-is-called-fdk-we-ask-ceo-toshihiro-kondo-about-the-technology-behind-trails-in-the-sky-1st-chapter/"
+    },
+    {
+      "id": "trKuro",
+      "url": "https://github.com/nnguyen259/KuroTools"
+    },
+    {
+      "id": "trSky1Dep",
+      "url": "https://steamdb.info/depot/3375781/"
+    }
+  ],
+  "title": {
+    "display_name": "Trails in the Sky 1st Chapter",
+    "game_id": "trails-in-the-sky-1st-chapter",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2025,
+    "stores": [
+      "steam"
+    ]
+  }
+}

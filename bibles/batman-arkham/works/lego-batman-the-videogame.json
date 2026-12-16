@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-summary-lego-batman-the-videogame",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/21000/LEGO_Batman_The_Videogame/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:lego-batman-the-videogame",
+        "label_en": "LEGO Batman: The Videogame",
+        "type": "concept"
+      },
+      "text_en": "First TT Games LEGO Batman title (works-only scope)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-batman-the-videogame-fact-robin",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-batman-the-videogame"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/21000/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "robin",
+        "type": "term"
+      },
+      "text_en": "Robin assists Batman after the villains escape from the asylum."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-batman-the-videogame-fact-villains",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-batman-the-videogame"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/21000/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "villains",
+        "type": "term"
+      },
+      "text_en": "The same story can be played from the villains’ perspective."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-batman-the-videogame-fact-fear",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-batman-the-videogame"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/LEGO-Batman/C1V1FFWQ7B17"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "fear",
+        "type": "term"
+      },
+      "text_en": "The Xbox description groups Vogelscheuche with Joker and Pinguin."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-batman-the-videogame-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "21000",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-batman-the-videogame-steam-21000",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-batman-the-videogame"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/21000/LEGO_Batman_The_Videogame/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-batman-the-videogame-steam-21000",
+        "type": "voice_edition"
+      },
+      "tracks": []
+    }
+  ],
+  "layer": {
+    "id": "work-lego-batman-the-videogame",
+    "level": "work",
+    "parents": [
+      "continuity-lego-batman",
+      "line-lego-batman-games"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "franchise": "batman-arkham",
+      "works": [
+        "lego-batman-the-videogame"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "lego-batman": 1
+    },
+    "continuities": [
+      "lego-batman"
+    ],
+    "editions": [
+      {
+        "id": "standard-2008",
+        "label_en": "Original Multi-Platform Release (2008)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "lego-batman-the-videogame-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/21000/LEGO_Batman_The_Videogame/"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Batman: The Videogame (Steam)"
+      }
+    ],
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "lego-batman-the-videogame",
+    "lines": [
+      "lego-batman-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/21000/LEGO_Batman_The_Videogame/"
+        }
+      }
+    ],
+    "release_order": 11,
+    "title_en": "LEGO Batman: The Videogame",
+    "year": 2008
+  }
+}

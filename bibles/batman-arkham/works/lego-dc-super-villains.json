@@ -1,0 +1,182 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "work-summary-lego-dc-super-villains",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://store.steampowered.com/app/829110/LEGO_DC_SuperVillains/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:lego-dc-super-villains",
+        "label_en": "LEGO DC Super-Villains",
+        "type": "concept"
+      },
+      "text_en": "TT Games villain-centric LEGO DC game (works-only scope)."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-dc-super-villains-fact-heroes",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-dc-super-villains"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/829110/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "heroes",
+        "type": "term"
+      },
+      "text_en": "The Justice League disappears and its counterparts take responsibility for Earth."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-dc-super-villains-fact-syndicate",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-dc-super-villains"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/829110/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "syndicate",
+        "type": "term"
+      },
+      "text_en": "The player joins outsiders investigating the Justice Syndicate’s intentions."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-dc-super-villains-fact-role",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-dc-super-villains"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/829110/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "role",
+        "type": "term"
+      },
+      "text_en": "The protagonist is a new villain designed by the player."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-dc-super-villains-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "829110",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-dc-super-villains-steam-829110",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-dc-super-villains"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/829110/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-dc-super-villains-steam-829110",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    }
+  ],
+  "layer": {
+    "id": "work-lego-dc-super-villains",
+    "level": "work",
+    "parents": [
+      "continuity-lego-batman",
+      "line-lego-batman-games"
+    ],
+    "revision": 2,
+    "scope_defaults": {
+      "franchise": "batman-arkham",
+      "works": [
+        "lego-dc-super-villains"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "lego-batman": 4
+    },
+    "continuities": [
+      "lego-batman"
+    ],
+    "editions": [
+      {
+        "id": "standard-2018",
+        "label_en": "Standard Edition (2018)"
+      },
+      {
+        "id": "deluxe-2018",
+        "label_en": "Deluxe Edition (2018)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "lego-dc-super-villains-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/829110/"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO DC Super-Villains (Steam)"
+      }
+    ],
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "lego-dc-super-villains",
+    "lines": [
+      "lego-batman-games"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/829110/"
+        }
+      }
+    ],
+    "release_order": 25,
+    "title_en": "LEGO DC Super-Villains",
+    "year": 2018
+  }
+}

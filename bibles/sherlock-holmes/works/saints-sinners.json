@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "saints-sinners-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1581937",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-saints-sinners-steam-1581937",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "saints-sinners"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1581937/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-saints-sinners-steam-1581937",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "saints-sinners-fact-dilemma",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "saints-sinners"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581937/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "dilemma",
+        "type": "term"
+      },
+      "text_en": "The German text contrasts state authority with street justice."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "saints-sinners-fact-start",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "saints-sinners"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1581937/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "start",
+        "type": "term"
+      },
+      "text_en": "After the second main case the quest can begin in several places around town."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "saints-sinners",
+    "level": "work",
+    "parents": [
+      "saints-sinners-setting",
+      "saints-sinners-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1581937/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "saints-sinners-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "saints-sinners-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1581937/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Sherlock Holmes Chapter One - Saints and Sinners (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "holmes-chapter-one",
+    "franchises": [
+      "sherlock-holmes"
+    ],
+    "id": "saints-sinners",
+    "lines": [
+      "saints-sinners-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1581937/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1581937/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Sherlock Holmes Chapter One - Saints and Sinners",
+    "work_type": "story_expansion",
+    "year": 2021
+  }
+}

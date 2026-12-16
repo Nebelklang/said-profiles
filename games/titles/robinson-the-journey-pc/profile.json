@@ -1,0 +1,204 @@
+{
+  "assets": {
+    "audio_voice": {
+      "container": "cry-pak",
+      "evidence": {
+        "classification": "inference",
+        "source": [
+          "rob-files",
+          "rob-store"
+        ]
+      },
+      "locales": {
+        "de": {
+          "paths": [
+            "game_robinson/localization/german.pak"
+          ]
+        },
+        "en": {
+          "paths": [
+            "game_robinson/localization/english.pak"
+          ]
+        },
+        "es-ES": {
+          "paths": [
+            "game_robinson/localization/spanish.pak"
+          ]
+        },
+        "fr": {
+          "paths": [
+            "game_robinson/localization/french.pak"
+          ]
+        },
+        "it": {
+          "paths": [
+            "game_robinson/localization/italian.pak"
+          ]
+        }
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "xml-in-cry-pak",
+          "locale_stems": {
+            "de": "german",
+            "en": "english",
+            "es-ES": "spanish",
+            "fr": "french",
+            "it": "italian"
+          },
+          "path_template": "game_robinson/localization/{stem}_xml.pak"
+        }
+      ],
+      "evidence": {
+        "classification": "inference",
+        "source": "rob-files"
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": "rob-store"
+      },
+      "narrative_cutscenes": false
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": "rob-files"
+    },
+    "required_relative_paths": [
+      "bin/win_x64/Robinson.exe",
+      "game_robinson/localization/"
+    ],
+    "version_markers": [
+      {
+        "evidence": "rob-store",
+        "source": "steam_app_id",
+        "value": "579820"
+      },
+      {
+        "evidence": "rob-files",
+        "source": "steam_depot_manifest",
+        "value": "579821:6182704996758412057"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "2016 PlayStation 4 VR edition."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source": "rob-psvr"
+      },
+      "id": "psvr"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "sources_reviewed",
+    "sources": [
+      {
+        "ref": "rob-store",
+        "url": "https://store.steampowered.com/app/579820/"
+      },
+      {
+        "ref": "rob-files",
+        "url": "https://steamdb.info/depot/579821/"
+      },
+      {
+        "ref": "rob-pc",
+        "url": "https://press.crytek.com/cryteks-robinson-the-journey-is-out-now-on-oculus-rift"
+      },
+      {
+        "ref": "rob-psvr",
+        "url": "https://press.crytek.com/robinson-the-journey-out-now-for-playstationr-vr"
+      },
+      {
+        "ref": "rob-options",
+        "url": "https://steamcommunity.com/app/579820/positivereviews/?browsefilter=toprated"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:cryengine"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source": "rob-store"
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "source": "rob-options"
+      },
+      "mechanism": "in_game_options"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it"
+    ]
+  },
+  "profile_id": "robinson-the-journey-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cry-pak",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756813/pages/23306406"
+    },
+    {
+      "id": "rob-files",
+      "url": "https://steamdb.info/depot/579821/"
+    },
+    {
+      "id": "rob-options",
+      "url": "https://steamcommunity.com/app/579820/positivereviews/?browsefilter=toprated"
+    },
+    {
+      "id": "rob-pc",
+      "url": "https://press.crytek.com/cryteks-robinson-the-journey-is-out-now-on-oculus-rift"
+    },
+    {
+      "id": "rob-psvr",
+      "url": "https://press.crytek.com/robinson-the-journey-out-now-for-playstationr-vr"
+    },
+    {
+      "id": "rob-store",
+      "url": "https://store.steampowered.com/app/579820/"
+    }
+  ],
+  "title": {
+    "display_name": "Robinson: The Journey",
+    "game_id": "robinson-the-journey",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam",
+      "oculus-home"
+    ]
+  }
+}

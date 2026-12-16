@@ -1,0 +1,516 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-depot",
+          "gk1-tech",
+          "gk1-cd"
+        ]
+      },
+      "note": "The Steam manifest exposes the disc image and a loose RESOURCE.SFX file. Sierra's technical notes distinguish packed audio and external AUD-directory WAV resources. Resolve the CD speech map before using either as a complete speech bank.",
+      "retail_cd_layout": {
+        "bit_depth": 16,
+        "channels": 1,
+        "codec": "pcm",
+        "evidence": {
+          "classification": "source_supported",
+          "confidence": "documented_unverified",
+          "refs": [
+            "gk1-cd",
+            "gk1-tech"
+          ]
+        },
+        "member_format": "wav",
+        "path_base": "mounted_retail_cd_game_data_root",
+        "paths": [
+          "AUD/"
+        ],
+        "sample_rate_hz": 22050
+      }
+    },
+    "lip_face_data": {
+      "containers": [
+        {
+          "format": "sci-sync",
+          "paths": [
+            "GK1/RESOURCE.000"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-depot",
+          "gk1-tech",
+          "sci-versions"
+        ]
+      },
+      "format_ref": "sci-sync",
+      "path_base": "steam_install_root"
+    },
+    "subtitles": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-tech",
+          "sci-feature"
+        ]
+      },
+      "format": "sci-message",
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "sci-message",
+          "paths": [
+            "GK1/RESOURCE.000"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-depot",
+          "gk1-tech"
+        ]
+      },
+      "index_path": "GK1/RESOURCE.MAP",
+      "path_base": "steam_install_root"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "sci-sequence"
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-tech"
+        ]
+      },
+      "note": "The source describes external SEQ cutscene resources. The Windows-store paths and audio association remain open."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "gk1-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "path_base": "steam_install_root",
+    "required_relative_paths": [
+      "GK1/RESOURCE.MAP",
+      "GK1/RESOURCE.000",
+      "GK1/GK1.GOG"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "495700"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "495701"
+      },
+      {
+        "source": "scummvm-game-id",
+        "value": "sci:gk1"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "GOG advertises the fully voiced edition."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-gog"
+        ]
+      },
+      "id": "gog-talkie"
+    },
+    {
+      "differences": {
+        "note": "Steam depot uses a GK1 directory and includes a DOSBox bundle and GK1.GOG disc image."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-depot"
+        ]
+      },
+      "id": "steam-dos-cd"
+    },
+    {
+      "differences": {
+        "note": "The floppy release has a separate Sierra patch line. Use its own build identity."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-tech"
+        ]
+      },
+      "id": "retail-floppy"
+    },
+    {
+      "differences": {
+        "note": "Separate enhanced remake by Phoenix Online Studios and Pinkerton Road Studio."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "gk1-anniversary"
+        ]
+      },
+      "id": "20th-anniversary"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "gk1-gog",
+      "gk1-depot",
+      "gk1-compat"
+    ],
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers_20th_Anniversary_Edition/"
+      },
+      {
+        "url": "https://sierrahelp.com/Games/GabrielKnight/GK1Help.html"
+      },
+      {
+        "url": "https://www.scummvm.org/hu/compatibility/DEV/sci%3Agk1"
+      },
+      {
+        "url": "https://steamdb.info/depot/495701/"
+      },
+      {
+        "url": "https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers"
+      },
+      {
+        "url": "https://wiki.sierrahelp.com/index.php/Gabriel_Knight:_Sins_of_the_Fathers_Technical"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/engine/features.cpp"
+      },
+      {
+        "url": "https://scicompanion.com/Documentation/importexport.html"
+      },
+      {
+        "url": "https://scicompanion.com/Documentation/intro.html"
+      },
+      {
+        "ref": "gk1-anniversary",
+        "url": "https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers_20th_Anniversary_Edition/"
+      },
+      {
+        "ref": "gk1-cd",
+        "url": "https://sierrahelp.com/Games/GabrielKnight/GK1Help.html"
+      },
+      {
+        "ref": "gk1-compat",
+        "url": "https://www.scummvm.org/hu/compatibility/DEV/sci%3Agk1"
+      },
+      {
+        "ref": "gk1-depot",
+        "url": "https://steamdb.info/depot/495701/"
+      },
+      {
+        "ref": "gk1-gog",
+        "url": "https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers"
+      },
+      {
+        "ref": "gk1-tech",
+        "url": "https://wiki.sierrahelp.com/index.php/Gabriel_Knight:_Sins_of_the_Fathers_Technical"
+      },
+      {
+        "ref": "sci-feature",
+        "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/engine/features.cpp"
+      },
+      {
+        "ref": "sci-patch",
+        "url": "https://scicompanion.com/Documentation/importexport.html"
+      },
+      {
+        "ref": "sci-versions",
+        "url": "https://scicompanion.com/Documentation/intro.html"
+      }
+    ]
+  },
+  "format_facts": {
+    "gabriel-knight-sins-of-the-fathers-1993": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "sci-audio-volume",
+              "paths": [
+                "RESOURCE.AUD",
+                "AUD/RESOURCE.AUD"
+              ]
+            },
+            {
+              "format": "sci-audio36-loose-patch",
+              "paths": [
+                "AUD/@???????.???"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-003",
+            "SI-004",
+            "SI-006"
+          ]
+        },
+        "lip_face_data": {
+          "source_ids": [
+            "SI-009",
+            "SI-015"
+          ]
+        },
+        "subtitles": {
+          "containers": [
+            {
+              "format": "sci-message-resource",
+              "paths": [
+                "RESOURCE.000"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-027"
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "sci2-message-resources",
+              "paths": [
+                "RESOURCE.MAP",
+                "RESOURCE.000"
+              ]
+            }
+          ],
+          "source_ids": [
+            "SI-002",
+            "SI-008"
+          ]
+        },
+        "video_with_audio": {
+          "containers": [
+            {
+              "format": "sierra-seq",
+              "paths": [
+                "SEQ/*.SEQ"
+              ],
+              "variant": "dos"
+            },
+            {
+              "format": "avi",
+              "paths": [
+                "AVI/*.AVI"
+              ],
+              "variant": "windows-cd"
+            }
+          ],
+          "source_ids": [
+            "SI-007",
+            "SI-020",
+            "SI-021"
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "RESOURCE.MAP",
+          "RESOURCE.000"
+        ],
+        "source_ids": [
+          "SI-002"
+        ]
+      },
+      "engine": {
+        "runtime": "scummvm-or-original-sierra-interpreter",
+        "source_ids": [
+          "SI-001",
+          "SI-002"
+        ],
+        "version": "SCI2"
+      },
+      "language_switching": {
+        "source_ids": [
+          "SI-002"
+        ]
+      },
+      "sources": [
+        "https://docs.scummvm.org/en/v2.9.0/help/release.html",
+        "https://doxygen.scummvm.org/d9/d80/class_sci_1_1_a_v_i_player.html",
+        "https://doxygen.scummvm.org/d9/dea/class_sci_1_1_s_e_q_player.html",
+        "https://github.com/scummvm/scummvm/blob/master/engines/sci/detection.cpp",
+        "https://github.com/scummvm/scummvm/blob/master/engines/sci/engine/message.cpp",
+        "https://lists.scummvm.org/pipermail/scummvm-git-logs/2017-April/074407.html",
+        "https://scicompanion.com/Documentation/lipsync.html",
+        "https://scicompanion.com/Documentation/overview.html",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/detection_tables.h",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/resource/resource.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/resource/resource_audio.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sci.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sound/decoders/sol.cpp",
+        "https://sources.debian.org/src/scummvm/2.9.0%2Bdfsg-1/engines/sci/sound/sync.cpp",
+        "https://store.steampowered.com/app/495700/",
+        "https://www.scummvm.org/compatibility/2026.4.0/sci:gk1/"
+      ],
+      "variants": [
+        {
+          "id": "dos-floppy",
+          "source_ids": [
+            "SI-002"
+          ]
+        },
+        {
+          "id": "dos-cd",
+          "source_ids": [
+            "SI-002",
+            "SI-004",
+            "SI-021"
+          ]
+        },
+        {
+          "id": "windows-cd",
+          "source_ids": [
+            "SI-002",
+            "SI-020"
+          ]
+        }
+      ]
+    }
+  },
+  "inherits": [
+    "engine:sci"
+  ],
+  "kind": "title",
+  "locales": {
+    "basis": "GOG PC talkie storefront.",
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "gk1-gog"
+      ]
+    },
+    "text": [
+      "en"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "gk1-tech",
+        "sci-patch"
+      ]
+    },
+    "note": "The technical inventory lists patch-directory loading for message and sync resources. Confirm the selected interpreter's patch directory and load order.",
+    "requires_repack": false,
+    "strategy": "sci_loose_resource_patch_on_copy"
+  },
+  "profile_id": "gabriel-knight-1-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "gk1-anniversary",
+      "url": "https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers_20th_Anniversary_Edition/"
+    },
+    {
+      "id": "gk1-cd",
+      "url": "https://sierrahelp.com/Games/GabrielKnight/GK1Help.html"
+    },
+    {
+      "id": "gk1-compat",
+      "url": "https://www.scummvm.org/hu/compatibility/DEV/sci%3Agk1"
+    },
+    {
+      "id": "gk1-depot",
+      "url": "https://steamdb.info/depot/495701/"
+    },
+    {
+      "id": "gk1-gog",
+      "url": "https://www.gog.com/en/game/gabriel_knight_sins_of_the_fathers"
+    },
+    {
+      "id": "gk1-tech",
+      "url": "https://wiki.sierrahelp.com/index.php/Gabriel_Knight:_Sins_of_the_Fathers_Technical"
+    },
+    {
+      "id": "sci-feature",
+      "url": "https://raw.githubusercontent.com/scummvm/scummvm/master/engines/sci/engine/features.cpp"
+    },
+    {
+      "id": "sci-patch",
+      "url": "https://scicompanion.com/Documentation/importexport.html"
+    },
+    {
+      "id": "sci-versions",
+      "url": "https://scicompanion.com/Documentation/intro.html"
+    }
+  ],
+  "title": {
+    "display_name": "Gabriel Knight: Sins of the Fathers",
+    "game_id": "gabriel-knight-1",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1993,
+    "stores": [
+      "gog",
+      "steam"
+    ]
+  }
+}

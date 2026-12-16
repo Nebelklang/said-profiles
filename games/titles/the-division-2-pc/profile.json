@@ -1,0 +1,228 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_finding": "snowdrop-sdf",
+      "install_root": "hunter/sdf/pc/data",
+      "locale_ids": {
+        "ar": "ar-SA",
+        "de": "de-DE",
+        "en": "en-US",
+        "es-419": "es-MX",
+        "es-ES": "es-ES",
+        "fr": "fr-FR",
+        "it": "it-IT",
+        "ja": "ja-JP",
+        "pt-BR": "pt-BR",
+        "ru": "ru-RU"
+      },
+      "path_pattern": "sdf-C-*-{locale_id}.sdfdata"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "TheDivision2.exe",
+      "hunter/sdf/pc/data/sdf.sdftoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2221490"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Separate PS4 and Xbox One builds."
+      },
+      "id": "console-ports"
+    }
+  ],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "division-steam",
+        "url": "https://store.steampowered.com/app/2221490/?l=english&cc=us"
+      },
+      {
+        "ref": "division-update",
+        "url": "https://steamdb.info/patchnotes/26291228/"
+      },
+      {
+        "ref": "division-settings",
+        "url": "https://www.ubisoft.com/en-gb/help/the-division-2/gameplay/article/accessibility-features-available-in-the-division-2/000064673"
+      },
+      {
+        "ref": "division-main",
+        "url": "https://steamdb.info/depot/2221491/"
+      },
+      {
+        "ref": "division-fr",
+        "url": "https://steamdb.info/depot/2221493/"
+      },
+      {
+        "ref": "snowdrop-audio",
+        "url": "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+      },
+      {
+        "ref": "division-it",
+        "url": "https://steamdb.info/depot/2221494/"
+      },
+      {
+        "ref": "division-de",
+        "url": "https://steamdb.info/depot/2221495/"
+      },
+      {
+        "ref": "division-es-es",
+        "url": "https://steamdb.info/depot/2221496/"
+      },
+      {
+        "ref": "division-es-419",
+        "url": "https://steamdb.info/depot/2221497/"
+      },
+      {
+        "ref": "division-pt-br",
+        "url": "https://steamdb.info/depot/2221498/"
+      },
+      {
+        "ref": "division-ru",
+        "url": "https://steamdb.info/depot/2221499/"
+      },
+      {
+        "ref": "division-ja",
+        "url": "https://steamdb.info/depot/2222561/"
+      },
+      {
+        "ref": "division-ar",
+        "url": "https://steamdb.info/depot/2222562/"
+      },
+      {
+        "ref": "division-release",
+        "url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/1Bnj0XmfkZyEcGECNxpaXc/the-division-2-launch-everything-you-need-to-know"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:snowdrop",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "locales": {
+    "subtitles": "same_as_text",
+    "switching": {
+      "menu": "Settings / Language",
+      "subtitles": "Subtitle settings"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pt-BR",
+      "ru",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "reason": "online_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "the-division-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "division-ar",
+      "url": "https://steamdb.info/depot/2222562/"
+    },
+    {
+      "id": "division-de",
+      "url": "https://steamdb.info/depot/2221495/"
+    },
+    {
+      "id": "division-es-419",
+      "url": "https://steamdb.info/depot/2221497/"
+    },
+    {
+      "id": "division-es-es",
+      "url": "https://steamdb.info/depot/2221496/"
+    },
+    {
+      "id": "division-fr",
+      "url": "https://steamdb.info/depot/2221493/"
+    },
+    {
+      "id": "division-it",
+      "url": "https://steamdb.info/depot/2221494/"
+    },
+    {
+      "id": "division-ja",
+      "url": "https://steamdb.info/depot/2222561/"
+    },
+    {
+      "id": "division-main",
+      "url": "https://steamdb.info/depot/2221491/"
+    },
+    {
+      "id": "division-pt-br",
+      "url": "https://steamdb.info/depot/2221498/"
+    },
+    {
+      "id": "division-release",
+      "url": "https://www.ubisoft.com/en-us/game/the-division/the-division-2/news-updates/1Bnj0XmfkZyEcGECNxpaXc/the-division-2-launch-everything-you-need-to-know"
+    },
+    {
+      "id": "division-ru",
+      "url": "https://steamdb.info/depot/2221499/"
+    },
+    {
+      "id": "division-settings",
+      "url": "https://www.ubisoft.com/en-gb/help/the-division-2/gameplay/article/accessibility-features-available-in-the-division-2/000064673"
+    },
+    {
+      "id": "division-steam",
+      "url": "https://store.steampowered.com/app/2221490/?l=english&cc=us"
+    },
+    {
+      "id": "division-update",
+      "url": "https://steamdb.info/patchnotes/26291228/"
+    },
+    {
+      "id": "snowdrop-audio",
+      "url": "https://www.asoundeffect.com/star-wars-outlaws-game-audio/"
+    }
+  ],
+  "title": {
+    "display_name": "Tom Clancy's The Division 2",
+    "game_id": "the-division-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

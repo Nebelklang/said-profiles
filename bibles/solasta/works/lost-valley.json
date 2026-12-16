@@ -1,0 +1,179 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lost-valley-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1723950",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lost-valley-steam-1723950",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lost-valley"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1723950/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lost-valley-steam-1723950",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lost-valley-fact-rule",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lost-valley"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1723950/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rule",
+        "type": "term"
+      },
+      "text_en": "Orenetis governs an isolated valley."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lost-valley-fact-tradition",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lost-valley"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1723950/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "tradition",
+        "type": "term"
+      },
+      "text_en": "Manacalon customs survived there despite the destruction of the enclaves."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lost-valley-fact-visitors",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lost-valley"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1723950/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "visitors",
+        "type": "term"
+      },
+      "text_en": "Visitors who stumbled into the valley failed to leave it."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lost-valley-fact-division",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lost-valley"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1723950/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "division",
+        "type": "term"
+      },
+      "text_en": "Some lords remained behind when the Rift opened."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lost-valley",
+    "level": "work",
+    "parents": [
+      "lost-valley-setting",
+      "lost-valley-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1723950/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lost-valley-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lost-valley-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1723950/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Solasta: Crown of the Magister - Lost Valley (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "crown-magister",
+    "franchises": [
+      "solasta"
+    ],
+    "id": "lost-valley",
+    "lines": [
+      "lost-valley-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1723950/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1723950/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Solasta: Crown of the Magister - Lost Valley",
+    "work_type": "story_expansion",
+    "year": 2022
+  }
+}

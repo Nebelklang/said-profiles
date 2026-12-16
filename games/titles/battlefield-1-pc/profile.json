@@ -1,0 +1,263 @@
+{
+  "assets": {
+    "audio_voice": {
+      "candidate_only": true,
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source": "bf1-content"
+      },
+      "frontend_voice_index_paths": [
+        "Data/Win32/levels/frontend/vo.sb",
+        "Data/Win32/levels/frontend/vo.toc"
+      ]
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "bf1-steam"
+      },
+      "supported": true
+    },
+    "text": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "bf1-steam"
+        ],
+        "source": "bf1-content"
+      },
+      "locale_codes": {
+        "ar": "sa",
+        "de": "de",
+        "en": "en",
+        "es-419": "es-mx",
+        "es-ES": "es",
+        "fr": "fr",
+        "it": "it",
+        "ja": "ja",
+        "pl": "pl",
+        "pt-BR": "br",
+        "ru": "ru",
+        "tr": "tr",
+        "zh-Hant": "zh"
+      },
+      "localization_index_paths": [
+        "Data/Win32/loc/<lang>.sb",
+        "Data/Win32/loc/<lang>.toc",
+        "Patch/Win32/loc/<lang>.sb",
+        "Patch/Win32/loc/<lang>.toc"
+      ]
+    },
+    "video_with_audio": {
+      "candidate_index_paths": [
+        "Data/Win32/twinklevideo.sb",
+        "Data/Win32/twinklevideo.toc",
+        "Patch/Win32/twinklevideo.sb",
+        "Patch/Win32/twinklevideo.toc"
+      ],
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "source": "bf1-content"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "corroborating_sources": [
+        "bf1-steam"
+      ],
+      "source": "bf1-content"
+    },
+    "required_relative_paths": [
+      "bf1.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1238840"
+      },
+      {
+        "source": "steam_content_depot_id",
+        "value": "1238841"
+      },
+      {
+        "source": "steam_content_depot_manifest_id",
+        "value": "6522350665639726079"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "display_name": "Revolution",
+        "store": "steam"
+      },
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "bf1-steam"
+      },
+      "id": "revolution"
+    }
+  ],
+  "evidence": {
+    "claim_status": "source_backed",
+    "confidence": "documented_unverified",
+    "engine_source": "bf-dialogue",
+    "sources": [
+      {
+        "ref": "bf1-steam",
+        "url": "https://store.steampowered.com/app/1238840/"
+      },
+      {
+        "ref": "bf1-content",
+        "url": "https://steamdb.info/depot/1238841/"
+      },
+      {
+        "ref": "bf-dialogue",
+        "url": "https://gdcvault.com/play/1026007/-Battlefield-V-AI"
+      },
+      {
+        "ref": "bf1-en",
+        "url": "https://steamdb.info/depot/1238842/"
+      },
+      {
+        "ref": "bf1-menu",
+        "url": "https://forums.ea.com/discussions/battlefield-franchise-discussion-en/re-i-cant-change-my-game-language-battlefield-1/6664754"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:frostbite"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_backed",
+        "confidence": "documented_unverified",
+        "source": "bf1-content"
+      },
+      "id": "loc-sb-stub",
+      "severity": "high",
+      "summary": "Base and patch loc .sb entries are 14-byte stubs."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_backed",
+      "confidence": "documented_unverified",
+      "source": "bf1-steam"
+    },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pt-BR",
+      "es-419"
+    ],
+    "switching": {
+      "evidence": {
+        "claim_status": "inference",
+        "confidence": "documented_unverified",
+        "corroborating_sources": [
+          "steam-language"
+        ],
+        "source": "bf1-en"
+      },
+      "mechanism": "steam_per_game_language",
+      "voice_menu": "More > Options > Audio > Voice",
+      "voice_menu_evidence": {
+        "claim_status": "source_backed",
+        "confidence": "community_reported",
+        "source": "bf1-menu"
+      }
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "pl",
+      "ru",
+      "zh-Hant",
+      "ar",
+      "ja",
+      "pt-BR",
+      "es-419",
+      "tr"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ar",
+      "ja",
+      "pt-BR",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "anti_cheat": "EA Javelin Anticheat",
+    "evidence": {
+      "claim_status": "inference",
+      "confidence": "documented_unverified",
+      "source": "bf1-steam"
+    },
+    "scope": "offline_localization_structure",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "battlefield-1-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bf-dialogue",
+      "url": "https://gdcvault.com/play/1026007/-Battlefield-V-AI"
+    },
+    {
+      "id": "bf1-content",
+      "url": "https://steamdb.info/depot/1238841/"
+    },
+    {
+      "id": "bf1-en",
+      "url": "https://steamdb.info/depot/1238842/"
+    },
+    {
+      "id": "bf1-menu",
+      "url": "https://forums.ea.com/discussions/battlefield-franchise-discussion-en/re-i-cant-change-my-game-language-battlefield-1/6664754"
+    },
+    {
+      "id": "bf1-steam",
+      "url": "https://store.steampowered.com/app/1238840/"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Battlefield 1",
+    "game_id": "battlefield-1",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

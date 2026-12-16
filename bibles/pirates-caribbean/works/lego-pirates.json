@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-pirates-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "311770",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-pirates-steam-311770",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-pirates"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/311770/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-pirates-steam-311770",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-pirates-fact-jack",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-pirates"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-3DS-Spiele/LEGO-Pirates-of-the-Caribbean-Das-Videospiel-274314.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "jack",
+        "type": "term"
+      },
+      "text_en": "Story mode follows Captain Jack Sparrow through the first four films."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-pirates-fact-will",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-pirates"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-3DS-Spiele/LEGO-Pirates-of-the-Caribbean-Das-Videospiel-274314.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "will",
+        "type": "term"
+      },
+      "text_en": "The Nintendo 3DS roster includes Will Turner, Elizabeth Swann and Captain Barbossa."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-pirates-fact-fourth",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-pirates"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/lego-pirates-of-the-caribbean-the-video-game/brh7s5qhz0q8"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "fourth",
+        "type": "term"
+      },
+      "text_en": "The Xbox description identifies On Stranger Tides as the fourth adaptation."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-pirates",
+    "level": "work",
+    "parents": [
+      "lego-pirates-setting",
+      "lego-pirates-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/311770/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-pirates-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-pirates-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/311770/"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Pirates of the Caribbean: The Video Game (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "pirates-caribbean"
+    ],
+    "id": "lego-pirates",
+    "lines": [
+      "lego-pirates-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/311770/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/311770/"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO Pirates of the Caribbean: The Video Game",
+    "year": 2011
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "audio_voice": {
+            "archive_family": "shared root VOX archives",
+            "evidence": "inference",
+            "member_pattern_basis": "ScummVM remastered code path and Double Fine locale list",
+            "member_patterns": {
+              "de-DE": "de_<id>.wav",
+              "en": "en_<id>.wav",
+              "es-ES": "es_<id>.wav",
+              "fr-FR": "fr_<id>.wav",
+              "it-IT": "it_<id>.wav",
+              "pt-BR": "pt_<id>.wav"
+            },
+            "sources": [
+              "GD",
+              "GF",
+              "GJ",
+              "GS",
+              "GP2"
+            ]
+          },
+          "lip_face_data": {
+            "archive_precedence": "loose LIP shadowing reported",
+            "loose_patterns": [
+              "en_*.lip"
+            ],
+            "sources": [
+              "GD",
+              "GX"
+            ]
+          },
+          "subtitles": {
+            "ingame": "same locale TAB as UI and dialogue",
+            "sources": [
+              "GT",
+              "GU",
+              "GD"
+            ]
+          },
+          "text": {
+            "container": "loose plain-text TAB",
+            "locale_paths": {
+              "de-DE": "grim.de.tab",
+              "en": "grim.en.tab",
+              "es-ES": "grim.es.tab",
+              "fr-FR": "grim.fr.tab",
+              "it-IT": "grim.it.tab",
+              "pt-BR": "grim.pt.tab"
+            },
+            "sources": [
+              "GD",
+              "GT",
+              "GU"
+            ]
+          },
+          "video_with_audio": {
+            "audio_codec": "Vorbis per compatible Ogg decoder; retail track inventory unresolved",
+            "format": "Ogg",
+            "paths": [
+              "MoviesHD/*.ogv"
+            ],
+            "sources": [
+              "GD",
+              "GM",
+              "GV2"
+            ],
+            "video_codec": "Theora"
+          }
+        },
+        "build_identity": {
+          "evidence": "source_backed",
+          "fingerprint_schema": "said.game.build-identity.v1",
+          "required_relative_paths": [
+            "GrimFandango.exe",
+            "grim.en.tab",
+            "VOX0000.LAB",
+            "MoviesHD/"
+          ],
+          "sources": [
+            "GD",
+            "GI"
+          ],
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": 316790
+            },
+            {
+              "source": "steam-depot-id",
+              "value": 316791
+            },
+            {
+              "source": "windows-content-manifest-id",
+              "value": "6988526267689663882"
+            }
+          ]
+        },
+        "community_tools": [
+          {
+            "evidence": "source_backed",
+            "name": "Double Fine Explorer 1.4.1",
+            "read": [
+              "remastered LAB resources",
+              "voice",
+              "text",
+              "music"
+            ],
+            "sources": [
+              "GE"
+            ],
+            "status": "released extractor/converter",
+            "url": "https://quickandeasysoftware.net/software/doublefine-explorer",
+            "write": []
+          },
+          {
+            "evidence": "source_backed",
+            "name": "GrimMod 1.1.0",
+            "read": [
+              "LAB resource lookup",
+              "loose mod assets"
+            ],
+            "sources": [
+              "GK"
+            ],
+            "status": "released Windows resource override loader",
+            "url": "https://github.com/TheHexagonCodes/grimmod",
+            "write": []
+          }
+        ],
+        "known_pitfalls": [
+          {
+            "evidence": "source_backed",
+            "id": "remaster-lip-locale",
+            "sources": [
+              "GX"
+            ],
+            "summary": "2015 PC report identifies English-timed lip sync during non-English playback."
+          },
+          {
+            "evidence": "source_backed",
+            "id": "remaster-font-glyphs",
+            "sources": [
+              "GU"
+            ],
+            "summary": "New glyph coverage may require font resource changes."
+          },
+          {
+            "evidence": "source_backed",
+            "id": "retail-runtime",
+            "sources": [
+              "GC",
+              "GK"
+            ],
+            "summary": "Remaster mod loader targets the remaster executable; ScummVM 2026.4.0 excludes the Remastered edition."
+          }
+        ],
+        "language_switching": {
+          "independent_text_voice": false,
+          "mechanism": "Options > Language",
+          "mixed_language_override": "selected locale's loose TAB contents",
+          "sources": [
+            "GO",
+            "GU"
+          ]
+        },
+        "locales": {
+          "evidence": "source_backed",
+          "sources": [
+            "GF"
+          ],
+          "text": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "it-IT",
+            "es-ES",
+            "pt-BR"
+          ],
+          "voice": [
+            "en",
+            "fr-FR",
+            "de-DE",
+            "it-IT",
+            "es-ES",
+            "pt-BR"
+          ]
+        },
+        "mod_injection": {
+          "grimmod": {
+            "paths": [
+              "Mods/"
+            ],
+            "precedence": "matching mod assets before LAB entry"
+          },
+          "native_loose_substitution": [
+            "grim.<locale>.tab",
+            "loose LIP"
+          ],
+          "sources": [
+            "GK",
+            "GU",
+            "GX"
+          ]
+        },
+        "roundtrip_status": {
+          "audio_voice": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GE",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GE",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GE",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GE",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GE",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Remastered native LAB speech and asset substitution"
+          },
+          "lip_face_data": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "GX",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "GX",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "GX",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "unverified",
+              "sources": [
+                "GX",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "GX",
+                "GK"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Remastered loose or archived LIP"
+          },
+          "text": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "GT",
+                "GU"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "GT",
+                "GU"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "GT",
+                "GU"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "unverified",
+              "sources": [
+                "GT",
+                "GU"
+              ],
+              "status": "unverified"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "GT",
+                "GU"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Remastered loose locale TAB"
+          },
+          "video_with_audio": {
+            "R0_byte_identical": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GM"
+              ],
+              "status": "unverified"
+            },
+            "R1_same_length": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GM"
+              ],
+              "status": "unverified"
+            },
+            "R2a_shorter": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GM"
+              ],
+              "status": "unverified"
+            },
+            "R2b_equal_struct": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GM"
+              ],
+              "status": "unverified"
+            },
+            "R2c_longer": {
+              "evidence": "unverified",
+              "sources": [
+                "GD",
+                "GM"
+              ],
+              "status": "unverified"
+            },
+            "scope": "Remastered OGV and native runtime"
+          }
+        }
+      },
+      "id": "remastered"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "GC",
+        "url": "https://www.scummvm.org/en/compatibility/2026.4.0/grim%3Agrim/"
+      },
+      {
+        "ref": "GD",
+        "url": "https://steamdb.info/depot/316791/"
+      },
+      {
+        "ref": "GE",
+        "url": "https://quickandeasysoftware.net/software/doublefine-explorer"
+      },
+      {
+        "ref": "GF",
+        "url": "https://www.doublefine.com/games/support/grim-fandango-remastered"
+      },
+      {
+        "ref": "GI",
+        "url": "https://store.steampowered.com/app/316790/Grim_Fandango_Remastered/"
+      },
+      {
+        "ref": "GJ",
+        "url": "https://github.com/bgbennyboy/DoubleFine-Explorer/blob/master/uDFExplorer_LABManager.pas"
+      },
+      {
+        "ref": "GK",
+        "url": "https://github.com/TheHexagonCodes/grimmod"
+      },
+      {
+        "ref": "GM",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/movie/smush.cpp"
+      },
+      {
+        "ref": "GO",
+        "url": "https://www.gog.com/forum/grim_fandango_remastered/voiceover_and_subtitles_in_different_language"
+      },
+      {
+        "ref": "GP2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/grim.cpp#L1692-L1709"
+      },
+      {
+        "ref": "GS",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/actor.cpp"
+      },
+      {
+        "ref": "GT",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/localize.cpp"
+      },
+      {
+        "ref": "GU",
+        "url": "https://github.com/iokaravas/Grim-Fandango-Remaster-Translation"
+      },
+      {
+        "ref": "GV2",
+        "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/video/theora_decoder.cpp"
+      },
+      {
+        "ref": "GX",
+        "url": "https://www.lucasdelirium.it/download/GrimRemasteredDritteTecniche.pdf#page=1"
+      },
+      {
+        "ref": "grim-depot",
+        "url": "https://steamdb.info/depot/316791/"
+      },
+      {
+        "ref": "grim-lang",
+        "url": "https://steamcommunity.com/app/316790/discussions/0/620703493336505918"
+      },
+      {
+        "ref": "grim-mod",
+        "url": "https://github.com/iokaravas/Grim-Fandango-Remaster-Translation/blob/main/README.md"
+      },
+      {
+        "ref": "grim-steam",
+        "url": "https://store.steampowered.com/app/316790/Grim_Fandango_Remastered/?cc=us&l=english"
+      },
+      {
+        "ref": "grim-tech",
+        "url": "https://www.lucasdelirium.it/download/GrimRemasteredDritteTecniche.pdf#page=1"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:grime"
+  ],
+  "kind": "title",
+  "profile_id": "grim-fandango-remastered-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "GC",
+      "url": "https://www.scummvm.org/en/compatibility/2026.4.0/grim%3Agrim/"
+    },
+    {
+      "id": "GD",
+      "url": "https://steamdb.info/depot/316791/"
+    },
+    {
+      "id": "GE",
+      "url": "https://quickandeasysoftware.net/software/doublefine-explorer"
+    },
+    {
+      "id": "GF",
+      "url": "https://www.doublefine.com/games/support/grim-fandango-remastered"
+    },
+    {
+      "id": "GI",
+      "url": "https://store.steampowered.com/app/316790/Grim_Fandango_Remastered/"
+    },
+    {
+      "id": "GJ",
+      "url": "https://github.com/bgbennyboy/DoubleFine-Explorer/blob/master/uDFExplorer_LABManager.pas"
+    },
+    {
+      "id": "GK",
+      "url": "https://github.com/TheHexagonCodes/grimmod"
+    },
+    {
+      "id": "GM",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/movie/smush.cpp"
+    },
+    {
+      "id": "GO",
+      "url": "https://www.gog.com/forum/grim_fandango_remastered/voiceover_and_subtitles_in_different_language"
+    },
+    {
+      "id": "GP2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/grim.cpp#L1692-L1709"
+    },
+    {
+      "id": "GS",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/actor.cpp"
+    },
+    {
+      "id": "GT",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/engines/grim/localize.cpp"
+    },
+    {
+      "id": "GU",
+      "url": "https://github.com/iokaravas/Grim-Fandango-Remaster-Translation"
+    },
+    {
+      "id": "GV2",
+      "url": "https://github.com/scummvm/scummvm/blob/v2.9.0/video/theora_decoder.cpp"
+    },
+    {
+      "id": "GX",
+      "url": "https://www.lucasdelirium.it/download/GrimRemasteredDritteTecniche.pdf#page=1"
+    },
+    {
+      "id": "grim-depot",
+      "url": "https://steamdb.info/depot/316791/"
+    },
+    {
+      "id": "grim-lang",
+      "url": "https://steamcommunity.com/app/316790/discussions/0/620703493336505918"
+    },
+    {
+      "id": "grim-mod",
+      "url": "https://github.com/iokaravas/Grim-Fandango-Remaster-Translation/blob/main/README.md"
+    },
+    {
+      "id": "grim-steam",
+      "url": "https://store.steampowered.com/app/316790/Grim_Fandango_Remastered/?cc=us&l=english"
+    },
+    {
+      "id": "grim-tech",
+      "url": "https://www.lucasdelirium.it/download/GrimRemasteredDritteTecniche.pdf#page=1"
+    }
+  ],
+  "title": {
+    "display_name": "Grim Fandango Remastered",
+    "evidence": "source_backed",
+    "game_id": "grim-fandango",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "sources": [
+      "GI",
+      "GF"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

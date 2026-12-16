@@ -1,0 +1,290 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "KAG playse can use a storage reference and SE buffer for voice if authored that way. Dedicated voice roots and wrappers are title-defined.",
+      "containers": [
+        {
+          "codecs": [
+            "PCM in WAV",
+            "Vorbis in Ogg where wuvorbis is present"
+          ],
+          "format": "loose-or-xp3-member",
+          "note": "Documented KAG sound locations and KiriKiri Z codec examples. These do not identify a title's voice paths or codec.",
+          "paths": [
+            "data/sound/",
+            "data.xp3",
+            "sound.xp3"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "kag-start",
+          "krz-formats"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "kag-tags"
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "additional_sources": [
+          "krz-formats"
+        ],
+        "confidence": "unknown",
+        "evidence": "unverified",
+        "source": "kag-tags"
+      }
+    },
+    "subtitles": {
+      "containers": [
+        {
+          "format": "kag-message-layer",
+          "paths": [
+            "data/scenario/",
+            "data.xp3",
+            "scenario.xp3"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "kag-start"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "kag-tags"
+      },
+      "note": "KAG script text is displayed by the message layer. Separate timed tracks and locale roots depend on the title."
+    },
+    "text": {
+      "addressing": "Storage name, plus KAG labels for script jumps and calls. XP3 entry paths use engine storage names.",
+      "containers": [
+        {
+          "format": "kag-scenario",
+          "paths": [
+            "data/scenario/**/*.ks",
+            "data.xp3",
+            "scenario.xp3"
+          ],
+          "token_profile": "kag_bracket_tags_labels_and_macros"
+        },
+        {
+          "format": "tjs-script",
+          "paths": [
+            "data/system/**/*.tjs",
+            "data.xp3",
+            "system.xp3"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "kag-tags",
+          "kag-start",
+          "xp3-tool"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "kag-prepare"
+      }
+    },
+    "video_with_audio": {
+      "addressing": "KAG video tags address movie storage and video slots.",
+      "containers": [
+        {
+          "format": "mpeg-1",
+          "note": "KiriKiri Z lists MPEG-1. Confirm the selected runtime, plugins and audio track before choosing a replacement codec.",
+          "paths": [
+            "video/",
+            "data/video/",
+            "video.xp3",
+            "data.xp3"
+          ]
+        }
+      ],
+      "evidence": {
+        "additional_sources": [
+          "kag-tags",
+          "kag-start"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "source_backed",
+        "source": "krz-formats"
+      }
+    }
+  },
+  "engine": {
+    "evidence": {
+      "additional_sources": [
+        "krz-formats"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "kag-prepare"
+    },
+    "family": "kirikiri",
+    "runtime": "kirikiri-2-kag3-or-kirikiri-z-variant"
+  },
+  "evidence": {
+    "additional_sources": [
+      "krz-formats"
+    ],
+    "confidence": "documented_unverified",
+    "evidence": "source_backed",
+    "source": "kag-prepare"
+  },
+  "kind": "engine",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "additional_sources": [
+          "krz-formats"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "kag-start"
+      },
+      "id": "variant-overrides",
+      "severity": "high",
+      "summary": "Stock KAG3 initialization is one template. KiriKiri Z binaries and individual titles can ship a different loader."
+    },
+    {
+      "evidence": {
+        "additional_sources": [
+          "kag-prepare"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "kag-tags"
+      },
+      "id": "tags-and-encoding",
+      "severity": "high",
+      "summary": "KAG scenario files contain control syntax mixed with display text."
+    },
+    {
+      "evidence": {
+        "additional_sources": [
+          "xp3-tool"
+        ],
+        "confidence": "documented_unverified",
+        "evidence": "inference",
+        "source": "kag-start"
+      },
+      "id": "member-paths",
+      "severity": "high",
+      "summary": "Stock patch registration mounts archive roots. Nested member lookup depends on the storage request."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "additional_sources": [
+        "kag-tags",
+        "kag-start"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "inference",
+      "source": "kag-prepare"
+    },
+    "note": "Locale selector, text branching and voice banks are title-defined in the documented KAG environment."
+  },
+  "mod_injection": {
+    "evidence": {
+      "additional_sources": [
+        "xp3-tool"
+      ],
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": "kag-start"
+    },
+    "load_order": "Stock KAG3 registers directory auto-paths, then same-name category archives, then patch.xp3 and contiguous patch2.xp3, patch3.xp3, and so on. Later matching auto-paths win for names resolved through them. Numbered discovery stops at the first missing numbered patch. The patch root is mounted as the auto-path.",
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "kag3_configured_xp3_patch_archive"
+  },
+  "profile_id": "kirikiri",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "additional_sources": [
+          "kag-start",
+          "kag-tags"
+        ],
+        "evidence": "unverified",
+        "source": "xp3-tool",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "additional_sources": [
+          "kag-start",
+          "kag-tags"
+        ],
+        "evidence": "unverified",
+        "source": "xp3-tool",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "additional_sources": [
+          "kag-start",
+          "kag-tags"
+        ],
+        "evidence": "unverified",
+        "source": "xp3-tool",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "additional_sources": [
+          "kag-start",
+          "kag-tags"
+        ],
+        "evidence": "unverified",
+        "source": "xp3-tool",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "additional_sources": [
+          "kag-start",
+          "kag-tags"
+        ],
+        "evidence": "unverified",
+        "source": "xp3-tool",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "kag-prepare",
+      "url": "https://krkrz.github.io/krkr2doc/kag3doc/contents/Prepare.html"
+    },
+    {
+      "id": "kag-start",
+      "url": "https://raw.githubusercontent.com/krkrz/kag3/1f3ab309106d210e3169bbbe0fb4e066ae463b42/data/system/Initialize.tjs"
+    },
+    {
+      "id": "kag-tags",
+      "url": "https://krkrz.github.io/krkr2doc/kag3doc/contents/Tags.html"
+    },
+    {
+      "id": "krz-formats",
+      "url": "https://krkrz.github.io/docs/specification/fileformat.html"
+    },
+    {
+      "id": "unverified",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    },
+    {
+      "id": "xp3-tool",
+      "url": "https://wamsoft.github.io/krkrz_dev/en/guide/Xp3Tool/"
+    }
+  ],
+  "title": {
+    "display_name": "KiriKiri / KAG3",
+    "edition": "Windows runtime reference",
+    "game_id": "kirikiri-kag",
+    "platform": "pc-windows"
+  }
+}

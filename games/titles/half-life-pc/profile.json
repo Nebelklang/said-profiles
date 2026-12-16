@@ -1,0 +1,494 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl-base",
+          "source-gold-sentence"
+        ]
+      },
+      "locales": {
+        "de": {
+          "container": "loose-wav",
+          "depot_id": 74,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-74"
+            ]
+          },
+          "paths": [
+            "valve_german/sound/"
+          ]
+        },
+        "en": {
+          "container": "loose-wav",
+          "depot_id": 1,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-base"
+            ]
+          },
+          "paths": [
+            "valve/sound/"
+          ]
+        },
+        "es-ES": {
+          "container": "loose-wav",
+          "depot_id": 75,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-75"
+            ]
+          },
+          "paths": [
+            "valve_spanish/sound/"
+          ]
+        },
+        "fr": {
+          "container": "loose-wav",
+          "depot_id": 72,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-72"
+            ]
+          },
+          "paths": [
+            "valve_french/sound/"
+          ]
+        },
+        "it": {
+          "container": "loose-wav",
+          "depot_id": 73,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-73"
+            ]
+          },
+          "paths": [
+            "valve_italian/sound/"
+          ]
+        },
+        "ko": {
+          "container": "loose-wav",
+          "depot_id": 78,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-78"
+            ]
+          },
+          "paths": [
+            "valve_koreana/sound/"
+          ]
+        },
+        "zh-Hans": {
+          "container": "loose-wav",
+          "depot_id": 77,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-77"
+            ]
+          },
+          "paths": [
+            "valve_schinese/sound/"
+          ]
+        },
+        "zh-Hant": {
+          "container": "loose-wav",
+          "depot_id": 79,
+          "evidence": {
+            "claim": "source-supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "hl-79"
+            ]
+          },
+          "paths": [
+            "valve_tchinese/sound/"
+          ]
+        }
+      },
+      "sentence_index": "valve/sound/sentences.txt"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "source-gold-mouth"
+        ]
+      },
+      "mechanism_ref": "goldsrc-studio-mouth",
+      "note": "Per-line facial tracks are unresolved."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "vgui-localization-tokens",
+          "paths": [
+            "valve/resource/valve_english.txt"
+          ]
+        },
+        {
+          "format": "goldsrc-titles",
+          "paths": [
+            "valve/titles.txt"
+          ]
+        },
+        {
+          "format": "vgui-localization-tokens",
+          "paths": [
+            "valve_french/resource/gameui_french.txt",
+            "valve_french/resource/valve_french.txt"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl-base",
+          "hl-72"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl-ann"
+        ]
+      },
+      "note": "Valve documents the restored startup intro. Its path, format and track layout are unresolved."
+    }
+  },
+  "build_identity": {
+    "content_depot_ids": [
+      1,
+      71
+    ],
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "hl-base",
+        "hl-app"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "valve/liblist.gam",
+      "valve/sound/sentences.txt"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "70"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The public PC baseline includes the anniversary changes and restores the startup intro."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl-ann"
+        ]
+      },
+      "id": "steam-25th-anniversary"
+    },
+    {
+      "differences": {
+        "note": "Public branch steam_legacy preserves the pre-25th Anniversary build."
+      },
+      "evidence": {
+        "claim": "source-supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl-ann"
+        ]
+      },
+      "id": "steam-legacy"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/twhl-community/halflife-unified-sdk/blob/master/BUILDING.md"
+      },
+      {
+        "url": "https://steamdb.info/depot/141/"
+      },
+      {
+        "url": "https://steamdb.info/depot/72/"
+      },
+      {
+        "url": "https://steamdb.info/depot/73/"
+      },
+      {
+        "url": "https://steamdb.info/depot/74/"
+      },
+      {
+        "url": "https://steamdb.info/depot/75/"
+      },
+      {
+        "url": "https://steamdb.info/depot/77/"
+      },
+      {
+        "url": "https://steamdb.info/depot/78/"
+      },
+      {
+        "url": "https://steamdb.info/depot/79/"
+      },
+      {
+        "url": "https://www.half-life.com/en/halflife/25th"
+      },
+      {
+        "url": "https://steamdb.info/app/70/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/1/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/70/?l=english"
+      },
+      {
+        "url": "https://github.com/ValveSoftware/halflife/blob/master/cl_dll/StudioModelRenderer.cpp"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ValveSoftware/halflife/master/dlls/sound.cpp"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:goldsrc"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim": "inference",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "hl-base",
+          "source-gold-sentence"
+        ]
+      },
+      "id": "sentence-index",
+      "summary": "Some sounds are addressed through sentence groups and word sequences."
+    }
+  ],
+  "locales": {
+    "additional_depot_text": [
+      {
+        "depot_id": 141,
+        "evidence": {
+          "claim": "source-supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "hl-141"
+          ]
+        },
+        "locale": "ru",
+        "note": "The public Russian depot lists interface text. Steam's store matrix omits Russian.",
+        "paths": [
+          "valve_russian/resource/valve_russian.txt"
+        ]
+      }
+    ],
+    "basis": "Steam store feature matrix",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "hl-store"
+      ]
+    },
+    "switching": {
+      "mechanism": "steam_per_game_language",
+      "shared_finding": "steam-per-game-language"
+    },
+    "text": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "goldsrc-mod-project",
+        "hl-base"
+      ]
+    },
+    "shared_finding": "goldsrc-mod-project",
+    "strategy": "isolated_goldsrc_mod_project",
+    "target_game_directory": "valve"
+  },
+  "profile_id": "half-life-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": {
+          "claim": "unverified",
+          "confidence": "unknown",
+          "source_refs": []
+        },
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "goldsrc-mod-project",
+      "url": "https://github.com/twhl-community/halflife-unified-sdk/blob/master/BUILDING.md"
+    },
+    {
+      "id": "hl-141",
+      "url": "https://steamdb.info/depot/141/"
+    },
+    {
+      "id": "hl-72",
+      "url": "https://steamdb.info/depot/72/"
+    },
+    {
+      "id": "hl-73",
+      "url": "https://steamdb.info/depot/73/"
+    },
+    {
+      "id": "hl-74",
+      "url": "https://steamdb.info/depot/74/"
+    },
+    {
+      "id": "hl-75",
+      "url": "https://steamdb.info/depot/75/"
+    },
+    {
+      "id": "hl-77",
+      "url": "https://steamdb.info/depot/77/"
+    },
+    {
+      "id": "hl-78",
+      "url": "https://steamdb.info/depot/78/"
+    },
+    {
+      "id": "hl-79",
+      "url": "https://steamdb.info/depot/79/"
+    },
+    {
+      "id": "hl-ann",
+      "url": "https://www.half-life.com/en/halflife/25th"
+    },
+    {
+      "id": "hl-app",
+      "url": "https://steamdb.info/app/70/depots/"
+    },
+    {
+      "id": "hl-base",
+      "url": "https://steamdb.info/depot/1/"
+    },
+    {
+      "id": "hl-store",
+      "url": "https://store.steampowered.com/app/70/?l=english"
+    },
+    {
+      "id": "source-gold-mouth",
+      "url": "https://github.com/ValveSoftware/halflife/blob/master/cl_dll/StudioModelRenderer.cpp"
+    },
+    {
+      "id": "source-gold-sentence",
+      "url": "https://raw.githubusercontent.com/ValveSoftware/halflife/master/dlls/sound.cpp"
+    }
+  ],
+  "title": {
+    "display_name": "Half-Life",
+    "evidence": {
+      "claim": "source-supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "hl-store"
+      ]
+    },
+    "game_id": "half-life",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 1998,
+    "stores": [
+      "steam"
+    ]
+  }
+}

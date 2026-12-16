@@ -1,0 +1,484 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mele-content",
+          "lex-isact",
+          "lex-wwise",
+          "lex-afc"
+        ]
+      },
+      "installments": {
+        "LE1": {
+          "addressing": "pcc_biosoundnodewave_streaming_data_to_isb_sample_offset_and_size",
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "mele-content",
+              "lex-isact"
+            ]
+          },
+          "locales": {
+            "de-DE": {
+              "container": "creativelabs-isact-isb",
+              "paths": [
+                "Game/ME1/BioGame/Content/Packages/ISACT/*_de.isb"
+              ]
+            },
+            "en-US": {
+              "container": "creativelabs-isact-isb",
+              "paths": [
+                "Game/ME1/BioGame/Content/Packages/ISACT/*.isb"
+              ]
+            },
+            "fr-FR": {
+              "container": "creativelabs-isact-isb",
+              "paths": [
+                "Game/ME1/BioGame/Content/Packages/ISACT/*_fr.isb"
+              ]
+            },
+            "it-IT": {
+              "container": "creativelabs-isact-isb",
+              "paths": [
+                "Game/ME1/BioGame/Content/Packages/ISACT/*_it.isb"
+              ]
+            },
+            "pl-PL": {
+              "container": "creativelabs-isact-isb",
+              "paths": [
+                "Game/ME1/BioGame/Content/Packages/ISACT/*_plpc.isb"
+              ]
+            },
+            "ru-RU": {
+              "container": "creativelabs-isact-isb",
+              "paths": [
+                "Game/ME1/BioGame/Content/Packages/ISACT/*_ra.isb"
+              ]
+            }
+          },
+          "note": "English banks have no localization suffix. The wildcard includes other ISBs, so classify by bank naming and PCC reference. PLPC and RA variants appear in the content depot while Steam lists Polish and Russian without a trilogy-wide full-audio flag.",
+          "package_locator": {
+            "evidence": {
+              "classification": "source_supported",
+              "confidence": "documented_unverified",
+              "source_refs": [
+                "mele-content"
+              ]
+            },
+            "paths": [
+              "Game/ME1/BioGame/CookedPCConsole/*_LOC_INT.pcc",
+              "Game/ME1/BioGame/CookedPCConsole/*_LOC_FR.pcc",
+              "Game/ME1/BioGame/CookedPCConsole/*_LOC_DE.pcc",
+              "Game/ME1/BioGame/CookedPCConsole/*_LOC_IT.pcc",
+              "Game/ME1/BioGame/CookedPCConsole/*_LOC_PLPC.pcc",
+              "Game/ME1/BioGame/CookedPCConsole/*_LOC_RA.pcc"
+            ]
+          }
+        },
+        "LE2": {
+          "addressing": "pcc_wwise_stream_to_afc",
+          "container": "mass-effect-afc",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "lex-afc",
+              "lex-wwise",
+              "mele-content",
+              "lex-le2-directory"
+            ]
+          },
+          "note": "The tool documents the cooked directory and AFC-based dialogue independently. Exact base-game, DLC and language-to-file lookup remains unresolved.",
+          "paths": [
+            "Game/ME2/BioGame/CookedPCConsole/*.afc"
+          ]
+        },
+        "LE3": {
+          "addressing": "pcc_wwise_stream_to_afc",
+          "container": "mass-effect-afc",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "lex-afc",
+              "lex-wwise",
+              "mele-content",
+              "lex-le3-directory"
+            ]
+          },
+          "note": "The tool documents the cooked directory and AFC-based dialogue independently. Exact base-game, DLC and language-to-file lookup remains unresolved.",
+          "paths": [
+            "Game/ME3/BioGame/CookedPCConsole/*.afc"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "addressing": "dialogue_node_and_facefx_line_reference",
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "lex-dialogue",
+          "lex-face",
+          "lex-afc",
+          "lex-le3-face"
+        ]
+      },
+      "format": "facefx-animset",
+      "installments": {
+        "LE2": {
+          "note": "Tool documents FaceFX linkage to dialogue nodes and audio events."
+        },
+        "LE3": {
+          "note": "Tool documents facial animation in dialogue packages, with TLK references and audio links."
+        }
+      }
+    },
+    "subtitles": {
+      "addressing": "dialogue_node_tlk_string_reference",
+      "containers": [
+        {
+          "format": "mass-effect-tlk"
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mele-getting-started",
+          "lex-dialogue",
+          "lex-afc"
+        ]
+      },
+      "references": "assets.text"
+    },
+    "text": {
+      "addressing": "numeric_string_reference",
+      "containers": [
+        {
+          "format": "mass-effect-package-tlk",
+          "installments": [
+            "LE1"
+          ],
+          "paths": [
+            "Game/ME1/BioGame/CookedPCConsole/*.pcc"
+          ]
+        },
+        {
+          "format": "mass-effect-external-tlk",
+          "installments": [
+            "LE2",
+            "LE3"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mele-getting-started",
+          "lex-filesystem",
+          "lex-dialogue"
+        ]
+      },
+      "note": "LE1 package-local talk tables and LE2/LE3 global and DLC talk tables are distinct layouts. Text files and speech language aliases are separate.",
+      "path_observations": [
+        {
+          "container": "mass-effect-external-tlk",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "mele-m2m3-tlk-report",
+              "lex-le2-directory"
+            ]
+          },
+          "installment": "LE2",
+          "note": "Cooked directory documented by the tool. Retail talk-table filenames are community-reported.",
+          "paths": [
+            "Game/ME2/BioGame/CookedPCConsole/*.tlk"
+          ]
+        },
+        {
+          "container": "mass-effect-external-tlk",
+          "evidence": {
+            "classification": "inference",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "mele-m2m3-tlk-report",
+              "lex-le3-directory"
+            ]
+          },
+          "installment": "LE3",
+          "note": "Cooked directory documented by the tool. Retail talk-table filenames are community-reported.",
+          "paths": [
+            "Game/ME3/BioGame/CookedPCConsole/*.tlk"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink-2",
+          "paths": [
+            "Game/Launcher/Content/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mele-content",
+          "lex-bink"
+        ]
+      },
+      "note": "Tool documentation identifies Bink 2 in Legendary Edition and BIK filename conventions. Launcher paths are documented. Retail cinematic locations and embedded track selection are unresolved per installment."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mele-content"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Game/ME1/Binaries/Win64/MassEffect1.exe",
+      "Game/ME1/BioGame/CookedPCConsole/",
+      "Game/Launcher/Content/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1328670"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Three remastered game targets and one launcher. Edition-wide locale flags follow Steam."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mele-store",
+          "mele-content"
+        ]
+      },
+      "id": "legendary-trilogy-steam"
+    },
+    {
+      "differences": {
+        "note": "EA app for Windows is a separate distribution target. Steam depot markers are store-specific."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mele-store"
+        ]
+      },
+      "id": "legendary-trilogy-ea-app"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mass-Effect-2-%26-3%3A-Redirecting%2C-Replacing-and-Adding-Audio-to-Conversations"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Creating-Bink-Movies-for-the-Mass-Effect-Trilogy"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Overview-of-the-Dialogue-Editor"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Creating-Custom-FaceFX-using-FaceFX-Editor"
+      },
+      {
+        "url": "https://me3tweaks.github.io/LegendaryExplorer/nightly/files.html"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Audio-Authoring-with-ISACT-in-LE1"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ME3Tweaks/LegendaryExplorer/master/LegendaryExplorer/LegendaryExplorerCore/GameFilesystem/LE2Directory.cs"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ME3Tweaks/LegendaryExplorer/master/LegendaryExplorer/LegendaryExplorerCore/GameFilesystem/LE3Directory.cs"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Principles-of-Facial-Animation-in-LE3"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/Mounts%2C-Patching-and-Moddesc-oh-my"
+      },
+      {
+        "url": "https://github.com/ME3Tweaks/LegendaryExplorer/wiki/LE2-%26-LE3%3A-Authoring-new-audio-with-Wwise"
+      },
+      {
+        "url": "https://steamdb.info/depot/1328671/"
+      },
+      {
+        "url": "https://github.com/abhmul/mele-modding/blob/main/docs/legendaryexplorer-wiki/Legendary-Edition-Modding-Getting-Started.md"
+      },
+      {
+        "url": "https://steamcommunity.com/app/1328670/discussions/0/4524512587348893958/"
+      },
+      {
+        "url": "https://www.reddit.com/r/masseffect/comments/nug1sd/7_june_update/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1328670/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "lex-isact"
+        ]
+      },
+      "id": "le1-isb-offsets",
+      "severity": "high",
+      "summary": "Refresh BioSoundNodeWaveStreamingData when rebuilding the external ISB. Its stored size and offset must match."
+    },
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "lex-afc",
+          "lex-dialogue"
+        ]
+      },
+      "id": "le2-le3-tlk-face-link",
+      "severity": "high",
+      "summary": "When changing an identifier, keep the dialogue node, talk table, Wwise references and FaceFX associations consistent."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mele-store"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "mele-patch-mirror",
+          "mele-m2m3-tlk-report"
+        ]
+      },
+      "independent_text_voice": true,
+      "limitations": "Reported official patch behavior allows the English override where applicable. Arbitrary voice and subtitle combinations are unresolved.",
+      "mechanism": "legendary_edition_launcher"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES",
+      "ja-JP",
+      "pl-PL",
+      "ru-RU"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "lex-home",
+        "lex-mount",
+        "lex-isact",
+        "lex-afc",
+        "lex-bink"
+      ]
+    },
+    "non_destructive": true,
+    "note": "Use the target installment's DLC mount and compatible Legendary Explorer editors. The published movie override uses the mod's Movies folder and higher mount priority. Audio references and movie assets use distinct authoring paths.",
+    "strategy": "me3tweaks_dlc_mount"
+  },
+  "profile_id": "mass-effect-legendary-edition-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Mass Effect Legendary Edition",
+    "game_id": "mass-effect-legendary-edition",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2021,
+    "stores": [
+      "steam",
+      "ea-app"
+    ]
+  }
+}

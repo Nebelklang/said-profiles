@@ -1,0 +1,299 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-asylum-content"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "ue3-upk",
+          "paths": [
+            "BmGame/CookedPC/Packages/Dialogue/*_LOC_DEU.upk"
+          ]
+        },
+        "en-US": {
+          "container": "ue3-upk",
+          "paths": [
+            "BmGame/CookedPC/Packages/Dialogue/*_LOC_INT.upk"
+          ]
+        },
+        "es-ES": {
+          "container": "ue3-upk",
+          "paths": [
+            "BmGame/CookedPC/Packages/Dialogue/*_LOC_ESN.upk"
+          ]
+        },
+        "fr-FR": {
+          "container": "ue3-upk",
+          "paths": [
+            "BmGame/CookedPC/Packages/Dialogue/*_LOC_FRA.upk"
+          ]
+        },
+        "it-IT": {
+          "container": "ue3-upk",
+          "paths": [
+            "BmGame/CookedPC/Packages/Dialogue/*_LOC_ITA.upk"
+          ]
+        }
+      },
+      "note": "Named localized dialogue package family. The presence of additional spoken assets outside this directory is unresolved."
+    },
+    "subtitles": {
+      "associated_timing_sidecars": [
+        {
+          "paired_with": "BmGame/Movies/*.bik",
+          "paths": [
+            "BmGame/Movies/*.txt"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-asylum-content"
+        ]
+      },
+      "note": "Movie sidecars are visible in the depot. Gameplay subtitle key coverage is unresolved."
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "ue3-loose-localization",
+          "paths": [
+            "BmGame/Localization/<locale-code>/*.<locale-code>"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-asylum-content"
+        ]
+      },
+      "locale_codes": {
+        "de-DE": "DEU",
+        "en-US": "INT",
+        "es-ES": "ESN",
+        "fr-FR": "FRA",
+        "it-IT": "ITA"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "BmGame/Movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-asylum-content"
+        ]
+      },
+      "note": "Paired movie sidecars exist for a subset of files. Audio presence and IDs are unresolved per movie."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-asylum-content"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Binaries/ShippingPC-BmGame.exe",
+      "BmGame/CookedPC/Packages/Dialogue/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "35140"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Baseline for the listed executable and asset paths."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-asylum-store",
+          "arkham-asylum-content"
+        ]
+      },
+      "id": "steam-goty"
+    },
+    {
+      "differences": {
+        "note": "Initial language follows Windows. The publisher documents the per-user BmEngine.ini setting."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-asylum-epic"
+        ]
+      },
+      "id": "epic-goty",
+      "locales": {
+        "switching": {
+          "evidence": {
+            "classification": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "arkham-asylum-epic"
+            ]
+          },
+          "independent_text_voice": null,
+          "key": "Language",
+          "mechanism": "bmengine_ini_language",
+          "path": "<Documents>/Square Enix/Batman Arkham Asylum GOTY/BmGame/Config/BmEngine.ini"
+        }
+      }
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-asylum-engine"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/35141/"
+      },
+      {
+        "url": "https://www.unrealengine.com/blog/batman-arkham-asylum?lang=en-US"
+      },
+      {
+        "url": "https://dcgamessupport.wbgames.com/hc/en-us/articles/360036775514-How-do-I-change-the-language-of-Batman-Arkham-Asylum-from-the-Epic-Games-Store"
+      },
+      {
+        "url": "https://store.steampowered.com/app/35140/?l=english"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-3",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "arkham-asylum-content"
+        ]
+      },
+      "id": "asylum-goty-language-depots",
+      "severity": "medium",
+      "summary": "The shared Windows content listing contains localized dialogue packages. A language selection depot does not enumerate the speech data."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "arkham-asylum-store",
+        "arkham-asylum-epic"
+      ]
+    },
+    "switching": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "steam-language",
+          "arkham-asylum-store"
+        ]
+      },
+      "mechanism": "steam_per_game_language"
+    },
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "profile_id": "batman-arkham-asylum-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "classification": "unchecked",
+        "source": "OFFENE_FRAGEN.md#retail-validation",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "title": {
+    "display_name": "Batman: Arkham Asylum",
+    "game_id": "batman-arkham-asylum",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2009,
+    "stores": [
+      "steam",
+      "epic-games-store"
+    ]
+  }
+}

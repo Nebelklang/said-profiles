@@ -1,0 +1,335 @@
+{
+  "assets": {
+    "subtitles": {
+      "containers": [
+        {
+          "basename_template": "{video_basename}{locale_suffix}.srt",
+          "format": "srt",
+          "locale_suffixes": {
+            "de-DE": "_de",
+            "en-US": "",
+            "es-ES": "_es",
+            "fr-FR": "_fr",
+            "it-IT": "_it",
+            "ru-RU": "_ru"
+          },
+          "paths": [
+            "rerelease/baseq2/video/*.srt"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-2321"
+        ],
+        "review_status": "source_supported"
+      },
+      "scope": "cinematics",
+      "toggle": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "refs": [
+            "q2-access"
+          ],
+          "review_status": "source_supported"
+        },
+        "setting": "Enable Subtitles"
+      }
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "localization_txt",
+          "member_path_pattern": "localization/loc_*.txt",
+          "paths": [
+            "rerelease/Q2Game.kpf"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-2321",
+          "q2-source-port"
+        ],
+        "review_status": "inference"
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "ogv",
+          "paths": [
+            "rerelease/baseq2/video/*.ogv"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "depot-2321"
+        ],
+        "review_status": "source_supported"
+      },
+      "video_codec": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "refs": [
+            "depot-2321",
+            "q2-theora"
+          ],
+          "review_status": "inference"
+        },
+        "value": "theora"
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-2320",
+        "depot-2321",
+        "q2-build-20742936"
+      ],
+      "review_status": "source_supported"
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "rerelease/quake2ex_steam.exe",
+      "rerelease/Q2Game.kpf"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": 2320
+      },
+      {
+        "source": "steam_build_id",
+        "value": 20742936
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "xbox-one",
+          "xbox-series",
+          "switch"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "q2-patch"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "enhanced-console"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "nightdive-q2"
+      ],
+      "review_status": "source_supported"
+    },
+    "runtime": "kex"
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sources": [
+      {
+        "ref": "app-2320",
+        "url": "https://steamdb.info/app/2320/depots/"
+      },
+      {
+        "ref": "depot-2321",
+        "url": "https://steamdb.info/depot/2321/"
+      },
+      {
+        "ref": "nightdive-q2",
+        "url": "https://nightdivestudios.com/quake-ii-game/"
+      },
+      {
+        "ref": "q2-access",
+        "url": "https://bethesda.net/en-US/news/quake-ii-enhanced-accessibility-options"
+      },
+      {
+        "ref": "q2-build-20742936",
+        "url": "https://steamdb.info/patchnotes/20742936/"
+      },
+      {
+        "ref": "q2-mod",
+        "url": "https://help.bethesda.net/app/answers/detail/a_id/61250/~/are-existing-quake-ii-mods-supported-on-pc-for-the-enhanced-version"
+      },
+      {
+        "ref": "q2-patch",
+        "url": "https://steamdb.info/patchnotes/11896198/"
+      },
+      {
+        "ref": "q2-source-port",
+        "url": "https://code.nephatrine.net/QuakeArchive/yquake2remaster"
+      },
+      {
+        "ref": "q2-store",
+        "url": "https://store.steampowered.com/app/2320/Quake_II/"
+      },
+      {
+        "ref": "q2-theora",
+        "url": "https://code.nephatrine.net/QuakeArchive/q2repro/src/commit/10392f548ef8b421dfc20713d5813881a63f1402"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:kex"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "nightdive-q2",
+          "depot-2321"
+        ],
+        "review_status": "source_supported"
+      },
+      "id": "classic-asset-coinstall",
+      "summary": "Original assets can coexist with Enhanced. Resolve Enhanced paths inside rerelease/."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "q2-store",
+        "q2-patch"
+      ],
+      "review_status": "source_supported"
+    },
+    "subtitles": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ru-RU"
+    ],
+    "text": [
+      "de-DE",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ru-RU"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "refs": [
+        "app-2320"
+      ],
+      "review_status": "source_supported"
+    },
+    "offline_tooling": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "refs": [
+          "q2-mod"
+        ],
+        "review_status": "source_supported"
+      },
+      "root": "%USERPROFILE%/Saved Games/Nightdive Studios/Quake II/baseq2/maps/",
+      "strategy": "saved_games_custom_maps"
+    },
+    "recommendation": "not_recommended",
+    "scope": "offline_campaign"
+  },
+  "profile_id": "quake-ii-2023-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "app-2320",
+      "url": "https://steamdb.info/app/2320/depots/"
+    },
+    {
+      "id": "depot-2321",
+      "url": "https://steamdb.info/depot/2321/"
+    },
+    {
+      "id": "nightdive-q2",
+      "url": "https://nightdivestudios.com/quake-ii-game/"
+    },
+    {
+      "id": "q2-access",
+      "url": "https://bethesda.net/en-US/news/quake-ii-enhanced-accessibility-options"
+    },
+    {
+      "id": "q2-build-20742936",
+      "url": "https://steamdb.info/patchnotes/20742936/"
+    },
+    {
+      "id": "q2-mod",
+      "url": "https://help.bethesda.net/app/answers/detail/a_id/61250/~/are-existing-quake-ii-mods-supported-on-pc-for-the-enhanced-version"
+    },
+    {
+      "id": "q2-patch",
+      "url": "https://steamdb.info/patchnotes/11896198/"
+    },
+    {
+      "id": "q2-source-port",
+      "url": "https://code.nephatrine.net/QuakeArchive/yquake2remaster"
+    },
+    {
+      "id": "q2-store",
+      "url": "https://store.steampowered.com/app/2320/Quake_II/"
+    },
+    {
+      "id": "q2-theora",
+      "url": "https://code.nephatrine.net/QuakeArchive/q2repro/src/commit/10392f548ef8b421dfc20713d5813881a63f1402"
+    }
+  ],
+  "title": {
+    "display_name": "Quake II (2023 Enhanced)",
+    "game_id": "quake-ii-2023",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

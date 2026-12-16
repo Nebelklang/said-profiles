@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "my-friend-peppa-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1635590",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-my-friend-peppa-steam-1635590",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "my-friend-peppa"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1635590/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-my-friend-peppa-steam-1635590",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "my-friend-peppa-fact-friend",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "my-friend-peppa"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Meine-Freundin-Peppa-Pig-2042869.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "friend",
+        "type": "term"
+      },
+      "text_en": "The player creates an animal character to become a friend of Peppa."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "my-friend-peppa-fact-search",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "my-friend-peppa"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1635590/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "search",
+        "type": "term"
+      },
+      "text_en": "One activity is helping Daddy Pig find his glasses."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "my-friend-peppa-fact-places",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "my-friend-peppa"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1635590/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "places",
+        "type": "term"
+      },
+      "text_en": "The pair can explore the museum, beach and Potato City."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "my-friend-peppa",
+    "level": "work",
+    "parents": [
+      "my-friend-peppa-setting",
+      "my-friend-peppa-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1635590/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "my-friend-peppa-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "my-friend-peppa-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1635590/"
+        },
+        "status": "confirmed",
+        "title_en": "My Friend Peppa Pig (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "peppa-pig"
+    ],
+    "id": "my-friend-peppa",
+    "lines": [
+      "my-friend-peppa-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1635590/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1635590/"
+    },
+    "status": "confirmed",
+    "title_en": "My Friend Peppa Pig",
+    "year": 2021
+  }
+}

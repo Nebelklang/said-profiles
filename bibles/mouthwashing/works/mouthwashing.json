@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "mouthwashing-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2475490",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-mouthwashing-steam-2475490",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "mouthwashing"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2475490/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-mouthwashing-steam-2475490",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mouthwashing-fact-dependence",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mouthwashing"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2475490/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "dependence",
+        "type": "term"
+      },
+      "text_en": "Curly survives but cannot speak and depends on his crew."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mouthwashing-fact-power",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mouthwashing"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2475490/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "power",
+        "type": "term"
+      },
+      "text_en": "The freighter has at most six months of power remaining."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "mouthwashing-fact-food",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "mouthwashing"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2475490/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "food",
+        "type": "term"
+      },
+      "text_en": "The food supply will fail before the power does."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mouthwashing",
+    "level": "work",
+    "parents": [
+      "mouthwashing-setting",
+      "mouthwashing-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2475490/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "mouthwashing-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mouthwashing-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2475490/"
+        },
+        "status": "confirmed",
+        "title_en": "Mouthwashing (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "mouthwashing"
+    ],
+    "id": "mouthwashing",
+    "lines": [
+      "mouthwashing-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2475490/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2475490/"
+    },
+    "status": "confirmed",
+    "title_en": "Mouthwashing",
+    "year": 2024
+  }
+}

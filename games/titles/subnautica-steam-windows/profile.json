@@ -1,0 +1,759 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": "FMOD events; title cue-to-event mapping remains unknown",
+      "bank_root": "Subnautica_Data/StreamingAssets",
+      "containers": [
+        {
+          "evidence": "source_backed",
+          "format": "fmod-studio-bank",
+          "note": "Bank filenames are present in the depot. Exact voice-to-bank and event-to-sample mappings remain unknown.",
+          "paths": [
+            "Subnautica_Data/StreamingAssets/*.bank"
+          ],
+          "source": [
+            "SN-DEPOT",
+            "SN-AUDIO"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "corroboration": [
+          "SN-DEPOT",
+          "SN-AUDIO"
+        ],
+        "source": "SN-STORE",
+        "source_refs": [
+          "sn_audio",
+          "sn_depot",
+          "sn_pda"
+        ]
+      },
+      "format": "FMOD Studio banks",
+      "locales": {
+        "en": {
+          "container": "FMOD Studio bank family",
+          "evidence": "source_backed",
+          "locale_basis": "Storefront English full-audio flag",
+          "source": [
+            "SN-STORE"
+          ]
+        }
+      },
+      "note": "English has the storefront Full Audio flag. German has Interface and Subtitles flags and an empty Full Audio cell. Per-cue language binding remains unknown.",
+      "strings_bank": "Subnautica_Data/StreamingAssets/Master Bank.strings.bank"
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "classification": "unverified",
+        "confidence": "unknown",
+        "source": "SN-DEPOT",
+        "source_refs": []
+      },
+      "note": "Face and lip animation coverage and file layout remain open."
+    },
+    "subtitles": {
+      "evidence": {
+        "assessment": "source_supported",
+        "classification": "source_backed",
+        "source": "SN-STORE",
+        "source_refs": [
+          "sn_lang"
+        ]
+      },
+      "note": "Steam advertises English and German subtitles. Keys for specific subtitle cues, timing and linkage to voice events remain unknown."
+    },
+    "text": {
+      "addressing": "Language filename and string ID.",
+      "containers": [
+        {
+          "format": "Loose keyed JSON",
+          "paths": [
+            "Subnautica_Data/StreamingAssets/SNUnmanagedData/LanguageFiles/English.json"
+          ]
+        }
+      ],
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "community_reported",
+        "corroboration": [
+          "SN-PATH"
+        ],
+        "source": "SN-LANG",
+        "source_refs": [
+          "sn_lang",
+          "sn_pda"
+        ]
+      },
+      "locations": [
+        {
+          "evidence": "source_backed",
+          "kind": "candidate shipped language directory",
+          "note": "A mod author's localization notes report this path. Its presence and shipped file schema on build 20241558 remain open.",
+          "path": "Subnautica_Data/StreamingAssets/SNUnmanagedData/LanguageFiles/",
+          "source": [
+            "SN-PATH"
+          ]
+        },
+        {
+          "addressing": "String line ID plus game language name",
+          "evidence": "source_backed",
+          "format": "JSON language overrides or API calls",
+          "kind": "Nautilus runtime line override",
+          "note": "Nautilus records JSON as a mod input and exposes SetLanguageLine. This establishes the mod schema only.",
+          "source": [
+            "SN-LANG",
+            "SN-LANG-SOURCE"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": null,
+      "evidence": {
+        "assessment": "unverified",
+        "classification": "unverified",
+        "confidence": "unknown",
+        "source": "SN-DEPOT",
+        "source_refs": []
+      },
+      "note": "Whether relevant cinematics are shipped video, scripted scenes, or both remains open."
+    }
+  },
+  "build_identity": {
+    "evidence": "source_backed",
+    "file_size_patterns": [
+      {
+        "display_size": "636.50 KiB",
+        "evidence": "source_backed",
+        "path": "Subnautica.exe",
+        "source": [
+          "SN-DEPOT"
+        ]
+      },
+      {
+        "display_size": "207.50 KiB",
+        "evidence": "source_backed",
+        "path": "Subnautica_Data/Managed/FMODUnity.dll",
+        "source": [
+          "SN-DEPOT"
+        ]
+      },
+      {
+        "display_size": "61.09 KiB",
+        "evidence": "source_backed",
+        "path": "Subnautica_Data/StreamingAssets/Master Bank.strings.bank",
+        "source": [
+          "SN-DEPOT"
+        ]
+      }
+    ],
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "note": "Path and rounded size patterns are public identification hints. No complete installation tree manifest or content fingerprint was computed.",
+    "required_relative_paths": [
+      "Subnautica.exe",
+      "Subnautica_Data/Managed/Assembly-CSharp.dll",
+      "Subnautica_Data/Managed/FMODUnity.dll",
+      "Subnautica_Data/StreamingAssets/Master Bank.bank",
+      "Subnautica_Data/StreamingAssets/Master Bank.strings.bank"
+    ],
+    "source": [
+      "SN-DEPOT",
+      "SN-BUILD"
+    ],
+    "version_markers": [
+      {
+        "evidence": "source_backed",
+        "kind": "steam_build_id",
+        "source": "SN-BUILD",
+        "value": "20241558"
+      },
+      {
+        "evidence": "source_backed",
+        "kind": "steam_windows_depot_manifest",
+        "source": "SN-DEPOT",
+        "value": "4495119477327785570"
+      }
+    ]
+  },
+  "containers": [
+    {
+      "evidence": "source_backed",
+      "format": "fmod-studio-bank",
+      "note": "The manifest lists loose FMOD banks. Their presence identifies the installation layout.",
+      "paths": [
+        "Subnautica_Data/StreamingAssets/Master Bank.bank",
+        "Subnautica_Data/StreamingAssets/Master Bank.strings.bank",
+        "Subnautica_Data/StreamingAssets/*.bank"
+      ],
+      "source": [
+        "SN-DEPOT",
+        "SN-AUDIO"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "format": "unity-addressables-support",
+      "note": "The manifest lists the runtime assembly. Catalog locations, resource keys and its use for localization remain unknown.",
+      "paths": [
+        "Subnautica_Data/Managed/Unity.Addressables.dll"
+      ],
+      "source": [
+        "SN-DEPOT"
+      ]
+    }
+  ],
+  "engine": {
+    "evidence": "inference",
+    "runtime": null,
+    "scripting_backend": "Mono",
+    "source": [
+      "SN-DEPOT",
+      "U-BACKEND"
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/tutorials/audio.md"
+      },
+      {
+        "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/guides/sml2-to-nautilus.md"
+      },
+      {
+        "url": "https://steamdb.info/depot/264712/"
+      },
+      {
+        "url": "https://subnauticamodding.github.io/Nautilus/api/Nautilus.Handlers.LanguageHandler.html"
+      },
+      {
+        "url": "https://steamcommunity.com/app/264710/discussions/0/618458030662646112/"
+      },
+      {
+        "url": "https://subnauticamodding.github.io/Nautilus/api/Nautilus.Handlers.PDAHandler.html"
+      },
+      {
+        "url": "https://store.steampowered.com/app/264710/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "format_facts": {
+    "subnautica-pc": {
+      "assets": {
+        "audio_voice": {
+          "containers": [
+            {
+              "format": "fmod-studio-bank",
+              "paths": [
+                "Subnautica_Data/StreamingAssets/*.bank"
+              ]
+            }
+          ]
+        },
+        "text": {
+          "containers": [
+            {
+              "format": "language files",
+              "paths": [
+                "Subnautica_Data/StreamingAssets/SNUnmanagedData/LanguageFiles/"
+              ]
+            }
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "Subnautica_Data/StreamingAssets/"
+        ]
+      },
+      "sources": [
+        "https://fmod.com/docs/2.04/api/core-api-sound.html",
+        "https://github.com/Bisa/Autosave",
+        "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/tutorials/audio.md",
+        "https://github.com/nolanfu/SubnauticaSoundMod",
+        "https://store.steampowered.com/app/264710/Subnautica/",
+        "https://www.fmod.com/docs/2.04/api/studio-api-eventdescription.html"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:unity",
+    "middleware:fmod"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "inference",
+      "id": "loose-language-layout",
+      "severity": "medium",
+      "source": [
+        "SN-PATH",
+        "SN-DEPOT",
+        "SN-LANG"
+      ],
+      "summary": "Community documentation and the depot establish different levels of detail for the language directory."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "custom-audio-routing",
+      "severity": "high",
+      "source": [
+        "SN-AUDIO"
+      ],
+      "summary": "Nautilus records custom FMOD integration and limitations of parallel Unity audio playback."
+    }
+  ],
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "community_reported",
+      "corroboration": [
+        "SN-LANG-SOURCE"
+      ],
+      "source": "SN-LANG",
+      "source_refs": [
+        "sn_menu"
+      ]
+    },
+    "mechanism": "Select the text language from the in-game settings (PC community report).",
+    "note": "Nautilus selects mod localization by game language. The exact user-facing selector, persistence and voice selection behavior for this build remain open."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_264710"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_264710"
+        ]
+      },
+      "voice": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_264710"
+        ]
+      }
+    },
+    "store_full_audio": [
+      "en"
+    ],
+    "switching": "Select the text language from the in-game settings (PC community report).",
+    "text": [
+      "en",
+      "fr",
+      "de",
+      "pl",
+      "ru",
+      "zh-Hans",
+      "tr",
+      "fi",
+      "it",
+      "cs",
+      "hu",
+      "es-ES",
+      "da",
+      "ja",
+      "ko",
+      "pt-BR",
+      "bg",
+      "uk",
+      "nl",
+      "sv",
+      "vi",
+      "es-419",
+      "zh-Hant",
+      "pt-PT",
+      "lv",
+      "lt",
+      "sk"
+    ],
+    "voice": [
+      "en"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "classification": "source_backed",
+      "confidence": "community_reported",
+      "corroboration": [
+        "SN-LANG",
+        "SN-AUDIO"
+      ],
+      "source": "SN-API",
+      "source_refs": [
+        "sn_audio",
+        "sn_lang",
+        "sn_pda"
+      ]
+    },
+    "load_order": [
+      "BepInEx bootstrap",
+      "Nautilus dependency before dependent plugins",
+      "Mod registers language lines or custom sound using the applicable hook"
+    ],
+    "non_destructive": true,
+    "note": "The documented route adds or overrides at runtime. Exact loader and plug-in compatibility and replacement of retail voice events require a live check.",
+    "paths": [
+      "BepInEx/plugins/"
+    ],
+    "requires_repack": false,
+    "strategy": "BepInEx with Nautilus runtime localization and optional custom FMOD event integration"
+  },
+  "profile_id": "subnautica-steam-windows",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT",
+          "SN-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT",
+          "SN-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT",
+          "SN-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT",
+          "SN-AUDIO"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT",
+          "SN-AUDIO"
+        ],
+        "status": "unverified"
+      }
+    },
+    "lip_face_data": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    },
+    "subtitles": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "SN-STORE",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "SN-STORE",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "SN-STORE",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "SN-STORE",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "SN-STORE",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "SN-LANG",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "SN-LANG",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "SN-LANG",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "SN-LANG",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "SN-LANG",
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    },
+    "video_with_audio": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "source": [
+          "SN-DEPOT"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "SN-API",
+      "url": "https://github.com/SubnauticaModding/Nautilus"
+    },
+    {
+      "id": "SN-AUDIO",
+      "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/tutorials/audio.md"
+    },
+    {
+      "id": "SN-BUILD",
+      "url": "https://steamdb.info/app/264710/depots/"
+    },
+    {
+      "id": "SN-DEPOT",
+      "url": "https://steamdb.info/depot/264712/"
+    },
+    {
+      "id": "SN-LANG",
+      "url": "https://subnauticamodding.github.io/Nautilus/api/Nautilus.Handlers.LanguageHandler.html"
+    },
+    {
+      "id": "SN-LANG-SOURCE",
+      "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Handlers/LanguageHandler.cs"
+    },
+    {
+      "id": "SN-PATH",
+      "url": "https://www.nexusmods.com/subnautica/mods/722"
+    },
+    {
+      "id": "SN-STORE",
+      "url": "https://store.steampowered.com/app/264710/Subnautica/"
+    },
+    {
+      "id": "U-BACKEND",
+      "url": "https://docs.unity.cn/6000.0/Documentation/Manual/scripting-backends.html"
+    },
+    {
+      "id": "sn_audio",
+      "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/tutorials/audio.md"
+    },
+    {
+      "id": "sn_bus",
+      "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/guides/sml2-to-nautilus.md"
+    },
+    {
+      "id": "sn_depot",
+      "url": "https://steamdb.info/depot/264712/"
+    },
+    {
+      "id": "sn_lang",
+      "url": "https://subnauticamodding.github.io/Nautilus/api/Nautilus.Handlers.LanguageHandler.html"
+    },
+    {
+      "id": "sn_menu",
+      "url": "https://steamcommunity.com/app/264710/discussions/0/618458030662646112/"
+    },
+    {
+      "id": "sn_pda",
+      "url": "https://subnauticamodding.github.io/Nautilus/api/Nautilus.Handlers.PDAHandler.html"
+    },
+    {
+      "id": "store_264710",
+      "url": "https://store.steampowered.com/app/264710/?l=english"
+    }
+  ],
+  "sources": {
+    "SN-API": {
+      "publisher": "Subnautica Modding Community",
+      "title": "Nautilus Subnautica Modding API",
+      "url": "https://github.com/SubnauticaModding/Nautilus"
+    },
+    "SN-AUDIO": {
+      "publisher": "Subnautica Modding Community",
+      "title": "Nautilus FMOD and Custom Audio tutorial",
+      "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/tutorials/audio.md"
+    },
+    "SN-BUILD": {
+      "publisher": "SteamDB",
+      "title": "Subnautica Steam branches and depots",
+      "url": "https://steamdb.info/app/264710/depots/"
+    },
+    "SN-DEPOT": {
+      "publisher": "SteamDB",
+      "title": "Windows depot 264712, manifest 4495119477327785570",
+      "url": "https://steamdb.info/depot/264712/"
+    },
+    "SN-LANG": {
+      "publisher": "Subnautica Modding Community",
+      "title": "Nautilus LanguageHandler API",
+      "url": "https://subnauticamodding.github.io/Nautilus/api/Nautilus.Handlers.LanguageHandler.html"
+    },
+    "SN-LANG-SOURCE": {
+      "publisher": "Subnautica Modding Community",
+      "title": "Nautilus LanguageHandler source",
+      "url": "https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Handlers/LanguageHandler.cs"
+    },
+    "SN-PATH": {
+      "publisher": "Tweaks and Fixes author via Nexus Mods",
+      "title": "Tweaks and Fixes, localization notes",
+      "url": "https://www.nexusmods.com/subnautica/mods/722"
+    },
+    "SN-STORE": {
+      "publisher": "Unknown Worlds Entertainment / Valve",
+      "title": "Subnautica Steam store listing",
+      "url": "https://store.steampowered.com/app/264710/Subnautica/"
+    },
+    "U-BACKEND": {
+      "publisher": "Unity",
+      "title": "Scripting backends",
+      "url": "https://docs.unity.cn/6000.0/Documentation/Manual/scripting-backends.html"
+    }
+  },
+  "title": {
+    "display_name": "Subnautica",
+    "distribution": "steam",
+    "edition": "Public Steam retail build 20241558",
+    "evidence": "source_backed",
+    "game_id": "subnautica",
+    "platform": "pc-windows",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2018,
+    "source": [
+      "SN-STORE",
+      "SN-DEPOT",
+      "SN-BUILD"
+    ],
+    "stores": [
+      "steam"
+    ]
+  }
+}

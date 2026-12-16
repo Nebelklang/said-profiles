@@ -1,0 +1,248 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "eejtsj bie oo",
+            "written": "HBO (network)"
+          },
+          {
+            "spoken": "haa bee oo",
+            "written": "hbo (education)"
+          }
+        ],
+        "rule": "Require a sense for competing readings.",
+        "when": "ambiguous surface"
+      },
+      "id": "nl-tts-token-routing",
+      "source": {
+        "url": "https://www.dbnl.org/tekst/_ned020200201_01/_ned020200201_01_0019.php"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "en pee cee",
+            "written": "NPC"
+          },
+          {
+            "spoken": "uu es bee",
+            "written": "USB"
+          }
+        ],
+        "rule": "Spell out letter names separated by spaces in synthesis text.",
+        "when": "confirmed Dutch initialism"
+      },
+      "id": "nl-tts-spell-initials",
+      "source": {
+        "url": "https://www.learndutch.org/lessons/pronunciation-dutch-alphabet/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "eej aai",
+            "written": "AI"
+          },
+          {
+            "spoken": "bie bie sie",
+            "written": "BBC"
+          }
+        ],
+        "rule": "Use speech-only Dutch cues or an upstream voice-language setting.",
+        "when": "confirmed English letter-name reading"
+      },
+      "id": "nl-tts-spell-foreign-initials",
+      "source": {
+        "url": "https://dictionary.cambridge.org/us/help/phonetics"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "vip",
+            "written": "VIP"
+          },
+          {
+            "spoken": "uufo",
+            "written": "UFO"
+          }
+        ],
+        "rule": "Use the whole-word reading.",
+        "when": "known lexicalized acronym"
+      },
+      "id": "nl-tts-spell-word",
+      "source": {
+        "url": "https://www.dbnl.org/tekst/_ned020200201_01/_ned020200201_01_0019.php"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "dat wil zeggen",
+            "written": "d.w.z."
+          }
+        ],
+        "rule": "Use its spoken expansion.",
+        "when": "known full-phrase abbreviation"
+      },
+      "id": "nl-tts-expand-abbreviation",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/afkortingen-algemene-regels"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "respawn",
+            "written": "respawn"
+          },
+          {
+            "spoken": "Final Fantasy",
+            "written": "Final Fantasy"
+          }
+        ],
+        "rule": "Retain spelling when selected.",
+        "when": "known source-like loan or foreign name"
+      },
+      "id": "nl-tts-preserve-loan",
+      "source": {
+        "url": "https://pure.knaw.nl/ws/portalfiles/portal/476236/Berteloot_Van_der_Sijs_English_in_Europe.pdf#page=13"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "kesj",
+            "written": "cache"
+          },
+          {
+            "spoken": "kootsj",
+            "written": "coach"
+          },
+          {
+            "spoken": "kaa-ie",
+            "written": "KI"
+          }
+        ],
+        "rule": "Try Dutch graphemes for vowels, consonants and syllable boundaries.",
+        "when": "documented reading with persistent synthesis error"
+      },
+      "id": "nl-tts-respell-confusion",
+      "source": {
+        "url": "https://www.dbnl.org/tekst/dona001dutc02_01/dona001dutc02_01_0008.php"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "één",
+            "written": "1"
+          },
+          {
+            "spoken": "tweeëntwintig",
+            "written": "22"
+          }
+        ],
+        "rule": "Use ordinary Dutch accents and diaereses where appropriate.",
+        "when": "ambiguous word boundary or numeral"
+      },
+      "id": "nl-tts-stress-orthography",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/getallen-uitschrijven"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "drie komma nul vijf",
+            "written": "3,05"
+          },
+          {
+            "spoken": "één punt nul punt twee",
+            "written": "1.0.2"
+          }
+        ],
+        "rule": "Render the resolved numeric rule as words before synthesis.",
+        "when": "ambiguous notation in the script"
+      },
+      "id": "nl-tts-expand-numeric",
+      "source": {
+        "url": "https://onzetaal.nl/taalloket/getallen-uitschrijven"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "vier keer drie",
+            "written": "4 × 3"
+          }
+        ],
+        "when": "symbol with confirmed semantic role"
+      },
+      "id": "nl-tts-symbol-routing",
+      "source": {
+        "url": "https://taaladvies.net/wel-of-geen-spaties-voor-en-na-leestekens-en-symbolen-algemeen/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "pee es vijf",
+            "written": "PS5"
+          }
+        ],
+        "when": "display text and synthesis text are separate fields"
+      },
+      "id": "nl-tts-preserve-edits",
+      "source": {
+        "url": "https://woordenlijst.org/zoeken/leidraad/12/1.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "markers": {
+          "documented_inventories": {
+            "en": "CMU Arpabet",
+            "ja": "romaji",
+            "zh": "pinyin"
+          },
+          "end": "<|phoneme_end|>",
+          "start": "<|phoneme_start|>"
+        },
+        "rule": "Use the documented paired marker strings for a documented symbol inventory.",
+        "when": "Drama 3, documented phoneme inventory"
+      },
+      "id": "nl-tts-phoneme-marker",
+      "source": {
+        "url": "https://docs.fish.audio/features/text-to-speech/drama-3.md"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "nl-NL",
+  "schema": "said.locale.pronunciation.v1"
+}

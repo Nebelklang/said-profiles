@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-dc-shazam-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "949221",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-dc-shazam-steam-949221",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-dc-shazam"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/949221/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-dc-shazam-steam-949221",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-dc-shazam-fact-film",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-dc-shazam"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/949221/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "film",
+        "type": "term"
+      },
+      "text_en": "The two levels are based on the Shazam film."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-dc-shazam-fact-opponents",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-dc-shazam"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/949221/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "opponents",
+        "type": "term"
+      },
+      "text_en": "Billy Batson, Freddy Freeman and Pedro Shazam face Dr. Sivana and the seven sins."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-dc-shazam",
+    "level": "work",
+    "parents": [
+      "lego-dc-shazam-setting",
+      "lego-dc-shazam-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/949221/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-dc-shazam-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-dc-shazam-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/949221/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO DC Super-Villains Shazam! Movie Level Pack 1 & 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "lego-dc-super-villains",
+    "franchises": [
+      "batman-arkham"
+    ],
+    "id": "lego-dc-shazam",
+    "lines": [
+      "lego-dc-shazam-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/949221/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/949221/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO DC Super-Villains Shazam! Movie Level Pack 1 & 2",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

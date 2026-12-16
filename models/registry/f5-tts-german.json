@@ -1,0 +1,111 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "base_model": "f5-tts"
+      },
+      "id": "base-model",
+      "source": [
+        {
+          "url": "https://huggingface.co/aihpi/F5-TTS-German"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/aihpi/F5-TTS-German/tree/main"
+        },
+        {
+          "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS/blob/main/src/f5_tts/api.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "de"
+          ],
+          "scope": "publisher_list"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/aihpi/F5-TTS-German"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "f5-tts"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/aihpi/F5-TTS-German"
+        },
+        {
+          "url": "https://pypi.org/project/f5-tts/"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "variants": {
+          "bigvgan": {
+            "checkpoint": "F5TTS_Base_bigvgan/model_295000.safetensors"
+          },
+          "vocos": {
+            "checkpoint": "F5TTS_Base/model_365000.safetensors"
+          }
+        }
+      },
+      "id": "variants",
+      "source": [
+        {
+          "url": "https://huggingface.co/aihpi/F5-TTS-German/tree/main"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "mode": "reference_audio",
+          "reference_transcript": "user_text_or_asr"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/aihpi/F5-TTS-German"
+        },
+        {
+          "url": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS/blob/main/src/f5_tts/api.py"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "f5-tts-german",
+  "schema": "said.model.registry.v1"
+}

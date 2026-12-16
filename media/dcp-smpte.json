@@ -1,0 +1,49 @@
+{
+  "category": "cinema_subtitle",
+  "facts": {
+    "fields": {
+      "ancillary": [
+        "font",
+        "sub-picture"
+      ],
+      "cpl_asset": "MainSubtitle",
+      "cue": [
+        "SpotNumber",
+        "TimeIn",
+        "TimeOut",
+        "FadeUpTime",
+        "FadeDownTime"
+      ],
+      "track_file": ".mxf",
+      "xml_fields": [
+        "Id",
+        "EditRate",
+        "TimeCodeRate",
+        "StartTime",
+        "LoadFont",
+        "SubtitleList"
+      ],
+      "xml_namespace": "http://www.smpte-ra.org/schemas/428-7/2014/DCST",
+      "xml_root": "SubtitleReel"
+    },
+    "time_base": {
+      "offset_field": "StartTime",
+      "origin": "reel",
+      "xml_clock": "HH:MM:SS:FF",
+      "xml_edit_rate_field": "EditRate",
+      "xml_frame_rate_field": "TimeCodeRate"
+    }
+  },
+  "format_id": "dcp-smpte",
+  "name": "dcp-smpte",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://ctp.dcimovies.com/5a469c66c7393136f99eb06c7039e10cfea457e3/ctp.html",
+    "https://dcpomatic.com/manual-2.18.x/pdf/dcpomatic.pdf",
+    "https://github.com/stereo3d/DCDM_3DSUB_XSLT/blob/main/DCDMSubtitle-2014.xsd",
+    "https://pub.smpte.org/doc/st428-7/20070412-pub/s428-7-2007.pdf",
+    "https://www.drastic.tv/images/documentation/st429-2-2020.pdf",
+    "https://www.drastic.tv/images/documentation/st429-5-2017.pdf",
+    "https://www.smpte-ra.org/schemas/428-7/2014/DCST"
+  ]
+}

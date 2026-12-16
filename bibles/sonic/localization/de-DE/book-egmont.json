@@ -1,0 +1,101 @@
+{
+  "entries": [
+    {
+      "channel": "publisher_catalogue",
+      "check": {
+        "kind": "contains",
+        "value": "Metal-Virus"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-metal-virus-de-book-egmont",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book-egmont",
+      "preserve_ambiguity": true,
+      "reveal_precision": "first_issue_unknown",
+      "revealed_in": {
+        "work": "comic-idw-main"
+      },
+      "scope": {
+        "continuities": [
+          "idw"
+        ],
+        "editions": [
+          "edition-idw-egmont-3"
+        ],
+        "works": [
+          "comic-idw-main"
+        ]
+      },
+      "source": {
+        "url": "https://www.egmont.de/wp-content/uploads/ECC_BAENG_VORSCHAU_H26_30_03.pdf"
+      },
+      "spoiler_policy": "withhold_until_issue_cutoff_verified",
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sonic:metal-virus",
+        "type": "term"
+      },
+      "target": "Metal-Virus",
+      "text_en": "Observed in a public publisher blurb for an announced German collection; interior dialogue was not inspected."
+    },
+    {
+      "channel": "publisher_store_copy",
+      "check": {
+        "kind": "contains",
+        "value": "Dr. Eggman"
+      },
+      "decision_type": "observed_rendering",
+      "evidence": "source_backed",
+      "id": "loc-eggman-name-de-book-egmont",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book-egmont",
+      "scope": {
+        "continuities": [
+          "idw"
+        ],
+        "editions": [
+          "edition-idw-egmont-2"
+        ],
+        "works": [
+          "comic-idw-main"
+        ]
+      },
+      "source": {
+        "url": "https://www.egmont-shop.de/sonic-comic-collection-02/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:sonic:eggman-name",
+        "type": "term"
+      },
+      "target": "Dr. Eggman"
+    }
+  ],
+  "layer": {
+    "id": "localization-de-DE-book-egmont",
+    "level": "localization_line",
+    "parents": [
+      "franchise-sonic"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "sonic",
+      "locale": "de-DE",
+      "localization_line": "de-DE:book-egmont"
+    }
+  },
+  "localization_line": {
+    "evidence": "inference",
+    "id": "de-DE:book-egmont",
+    "locale": "de-DE",
+    "source": {
+      "url": "https://www.egmont-shop.de/sonic-comic-collection-02/"
+    },
+    "status": "candidate",
+    "text_en": "Publisher-specific research routing prevents automatic inheritance of another publisher or medium wording."
+  },
+  "schema": "said.bible.layer.v1"
+}

@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "two-point-museum-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2185060",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-two-point-museum-steam-2185060",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "two-point-museum"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2185060/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-two-point-museum-steam-2185060",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "two-point-museum-fact-pair",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "two-point-museum"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2185060/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "pair",
+        "type": "term"
+      },
+      "text_en": "Memento Mile covers prehistory while Passwater Cove houses an aquarium."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "two-point-museum-fact-contrast",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "two-point-museum"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2185060/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "contrast",
+        "type": "term"
+      },
+      "text_en": "Wailon Lodge focuses on the supernatural and Bungle Wasteland on science."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "two-point-museum-fact-space",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "two-point-museum"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2185060/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "space",
+        "type": "term"
+      },
+      "text_en": "Pebberley Heights is the space museum."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "two-point-museum",
+    "level": "work",
+    "parents": [
+      "two-point-museum-setting",
+      "two-point-museum-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2185060/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "two-point-museum-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "two-point-museum-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2185060/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Two Point Museum (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "two-point"
+    ],
+    "id": "two-point-museum",
+    "lines": [
+      "two-point-museum-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2185060/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2185060/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Two Point Museum",
+    "year": 2025
+  }
+}

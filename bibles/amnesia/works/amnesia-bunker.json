@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "amnesia-bunker-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1944430",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-amnesia-bunker-steam-1944430",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "amnesia-bunker"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1944430/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-amnesia-bunker-steam-1944430",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "amnesia-bunker-fact-henri",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "amnesia-bunker"
+        ]
+      },
+      "source": {
+        "url": "https://www.xbox.com/de-de/games/store/amnesia-the-bunker/9PC15H56NGJK"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "henri",
+        "type": "term"
+      },
+      "text_en": "Henri is a French soldier left alone in a bunker during the First World War."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "amnesia-bunker-fact-officers",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "amnesia-bunker"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP1188-CUSA40995_00-AMNESIATHEBUNKER"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "officers",
+        "type": "term"
+      },
+      "text_en": "The fate of the other soldiers and the disappearance of the officers are open questions."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "amnesia-bunker-fact-light",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "amnesia-bunker"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/product/EP1188-CUSA40995_00-AMNESIATHEBUNKER"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "light",
+        "type": "term"
+      },
+      "text_en": "Henri carries a noisy hand-powered flashlight."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "amnesia-bunker",
+    "level": "work",
+    "parents": [
+      "amnesia-bunker-setting",
+      "amnesia-bunker-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1944430/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "amnesia-bunker-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "amnesia-bunker-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1944430/"
+        },
+        "status": "confirmed",
+        "title_en": "Amnesia: The Bunker (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "amnesia"
+    ],
+    "id": "amnesia-bunker",
+    "lines": [
+      "amnesia-bunker-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1944430/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1944430/"
+    },
+    "status": "confirmed",
+    "title_en": "Amnesia: The Bunker",
+    "year": 2023
+  }
+}

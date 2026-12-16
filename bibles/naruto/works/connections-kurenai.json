@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "connections-kurenai-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2171328",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-connections-kurenai-steam-2171328",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "connections-kurenai"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2171328/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-connections-kurenai-steam-2171328",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "connections-kurenai-fact-duo",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "connections-kurenai"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2171328/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "duo",
+        "type": "term"
+      },
+      "text_en": "Asuma joins Kurenai for the illusion technique."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "connections-kurenai-fact-trio",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "connections-kurenai"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2171328/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "trio",
+        "type": "term"
+      },
+      "text_en": "The second technique combines Ashura, Hashirama and Naruto."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "connections-kurenai",
+    "level": "work",
+    "parents": [
+      "connections-kurenai-setting",
+      "connections-kurenai-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2171328/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "connections-kurenai-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "connections-kurenai-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2171328/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NBUNSC - DLC Pack 3 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "storm-connections",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "connections-kurenai",
+    "lines": [
+      "connections-kurenai-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2171328/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2171328/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NBUNSC - DLC Pack 3",
+    "year": 2024
+  }
+}

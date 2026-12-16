@@ -1,0 +1,107 @@
+{
+  "entries": [
+    {
+      "channel": "dub_audio",
+      "evidence": "source_backed",
+      "id": "recording-screen-dub-classic-films",
+      "kind": "recording_channel",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-classic-films",
+      "source": {
+        "url": "https://dragonballinternational.com/guides/dubs/german-dub/"
+      },
+      "status": "candidate"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Son-Gokus Vater"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-classic-films-bardock-father-of-goku",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-classic-films",
+      "scope": {
+        "works": [
+          "bardock-father-of-goku"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/10086"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:bardock-father-of-goku",
+        "type": "term"
+      },
+      "target": "Son-Gokus Vater"
+    },
+    {
+      "check": {
+        "kind": "contains",
+        "value": "Die Geschichte von Trunks"
+      },
+      "evidence": "source_backed",
+      "id": "loc-screen-dub-classic-films-history-of-trunks",
+      "kind": "localization_decision",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub-classic-films",
+      "scope": {
+        "works": [
+          "history-of-trunks"
+        ]
+      },
+      "source": {
+        "url": "https://www.synchronkartei.de/film/10082"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:history-of-trunks",
+        "type": "term"
+      },
+      "target": "Die Geschichte von Trunks"
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "de-DE:screen-dub-classic-films",
+    "label_en": "German classic film releases",
+    "level": "localization_line",
+    "locale": "de-DE",
+    "parents": [
+      "de-DE:screen-dub"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "localization_lines": [
+        "de-DE:screen-dub-classic-films"
+      ],
+      "works": [
+        "curse-of-the-blood-rubies",
+        "sleeping-princess",
+        "mystical-adventure",
+        "dead-zone",
+        "worlds-strongest",
+        "tree-of-might",
+        "lord-slug",
+        "coolers-revenge",
+        "return-of-cooler",
+        "super-android-13",
+        "broly-legendary-super-saiyan",
+        "bojack-unbound",
+        "broly-second-coming",
+        "bio-broly",
+        "fusion-reborn",
+        "wrath-of-the-dragon",
+        "bardock-father-of-goku",
+        "history-of-trunks"
+      ]
+    },
+    "source": {
+      "url": "https://dragonballinternational.com/guides/dubs/german-dub/"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

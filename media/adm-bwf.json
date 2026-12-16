@@ -1,0 +1,43 @@
+{
+  "category": "audio_metadata_container",
+  "facts": {
+    "audio": "PCM",
+    "metadata": "ADM_XML",
+    "rules": [
+      {
+        "evidence": "source_backed",
+        "id": "standards",
+        "sources": [
+          "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2076-3-202502-I!!PDF-E.pdf",
+          "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2088-2-202511-I!!PDF-E.pdf"
+        ],
+        "value": {
+          "adm": "2025-02",
+          "bw64": "2025-11"
+        }
+      }
+    ]
+  },
+  "file_extensions": [
+    ".wav"
+  ],
+  "format_id": "adm-bwf",
+  "name": "ADM metadata in Broadcast Wave / BW64 audio",
+  "schema": "said.media.format.v1",
+  "sources": [
+    "https://adm.ebu.io/tech/adm_software.html",
+    "https://ear.readthedocs.io/en/latest/usage.html",
+    "https://ebu-adm-toolbox.readthedocs.io/en/latest/config_file.html",
+    "https://github.com/ebu/libadm",
+    "https://github.com/ebu/libbw64",
+    "https://partnerhelp.netflixstudios.com/hc/en-us/articles/38234663714835-BWAV-ADM-Creation-Guidelines-for-Dubbing",
+    "https://professionalsupport.dolby.com/s/article/Overview-of-Dolby-Atmos-Master-File-Formats",
+    "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2076-3-202502-I!!PDF-E.pdf",
+    "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2088-2-202511-I!!PDF-E.pdf"
+  ],
+  "spec": {
+    "owner": "International Telecommunication Union",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2076-3-202502-I!!PDF-E.pdf",
+    "version": "ADM BS.2076-3 (02/2025); BW64 BS.2088-2 (11/2025)"
+  }
+}

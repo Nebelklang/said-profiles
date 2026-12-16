@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "the-room-vr-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1104380",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-the-room-vr-steam-1104380",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "the-room-vr"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1104380/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-the-room-vr-steam-1104380",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-room-vr-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-room-vr"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/concept/234820"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "The case opens in London at the British Institute of Archaeology in 1908."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-room-vr-fact-subject",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-room-vr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1104380/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "subject",
+        "type": "term"
+      },
+      "text_en": "The police investigate the disappearance of a respected Egyptologist."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-room-vr-fact-otherworld",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-room-vr"
+        ]
+      },
+      "source": {
+        "url": "https://store.playstation.com/de-de/concept/234820"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "otherworld",
+        "type": "term"
+      },
+      "text_en": "The investigation blurs the boundary between reality and illusion."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "the-room-vr",
+    "level": "work",
+    "parents": [
+      "the-room-vr-setting",
+      "the-room-vr-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1104380/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "the-room-vr-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "the-room-vr-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1104380/"
+        },
+        "status": "confirmed",
+        "title_en": "The Room VR: A Dark Matter (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "the-room"
+    ],
+    "id": "the-room-vr",
+    "lines": [
+      "the-room-vr-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1104380/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1104380/"
+    },
+    "status": "confirmed",
+    "title_en": "The Room VR: A Dark Matter",
+    "year": 2020
+  }
+}

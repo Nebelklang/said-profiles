@@ -1,0 +1,91 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "max_speakers_per_line": 1,
+          "prefix": "-",
+          "prefix_on": "each"
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "read_aloud_style": "quotes",
+          "use_for": [
+            "unfamiliar_foreign_words",
+            "electronic_media_speaker_absent",
+            "narration_or_voiceover",
+            "sung_lyrics",
+            "recited_poetry",
+            "speech_emphasis_if_needed",
+            "sung_or_recited_prayers"
+          ],
+          "work_titles_style": "quotes"
+        },
+        "language": "German",
+        "lines": {
+          "avoid_short_top_line_words": 2,
+          "break_at": [
+            "grammatical_boundary",
+            "semantic_boundary"
+          ],
+          "early_break_to_avoid_obscuring_visuals": true,
+          "max_chars_per_line": 42,
+          "max_sentences_preferred": 3,
+          "pyramid_for_bottom": "bottom_heavy"
+        },
+        "numbers": {
+          "consistent_notation": true,
+          "measurement_units": [
+            "full",
+            "abbreviated"
+          ],
+          "numerals_from": 13,
+          "spell_out_range": [
+            1,
+            12
+          ]
+        },
+        "quotes": {
+          "multi_cue": "whole_quote",
+          "nested": "single_straight",
+          "outer": "double_straight",
+          "punctuation": "inside_independent_clause",
+          "titles": "outer"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "adult": 17,
+              "children": 13
+            },
+            "sdh": {
+              "adult": 20,
+              "children": 17
+            }
+          }
+        },
+        "sdh": {
+          "audio_tail_extension_condition": "gap_and_shot_timing_allow",
+          "audio_tail_extension_max_s": 1,
+          "dub_basis": "dub_audio_or_script",
+          "label_case": "lowercase_except_proper_nouns",
+          "label_delimiter": "square_brackets",
+          "label_italics": false,
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_delimiter": "♪",
+          "plot_significant_sound": "caption_unless_clear_from_visuals",
+          "separate_hyphens_for_distinct_sources": true,
+          "speaker_id_with_dialogue": "same_line_preferred"
+        }
+      },
+      "id": "de",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351587-German-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "de",
+  "schema": "said.locale.research.v1"
+}

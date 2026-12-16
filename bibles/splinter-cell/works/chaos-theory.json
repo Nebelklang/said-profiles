@@ -1,0 +1,138 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "chaos-theory-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "13570",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-chaos-theory-steam-13570",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "chaos-theory"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/13570/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-chaos-theory-steam-13570",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chaos-theory-fact-role",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chaos-theory"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/13570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "role",
+        "type": "term"
+      },
+      "text_en": "Sam serves as an elite operative of Third Echelon."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "chaos-theory-fact-locations",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "chaos-theory"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/13570/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "locations",
+        "type": "term"
+      },
+      "text_en": "The story takes Sam to a freighter in the Pacific and a bathhouse in Tokyo."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "chaos-theory",
+    "level": "work",
+    "parents": [
+      "chaos-theory-setting",
+      "chaos-theory-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/13570/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "chaos-theory-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "chaos-theory-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/13570/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Tom Clancy’s Splinter Cell: Chaos Theory (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "splinter-cell"
+    ],
+    "id": "chaos-theory",
+    "lines": [
+      "chaos-theory-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/13570/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/13570/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Tom Clancy’s Splinter Cell: Chaos Theory",
+    "year": 2005
+  }
+}

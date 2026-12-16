@@ -1,0 +1,288 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "evidence": "inference",
+        "source": [
+          "ID-FS",
+          "ID-SOUND",
+          "DOOM-DATA"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "container": "PK4 virtual path sound/vo/german/",
+          "paths": [
+            "base/"
+          ]
+        },
+        "en-US": {
+          "container": "PK4 virtual path sound/vo/",
+          "paths": [
+            "base/"
+          ]
+        }
+      },
+      "note": "Voice path patterns reflect engine probing. Locale membership of individual PK4 files is open."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "DOOM-DATA"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "match_scope": "discovery_only",
+    "note": "Public structure anchors only. Rounded depot sizes are descriptive and must not be used as equality checks. Exact local build matching is pending.",
+    "required_relative_paths": [
+      "Doom3.exe",
+      "base/pak000.pk4"
+    ],
+    "size_observations": [
+      {
+        "display_size": "336.80 MiB",
+        "path": "base/pak000.pk4",
+        "source": [
+          "DOOM-DATA"
+        ]
+      }
+    ],
+    "version_markers": [
+      {
+        "note": "Patched Steam data baseline described by the source-port project.",
+        "source": "DOOM-PORT",
+        "value": "1.3.1"
+      }
+    ]
+  },
+  "community_tools": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "ID-FS",
+        "DOOM-PORT",
+        "SH-7Z"
+      ]
+    },
+    "names": [
+      "7-Zip",
+      "dhewm3"
+    ],
+    "status": "Stable archive tooling plus public classic engine source and a maintained source port. Port playback is a separate runtime outcome."
+  },
+  "engine": {
+    "evidence": {
+      "source": [
+        "DOOM-PC",
+        "ID-FS",
+        "DOOM-PORT"
+      ]
+    },
+    "runtime": "Classic id Tech 4 retail executable"
+  },
+  "inherits": [
+    "engine:id-tech"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "source_backed",
+      "id": "idtech-generation",
+      "severity": "high",
+      "source": [
+        "DOOM-PC",
+        "ID-FS",
+        "ID-SOUND"
+      ],
+      "summary": "The ZIP-based PK4 and sys_lang behavior are scoped to classic id Tech 4."
+    }
+  ],
+  "profile_id": "doom-3-classic-steam",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "scope": "the classic voice overlay or PK4",
+        "source": [
+          "ID-FS",
+          "ID-SOUND"
+        ],
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "evidence": "unverified",
+        "note": "No published byte-identical no-op comparison was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "evidence": "unverified",
+        "note": "No measured same-length replacement was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "evidence": "unverified",
+        "note": "No measured shorter replacement was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "evidence": "source_backed",
+        "note": "The documented VFS can mount localized mod files. No comparison on the chosen retail build was run. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "partial"
+      },
+      "R2c_longer": {
+        "evidence": "unverified",
+        "note": "No measured longer replacement was identified. Scope is the classic .lang dictionary and PK4.",
+        "source": [
+          "ID-FS",
+          "ID-LOC"
+        ],
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "DOOM-DATA",
+      "url": "https://steamdb.info/depot/9051/"
+    },
+    {
+      "id": "DOOM-PC",
+      "url": "https://store.steampowered.com/app/9050/"
+    },
+    {
+      "id": "DOOM-PORT",
+      "url": "https://dhewm3.org/#getting-the-game-data"
+    },
+    {
+      "id": "ID-FS",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/FileSystem.cpp"
+    },
+    {
+      "id": "ID-LOC",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/Common.cpp"
+    },
+    {
+      "id": "ID-SOUND",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/sound/snd_shader.cpp"
+    },
+    {
+      "id": "ID-VIDEO",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/renderer/Cinematic.cpp"
+    },
+    {
+      "id": "SH-7Z",
+      "url": "https://www.7-zip.org/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DOOM-DATA",
+      "url": "https://steamdb.info/depot/9051/"
+    },
+    {
+      "id": "DOOM-PC",
+      "url": "https://store.steampowered.com/app/9050/"
+    },
+    {
+      "id": "DOOM-PORT",
+      "url": "https://dhewm3.org/#getting-the-game-data"
+    },
+    {
+      "id": "ID-FS",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/FileSystem.cpp"
+    },
+    {
+      "id": "ID-LOC",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/framework/Common.cpp"
+    },
+    {
+      "id": "ID-SOUND",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/sound/snd_shader.cpp"
+    },
+    {
+      "id": "ID-VIDEO",
+      "url": "https://github.com/id-Software/DOOM-3/blob/master/neo/renderer/Cinematic.cpp"
+    },
+    {
+      "id": "SH-7Z",
+      "url": "https://www.7-zip.org/"
+    }
+  ],
+  "title": {
+    "display_name": "DOOM 3",
+    "distribution": "steam",
+    "edition": "Classic, initial 2004 title with Steam patches",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "evidence": "source_backed",
+      "source": [
+        "DOOM-PC",
+        "ID-FS",
+        "DOOM-PORT"
+      ]
+    },
+    "game_id": "doom-3",
+    "platform": "pc-windows",
+    "steam_app_id": 9050
+  }
+}

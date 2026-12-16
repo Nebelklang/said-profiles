@@ -1,0 +1,142 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "sky-fortress-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "400551",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-sky-fortress-steam-400551",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "sky-fortress"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/400551/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-sky-fortress-steam-400551",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sky-fortress-fact-order",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sky-fortress"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/400551/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "order",
+        "type": "term"
+      },
+      "text_en": "Sky Fortress opens the three-part expansion pass."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "sky-fortress-fact-threat",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "sky-fortress"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/400551/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "threat",
+        "type": "term"
+      },
+      "text_en": "The flying fortress puts Medici in danger."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "sky-fortress",
+    "level": "work",
+    "parents": [
+      "sky-fortress-setting",
+      "sky-fortress-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/400551/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "sky-fortress-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "sky-fortress-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/400551/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Just Cause 3: Sky Fortress (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "just-cause-3",
+    "franchises": [
+      "just-cause"
+    ],
+    "id": "sky-fortress",
+    "lines": [
+      "sky-fortress-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/400551/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/400551/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Just Cause 3: Sky Fortress",
+    "work_type": "story_expansion",
+    "year": 2016
+  }
+}

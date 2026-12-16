@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "the-room-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "288160",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-the-room-steam-288160",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "the-room"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/288160/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-the-room-steam-288160",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-room-fact-start",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-room"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/The-Room-1456700.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "start",
+        "type": "term"
+      },
+      "text_en": "The investigation follows a trail of letters to a puzzle box."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-room-fact-change",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-room"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/The-Room-1456700.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "change",
+        "type": "term"
+      },
+      "text_en": "Solving challenges transforms and opens the box."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "the-room-fact-lens",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "the-room"
+        ]
+      },
+      "source": {
+        "url": "https://www.fireproofgames.com/games/the-room"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "lens",
+        "type": "term"
+      },
+      "text_en": "The eyepiece reveals messages and helps activate mechanisms."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "the-room",
+    "level": "work",
+    "parents": [
+      "the-room-setting",
+      "the-room-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/288160/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "the-room-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "the-room-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/288160/"
+        },
+        "status": "confirmed",
+        "title_en": "The Room (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "the-room"
+    ],
+    "id": "the-room",
+    "lines": [
+      "the-room-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/288160/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/288160/"
+    },
+    "status": "confirmed",
+    "title_en": "The Room",
+    "year": 2014
+  }
+}

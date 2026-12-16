@@ -1,0 +1,542 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "fleurs_sentence_reading": {
+          "columns": [
+            "median_duration_ratio_target_over_en",
+            "q1_ratio",
+            "q3_ratio",
+            "matched_sentences"
+          ],
+          "evidence": "source_backed",
+          "ratio_statistic": "median_and_quartiles_of_sentence_median_target_seconds_over_sentence_median_en_seconds",
+          "source": [
+            "fleurs_measurement",
+            "fleurs_configs"
+          ],
+          "source_locale": "en-US",
+          "time_basis": "file_duration_minus_language_median_edge_silence_at_5_percent_amplitude",
+          "values": {
+            "cmn-Hans-CN": [
+              0.88,
+              0.66,
+              1.11,
+              349
+            ],
+            "de-DE": [
+              1.17,
+              0.87,
+              1.52,
+              347
+            ],
+            "es-419": [
+              1.04,
+              0.87,
+              1.2,
+              348
+            ],
+            "fi-FI": [
+              1.12,
+              0.93,
+              1.3,
+              348
+            ],
+            "fr-FR": [
+              0.81,
+              0.64,
+              1.01,
+              332
+            ],
+            "it-IT": [
+              1.33,
+              1.09,
+              1.62,
+              346
+            ],
+            "ja-JP": [
+              1.42,
+              1.2,
+              1.69,
+              321
+            ],
+            "ko-KR": [
+              1.05,
+              0.83,
+              1.24,
+              270
+            ],
+            "pl-PL": [
+              0.91,
+              0.8,
+              1.07,
+              330
+            ],
+            "pt-BR": [
+              1.14,
+              0.96,
+              1.3,
+              349
+            ],
+            "ru-RU": [
+              1.09,
+              0.91,
+              1.29,
+              344
+            ],
+            "tr-TR": [
+              1.13,
+              0.95,
+              1.32,
+              329
+            ]
+          }
+        },
+        "human_dub": {
+          "character_delta_percent": {
+            "de": {
+              "counting": "letters_and_punctuation_except_spaces",
+              "evidence": "source_backed",
+              "scope": "three_sequences_one_film",
+              "source": [
+                "schroeter"
+              ],
+              "statistic": "total_corpus_delta_vs_en",
+              "value": 13.4
+            }
+          },
+          "english_over_dub_ratios": {
+            "columns": [
+              "visibility",
+              "paired_lines",
+              "character_mean",
+              "character_sd",
+              "duration_mean",
+              "duration_sd"
+            ],
+            "evidence": "source_backed",
+            "scope": "one_series_regional_variety_unspecified",
+            "source": [
+              "karakanta"
+            ],
+            "statistic": "mean_and_sd_of_pairwise_en_over_target_ratios",
+            "target_language": "es",
+            "values": [
+              [
+                "onscreen",
+                4163,
+                1.1,
+                0.27,
+                1.04,
+                0.31
+              ],
+              [
+                "offscreen",
+                1200,
+                1.1,
+                0.38,
+                1.07,
+                0.36
+              ],
+              [
+                "mixed",
+                1614,
+                1.13,
+                0.29,
+                1.04,
+                0.24
+              ]
+            ]
+          },
+          "onscreen_character_delta_thresholds": {
+            "columns": [
+              "at_least_10_percent_longer",
+              "at_least_10_percent_shorter"
+            ],
+            "evidence": "source_backed",
+            "source": [
+              "brannon"
+            ],
+            "statistic": "percent_of_paired_lines",
+            "values": {
+              "de": [
+                53,
+                16
+              ],
+              "es": [
+                30,
+                42
+              ]
+            }
+          },
+          "word_or_token_delta_percent": {
+            "es": {
+              "evidence": "inference",
+              "paired_lines": 6977,
+              "scope": "one_series",
+              "source": [
+                "karakanta"
+              ],
+              "source_count": 56368,
+              "target_count": 48538,
+              "unit": "tokens",
+              "value": -13.9
+            },
+            "it": {
+              "evidence": "inference",
+              "scope": "one_film_same_release",
+              "source": [
+                "dangelo"
+              ],
+              "source_count": 4501,
+              "target_count": 3575,
+              "unit": "words",
+              "value": -20.6
+            }
+          }
+        },
+        "locale_keys": {
+          "cmn-CN": {
+            "fleurs_sample_key": "cmn-Hans-CN",
+            "speech_sample_key": "cmn",
+            "ui_sample_key": "zh-Hans"
+          },
+          "de-DE": {
+            "speech_sample_key": "de",
+            "ui_sample_key": "de"
+          },
+          "es-ES": {
+            "speech_sample_key": "es",
+            "ui_sample_key": "es"
+          },
+          "fi-FI": {
+            "speech_sample_key": "fi",
+            "ui_sample_key": "fi"
+          },
+          "fr-FR": {
+            "speech_sample_key": "fr",
+            "ui_sample_key": "fr"
+          },
+          "it-IT": {
+            "speech_sample_key": "it",
+            "ui_sample_key": "it"
+          },
+          "ja-JP": {
+            "speech_sample_key": "ja",
+            "ui_sample_key": "ja"
+          },
+          "ko-KR": {
+            "speech_sample_key": "ko",
+            "ui_sample_key": "ko"
+          },
+          "pl-PL": {
+            "speech_sample_key": "pl",
+            "ui_sample_key": "pl"
+          },
+          "pt-BR": {
+            "speech_sample_key": "pt-BR",
+            "ui_sample_key": "pt-BR"
+          },
+          "ru-RU": {
+            "speech_sample_key": "ru",
+            "ui_sample_key": "ru"
+          },
+          "tr-TR": {
+            "speech_sample_key": "tr",
+            "ui_sample_key": "tr"
+          }
+        },
+        "parallel_passage_reading": {
+          "duration_ratio_statistic": "sum_of_target_passage_mean_seconds / sum_of_en_passage_mean_seconds",
+          "evidence": "inference",
+          "matched_passages": 15,
+          "native_speakers_per_language": 10,
+          "rate_columns": [
+            "mean_canonical_syllables_per_s",
+            "q1_canonical_syllables_per_s",
+            "q3_canonical_syllables_per_s",
+            "recordings"
+          ],
+          "rate_statistic": "mean_and_recording_quartiles_of_NS_over_Duration",
+          "removed_silent_pauses_over_ms": 150,
+          "source": [
+            "coupe",
+            "coupe_data"
+          ],
+          "values": {
+            "cmn": {
+              "duration_ratio_target_over_en": 0.945,
+              "rate": [
+                5.86,
+                5.36,
+                6.34,
+                150
+              ]
+            },
+            "de": {
+              "duration_ratio_target_over_en": 1.234,
+              "rate": [
+                6.09,
+                5.17,
+                6.96,
+                75
+              ]
+            },
+            "en": {
+              "rate": [
+                6.34,
+                5.89,
+                6.82,
+                60
+              ]
+            },
+            "es": {
+              "duration_ratio_target_over_en": 1.17,
+              "rate": [
+                7.73,
+                7.34,
+                8.02,
+                150
+              ]
+            },
+            "fi": {
+              "duration_ratio_target_over_en": 1.121,
+              "rate": [
+                7.17,
+                6.94,
+                7.55,
+                150
+              ]
+            },
+            "fr": {
+              "duration_ratio_target_over_en": 1.029,
+              "rate": [
+                6.88,
+                6.38,
+                7.31,
+                150
+              ]
+            },
+            "it": {
+              "duration_ratio_target_over_en": 1.107,
+              "rate": [
+                7.16,
+                6.5,
+                7.77,
+                54
+              ]
+            },
+            "ja": {
+              "duration_ratio_target_over_en": 1.327,
+              "rate": [
+                8.03,
+                7.71,
+                8.37,
+                150
+              ]
+            },
+            "ko": {
+              "duration_ratio_target_over_en": 1.266,
+              "rate": [
+                7.12,
+                6.52,
+                7.44,
+                150
+              ]
+            },
+            "tr": {
+              "duration_ratio_target_over_en": 1.258,
+              "rate": [
+                7.05,
+                6.46,
+                7.5,
+                149
+              ]
+            }
+          }
+        },
+        "segment_rate": {
+          "cmn": {
+            "corpus": "Chinese-TIMIT",
+            "evidence": "source_backed",
+            "source": [
+              "phone_corpora"
+            ],
+            "statistic": "phone_count_over_summed_phone_duration",
+            "unit": "phones_per_s",
+            "value": 11.24
+          },
+          "de": {
+            "approximate_speaker_range": [
+              10,
+              14
+            ],
+            "evidence": "source_backed",
+            "source": [
+              "trouvain"
+            ],
+            "speakers": 7,
+            "task": "l1_read_articulation",
+            "unit": "phones_per_s"
+          },
+          "en": {
+            "corpus": "DARPA-TIMIT",
+            "evidence": "source_backed",
+            "source": [
+              "phone_corpora"
+            ],
+            "statistic": "phone_count_over_summed_phone_duration",
+            "unit": "phones_per_s",
+            "value": 12.54
+          },
+          "fr": {
+            "approximate_speaker_range": [
+              12,
+              17
+            ],
+            "evidence": "source_backed",
+            "source": [
+              "trouvain"
+            ],
+            "speakers": 7,
+            "task": "l1_read_articulation",
+            "unit": "phones_per_s"
+          },
+          "pt-BR": {
+            "evidence": "source_backed",
+            "mean": 6.04,
+            "sd": 1.706,
+            "source": [
+              "costa"
+            ],
+            "speakers": 24,
+            "task": "elicited_speech_minas_gerais",
+            "unit": "phonemes_per_s"
+          }
+        },
+        "source_language": "en",
+        "speech_rate_observations": {
+          "bilingual_l1_qa": {
+            "articulation_exclusions": [
+              "silent_pauses_at_least_100_ms",
+              "major_disfluencies"
+            ],
+            "columns": [
+              "mean_acoustic_syllables_per_s_with_silence",
+              "mean_acoustic_syllables_per_s_without_silence"
+            ],
+            "evidence": "source_backed",
+            "source": [
+              "bradlow"
+            ],
+            "task": "spontaneous_question_and_answer",
+            "values": {
+              "cmn": [
+                3.43,
+                4.65
+              ],
+              "en": [
+                3.35,
+                4.52
+              ],
+              "es": [
+                3.24,
+                4.69
+              ],
+              "ko": [
+                3.1,
+                4.57
+              ],
+              "pt-BR": [
+                3.42,
+                4.62
+              ],
+              "ru": [
+                2.86,
+                4.67
+              ],
+              "tr": [
+                3.46,
+                4.87
+              ]
+            }
+          },
+          "japanese_native_video": {
+            "evidence": "source_backed",
+            "iqr": [
+              6.04,
+              8.95
+            ],
+            "language": "ja",
+            "median": 7.45,
+            "source": [
+              "reelang"
+            ],
+            "task": "native_short_video_clips",
+            "units": "estimated_morae_per_s"
+          },
+          "polish_task_dialogue": {
+            "approximate_iqr_syllables_per_s": [
+              6,
+              8
+            ],
+            "evidence": "source_backed",
+            "locale": "pl-PL",
+            "mean_syllables_per_s": 6.9,
+            "median_syllables_per_s": 6.8,
+            "source": [
+              "malisz"
+            ],
+            "speakers": 8,
+            "task": "spontaneous_instruction_dialogue_selected_phrases"
+          }
+        },
+        "ui_app_characters": {
+          "evidence": "source_backed",
+          "filters": [
+            "markup_removed",
+            "placeholders_removed",
+            "changed_nonempty_nonfuzzy_entries",
+            "no_plural_or_select_messages"
+          ],
+          "sample": {
+            "applications": [
+              "Mastodon",
+              "Signal",
+              "WordPress"
+            ],
+            "source_strings": 13682,
+            "translations": 338859
+          },
+          "scope": "shipped_app_localizations",
+          "source": [
+            "ui"
+          ],
+          "statistic": "100*(sum(target)/sum(en)-1)",
+          "unit": "visible_character_delta_percent",
+          "values": {
+            "de": 28,
+            "es": 24,
+            "fi": 12,
+            "fr": 32,
+            "it": 23,
+            "ja": -45,
+            "ko": -46,
+            "pl": 16,
+            "pt-BR": 16,
+            "ru": 17,
+            "tr": 9,
+            "zh-Hans": -66
+          }
+        }
+      },
+      "id": "speech-rate",
+      "source": {
+        "url": "https://languageops.com/translation-industry-statistics/"
+      }
+    }
+  ],
+  "id": "speech-rate",
+  "schema": "said.locale.research.v1"
+}

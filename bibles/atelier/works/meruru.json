@@ -1,0 +1,241 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-merurulince-rede-arls",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:merurulince-rede-arls",
+        "label_en": "Merurulince Rede Arls",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-merurulince-rede-arls",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:merurulince-rede-arls",
+        "type": "character"
+      },
+      "value_en": "princess of Arls"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-merurulince-rede-arls-meruru",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "revealed_in": {
+        "work": "meruru"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:merurulince-rede-arls",
+        "type": "character"
+      },
+      "value_en": "Meruru"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-merurulince-rede-arls",
+      "kind": "pronunciation",
+      "label": "Meruru",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:merurulince-rede-arls",
+        "type": "character"
+      },
+      "value": "Meruru"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-meruru-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "meruru",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:satomi-akesaka",
+      "evidence": "source_backed",
+      "id": "cast-meruru-merurulince-rede-arls-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:merurulince-rede-arls",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-meruru-ja-credits"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-meruru-en-credits",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "role": "dub",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Meruru"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "meruru",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:xanthe-huynh",
+      "evidence": "source_backed",
+      "id": "cast-meruru-merurulince-rede-arls-en",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Meruru"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:merurulince-rede-arls",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-meruru-en-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-arls",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:arls",
+        "label_en": "Arls",
+        "type": "place"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-meruru",
+    "level": "work",
+    "parents": [
+      "continuity-arland",
+      "line-arland-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "meruru"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "arland": 3
+    },
+    "continuities": [
+      "arland"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "meruru-plus",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/form/atelier-enquete-2024-en"
+        },
+        "sources": [
+          {
+            "url": "https://backlodge.games/franchises/atelier"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "Atelier Meruru Plus: The Apprentice of Arland",
+        "type": "enhanced_port",
+        "year": 2013
+      },
+      {
+        "evidence": "source_backed",
+        "id": "meruru-dx",
+        "source": {
+          "url": "https://www.koeitecmoamerica.com/arlanddx/"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/936190/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Meruru: The Apprentice of Arland DX",
+        "type": "dx",
+        "year": 2018
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "meruru",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "meruru-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/936190/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "arland-games"
+    ],
+    "medium": "game",
+    "release_order": 25,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/arlanddx/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Meruru: The Apprentice of Arland",
+    "year": 2011
+  }
+}

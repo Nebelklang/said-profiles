@@ -1,0 +1,304 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "example": {
+          "spoken": "Envídia",
+          "written": "NVIDIA"
+        },
+        "rule": "Store respelling only in synthesis text and preserve the original surface in dialogue and subtitles.",
+        "scope": "plain_text"
+      },
+      "id": "es-es-tts-script-surface",
+      "source": {
+        "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/castilian-spanish/39B1C556856D62AF8FC53D3F22435750"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "u ese be",
+            "written": "USB"
+          },
+          {
+            "spoken": "efe be i",
+            "written": "FBI"
+          }
+        ],
+        "rule": "Read scoped initialisms as individually spelled letter names in plain words.",
+        "scope": "plain_text"
+      },
+      "id": "es-es-tts-acronym-letters",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/abecedario"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "example": {
+          "spoken": "Unicef",
+          "written": "UNICEF"
+        },
+        "rule": "Write a lexicalized acronym as its spoken word.",
+        "scope": "plain_text"
+      },
+      "id": "es-es-tts-initialism-as-word",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/sigla"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "example": {
+          "spoken": "pe ese uve erre dos",
+          "written": "PS VR2"
+        },
+        "rule": "Protect special tokens and apply replacements once.",
+        "scope": "routing"
+      },
+      "id": "es-es-tts-reading-precedence",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/sigla"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "personaje no jugable",
+            "written": "NPC"
+          },
+          {
+            "spoken": "puntos de vida",
+            "written": "HP"
+          },
+          {
+            "spoken": "puntos de experiencia",
+            "written": "XP"
+          }
+        ],
+        "rule": "Use a verified plain-language expansion when a dialogue slot calls for the concept.",
+        "scope": "routing"
+      },
+      "id": "es-es-tts-gaming-expansion",
+      "source": {
+        "url": "https://www.playstation.com/en-us/editorial/playstation-ultimate-gaming-glossary/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "examples": [
+          {
+            "spoken": "dos minutos y cinco segundos",
+            "type": "duration",
+            "written": "2:05"
+          },
+          {
+            "spoken": "las dos y cinco",
+            "type": "clock",
+            "written": "2:05"
+          }
+        ],
+        "scope": "routing"
+      },
+      "id": "es-es-tts-contextual-token",
+      "source": {
+        "url": "https://temporalweb.asale.org/dpd/n%C3%BAmeros"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "examples": [
+          {
+            "ipa": "/ˈkasa/",
+            "written": "casa"
+          },
+          {
+            "ipa": "/ˈkaθa/",
+            "written": "caza"
+          }
+        ],
+        "rule": "Use the distinction between the coronal fricatives for the Castilian reference accent.",
+        "scope": "ipa"
+      },
+      "id": "es-es-tts-distincion",
+      "source": {
+        "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/castilian-spanish/39B1C556856D62AF8FC53D3F22435750"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "example": {
+          "ipa": "/ˈɡejmeɾ/",
+          "spoken": "guéimer",
+          "written": "gamer"
+        },
+        "rule": "Use accents where ordinary orthography would place stress elsewhere.",
+        "scope": "plain_text"
+      },
+      "id": "es-es-tts-stress",
+      "source": {
+        "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/castilian-spanish/39B1C556856D62AF8FC53D3F22435750"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "example": {
+          "ipa": "/estɾim/",
+          "spoken": "estrím",
+          "written": "stream"
+        },
+        "rule": "Use an initial vowel only when the selected adapted reading has it.",
+        "scope": "plain_text"
+      },
+      "id": "es-es-tts-initial-s",
+      "source": {
+        "url": "https://portalcientifico.unav.edu/documentos/63bc33163035a915c707abfc?lang=es"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "example": {
+          "code_switch_locale": "en-GB",
+          "ipa": "/ˈɡejmin/",
+          "spoken": "guéimin",
+          "written": "gaming"
+        },
+        "rule": "Use the entry's chosen approximation for Spanish delivery. Route a source-language reading only when the role calls for code-switching.",
+        "scope": "routing"
+      },
+      "id": "es-es-tts-foreign-phones",
+      "source": {
+        "url": "https://www.mdpi.com/2226-471X/9/9/294"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "example": {
+          "ipa": "/ˈθefiɾo/",
+          "value": "ˈθefiɾo"
+        },
+        "rule": "Strip display delimiters before sending IPA.",
+        "scope": "ipa"
+      },
+      "id": "es-es-tts-ipa-slashes",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "example": {
+          "text": "Es un <|phoneme_start|>ˈθefiɾo<|phoneme_end|>.",
+          "written": "Es un céfiro."
+        },
+        "rule": "Inline IPA replaces the selected spoken span in the text field.",
+        "scope": "fish_hosted_drama_3",
+        "syntax": {
+          "end": "<|phoneme_end|>",
+          "notation": "IPA",
+          "start": "<|phoneme_start|>"
+        },
+        "syntax_source": {
+          "ref": "fishctl",
+          "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control"
+        }
+      },
+      "id": "es-es-tts-fish-inline-ipa",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/getting-started/changelog#pronunciation-dictionaries-api-alias-rules-and-ipa-on-drama-3"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "example_rule": {
+          "case_sensitive": true,
+          "key": "Brécora",
+          "type": "phoneme",
+          "value": "ˈbɾekoɾa"
+        },
+        "request_field": "pronunciation_dictionary",
+        "rule": "Use raw IPA for a phoneme dictionary rule.",
+        "scope": "fish_hosted_drama_3"
+      },
+      "id": "es-es-tts-fish-ipa-dictionary",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "example_rule": {
+          "case_sensitive": true,
+          "key": "UX",
+          "type": "alias",
+          "value": "u equis"
+        },
+        "request_field": "pronunciation_dictionary",
+        "rule": "Use a plain-text alias for scoped expansions. The dictionary resolves earliest match, then longest overlap at that position, and applies substitutions once.",
+        "scope": "fish_hosted_drama_3"
+      },
+      "id": "es-es-tts-fish-alias-dictionary",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "example_body_fields": {
+          "language": "es-ES"
+        },
+        "rule": "Use the BCP-47 field for normalization and word timestamps.",
+        "scope": "fish_hosted_drama_3"
+      },
+      "id": "es-es-tts-fish-language",
+      "source": {
+        "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "example_body_fields": {
+          "normalize": false
+        },
+        "rule": "Disable normalization for already verbalized inputs only when the surrounding string must be preserved.",
+        "scope": "fish_hosted_drama_3"
+      },
+      "id": "es-es-tts-fish-normalized-text",
+      "source": {
+        "url": "https://docs.fish.audio/developer-guide/core-features/fine-grained-control"
+      }
+    },
+    {
+      "evidence": "unverified",
+      "facts": {
+        "rule": "Local-build marker and dictionary parity.",
+        "scope": "fish_local_drama_3"
+      },
+      "id": "es-es-tts-fish-local-controls",
+      "source": {
+        "url": "https://speech.fish.audio/"
+      }
+    }
+  ],
+  "id": "tts-spelling",
+  "locale": "es-ES",
+  "schema": "said.locale.pronunciation.v1"
+}

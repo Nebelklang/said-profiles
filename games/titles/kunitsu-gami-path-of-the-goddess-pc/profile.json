@@ -1,0 +1,248 @@
+{
+  "build_identity": {
+    "archives": {
+      "layout_ref": "re-pak-base-patch"
+    },
+    "required_relative_paths": [
+      "KunitsuGami.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2510710"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "2510711"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "2510712"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": null,
+        "platforms": [
+          "pc-windows"
+        ],
+        "stores": [
+          "microsoft-store"
+        ]
+      },
+      "id": "microsoft-store"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "ps4",
+          "ps5",
+          "xbox-one",
+          "xbox-series",
+          "switch-2"
+        ]
+      },
+      "id": "console"
+    }
+  ],
+  "evidence": {
+    "claims": {
+      "build_identity": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kg-content",
+          "kg-win"
+        ]
+      },
+      "editions": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kg-platforms",
+          "kg-engine"
+        ]
+      },
+      "inherits.middleware:wwise": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kg-audio"
+        ]
+      },
+      "known_pitfalls": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kg-faq"
+        ]
+      },
+      "locales": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kg-faq",
+          "kg-store",
+          "kg-languages"
+        ]
+      },
+      "mod_injection": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "fluffy-versions"
+        ]
+      },
+      "title": {
+        "assessment": "source_backed",
+        "confidence": "documented_unverified",
+        "sources": [
+          "kg-store",
+          "kg-engine"
+        ]
+      }
+    },
+    "confidence": "documented_unverified",
+    "review_status": "public_sources_reviewed",
+    "sources": [
+      {
+        "ref": "kg-store",
+        "url": "https://store.steampowered.com/app/2510710/"
+      },
+      {
+        "ref": "kg-engine",
+        "url": "https://www.capcom.co.jp/ir/english/data/oar/2025/re-engine.html"
+      },
+      {
+        "ref": "kg-platforms",
+        "url": "https://www.capcom-support.com/hc/en-us/articles/14988642978972-Kunitsu-Gami-Path-of-the-Goddess-Frequently-Asked-Questions-All-Platforms"
+      },
+      {
+        "ref": "kg-content",
+        "url": "https://steamdb.info/depot/2510711/manifests/"
+      },
+      {
+        "ref": "kg-win",
+        "url": "https://steamdb.info/depot/2510712/manifests/"
+      },
+      {
+        "ref": "kg-faq",
+        "url": "https://www.capcom-support.com/hc/en-us/articles/14988738061980-Kunitsu-Gami-Path-of-the-Goddess-Frequently-Asked-Questions-Steam"
+      },
+      {
+        "ref": "kg-languages",
+        "url": "https://store.steampowered.com/api/appdetails?appids=2510710&l=english"
+      },
+      {
+        "ref": "kg-audio",
+        "url": "https://www.mobygames.com/game/227846/kunitsu-gami-path-of-the-goddess/"
+      },
+      {
+        "ref": "fluffy-versions",
+        "url": "https://www.nexusmods.com/site/mods/818?file_id=5051"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:re-engine",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "kg-faq",
+      "id": "japanese-only-scene-text",
+      "summary": "Some scene text remains Japanese."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "independent_text_voice": true,
+      "menu_path": [
+        "Title Screen",
+        "Options",
+        "Language"
+      ]
+    },
+    "text": [
+      "ar",
+      "de-DE",
+      "en-US",
+      "es-419",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "pt-BR",
+      "ru-RU",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "ja-JP"
+    ]
+  },
+  "mod_injection": {
+    "strategy": "fluffy_loose_override"
+  },
+  "profile_id": "kunitsu-gami-path-of-the-goddess-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "fluffy-versions",
+      "url": "https://www.nexusmods.com/site/mods/818?file_id=5051"
+    },
+    {
+      "id": "kg-audio",
+      "url": "https://www.mobygames.com/game/227846/kunitsu-gami-path-of-the-goddess/"
+    },
+    {
+      "id": "kg-content",
+      "url": "https://steamdb.info/depot/2510711/manifests/"
+    },
+    {
+      "id": "kg-engine",
+      "url": "https://www.capcom.co.jp/ir/english/data/oar/2025/re-engine.html"
+    },
+    {
+      "id": "kg-faq",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/14988738061980-Kunitsu-Gami-Path-of-the-Goddess-Frequently-Asked-Questions-Steam"
+    },
+    {
+      "id": "kg-languages",
+      "url": "https://store.steampowered.com/api/appdetails?appids=2510710&l=english"
+    },
+    {
+      "id": "kg-platforms",
+      "url": "https://www.capcom-support.com/hc/en-us/articles/14988642978972-Kunitsu-Gami-Path-of-the-Goddess-Frequently-Asked-Questions-All-Platforms"
+    },
+    {
+      "id": "kg-store",
+      "url": "https://store.steampowered.com/app/2510710/"
+    },
+    {
+      "id": "kg-win",
+      "url": "https://steamdb.info/depot/2510712/manifests/"
+    },
+    {
+      "id": "ref",
+      "url": "https://reframework.praydog.com/"
+    }
+  ],
+  "title": {
+    "display_name": "Kunitsu-Gami: Path of the Goddess",
+    "game_id": "kunitsu-gami-path-of-the-goddess",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2024,
+    "stores": [
+      "steam"
+    ]
+  }
+}

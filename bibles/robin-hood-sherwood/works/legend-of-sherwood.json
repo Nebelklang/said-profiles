@@ -1,0 +1,205 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "legend-of-sherwood-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "46560",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-legend-of-sherwood-steam-46560",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "legend-of-sherwood"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/46560/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-legend-of-sherwood-steam-46560",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "legend-of-sherwood-fact-premise",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "legend-of-sherwood"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/46560/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "premise",
+        "type": "term"
+      },
+      "text_en": "In 1190 Prince John rules while his brother Richard is a prisoner."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "legend-of-sherwood-fact-allies",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "legend-of-sherwood"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/46560/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "allies",
+        "type": "term"
+      },
+      "text_en": "Robin joins Little John and the Merry Men to challenge Prince John."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "legend-of-sherwood-fact-companions",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "legend-of-sherwood"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/46560/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "companions",
+        "type": "term"
+      },
+      "text_en": "The nine playable characters include Friar Tuck and Maid Marian."
+    },
+    {
+      "availability": {
+        "scope": {
+          "edition": "legend-of-sherwood-gog",
+          "platform": "windows",
+          "store": "gog",
+          "store_product_slug": "robin_hood",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-legend-of-sherwood-gog",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "legend-of-sherwood"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "distributor_store_language_table",
+        "url": "https://www.gog.com/de/game/robin_hood"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-legend-of-sherwood-gog",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "text"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "legend-of-sherwood",
+    "level": "work",
+    "parents": [
+      "legend-of-sherwood-setting",
+      "legend-of-sherwood-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/46560/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "legend-of-sherwood-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "legend-of-sherwood-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/46560/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Robin Hood: The Legend of Sherwood (Steam)"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "legend-of-sherwood-gog",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://www.gog.com/de/game/robin_hood"
+        },
+        "status": "confirmed",
+        "title_en": "Robin Hood: The Legend of Sherwood (GOG)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "robin-hood-sherwood"
+    ],
+    "id": "legend-of-sherwood",
+    "lines": [
+      "legend-of-sherwood-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/46560/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/46560/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Robin Hood: The Legend of Sherwood",
+    "year": 2002
+  }
+}

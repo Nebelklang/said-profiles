@@ -1,0 +1,346 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k2-depot",
+          "kotor-k2",
+          "k2-en",
+          "k2-es"
+        ]
+      },
+      "format_ref": "odyssey-voice",
+      "locales": {
+        "en": {
+          "depot": 208582
+        }
+      },
+      "path_kind": "glob",
+      "paths": [
+        "StreamVoice/**/*.wav"
+      ]
+    },
+    "lip_face_data": {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "kotor-k2",
+          "kotor-holo-install"
+        ]
+      },
+      "format_ref": "odyssey-lip",
+      "path_kind": "directory",
+      "paths": [
+        "lips/"
+      ]
+    },
+    "subtitles": {
+      "inherited_from": "odyssey-tlk-dlg"
+    },
+    "text": {
+      "inherited_from": "odyssey-tlk-dlg"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "Movies/*.bik"
+          ]
+        }
+      ],
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k2-depot",
+          "bink"
+        ]
+      },
+      "format_ref": "bink-audio-tracks",
+      "path_kind": "glob"
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "k2-depot",
+        "kotor-k2",
+        "k2-en",
+        "k2-es",
+        "kotor-holo-install"
+      ]
+    },
+    "executable_hint": "swkotor2.exe",
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "chitin.key",
+      "StreamVoice/"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "208580"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "208581"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Steam's public Windows branch includes Workshop support and has separate common and language depots."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k2-steam",
+          "k2-depots"
+        ]
+      },
+      "id": "steam-public"
+    },
+    {
+      "differences": {
+        "note": "An earlier PC branch is listed separately."
+      },
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k2-depots"
+        ]
+      },
+      "id": "steam-legacypc"
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "refs": [
+      "k2-steam",
+      "k2-depot",
+      "kotor-k2"
+    ],
+    "sources": [
+      {
+        "url": "https://www.radgametools.com/binkhmab.htm"
+      },
+      {
+        "url": "https://steamdb.info/depot/208581/"
+      },
+      {
+        "url": "https://steamdb.info/app/208580/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/208582/"
+      },
+      {
+        "url": "https://steamdb.info/depot/208586/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/208580/?l=english"
+      },
+      {
+        "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/HoloPatcher.md"
+      },
+      {
+        "url": "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/Installing-Mods-with-HoloPatcher"
+      },
+      {
+        "url": "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor2/kotor2.cpp"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "ref": "bink",
+        "url": "https://www.radgametools.com/binkhmab.htm"
+      },
+      {
+        "ref": "k2-depot",
+        "url": "https://steamdb.info/depot/208581/"
+      },
+      {
+        "ref": "k2-depots",
+        "url": "https://steamdb.info/app/208580/depots/"
+      },
+      {
+        "ref": "k2-en",
+        "url": "https://steamdb.info/depot/208582/"
+      },
+      {
+        "ref": "k2-es",
+        "url": "https://steamdb.info/depot/208586/"
+      },
+      {
+        "ref": "k2-steam",
+        "url": "https://store.steampowered.com/app/208580/?l=english"
+      },
+      {
+        "ref": "kotor-holo",
+        "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/HoloPatcher.md"
+      },
+      {
+        "ref": "kotor-holo-install",
+        "url": "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/Installing-Mods-with-HoloPatcher"
+      },
+      {
+        "ref": "kotor-k2",
+        "url": "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor2/kotor2.cpp"
+      },
+      {
+        "ref": "steam-language",
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:odyssey-aurora",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "classification": "source_supported",
+        "confidence": "documented_unverified",
+        "refs": [
+          "k2-en",
+          "k2-es",
+          "k2-steam"
+        ]
+      },
+      "id": "shared-audio-in-text-only-depot",
+      "summary": "The English and Spanish depots contain common-name voice candidates with matching manifest sizes. Per-file actual spoken language needs playback or metadata evidence."
+    }
+  ],
+  "locales": {
+    "basis": "Steam interface and Full Audio fields. Localized depots can include shared or fallback audio even when Full Audio is blank.",
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "k2-steam",
+        "k2-depots",
+        "steam-language"
+      ]
+    },
+    "locale_depots": {
+      "de": 208584,
+      "en": 208582,
+      "es-ES": 208586,
+      "fr": 208583,
+      "it": 208585
+    },
+    "switching": "Select a Steam per-game language for the matching localized payload.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "de"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source_supported",
+      "confidence": "documented_unverified",
+      "refs": [
+        "kotor-holo",
+        "k2-steam"
+      ]
+    },
+    "inherited_from": "odyssey-mod-patching",
+    "scope": "offline_single_player"
+  },
+  "profile_id": "star-wars-kotor-2-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink",
+      "url": "https://www.radgametools.com/binkhmab.htm"
+    },
+    {
+      "id": "k2-depot",
+      "url": "https://steamdb.info/depot/208581/"
+    },
+    {
+      "id": "k2-depots",
+      "url": "https://steamdb.info/app/208580/depots/"
+    },
+    {
+      "id": "k2-en",
+      "url": "https://steamdb.info/depot/208582/"
+    },
+    {
+      "id": "k2-es",
+      "url": "https://steamdb.info/depot/208586/"
+    },
+    {
+      "id": "k2-steam",
+      "url": "https://store.steampowered.com/app/208580/?l=english"
+    },
+    {
+      "id": "kotor-holo",
+      "url": "https://github.com/OpenKotOR/PyKotor/blob/master/wiki/HoloPatcher.md"
+    },
+    {
+      "id": "kotor-holo-install",
+      "url": "https://github-wiki-see.page/m/OpenKotOR/PyKotor/wiki/Installing-Mods-with-HoloPatcher"
+    },
+    {
+      "id": "kotor-k2",
+      "url": "https://github.com/xoreos/xoreos/blob/master/src/engines/kotor2/kotor2.cpp"
+    },
+    {
+      "id": "steam-language",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    }
+  ],
+  "title": {
+    "display_name": "Star Wars: Knights of the Old Republic II - The Sith Lords",
+    "game_id": "star-wars-kotor-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2005,
+    "stores": [
+      "steam"
+    ]
+  }
+}

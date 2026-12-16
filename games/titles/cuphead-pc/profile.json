@@ -1,0 +1,287 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "text": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "cup_depot"
+        ]
+      },
+      "related_localized_graphics": {
+        "format": "Unity AssetBundle atlas",
+        "paths": [
+          "Cuphead_Data/StreamingAssets/AssetBundles/atlas_win_screen_loc",
+          "Cuphead_Data/StreamingAssets/AssetBundles/atlas_shmup_tutorial_text"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "evidence": {
+        "assessment": "source_supported",
+        "source_refs": [
+          "cup_patch"
+        ]
+      },
+      "note": "Studio MDHR documents added animation and cinematics. The retail container and audio-track presence are unestablished."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cup_depot",
+        "store_268910"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Cuphead.exe",
+      "Cuphead_Data/StreamingAssets/AssetBundles/atlas_win_screen_loc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "268910"
+      },
+      {
+        "source": "steam-windows-depot-id",
+        "value": "268911"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "The optional DLC uses a separate Windows Steam depot (1117850)."
+      },
+      "evidence": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "cup_dlc"
+        ]
+      },
+      "id": "delicious-last-course"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cup_depot",
+        "cup_patch"
+      ]
+    },
+    "runtime": null
+  },
+  "engine_findings": [],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://boofii.github.io/blender-docs/custom_translations.html"
+      },
+      {
+        "url": "https://steamdb.info/depot/268911/"
+      },
+      {
+        "url": "https://steamdb.info/app/268910/depots/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/268910/discussions/0/2260186248422583449/"
+      },
+      {
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Cuphead&appids=268910&enddate=1562166411"
+      },
+      {
+        "url": "https://store.steampowered.com/app/268910/?l=english"
+      }
+    ],
+    "verification_scope": {
+      "evidence_type": "research_scope",
+      "id": "return-research-scope",
+      "note": "Public documentation and package metadata only. No build was installed or run for this return and no round-trip operation was performed."
+    }
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "language_switching": {
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "community_reported",
+      "source_refs": [
+        "cup_menu"
+      ]
+    },
+    "mechanism": "Use the in-game Options language selector and cycle the displayed language choice."
+  },
+  "locales": {
+    "evidence": {
+      "store_full_audio": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_268910"
+        ]
+      },
+      "text": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_268910"
+        ]
+      },
+      "voice": {
+        "assessment": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "store_full_audio": [],
+    "switching": "Use the in-game Options language selector and cycle the displayed language choice.",
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "es-419"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "assessment": "source_supported",
+      "source_refs": [
+        "cup_blender"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "Register keyed, category-aware JSON translation data with Blender's LocalizationPatcher.RegisterLocalization. The JSON is the mod input format."
+  },
+  "profile_id": "cuphead-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "source": "return-research-scope",
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "cup_blender",
+      "url": "https://boofii.github.io/blender-docs/custom_translations.html"
+    },
+    {
+      "id": "cup_depot",
+      "url": "https://steamdb.info/depot/268911/"
+    },
+    {
+      "id": "cup_dlc",
+      "url": "https://steamdb.info/app/268910/depots/"
+    },
+    {
+      "id": "cup_menu",
+      "url": "https://steamcommunity.com/app/268910/discussions/0/2260186248422583449/"
+    },
+    {
+      "id": "cup_patch",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Cuphead&appids=268910&enddate=1562166411"
+    },
+    {
+      "id": "store_268910",
+      "url": "https://store.steampowered.com/app/268910/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "Cuphead",
+    "evidence": {
+      "assessment": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "cup_depot",
+        "store_268910"
+      ]
+    },
+    "game_id": "cuphead",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2017,
+    "stores": [
+      "steam"
+    ]
+  }
+}

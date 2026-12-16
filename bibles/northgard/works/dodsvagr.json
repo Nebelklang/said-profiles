@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "dodsvagr-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1876990",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-dodsvagr-steam-1876990",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "dodsvagr"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1876990/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-dodsvagr-steam-1876990",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dodsvagr-fact-welcome",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dodsvagr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1876990/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "welcome",
+        "type": "term"
+      },
+      "text_en": "The clan accepts wounded villagers and people cast out by other clans."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dodsvagr-fact-teachings",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dodsvagr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1876990/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "teachings",
+        "type": "term"
+      },
+      "text_en": "Eir teaches shamanic practices to the clan."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "dodsvagr-fact-rumor",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "dodsvagr"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1876990/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rumor",
+        "type": "term"
+      },
+      "text_en": "A rumor credits Eir with bringing dead beasts back from Helheim."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "dodsvagr",
+    "level": "work",
+    "parents": [
+      "dodsvagr-setting",
+      "dodsvagr-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1876990/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "dodsvagr-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "dodsvagr-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1876990/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Northgard - Dodsvagr, Clan of the Rat (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "northgard",
+    "franchises": [
+      "northgard"
+    ],
+    "id": "dodsvagr",
+    "lines": [
+      "dodsvagr-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1876990/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1876990/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Northgard - Dodsvagr, Clan of the Rat",
+    "year": 2022
+  }
+}

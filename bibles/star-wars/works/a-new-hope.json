@@ -1,0 +1,221 @@
+{
+  "entries": [
+    {
+      "alias_en": "Ben Kenobi",
+      "evidence": "source_backed",
+      "id": "reveal-ben-kenobi",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "a-new-hope"
+      },
+      "scope": {
+        "continuities": [
+          "canon",
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.disneyplus.com/explore/articles/star-wars-characters"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:obi-wan",
+        "type": "character"
+      }
+    },
+    {
+      "addressee": "character:luke",
+      "evidence": "source_backed",
+      "id": "a-new-hope-claim",
+      "kind": "utterance_claim",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "a-new-hope"
+      },
+      "scope": {
+        "continuities": [
+          "canon",
+          "legends"
+        ]
+      },
+      "source": {
+        "url": "https://www.starwars.com/databank/obi-wan-kenobi"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:obi-wan",
+        "type": "character"
+      },
+      "text_en": "Obi-Wan tells Luke that Vader killed Luke's father."
+    },
+    {
+      "evidence": "inference",
+      "id": "falcon-variant",
+      "kind": "conflict",
+      "review_status": "open",
+      "scope": {
+        "works": [
+          "a-new-hope",
+          "battlefront-2017"
+        ]
+      },
+      "source": {
+        "url": "https://www.open.edu/openlearn/languages/english-language/may-the-forza-be-you-star-wars-other-languages"
+      },
+      "sources": [
+        {
+          "url": "https://www.ea.com/de-de/games/starwars/battlefront/news/young-millennium-falcon-crew"
+        }
+      ],
+      "status": "candidate",
+      "subject": {
+        "id": "concept:millennium-falcon",
+        "type": "term"
+      },
+      "text_en": "Reported original German dub wording differs from EA's German game terminology.",
+      "variants": [
+        "loc-millennium-falcon-screen-dub-a-new-hope",
+        "loc-millennium-falcon-game-l10n-battlefront-2017"
+      ]
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "a-new-hope",
+    "level": "work",
+    "parents": [
+      "skywalker",
+      "original-trilogy",
+      "canon",
+      "legends"
+    ],
+    "revision": 2,
+    "source": {
+      "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "canon": {
+        "guide_order": 13,
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+        }
+      }
+    },
+    "continuities": [
+      "canon",
+      "legends"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+      },
+      "status": "candidate"
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "a-new-hope-theatrical",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-movies-and-series-guide"
+        },
+        "sources": [
+          {
+            "url": "https://www.starwars.com/news/star-wars-50-campaign"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Original theatrical cut",
+        "year": 1977
+      },
+      {
+        "evidence": "source_backed",
+        "id": "a-new-hope-de-original-dub",
+        "source": {
+          "url": "https://www.synchronkartei.de/film/1859"
+        },
+        "sources": [
+          {
+            "url": "https://www.schueren-verlag.de/images/verlag/medien/358-digitale-anhaenge-synchronsprecher-2024.pdf#page=602"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "Original German theatrical dub",
+        "year": 1978
+      },
+      {
+        "evidence": "source_backed",
+        "id": "a-new-hope-special-edition",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-insider-200-cover-retrospective"
+        },
+        "status": "confirmed",
+        "title_en": "Theatrical Special Edition",
+        "year": 1997
+      },
+      {
+        "evidence": "source_backed",
+        "id": "a-new-hope-bluray-2011",
+        "source": {
+          "url": "https://www.starwars.com/video/the-complete-saga-on-blu-ray"
+        },
+        "status": "confirmed",
+        "title_en": "The Complete Saga Blu-ray",
+        "year": 2011
+      },
+      {
+        "evidence": "source_backed",
+        "id": "a-new-hope-digital-2015",
+        "source": {
+          "url": "https://www.starwars.com/news/the-star-wars-digital-movie-collection-coming-april-10"
+        },
+        "status": "confirmed",
+        "title_en": "Digital Movie Collection release",
+        "year": 2015
+      },
+      {
+        "evidence": "source_backed",
+        "id": "a-new-hope-uhd-2020",
+        "source": {
+          "url": "https://www.starwars.com/news/star-wars-the-rise-of-skywalker-home-entertainment-announce"
+        },
+        "status": "confirmed",
+        "title_en": "4K UHD release",
+        "year": 2020
+      }
+    ],
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "a-new-hope",
+    "lines": [
+      "skywalker",
+      "original-trilogy"
+    ],
+    "medium": "film",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "original_audio",
+        "source": {
+          "field": "Original Audio",
+          "observed_date": "2026-12-12",
+          "type": "distributor_catalogue",
+          "url": "https://tv.apple.com/us/movie/star-wars-a-new-hope/umc.cmc.2o65qvudvwq1l1rqjlbyfszwn"
+        }
+      }
+    ],
+    "original_title_en": "Star Wars",
+    "release_order": 1,
+    "title_en": "Star Wars: A New Hope (Episode IV)",
+    "year": 1977
+  }
+}

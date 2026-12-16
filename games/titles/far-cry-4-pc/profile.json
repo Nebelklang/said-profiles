@@ -1,0 +1,203 @@
+{
+  "assets": {
+    "audio_voice": {
+      "audio_finding": "dunia-bao",
+      "campaign_world_pattern": "worlds/fcc_main/fcc_main_{locale_id}.{fat,dat}",
+      "campaign_world_scope": "localized campaign archives",
+      "install_root": "data_win32",
+      "language_archive_media_pattern": "soundbinary/{id}.sbao",
+      "locale_ids": {
+        "de": "german",
+        "en": "english",
+        "es-ES": "spanish",
+        "fr": "french",
+        "it": "italian",
+        "ja": "japanese",
+        "pt-BR": "brazilian"
+      },
+      "path_pattern": "sound_{locale_id}.{fat,dat}"
+    },
+    "lip_face_data": {
+      "face_asset_members": [
+        "generated/databases/generic/facialposedefinition.ndb"
+      ]
+    },
+    "subtitles": {
+      "video_finding": "dunia-oasis"
+    },
+    "text": {
+      "archive_stem": "data_win32/common",
+      "finding": "dunia-oasis"
+    },
+    "video_with_audio": {
+      "archive_member_patterns": [
+        "ui/singleplayer/video/*.bik"
+      ],
+      "archive_stem": "data_win32/common",
+      "format": "Bink"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "bin/FarCry4.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "298110"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "note": "Worldwide Steam SKU; region-specific depots have different bundles."
+      },
+      "id": "steam-worldwide"
+    }
+  ],
+  "evidence": {
+    "classification": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "fc4-steam",
+        "url": "https://store.steampowered.com/app/298110/?l=english&cc=us"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "fc4-settings",
+        "url": "https://steamcommunity.com/app/298110/discussions/1/3543798390533708536/"
+      },
+      {
+        "ref": "fc4-main",
+        "url": "https://steamdb.info/depot/298111/"
+      },
+      {
+        "ref": "fc4-ww",
+        "url": "https://steamdb.info/depot/298113/manifests/"
+      },
+      {
+        "ref": "fc4-files",
+        "url": "https://github.com/Open-Source-Modding/FarCry4-File-Lists"
+      },
+      {
+        "ref": "fc4-store",
+        "url": "https://www.ubisoft.com/en-us/games/far-cry-4"
+      },
+      {
+        "ref": "dunia-tools",
+        "url": "https://www.nexusmods.com/farcryprimal/mods/5"
+      },
+      {
+        "ref": "fc4-depots",
+        "url": "https://steamdb.info/app/298110/depots/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:dunia",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "fc4-depots",
+      "id": "regional-locales",
+      "summary": "Worldwide, Russian and Japanese Steam depot sets differ."
+    }
+  ],
+  "locales": {
+    "subtitles": "same_as_text",
+    "switching": {
+      "menu": "Options / General",
+      "text": "Language"
+    },
+    "text": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "cs",
+      "da",
+      "nl",
+      "fi",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "sv",
+      "no",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ja",
+      "pt-BR"
+    ]
+  },
+  "mod_injection": {
+    "reason": "online_coop",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "far-cry-4-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dunia-bao",
+      "url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ubi_bao.c"
+    },
+    {
+      "id": "dunia-tools",
+      "url": "https://www.nexusmods.com/farcryprimal/mods/5"
+    },
+    {
+      "id": "fc4-depots",
+      "url": "https://steamdb.info/app/298110/depots/"
+    },
+    {
+      "id": "fc4-files",
+      "url": "https://github.com/Open-Source-Modding/FarCry4-File-Lists"
+    },
+    {
+      "id": "fc4-main",
+      "url": "https://steamdb.info/depot/298111/"
+    },
+    {
+      "id": "fc4-settings",
+      "url": "https://steamcommunity.com/app/298110/discussions/1/3543798390533708536/"
+    },
+    {
+      "id": "fc4-steam",
+      "url": "https://store.steampowered.com/app/298110/?l=english&cc=us"
+    },
+    {
+      "id": "fc4-store",
+      "url": "https://www.ubisoft.com/en-us/games/far-cry-4"
+    },
+    {
+      "id": "fc4-ww",
+      "url": "https://steamdb.info/depot/298113/manifests/"
+    }
+  ],
+  "title": {
+    "display_name": "Far Cry 4",
+    "game_id": "far-cry-4",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

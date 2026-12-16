@@ -1,0 +1,817 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "cardinal",
+        "examples": [
+          {
+            "spoken": "zero",
+            "written": "0"
+          },
+          {
+            "spoken": "dwadzieścia jeden",
+            "written": "21"
+          },
+          {
+            "spoken": "jedna runda",
+            "written": "1 runda"
+          },
+          {
+            "spoken": "dwie minuty",
+            "written": "2 minuty"
+          },
+          {
+            "spoken": "trzech graczy",
+            "written": "3 graczy"
+          }
+        ],
+        "rule": "Integer quantity with known case and noun gender; Polish cardinal with grammatical agreement."
+      },
+      "id": "pl-num-cardinal",
+      "source": {
+        "url": "https://zpe.gov.pl/a/odmiana-liczebnika-i-zaimka/DlpSOS6eM"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "quantity",
+        "examples": [
+          {
+            "spoken": "jeden punkt",
+            "written": "1 punkt"
+          },
+          {
+            "spoken": "dwa punkty",
+            "written": "2 punkty"
+          },
+          {
+            "spoken": "pięć punktów",
+            "written": "5 punktów"
+          },
+          {
+            "spoken": "dwanaście punktów",
+            "written": "12 punktów"
+          },
+          {
+            "spoken": "dwadzieścia dwa punkty",
+            "written": "22 punkty"
+          },
+          {
+            "spoken": "dwadzieścia jeden punktów",
+            "written": "21 punktów"
+          }
+        ]
+      },
+      "id": "pl-num-counted-noun",
+      "source": {
+        "url": "https://zpe.gov.pl/a/przeczytaj/DVvjiEYAM"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "quantity",
+        "examples": [
+          {
+            "spoken": "tysiąc dwieście",
+            "written": "1 200"
+          },
+          {
+            "spoken": "dwa miliony",
+            "written": "2 000 000"
+          }
+        ],
+        "rule": "Read validated three-digit groups across spaces, NBSP or narrow NBSP; use thousand and million agreement."
+      },
+      "id": "pl-num-integer-grouping",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/pl.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "math_or_quantity",
+        "examples": [
+          {
+            "spoken": "minus osiemnaście",
+            "written": "−18"
+          },
+          {
+            "spoken": "minus dwa punkty",
+            "written": "-2 punkty"
+          }
+        ],
+        "rule": "Read unary minus before the number; keep adjacent range and identifier patterns separate by semantic type."
+      },
+      "id": "pl-num-negative",
+      "source": {
+        "url": "https://zpe.gov.pl/a/obliczanie-wartosci-wyrazen-arytmetycznych/DkekPwnIe"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "decimal",
+        "examples": [
+          {
+            "spoken": "trzy przecinek jeden cztery",
+            "written": "3,14"
+          },
+          {
+            "spoken": "zero przecinek zero pięć",
+            "written": "0,05"
+          },
+          {
+            "spoken": "jeden przecinek dwa zero",
+            "written": "1,20"
+          }
+        ],
+        "rule": "Read the integer, decimal separator and fractional digits."
+      },
+      "id": "pl-num-decimal-conversational",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/pl.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "decimal_math",
+        "examples": [
+          {
+            "spoken": "dwie całe i trzy dziesiąte",
+            "written": "2,3"
+          },
+          {
+            "spoken": "pięć setnych",
+            "written": "0,05"
+          }
+        ],
+        "rule": "Use denominator matching written precision and feminine agreement; use this when the line is teaching or explicitly reading a fraction."
+      },
+      "id": "pl-num-decimal-fraction",
+      "source": {
+        "url": "https://zpe.gov.pl/a/ulamki-o-mianownikach-10-100-1000/D4yicIu1"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "fraction",
+        "examples": [
+          {
+            "spoken": "jedna druga",
+            "written": "1/2"
+          },
+          {
+            "spoken": "trzy czwarte",
+            "written": "3/4"
+          },
+          {
+            "spoken": "dwie i pół",
+            "written": "2 1/2"
+          }
+        ],
+        "rule": "Use cardinal numerator with feminine ordinal denominator; honor fraction abbreviations and mixed-number scope."
+      },
+      "id": "pl-num-ordinary-fraction",
+      "source": {
+        "url": "https://zpe.gov.pl/a/ulamki-o-mianownikach-10-100-1000/D4yicIu1"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "ordinal",
+        "examples": [
+          {
+            "spoken": "pierwsza runda",
+            "written": "1. runda"
+          },
+          {
+            "spoken": "w dwudziestej trzeciej rundzie",
+            "written": "w 23. rundzie"
+          },
+          {
+            "spoken": "trzecie miejsce",
+            "written": "3. miejsce"
+          }
+        ],
+        "rule": "Inflect for gender, number and case; read compound tens and units as ordinals where required."
+      },
+      "id": "pl-num-ordinal",
+      "source": {
+        "url": "https://poradniajezykowa.uw.edu.pl/porady/kropka-po-liczebnikach-porzadkowych/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "calendar_date",
+        "examples": [
+          {
+            "spoken": "siódmy maja dwa tysiące dwudziestego czwartego roku",
+            "written": "07.05.2024"
+          },
+          {
+            "spoken": "siódmy maja dwa tysiące dwudziestego czwartego roku",
+            "written": "7 V 2024"
+          },
+          {
+            "spoken": "siódmy maja dwa tysiące dwudziestego czwartego roku",
+            "written": "2024-05-07"
+          },
+          {
+            "spoken": "od siódmego maja",
+            "written": "od 07.05"
+          }
+        ],
+        "rule": "Validate calendar date and input order; masculine ordinal day, genitive month, year inflected in context. Accept ISO dates only as typed year-month-day."
+      },
+      "id": "pl-num-date",
+      "source": {
+        "url": "https://www.gov.pl/attachment/00b1f881-7196-47dc-b96d-f632eff86d15#page=8"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "calendar_year",
+        "examples": [
+          {
+            "spoken": "dwutysięczny rok",
+            "written": "2000 r."
+          },
+          {
+            "spoken": "w dwutysięcznym roku",
+            "written": "w 2000 r."
+          },
+          {
+            "spoken": "w dwa tysiące pierwszym roku",
+            "written": "w 2001 r."
+          },
+          {
+            "spoken": "w tysiąc dziewięćset dziewięćdziesiątym dziewiątym roku",
+            "written": "w 1999 r."
+          }
+        ],
+        "rule": "Use the year ordinal construction; inflect the ordinal portion and preserve era if supplied."
+      },
+      "id": "pl-num-year",
+      "source": {
+        "url": "https://www.gov.pl/attachment/00b1f881-7196-47dc-b96d-f632eff86d15#page=8"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "time_of_day",
+        "examples": [
+          {
+            "spoken": "siódma zero pięć",
+            "written": "07:05"
+          },
+          {
+            "spoken": "czternasta trzydzieści",
+            "written": "14:30"
+          },
+          {
+            "spoken": "dwudziesta pierwsza",
+            "written": "21:00"
+          },
+          {
+            "spoken": "o dwudziestej pierwszej",
+            "written": "o 21:00"
+          }
+        ],
+        "rule": "Validate hour and minute fields; use feminine ordinal hour and cardinal minute. Omit zero minutes for exact hour unless readout mode requires them."
+      },
+      "id": "pl-num-clock-precise",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/5456/godzina/4026092/dwunasta-trzydziesci"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "time_of_day_colloquial",
+        "examples": [
+          {
+            "spoken": "kwadrans po siódmej",
+            "written": "07:15"
+          },
+          {
+            "spoken": "wpół do ósmej",
+            "written": "07:30"
+          },
+          {
+            "spoken": "za kwadrans ósma",
+            "written": "07:45"
+          }
+        ],
+        "rule": "Use relative clock phrases only in a time-of-day context with the next hour recoverable."
+      },
+      "id": "pl-num-clock-conversational",
+      "source": {
+        "url": "https://poradniajezykowa.uw.edu.pl/porady/godzina-dwunasta/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "elapsed_time",
+        "examples": [
+          {
+            "spoken": "jedna minuta i trzydzieści sekund",
+            "written": "01:30"
+          },
+          {
+            "spoken": "godzina, dwie minuty i trzy sekundy",
+            "written": "01:02:03"
+          }
+        ],
+        "rule": "Use clock fields as unit counts after resolving the timer format."
+      },
+      "id": "pl-num-duration",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/pl.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "currency_amount",
+        "examples": [
+          {
+            "spoken": "jeden złoty",
+            "written": "1 zł"
+          },
+          {
+            "spoken": "dwa złote i pięć groszy",
+            "written": "2,05 PLN"
+          },
+          {
+            "spoken": "dwanaście złotych i pięćdziesiąt groszy",
+            "written": "12,50 zł"
+          },
+          {
+            "spoken": "pięć euro",
+            "written": "5,00 EUR"
+          },
+          {
+            "spoken": "trzy dolary i dwadzieścia centów",
+            "written": "3,20 USD"
+          }
+        ],
+        "rule": "Resolve the currency code before expansion; with valid minor-unit precision, read whole and minor units as counts."
+      },
+      "id": "pl-num-currency",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/pl.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "fractional_percentage",
+        "examples": [
+          {
+            "spoken": "pół procent",
+            "written": "0,5%"
+          },
+          {
+            "spoken": "półtora procent",
+            "written": "1,5%"
+          }
+        ],
+        "rule": "Use the endingless percentage form with fractional numerals."
+      },
+      "id": "pl-num-percent-fraction",
+      "source": {
+        "url": "https://fil.ug.edu.pl/strona/49668/ktora_forma_jest_poprawna_pol_procenta_pol_procent"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "percentage",
+        "examples": [
+          {
+            "spoken": "jeden procent",
+            "written": "1%"
+          },
+          {
+            "spoken": "dwa procent",
+            "written": "2%"
+          },
+          {
+            "spoken": "piętnaście procent",
+            "written": "15%"
+          },
+          {
+            "spoken": "brakuje dwóch procent",
+            "written": "brakuje 2%"
+          }
+        ],
+        "rule": "Use percentage-noun agreement; full oblique phrases can inflect the noun."
+      },
+      "id": "pl-num-percent",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/8810/procent/4622874/calosci"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "percentage_point_delta",
+        "examples": [
+          {
+            "spoken": "jeden punkt procentowy",
+            "written": "1 p.p."
+          },
+          {
+            "spoken": "dwa punkty procentowe",
+            "written": "2 p.p."
+          },
+          {
+            "spoken": "pięć punktów procentowych",
+            "written": "5 p.p."
+          }
+        ],
+        "rule": "Distinguish relative percent from absolute percentage-point difference; inflect the unit phrase."
+      },
+      "id": "pl-num-percentage-point",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/7638/punkt-procentowy"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "quantity_with_unit",
+        "examples": [
+          {
+            "spoken": "jedna sekunda",
+            "written": "1 s"
+          },
+          {
+            "spoken": "dwie milisekundy",
+            "written": "2 ms"
+          },
+          {
+            "spoken": "pięć kilogramów",
+            "written": "5 kg"
+          },
+          {
+            "spoken": "trzy metry",
+            "written": "3 m"
+          },
+          {
+            "spoken": "osiem megabitów",
+            "written": "8 Mb"
+          },
+          {
+            "spoken": "osiem megabajtów",
+            "written": "8 MB"
+          }
+        ],
+        "rule": "Resolve case-sensitive unit; inflect unit with numeral and syntax; preserve the distinction between bits and bytes."
+      },
+      "id": "pl-num-unit-integer",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/48/grammar/pl.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "quantity_with_unit",
+        "examples": [
+          {
+            "spoken": "dwa i pół metra",
+            "written": "2,5 m"
+          },
+          {
+            "spoken": "pół kilograma",
+            "written": "0,5 kg"
+          }
+        ],
+        "rule": "Use genitive singular after a decimal or fraction in this construction."
+      },
+      "id": "pl-num-unit-decimal",
+      "source": {
+        "url": "https://unicode.org/cldr/charts/48/grammar/pl.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "quantity_with_rate_or_power",
+        "examples": [
+          {
+            "spoken": "dziewięćdziesiąt kilometrów na godzinę",
+            "written": "90 km/h"
+          },
+          {
+            "spoken": "piętnaście metrów kwadratowych",
+            "written": "15 m²"
+          },
+          {
+            "spoken": "cztery metry sześcienne",
+            "written": "4 m³"
+          },
+          {
+            "spoken": "trzydzieści klatek na sekundę",
+            "written": "30 kl./s"
+          }
+        ],
+        "rule": "Expand semantic unit division and powers as part of the unit expression."
+      },
+      "id": "pl-num-compound-unit",
+      "source": {
+        "url": "https://www.gum.gov.pl/pl/wiedza/redefinicja-si/publikacje-o-si/tablice-z-ukladem-si/3269%2CNowe-tablice-z-ukladem-SI-po-redefinicji-juz-dostepne.html"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "temperature",
+        "examples": [
+          {
+            "spoken": "jeden stopień Celsjusza",
+            "written": "1 °C"
+          },
+          {
+            "spoken": "minus pięć stopni Celsjusza",
+            "written": "−5 °C"
+          }
+        ],
+        "rule": "Read sign, numeral and the scale name supplied by the token."
+      },
+      "id": "pl-num-temperature",
+      "source": {
+        "url": "https://www.gum.gov.pl/pl/wiedza/redefinicja-si/publikacje-o-si/tablice-z-ukladem-si/3269%2CNowe-tablice-z-ukladem-SI-po-redefinicji-juz-dostepne.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "calendar_range",
+        "examples": [
+          {
+            "spoken": "od dwa tysiące dwudziestego drugiego do dwa tysiące dwudziestego czwartego roku",
+            "written": "od 2022 do 2024 r."
+          }
+        ]
+      },
+      "id": "pl-num-year-range",
+      "source": {
+        "url": "https://www.gov.pl/attachment/00b1f881-7196-47dc-b96d-f632eff86d15#page=8"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "range",
+        "examples": [
+          {
+            "spoken": "od pięciu do siedmiu kilogramów",
+            "written": "5–7 kg"
+          },
+          {
+            "spoken": "strony od dziesiątej do dwunastej",
+            "written": "strony 10–12"
+          }
+        ],
+        "rule": "Read endpoints with a range connector selected by syntax."
+      },
+      "id": "pl-num-numeric-range",
+      "source": {
+        "url": "https://zpe.gov.pl/a/obliczanie-wartosci-wyrazen-arytmetycznych/DkekPwnIe"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "roman_ordinal",
+        "examples": [
+          {
+            "spoken": "dwudziesty pierwszy wiek",
+            "written": "XXI wiek"
+          },
+          {
+            "spoken": "w dwudziestym pierwszym wieku",
+            "written": "w XXI wieku"
+          },
+          {
+            "spoken": "Ludwik czternasty",
+            "written": "Ludwik XIV"
+          },
+          {
+            "spoken": "rozdział czwarty",
+            "written": "rozdział IV"
+          }
+        ],
+        "rule": "Validate Roman token and require an ordinal context; inflect the result with its governing words."
+      },
+      "id": "pl-num-roman-ordinal",
+      "source": {
+        "url": "https://zpe.gov.pl/a/zapisywanie-liczb-w-systemie-rzymskim/D19mr6UNW"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "franchise_title",
+        "examples": [
+          {
+            "spoken": "fajnal fantazy siedem",
+            "written": "Final Fantasy VII"
+          }
+        ],
+        "rule": "Resolve a registered title or an explicit title ordinal policy before expanding a Roman suffix."
+      },
+      "id": "pl-num-roman-title",
+      "source": {
+        "url": "https://www.square-enix-games.com/en_US/games/final-fantasy-vii"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "software_version",
+        "examples": [
+          {
+            "spoken": "jeden kropka zero kropka dwa",
+            "written": "1.0.2"
+          },
+          {
+            "spoken": "wersja dwa kropka dziesięć kropka zero",
+            "written": "wersja 2.10.0"
+          }
+        ],
+        "rule": "Read each separator; treat prerelease and build identifiers as labeled fields when present."
+      },
+      "id": "pl-num-version",
+      "source": {
+        "url": "https://semver.org/lang/pl/"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "software_version_identifier",
+        "examples": [
+          {
+            "spoken": "jeden kropka zero kropka dwa, łącznik, beta kropka jeden",
+            "written": "1.0.2-beta.1"
+          }
+        ],
+        "rule": "Read explicit prerelease separator and component spelling in technical readout mode; preserve case and digits for identifiers."
+      },
+      "id": "pl-num-version-suffix",
+      "source": {
+        "url": "https://semver.org/lang/pl/"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "context": "score",
+        "examples": [
+          {
+            "spoken": "trzy do jednego",
+            "written": "3:1"
+          },
+          {
+            "spoken": "zero do zera",
+            "written": "0:0"
+          },
+          {
+            "spoken": "dwa do dwóch",
+            "written": "2:2"
+          }
+        ],
+        "rule": "Cardinal left score plus a connector and genitive right score; preserve side order."
+      },
+      "id": "pl-num-score",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/26979/do/5165756/jeden-do-zera"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "aggregated_score",
+        "examples": [
+          {
+            "spoken": "w serii dwa do jednego",
+            "written": "w serii 2:1"
+          }
+        ],
+        "rule": "Use the score rule after the aggregation label."
+      },
+      "id": "pl-num-score-total",
+      "source": {
+        "url": "https://wsjp.pl/haslo/podglad/26979/do/5165756/jeden-do-zera"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "ratio",
+        "examples": [
+          {
+            "spoken": "szesnaście do dziewięciu",
+            "written": "16:9"
+          }
+        ],
+        "rule": "Use ratio semantics in technical context; select explicit ratio wording when collisions matter."
+      },
+      "id": "pl-num-colon-ratio",
+      "source": {
+        "url": "https://www.poradnia-jezykowa.uni.lodz.pl/szczegoly/graficzny-znak-proporcji"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "identifier",
+        "examples": [
+          {
+            "spoken": "zero zero siedem",
+            "written": "007"
+          },
+          {
+            "spoken": "zero jeden zero cztery",
+            "written": "0104"
+          }
+        ],
+        "rule": "Read character groups as individual digits; preserve all leading zeros; expand separators only for exact readout."
+      },
+      "id": "pl-num-numeric-id",
+      "source": {
+        "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "compact_quantity",
+        "examples": [
+          {
+            "spoken": "dwa tysiące",
+            "written": "2 tys."
+          },
+          {
+            "spoken": "tysiąc dwieście",
+            "written": "1,2 tys."
+          },
+          {
+            "spoken": "półtora miliona",
+            "written": "1,5 mln"
+          }
+        ],
+        "rule": "Expand only when metadata identifies the suffix as a magnitude."
+      },
+      "id": "pl-num-compact-thousands",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/pl.html"
+      }
+    },
+    {
+      "evidence": "inference",
+      "facts": {
+        "context": "untyped_token",
+        "examples": [
+          {
+            "written": "01:02"
+          },
+          {
+            "written": "VII"
+          },
+          {
+            "written": "$19.99"
+          },
+          {
+            "written": "1.005"
+          },
+          {
+            "written": "03/04"
+          }
+        ],
+        "rule": "Defer unresolved semantic type, currency or title convention."
+      },
+      "id": "pl-num-ambiguous",
+      "source": {
+        "url": "https://www.unicode.org/cldr/charts/48/summary/pl.html"
+      }
+    }
+  ],
+  "id": "numbers",
+  "locale": "pl-PL",
+  "schema": "said.locale.pronunciation.v1"
+}

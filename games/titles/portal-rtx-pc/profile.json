@@ -1,0 +1,380 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "de": {
+          "paths": [
+            "portal/portal_sound_vo_german_dir.vpk"
+          ],
+          "steam_depot": 2012848
+        },
+        "en": {
+          "entry_paths": [
+            "sound/vo/**/*.wav"
+          ],
+          "format": "wav",
+          "paths": [
+            "portal_rtx/portal_pak_dir.vpk"
+          ],
+          "snapshot_manifest": "7304250410936673472"
+        },
+        "es-ES": {
+          "paths": [
+            "portal/portal_sound_vo_spanish_dir.vpk"
+          ],
+          "steam_depot": 2012846
+        },
+        "fr": {
+          "paths": [
+            "portal/portal_sound_vo_french_dir.vpk"
+          ],
+          "steam_depot": 2012847
+        },
+        "ru": {
+          "paths": [
+            "portal/portal_sound_vo_russian_dir.vpk"
+          ],
+          "steam_depot": 2012845
+        }
+      }
+    },
+    "lip_face_data": {
+      "scene_archive": "portal_rtx/portal_pak_dir.vpk",
+      "scene_entry_paths": [
+        "scenes/scenes.image"
+      ],
+      "snapshot_manifest": "7304250410936673472"
+    },
+    "subtitles": {
+      "format_ref": "engine:source#source-captions",
+      "paths": [
+        "portal_rtx/resource/closecaption_<steam_language>.dat",
+        "portal_rtx/resource/closecaption_<steam_language>.txt"
+      ]
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "valve-localization-txt",
+          "paths": [
+            "portal_rtx/resource/portal_rtx_<steam_language>.txt",
+            "portal_rtx/resource/portal_<steam_language>.txt"
+          ]
+        }
+      ]
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "paths": [
+            "portal_rtx/media/nvidia_lss.bik"
+          ]
+        }
+      ]
+    }
+  },
+  "build_identity": {
+    "required_relative_paths": [
+      "portal_rtx/gameinfo.txt",
+      "portal_rtx/portal_pak_dir.vpk"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_appid",
+        "value": 2012840
+      },
+      {
+        "source": "steam_depot_manifest",
+        "value": "2012841:8049286080963703485"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "source_supported",
+    "sections": {
+      "assets.audio_voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-vpk",
+          "rtx-ru",
+          "rtx-es",
+          "rtx-fr",
+          "rtx-de"
+        ]
+      },
+      "assets.lip_face_data": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-vpk",
+          "s1-scenes"
+        ]
+      },
+      "assets.subtitles": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-depot"
+        ]
+      },
+      "assets.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-depot"
+        ]
+      },
+      "assets.video_with_audio": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-depot",
+          "bink"
+        ]
+      },
+      "build_identity": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-depot"
+        ]
+      },
+      "known_pitfalls": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-depot",
+          "rtx-vpk",
+          "rtx-store",
+          "rtx-es"
+        ]
+      },
+      "locales.switching": {
+        "confidence": "community_reported",
+        "review_status": "unverified",
+        "sources": [
+          "rtx-switch"
+        ]
+      },
+      "locales.text": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-store",
+          "steam-locales"
+        ]
+      },
+      "locales.voice": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-store"
+        ]
+      },
+      "mod_injection": {
+        "confidence": "documented_unverified",
+        "review_status": "inference",
+        "sources": [
+          "rtx-depot",
+          "rtx-custom"
+        ]
+      },
+      "title": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "sources": [
+          "rtx-store",
+          "rtx-release",
+          "rtx-engine"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "ref": "rtx-store",
+        "url": "https://store.steampowered.com/app/2012840/"
+      },
+      {
+        "ref": "rtx-release",
+        "url": "https://www.nvidia.com/en-us/geforce/news/portal-with-rtx-full-ray-tracing-december-8/"
+      },
+      {
+        "ref": "rtx-engine",
+        "url": "https://steamdb.info/app/2012840/info/"
+      },
+      {
+        "ref": "rtx-depot",
+        "url": "https://steamdb.info/depot/2012841/"
+      },
+      {
+        "ref": "steam-locales",
+        "url": "https://partner.steamgames.com/doc/store/localization/languages"
+      },
+      {
+        "ref": "rtx-switch",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3098403206"
+      },
+      {
+        "ref": "rtx-vpk",
+        "url": "https://steamdb.info/depot/2012841/?vpk=3394"
+      },
+      {
+        "ref": "rtx-ru",
+        "url": "https://steamdb.info/depot/2012845/"
+      },
+      {
+        "ref": "rtx-es",
+        "url": "https://steamdb.info/depot/2012846/"
+      },
+      {
+        "ref": "rtx-fr",
+        "url": "https://steamdb.info/depot/2012847/"
+      },
+      {
+        "ref": "rtx-de",
+        "url": "https://steamdb.info/depot/2012848/"
+      },
+      {
+        "ref": "bink",
+        "url": "https://www.radgametools.com/binkhmab.htm"
+      },
+      {
+        "ref": "s1-scenes",
+        "url": "https://srctools.readthedocs.io/en/stable/modules/choreo.html"
+      },
+      {
+        "ref": "rtx-custom",
+        "url": "https://www.reddit.com/r/Portal/comments/zlmtk8/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:source",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "rtx-depot",
+      "id": "localized-vo-mount",
+      "summary": "Localized VO depots use portal/. Base resources use portal_rtx/. Playback and Spanish Full Audio coverage are unverified."
+    },
+    {
+      "evidence": "rtx-vpk",
+      "id": "archive-snapshot",
+      "summary": "Voice and scene members come from an older public archive snapshot."
+    }
+  ],
+  "locales": {
+    "switching": {
+      "interface_launch_option": "-language <steam_language>",
+      "subtitle_launch_command": "+cc_lang <steam_language>",
+      "voice_selector": "steam_game_language"
+    },
+    "text": [
+      "da",
+      "de",
+      "en",
+      "es-ES",
+      "fi",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "no",
+      "nl",
+      "pl",
+      "pt-PT",
+      "ru",
+      "sv",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "fr",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "path": "portal_rtx/custom/",
+    "strategy": "custom_search_path_candidate"
+  },
+  "profile_id": "portal-rtx-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "bink",
+      "url": "https://www.radgametools.com/binkhmab.htm"
+    },
+    {
+      "id": "rtx-custom",
+      "url": "https://www.reddit.com/r/Portal/comments/zlmtk8/"
+    },
+    {
+      "id": "rtx-de",
+      "url": "https://steamdb.info/depot/2012848/"
+    },
+    {
+      "id": "rtx-depot",
+      "url": "https://steamdb.info/depot/2012841/"
+    },
+    {
+      "id": "rtx-engine",
+      "url": "https://steamdb.info/app/2012840/info/"
+    },
+    {
+      "id": "rtx-es",
+      "url": "https://steamdb.info/depot/2012846/"
+    },
+    {
+      "id": "rtx-fr",
+      "url": "https://steamdb.info/depot/2012847/"
+    },
+    {
+      "id": "rtx-release",
+      "url": "https://www.nvidia.com/en-us/geforce/news/portal-with-rtx-full-ray-tracing-december-8/"
+    },
+    {
+      "id": "rtx-ru",
+      "url": "https://steamdb.info/depot/2012845/"
+    },
+    {
+      "id": "rtx-store",
+      "url": "https://store.steampowered.com/app/2012840/"
+    },
+    {
+      "id": "rtx-switch",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3098403206"
+    },
+    {
+      "id": "rtx-vpk",
+      "url": "https://steamdb.info/depot/2012841/?vpk=3394"
+    },
+    {
+      "id": "s1-scenes",
+      "url": "https://srctools.readthedocs.io/en/stable/modules/choreo.html"
+    },
+    {
+      "id": "steam-locales",
+      "url": "https://partner.steamgames.com/doc/store/localization/languages"
+    }
+  ],
+  "title": {
+    "display_name": "Portal with RTX",
+    "game_id": "portal-rtx",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "runtime_layer": "nvidia-rtx-remix",
+    "stores": [
+      "steam"
+    ]
+  }
+}

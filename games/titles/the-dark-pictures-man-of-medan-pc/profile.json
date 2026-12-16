@@ -1,0 +1,232 @@
+{
+  "assets": {
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink2",
+          "paths": [
+            "SMG019/Content/Movies/**/*.bk2"
+          ]
+        }
+      ],
+      "evidence": {
+        "review_status": "source_supported",
+        "source_refs": [
+          "man.depot"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "man.depot"
+      ]
+    },
+    "packaging": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "man.depot"
+        ]
+      },
+      "format": "unreal-pak",
+      "paths": [
+        "SMG019/Content/Paks/pakchunk*-WindowsNoEditor.pak"
+      ]
+    },
+    "required_relative_paths": [
+      "SMG019/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "review_status": "source_supported",
+          "source_refs": [
+            "man.store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": 939850
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "subtitle_size_control": true
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "dark.2022.update"
+        ]
+      },
+      "id": "pc-accessibility-update-2022"
+    },
+    {
+      "differences": {
+        "platforms": [
+          "playstation-5",
+          "xbox-series"
+        ]
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "review_status": "source_supported",
+        "source_refs": [
+          "dark.2022.update"
+        ]
+      },
+      "id": "current-generation-console-port"
+    }
+  ],
+  "engine": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "dark.engine",
+        "man.middleware",
+        "man.depot"
+      ]
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "review_status": "public_source_reviewed",
+    "sources": [
+      {
+        "ref": "dark.2022.update",
+        "url": "https://en.bandainamcoent.eu/the-dark-pictures/news/man-of-medan-little-hope-free-update-new-gen-release"
+      },
+      {
+        "ref": "dark.engine",
+        "url": "https://www.unrealengine.com/developer-interviews/how-supermassive-games-redefined-itself-and-birthed-the-dark-pictures-anthology"
+      },
+      {
+        "ref": "man.depot",
+        "url": "https://steamdb.info/depot/939851/"
+      },
+      {
+        "ref": "man.middleware",
+        "url": "https://www.mobygames.com/game/133569/the-dark-pictures-anthology-man-of-medan/credits/playstation-4/"
+      },
+      {
+        "ref": "man.store",
+        "url": "https://store.steampowered.com/app/939850/?l=english"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4",
+    "middleware:wwise",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "man.store"
+      ]
+    },
+    "german_voice": "full",
+    "subtitles": [
+      "ar",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "text": [
+      "ar",
+      "de",
+      "en",
+      "es-419",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ru"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "review_status": "source_supported",
+      "source_refs": [
+        "man.store"
+      ]
+    },
+    "scope": "offline_only",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "the-dark-pictures-man-of-medan-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dark.2022.update",
+      "url": "https://en.bandainamcoent.eu/the-dark-pictures/news/man-of-medan-little-hope-free-update-new-gen-release"
+    },
+    {
+      "id": "dark.engine",
+      "url": "https://www.unrealengine.com/developer-interviews/how-supermassive-games-redefined-itself-and-birthed-the-dark-pictures-anthology"
+    },
+    {
+      "id": "man.depot",
+      "url": "https://steamdb.info/depot/939851/"
+    },
+    {
+      "id": "man.middleware",
+      "url": "https://www.mobygames.com/game/133569/the-dark-pictures-anthology-man-of-medan/credits/playstation-4/"
+    },
+    {
+      "id": "man.store",
+      "url": "https://store.steampowered.com/app/939850/?l=english"
+    }
+  ],
+  "title": {
+    "display_name": "The Dark Pictures Anthology: Man of Medan",
+    "evidence": {
+      "confidence": "documented_unverified",
+      "review_status": "source_supported",
+      "source_refs": [
+        "man.store"
+      ]
+    },
+    "game_id": "the-dark-pictures-man-of-medan",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2019,
+    "stores": [
+      "steam"
+    ]
+  }
+}

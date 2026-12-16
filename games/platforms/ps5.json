@@ -1,0 +1,254 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "classification": "source-backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "ps5-ajm",
+          "ps5-pkg",
+          "at9"
+        ]
+      },
+      "formats": [
+        {
+          "codec": "atrac9",
+          "extension": ".at9",
+          "format": "riff-wave"
+        }
+      ],
+      "scope": "codec_support"
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "api": "libSceAvPlayer",
+          "evidence": {
+            "classification": "source-backed",
+            "confidence": "community_reported",
+            "source": [
+              "ps5-av"
+            ]
+          },
+          "format": "mp4",
+          "scope": "reported_title_playback"
+        }
+      ],
+      "system_media": {
+        "containers": [
+          {
+            "audio_codec": "aac-lc",
+            "format": "mp4",
+            "video_codec": "h264"
+          },
+          {
+            "audio_codec": "aac-lc",
+            "format": "mkv",
+            "video_codec": "h264"
+          },
+          {
+            "audio_codec": "opus",
+            "format": "webm",
+            "video_codec": "vp9"
+          }
+        ],
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "console-media"
+          ]
+        },
+        "player": "Media Gallery"
+      }
+    }
+  },
+  "evidence": {
+    "sources": [
+      {
+        "ref": "at9",
+        "url": "https://github.com/Thealexbarney/VGAudio/blob/master/docs/audio-formats/atrac9/container.md"
+      },
+      {
+        "ref": "console-media",
+        "url": "https://www.playstation.com/en-gb/support/hardware/play-video-music-discs-usb-drives/"
+      },
+      {
+        "ref": "ps5-ajm",
+        "url": "https://github.com/boykopovar/AnyPS5/blob/main/core/libs/prx/libSceAjm.native/src/Ajm.cpp"
+      },
+      {
+        "ref": "ps5-app",
+        "url": "https://github.com/antonsynd/anyps5/blob/main/docs/user/USAGE.md"
+      },
+      {
+        "ref": "ps5-av",
+        "url": "https://github.com/boykopovar/AnyPS5/discussions/14010"
+      },
+      {
+        "ref": "ps5-lang",
+        "url": "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/"
+      },
+      {
+        "ref": "ps5-pkg",
+        "url": "https://github.com/SvenGDK/LibProsperoPKG/blob/main/docs/ps5-pkg-format.md"
+      }
+    ]
+  },
+  "kind": "platform",
+  "language_switching": {
+    "audio_preferences": [
+      "console_language",
+      "original_audio"
+    ],
+    "evidence": {
+      "classification": "source-backed",
+      "confidence": "documented_unverified",
+      "source": [
+        "ps5-lang"
+      ]
+    },
+    "mechanism": "game_preset",
+    "setting_path": [
+      "Settings",
+      "Saved Data and Game/App Settings",
+      "Game Presets",
+      "Subtitles and Audio"
+    ]
+  },
+  "mod_injection": {
+    "evidence": {
+      "classification": "source-backed",
+      "confidence": "documented_unverified",
+      "source": [
+        "ps5-app"
+      ]
+    },
+    "resource_root": "app0/",
+    "runtime": "AnyPS5",
+    "strategy": "loose_application_tree"
+  },
+  "packaging": {
+    "containers": [
+      {
+        "endianness": "little",
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "ps5-pkg"
+          ]
+        },
+        "format": "pkg",
+        "layout_scope": "libprosperopkg_finalized_image",
+        "magic_hex": "7f464948",
+        "metadata_container": {
+          "endianness": "big",
+          "magic_hex": "7f434e54",
+          "sections": [
+            "header",
+            "entry_table",
+            "body"
+          ]
+        },
+        "sections": [
+          "fixed_image_header",
+          "outer_pfs",
+          "cnt_metadata",
+          "install_metadata"
+        ]
+      },
+      {
+        "evidence": {
+          "classification": "source-backed",
+          "confidence": "documented_unverified",
+          "source": [
+            "ps5-pkg"
+          ]
+        },
+        "format": "pfs",
+        "inner_compression": "optional_pfsc",
+        "layers": [
+          "outer",
+          "inner"
+        ],
+        "version": 2
+      }
+    ],
+    "metadata": {
+      "evidence": {
+        "classification": "source-backed",
+        "confidence": "documented_unverified",
+        "source": [
+          "ps5-app"
+        ]
+      },
+      "format": "json",
+      "path": "sce_sys/param.json",
+      "title_id_field": "titleId",
+      "title_locale_fields": [
+        "localizedParameters.defaultLanguage",
+        "localizedParameters.<locale>.titleName"
+      ]
+    }
+  },
+  "platform": {
+    "display_name": "PlayStation 5"
+  },
+  "profile_id": "ps5",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      },
+      "evidence": {
+        "classification": "unverified",
+        "source": "ANTWORT.md#verification"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "at9",
+      "url": "https://github.com/Thealexbarney/VGAudio/blob/master/docs/audio-formats/atrac9/container.md"
+    },
+    {
+      "id": "console-media",
+      "url": "https://www.playstation.com/en-gb/support/hardware/play-video-music-discs-usb-drives/"
+    },
+    {
+      "id": "ps5-ajm",
+      "url": "https://github.com/boykopovar/AnyPS5/blob/main/core/libs/prx/libSceAjm.native/src/Ajm.cpp"
+    },
+    {
+      "id": "ps5-app",
+      "url": "https://github.com/antonsynd/anyps5/blob/main/docs/user/USAGE.md"
+    },
+    {
+      "id": "ps5-av",
+      "url": "https://github.com/boykopovar/AnyPS5/discussions/14010"
+    },
+    {
+      "id": "ps5-lang",
+      "url": "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/"
+    },
+    {
+      "id": "ps5-pkg",
+      "url": "https://github.com/SvenGDK/LibProsperoPKG/blob/main/docs/ps5-pkg-format.md"
+    }
+  ]
+}

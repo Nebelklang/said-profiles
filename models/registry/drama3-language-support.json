@@ -1,0 +1,413 @@
+{
+  "entries": [
+    {
+      "evidence": "inference",
+      "facts": {
+        "code_switching": {
+          "evidence": "source_backed",
+          "scoped": {
+            "accuracy_varies_by": [
+              "language",
+              "voice"
+            ],
+            "english_base_demonstrated_tag_names": [
+              "french",
+              "spanish",
+              "german",
+              "japanese",
+              "chinese",
+              "korean",
+              "italian"
+            ],
+            "status": "experimental",
+            "syntax": "<{language}>{phrase}</{language}>"
+          },
+          "source": [
+            "guide"
+          ],
+          "unmarked_multilingual_text_may_switch": true
+        },
+        "direction": {
+          "direction_can_differ_from_spoken_language": true,
+          "direction_languages_demonstrated_for_english_speech": [
+            "en",
+            "zh",
+            "es",
+            "ja"
+          ],
+          "evidence": "source_backed",
+          "format": "free_text",
+          "native_director_note": "Direction: {note}\nLine: {line}",
+          "native_revision_prefix": "[{change} versus previous] {line}",
+          "point_examples": [
+            "[sighs]",
+            "[laughs]",
+            "[pause]"
+          ],
+          "point_tag": "[{event}]",
+          "scoped_syntax": "<{tag}>{words}</{tag}>",
+          "scoped_tags": [
+            "whisper",
+            "emphasis",
+            "soft",
+            "fast",
+            "slow",
+            "stress",
+            "forceful"
+          ],
+          "source": [
+            "guide",
+            "release",
+            "report"
+          ],
+          "style_prefix": "[{direction}] {line}"
+        },
+        "language_selection": {
+          "german_model_hint": {
+            "evidence": "inference",
+            "source": [
+              "report",
+              "card"
+            ],
+            "syntax": "[language: de]"
+          },
+          "hosted_request_field": {
+            "evidence": "source_backed",
+            "field": "language",
+            "format": "BCP-47",
+            "passed_to_model": false,
+            "scope": [
+              "text_normalization",
+              "word_timestamp_alignment"
+            ],
+            "source": [
+              "api"
+            ]
+          },
+          "model_hint": {
+            "documented_code_example": "en",
+            "evidence": "source_backed",
+            "optional": true,
+            "scope": "request_main_language",
+            "source": [
+              "report"
+            ],
+            "spoken": false,
+            "spoken_line_language_follows_text": true,
+            "syntax": "{line} [language: xx]"
+          }
+        },
+        "length_and_tokens": {
+          "hosted_request": {
+            "chunk_length": {
+              "max": 300,
+              "min": 100
+            },
+            "evidence": "source_backed",
+            "max_new_tokens": {
+              "scope": "generated_audio_tokens_per_text_chunk"
+            },
+            "min_chunk_length": {
+              "max": 100,
+              "min": 0,
+              "unit": "characters"
+            },
+            "source": [
+              "api"
+            ]
+          },
+          "model_duration_hint": {
+            "backbone_positions_per_frame": 1,
+            "evidence": "source_backed",
+            "frames_per_second_approx": 21.5,
+            "source": [
+              "report"
+            ],
+            "spoken": false,
+            "syntax": "{line} [audio tokens: N]",
+            "unit": "codec_frame"
+          },
+          "open_weight_long_text": {
+            "auto_chunking": true,
+            "evidence": "source_backed",
+            "per_chunk_streaming": true,
+            "source": [
+              "card"
+            ]
+          }
+        },
+        "model_id": "drama-3",
+        "pronunciation": {
+          "hosted_dictionary": {
+            "evidence": "source_backed",
+            "field": "pronunciation_dictionary",
+            "max_dictionaries_per_request": 3,
+            "max_key_characters": 256,
+            "max_rules_per_dictionary": 5000,
+            "max_value_characters": 1024,
+            "phoneme_value_has_inline_wrappers": false,
+            "rule_types": [
+              "phoneme",
+              "alias"
+            ],
+            "source": [
+              "api",
+              "dictionary"
+            ]
+          },
+          "hosted_ipa": {
+            "evidence": "source_backed",
+            "format": "IPA",
+            "language_scope": "any_supported_language",
+            "source": [
+              "changelog",
+              "dictionary"
+            ],
+            "surfaces": [
+              "inline_phoneme_tags",
+              "pronunciation_dictionary"
+            ]
+          },
+          "inline": {
+            "evidence": "source_backed",
+            "source": [
+              "guide"
+            ],
+            "syntax": "<|phoneme_start|>{phonemes}<|phoneme_end|>"
+          },
+          "language_specific_formats": {
+            "en": {
+              "evidence": "source_backed",
+              "format": "CMU Arpabet",
+              "separator": " ",
+              "source": [
+                "guide",
+                "phoneme_en"
+              ],
+              "span": "word",
+              "vowel_stress": {
+                "primary": 1,
+                "secondary": 2,
+                "unstressed": 0
+              }
+            },
+            "ja": {
+              "evidence": "source_backed",
+              "format": "OpenJTalk-style romaji",
+              "mora_pitch": {
+                "high": 1,
+                "low": 0
+              },
+              "source": [
+                "guide",
+                "phoneme_ja"
+              ],
+              "span": "short_word_or_phrase"
+            },
+            "zh": {
+              "evidence": "source_backed",
+              "format": "tone-number pinyin",
+              "neutral_tone": 5,
+              "source": [
+                "guide",
+                "phoneme_zh"
+              ],
+              "span": "syllable",
+              "tones": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          }
+        },
+        "source_retrieved": "2026-12-08",
+        "spoken_languages": {
+          "evidence": "source_backed",
+          "model_card_codes": [
+            "zh",
+            "en",
+            "ja",
+            "ko",
+            "es",
+            "pt",
+            "ar",
+            "ru",
+            "fr",
+            "de",
+            "sv",
+            "it",
+            "tr",
+            "no",
+            "nl",
+            "cy",
+            "eu",
+            "ca",
+            "da",
+            "gl",
+            "ta",
+            "hu",
+            "fi",
+            "pl",
+            "et",
+            "hi",
+            "la",
+            "ur",
+            "th",
+            "vi",
+            "jw",
+            "bn",
+            "yo",
+            "sl",
+            "cs",
+            "sw",
+            "nn",
+            "he",
+            "ms",
+            "uk",
+            "id",
+            "kk",
+            "bg",
+            "lv",
+            "my",
+            "tl",
+            "sk",
+            "ne",
+            "fa",
+            "af",
+            "el",
+            "bo",
+            "hr",
+            "ro",
+            "sn",
+            "mi",
+            "yi",
+            "am",
+            "be",
+            "km",
+            "is",
+            "az",
+            "sd",
+            "br",
+            "sq",
+            "ps",
+            "mn",
+            "ht",
+            "ml",
+            "sr",
+            "sa",
+            "te",
+            "ka",
+            "bs",
+            "pa",
+            "lt",
+            "kn",
+            "si",
+            "hy",
+            "mr",
+            "as",
+            "gu",
+            "fo"
+          ],
+          "source": [
+            "card",
+            "release"
+          ]
+        },
+        "unknowns": {
+          "evidence": "unverified",
+          "open_questions": "../../../OFFENE_FRAGEN.md"
+        },
+        "weakness_evidence": {
+          "english_pronunciation_robustness_preview": {
+            "accuracy_pct": {
+              "exact_sequences": 86.3,
+              "overall": 93.2
+            },
+            "evidence": "source_backed",
+            "exact_sequence_types": [
+              "codes",
+              "paths",
+              "email_addresses"
+            ],
+            "source": [
+              "release"
+            ]
+          },
+          "minimax_multilingual_cloning": {
+            "cer_pct": {
+              "Cantonese": 22.7,
+              "ar": 0.76,
+              "el": 3.39,
+              "hi": 6.35,
+              "ja": 5.02,
+              "ko": 2.36,
+              "th": 2.27,
+              "vi": 0.8,
+              "zh": 0.63
+            },
+            "evidence": "source_backed",
+            "higher_error_than_s2": [
+              "cs",
+              "es",
+              "id",
+              "it",
+              "ja",
+              "ko"
+            ],
+            "screen_failed_outputs_regenerated": true,
+            "source": [
+              "report"
+            ],
+            "wer_pct": {
+              "cs": 3.53,
+              "de": 0.48,
+              "en": 1.13,
+              "es": 0.96,
+              "fi": 3.09,
+              "fr": 2.68,
+              "id": 4.93,
+              "it": 1.52,
+              "nl": 0.59,
+              "pl": 0.82,
+              "pt": 1.11,
+              "ro": 4.94,
+              "ru": 2.23,
+              "tr": 0.52,
+              "uk": 2.1
+            }
+          },
+          "ztts2_eval_clean_additional_language_rows": {
+            "evidence": "source_backed",
+            "source": [
+              "zonos_report"
+            ],
+            "wer_pct_clipped": {
+              "bg": 7.49,
+              "ca": 3.71,
+              "da": 5.82,
+              "fa": 19.75,
+              "fil": 7.35,
+              "he": 17.27,
+              "hr": 6.99,
+              "hu": 7.24,
+              "ms": 6.14,
+              "nb": 5.27,
+              "sk": 7.08,
+              "sv": 3.79
+            }
+          }
+        }
+      },
+      "id": "language-support",
+      "source": {
+        "url": "https://huggingface.co/fishaudio/drama-3/raw/main/README.md"
+      }
+    }
+  ],
+  "family": "registry",
+  "id": "drama3-language-support",
+  "schema": "said.model.registry.v1"
+}

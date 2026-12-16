@@ -1,0 +1,126 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character:anne",
+      "kind": "world_fact",
+      "source": {
+        "ref": "S146",
+        "url": "https://www.trescom.org/files/manuals/MANUAL.pdf"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:anne",
+        "label_en": "Anne",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor:minnie-driver",
+      "kind": "world_fact",
+      "source": {
+        "ref": "S098",
+        "url": "https://www.mobygames.com/game/1048/trespasser-the-lost-world-jurassic-park/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:minnie-driver",
+        "label_en": "Minnie Driver",
+        "type": "actor"
+      }
+    },
+    {
+      "actor": "actor:minnie-driver",
+      "character": "character:anne",
+      "evidence": "source_backed",
+      "id": "cast:trespasser-1998-en-US-anne-minnie-driver",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "performance_type": "game_voice",
+      "source": {
+        "ref": "S098",
+        "url": "https://www.mobygames.com/game/1048/trespasser-the-lost-world-jurassic-park/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "cast:trespasser-1998-en-US-anne-minnie-driver",
+        "type": "voice_cast"
+      },
+      "voice_edition": "voice-edition:trespasser-1998-en-US"
+    },
+    {
+      "actor": "actor:richard-attenborough",
+      "character": "character:john-hammond",
+      "evidence": "source_backed",
+      "id": "cast:trespasser-1998-en-US-john-hammond-richard-attenborough",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "performance_type": "game_voice",
+      "source": {
+        "ref": "S098",
+        "url": "https://www.mobygames.com/game/1048/trespasser-the-lost-world-jurassic-park/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "cast:trespasser-1998-en-US-john-hammond-richard-attenborough",
+        "type": "voice_cast"
+      },
+      "voice_edition": "voice-edition:trespasser-1998-en-US"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:trespasser-1998-en-US",
+      "kind": "world_fact",
+      "locale": "en-US",
+      "performance_type": "original",
+      "source": {
+        "ref": "S098",
+        "url": "https://www.mobygames.com/game/1048/trespasser-the-lost-world-jurassic-park/credits/windows/"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition:trespasser-1998-en-US",
+        "type": "voice_edition"
+      }
+    }
+  ],
+  "layer": {
+    "id": "trespasser-1998",
+    "level": "work",
+    "parents": [
+      "continuity-trespasser-branch",
+      "line-narrative-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "trespasser-1998"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "continuity-trespasser-branch"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "jurassic-park"
+    ],
+    "id": "trespasser-1998",
+    "lines": [
+      "line-narrative-games"
+    ],
+    "medium": "game",
+    "release_order": 7,
+    "source": {
+      "ref": "S146",
+      "url": "https://www.trescom.org/files/manuals/MANUAL.pdf"
+    },
+    "status": "confirmed",
+    "title_en": "Trespasser",
+    "year": 1998
+  }
+}

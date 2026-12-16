@@ -1,0 +1,489 @@
+{
+  "assets": {
+    "audio_voice": {
+      "archive_member_directory": "Sound/Voice/FalloutNV.esm/",
+      "documented_authoring_sample_rate_hz": 24000,
+      "engine_finding_ref": "gamebryo-geck-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fnv_en",
+          "fnv_ini",
+          "geck_lip"
+        ]
+      },
+      "locales": {
+        "de-DE": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fnv_de"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices1.bsa"
+          ],
+          "steam_depot": 22385
+        },
+        "en-US": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fnv_en"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices1.bsa"
+          ],
+          "steam_depot": 22382
+        },
+        "es-ES": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fnv_es"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices1.bsa"
+          ],
+          "steam_depot": 22386
+        },
+        "fr-FR": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fnv_fr"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices1.bsa"
+          ],
+          "steam_depot": 22383
+        },
+        "it-IT": {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fnv_it"
+            ]
+          },
+          "paths": [
+            "Data/Fallout - Voices1.bsa"
+          ],
+          "steam_depot": 22384
+        }
+      }
+    },
+    "lip_face_data": {
+      "engine_finding_ref": "gamebryo-geck-voice",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "geck_lip",
+          "fnv_en"
+        ]
+      },
+      "same_asset_tree_as": "audio_voice",
+      "supported": true
+    },
+    "subtitles": {
+      "engine_finding_ref": "gamebryo-inline-dialogue-text",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "xedit",
+          "geck_dialog"
+        ]
+      },
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "esm",
+          "path_kind": "loose_file",
+          "paths": [
+            "Data/FalloutNV.esm"
+          ]
+        }
+      ],
+      "engine_finding_ref": "gamebryo-inline-dialogue-text",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fnv_en",
+          "xedit"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "embedded_audio": true,
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "fnv_en",
+              "fnv_mov_audio"
+            ]
+          },
+          "extension": ".bik",
+          "format": "bink",
+          "paths": [
+            "Data/Video/FNVIntro.bik"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "engine_lookup_finding_ref": "gamebryo-geck-bink-lookup",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fnv_en",
+          "geck_bink"
+        ]
+      },
+      "note": "English depot example. The locale-specific video inventory remains open."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "fnv_depots",
+        "fnv_en"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Data/FalloutNV.esm",
+      "Data/Fallout - Voices1.bsa"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "22380"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "build_identity": {
+        "evidence": {
+          "claim_type": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "fnv_pcr",
+            "fnv_pcr_base"
+          ]
+        },
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "negative_guards": [],
+        "required_relative_paths": [
+          "Data/FalloutNV.esm",
+          "Data/Fallout - Voices1.bsa"
+        ],
+        "structure_hashes": null,
+        "version_markers": [
+          {
+            "source": "steam-app-id",
+            "value": "22490"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Regional Steam application. English speech ships with English, Czech, Polish and Russian text options in this branch."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fnv_pcr",
+          "fnv_pcr_base",
+          "fnv_gog"
+        ]
+      },
+      "id": "steam-pcr",
+      "locales": {
+        "text": [
+          "en-US",
+          "cs-CZ",
+          "pl-PL",
+          "ru-RU"
+        ],
+        "voice": [
+          "en-US"
+        ]
+      }
+    },
+    {
+      "build_identity": null,
+      "differences": {
+        "note": "GOG lists the five baseline dub locales and additional Czech, Polish and Russian text."
+      },
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fnv_gog"
+        ]
+      },
+      "id": "gog-ultimate",
+      "locales": {
+        "additional_text": [
+          "cs-CZ",
+          "pl-PL",
+          "ru-RU"
+        ]
+      }
+    }
+  ],
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/22385/manifests/"
+      },
+      {
+        "url": "https://steamdb.info/app/22380/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22382/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22386/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22383/"
+      },
+      {
+        "url": "https://www.gog.com/en/game/fallout_new_vegas_ultimate_edition"
+      },
+      {
+        "url": "https://geckwiki.com/index.php?title=INI_Settings"
+      },
+      {
+        "url": "https://steamdb.info/depot/22384/manifests/"
+      },
+      {
+        "url": "https://www.nexusmods.com/newvegas/mods/88890?tab=files"
+      },
+      {
+        "url": "https://steamdb.info/app/22490/depots/"
+      },
+      {
+        "url": "https://steamdb.info/depot/22492/manifests/"
+      },
+      {
+        "url": "https://store.steampowered.com/app/22380/?l=english"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/PlayBink"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/BSA_Files"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/Conversation_Tab"
+      },
+      {
+        "url": "https://geckwiki.com/index.php/Facial_Animation"
+      },
+      {
+        "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+      },
+      {
+        "url": "https://tes5edit.github.io/whatsnew.html"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:gamebryo",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "fnv_depots",
+          "fnv_pcr",
+          "fnv_pcr_base"
+        ]
+      },
+      "id": "regional-voice-swap",
+      "severity": "high",
+      "summary": "Worldwide locale depots reuse the same BSA filename. The PCR branch has different localized masters and uses a shared voice BSA."
+    }
+  ],
+  "locales": {
+    "baseline_edition": "steam-worldwide",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "steam_lang",
+        "fnv_store",
+        "fnv_depots",
+        "fnv_gog"
+      ]
+    },
+    "independent_text_voice": false,
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Select a Steam language for the matching store branch. PC locale selection changes the installed assets.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ],
+    "voice": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "es-ES"
+    ]
+  },
+  "mod_injection": {
+    "engine_finding_ref": "gamebryo-geck-voice",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "geck_dialog",
+        "geck_lip",
+        "geck_bsa"
+      ]
+    },
+    "non_destructive": true,
+    "requires_repack": false,
+    "strategy": "geck_plugin_and_managed_voice_files"
+  },
+  "profile_id": "fallout-new-vegas-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "fnv_de",
+      "url": "https://steamdb.info/depot/22385/manifests/"
+    },
+    {
+      "id": "fnv_depots",
+      "url": "https://steamdb.info/app/22380/depots/"
+    },
+    {
+      "id": "fnv_en",
+      "url": "https://steamdb.info/depot/22382/"
+    },
+    {
+      "id": "fnv_es",
+      "url": "https://steamdb.info/depot/22386/"
+    },
+    {
+      "id": "fnv_fr",
+      "url": "https://steamdb.info/depot/22383/"
+    },
+    {
+      "id": "fnv_gog",
+      "url": "https://www.gog.com/en/game/fallout_new_vegas_ultimate_edition"
+    },
+    {
+      "id": "fnv_ini",
+      "url": "https://geckwiki.com/index.php?title=INI_Settings"
+    },
+    {
+      "id": "fnv_it",
+      "url": "https://steamdb.info/depot/22384/manifests/"
+    },
+    {
+      "id": "fnv_mov_audio",
+      "url": "https://www.nexusmods.com/newvegas/mods/88890?tab=files"
+    },
+    {
+      "id": "fnv_pcr",
+      "url": "https://steamdb.info/app/22490/depots/"
+    },
+    {
+      "id": "fnv_pcr_base",
+      "url": "https://steamdb.info/depot/22492/manifests/"
+    },
+    {
+      "id": "fnv_store",
+      "url": "https://store.steampowered.com/app/22380/?l=english"
+    },
+    {
+      "id": "geck_bink",
+      "url": "https://geckwiki.com/index.php/PlayBink"
+    },
+    {
+      "id": "geck_bsa",
+      "url": "https://geckwiki.com/index.php/BSA_Files"
+    },
+    {
+      "id": "geck_dialog",
+      "url": "https://geckwiki.com/index.php/Conversation_Tab"
+    },
+    {
+      "id": "geck_lip",
+      "url": "https://geckwiki.com/index.php/Facial_Animation"
+    },
+    {
+      "id": "steam_lang",
+      "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "xedit",
+      "url": "https://tes5edit.github.io/whatsnew.html"
+    }
+  ],
+  "title": {
+    "display_name": "Fallout: New Vegas",
+    "game_id": "fallout-new-vegas",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2010,
+    "stores": [
+      "steam",
+      "gog"
+    ]
+  }
+}

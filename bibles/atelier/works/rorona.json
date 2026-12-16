@@ -1,0 +1,252 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-rorolina-frixell",
+      "kind": "character",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rorolina-frixell",
+        "label_en": "Rorolina Frixell",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "role-rorolina-frixell",
+      "kind": "world_fact",
+      "predicate": "role",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rorolina-frixell",
+        "type": "character"
+      },
+      "value_en": "apprentice alchemist"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "alias-rorolina-frixell-rorona",
+      "kind": "world_fact",
+      "predicate": "alias",
+      "revealed_in": {
+        "work": "rorona"
+      },
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rorolina-frixell",
+        "type": "character"
+      },
+      "value_en": "Rorona"
+    },
+    {
+      "evidence": "inference",
+      "id": "pronunciation-rorolina-frixell",
+      "kind": "pronunciation",
+      "label": "Rorona",
+      "locale": "ja",
+      "notation": "romanized_kana",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:rorolina-frixell",
+        "type": "character"
+      },
+      "value": "Rorona"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-rorona-ja-credits",
+      "kind": "voice_edition",
+      "locale": "ja",
+      "role": "original",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rorona",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:mai-kadowaki",
+      "evidence": "source_backed",
+      "id": "cast-rorona-rorolina-frixell-ja",
+      "kind": "voice_cast",
+      "locale": "ja",
+      "source": {
+        "url": "https://www.gamecity.ne.jp/atelier/arlanddx/series.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:rorolina-frixell",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-rorona-ja-credits"
+    },
+    {
+      "basis": "cast_credit",
+      "evidence": "source_backed",
+      "id": "voice-edition-rorona-en-credits",
+      "kind": "voice_edition",
+      "locale": "en-US",
+      "role": "dub",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Rororina_Fryxell"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "rorona",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:julie-maddalena",
+      "evidence": "source_backed",
+      "id": "cast-rorona-rorolina-frixell-en",
+      "kind": "voice_cast",
+      "locale": "en-US",
+      "source": {
+        "url": "https://atelier.wiki.gg/wiki/Rororina_Fryxell"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:rorolina-frixell",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-rorona-en-credits"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-arland",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://www.koeitecmoamerica.com/arlanddx/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "concept:arland",
+        "label_en": "Arland",
+        "type": "place"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-rorona",
+    "level": "work",
+    "parents": [
+      "continuity-arland",
+      "line-arland-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "rorona"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "arland": 1
+    },
+    "continuities": [
+      "arland"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "rorona-plus",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/form/atelier-enquete-2024-en"
+        },
+        "sources": [
+          {
+            "url": "https://backlodge.games/franchises/atelier"
+          }
+        ],
+        "status": "candidate",
+        "title_en": "Atelier Rorona Plus: The Alchemist of Arland",
+        "type": "remake",
+        "year": 2013
+      },
+      {
+        "evidence": "source_backed",
+        "id": "rorona-3ds",
+        "source": {
+          "url": "https://www.gamecity.ne.jp/game/1537.html"
+        },
+        "status": "confirmed",
+        "title_en": "New Atelier Rorona: The Alchemist of Arland",
+        "type": "remake",
+        "year": 2015
+      },
+      {
+        "evidence": "source_backed",
+        "id": "rorona-dx",
+        "source": {
+          "url": "https://www.koeitecmoamerica.com/arlanddx/"
+        },
+        "sources": [
+          {
+            "url": "https://store.steampowered.com/app/936160/?l=english"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Atelier Rorona: The Alchemist of Arland DX",
+        "type": "dx",
+        "year": 2018
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "atelier"
+    ],
+    "id": "rorona",
+    "language_support": [
+      {
+        "de_DE": {
+          "full_audio": false,
+          "interface": false,
+          "subtitles": false
+        },
+        "edition": "rorona-dx",
+        "evidence": "source_backed",
+        "listed_audio_locales": [
+          "ja"
+        ],
+        "platform": "steam",
+        "source": {
+          "url": "https://store.steampowered.com/app/936160/?l=english"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "lines": [
+      "arland-games"
+    ],
+    "medium": "game",
+    "release_order": 22,
+    "source": {
+      "url": "https://www.koeitecmoamerica.com/arlanddx/"
+    },
+    "sources": [
+      {
+        "url": "https://www.gamecity.ne.jp/atelier25th/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Atelier Rorona: The Alchemist of Arland",
+    "year": 2009
+  }
+}

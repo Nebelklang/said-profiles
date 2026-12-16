@@ -1,0 +1,218 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character-pilot",
+      "kind": "character",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=TiQCkRQwEqk"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:pilot",
+        "label_en": "Pilot",
+        "type": "character"
+      },
+      "text_en": "Mech pilot in the Secret Level episode."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition-asset-management-en",
+      "kind": "voice_edition",
+      "locale": "en",
+      "localization_line": "en:screen-original",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=YgvyRDNSYJk"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "work:asset-management",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:keanu-reeves",
+      "evidence": "source_backed",
+      "id": "cast-asset-management-pilot-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:screen-original",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=YgvyRDNSYJk"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:pilot",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-asset-management-en"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-the-voice",
+      "kind": "character",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Secret_Level"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:the-voice",
+        "label_en": "The Voice",
+        "type": "character"
+      }
+    },
+    {
+      "actor": "actor:erin-yvette",
+      "evidence": "source_backed",
+      "id": "cast-asset-management-the-voice-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:screen-original",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Secret_Level"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:the-voice",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-asset-management-en"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition-asset-management-de-de",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/59415"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "work:asset-management",
+        "type": "work"
+      }
+    },
+    {
+      "actor": "actor:benjamin-volz",
+      "evidence": "source_backed",
+      "id": "cast-asset-management-pilot-de-de",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.synchronkartei.de/serie/59415"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:pilot",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-asset-management-de-de"
+    },
+    {
+      "actor": "actor:leonie-landa",
+      "evidence": "source_backed",
+      "id": "cast-asset-management-the-voice-de-de",
+      "kind": "voice_cast",
+      "locale": "de-DE",
+      "localization_line": "de-DE:screen-dub",
+      "source": {
+        "url": "https://www.wunschliste.de/episode/1772781/secret-level-armored-core-ressourcenmanagement"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:the-voice",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-asset-management-de-de"
+    },
+    {
+      "evidence": "inference",
+      "id": "conflict-screen-canon",
+      "kind": "conflict",
+      "scope": {
+        "works": [
+          "asset-management",
+          "ac6"
+        ]
+      },
+      "source": {
+        "url": "https://www.youtube.com/watch?v=YgvyRDNSYJk"
+      },
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/olliebarder/2025/04/09/peter-watts-on-blindsight-armored-core-and-working-with-neill-blomkamp/"
+        }
+      ],
+      "state": "open",
+      "status": "candidate",
+      "subject": {
+        "id": "issue:screen-canon",
+        "label_en": "Secret Level placement",
+        "type": "issue"
+      },
+      "text_en": "The story writer describes Rubicon-related links in development. The released episode’s exact game chronology is unverified."
+    }
+  ],
+  "layer": {
+    "id": "work-asset-management",
+    "level": "work",
+    "parents": [
+      "continuity-secret-level",
+      "line-screen-anthology"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "works": [
+        "asset-management"
+      ]
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "secret-level"
+    ],
+    "continuity_evidence": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=YgvyRDNSYJk"
+      },
+      "status": "candidate"
+    },
+    "editions": [],
+    "episode": 8,
+    "evidence": "source_backed",
+    "franchises": [
+      "armored-core"
+    ],
+    "id": "asset-management",
+    "language_evidence": [
+      {
+        "evidence": "source_backed",
+        "full_audio_supported": true,
+        "locale": "de-DE",
+        "localization_line": "de-DE:screen-dub",
+        "source": {
+          "url": "https://www.synchronkartei.de/serie/59415"
+        },
+        "status": "candidate"
+      }
+    ],
+    "lines": [
+      "screen-anthology"
+    ],
+    "medium": "series",
+    "release_date": "2024-12-10",
+    "release_order": 26,
+    "season": 1,
+    "series_title_en": "Secret Level",
+    "source": {
+      "url": "https://www.wunschliste.de/episode/1772781/secret-level-armored-core-ressourcenmanagement"
+    },
+    "status": "candidate",
+    "title_en": "Armored Core: Asset Management",
+    "year": 2024
+  }
+}

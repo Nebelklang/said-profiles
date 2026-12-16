@@ -1,0 +1,103 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-total-war-warhammer",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "source": {
+        "url": "https://store.steampowered.com/app/364360/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "total-war-warhammer",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character-karl-franz",
+      "kind": "character",
+      "scope": {
+        "works": [
+          "total-war-warhammer"
+        ]
+      },
+      "source": {
+        "url": "https://wiki.totalwar.com/w/The_Empire_Army_Roster"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:karl-franz",
+        "label_en": "Karl Franz",
+        "type": "character"
+      },
+      "text_en": "Emperor and leader of the Empire."
+    },
+    {
+      "actor": "actor:peter-de-jersey",
+      "evidence": "source_backed",
+      "id": "cast-karl-franz-peter-de-jersey-en-total-war-warhammer",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-original",
+      "scope": {
+        "works": [
+          "total-war-warhammer"
+        ]
+      },
+      "source": {
+        "url": "https://totalwarwarhammer.fandom.com/wiki/Voice_actor"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:karl-franz",
+        "type": "character"
+      }
+    }
+  ],
+  "layer": {
+    "id": "work-total-war-warhammer",
+    "level": "work",
+    "parents": [
+      "continuity-total-war-fantasy",
+      "line-total-war-warhammer"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "work": "total-war-warhammer"
+    }
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "total-war-fantasy"
+    ],
+    "editions": [],
+    "evidence": "source_backed",
+    "franchises": [
+      "warhammer"
+    ],
+    "id": "total-war-warhammer",
+    "lines": [
+      "total-war-warhammer"
+    ],
+    "medium": "game",
+    "release_date": "2016-05-24",
+    "release_order": 10,
+    "source": {
+      "url": "https://store.steampowered.com/app/364360/?l=german"
+    },
+    "status": "confirmed",
+    "title_en": "Total War: WARHAMMER",
+    "year": 2016
+  }
+}

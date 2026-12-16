@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "lego-complete-saga-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "32440",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-lego-complete-saga-steam-32440",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "lego-complete-saga"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/32440/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-lego-complete-saga-steam-32440",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-complete-saga-fact-title",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-complete-saga"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Wii/Lego-Star-Wars-Die-Komplette-Saga-281749.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "title",
+        "type": "term"
+      },
+      "text_en": "This edition combines two earlier games covering six film episodes."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-complete-saga-fact-han",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-complete-saga"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/32440/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "han",
+        "type": "term"
+      },
+      "text_en": "Han Windu and Lando Amidala illustrate custom combinations of character parts."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "lego-complete-saga-fact-watto",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "lego-complete-saga"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/32440/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "watto",
+        "type": "term"
+      },
+      "text_en": "Watto and Boss Nass are listed among the additional playable characters."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "lego-complete-saga",
+    "level": "work",
+    "parents": [
+      "lego-complete-saga-setting",
+      "lego-complete-saga-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/32440/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "lego-complete-saga-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "lego-complete-saga-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/32440/"
+        },
+        "status": "confirmed",
+        "title_en": "LEGO Star Wars: The Complete Saga (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "star-wars"
+    ],
+    "id": "lego-complete-saga",
+    "lines": [
+      "lego-complete-saga-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/32440/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://www.nintendo.com/de-de/Spiele/Wii/Lego-Star-Wars-Die-Komplette-Saga-281749.html"
+    },
+    "status": "confirmed",
+    "title_en": "LEGO Star Wars: The Complete Saga",
+    "year": 2007
+  }
+}

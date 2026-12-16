@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "close-encounters-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1096580",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-close-encounters-steam-1096580",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "close-encounters"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1096580/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-close-encounters-steam-1096580",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "close-encounters-fact-incident",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "close-encounters"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1096580/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "incident",
+        "type": "term"
+      },
+      "text_en": "Reports of a fireball and unfamiliar illnesses unsettle Goldpan."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "close-encounters-fact-paper",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "close-encounters"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1096580/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "paper",
+        "type": "term"
+      },
+      "text_en": "The Two Point Squabbler investigates the events."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "close-encounters-fact-rumour",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "close-encounters"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1096580/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "rumour",
+        "type": "term"
+      },
+      "text_en": "Harrison Wolff suspects the existence of another hidden facility."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "close-encounters",
+    "level": "work",
+    "parents": [
+      "close-encounters-setting",
+      "close-encounters-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1096580/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "close-encounters-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "close-encounters-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1096580/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Two Point Hospital: Close Encounters (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "two-point-hospital",
+    "franchises": [
+      "two-point"
+    ],
+    "id": "close-encounters",
+    "lines": [
+      "close-encounters-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1096580/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1096580/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Two Point Hospital: Close Encounters",
+    "work_type": "story_expansion",
+    "year": 2019
+  }
+}

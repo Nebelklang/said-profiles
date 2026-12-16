@@ -1,0 +1,50 @@
+{
+  "evidence": {
+    "confidence": "documented_unverified"
+  },
+  "findings": [
+    {
+      "applies_to": {
+        "scope": "CRI ADX middleware"
+      },
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://game.criware.jp/manual/adx2_tool_en/latest/criatom_tools_atomcraft_awb_file.html"
+        ]
+      },
+      "id": "cri-cue-wave-bank",
+      "summary": "An AWB holds encoded waveform data referenced by ACB cue-sheet metadata."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://game.criware.jp/manual/adx2_tool_en/latest/criatom_tools_atomcraft_awb_file.html",
+          "https://game.criware.jp/manual/native/adx2_en/latest/criatom_tools_atomcraft_multi_language.html"
+        ]
+      },
+      "id": "adx-wave-bank-placement",
+      "summary": "A CRI ACB Cue Sheet can reference waveforms in an external AWB or embed the wave bank. Localized materials or tracks can be configured independently."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://game.criware.jp/manual/adx2_tool_en/latest/criatom_tools_atomcraft_cuesheet_setting.html",
+          "https://game.criware.jp/manual/native/adx2_en/latest/criatom_tools_atomcraft_awb_file.html"
+        ]
+      },
+      "id": "cri-atom-bank-roles",
+      "parents": [
+        "middleware:cri-adx2"
+      ],
+      "summary": "ACB holds cue-sheet data. AWB carries externally streamed waveforms when the cue sheet uses streaming."
+    }
+  ],
+  "format_bundle": "middleware:cri-middleware",
+  "kind": "middleware",
+  "profile_id": "cri-adx2",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

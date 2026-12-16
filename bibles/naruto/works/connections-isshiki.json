@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "connections-isshiki-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "2171327",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-connections-isshiki-steam-2171327",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "connections-isshiki"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/2171327/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-connections-isshiki-steam-2171327",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "connections-isshiki-fact-costume",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "connections-isshiki"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/2171327/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "costume",
+        "type": "term"
+      },
+      "text_en": "The time travel appearances are outfits for Boruto and Sasuke while Isshiki is a new fighter."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "connections-isshiki",
+    "level": "work",
+    "parents": [
+      "connections-isshiki-setting",
+      "connections-isshiki-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/2171327/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "connections-isshiki-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "connections-isshiki-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2171327/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "NBUNSC - DLC Pack 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "expands": "storm-connections",
+    "franchises": [
+      "naruto"
+    ],
+    "id": "connections-isshiki",
+    "lines": [
+      "connections-isshiki-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "ja"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/2171327/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/2171327/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "NBUNSC - DLC Pack 2",
+    "year": 2024
+  }
+}

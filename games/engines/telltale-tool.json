@@ -1,0 +1,51 @@
+{
+  "engine": {
+    "family": "Telltale Tool"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "url": "https://github.com/iMrShadow/TelltaleToolKit"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/HeitorSpectre/TTG-Tools",
+          "https://github.com/iMrShadow/TelltaleToolKit"
+        ]
+      },
+      "id": "archives",
+      "summary": "TTARCH and TTARCH2 package engine resources."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/HeitorSpectre/TTG-Tools",
+          "https://github.com/asilz/TelltaleDevTool/blob/main/README.md"
+        ]
+      },
+      "id": "localization",
+      "summary": "LANGDB and LANDB store localized strings. DLOG is a dialogue resource. Availability varies by release."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "https://github.com/Telltale-Modding-Group/-TUTORIAL-Telltale-Sound-Mods",
+          "https://github.com/bgbennyboy/Telltale-Speech-Extractor/blob/master/uTelltaleResourceFileDetector.pas"
+        ]
+      },
+      "id": "voice-bundles",
+      "summary": "MS bundles combine music and sounds. Dedicated VOICE bundles carry speech in titles that ship them."
+    }
+  ],
+  "kind": "engine",
+  "profile_id": "telltale-tool",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1"
+}

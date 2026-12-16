@@ -1,0 +1,129 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "controls": [
+          "exaggeration",
+          "cfg_weight",
+          "reference_style"
+        ]
+      },
+      "id": "controls",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS-V3/blob/main/app.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "formats": {
+          "checkpoint": [
+            "safetensors"
+          ],
+          "output": "wav",
+          "output_hz": 24000
+        }
+      },
+      "id": "formats",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox"
+        },
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox/tree/main"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS-V3/blob/main/chatterbox/src/chatterbox/models/s3gen/const.py"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "languages": {
+          "codes": [
+            "ar",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "fi",
+            "fr",
+            "he",
+            "hi",
+            "it",
+            "ja",
+            "ko",
+            "ms",
+            "nl",
+            "no",
+            "pl",
+            "pt",
+            "ru",
+            "sv",
+            "sw",
+            "tr",
+            "zh"
+          ],
+          "scope": "publisher_demo"
+        }
+      },
+      "id": "languages",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS-V3/blob/main/app.py"
+        },
+        {
+          "url": "https://www.resemble.ai/resources/chatterbox-multilingual-v3-tts-with-embedded-watermarking-for-25-languages"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "runtime": [
+          "chatterbox-tts",
+          "PyTorch"
+        ]
+      },
+      "id": "runtime",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "zero_shot": {
+          "cross_lingual": true,
+          "mode": "reference_audio",
+          "reference_transcript": "not_required"
+        }
+      },
+      "id": "zero-shot",
+      "source": [
+        {
+          "url": "https://huggingface.co/ResembleAI/chatterbox"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS-V3/blob/main/app.py"
+        }
+      ]
+    }
+  ],
+  "family": "registry",
+  "id": "chatterbox-multilingual-v3",
+  "schema": "said.model.registry.v1"
+}

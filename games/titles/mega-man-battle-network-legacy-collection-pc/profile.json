@@ -1,0 +1,457 @@
+{
+  "assets": {
+    "audio_voice": {
+      "locales": {
+        "en-US": {
+          "container": "bnk",
+          "paths": [
+            "exe/audio/English(US)/Voice1.bnk"
+          ]
+        },
+        "ja": {
+          "container": "bnk",
+          "paths": [
+            "exe/audio/Japanese/Voice1.bnk"
+          ]
+        },
+        "zh": {
+          "container": "bnk",
+          "paths": [
+            "exe/audio/Chinese/Voice1.bnk"
+          ]
+        }
+      },
+      "scope": "3d_pet_navigator",
+      "volume_pack": "exe/audio/Vol1.pck",
+      "volume_pack_role": "reported_music_and_voice_pack"
+    },
+    "lip_face_data": {
+      "model_container": "exe/data/rkb.dat",
+      "scope": "3d_pet_navigator"
+    },
+    "subtitles": {
+      "scope": "store_listed_subtitles"
+    },
+    "text": {
+      "containers": [
+        {
+          "addressing": "gba_rom_address_to_mpak_offset_size",
+          "encoding_map": "exe*/data/msg/word_utf_{lang}.map",
+          "format": "msg",
+          "locale_tokens": {
+            "en": "eng",
+            "ja": "jap",
+            "zh-Hans": "chs",
+            "zh-Hant": "cht"
+          },
+          "path_base": "inside_game_archive",
+          "paths": [
+            "exe*/data/msg/message_{lang}.map",
+            "exe*/data/msg/message_{lang}.mpak"
+          ]
+        }
+      ],
+      "game_archives": [
+        "exe/data/exe1.dat",
+        "exe/data/exe2j.dat",
+        "exe/data/exe3.dat",
+        "exe/data/exe3b.dat"
+      ],
+      "outer_format": "zip"
+    },
+    "video_with_audio": {
+      "inner_format": "mp4",
+      "paths": [
+        "launcher/data/v1.dat"
+      ],
+      "scope": "launcher_background"
+    }
+  },
+  "build_identity": {
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "exe/MMBN_LC1.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "1798010"
+      },
+      {
+        "source": "steam_depot_id",
+        "value": "1798011"
+      },
+      {
+        "source": "steam_depot_manifest_id",
+        "value": "2575009524874558498"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "assets": {
+        "audio_voice": {
+          "volume_pack": "exe/audio/Vol2.pck"
+        },
+        "text": {
+          "game_archives": [
+            "exe/data/exe4.dat",
+            "exe/data/exe4b.dat",
+            "exe/data/exe5.dat",
+            "exe/data/exe5k.dat",
+            "exe/data/exe6.dat",
+            "exe/data/exe6f.dat"
+          ],
+          "patch_card_archive": "exe/data/reader.dat"
+        },
+        "video_with_audio": {
+          "paths": [
+            "launcher/data/v2.dat"
+          ]
+        }
+      },
+      "build_identity": {
+        "fingerprint_schema": "said.game.build-identity.v1",
+        "required_relative_paths": [
+          "exe/MMBN_LC2.exe"
+        ],
+        "version_markers": [
+          {
+            "source": "steam_app_id",
+            "value": "1798020"
+          },
+          {
+            "source": "steam_depot_id",
+            "value": "1798021"
+          },
+          {
+            "source": "steam_depot_manifest_id",
+            "value": "1422642204280631133"
+          }
+        ]
+      },
+      "differences": {
+        "note": "Battle Network 4–6."
+      },
+      "id": "vol-2"
+    }
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "title",
+          "locales.text",
+          "locales.subtitles",
+          "mod_injection.strategy"
+        ],
+        "sources": [
+          "b1",
+          "b2"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "editions.0.differences"
+        ],
+        "sources": [
+          "b2"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "locales.game_text"
+        ],
+        "sources": [
+          "b1",
+          "b2"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "editions.0.build_identity",
+          "editions.0.assets"
+        ],
+        "sources": [
+          "b2d"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "locales.voice_scope"
+        ],
+        "sources": [
+          "bp"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "locales.voice"
+        ],
+        "sources": [
+          "b1d",
+          "b2d",
+          "bp",
+          "bi"
+        ],
+        "status": "inference"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "inherits.1",
+          "assets.text.outer_format",
+          "assets.text.containers",
+          "assets.video_with_audio.inner_format",
+          "known_pitfalls"
+        ],
+        "sources": [
+          "bi",
+          "bt"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "mod_injection.offline_text_route",
+          "mod_injection.tool",
+          "mod_injection.requires_repack"
+        ],
+        "sources": [
+          "br",
+          "bt"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "build_identity",
+          "assets.text.game_archives",
+          "assets.audio_voice.locales",
+          "assets.audio_voice.volume_pack",
+          "assets.video_with_audio.paths",
+          "assets.lip_face_data.model_container"
+        ],
+        "sources": [
+          "b1d",
+          "b2d"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "community_reported",
+        "fields": [
+          "assets.audio_voice.volume_pack_role",
+          "assets.lip_face_data.scope"
+        ],
+        "sources": [
+          "bi"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "assets.subtitles.scope"
+        ],
+        "sources": [
+          "b1",
+          "b2"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "locales.switching.voice"
+        ],
+        "sources": [
+          "b1p",
+          "b2p"
+        ],
+        "status": "source_supported"
+      },
+      {
+        "confidence": "documented_unverified",
+        "fields": [
+          "locales.switching.scope",
+          "locales.switching.independent_text_voice"
+        ],
+        "sources": [
+          "bp",
+          "b1p",
+          "b2p"
+        ],
+        "status": "inference"
+      }
+    ],
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "b1",
+        "url": "https://store.steampowered.com/app/1798010/Mega_Man_Battle_Network_Legacy_Collection_Vol_1/?curator_clanid=7370322&l=english"
+      },
+      {
+        "ref": "b2",
+        "url": "https://store.steampowered.com/app/1798020/"
+      },
+      {
+        "ref": "b2d",
+        "url": "https://steamdb.info/depot/1798021/"
+      },
+      {
+        "ref": "bp",
+        "url": "https://www.capcom-games.com/megaman/exe/en-us/"
+      },
+      {
+        "ref": "b1d",
+        "url": "https://steamdb.info/depot/1798011/"
+      },
+      {
+        "ref": "bi",
+        "url": "https://forums.therockmanexezone.com/mmbnlc-index-of-game-data-files-t16724.html"
+      },
+      {
+        "ref": "bt",
+        "url": "https://forums.therockmanexezone.com/mmbnlc-text-modding-in-mega-man-battle-network-leg-t16725.html"
+      },
+      {
+        "ref": "br",
+        "url": "https://www.vgperson.com/games/bn2revision.htm"
+      },
+      {
+        "ref": "b1p",
+        "url": "https://steamdb.info/patchnotes/11463740/"
+      },
+      {
+        "ref": "b2p",
+        "url": "https://steamdb.info/patchnotes/11463804/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom",
+    "middleware:wwise"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": "bt",
+      "id": "message_index",
+      "severity": "high"
+    },
+    {
+      "evidence": "bi",
+      "id": "gba_patch",
+      "severity": "high",
+      "summary": "Bundled SRL/DIC supplies assets. LC scripts use MAP/MPAK."
+    }
+  ],
+  "locales": {
+    "game_text": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "subtitles": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "switching": {
+      "independent_text_voice": true,
+      "scope": "3d_pet_navigator",
+      "voice": "Language Settings > MegaMan Voice"
+    },
+    "text": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en-US",
+      "ja",
+      "zh"
+    ],
+    "voice_scope": "3d_pet_navigator"
+  },
+  "mod_injection": {
+    "offline_text_route": "documented_local_dat_replacement",
+    "requires_repack": true,
+    "scope": "online_pvp",
+    "strategy": "not_recommended",
+    "tool": "TextPet"
+  },
+  "profile_id": "mega-man-battle-network-legacy-collection-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "b1",
+      "url": "https://store.steampowered.com/app/1798010/Mega_Man_Battle_Network_Legacy_Collection_Vol_1/?curator_clanid=7370322&l=english"
+    },
+    {
+      "id": "b1d",
+      "url": "https://steamdb.info/depot/1798011/"
+    },
+    {
+      "id": "b1p",
+      "url": "https://steamdb.info/patchnotes/11463740/"
+    },
+    {
+      "id": "b2",
+      "url": "https://store.steampowered.com/app/1798020/"
+    },
+    {
+      "id": "b2d",
+      "url": "https://steamdb.info/depot/1798021/"
+    },
+    {
+      "id": "b2p",
+      "url": "https://steamdb.info/patchnotes/11463804/"
+    },
+    {
+      "id": "bi",
+      "url": "https://forums.therockmanexezone.com/mmbnlc-index-of-game-data-files-t16724.html"
+    },
+    {
+      "id": "bp",
+      "url": "https://www.capcom-games.com/megaman/exe/en-us/"
+    },
+    {
+      "id": "br",
+      "url": "https://www.vgperson.com/games/bn2revision.htm"
+    },
+    {
+      "id": "bt",
+      "url": "https://forums.therockmanexezone.com/mmbnlc-text-modding-in-mega-man-battle-network-leg-t16725.html"
+    }
+  ],
+  "title": {
+    "display_name": "Mega Man Battle Network Legacy Collection",
+    "game_id": "mega-man-battle-network-legacy-collection",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

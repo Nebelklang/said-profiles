@@ -1,0 +1,262 @@
+{
+  "assets": {
+    "audio_voice": {
+      "containers": [
+        {
+          "codec": "CRI ADX ADPCM",
+          "evidence": {
+            "source": [
+              "ffmpeg",
+              "adx-header"
+            ]
+          },
+          "extensions": [
+            ".adx"
+          ],
+          "format": "ADX",
+          "optional_loop_fields": [
+            "start_sample",
+            "end_sample"
+          ]
+        },
+        {
+          "entry_addressing": "entry_index",
+          "entry_fields": [
+            "offset",
+            "size"
+          ],
+          "evidence": {
+            "source": [
+              "cri-afs"
+            ]
+          },
+          "extensions": [
+            ".afs"
+          ],
+          "format": "AFS",
+          "magic": "AFS\u0000",
+          "optional_table": "filenames"
+        }
+      ]
+    },
+    "textures": {
+      "containers": [
+        {
+          "extensions": [
+            ".pvr"
+          ],
+          "format": "PowerVR PVR",
+          "header_fields": [
+            "pixel_format",
+            "layout",
+            "width",
+            "height"
+          ],
+          "magic": "PVRT",
+          "optional_chunk": "GBIX"
+        }
+      ],
+      "evidence": {
+        "source": [
+          "pvr-header"
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "ref": "gd-layout",
+        "url": "https://github.com/Kochise/dreamcast-docs/blob/master/SDK/EXES/INSTALL%20KATANA%20SDK/INPUT/R10.1_000518/GetStart.txt"
+      },
+      {
+        "ref": "gdi-builder",
+        "url": "https://github.com/Sappharad/GDIbuilder"
+      },
+      {
+        "ref": "gdi",
+        "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/imgread/gdi.cpp"
+      },
+      {
+        "ref": "ffmpeg",
+        "url": "https://ffmpeg.org/general.html"
+      },
+      {
+        "ref": "adx-header",
+        "url": "https://raw.githubusercontent.com/vgmstream/vgmstream/master/src/meta/adx.c"
+      },
+      {
+        "ref": "cri-afs",
+        "url": "https://github.com/soyjxck/cri-afs/blob/main/README.md"
+      },
+      {
+        "ref": "pvr-header",
+        "url": "https://raw.githubusercontent.com/spacestate1/pvr-studio/main/pvr.c"
+      },
+      {
+        "ref": "flycast-disc",
+        "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/imgread/common.cpp"
+      },
+      {
+        "ref": "flycast-texture",
+        "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/rend/CustomTexture.cpp"
+      },
+      {
+        "ref": "flycast-path",
+        "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/oslib/oslib.cpp"
+      },
+      {
+        "ref": "flycast-config",
+        "url": "https://github.com/flyinghead/flycast/blob/master/core/cfg/option.cpp"
+      }
+    ]
+  },
+  "kind": "platform",
+  "mod_injection": {
+    "routes": [
+      {
+        "evidence": {
+          "source": [
+            "flycast-disc"
+          ]
+        },
+        "inputs": [
+          "GDI",
+          "CHD",
+          "CDI",
+          "CUE"
+        ],
+        "strategy": "launch_disc_image",
+        "tool": "flycast"
+      },
+      {
+        "config": "rend.CustomTextures",
+        "evidence": {
+          "source": [
+            "flycast-texture",
+            "flycast-path",
+            "flycast-config"
+          ]
+        },
+        "extensions": [
+          ".png",
+          ".jpg",
+          ".jpeg"
+        ],
+        "path": "textures/<game_id>/<hex_texture_hash>.<ext>",
+        "requires_repack": false,
+        "strategy": "runtime_texture_override",
+        "tool": "flycast"
+      },
+      {
+        "evidence": {
+          "source": [
+            "gdi-builder"
+          ]
+        },
+        "strategy": "patch_or_rebuild_gdi_image",
+        "tool": "buildgdi"
+      }
+    ]
+  },
+  "packaging": {
+    "containers": [
+      {
+        "evidence": {
+          "source": [
+            "gd-layout",
+            "gdi-builder"
+          ]
+        },
+        "filesystem": "ISO 9660",
+        "format": "GD-ROM",
+        "high_density_first_track": 3,
+        "low_density_tracks": {
+          "1": "Mode 1",
+          "2": "CD-DA"
+        },
+        "track_types": [
+          "data",
+          "CD-DA"
+        ]
+      },
+      {
+        "evidence": {
+          "source": [
+            "gdi"
+          ]
+        },
+        "extensions": [
+          ".gdi"
+        ],
+        "format": "GDI",
+        "header": "track_count",
+        "reader_sector_bytes": [
+          2048,
+          2352
+        ],
+        "track_fields": [
+          "track_number",
+          "lba",
+          "control",
+          "sector_bytes",
+          "filename",
+          "file_offset"
+        ]
+      }
+    ]
+  },
+  "platform": {
+    "display_name": "Sega Dreamcast"
+  },
+  "profile_id": "dreamcast",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "adx-header",
+      "url": "https://raw.githubusercontent.com/vgmstream/vgmstream/master/src/meta/adx.c"
+    },
+    {
+      "id": "cri-afs",
+      "url": "https://github.com/soyjxck/cri-afs/blob/main/README.md"
+    },
+    {
+      "id": "ffmpeg",
+      "url": "https://ffmpeg.org/general.html"
+    },
+    {
+      "id": "flycast-config",
+      "url": "https://github.com/flyinghead/flycast/blob/master/core/cfg/option.cpp"
+    },
+    {
+      "id": "flycast-disc",
+      "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/imgread/common.cpp"
+    },
+    {
+      "id": "flycast-path",
+      "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/oslib/oslib.cpp"
+    },
+    {
+      "id": "flycast-texture",
+      "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/rend/CustomTexture.cpp"
+    },
+    {
+      "id": "gd-layout",
+      "url": "https://github.com/Kochise/dreamcast-docs/blob/master/SDK/EXES/INSTALL%20KATANA%20SDK/INPUT/R10.1_000518/GetStart.txt"
+    },
+    {
+      "id": "gdi",
+      "url": "https://raw.githubusercontent.com/flyinghead/flycast/master/core/imgread/gdi.cpp"
+    },
+    {
+      "id": "gdi-builder",
+      "url": "https://github.com/Sappharad/GDIbuilder"
+    },
+    {
+      "id": "pvr-header",
+      "url": "https://raw.githubusercontent.com/spacestate1/pvr-studio/main/pvr.c"
+    }
+  ]
+}

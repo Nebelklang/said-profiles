@@ -1,0 +1,186 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:sh-downpour-en",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "sh-downpour"
+      },
+      "scope": {
+        "continuities": [
+          "games-core"
+        ]
+      },
+      "source": {
+        "url": "https://www.silenthillmemories.net/sh8/credits_en.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition:sh-downpour-en",
+        "label_en": "Original English voice track",
+        "type": "voice_edition"
+      },
+      "text_en": "A distinct voice-performance edition used to scope casting.",
+      "voice_edition": {
+        "edition_label_en": "Original English voice track",
+        "locale": "en",
+        "work": "sh-downpour"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice_cast:murphy-pendleton-sh-downpour-en-david-boyd-konrad",
+      "kind": "world_fact",
+      "revealed_in": {
+        "work": "sh-downpour"
+      },
+      "scope": {
+        "continuities": [
+          "games-core"
+        ]
+      },
+      "source": {
+        "url": "https://www.silenthillmemories.net/sh8/credits_en.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice_cast:murphy-pendleton-sh-downpour-en-david-boyd-konrad",
+        "type": "voice_cast"
+      },
+      "text_en": "Public role credit for this specific performance edition.",
+      "voice_cast": {
+        "actor_id": "actor:david-boyd-konrad",
+        "character_id": "character:murphy-pendleton",
+        "credit_basis": "credits_transcription",
+        "locale": "en",
+        "localization_line": "en:game-voice",
+        "voice_edition": "voice-edition:sh-downpour-en",
+        "work": "sh-downpour"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term-devils-pit",
+      "kind": "world_fact",
+      "scope": {
+        "continuities": [
+          "games-core"
+        ]
+      },
+      "source": {
+        "url": "https://www.silenthillmemories.net/sh8/trivia_en.htm"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:devils-pit",
+        "label_en": "Devil's Pit",
+        "type": "place"
+      },
+      "text_en": "A mine location visited during Silent Hill: Downpour."
+    }
+  ],
+  "layer": {
+    "evidence": "inference",
+    "id": "layer-sh-downpour",
+    "level": "work",
+    "parents": [
+      "franchise-silent-hill",
+      "games-core",
+      "mainline-games"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "silent-hill",
+      "works": [
+        "sh-downpour"
+      ]
+    },
+    "source": {
+      "url": "https://www.konami.com/games/eu/en/products/shdp/"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "games-core"
+    ],
+    "continuity_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.konami.com/games/eu/en/products/shdp/"
+      },
+      "status": "candidate",
+      "text_en": "Editorial isolation or grouping for source-scoped localization; it is not an official declaration of canon."
+    },
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "edition-downpour-console",
+        "platforms": [
+          "PlayStation 3",
+          "Xbox 360"
+        ],
+        "source": {
+          "url": "https://www.konami.com/games/eu/en/products/shdp/"
+        },
+        "status": "confirmed",
+        "title_en": "PlayStation 3 and Xbox 360 original release",
+        "work_status": "released",
+        "year": 2012
+      }
+    ],
+    "evidence": "source_backed",
+    "field_evidence": [
+      {
+        "evidence": "source_backed",
+        "fields": [
+          "release_date"
+        ],
+        "source": {
+          "url": "https://www.silenthillmemories.net/lore/releases_en.htm"
+        },
+        "status": "candidate"
+      }
+    ],
+    "franchises": [
+      "silent-hill"
+    ],
+    "id": "sh-downpour",
+    "line_assignment": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.konami.com/games/eu/en/products/shdp/"
+      },
+      "status": "candidate",
+      "text_en": "Product lines organize the catalogue and are not an assertion of shared fictional canon."
+    },
+    "lines": [
+      "mainline-games"
+    ],
+    "medium": "game",
+    "release_date": "2012-03-13",
+    "release_order": 31,
+    "release_order_basis": {
+      "evidence": "inference",
+      "source": {
+        "url": "https://www.konami.com/games/eu/en/products/shdp/"
+      },
+      "status": "candidate",
+      "text_en": "Derived from the cited publication dates within the known-year catalogue; overlapping date precision yields bounds instead of an invented rank."
+    },
+    "release_order_bounds": {
+      "earliest": 31,
+      "latest": 31
+    },
+    "source": {
+      "url": "https://www.konami.com/games/eu/en/products/shdp/"
+    },
+    "status": "confirmed",
+    "text_en": "Murphy Pendleton explores Silent Hill while his past is gradually exposed.",
+    "title_en": "Silent Hill: Downpour",
+    "work_status": "released",
+    "year": 2012
+  }
+}

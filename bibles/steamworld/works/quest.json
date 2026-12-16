@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "quest-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "804010",
+          "type": "distribution"
+        },
+        "state": "absent"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-quest-steam-804010",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "quest"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/804010/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-quest-steam-804010",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "quest-fact-party",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "quest"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/804010/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "party",
+        "type": "term"
+      },
+      "text_en": "The player leads a group of aspiring heroes."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "quest-fact-setting",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "quest"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/804010/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "setting",
+        "type": "term"
+      },
+      "text_en": "Knights and dragons share a fantasy setting with steampunk robots."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "quest-fact-cards",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "quest"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/804010/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "cards",
+        "type": "term"
+      },
+      "text_en": "The party has access to more than a hundred different punch cards."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "quest",
+    "level": "work",
+    "parents": [
+      "quest-setting",
+      "quest-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/804010/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "quest-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "quest-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/804010/"
+        },
+        "status": "confirmed",
+        "title_en": "SteamWorld Quest: Hand of Gilgamech (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "steamworld"
+    ],
+    "id": "quest",
+    "lines": [
+      "quest-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/804010/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/804010/"
+    },
+    "status": "confirmed",
+    "title_en": "SteamWorld Quest: Hand of Gilgamech",
+    "year": 2019
+  }
+}

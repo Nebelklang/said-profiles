@@ -1,0 +1,254 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "character:los-trevor",
+      "kind": "character",
+      "source": {
+        "url": "https://www.konami.com/games/castlevania/us/en-us/page/history_2013_los_sadame_3ds"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:los-trevor",
+        "label_en": "Trevor Belmont",
+        "type": "character"
+      },
+      "text_en": "Gabriel Belmont's son and a knight of the Brotherhood."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "character:los-simon",
+      "kind": "character",
+      "source": {
+        "url": "https://www.konami.com/games/castlevania/us/en-us/page/history_2013_los_sadame_3ds"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "character:los-simon",
+        "label_en": "Simon Belmont",
+        "type": "character"
+      },
+      "text_en": "A descendant of Gabriel and one of the playable Belmonts."
+    },
+    {
+      "alias": {
+        "alias_type": "later_identity",
+        "label": "Alucard"
+      },
+      "evidence": "source_backed",
+      "id": "alias-los-trevor-alucard",
+      "kind": "world_fact",
+      "preserve_ambiguity": true,
+      "revealed_in": {
+        "work": "mirror-of-fate"
+      },
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Castlevania%3A_Lords_of_Shadow_%E2%80%93_Mirror_of_Fate"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:los-trevor",
+        "type": "character"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition:mirror-of-fate-en",
+      "kind": "voice_edition",
+      "locale": "en",
+      "localization_line": "en:game-voice",
+      "recording_channel": "channel:game-voice",
+      "scope": {
+        "works": [
+          "mirror-of-fate"
+        ]
+      },
+      "source": {
+        "url": "https://www.bobbycarlyle.com/pages/filmo-castlevania_Mirror_Of_Fate.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition:mirror-of-fate-en",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:robert-carlyle",
+      "evidence": "source_backed",
+      "id": "cast-los-gabriel-mirror-of-fate-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-voice",
+      "scope": {
+        "works": [
+          "mirror-of-fate"
+        ]
+      },
+      "source": {
+        "url": "https://www.bobbycarlyle.com/pages/filmo-castlevania_Mirror_Of_Fate.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:los-gabriel",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:mirror-of-fate-en"
+    },
+    {
+      "actor": "actor:richard-madden",
+      "evidence": "source_backed",
+      "id": "cast-los-trevor-mirror-of-fate-en",
+      "kind": "voice_cast",
+      "locale": "en",
+      "localization_line": "en:game-voice",
+      "scope": {
+        "works": [
+          "mirror-of-fate"
+        ]
+      },
+      "source": {
+        "url": "https://www.bobbycarlyle.com/pages/filmo-castlevania_Mirror_Of_Fate.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:los-trevor",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition:mirror-of-fate-en"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor:richard-madden",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.bobbycarlyle.com/pages/filmo-castlevania_Mirror_Of_Fate.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:richard-madden",
+        "label_en": "Richard Madden",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor:robert-carlyle",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.bobbycarlyle.com/pages/filmo-castlevania_Mirror_Of_Fate.html"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:robert-carlyle",
+        "label_en": "Robert Carlyle",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "term:mirror-of-fate",
+      "kind": "world_fact",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Castlevania%3A_Lords_of_Shadow_%E2%80%93_Mirror_of_Fate"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "term:mirror-of-fate",
+        "label_en": "Mirror of Fate",
+        "type": "item"
+      },
+      "text_en": "A relic tied to the Belmonts' fates."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "mirror-of-fate",
+    "level": "work",
+    "parents": [
+      "franchise-castlevania",
+      "lords-of-shadow-reboot",
+      "lords-of-shadow-games"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://www.konami.com/games/castlevania/us/en-us/history"
+    },
+    "sources_additional": [
+      {
+        "url": "https://www.konami.com/games/eu/de/products/cvmofhd/"
+      }
+    ],
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "chronology_by_continuity": {
+      "lords-of-shadow-reboot": {
+        "evidence": "source_backed",
+        "opening_years_after": {
+          "work": "lords-of-shadow",
+          "years": 25
+        },
+        "source": {
+          "url": "https://www.konami.com/games/castlevania/us/en-us/page/history_2013_los_sadame_3ds"
+        },
+        "status": "confirmed"
+      }
+    },
+    "continuities": [
+      "lords-of-shadow-reboot"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "mirror-of-fate--hd-console",
+        "platform": "Xbox 360 / PlayStation 3",
+        "source": {
+          "url": "https://www.konami.com/games/castlevania/us/en-us/page/history_2013_los_sadame_hd"
+        },
+        "sources_additional": [
+          {
+            "url": "https://www.konami.com/games/castlevania/us/en-us/history"
+          }
+        ],
+        "status": "confirmed",
+        "title_en": "Mirror of Fate HD",
+        "year": 2013
+      },
+      {
+        "evidence": "source_backed",
+        "id": "mirror-of-fate--hd-pc",
+        "platform": "Windows",
+        "source": {
+          "url": "https://www.konami.com/games/eu/en/topics/104/"
+        },
+        "status": "confirmed",
+        "title_en": "Mirror of Fate HD",
+        "year": 2014
+      }
+    ],
+    "evidence": "source_backed",
+    "first_platform": "Nintendo 3DS",
+    "first_release": "2013-03-05",
+    "franchises": [
+      "castlevania"
+    ],
+    "id": "mirror-of-fate",
+    "lines": [
+      "lords-of-shadow-games"
+    ],
+    "medium": "game",
+    "release_order": 43,
+    "source": {
+      "url": "https://www.konami.com/games/castlevania/us/en-us/history"
+    },
+    "sources_additional": [
+      {
+        "url": "https://www.konami.com/games/eu/de/products/cvmofhd/"
+      }
+    ],
+    "status": "confirmed",
+    "title_en": "Castlevania: Lords of Shadow – Mirror of Fate",
+    "year": 2013
+  }
+}

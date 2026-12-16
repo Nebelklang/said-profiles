@@ -1,0 +1,108 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dual_speakers": {
+          "exception": "two_equally_plot_pertinent_lines",
+          "max_speakers_per_cue": 1
+        },
+        "extends": "../../_shared/subtitles.json#/profiles/netflix",
+        "italics": {
+          "on_screen_text_exception": "foreign_dialogue_support",
+          "use_for": [
+            "electronic_media_speaker_absent",
+            "narration_or_voiceover",
+            "sung_lyrics",
+            "inner_monologue",
+            "recited_poetry",
+            "on_screen_text_forced_narrative"
+          ]
+        },
+        "language": "Japanese",
+        "lines": {
+          "count": {
+            "full_width": 1,
+            "half_width": 0.5,
+            "unit": "full_width_equivalent"
+          },
+          "max_chars_per_line": {
+            "horizontal": 13,
+            "vertical": 11
+          },
+          "punctuation_replacements": {
+            "、": "half_width_space",
+            "。": "full_width_space"
+          }
+        },
+        "numbers": {
+          "date_order": "YMD",
+          "decimal_mark": {
+            "horizontal": ".",
+            "vertical": "･"
+          },
+          "horizontal_width_by_digits": {
+            "1": "full",
+            "2+": "half"
+          },
+          "large_number_units": "japanese_words",
+          "suppress_grouping_through_digits": 4,
+          "vertical_width_by_digits": {
+            "1": "full",
+            "2": "half_horizontal_cluster",
+            "3+": "full_vertical"
+          }
+        },
+        "open": {
+          "quotes.nested": {
+            "evidence": "unverified",
+            "id": "QUOTE-NESTING"
+          }
+        },
+        "quotes": {
+          "multi_cue": "each_cue",
+          "outer": "double_curly",
+          "titles": "corner",
+          "vertical_render": "double_prime"
+        },
+        "reading_speed": {
+          "cps_max": {
+            "interlingual": {
+              "all_audiences": 4
+            },
+            "sdh": {
+              "all_audiences": 7
+            }
+          }
+        },
+        "sdh": {
+          "avoid_repeated_speaker_ids": true,
+          "background_music_close": "～♪",
+          "background_music_open": "♪～",
+          "cooccurring_name_and_sound": "combine_when_readable",
+          "count": {
+            "allow_half_width_katakana": true
+          },
+          "dual_speaker_prefix": "hyphen_each",
+          "dual_speaker_prefix_required_for_sfx": false,
+          "dub_basis": "dub_audio_or_script",
+          "label_delimiter": "full_width_parentheses",
+          "label_trigger": "not_visually_identifiable",
+          "lyric_cue_prefix": "♪ ",
+          "lyric_delimiter_italics": true,
+          "max_chars_per_line": {
+            "horizontal": 16
+          },
+          "plot_significant_sound": "caption_unless_clear_from_visuals"
+        }
+      },
+      "id": "ja",
+      "source": {
+        "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215767517-Japanese-Timed-Text-Style-Guide"
+      }
+    }
+  ],
+  "id": "style",
+  "locale": "ja",
+  "schema": "said.locale.research.v1"
+}

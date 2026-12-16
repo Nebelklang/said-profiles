@@ -1,0 +1,275 @@
+{
+  "assets": {
+    "audio_voice": {
+      "addressing": null,
+      "archive_format": "rpf",
+      "engine_finding_ref": "rage-awc-codec-selection",
+      "evidence": {
+        "claim_type": "source_supported",
+        "source_refs": [
+          "mp_files",
+          "mp_openiv"
+        ]
+      },
+      "locales": {
+        "en-US": {
+          "coverage": "Container-level evidence. Per-scene stream paths remain unresolved.",
+          "paths": [
+            "audio.rpf"
+          ]
+        }
+      }
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_type": "unverified",
+        "confidence": "unknown",
+        "source_refs": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "mp_gxt"
+        ]
+      },
+      "note": "The base English subtitle table location is documented by a mod author. Some incidental Portuguese speech had no English subtitles in the author's tested version.",
+      "same_container_as": "text"
+    },
+    "text": {
+      "containers": [
+        {
+          "format": "gxt",
+          "path_kind": "loose_dlc_pattern",
+          "paths": [
+            "dlc/*/*.gxt"
+          ],
+          "scope": "cataloged DLC examples"
+        },
+        {
+          "evidence": {
+            "claim_type": "source_supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "mp_gxt"
+            ]
+          },
+          "format": "gxt",
+          "paths": [
+            "update.rpf/common/text/american.gxt"
+          ],
+          "scope": "reported base English text location"
+        }
+      ],
+      "evidence": {
+        "claim_type": "source_supported",
+        "source_refs": [
+          "mp_files",
+          "mp_gxt"
+        ]
+      }
+    },
+    "video_with_audio": {
+      "containers": [
+        {
+          "format": "bink",
+          "path_kind": "loose_file_pattern",
+          "paths": [
+            "common/movies/*.bik"
+          ]
+        }
+      ],
+      "engine_finding_ref": "bink-audio-tracks",
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mp_files"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mp_files",
+        "mp_store"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "MaxPayne3.exe",
+      "audio.rpf",
+      "update.rpf"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "204100"
+      }
+    ]
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_type": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/204104/"
+      },
+      {
+        "url": "https://www.nexusmods.com/maxpayne3/mods/49?tab=docs"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hL3fgir_MAc"
+      },
+      {
+        "url": "https://store.steampowered.com/app/204100/?l=english"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/3haiwo12XG2Tn5pse42JdG/full-list-of-command-line-parameters-for-max-payne-3-on-pc"
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:rockstar-rage",
+    "middleware:bink"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_type": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "mp_store",
+          "mp_gxt"
+        ]
+      },
+      "id": "spoken-language-versus-dub",
+      "severity": "high",
+      "summary": "The full-audio locale describes the release dub. Individual dialogue can be in Portuguese."
+    }
+  ],
+  "locales": {
+    "documented_pc_flag": "-language",
+    "evidence": {
+      "claim_type": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "mp_store",
+        "mp_switch"
+      ]
+    },
+    "flag_values": [
+      "english",
+      "french",
+      "italian",
+      "german",
+      "spanish",
+      "russian",
+      "portugese",
+      "polish"
+    ],
+    "independent_text_voice": false,
+    "locale_identifier_standard": "BCP 47",
+    "switching": "Rockstar documents the -language PC launch argument for a subset of the available text locales.",
+    "text": [
+      "en-US",
+      "fr-FR",
+      "de-DE",
+      "it-IT",
+      "ru-RU",
+      "es-ES",
+      "pl-PL",
+      "ja-JP",
+      "ko-KR",
+      "pt-BR"
+    ],
+    "voice": [
+      "en-US"
+    ]
+  },
+  "mod_injection": {
+    "availability": "offline_structure_only",
+    "encryption_or_drm": {
+      "encrypted": null
+    },
+    "evidence": {
+      "claim_type": "source_supported",
+      "source_refs": [
+        "mp_store",
+        "rage_policy"
+      ]
+    },
+    "non_destructive": null,
+    "strategy": "not_recommended"
+  },
+  "profile_id": "max-payne-3-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mp_files",
+      "url": "https://steamdb.info/depot/204104/"
+    },
+    {
+      "id": "mp_gxt",
+      "url": "https://www.nexusmods.com/maxpayne3/mods/49?tab=docs"
+    },
+    {
+      "id": "mp_openiv",
+      "url": "https://www.youtube.com/watch?v=hL3fgir_MAc"
+    },
+    {
+      "id": "mp_store",
+      "url": "https://store.steampowered.com/app/204100/?l=english"
+    },
+    {
+      "id": "mp_switch",
+      "url": "https://support.rockstargames.com/articles/3haiwo12XG2Tn5pse42JdG/full-list-of-command-line-parameters-for-max-payne-3-on-pc"
+    },
+    {
+      "id": "rage_policy",
+      "url": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods"
+    }
+  ],
+  "title": {
+    "display_name": "Max Payne 3",
+    "game_id": "max-payne-3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2012,
+    "stores": [
+      "steam",
+      "rockstar-games-launcher"
+    ]
+  }
+}

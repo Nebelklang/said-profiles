@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "just-cause-2-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "8190",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-just-cause-2-steam-8190",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "just-cause-2"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/8190/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-just-cause-2-steam-8190",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "just-cause-2-fact-disappearance",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "just-cause-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/8190/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "disappearance",
+        "type": "term"
+      },
+      "text_en": "A friend and mentor of Rico disappears on Panau."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "just-cause-2-fact-conflict",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "just-cause-2"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/8190/?l=german"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "conflict",
+        "type": "term"
+      },
+      "text_en": "Rico receives orders against someone close to him."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "just-cause-2",
+    "level": "work",
+    "parents": [
+      "just-cause-2-setting",
+      "just-cause-2-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/8190/?l=english"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "just-cause-2-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "just-cause-2-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/8190/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Just Cause 2 (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "just-cause"
+    ],
+    "id": "just-cause-2",
+    "lines": [
+      "just-cause-2-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/8190/?l=english"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/8190/?l=english"
+    },
+    "status": "confirmed",
+    "title_en": "Just Cause 2",
+    "year": 2010
+  }
+}

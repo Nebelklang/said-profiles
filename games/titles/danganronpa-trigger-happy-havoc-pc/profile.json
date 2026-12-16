@@ -1,0 +1,322 @@
+{
+  "assets": {
+    "audio_voice": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "dr-store",
+          "dr-voice"
+        ]
+      },
+      "locales": {
+        "en": {
+          "container": "danganronpa-wad",
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "community_reported",
+            "sources": [
+              "dr-voice"
+            ]
+          },
+          "paths": [
+            "dr1_data_us.wad"
+          ]
+        }
+      },
+      "note": "The English WAD mapping is community-reported. Ogg renditions mentioned by users do not establish the native encoding."
+    },
+    "lip_face_data": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    },
+    "subtitles": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dr-store",
+          "dr-tools"
+        ]
+      },
+      "note": "The publisher advertises subtitles. The PC tooling establishes script support, with subtitle-to-script linkage still open."
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "inference",
+            "confidence": "unknown",
+            "sources": []
+          },
+          "format": "danganronpa-wad",
+          "member_formats": [
+            "lin",
+            "pak"
+          ],
+          "paths": [
+            "dr1_data.wad",
+            "dr1_data_us.wad",
+            "dr1_data_keyboard.wad",
+            "dr1_data_keyboard_us.wad"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dr-depot",
+          "dr-tools",
+          "dr-drat"
+        ]
+      },
+      "note": "These WADs are candidate containers. The PC tool demonstrates localization work on the keyboard WAD. Each archive's locale and script coverage remain unverified."
+    },
+    "video_with_audio": {
+      "evidence": {
+        "claim_status": "unverified",
+        "confidence": "unknown",
+        "sources": []
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dr-depot"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "dr1_data.wad",
+      "dr1_data_us.wad",
+      "dr1_data_keyboard.wad",
+      "dr1_data_keyboard_us.wad"
+    ],
+    "version_markers": [
+      {
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "sources": [
+            "dr-store"
+          ]
+        },
+        "source": "steam_app_id",
+        "value": "413410"
+      }
+    ]
+  },
+  "engine": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dr-store",
+        "dr-tools"
+      ]
+    }
+  },
+  "engine_findings": [],
+  "evidence": {
+    "claim_status": "source_supported",
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "url": "https://steamdb.info/depot/413411/"
+      },
+      {
+        "url": "https://github.com/Liquid-S/Danganronpa-Another-Tool/"
+      },
+      {
+        "url": "https://github.com/morgana-x/Danganronpa-Mod-Loader"
+      },
+      {
+        "url": "https://store.steampowered.com/app/413410/?l=english"
+      },
+      {
+        "url": "https://www.reddit.com/r/danganronpa/comments/uq56x8/"
+      },
+      {
+        "url": "https://github.com/vn-tools/danganronpa-tools/blob/master/README.md"
+      },
+      {
+        "url": "https://steamcommunity.com/app/413410/discussions/0/135513421442905512/"
+      },
+      {
+        "url": "https://github.com/morgana-x/Wad-File-Emulator-ReloadedII"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dr-tools",
+          "dr-depot"
+        ]
+      },
+      "id": "input-variant-wads",
+      "severity": "high",
+      "summary": "The keyboard WAD and language-specific keyboard WAD are separate files."
+    }
+  ],
+  "locales": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dr-store"
+      ]
+    },
+    "independent_text_voice": true,
+    "switching": "reported_new_game_voice_selection",
+    "switching_details": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "sources": [
+          "dr-store",
+          "dr-switch"
+        ]
+      },
+      "independent_text_voice": true,
+      "mechanism": "reported_new_game_voice_selection",
+      "note": "Users report choosing the voice language at new-game start independently of the text."
+    },
+    "text": [
+      "en",
+      "ja",
+      "zh-Hant"
+    ],
+    "voice": [
+      "en",
+      "ja"
+    ]
+  },
+  "mod_injection": {
+    "alternative": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "sources": [
+          "dr-wad-overlay",
+          "dr-loader-guide"
+        ]
+      },
+      "non_destructive": true,
+      "note": "The loader maintainer documents runtime member overrides. Validate WAD member names and the exact supported game build before adopting this path.",
+      "requires_repack": false,
+      "strategy": "reloaded_ii_wad_runtime_overlay"
+    },
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "sources": [
+        "dr-tools",
+        "dr-drat"
+      ]
+    },
+    "non_destructive": false,
+    "note": "The documented WAD workflow writes an archive.",
+    "requires_repack": true,
+    "strategy": "pc_wad_rebuild_on_separate_copy"
+  },
+  "profile_id": "danganronpa-trigger-happy-havoc-pc",
+  "profile_version": "0.1.0",
+  "roundtrip_status": {
+    "audio_voice": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    },
+    "text": {
+      "R0_byte_identical": {
+        "status": "unverified"
+      },
+      "R1_same_length": {
+        "status": "unverified"
+      },
+      "R2a_shorter": {
+        "status": "unverified"
+      },
+      "R2b_equal_struct": {
+        "status": "unverified"
+      },
+      "R2c_longer": {
+        "status": "unverified"
+      }
+    }
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "dr-depot",
+      "url": "https://steamdb.info/depot/413411/"
+    },
+    {
+      "id": "dr-drat",
+      "url": "https://github.com/Liquid-S/Danganronpa-Another-Tool/"
+    },
+    {
+      "id": "dr-loader-guide",
+      "url": "https://github.com/morgana-x/Danganronpa-Mod-Loader"
+    },
+    {
+      "id": "dr-store",
+      "url": "https://store.steampowered.com/app/413410/?l=english"
+    },
+    {
+      "id": "dr-switch",
+      "url": "https://www.reddit.com/r/danganronpa/comments/uq56x8/"
+    },
+    {
+      "id": "dr-tools",
+      "url": "https://github.com/vn-tools/danganronpa-tools/blob/master/README.md"
+    },
+    {
+      "id": "dr-voice",
+      "url": "https://steamcommunity.com/app/413410/discussions/0/135513421442905512/"
+    },
+    {
+      "id": "dr-wad-overlay",
+      "url": "https://github.com/morgana-x/Wad-File-Emulator-ReloadedII"
+    }
+  ],
+  "title": {
+    "display_name": "Danganronpa: Trigger Happy Havoc",
+    "edition": "2016 Steam Windows PC port",
+    "game_id": "danganronpa-trigger-happy-havoc",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "stores": [
+      "steam"
+    ]
+  }
+}

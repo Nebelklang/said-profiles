@@ -1,0 +1,128 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "id": "loc-cortana-es-es-animation-dub-halo-legends-origins",
+      "kind": "localization_decision",
+      "locale": "es-ES",
+      "localization_line": "es-ES:animation-dub",
+      "scope": {
+        "continuities": [
+          "core-canon"
+        ],
+        "works": [
+          "halo-legends-origins"
+        ]
+      },
+      "source": {
+        "url": "https://www.eldoblaje.com/datos/FichaPelicula.asp?id=64353"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "concept:cortana",
+        "type": "term"
+      },
+      "target": "Cortana"
+    },
+    {
+      "evidence": "source_backed",
+      "id": "actor-amparo-bravo",
+      "kind": "actor",
+      "source": {
+        "url": "https://www.eldoblaje.com/datos/FichaPelicula.asp?id=64353"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "actor:amparo-bravo",
+        "label_en": "Amparo Bravo",
+        "type": "actor"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "id": "voice-edition-halo-legends-origins-es-es-animation-dub-i-ii",
+      "kind": "voice_edition",
+      "locale": "es-ES",
+      "localization_line": "es-ES:animation-dub",
+      "scope": {
+        "continuities": [
+          "core-canon"
+        ],
+        "episodes": [
+          "I",
+          "II"
+        ],
+        "works": [
+          "halo-legends-origins"
+        ]
+      },
+      "source": {
+        "url": "https://www.eldoblaje.com/datos/FichaPelicula.asp?id=64353"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "voice-edition-halo-legends-origins-es-es-animation-dub-i-ii",
+        "type": "voice_edition"
+      }
+    },
+    {
+      "actor": "actor:amparo-bravo",
+      "conflicts": [
+        {
+          "reason": "medium_specific_cast",
+          "target_id": "cast-cortana-halo-infinite-es-es-game-l10n"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "cast-cortana-halo-legends-origins-es-es-animation-dub-i-ii",
+      "kind": "voice_cast",
+      "locale": "es-ES",
+      "localization_line": "es-ES:animation-dub",
+      "performance_type": "localized_voice",
+      "scope": {
+        "continuities": [
+          "core-canon"
+        ],
+        "episodes": [
+          "I",
+          "II"
+        ],
+        "works": [
+          "halo-legends-origins"
+        ]
+      },
+      "source": {
+        "url": "https://www.eldoblaje.com/datos/FichaPelicula.asp?id=64353"
+      },
+      "status": "candidate",
+      "subject": {
+        "id": "character:cortana",
+        "type": "character"
+      },
+      "voice_edition": "voice-edition-halo-legends-origins-es-es-animation-dub-i-ii"
+    }
+  ],
+  "layer": {
+    "id": "localization-es-ES-animation-dub",
+    "level": "localization_line",
+    "parents": [
+      "franchise-halo"
+    ],
+    "revision": 1,
+    "scope_defaults": {
+      "franchise": "halo",
+      "locale": "es-ES",
+      "localization_line": "es-ES:animation-dub"
+    }
+  },
+  "localization_line": {
+    "evidence": "source_backed",
+    "id": "es-ES:animation-dub",
+    "locale": "es-ES",
+    "source": {
+      "url": "https://www.eldoblaje.com/datos/FichaPelicula.asp?id=64353"
+    },
+    "status": "candidate"
+  },
+  "schema": "said.bible.layer.v1"
+}

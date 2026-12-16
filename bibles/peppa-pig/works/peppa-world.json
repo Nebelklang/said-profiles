@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "availability": {
+        "scope": {
+          "edition": "peppa-world-steam",
+          "platform": "windows",
+          "store": "steam",
+          "store_app_id": "1998980",
+          "type": "distribution"
+        },
+        "state": "present"
+      },
+      "evidence": "source_backed",
+      "id": "voice-evidence-de-peppa-world-steam-1998980",
+      "kind": "voice_edition",
+      "locale": "de-DE",
+      "localization_line": "de-DE:game-l10n",
+      "scope": {
+        "works": [
+          "peppa-world"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-14",
+        "type": "publisher_store_audio_table",
+        "url": "https://store.steampowered.com/app/1998980/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "voice-evidence-de-peppa-world-steam-1998980",
+        "type": "voice_edition"
+      },
+      "tracks": [
+        "interface",
+        "subtitles",
+        "audio"
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "id": "peppa-world-fact-activity",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "peppa-world"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Peppa-Pig-Eine-Welt-voller-Abenteuer-2340750.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "activity",
+        "type": "term"
+      },
+      "text_en": "The family can make pizza in Italy and walk along Hollywood Boulevard."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "peppa-world-fact-travel",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "peppa-world"
+        ]
+      },
+      "source": {
+        "url": "https://store.steampowered.com/app/1998980/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "travel",
+        "type": "term"
+      },
+      "text_en": "The trip includes Paris, London, Australia and New York City."
+    },
+    {
+      "evidence": "source_backed",
+      "id": "peppa-world-fact-souvenirs",
+      "kind": "world_fact",
+      "scope": {
+        "works": [
+          "peppa-world"
+        ]
+      },
+      "source": {
+        "url": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/Peppa-Pig-Eine-Welt-voller-Abenteuer-2340750.html"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "souvenirs",
+        "type": "term"
+      },
+      "text_en": "Travel souvenirs decorate the family home in the neighborhood of Peppa."
+    }
+  ],
+  "layer": {
+    "evidence": "source_backed",
+    "id": "peppa-world",
+    "level": "work",
+    "parents": [
+      "peppa-world-setting",
+      "peppa-world-line"
+    ],
+    "revision": 1,
+    "source": {
+      "url": "https://store.steampowered.com/app/1998980/"
+    },
+    "status": "confirmed"
+  },
+  "schema": "said.bible.layer.v1",
+  "work": {
+    "continuities": [
+      "peppa-world-setting"
+    ],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "peppa-world-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1998980/"
+        },
+        "status": "confirmed",
+        "title_en": "Peppa Pig: World Adventures (Steam)"
+      }
+    ],
+    "evidence": "source_backed",
+    "franchises": [
+      "peppa-pig"
+    ],
+    "id": "peppa-world",
+    "lines": [
+      "peppa-world-line"
+    ],
+    "medium": "game",
+    "original_languages": [
+      {
+        "locales": [
+          "en"
+        ],
+        "role": "localization_reference",
+        "source": {
+          "url": "https://store.steampowered.com/app/1998980/"
+        }
+      }
+    ],
+    "source": {
+      "url": "https://store.steampowered.com/app/1998980/"
+    },
+    "status": "confirmed",
+    "title_en": "Peppa Pig: World Adventures",
+    "year": 2023
+  }
+}

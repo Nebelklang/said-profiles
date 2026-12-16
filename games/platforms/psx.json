@@ -1,0 +1,101 @@
+{
+  "disc": {
+    "addressing": {
+      "rule": "For standard data-sector MSF, add 150 frames to LBA; 75 frames/s. Account separately for CUE FILE/INDEX/pregap layout.",
+      "units": [
+        "raw_sector_index",
+        "track_relative_lba",
+        "disc_lba",
+        "file_byte_offset",
+        "BCD_MSF",
+        "channel_sector_ordinal"
+      ]
+    },
+    "cdda": "Preserve audio track samples, boundaries, index/pregap and CUE references. Mixed or separate BIN layouts must map to the same track content.",
+    "checksums": "Regenerate Form1 EDC plus P/Q ECC after edits; Form2 has EDC and no Form1 ECC. Preserve/validate the source's Form2 EDC policy. CDDA sectors are audio, not Form1 data.",
+    "input": "Raw BIN/CUE with every referenced track and index.",
+    "iso9660": "Directory extents describe logical file data; a 2048-byte ISO is not an interchangeable raw XA/CDDA backup. Inspect raw sectors as well as the ISO catalogue.",
+    "mode2": {
+      "form1_user_bytes": 2048,
+      "form1_user_offset": 24,
+      "form2_user_bytes": 2324,
+      "rule": "Dispatch by actual mode/form and duplicated XA subheader, never by extension alone."
+    },
+    "relocation": "After any growth, update every evidenced ISO extent and game LBA/size consumer and verify unaffected ranges. Default to fixed allocation until title-specific relocation is proved.",
+    "sector_size_bytes": 2352,
+    "xa": "Demultiplex by file/channel and submode/coding fields. Preserve channel order, interleave positions, EOF/EOR, duplicated subheaders and allocation. Stream duration and disc span differ."
+  },
+  "emulator_verification": {
+    "options": [
+      "DuckStation",
+      "PCSX-Redux",
+      "Mednafen"
+    ]
+  },
+  "fonts": {
+    "discovery": "Trace the glyph decoder and font upload; scan all evidenced text before reserving slots. Atlas geometry alone does not establish encoding.",
+    "editing": "Bind glyph map, widths, font planes, ruby/button glyphs and engine hooks to the exact build. Test accents, line breaks and name fields.",
+    "typical": "Title-specific bitmap atlases in TIM/CLUT, raw VRAM or compressed containers, plus glyph maps and optional width/kerning tables."
+  },
+  "images": {
+    "clut": "Preserve palette selection and shared references. Indexed TIMs may have several CLUT rows; a palette can live separately from the pixels.",
+    "color": "BGR555 plus STP metadata. STP is interpreted with GPU draw/blend state; it is not a fixed alpha percentage.",
+    "multipart": "Assemble previews from explicit parts, palette bindings and rectangles; split edits back into those same parts. Do not silently quantize.",
+    "tim": "Parse flags, optional CLUT block and pixel block with VRAM rectangles. Support 4/8-bit indexed and 16/24-bit direct data only as implemented; reject unsupported mixed layouts."
+  },
+  "kind": "platform",
+  "name": "Sony PlayStation (PS1)",
+  "profile_id": "psx",
+  "profile_version": "0.1.0",
+  "round_trip_stages": [
+    {
+      "id": "R0",
+      "requirement": "No-edit import/export preserves raw sectors, tracks and indexes byte-for-byte, or explicitly reports any declared canonicalization."
+    },
+    {
+      "id": "R1",
+      "requirement": "A same-size synthetic edit reimports exactly, modifies only permitted bytes and preserves unrelated assets; reject malformed structures and wrong source hashes."
+    },
+    {
+      "id": "R2a",
+      "requirement": "Shorter text/audio/image changes preserve allocation, terminators, padding and timing semantics."
+    },
+    {
+      "id": "R2b",
+      "requirement": "Larger payload within proven reservation updates internal offsets without overwriting adjacent records/code."
+    },
+    {
+      "id": "R2c",
+      "requirement": "Growth/relocation updates all independently proved references, ISO metadata, raw addresses and checksums; native reads confirm the intended resources."
+    },
+    {
+      "id": "NATIVE",
+      "requirement": "Freshly built image boots and reaches affected scenes through declared routes; inspect RAM, visible glyphs/palettes and actual CD reads."
+    },
+    {
+      "id": "AV",
+      "requirement": "Intelligibility, acting, speech boundaries, lip sync, mix and transitions."
+    },
+    {
+      "id": "HW",
+      "requirement": "Physical PS1 playback/seek/load validation, reported independently."
+    }
+  ],
+  "schema": "said.game.profile.v1",
+  "scope": "Platform formats and validation contracts; game engine layouts belong to title adapters.",
+  "sources": [
+    {
+      "url": "https://psx-spx.consoledev.net/cdromformat/"
+    },
+    {
+      "url": "https://psx-spx.consoledev.net/cdromfileformats/"
+    },
+    {
+      "url": "https://psx-spx.consoledev.net/graphicsprocessingunitgpu/"
+    }
+  ],
+  "text_discovery": {
+    "data": "Inventory ISO files, archive children, compression and relative offset tables. Determine record/control grammar and byte reservation before decoding or repacking.",
+    "exe": "Resolve SYSTEM.CNF boot executable and PS-X EXE load mapping, then identify strings, pointer tables, code references and overlay consumers. File offsets are not RAM addresses."
+  }
+}

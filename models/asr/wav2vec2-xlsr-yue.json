@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "ids": [
+          "yue-HK"
+        ],
+        "namespace": "locale_or_language"
+      },
+      "id": "coverage",
+      "source": [
+        {
+          "url": "https://huggingface.co/w11wo/wav2vec2-xls-r-300m-zh-HK-v2"
+        }
+      ]
+    },
+    {
+      "evidence": "source_backed",
+      "facts": {
+        "dataset": "Common Voice 8 zh-HK",
+        "metric": "cer_pct",
+        "values": {
+          "yue-HK": 23.02
+        }
+      },
+      "id": "quality",
+      "source": [
+        {
+          "url": "https://huggingface.co/w11wo/wav2vec2-xls-r-300m-zh-HK-v2"
+        }
+      ]
+    }
+  ],
+  "family": "asr",
+  "id": "wav2vec2-xlsr-yue",
+  "schema": "said.model.registry.v1"
+}
