@@ -523,7 +523,7 @@ def classify(path):
         return "text"
     if path in ('docs/catalog-workflow.svg', 'docs/said-profiles.svg'):
         return "text"
-    if len(parts) == 1 and path in {"README.md", "CONTRIBUTING.md", "LICENSE"}:
+    if len(parts) == 1 and path in {"README.md", "CONTRIBUTING.md", "AGENTS.md", "LICENSE"}:
         return "text"
     if len(parts) == 2 and parts[0] == "tools" and re.fullmatch(r"[a-z_]+\.py", parts[1]):
         return "text"

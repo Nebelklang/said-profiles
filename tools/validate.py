@@ -107,7 +107,9 @@ def self_test(files, patterns, base, allowed):
         "updated": "2026-01-01",
     }
     require(path not in files, "mutation fixture path already exists")
-    source = {name: data for name, data in files.items() if name not in GENERATED}
+    # The real catalogue was verified above. Keep synthetic additions separate:
+    # mixing them into the reviewed index would invalidate its privacy approval.
+    source = {name: data for name, data in files.items() if name.startswith("community/dubmods/_examples/")}
     index_files, index = manifests({**source, path: blob(good)}, patterns, allowed)
     require(any(row["kind"] == "dubmod" and row["path"] == path for row in index["profiles"]),
             "valid dubmod was not indexed")
@@ -188,9 +190,13 @@ def main():
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--site-dist", type=Path, help="scan the generated site instead of catalog manifests")
     parser.add_argument("--self-test", action="store_true")
+    parser.add_argument("--draft", action="store_true",
+                        help="check proposed sources in memory without verifying or writing manifests")
     parser.add_argument("--scratch", type=Path, help="existing output directory for optional filesystem mutation trials")
     args = parser.parse_args()
     try:
+        require(not args.draft or not (args.site_dist or args.scratch or args.self_test),
+                "--draft cannot run site or mutation checks")
         patterns, allowed = read_privacy(args)
         if args.site_dist:
             require(not args.self_test and not args.scratch, "--site-dist cannot run catalog mutation trials")
@@ -199,6 +205,12 @@ def main():
             print(f"PASS: {len(files)} site files, {len(patterns)} external patterns.")
             return
         files = file_snapshot(args.root.resolve(strict=True))
+        if args.draft:
+            sources = {path: data for path, data in files.items() if path not in GENERATED}
+            _, catalog = manifests(sources, patterns, allowed)
+            print(f"DRAFT PASS: {len(catalog['profiles'])} indexed records, "
+                  f"{len(patterns)} external patterns. Manifests not verified or written.")
+            return
         catalog = verify(files, patterns, allowed)
         if args.self_test:
             self_test(files, patterns, args.scratch, allowed)
