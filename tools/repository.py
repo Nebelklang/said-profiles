@@ -512,7 +512,15 @@ def tensor_header(data):
     return header
 
 
+SKILL_PATHS = {
+    f".agents/skills/said-profiles-{name}/SKILL.md"
+    for name in ("lookup", "game", "bible")
+}
+
+
 def classify(path):
+    if path in SKILL_PATHS or (path.startswith(".claude/") and path.replace(".claude/", ".agents/", 1) in SKILL_PATHS):
+        return "text"
     parts = PurePosixPath(path).parts
     suffix = PurePosixPath(path).suffix
     if path in GENERATED or path in {
@@ -592,6 +600,10 @@ def game_dependencies(profiles):
 def make_catalog(files, patterns, allowed=None):
     from dubmod import EXAMPLES, validate_dubmod
 
+    for skill in sorted(SKILL_PATHS):
+        mirror = skill.replace(".agents/", ".claude/", 1)
+        if skill in files or mirror in files:
+            require(skill in files and files[skill] == files.get(mirror), f"{skill}: skill copies differ")
     records, game_ids, entry_ids, evidence, models, titles, layers = {}, set(), set(), {}, {}, {}, set()
     dubmods = {}
     games = {}
