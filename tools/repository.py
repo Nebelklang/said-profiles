@@ -521,7 +521,7 @@ def classify(path):
         "site/src/i18n/de.json", "site/src/i18n/en.json",
     }:
         return "text"
-    if path in ('docs/catalog-workflow.svg', 'docs/said-profiles.svg'):
+    if path in ('docs/catalog-workflow.svg', 'docs/said-profiles.svg', 'docs/said-profiles-identity.svg'):
         return "text"
     if len(parts) == 1 and path in {"README.md", "CONTRIBUTING.md", "AGENTS.md", "LICENSE"}:
         return "text"
@@ -605,7 +605,7 @@ def make_catalog(files, patterns, allowed=None):
         if parents:
             records[identifier]["inherits"] = parents
 
-    diagrams = {'docs/catalog-workflow.svg': '08a1296c556f30a9c1ca224edb933583cac035bb5a1587341c3efb348bda18dc', 'docs/said-profiles.svg': '9a14a2a0a247ec7df8b4959ae8e5f868d57d14ebc253472ae0d724ad7abee1f4'}
+    diagrams = {'docs/said-profiles-identity.svg': '861fe2c14022a24627750c7e776bc2298d8ab59b75eaccddb1c83254ad609b08', 'docs/catalog-workflow.svg': '08a1296c556f30a9c1ca224edb933583cac035bb5a1587341c3efb348bda18dc', 'docs/said-profiles.svg': '9a14a2a0a247ec7df8b4959ae8e5f868d57d14ebc253472ae0d724ad7abee1f4'}
     for path, data in sorted(files.items()):
         if path in diagrams:
             require(digest(data) == diagrams[path], "Unexpected documentation diagram")

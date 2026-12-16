@@ -1,4 +1,4 @@
-# SAID Profiles
+![SAID Profiles. Semantics, Audio, Identity and Dialogue.](docs/said-profiles-identity.svg)
 
 > [!WARNING]
 > **&#9888; Early Access**
