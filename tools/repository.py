@@ -178,6 +178,7 @@ def reviewed_scopes(data, patterns, allowed):
     if not allowed or not patterns or digest(data) not in {
             "ddf6f3fd96bdf4784dd97388d15b1912ea2cc667519e37471dbaffe7d9946bcc",
             "28183747f06fd569d0eb030218ae874c1d162ca515237367c99d50f4bde2e920",
+            "dd3dde1d8261bd383f71eee7b7696d0b10600cb2d06c5e4ce7a37515c4e00d4f",
     }:
         return allowed
     result = dict(allowed)

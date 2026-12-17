@@ -233,6 +233,7 @@
     "harvest-moon-natsume": "Harvest Moon (Natsume games)",
     "harvestella": "Harvestella",
     "haven": "Haven",
+    "hector-badge-of-carnage": "Hector: Badge of Carnage",
     "hellblade": "Hellblade",
     "helldorado": "Helldorado",
     "hercule-poirot": "Hercule Poirot",
@@ -524,6 +525,7 @@
     "technomancer": "The Technomancer",
     "tell-me-why": "Tell Me Why",
     "telltale-marvel-guardians": "Marvel's Guardians of the Galaxy: The Telltale Series",
+    "telltale-texas-holdem": "Telltale Texas Hold'em",
     "telltale-walking-dead-fables": "Telltale: The Walking Dead and The Wolf Among Us",
     "tensura": "That Time I Got Reincarnated as a Slime",
     "terminator": "Terminator",
@@ -2871,6 +2873,11 @@
       },
       "with_evidence": 1,
       "works": 1
+    },
+    "hector-badge-of-carnage": {
+      "roles": {},
+      "with_evidence": 0,
+      "works": 4
     },
     "hellblade": {
       "roles": {
@@ -5694,10 +5701,15 @@
       "with_evidence": 0,
       "works": 10
     },
+    "telltale-texas-holdem": {
+      "roles": {},
+      "with_evidence": 0,
+      "works": 1
+    },
     "telltale-walking-dead-fables": {
       "roles": {},
       "with_evidence": 0,
-      "works": 10
+      "works": 11
     },
     "tensura": {
       "roles": {
@@ -27174,9 +27186,9 @@
       ],
       "kind": "bible",
       "path": "bibles/batman-telltale/works/batman-telltale-series.json",
-      "sha256": "ba1f8c22f8280464b94e84e92ad4e99e56650f8693116005fad4b73b7fdcf019",
-      "size": 36477,
-      "version": 1,
+      "sha256": "a710603587a48592af276e635f19d9e27224bf11af5403873332e0b527e13189",
+      "size": 37033,
+      "version": 2,
       "work": {
         "continuities": [
           "telltale-original",
@@ -27206,9 +27218,9 @@
       ],
       "kind": "bible",
       "path": "bibles/batman-telltale/works/batman-the-enemy-within.json",
-      "sha256": "170fdadebaddbf7f5dcb08044b490b4e3664df8d4b47cf78485e894908edbdfc",
-      "size": 34984,
-      "version": 2,
+      "sha256": "f585fe50fe99857309f56085cf4de5cf9793910722062f8a24ad8ef3dbd48cc7",
+      "size": 36086,
+      "version": 3,
       "work": {
         "continuities": [
           "telltale-original",
@@ -27299,9 +27311,9 @@
       ],
       "kind": "bible",
       "path": "bibles/batman-telltale/works/telltale-batman-shadows-edition.json",
-      "sha256": "85e91b5da84bf7230c28333d0cda45ffd17747c3adbf1278694c209ba2b4f298",
-      "size": 3733,
-      "version": 1,
+      "sha256": "6145a3d57a744f39f1c396042e9cd7b6be425bc6b62e1e83701795a381860109",
+      "size": 4327,
+      "version": 2,
       "work": {
         "continuities": [
           "telltale-shadows"
@@ -110020,6 +110032,118 @@
       "version": 1
     },
     {
+      "id": "bible:hector-badge-of-carnage:clappers-wreake",
+      "inherits": [
+        "bible:hector-badge-of-carnage:franchise-hector-badge-of-carnage"
+      ],
+      "kind": "bible",
+      "path": "bibles/hector-badge-of-carnage/continuities/clappers-wreake.json",
+      "sha256": "51799592f3c1d4844d687e791cff16a219337f297a5fce6cb806f55a54e924e3",
+      "size": 530,
+      "version": 1
+    },
+    {
+      "id": "bible:hector-badge-of-carnage:franchise-hector-badge-of-carnage",
+      "kind": "bible",
+      "path": "bibles/hector-badge-of-carnage/franchise.json",
+      "sha256": "d449206966c2d7d317c5755c03ba5ba1de08b2dda47c20ceda133e35e2ad8e6b",
+      "size": 475,
+      "version": 1
+    },
+    {
+      "id": "bible:hector-badge-of-carnage:hector-games",
+      "inherits": [
+        "bible:hector-badge-of-carnage:clappers-wreake"
+      ],
+      "kind": "bible",
+      "path": "bibles/hector-badge-of-carnage/lines/hector-games.json",
+      "sha256": "db296222467f309a9dbfc3bad6af412fa2ebd13dcb0d7427246c1a5942f8ac1f",
+      "size": 1679,
+      "version": 1
+    },
+    {
+      "id": "bible:hector-badge-of-carnage:work-hector-01",
+      "inherits": [
+        "bible:hector-badge-of-carnage:clappers-wreake",
+        "bible:hector-badge-of-carnage:hector-games"
+      ],
+      "kind": "bible",
+      "path": "bibles/hector-badge-of-carnage/works/hector-01.json",
+      "sha256": "dcd0b68493843ef14cf91d06bdc751d4af043171a031b0c4c3bdbb0dcbd5fc81",
+      "size": 1226,
+      "version": 1,
+      "work": {
+        "continuities": [
+          "clappers-wreake"
+        ],
+        "medium": "game",
+        "title": "We Negotiate with Terrorists"
+      }
+    },
+    {
+      "id": "bible:hector-badge-of-carnage:work-hector-02",
+      "inherits": [
+        "bible:hector-badge-of-carnage:clappers-wreake",
+        "bible:hector-badge-of-carnage:hector-games"
+      ],
+      "kind": "bible",
+      "path": "bibles/hector-badge-of-carnage/works/hector-02.json",
+      "sha256": "ebc303ba92767944c8906484bebfcf17bd0e53b58494847d7b61dff4de34698c",
+      "size": 1173,
+      "version": 1,
+      "work": {
+        "continuities": [
+          "clappers-wreake"
+        ],
+        "medium": "game",
+        "title": "Senseless Acts of Justice"
+      }
+    },
+    {
+      "id": "bible:hector-badge-of-carnage:work-hector-03",
+      "inherits": [
+        "bible:hector-badge-of-carnage:clappers-wreake",
+        "bible:hector-badge-of-carnage:hector-games"
+      ],
+      "kind": "bible",
+      "path": "bibles/hector-badge-of-carnage/works/hector-03.json",
+      "sha256": "06f46427a9d93dba2795ceb417390353af37a11342e5b8990e1aceb5687d3306",
+      "size": 1183,
+      "version": 1,
+      "work": {
+        "continuities": [
+          "clappers-wreake"
+        ],
+        "medium": "game",
+        "title": "Beyond Reasonable Doom"
+      }
+    },
+    {
+      "id": "bible:hector-badge-of-carnage:work-hector-season",
+      "inherits": [
+        "bible:hector-badge-of-carnage:clappers-wreake",
+        "bible:hector-badge-of-carnage:hector-games"
+      ],
+      "kind": "bible",
+      "path": "bibles/hector-badge-of-carnage/works/hector-season.json",
+      "sha256": "ae9b3e1aeaef5a3a9603ddbaa8601e8ea71961c90b3be5598578f8d5af0f751c",
+      "size": 1484,
+      "version": 1,
+      "work": {
+        "aliases": [
+          "Hector: Badge of Carnage - Full Series"
+        ],
+        "continuities": [
+          "clappers-wreake"
+        ],
+        "editions": {
+          "hector-full-steam": "Hector: Badge of Carnage - Full Series"
+        },
+        "medium": "game",
+        "title": "Hector: Badge of Carnage"
+      }
+    },
+    {
       "id": "bible:hellblade:de-DE:game-l10n",
       "inherits": [
         "bible:hellblade:senuas-sacrifice-line",
@@ -147415,9 +147539,9 @@
       ],
       "kind": "bible",
       "path": "bibles/monkey-island/works/tales.json",
-      "sha256": "0984253b4e0801c9319b99d2123d2bfcf117c2903a18f92d708e4569e2e5d2c1",
-      "size": 35195,
-      "version": 1,
+      "sha256": "c7cb6e44ce1a58392877f1a48ef7f3dd6ca23ca11309a28b3695665310bd2e7c",
+      "size": 38021,
+      "version": 2,
       "work": {
         "continuities": [
           "mainline"
@@ -185230,9 +185354,9 @@
       ],
       "kind": "bible",
       "path": "bibles/sam-and-max/continuities/telltale.json",
-      "sha256": "dc42a956cfff8b1aa15fd3904c0cdeeaa71c588231f9d43086d198618de79676",
-      "size": 733,
-      "version": 1
+      "sha256": "a0fd0f2311dac4374c2eb7598be606b4b98e01189b25bfde6a59510381ff6336",
+      "size": 1896,
+      "version": 2
     },
     {
       "id": "bible:sam-and-max:de-DE:game-l10n",
@@ -185326,9 +185450,9 @@
       ],
       "kind": "bible",
       "path": "bibles/sam-and-max/lines/skunkape-remasters.json",
-      "sha256": "8349e3045aa272c70cb7522ac5a4787625dda56d9fe3cdc9c840ed937062d34e",
-      "size": 458,
-      "version": 1
+      "sha256": "324bfe0e3ca9bcaf219a098ce3084233d34bfb5d7e0133dba7ea2aab797bf41c",
+      "size": 1153,
+      "version": 2
     },
     {
       "id": "bible:sam-and-max:line-telltale-adventures",
@@ -185431,9 +185555,9 @@
       ],
       "kind": "bible",
       "path": "bibles/sam-and-max/works/beyond-time-and-space.json",
-      "sha256": "7ccbf35ff3512c5ac56703b2c16393e9db932289bb6ee35961d462d25c4dfaa2",
-      "size": 19457,
-      "version": 1,
+      "sha256": "ec33811632f5212ff0ddec48b1521249f5780b3617cccc3574396b812a28e0ef",
+      "size": 20686,
+      "version": 2,
       "work": {
         "continuities": [
           "telltale"
@@ -185768,9 +185892,9 @@
       ],
       "kind": "bible",
       "path": "bibles/sam-and-max/works/save-the-world.json",
-      "sha256": "9678511c6137537ba2393c1243d46a97c634b8866028d16eed7bf04b4fc880f5",
-      "size": 27968,
-      "version": 1,
+      "sha256": "b1f1234536f11cb40dce225ffa181f450edf019f0818cd4588b1651268e2283c",
+      "size": 29125,
+      "version": 2,
       "work": {
         "continuities": [
           "telltale"
@@ -185968,9 +186092,9 @@
       ],
       "kind": "bible",
       "path": "bibles/sam-and-max/works/the-devils-playhouse.json",
-      "sha256": "e7d2540b3306d7dce8a300a3b996692a9ea85089a5c54786658d8f6a8eada754",
-      "size": 15859,
-      "version": 1,
+      "sha256": "3182f787bcaf231bf7a531fe87bd70e2f2a91d008ebc0e6a4921abfae0e563b8",
+      "size": 17043,
+      "version": 2,
       "work": {
         "continuities": [
           "telltale"
@@ -222906,9 +223030,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/poker-night-01.json",
-      "sha256": "2e20bcc6f56529292b809a5f7e04c12fe2236b9e56158b4769180d68204e3e6f",
-      "size": 12223,
-      "version": 1,
+      "sha256": "6f913deae4d79eae4ff1aa0e8f00048037f86aa50a6235db269dbe586bd50e72",
+      "size": 14086,
+      "version": 2,
       "work": {
         "continuities": [
           "inventory"
@@ -222956,9 +223080,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/puzzle-agent-01.json",
-      "sha256": "272a6ed2c5cdc21d09124dba7a919fd85a3f5eba7e1c34f1a60e2ea241b61ab8",
-      "size": 8571,
-      "version": 1,
+      "sha256": "f122ee2a9406d5130bcc44857ebeb068563063f311e904e4ea4c56c94c90b901",
+      "size": 9719,
+      "version": 2,
       "work": {
         "continuities": [
           "scoggins"
@@ -222981,9 +223105,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/puzzle-agent-02.json",
-      "sha256": "f267f3eeef682108fd89b778e19a4fb1d5391b16321e46c9e13b0b8c0e381428",
-      "size": 5203,
-      "version": 1,
+      "sha256": "e164ef215a89f12601e1f66d50947b9de34252fd5fa613eee7739ab8f8511797",
+      "size": 6286,
+      "version": 2,
       "work": {
         "continuities": [
           "scoggins"
@@ -223125,9 +223249,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/wallace-grand-01.json",
-      "sha256": "fd2af5149c5a241dd24ac064c242ced4ce0e626db1a1bcc9067f6e9d3cde1a9a",
-      "size": 2364,
-      "version": 1,
+      "sha256": "2e9092844f7207ad6a44158b7541735c8f6a7ceb9bb59a631e74adefc202d62d",
+      "size": 2938,
+      "version": 2,
       "work": {
         "continuities": [
           "west-wallaby-game"
@@ -223144,9 +223268,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/wallace-grand-02.json",
-      "sha256": "091db71dc4b5c91280e0703fbe6158d6088d64ef6f03ac790a73e24a7d00037e",
-      "size": 2298,
-      "version": 1,
+      "sha256": "c50c3b63da657e6843f288a4a9b504308bdd0e8fce0861f5005d78aa8164a27a",
+      "size": 2882,
+      "version": 2,
       "work": {
         "continuities": [
           "west-wallaby-game"
@@ -223163,9 +223287,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/wallace-grand-03.json",
-      "sha256": "898edf05f7a9c6d97a577d6d2da4c02b82ad268e6fee44dbc369be6473c81f5e",
-      "size": 5394,
-      "version": 1,
+      "sha256": "0186e314ccf808ab0d9cdd0c8f43b00f5ceaf7384a7a077963f3818440cbd7ad",
+      "size": 5946,
+      "version": 2,
       "work": {
         "continuities": [
           "west-wallaby-game"
@@ -223182,9 +223306,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/wallace-grand-04.json",
-      "sha256": "3b8ace1031ec9650376e50bc423b67b3ccdef33edd7515883cd7c8f9e0502320",
-      "size": 1889,
-      "version": 1,
+      "sha256": "e764af5fcd842f198cc5409a7a24de14ac17d8b2455a5ecd92a229e197b9da91",
+      "size": 2434,
+      "version": 2,
       "work": {
         "continuities": [
           "west-wallaby-game"
@@ -223202,9 +223326,9 @@
       ],
       "kind": "bible",
       "path": "bibles/strong-bad-puzzle-agent-poker-night/works/wallace-grand-season.json",
-      "sha256": "6cf45acb189cbabdd2d6bdaf35ece33e1052037c893045874def313108ec0855",
-      "size": 7037,
-      "version": 1,
+      "sha256": "867ef2d2b4b2d436d3a29121e43fa91c18b69af66afb9260314c3fa79a36f86b",
+      "size": 8174,
+      "version": 2,
       "work": {
         "continuities": [
           "west-wallaby-game"
@@ -231526,6 +231650,59 @@
       }
     },
     {
+      "id": "bible:telltale-texas-holdem:franchise-telltale-texas-holdem",
+      "kind": "bible",
+      "path": "bibles/telltale-texas-holdem/franchise.json",
+      "sha256": "e4f96b80aec4cd7ca5364b56c2ec662b32e1103634e99332bdf61a593f0eddff",
+      "size": 465,
+      "version": 1
+    },
+    {
+      "id": "bible:telltale-texas-holdem:holdem-games",
+      "inherits": [
+        "bible:telltale-texas-holdem:holdem-tournament"
+      ],
+      "kind": "bible",
+      "path": "bibles/telltale-texas-holdem/lines/holdem-games.json",
+      "sha256": "5f47ca7388fafbf9f879ced890df7aa20a02196b64d22b71efdd56d60a9f2ad1",
+      "size": 482,
+      "version": 1
+    },
+    {
+      "id": "bible:telltale-texas-holdem:holdem-tournament",
+      "inherits": [
+        "bible:telltale-texas-holdem:franchise-telltale-texas-holdem"
+      ],
+      "kind": "bible",
+      "path": "bibles/telltale-texas-holdem/continuities/holdem-tournament.json",
+      "sha256": "abfe24608634476e9712de85c3fb1c4c0bb35946f76a37a6d008444dbd240b56",
+      "size": 530,
+      "version": 1
+    },
+    {
+      "id": "bible:telltale-texas-holdem:work-telltale-texas-holdem",
+      "inherits": [
+        "bible:telltale-texas-holdem:holdem-tournament",
+        "bible:telltale-texas-holdem:holdem-games"
+      ],
+      "kind": "bible",
+      "path": "bibles/telltale-texas-holdem/works/telltale-texas-holdem.json",
+      "sha256": "78aff2d31cc65bff27c3cddfe7343c440f6fdd2fc92987b3796ad8fa785e80f3",
+      "size": 3252,
+      "version": 1,
+      "work": {
+        "continuities": [
+          "holdem-tournament"
+        ],
+        "editions": {
+          "holdem-steam": "Telltale Texas Hold'em"
+        },
+        "medium": "game",
+        "title": "Telltale Texas Hold'em",
+        "year": 2005
+      }
+    },
+    {
       "id": "bible:telltale-walking-dead-fables:de-DE:book",
       "inherits": [
         "bible:telltale-walking-dead-fables:franchise-telltale-walking-dead-fables"
@@ -231781,6 +231958,32 @@
       }
     },
     {
+      "id": "bible:telltale-walking-dead-fables:work-twd-michonne",
+      "inherits": [
+        "bible:telltale-walking-dead-fables:twd-games-canon",
+        "bible:telltale-walking-dead-fables:twd-game-miniseries"
+      ],
+      "kind": "bible",
+      "path": "bibles/telltale-walking-dead-fables/works/twd-michonne.json",
+      "sha256": "de02c1e551f9f10c03d0d62fddc85d0ecee46fee77a32154463d3eac2f3d685e",
+      "size": 7379,
+      "version": 1,
+      "work": {
+        "continuities": [
+          "twd-games-canon"
+        ],
+        "editions": {
+          "twd-collection-2017": "twd-collection-2017",
+          "twd-definitive-2019": "twd-definitive-2019",
+          "twd-definitive-steam-2020": "twd-definitive-steam-2020",
+          "twd-michonne-steam": "The Walking Dead: Michonne - A Telltale Miniseries"
+        },
+        "medium": "game",
+        "title": "The Walking Dead: Michonne - A Telltale Miniseries",
+        "year": 2016
+      }
+    },
+    {
       "id": "bible:telltale-walking-dead-fables:work-twd-s1",
       "inherits": [
         "bible:telltale-walking-dead-fables:twd-games-canon",
@@ -231913,10 +232116,13 @@
       ],
       "kind": "bible",
       "path": "bibles/telltale-walking-dead-fables/works/wolf-s1.json",
-      "sha256": "b84fa4396628e4903a18ef4d928d504bd73473a9d7992dd941301641bd419519",
-      "size": 30344,
-      "version": 2,
+      "sha256": "08ff20925caad1ba82e8dc7fe6444711dbe233bcf65353fd799f4234b84ca5fd",
+      "size": 32127,
+      "version": 3,
       "work": {
+        "aliases": [
+          "The Wolf Among Us Remastered"
+        ],
         "continuities": [
           "fables-game-canon",
           "fables-comic-canon"
@@ -231940,9 +232146,9 @@
       ],
       "kind": "bible",
       "path": "bibles/telltale-walking-dead-fables/works/wolf-s2.json",
-      "sha256": "e6c563cb60d5eebc9427770d6096c090f129866df4e4141482ce9ddcff5fe5da",
-      "size": 5119,
-      "version": 1,
+      "sha256": "934fae30c36c9b945777deb1f82580f095bf666c3f2277a516954efd33a2054e",
+      "size": 6150,
+      "version": 2,
       "work": {
         "continuities": [
           "fables-game-canon"
@@ -235749,9 +235955,9 @@
       ],
       "kind": "bible",
       "path": "bibles/the-expanse-telltale/works/archangel.json",
-      "sha256": "8fa1a8ff415e7faa91097eb6d5b12347456b6c0dab3c552d318fb2b08f5de9e0",
-      "size": 9545,
-      "version": 1,
+      "sha256": "aaa9cc1cf7de291b0a6d2710f4f82f11e3a0b1bd8bff52e0d911afc510548708",
+      "size": 10760,
+      "version": 2,
       "work": {
         "continuities": [
           "screen"
@@ -236209,9 +236415,9 @@
       ],
       "kind": "bible",
       "path": "bibles/the-expanse-telltale/works/telltale-base.json",
-      "sha256": "afcb493b1cc3e071109658694367339f6797a1ee1d5c2e3fb268676eb9c313b4",
-      "size": 36237,
-      "version": 1,
+      "sha256": "d03857ad1f73e15644a53c5844c8887ecd7465032f4a2e858b443fe8b118cc97",
+      "size": 37827,
+      "version": 2,
       "work": {
         "continuities": [
           "screen"
