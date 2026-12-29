@@ -9,6 +9,32 @@
       },
       "path_pattern": "london_sound_{locale_id}.{fat,dat}"
     },
+    "resources": {
+      "containers": [
+        {
+          "format": "dat",
+          "paths": [
+            "data_win64/patch_english.dat",
+            "data_win64/worlds/london/london_sound_english.dat"
+          ]
+        },
+        {
+          "format": "fat",
+          "paths": [
+            "data_win64/patch_english.fat",
+            "data_win64/worlds/london/london_sound_english.fat"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "depot_id": "2239553",
+        "manifest_date_utc": "2023-01-06",
+        "manifest_id": "861626495949591325",
+        "source": "layout-2239553"
+      },
+      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified. The root sound_english.dat in data_win64 is empty in this manifest. Its companion index is excluded from this sample."
+    },
     "video_with_audio": {
       "archive_stem": "data_win64/videos"
     }
@@ -57,6 +83,10 @@
       {
         "ref": "disrupt-archives",
         "url": "https://pkg.go.dev/github.com/wrenchcore/disrupt"
+      },
+      {
+        "ref": "layout-2239553",
+        "url": "https://steamdb.info/depot/2239553/"
       }
     ]
   },
@@ -143,6 +173,10 @@
     {
       "id": "legion-ui",
       "url": "https://bmesolutions.co.uk/blind-low-vision-game-review-watch-dogs-legion/"
+    },
+    {
+      "id": "layout-2239553",
+      "url": "https://steamdb.info/depot/2239553/"
     }
   ],
   "title": {

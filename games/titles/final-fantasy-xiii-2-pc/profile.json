@@ -1,0 +1,239 @@
+{
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff13-2-depots",
+        "ff13-2-store",
+        "ff13-2-292141",
+        "ff13-2-292142"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FFXiii2Launcher.exe",
+      "alba_data/prog/win/bin/ffxiii2img.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "292140"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "win32.bin",
+                "paths": [
+                  "alba_data/movie/moviec.win32.bin"
+                ],
+                "scope": "Movie filenames only. Tracks, codecs and language bindings are unverified."
+              }
+            ],
+            "evidence": {
+              "confidence": "documented_unverified",
+              "sources": [
+                "ff13-2-292141"
+              ]
+            }
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-2-292141"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-depot-id",
+              "value": "292141"
+            }
+          ]
+        },
+        "depot_label": "JCK",
+        "resource_files": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-2-292141"
+            ]
+          },
+          "paths": [
+            "alba_data/sys/filelist_scrc.win32.bin",
+            "alba_data/sys/filelistc.win32.bin",
+            "alba_data/sys/movielistc.win32.bin",
+            "alba_data/sys/white_imgc.win32.bin",
+            "alba_data/sys/white_scrc.win32.bin",
+            "alba_data/udp/filelist_patch_c.win32.bin",
+            "alba_data/udp/filelist_patch_scr_c.win32.bin",
+            "alba_data/udp/white_patch_c.win32.bin",
+            "alba_data/udp/white_patch_scr_c.win32.bin"
+          ],
+          "scope": "Selected system and patch files. The suffixes are not language declarations."
+        }
+      },
+      "id": "steam-jck"
+    },
+    {
+      "differences": {
+        "assets": {
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "win32.bin",
+                "paths": [
+                  "alba_data/movie/moviec.win32.bin",
+                  "alba_data/movie/movieu.win32.bin"
+                ],
+                "scope": "Movie filenames only. Tracks, codecs and language bindings are unverified."
+              }
+            ],
+            "evidence": {
+              "confidence": "documented_unverified",
+              "sources": [
+                "ff13-2-292142"
+              ]
+            }
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-2-292142"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-depot-id",
+              "value": "292142"
+            }
+          ]
+        },
+        "depot_label": "NE",
+        "resource_files": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-2-292142"
+            ]
+          },
+          "paths": [
+            "alba_data/sys/filelist_scrc.win32.bin",
+            "alba_data/sys/filelist_scru.win32.bin",
+            "alba_data/sys/filelistc.win32.bin",
+            "alba_data/sys/filelistu.win32.bin",
+            "alba_data/sys/movielistc.win32.bin",
+            "alba_data/sys/movielistu.win32.bin",
+            "alba_data/sys/white_imgc.win32.bin",
+            "alba_data/sys/white_imgu.win32.bin",
+            "alba_data/sys/white_scrc.win32.bin",
+            "alba_data/sys/white_scru.win32.bin",
+            "alba_data/udp/filelist_patch_c.win32.bin",
+            "alba_data/udp/filelist_patch_scr_c.win32.bin",
+            "alba_data/udp/filelist_patch_scr_u.win32.bin",
+            "alba_data/udp/filelist_patch_u.win32.bin",
+            "alba_data/udp/white_patch_c.win32.bin",
+            "alba_data/udp/white_patch_scr_c.win32.bin",
+            "alba_data/udp/white_patch_scr_u.win32.bin",
+            "alba_data/udp/white_patch_u.win32.bin"
+          ],
+          "scope": "Selected system and patch files. The suffixes are not language declarations."
+        }
+      },
+      "id": "steam-ne"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-2-depots",
+        "url": "https://steamdb.info/app/292140/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-2-store",
+        "url": "https://store.steampowered.com/app/292140/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-2-292141",
+        "url": "https://steamdb.info/depot/292141/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-2-292142",
+        "url": "https://steamdb.info/depot/292142/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff13-2-depots"
+        ]
+      },
+      "id": "depot-scope",
+      "summary": "Keep the system, movie and patch files from the same depot together. A directory match alone does not identify a regional edition."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "ff13-2-depots"
+      ]
+    },
+    "reason": "No verified round trip for this layout. Inspect an isolated copy only.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "final-fantasy-xiii-2-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff13-2-depots",
+      "url": "https://steamdb.info/app/292140/depots/"
+    },
+    {
+      "id": "ff13-2-store",
+      "url": "https://store.steampowered.com/app/292140/?l=english"
+    },
+    {
+      "id": "ff13-2-292141",
+      "revision": "manifest-76473417885808439",
+      "url": "https://steamdb.info/depot/292141/"
+    },
+    {
+      "id": "ff13-2-292142",
+      "revision": "manifest-4999560722177730503",
+      "url": "https://steamdb.info/depot/292142/"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy XIII-2",
+    "game_id": "final-fantasy-xiii-2",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

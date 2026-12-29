@@ -1,0 +1,204 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "lang",
+          "paths": [
+            "config/base_brazilian_portuguese.lang",
+            "config/base_chinese.lang",
+            "config/base_english.lang",
+            "config/base_french.lang",
+            "config/base_german.lang",
+            "config/base_italian.lang",
+            "config/base_russian.lang",
+            "config/base_spanish.lang"
+          ],
+          "role": "base"
+        },
+        {
+          "format": "lang",
+          "paths": [
+            "config/lang_main/brazilian_portuguese.lang",
+            "config/lang_main/chinese.lang",
+            "config/lang_main/english.lang",
+            "config/lang_main/french.lang",
+            "config/lang_main/german.lang",
+            "config/lang_main/italian.lang",
+            "config/lang_main/russian.lang",
+            "config/lang_main/spanish.lang"
+          ],
+          "role": "main"
+        },
+        {
+          "format": "lang",
+          "paths": [
+            "config/lang_ptest/brazilian_portuguese.lang",
+            "config/lang_ptest/chinese.lang",
+            "config/lang_ptest/english.lang",
+            "config/lang_ptest/french.lang",
+            "config/lang_ptest/german.lang",
+            "config/lang_ptest/italian.lang",
+            "config/lang_ptest/russian.lang",
+            "config/lang_ptest/spanish.lang"
+          ],
+          "role": "ptest"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-57301",
+          "syntax",
+          "reader"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depots",
+        "depot-57302",
+        "depot-57301"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Amnesia.exe",
+      "config/lang_main/english.lang"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "57300"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/57300/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depots",
+        "url": "https://steamdb.info/app/57300/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "syntax",
+        "url": "https://wiki.frictionalgames.com/page/HPL2/TDD/Creating_a_Custom_Story"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "reader",
+        "url": "https://github.com/FrictionalGames/AmnesiaTheDarkDescent/blob/master/HPL2/core/sources/resources/LanguageFile.cpp"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ps4",
+        "url": "https://frictionalgames.com/2016-10-amnesia-collection-ps4-a-faq/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-57301",
+        "url": "https://steamdb.info/depot/57301/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-57302",
+        "url": "https://steamdb.info/depot/57302/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "depot-57301"
+        ]
+      },
+      "id": "language-scope",
+      "summary": "Keep the original directory as part of the table identity. A language filename does not establish a full voice track, subtitle timing or in-game availability."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-57301",
+          "store",
+          "ps4"
+        ]
+      },
+      "id": "brazilian-portuguese",
+      "summary": "The depot includes Brazilian Portuguese files. The Windows store table omits this language. The publisher separately lists subtitles for the PS4 collection. Keep the platforms distinct."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "depot-57301"
+      ]
+    },
+    "reason": "No validated writer or tested round trip for these assets. Inspect an isolated copy.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "amnesia-the-dark-descent-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/57300/?l=english"
+    },
+    {
+      "id": "depots",
+      "url": "https://steamdb.info/app/57300/depots/"
+    },
+    {
+      "id": "syntax",
+      "url": "https://wiki.frictionalgames.com/page/HPL2/TDD/Creating_a_Custom_Story"
+    },
+    {
+      "id": "reader",
+      "url": "https://github.com/FrictionalGames/AmnesiaTheDarkDescent/blob/master/HPL2/core/sources/resources/LanguageFile.cpp"
+    },
+    {
+      "id": "ps4",
+      "url": "https://frictionalgames.com/2016-10-amnesia-collection-ps4-a-faq/"
+    },
+    {
+      "id": "depot-57301",
+      "revision": "manifest-8176595565127463406",
+      "url": "https://steamdb.info/depot/57301/"
+    },
+    {
+      "id": "depot-57302",
+      "revision": "manifest-1043555087927484063",
+      "url": "https://steamdb.info/depot/57302/"
+    }
+  ],
+  "title": {
+    "display_name": "Amnesia: The Dark Descent",
+    "game_id": "amnesia-the-dark-descent",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2010,
+    "stores": [
+      "steam"
+    ]
+  }
+}

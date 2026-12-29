@@ -1,4 +1,72 @@
 {
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-ff-world-of-final-fantasy-steam-552700",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-TW": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition:ff-world-of-final-fantasy:steam"
+        ],
+        "works": [
+          "ff-world-of-final-fantasy"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/552700/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ff-world-of-final-fantasy",
+        "type": "work"
+      }
+    }
+  ],
   "layer": {
     "evidence": "source_backed",
     "id": "work:ff-world-of-final-fantasy",
@@ -8,7 +76,7 @@
       "continuity:ff-woff",
       "line:world-of-final-fantasy"
     ],
-    "revision": 1,
+    "revision": 3,
     "scope_defaults": {
       "franchise": "final-fantasy",
       "works": [
@@ -23,6 +91,12 @@
   },
   "schema": "said.bible.layer.v1",
   "work": {
+    "additional_sources": [
+      {
+        "observed_date": "2026-12-28",
+        "url": "https://jp.finalfantasy.com/histories/"
+      }
+    ],
     "catalog_order": 209,
     "continuities": [
       "continuity:ff-woff"
@@ -49,6 +123,20 @@
         "title_en": "World of Final Fantasy Maxima",
         "work_status": "released",
         "year": 2018
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition:ff-world-of-final-fantasy:steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/552700/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "WORLD OF FINAL FANTASY (Steam 552700, Windows)"
       }
     ],
     "evidence": "source_backed",
@@ -91,6 +179,7 @@
     "text_en": "A separate crossover role-playing game.",
     "title_en": "World of Final Fantasy",
     "title_evidence": "source_backed",
+    "title_ja": "ワールド オブ ファイナルファンタジー",
     "work_status": "released",
     "year": 2016
   }

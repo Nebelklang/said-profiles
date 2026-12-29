@@ -1,0 +1,163 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "lang",
+          "paths": [
+            "config/base_brazilian_portuguese.lang",
+            "config/base_czech.lang",
+            "config/base_english.lang",
+            "config/base_french.lang",
+            "config/base_german.lang",
+            "config/base_hungarian.lang",
+            "config/base_italian.lang",
+            "config/base_polish.lang",
+            "config/base_russian.lang",
+            "config/base_spanish.lang"
+          ],
+          "role": "base"
+        },
+        {
+          "format": "lang",
+          "paths": [
+            "config/lang_main/brazilian_portuguese.lang",
+            "config/lang_main/czech.lang",
+            "config/lang_main/english.lang",
+            "config/lang_main/french.lang",
+            "config/lang_main/german.lang",
+            "config/lang_main/hungarian.lang",
+            "config/lang_main/italian.lang",
+            "config/lang_main/polish.lang",
+            "config/lang_main/russian.lang",
+            "config/lang_main/spanish.lang"
+          ],
+          "role": "main"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-239201",
+          "languages"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depots",
+        "depot-239202",
+        "depot-239201"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "aamfp.exe",
+      "config/lang_main/english.lang"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "239200"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/239200/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depots",
+        "url": "https://steamdb.info/app/239200/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "languages",
+        "url": "https://updates.frictionalgames.com/info"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-239201",
+        "url": "https://steamdb.info/depot/239201/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-239202",
+        "url": "https://steamdb.info/depot/239202/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "depot-239201"
+        ]
+      },
+      "id": "language-scope",
+      "summary": "Keep the original directory as part of the table identity. A language filename does not establish a full voice track, subtitle timing or in-game availability."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "depot-239201"
+      ]
+    },
+    "reason": "No validated writer or tested round trip for these assets. Inspect an isolated copy.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "amnesia-a-machine-for-pigs-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/239200/?l=english"
+    },
+    {
+      "id": "depots",
+      "url": "https://steamdb.info/app/239200/depots/"
+    },
+    {
+      "id": "languages",
+      "url": "https://updates.frictionalgames.com/info"
+    },
+    {
+      "id": "depot-239201",
+      "revision": "manifest-614456093341452015",
+      "url": "https://steamdb.info/depot/239201/"
+    },
+    {
+      "id": "depot-239202",
+      "revision": "manifest-3733787625631523480",
+      "url": "https://steamdb.info/depot/239202/"
+    }
+  ],
+  "title": {
+    "display_name": "Amnesia: A Machine for Pigs",
+    "game_id": "amnesia-a-machine-for-pigs",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

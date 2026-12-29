@@ -118,6 +118,121 @@
       "format": "ffxanim",
       "note": "The Creation Kit FaceFX compiler generates facial animation from the response's matching WAV and facial rig. Retail placement remains unresolved."
     },
+    "resources": {
+      "depot_samples": [
+        {
+          "depot": 1716742,
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sf_base"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Interface.ba2",
+            "Data/Starfield - Voices01.ba2",
+            "Data/Starfield - Voices02.ba2",
+            "Data/Starfield - VoicesPatch.ba2",
+            "Data/Starfield - WwiseSounds01.ba2",
+            "Data/Starfield - WwiseSounds02.ba2",
+            "Data/Starfield - WwiseSounds03.ba2",
+            "Data/Starfield - WwiseSounds04.ba2",
+            "Data/Starfield - WwiseSounds05.ba2",
+            "Data/Starfield - WwiseSoundsPatch.ba2",
+            "Data/Starfield - Localization.ba2",
+            "Data/Starfield.esm"
+          ]
+        },
+        {
+          "depot": 1716743,
+          "depot_label": "German",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sf_dde"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_de01.ba2",
+            "Data/Starfield - Voices_de02.ba2",
+            "Data/Starfield - Voices_de_Patch.ba2"
+          ]
+        },
+        {
+          "depot": 1716744,
+          "depot_label": "Japanese",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-1716744"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_ja01.ba2",
+            "Data/Starfield - Voices_ja02.ba2",
+            "Data/Starfield - Voices_ja_Patch.ba2"
+          ]
+        },
+        {
+          "depot": 1716745,
+          "depot_label": "French",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sf_dfr"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_fr01.ba2",
+            "Data/Starfield - Voices_fr02.ba2",
+            "Data/Starfield - Voices_fr_Patch.ba2"
+          ]
+        },
+        {
+          "depot": 1716746,
+          "depot_label": "Spanish - Latin America",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sf_dmx"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_es01.ba2",
+            "Data/Starfield - Voices_es02.ba2",
+            "Data/Starfield - Voices_es_Patch.ba2"
+          ]
+        },
+        {
+          "depot": 1716747,
+          "depot_label": "Spanish - Spain",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sf_des"
+            ]
+          },
+          "paths": [
+            "Data/Starfield - Voices_es01.ba2",
+            "Data/Starfield - Voices_es02.ba2",
+            "Data/Starfield - Voices_es_Patch.ba2"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "sf_base",
+          "sf_dde",
+          "depot-1716744",
+          "sf_dfr",
+          "sf_dmx",
+          "sf_des"
+        ]
+      },
+      "note": "Selected depot file names. Labels apply to depots only. Snapshots can differ in date and are not an installation manifest.",
+      "steam_app_id": 1716740
+    },
     "subtitles": {
       "authoring_field": "Response Text",
       "evidence": {
@@ -290,6 +405,11 @@
       },
       {
         "url": "https://starfield.creationkit.bethesda.net/Wwise_and_Audiokinetic_Setup"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-1716744",
+        "url": "https://steamdb.info/depot/1716744/"
       }
     ]
   },
@@ -328,7 +448,7 @@
     },
     "independent_text_voice": true,
     "locale_identifier_standard": "BCP 47",
-    "note": "The Latin American Spanish and Spain Spanish depots list the same voice BA2 paths and sizes. The publicly documented menu options and a distinct Latin American Spanish dub remain unresolved.",
+    "note": "The Spanish depot samples for Spain and Latin America list the same three paths under separate manifests. Do not infer different recordings, identical bytes or regional availability from these names.",
     "switching": "Set menu and text language in Steam. In-game Settings > Audio > Voice Language is available for supported language combinations with the necessary files installed.",
     "text": [
       "en-US",
@@ -370,7 +490,7 @@
     "strategy": "creation_kit_localized_plugin_and_owned_asset_archive"
   },
   "profile_id": "starfield-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "roundtrip_status": {
     "audio_voice": {
       "R0_byte_identical": {
@@ -394,6 +514,7 @@
   "source_references": [
     {
       "id": "sf_base",
+      "revision": "manifest-3130703038371677921",
       "url": "https://steamdb.info/depot/1716742/"
     },
     {
@@ -414,6 +535,7 @@
     },
     {
       "id": "sf_dde",
+      "revision": "manifest-7908035178130303133",
       "url": "https://steamdb.info/depot/1716743/"
     },
     {
@@ -422,14 +544,17 @@
     },
     {
       "id": "sf_des",
+      "revision": "manifest-1299082767590167920",
       "url": "https://steamdb.info/depot/1716747/"
     },
     {
       "id": "sf_dfr",
+      "revision": "manifest-8082676786766068854",
       "url": "https://steamdb.info/depot/1716745/"
     },
     {
       "id": "sf_dmx",
+      "revision": "manifest-8256719953704350900",
       "url": "https://steamdb.info/depot/1716746/"
     },
     {
@@ -455,6 +580,11 @@
     {
       "id": "sf_wwise",
       "url": "https://starfield.creationkit.bethesda.net/Wwise_and_Audiokinetic_Setup"
+    },
+    {
+      "id": "depot-1716744",
+      "revision": "manifest-7835038652843152485",
+      "url": "https://steamdb.info/depot/1716744/"
     }
   ],
   "title": {

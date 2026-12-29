@@ -1,0 +1,116 @@
+{
+  "assets": {
+    "subtitles": {
+      "coverage": {
+        "catalog_files": 34,
+        "complete_catalog_ids": [
+          "cs",
+          "en",
+          "fr"
+        ],
+        "distinct_event_keys": 172,
+        "empty_catalogs": 13,
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "catalogs",
+            "events",
+            "english"
+          ]
+        },
+        "matched_keys": 164,
+        "reference_keys": 168,
+        "scope": "Coverage counts literal entries for the 164 keys shared by the event file and the English subtitle catalog. Identical values count as populated. Empty files and fallback text do not."
+      },
+      "event_bindings": {
+        "binding": "Exact subtitle key per sound event. Preserve case, hyphens and underscores. Ignore None and keep unmatched references for review.",
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "events",
+            "english"
+          ]
+        },
+        "format": "RON",
+        "paths": [
+          "assets/voxygen/audio/sfx.ron"
+        ]
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "catalogs",
+          "policy",
+          "syntax",
+          "english"
+        ]
+      },
+      "format": "Fluent FTL",
+      "note": "The project accepts community translations. Files in the release document distribution only. Individual translation authorship is unverified.",
+      "path_patterns": [
+        "assets/voxygen/i18n/*/hud/subtitles.ftl"
+      ],
+      "scope": "Sound effect captions from the tagged source tree. No spoken dialogue, cue timing or in-game playback inferred."
+    }
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "release",
+        "catalogs"
+      ]
+    },
+    "reason": "Source catalog review only. Runtime replacement and packaging are untested.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "veloren-source",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "catalogs",
+      "url": "https://gitlab.com/veloren/veloren/-/tree/1d12f35edd6cdbfc1fb921c167cdd7beeeffe248/assets/voxygen/i18n"
+    },
+    {
+      "id": "english",
+      "url": "https://gitlab.com/veloren/veloren/-/blob/1d12f35edd6cdbfc1fb921c167cdd7beeeffe248/assets/voxygen/i18n/en/hud/subtitles.ftl"
+    },
+    {
+      "id": "events",
+      "url": "https://gitlab.com/veloren/veloren/-/blob/1d12f35edd6cdbfc1fb921c167cdd7beeeffe248/assets/voxygen/audio/sfx.ron"
+    },
+    {
+      "id": "policy",
+      "url": "https://book.veloren.net/contributors/translators/game-translation.html"
+    },
+    {
+      "id": "release",
+      "url": "https://gitlab.com/veloren/veloren/-/tags/v0.18.0"
+    },
+    {
+      "id": "syntax",
+      "url": "https://github.com/projectfluent/fluent/blob/master/spec/fluent.ebnf"
+    }
+  ],
+  "title": {
+    "display_name": "Veloren",
+    "distribution": "source",
+    "edition": "0.18.0 source distribution",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "release"
+      ]
+    },
+    "game_id": "veloren"
+  }
+}

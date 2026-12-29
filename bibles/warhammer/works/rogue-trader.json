@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "additional_sources": [
+        {
+          "url": "https://store.steampowered.com/app/2186680/?l=german"
+        }
+      ],
       "evidence": "source_backed",
       "evidence_surface": "store_language_table",
       "id": "audio-rogue-trader",
@@ -11,13 +16,54 @@
           "interface": true,
           "subtitles": true
         },
-        "ja": {
-          "full_audio": false
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ru": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "tr": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-CN": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
       "platform": "Steam",
+      "scope": {
+        "editions": [
+          "rogue-trader-steam"
+        ],
+        "works": [
+          "rogue-trader"
+        ]
+      },
       "source": {
-        "url": "https://store.steampowered.com/app/2186680/?l=german"
+        "observed_date": "2026-12-27",
+        "url": "https://store.steampowered.com/app/2186680/?l=english"
       },
       "status": "confirmed",
       "subject": {
@@ -452,7 +498,7 @@
       "continuity-rogue-trader",
       "line-rogue-trader"
     ],
-    "revision": 3,
+    "revision": 4,
     "scope_defaults": {
       "work": "rogue-trader"
     }
@@ -484,6 +530,19 @@
         },
         "status": "confirmed",
         "title_en": "Deluxe Edition"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "rogue-trader-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/2186680/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Warhammer 40,000: Rogue Trader (Steam, Windows)"
       }
     ],
     "evidence": "source_backed",

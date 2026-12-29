@@ -87,11 +87,12 @@
             "claim_type": "source_supported",
             "confidence": "documented_unverified",
             "source_refs": [
-              "sk_patch"
+              "sk_patch",
+              "depot-544861"
             ]
           },
           "paths": [
-            "Data/Skyrim - Voices_ja0.bsa"
+            "Data/skyrim - voices_ja0.bsa"
           ]
         },
         "pl-PL": {
@@ -131,6 +132,164 @@
         ]
       },
       "same_container_as": "audio_voice"
+    },
+    "resources": {
+      "depot_samples": [
+        {
+          "depot": 489831,
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sk_base"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Sounds.bsa",
+            "Data/Skyrim - Voices_en0.bsa"
+          ]
+        },
+        {
+          "depot": 489832,
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "SKY-CORE"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Interface.bsa",
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 489834,
+          "depot_label": "French",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sk_fr"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_fr0.bsa",
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 489835,
+          "depot_label": "Italian",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "sk_it"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_it0.bsa",
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 489836,
+          "depot_label": "German",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-489836"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_de0.bsa",
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 489837,
+          "depot_label": "Spanish - Spain",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-489837"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_es0.bsa",
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 489838,
+          "depot_label": "Russian",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-489838"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_ru0.bsa",
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 489839,
+          "depot_label": "Polish",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-489839"
+            ]
+          },
+          "paths": [
+            "Data/Skyrim - Voices_pl0.bsa",
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 544860,
+          "depot_label": "Traditional Chinese",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-544860"
+            ]
+          },
+          "paths": [
+            "Skyrim_Default.ini"
+          ]
+        },
+        {
+          "depot": 544861,
+          "depot_label": "Japanese",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-544861"
+            ]
+          },
+          "paths": [
+            "Data/skyrim - voices_ja0.bsa",
+            "Skyrim_Default.ini"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "sk_base",
+          "SKY-CORE",
+          "sk_fr",
+          "sk_it",
+          "depot-489836",
+          "depot-489837",
+          "depot-489838",
+          "depot-489839",
+          "depot-544860",
+          "depot-544861"
+        ]
+      },
+      "note": "Selected depot file names. Labels apply to depots only. Snapshots can differ in date and are not an installation manifest.",
+      "steam_app_id": 489830
     },
     "subtitles": {
       "addressing": "dialogue response to localized string ID",
@@ -346,6 +505,36 @@
       },
       {
         "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-489836",
+        "url": "https://steamdb.info/depot/489836/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-489837",
+        "url": "https://steamdb.info/depot/489837/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-489838",
+        "url": "https://steamdb.info/depot/489838/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-489839",
+        "url": "https://steamdb.info/depot/489839/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-544860",
+        "url": "https://steamdb.info/depot/544860/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-544861",
+        "url": "https://steamdb.info/depot/544861/"
       }
     ]
   },
@@ -373,6 +562,25 @@
         "CE-TEXT"
       ],
       "summary": "The Beyond Skyrim workflow reports keeping STRINGS members uncompressed inside BSA archives."
+    },
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "sk_base",
+          "SKY-CORE",
+          "sk_fr",
+          "sk_it",
+          "depot-489836",
+          "depot-489837",
+          "depot-489838",
+          "depot-489839",
+          "depot-544860",
+          "depot-544861"
+        ]
+      },
+      "id": "steam-depot-scope",
+      "summary": "The Japanese depot sample lists skyrim - voices_ja0.bsa in lower case. Keep the observed spelling. Shared base files do not establish Anniversary content ownership."
     }
   ],
   "language_switching": {
@@ -428,10 +636,11 @@
           "source_refs": [
             "sk_store",
             "sk_guide",
-            "sk_patch"
+            "sk_patch",
+            "depot-544860"
           ]
         },
-        "note": "The Steam store marks full audio. The locale depot is configuration-sized and a language manifest guide reports subtitles only. A dedicated Traditional Chinese dub is unsupported by the research evidence."
+        "note": "The Steam listing checked on 2026-12-28 marks interface and subtitles for Traditional Chinese. The sampled language depot contains a configuration file. A dedicated dub has not been verified."
       }
     }
   },
@@ -449,7 +658,7 @@
     "strategy": "separate_localized_plugin_and_asset_package"
   },
   "profile_id": "skyrim-special-edition-steam",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "roundtrip_status": {
     "audio_voice": {
       "R0_byte_identical": {
@@ -578,6 +787,7 @@
     },
     {
       "id": "SKY-CORE",
+      "revision": "manifest-5728778377666085157",
       "url": "https://steamdb.info/depot/489832/"
     },
     {
@@ -602,14 +812,17 @@
     },
     {
       "id": "sk_base",
+      "revision": "manifest-4940892828028256588",
       "url": "https://steamdb.info/depot/489831/"
     },
     {
       "id": "sk_core",
+      "revision": "manifest-5728778377666085157",
       "url": "https://steamdb.info/depot/489832/"
     },
     {
       "id": "sk_fr",
+      "revision": "manifest-3443400614252193371",
       "url": "https://steamdb.info/depot/489834/"
     },
     {
@@ -618,6 +831,7 @@
     },
     {
       "id": "sk_it",
+      "revision": "manifest-9152699258833967999",
       "url": "https://steamdb.info/depot/489835/"
     },
     {
@@ -643,6 +857,36 @@
     {
       "id": "xtranslator",
       "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+    },
+    {
+      "id": "depot-489836",
+      "revision": "manifest-2757270758137158257",
+      "url": "https://steamdb.info/depot/489836/"
+    },
+    {
+      "id": "depot-489837",
+      "revision": "manifest-1257737911412624232",
+      "url": "https://steamdb.info/depot/489837/"
+    },
+    {
+      "id": "depot-489838",
+      "revision": "manifest-6810738189465173322",
+      "url": "https://steamdb.info/depot/489838/"
+    },
+    {
+      "id": "depot-489839",
+      "revision": "manifest-2751807503705497425",
+      "url": "https://steamdb.info/depot/489839/"
+    },
+    {
+      "id": "depot-544860",
+      "revision": "manifest-8476536650815851202",
+      "url": "https://steamdb.info/depot/544860/"
+    },
+    {
+      "id": "depot-544861",
+      "revision": "manifest-3494476046078906882",
+      "url": "https://steamdb.info/depot/544861/"
     }
   ],
   "sources": [

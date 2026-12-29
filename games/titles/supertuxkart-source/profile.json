@@ -1,0 +1,180 @@
+{
+  "assets": {
+    "subtitles": {
+      "addressing": "scene/subtitles/subtitle with from, to and text attributes",
+      "coverage": {
+        "complete_catalog_ids": [
+          "ar",
+          "be",
+          "bg",
+          "br",
+          "bs",
+          "ca",
+          "cs",
+          "cy",
+          "da",
+          "de",
+          "el",
+          "eo",
+          "es",
+          "et",
+          "eu",
+          "fi",
+          "fil",
+          "fr",
+          "gd",
+          "gl",
+          "he",
+          "hu",
+          "id",
+          "it",
+          "ja",
+          "ko",
+          "krl",
+          "kw",
+          "la",
+          "lv",
+          "mk",
+          "ml",
+          "nb",
+          "nl",
+          "nn",
+          "pl",
+          "pt",
+          "pt_BR",
+          "ro",
+          "ru",
+          "rue",
+          "sk",
+          "sl",
+          "sr",
+          "sv",
+          "sw",
+          "szl",
+          "th",
+          "tr",
+          "tt",
+          "uk",
+          "zh_CN",
+          "zh_TW"
+        ],
+        "distinct_keys": 5,
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "template",
+            "catalogs",
+            "scene-debian"
+          ]
+        },
+        "main_catalogs": 68,
+        "scope": "Nonempty non-fuzzy matches for all five subtitle keys. IDs follow catalog filenames."
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "scene-debian",
+          "reader",
+          "template"
+        ]
+      },
+      "format": "XML",
+      "path_scope": "asset_root",
+      "paths": [
+        "tracks/introcutscene2/scene.xml"
+      ],
+      "scope": "Intro cutscene 2. The upstream 1.5 template identifies the scene. The XML timing sample comes from Debian 1.5-3.",
+      "timing": {
+        "condition": "from <= 25 * scene_seconds - 1 < to",
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "clock",
+            "frame-fields",
+            "reader"
+          ]
+        },
+        "frames_per_second": 25,
+        "unit": "frames"
+      },
+      "translation_catalogs": {
+        "binding": "Exact singular msgid without context. The stk-assets and supertuxkart-assets source comments refer to the same scene.",
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "catalogs",
+            "template",
+            "translation-policy",
+            "reader"
+          ]
+        },
+        "format": "GNU gettext POT and PO",
+        "note": "The project integrates translation contributions through Transifex. Completeness here is limited to five scene keys.",
+        "path_patterns": [
+          "data/po/*.po"
+        ],
+        "paths": [
+          "data/po/supertuxkart.pot"
+        ]
+      }
+    }
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "profile_id": "supertuxkart-source",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "catalogs",
+      "url": "https://github.com/supertuxkart/stk-code/tree/1fb491f507216c5d181ccd85f29ff08eca003827/data/po"
+    },
+    {
+      "id": "clock",
+      "url": "https://github.com/supertuxkart/stk-code/blob/1fb491f507216c5d181ccd85f29ff08eca003827/src/modes/cutscene_world.cpp#L264-L276"
+    },
+    {
+      "id": "frame-fields",
+      "url": "https://github.com/supertuxkart/stk-code/blob/1fb491f507216c5d181ccd85f29ff08eca003827/src/tracks/track.hpp#L90-L101"
+    },
+    {
+      "id": "reader",
+      "url": "https://github.com/supertuxkart/stk-code/blob/1fb491f507216c5d181ccd85f29ff08eca003827/src/tracks/track.cpp#L2371-L2385"
+    },
+    {
+      "id": "release",
+      "url": "https://github.com/supertuxkart/stk-code/releases/tag/1.5"
+    },
+    {
+      "id": "scene-debian",
+      "url": "https://sources.debian.org/data/main/s/supertuxkart/1.5-3/data/tracks/introcutscene2/scene.xml"
+    },
+    {
+      "id": "template",
+      "url": "https://github.com/supertuxkart/stk-code/blob/1fb491f507216c5d181ccd85f29ff08eca003827/data/po/supertuxkart.pot#L2641-L2670"
+    },
+    {
+      "id": "translation-policy",
+      "url": "https://supertuxkart.net/Translating_STK"
+    }
+  ],
+  "title": {
+    "display_name": "SuperTuxKart",
+    "distribution": "source",
+    "edition": "1.5 source distribution",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "release"
+      ]
+    },
+    "game_id": "supertuxkart"
+  }
+}

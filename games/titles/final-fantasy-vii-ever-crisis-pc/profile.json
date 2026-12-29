@@ -1,0 +1,180 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "acb",
+          "paths": [
+            "FF7EC_Data/StreamingAssets/Audio/BGM/bgm_cb01_001.acb",
+            "FF7EC_Data/StreamingAssets/Audio/BGM/bgm_ff7_001.acb",
+            "FF7EC_Data/StreamingAssets/Audio/SE/se_ui_collabo.acb",
+            "FF7EC_Data/StreamingAssets/Audio/SE/se_ui_title.acb"
+          ],
+          "scope": "Background music and UI sound effect filenames only."
+        },
+        {
+          "format": "awb",
+          "paths": [
+            "FF7EC_Data/StreamingAssets/Audio/BGM/bgm_cb01_001.awb",
+            "FF7EC_Data/StreamingAssets/Audio/BGM/bgm_ff7_001.awb"
+          ],
+          "scope": "Matching basename observed only for the two BGM entries in this sample."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-2484111",
+          "depot-2484112",
+          "platform"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depots",
+        "depot-2484111",
+        "depot-2484112"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FF7EC.exe",
+      "FF7EC_Data/StreamingAssets/Audio/SE/se_ui_title.acb"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "2484110"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/2484110/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depots",
+        "url": "https://steamdb.info/app/2484110/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-2484111",
+        "url": "https://steamdb.info/depot/2484111/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-2484112",
+        "url": "https://steamdb.info/depot/2484112/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "engine",
+        "url": "https://unity.com/awards/2024"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "platform",
+        "url": "https://steamdb.info/app/2484110/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "release",
+        "url": "https://www.square-enix-games.com/de_DE/home/final-fantasy-vii-ever-crisis-available-now-steam"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-2484111",
+          "depot-2484112"
+        ]
+      },
+      "id": "bootstrap",
+      "summary": "These files appear in both depot samples. They establish neither a region nor any dialogue, subtitle or voice content downloaded later."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "depots"
+      ]
+    },
+    "reason": "File inventory only. No package writer, deployment or game round trip has been verified.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "final-fantasy-vii-ever-crisis-pc",
+  "profile_version": "0.1.0",
+  "resource_files": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depot-2484111",
+        "depot-2484112"
+      ]
+    },
+    "paths": [
+      "FF7EC.exe"
+    ]
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/2484110/"
+    },
+    {
+      "id": "depots",
+      "url": "https://steamdb.info/app/2484110/depots/"
+    },
+    {
+      "id": "depot-2484111",
+      "revision": "manifest-5320540184347415070",
+      "url": "https://steamdb.info/depot/2484111/"
+    },
+    {
+      "id": "depot-2484112",
+      "revision": "manifest-814888750027353052",
+      "url": "https://steamdb.info/depot/2484112/"
+    },
+    {
+      "id": "engine",
+      "url": "https://unity.com/awards/2024"
+    },
+    {
+      "id": "platform",
+      "url": "https://steamdb.info/app/2484110/"
+    },
+    {
+      "id": "release",
+      "url": "https://www.square-enix-games.com/de_DE/home/final-fantasy-vii-ever-crisis-available-now-steam"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy VII Ever Crisis",
+    "game_id": "final-fantasy-vii-ever-crisis",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

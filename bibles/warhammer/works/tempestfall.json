@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "additional_sources": [
+        {
+          "url": "https://store.steampowered.com/app/1337100/?l=german"
+        }
+      ],
       "evidence": "source_backed",
       "evidence_surface": "store_language_table",
       "id": "audio-tempestfall",
@@ -11,13 +16,59 @@
           "interface": true,
           "subtitles": true
         },
-        "ja": {
-          "full_audio": false
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ru": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-CN": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
       "platform": "Steam",
+      "scope": {
+        "editions": [
+          "tempestfall-steam"
+        ],
+        "works": [
+          "tempestfall"
+        ]
+      },
       "source": {
-        "url": "https://store.steampowered.com/app/1337100/?l=german"
+        "observed_date": "2026-12-27",
+        "url": "https://store.steampowered.com/app/1337100/?l=english"
       },
       "status": "confirmed",
       "subject": {
@@ -68,7 +119,7 @@
       "continuity-mortal-realms",
       "line-age-of-sigmar-games"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "work": "tempestfall"
     }
@@ -90,6 +141,19 @@
         "status": "confirmed",
         "title_en": "Quest Edition",
         "year": 2022
+      },
+      {
+        "evidence": "source_backed",
+        "id": "tempestfall-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/1337100/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Warhammer Age of Sigmar: Tempestfall (Steam, Windows)"
       }
     ],
     "evidence": "source_backed",

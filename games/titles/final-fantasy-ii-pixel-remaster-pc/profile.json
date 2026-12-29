@@ -1,4 +1,34 @@
 {
+  "assets": {
+    "text": {
+      "addressables": {
+        "catalog": "FINAL FANTASY II_Data/StreamingAssets/aa/catalog.json",
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "pr2-depot"
+          ]
+        },
+        "settings": "FINAL FANTASY II_Data/StreamingAssets/aa/settings.json"
+      },
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "pr2-depot"
+            ]
+          },
+          "format": "unity-assetbundle",
+          "paths": [
+            "FINAL FANTASY II_Data/StreamingAssets/aa/StandaloneWindows64/common_message_assets_all_cb1c9acba2453793cf9ae60e96c78153.bundle",
+            "FINAL FANTASY II_Data/StreamingAssets/aa/StandaloneWindows64/message_assets_all_f667a741a7d4ad56865a50b7513323db.bundle"
+          ],
+          "scope": "Message bundle filenames in this depot snapshot. Internal entries and translation coverage require separate inspection."
+        }
+      ]
+    }
+  },
   "build_identity": {
     "evidence": {
       "confidence": "documented_unverified",
@@ -9,7 +39,8 @@
     },
     "fingerprint_schema": "said.game.build-identity.v1",
     "required_relative_paths": [
-      "FINAL FANTASY II_Data/StreamingAssets/aa/StandaloneWindows64/"
+      "FINAL FANTASY II.exe",
+      "FINAL FANTASY II_Data/StreamingAssets/aa/catalog.json"
     ],
     "version_markers": [
       {
@@ -42,7 +73,7 @@
   ],
   "kind": "title",
   "profile_id": "final-fantasy-ii-pixel-remaster-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "schema": "said.game.profile.v1",
   "shared_findings": [
     "ff-pixel-remaster-steam"
@@ -50,6 +81,7 @@
   "source_references": [
     {
       "id": "pr2-depot",
+      "revision": "manifest-8860911887013610828",
       "url": "https://steamdb.info/depot/1173781/"
     },
     {

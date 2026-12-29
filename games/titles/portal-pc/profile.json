@@ -126,6 +126,58 @@
           "portal-tool"
         ]
       },
+      "file_inventory": {
+        "additional_text_files": [
+          "portal/resource/portal_closecaption_tchinese.txt"
+        ],
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "portal-base"
+          ]
+        },
+        "extensions": [
+          "dat",
+          "txt"
+        ],
+        "note": "Only the portal folder is title-specific. The extra Traditional Chinese text filename has no matching compiled stem in this listing. The korean and koreana suffixes coexist. File listings do not establish language coverage or playback.",
+        "scope": "Portal and shared Half-Life 2 resource folders in depot 401.",
+        "shared_filename_suffixes": [
+          "brazilian",
+          "bulgarian",
+          "czech",
+          "danish",
+          "dutch",
+          "english",
+          "finnish",
+          "french",
+          "german",
+          "greek",
+          "hungarian",
+          "italian",
+          "japanese",
+          "korean",
+          "koreana",
+          "latam",
+          "norwegian",
+          "polish",
+          "portuguese",
+          "romanian",
+          "russian",
+          "schinese",
+          "spanish",
+          "swedish",
+          "tchinese",
+          "thai",
+          "turkish",
+          "ukrainian"
+        ],
+        "stems": [
+          "portal/resource/closecaption",
+          "hl2/resource/closecaption"
+        ]
+      },
       "language_path_template": "portal/resource/closecaption_<steam_language>.{txt,dat}"
     },
     "text": {
@@ -329,7 +381,7 @@
     "strategy": "isolated_source_mod_with_portal_content_mounted"
   },
   "profile_id": "portal-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "roundtrip_status": {
     "audio_voice": {
       "R0_byte_identical": {
@@ -398,6 +450,7 @@
     },
     {
       "id": "portal-base",
+      "revision": "manifest-3169084482272098670",
       "url": "https://steamdb.info/depot/401/"
     },
     {

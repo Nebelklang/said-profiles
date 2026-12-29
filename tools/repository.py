@@ -175,7 +175,12 @@ def check_patterns(path, text, patterns, allowed=None):
 
 def reviewed_scopes(data, patterns, allowed):
     """Project existing source approvals onto the exact reviewed catalog only."""
-    if not allowed or not patterns or digest(data) not in {
+    if not allowed or not patterns:
+        return allowed
+    current = digest(data)
+    with_franchises = "8c2d2b03e9776b7b99564cfe23c5a401fdb2fa09e919de00cf638b50c51c2021"
+    if current not in {
+            with_franchises,
             "ddf6f3fd96bdf4784dd97388d15b1912ea2cc667519e37471dbaffe7d9946bcc",
             "28183747f06fd569d0eb030218ae874c1d162ca515237367c99d50f4bde2e920",
             "dd3dde1d8261bd383f71eee7b7696d0b10600cb2d06c5e4ce7a37515c4e00d4f",
@@ -192,10 +197,15 @@ def reviewed_scopes(data, patterns, allowed):
                 for work in [row.get("work", {})]
                 for key, title in [("title", work.get("title")), *work.get("editions", {}).items()]
                 if title and match.search(title.casefold())]
+        if current == with_franchises:
+            hits.extend((f"bibles/{key}/franchise.json", "franchise", title)
+                        for key, title in catalog["bible_franchises"].items()
+                        if match.search(title.casefold()))
         signature = hashlib.sha256(json.dumps(hits, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
         if signature not in {
             "8c703af42f66d63a3350f8d69ab8f25671b43327d825f83d9f1e274658fef092",
             "20a94e9fe28105145b8715f217c13f6960a13e4791223bfae20420fb92cd0f84",
+            "0980aee85df12fc56f51025ab729c1d9346ad94d7756238e6dbd6b6af530937e",
         } or not all(any(scope_matches(path, scope) for scope in scopes) for path, _, _ in hits):
             continue
         # Reject any extra match, including keys and non-title metadata.
@@ -335,13 +345,17 @@ def original_language_roles(work):
     return roles
 
 
+def _search_titles(record):
+    keys = ("title_en", "title", "title_original", "title_ja", "title_ko", "title_zh", "title_de")
+    return [value for key in keys if isinstance(value := record.get(key), str) and value.strip()]
+
+
 def work_search_record(work, roles):
-    title = next((value for value in (work.get("title_en"), work.get("title"))
-                  if isinstance(value, str) and value.strip()), None)
+    names = _search_titles(work)
+    title = names[0] if names else None
     medium = work.get("medium")
     if not all(isinstance(value, str) and value.strip() for value in (title, medium)):
         return None
-    names = [work.get(key) for key in ("title", "title_de", "title_ja", "title_ko", "title_zh", "title_original")]
     if isinstance(work.get("aliases"), list):
         names.extend(work["aliases"])
     editions = {}
@@ -350,8 +364,8 @@ def work_search_record(work, roles):
         if isinstance(edition, str):
             editions[edition.removeprefix("edition:")] = edition.removeprefix("edition:")
         elif isinstance(edition, dict) and isinstance(edition.get("id"), str):
-            label = edition.get("title_en")
-            editions[edition["id"]] = label if isinstance(label, str) and label.strip() else edition["id"]
+            labels = _search_titles(edition)
+            editions[edition["id"]] = labels[0] if labels else edition["id"]
     row = {"title": title, "medium": medium}
     aliases = sorted({value for value in names if isinstance(value, str) and value.strip() and value != title})
     if aliases:
@@ -598,6 +612,32 @@ def game_dependencies(profiles):
     graph_check(profiles)
 
 
+def franchise_title(obj, franchise):
+    """Use a unique, confirmed legacy label only when the root title is absent."""
+    metadata = obj.get("franchise")
+    title = metadata.get("title_en") if isinstance(metadata, dict) else None
+    if isinstance(title, str) and title.strip():
+        return title
+    labels = set()
+    for entry in [obj["layer"], *obj.get("entries", [])]:
+        if (entry.get("status") != "confirmed" or entry.get("evidence") != "source_backed"
+                or not has_source(entry.get("source"))):
+            continue
+        if entry is obj["layer"]:
+            if entry.get("scope_defaults", {}).get("franchise") != franchise:
+                continue
+            subject = entry
+        else:
+            subject = entry.get("subject")
+            if (entry.get("kind") != "franchise" or not isinstance(subject, dict)
+                    or subject.get("type") != "franchise" or subject.get("id") != franchise):
+                continue
+        label = subject.get("label_en")
+        if isinstance(label, str) and label.strip():
+            labels.add(label.strip())
+    return next(iter(labels)) if len(labels) == 1 else None
+
+
 def make_catalog(files, patterns, allowed=None):
     from dubmod import EXAMPLES, validate_dubmod
 
@@ -654,9 +694,8 @@ def make_catalog(files, patterns, allowed=None):
                 if path == f"bibles/{franchise}/franchise.json":
                     require(obj["layer"]["level"] == "franchise", "invalid Bible franchise root")
                     layers.add(franchise)
-                    metadata = obj.get("franchise")
-                    display = metadata.get("title_en") if isinstance(metadata, dict) else None
-                    if isinstance(display, str) and display.strip():
+                    display = franchise_title(obj, franchise)
+                    if display:
                         bible_franchises[franchise] = display
                 add(path, identifier, kind, version, parents)
                 if len(parts) == 4 and parts[2] == "works" and isinstance(obj.get("work"), dict):

@@ -43,10 +43,52 @@
         "source_refs": []
       }
     },
+    "resources": {
+      "containers": [
+        {
+          "format": "assets",
+          "paths": [
+            "disco_Data/resources.assets"
+          ]
+        },
+        {
+          "format": "ress",
+          "paths": [
+            "disco_Data/resources.assets.resS"
+          ]
+        },
+        {
+          "format": "resource",
+          "paths": [
+            "disco_Data/resources.resource"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "depot_id": "632471",
+        "manifest_date_utc": "2026-06-30",
+        "manifest_id": "2478170878173920370",
+        "source": "de_depot"
+      },
+      "scope": "Selected depot paths. Files ending in .resS or .resource accompany serialized assets. Media type, localization roles and game compatibility unverified."
+    },
     "subtitles": {
       "containers": [
         {
-          "format": "Dialogue database (bundle location reported)"
+          "archive_format": "bundle",
+          "evidence": {
+            "confidence": "community_reported",
+            "source_refs": [
+              "de_depot",
+              "de-dialogue-location"
+            ]
+          },
+          "format": "Dialogue database (bundle location reported)",
+          "paths": [
+            "disco_Data/StreamingAssets/aa/StandaloneWindows64/dialoguebundle_assets_all_3472cb598f88f38eef12cdb3aa5fdc80.bundle"
+          ],
+          "scope": "The depot lists this file. The dialogue database association is community-reported. No subtitle timing, locale coverage or reader verified."
         }
       ],
       "evidence": {
@@ -156,6 +198,9 @@
       },
       {
         "url": "https://store.steampowered.com/app/632470/?l=english"
+      },
+      {
+        "url": "https://github.com/prekladyher/disco-preklad"
       }
     ],
     "verification_scope": {
@@ -327,6 +372,10 @@
     {
       "id": "store_632470",
       "url": "https://store.steampowered.com/app/632470/?l=english"
+    },
+    {
+      "id": "de-dialogue-location",
+      "url": "https://github.com/prekladyher/disco-preklad"
     }
   ],
   "title": {

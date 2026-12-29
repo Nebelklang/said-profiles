@@ -130,17 +130,143 @@
           "text": {
             "containers": [
               {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-en",
+                    "ff7-makou"
+                  ]
+                },
                 "format": "lgp",
+                "locale": "en",
                 "paths": [
                   "data/field/flevel.lgp"
                 ],
-                "scope": "English depot field text"
+                "scope": "field archive"
+              },
+              {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-en",
+                    "ff7-touph"
+                  ]
+                },
+                "format": "ff7 binary text tables",
+                "locale": "en",
+                "paths": [
+                  "data/lang-en/battle/scene.bin",
+                  "data/lang-en/kernel/KERNEL.BIN",
+                  "data/lang-en/kernel/kernel2.bin"
+                ],
+                "scope": "battle and menu resources"
+              },
+              {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-fr",
+                    "ff7-makou"
+                  ]
+                },
+                "format": "lgp",
+                "locale": "fr",
+                "paths": [
+                  "data/field/fflevel.lgp"
+                ],
+                "scope": "field archive"
+              },
+              {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-fr",
+                    "ff7-touph"
+                  ]
+                },
+                "format": "ff7 binary text tables",
+                "locale": "fr",
+                "paths": [
+                  "data/lang-fr/battle/scene.bin",
+                  "data/lang-fr/kernel/KERNEL.BIN",
+                  "data/lang-fr/kernel/kernel2.bin"
+                ],
+                "scope": "battle and menu resources"
+              },
+              {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-de",
+                    "ff7-makou"
+                  ]
+                },
+                "format": "lgp",
+                "locale": "de",
+                "paths": [
+                  "data/field/gflevel.lgp"
+                ],
+                "scope": "field archive"
+              },
+              {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-de",
+                    "ff7-touph"
+                  ]
+                },
+                "format": "ff7 binary text tables",
+                "locale": "de",
+                "paths": [
+                  "data/lang-de/battle/scene.bin",
+                  "data/lang-de/kernel/KERNEL.BIN",
+                  "data/lang-de/kernel/KERNEL2.bin"
+                ],
+                "scope": "battle and menu resources"
+              },
+              {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-es",
+                    "ff7-makou"
+                  ]
+                },
+                "format": "lgp",
+                "locale": "es-ES",
+                "paths": [
+                  "data/field/sflevel.lgp"
+                ],
+                "scope": "field archive"
+              },
+              {
+                "evidence": {
+                  "confidence": "documented_unverified",
+                  "sources": [
+                    "ff7-es",
+                    "ff7-touph"
+                  ]
+                },
+                "format": "ff7 binary text tables",
+                "locale": "es-ES",
+                "paths": [
+                  "data/lang-es/battle/scene.bin",
+                  "data/lang-es/kernel/KERNEL.BIN",
+                  "data/lang-es/kernel/KERNEL2.bin"
+                ],
+                "scope": "battle and menu resources"
               }
             ],
             "evidence": {
+              "confidence": "documented_unverified",
               "sources": [
                 "ff7-en",
-                "ff7-touph"
+                "ff7-fr",
+                "ff7-de",
+                "ff7-es",
+                "ff7-touph",
+                "ff7-makou"
               ]
             }
           },
@@ -171,12 +297,16 @@
           },
           "fingerprint_schema": "said.game.build-identity.v1",
           "locale_depot_refs": {
-            "en": 39143
+            "de": 39145,
+            "en": 39143,
+            "es-ES": 39146,
+            "fr": 39144
           },
           "negative_guards": [
             "steam-app-id:3837340"
           ],
           "required_relative_paths": [
+            "FF7_Launcher.exe",
             "data/movies/moviecam.lgp"
           ],
           "version_markers": [
@@ -296,6 +426,21 @@
         "confidence": "documented_unverified",
         "ref": "ffnx-video",
         "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/mods/video_encoding_guide.md"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-fr",
+        "url": "https://steamdb.info/depot/39144/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-de",
+        "url": "https://steamdb.info/depot/39145/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7-es",
+        "url": "https://steamdb.info/depot/39146/"
       }
     ]
   },
@@ -326,7 +471,7 @@
     "voice": []
   },
   "profile_id": "final-fantasy-vii-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "schema": "said.game.profile.v1",
   "source_references": [
     {
@@ -335,6 +480,7 @@
     },
     {
       "id": "ff7-base",
+      "revision": "manifest-208551466200385657",
       "url": "https://steamdb.info/depot/39142/"
     },
     {
@@ -351,6 +497,7 @@
     },
     {
       "id": "ff7-en",
+      "revision": "manifest-1726957378011170066",
       "url": "https://steamdb.info/depot/39143/"
     },
     {
@@ -384,6 +531,21 @@
     {
       "id": "ffnx-video",
       "url": "https://github.com/julianxhokaxhiu/FFNx/blob/master/docs/mods/video_encoding_guide.md"
+    },
+    {
+      "id": "ff7-fr",
+      "revision": "manifest-6574848179124542893",
+      "url": "https://steamdb.info/depot/39144/"
+    },
+    {
+      "id": "ff7-de",
+      "revision": "manifest-9099229143834763732",
+      "url": "https://steamdb.info/depot/39145/"
+    },
+    {
+      "id": "ff7-es",
+      "revision": "manifest-7654531756823292283",
+      "url": "https://steamdb.info/depot/39146/"
     }
   ],
   "title": {

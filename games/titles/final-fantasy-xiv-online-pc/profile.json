@@ -1,0 +1,232 @@
+{
+  "assets": {
+    "resources": {
+      "archive_members": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "layout",
+            "sheet-layout"
+          ]
+        },
+        "examples": [
+          "exd/root.exl",
+          "exd/achievement.exh",
+          "exd/item_0_en.exd",
+          "exd/item_10000_ja.exd",
+          "exd/mount_0_fr.exd",
+          "exd/quest_65536_de.exd"
+        ],
+        "formats": [
+          "exl",
+          "exh",
+          "exd"
+        ],
+        "scope": "Virtual paths. Consult the sheet header for page start IDs and language availability. Unlocalized pages omit the language suffix."
+      },
+      "containers": [
+        {
+          "format": "sqpack",
+          "index_paths": [
+            "game/sqpack/ffxiv/0a0000.win32.index",
+            "game/sqpack/ffxiv/0a0000.win32.index2"
+          ],
+          "index_requirement": "any_one",
+          "paths": [
+            "game/sqpack/ffxiv/0a0000.win32.dat0"
+          ],
+          "scope": "Example Excel category from a populated client. The shared Steam depot alone does not provide these files."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "layout",
+          "depot-39211"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depot-39211",
+        "layout"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "game/ffxivgame.ver",
+      "game/sqpack/ffxiv/0a0000.win32.dat0"
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "online-app",
+              "depot-39211"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": "39210"
+            },
+            {
+              "source": "steam-depot-id",
+              "value": "39211"
+            }
+          ]
+        }
+      },
+      "id": "steam-online"
+    },
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "trial-app",
+              "depot-39211"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": "312060"
+            },
+            {
+              "source": "steam-depot-id",
+              "value": "39211"
+            }
+          ]
+        }
+      },
+      "id": "steam-trial"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "listing",
+        "url": "https://steamdb.info/app/39210/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "online-app",
+        "url": "https://steamdb.info/app/39210/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "trial-app",
+        "url": "https://steamdb.info/app/312060/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-39211",
+        "url": "https://steamdb.info/depot/39211/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "layout",
+        "url": "https://lumina.xiv.dev/docs/guides/basic-usage.html"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "sheet-layout",
+        "url": "https://xiv.dev/game-data/file-formats/excel"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "online-app",
+          "trial-app",
+          "depot-39211"
+        ]
+      },
+      "id": "edition-scope",
+      "summary": "The trial shares the launcher depot. Its version file alone cannot establish client data, edition or subscription status."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "listing"
+      ]
+    },
+    "reason": "Online game. Limit inspection to offline copies. No client changes, repacking or game validation.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "final-fantasy-xiv-online-pc",
+  "profile_version": "0.1.0",
+  "resource_files": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depot-39211"
+      ]
+    },
+    "paths": [
+      "boot/ffxivboot.ver",
+      "boot/ffxivboot64.exe",
+      "boot/ffxivlauncher64.exe",
+      "game/ffxivgame.ver"
+    ]
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "listing",
+      "url": "https://steamdb.info/app/39210/"
+    },
+    {
+      "id": "online-app",
+      "url": "https://steamdb.info/app/39210/depots/"
+    },
+    {
+      "id": "trial-app",
+      "url": "https://steamdb.info/app/312060/depots/"
+    },
+    {
+      "id": "depot-39211",
+      "revision": "manifest-8665979780740027235",
+      "url": "https://steamdb.info/depot/39211/"
+    },
+    {
+      "id": "layout",
+      "url": "https://lumina.xiv.dev/docs/guides/basic-usage.html"
+    },
+    {
+      "id": "sheet-layout",
+      "url": "https://xiv.dev/game-data/file-formats/excel"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy XIV Online",
+    "game_id": "final-fantasy-xiv-online",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

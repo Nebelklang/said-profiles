@@ -1,0 +1,165 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-1142712"
+            ]
+          },
+          "format": "Total War PackFile",
+          "paths": [
+            "data/audio_cn.pack",
+            "data/audio_cn_bnk.pack",
+            "data/audio_en.pack",
+            "data/audio_en_bnk.pack",
+            "data/audio_fr.pack",
+            "data/audio_fr_bnk.pack",
+            "data/audio_ge.pack",
+            "data/audio_ge_bnk.pack",
+            "data/audio_it.pack",
+            "data/audio_it_bnk.pack",
+            "data/audio_pl.pack",
+            "data/audio_pl_bnk.pack",
+            "data/audio_ru.pack",
+            "data/audio_ru_bnk.pack",
+            "data/audio_sp.pack",
+            "data/audio_sp_bnk.pack"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pack-format"
+        ]
+      },
+      "scope": "Selected audio archive paths. Contents, language coverage and playback remain unverified."
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-1142712"
+            ]
+          },
+          "format": "Total War PackFile",
+          "paths": [
+            "data/local_br.pack",
+            "data/local_cn.pack",
+            "data/local_cz.pack",
+            "data/local_en.pack",
+            "data/local_fr.pack",
+            "data/local_ge.pack",
+            "data/local_it.pack",
+            "data/local_kr.pack",
+            "data/local_pl.pack",
+            "data/local_ru.pack",
+            "data/local_sp.pack",
+            "data/local_tr.pack",
+            "data/local_zh.pack"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pack-format"
+        ]
+      },
+      "scope": "Depot paths only. Inner tables and subtitle coverage have not been verified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-1142711",
+        "depot-1142712"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Warhammer3.exe",
+      "data/data.pack"
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "mod_injection": {
+    "local_mods": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mod-layout",
+          "pack-format"
+        ]
+      },
+      "format": "Total War PackFile",
+      "note": "Windows Steam layout from the community tool. Load order and game acceptance are untested.",
+      "path_scope": "install_root",
+      "paths": [
+        "data"
+      ]
+    }
+  },
+  "profile_id": "total-war-warhammer-3-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mod-layout",
+      "url": "https://docs.rs/rpfm_lib/latest/src/rpfm_lib/games/supported_games.rs.html#816-819"
+    },
+    {
+      "id": "pack-format",
+      "url": "https://docs.rs/rpfm_lib/latest/rpfm_lib/files/pack/index.html"
+    },
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/1142710/?l=english"
+    },
+    {
+      "id": "depot-1142711",
+      "revision": "manifest-3243366910473470031",
+      "url": "https://steamdb.info/depot/1142711/"
+    },
+    {
+      "id": "depot-1142712",
+      "revision": "manifest-6560169600154517347",
+      "url": "https://steamdb.info/depot/1142712/"
+    }
+  ],
+  "title": {
+    "display_name": "Total War: WARHAMMER III",
+    "edition": "Steam Windows",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "total-war-warhammer-3",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "steam_app_id": 1142710,
+    "stores": [
+      "steam"
+    ]
+  }
+}

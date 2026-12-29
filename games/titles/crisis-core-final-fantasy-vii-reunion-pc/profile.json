@@ -1,0 +1,182 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "ucas",
+          "index_format": "utoc",
+          "index_paths": [
+            "CCFF7R/Content/Paks/global.utoc",
+            "CCFF7R/Content/Paks/pakchunk0-WindowsNoEditor.utoc",
+            "CCFF7R/Content/Paks/pakchunk1-WindowsNoEditor.utoc",
+            "CCFF7R/Content/Paks/pakchunk2-WindowsNoEditor.utoc",
+            "CCFF7R/Content/Paks/pakchunk3-WindowsNoEditor.utoc",
+            "CCFF7R/Content/Paks/pakchunk5-WindowsNoEditor.utoc",
+            "CCFF7R/Content/Paks/pakchunk6-WindowsNoEditor.utoc",
+            "CCFF7R/Content/Paks/pakchunk7-WindowsNoEditor.utoc",
+            "CCFF7R/Content/Paks/pakchunk8-WindowsNoEditor.utoc"
+          ],
+          "paths": [
+            "CCFF7R/Content/Paks/global.ucas",
+            "CCFF7R/Content/Paks/pakchunk0-WindowsNoEditor.ucas",
+            "CCFF7R/Content/Paks/pakchunk1-WindowsNoEditor.ucas",
+            "CCFF7R/Content/Paks/pakchunk2-WindowsNoEditor.ucas",
+            "CCFF7R/Content/Paks/pakchunk3-WindowsNoEditor.ucas",
+            "CCFF7R/Content/Paks/pakchunk5-WindowsNoEditor.ucas",
+            "CCFF7R/Content/Paks/pakchunk6-WindowsNoEditor.ucas",
+            "CCFF7R/Content/Paks/pakchunk7-WindowsNoEditor.ucas",
+            "CCFF7R/Content/Paks/pakchunk8-WindowsNoEditor.ucas"
+          ],
+          "scope": "Pair by the full path stem within one depot version."
+        },
+        {
+          "format": "pak",
+          "paths": [
+            "CCFF7R/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+            "CCFF7R/Content/Paks/pakchunk1-WindowsNoEditor.pak",
+            "CCFF7R/Content/Paks/pakchunk2-WindowsNoEditor.pak",
+            "CCFF7R/Content/Paks/pakchunk3-WindowsNoEditor.pak",
+            "CCFF7R/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+            "CCFF7R/Content/Paks/pakchunk6-WindowsNoEditor.pak",
+            "CCFF7R/Content/Paks/pakchunk7-WindowsNoEditor.pak",
+            "CCFF7R/Content/Paks/pakchunk8-WindowsNoEditor.pak"
+          ],
+          "scope": "Sidecar filenames. Presence does not establish access to package contents."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-1608071",
+          "engine",
+          "layout"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depots",
+        "depot-1608071"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "CCFF7R.exe",
+      "CCFF7R/Content/Paks/global.utoc"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1608070"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1608070/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depots",
+        "url": "https://steamdb.info/app/1608070/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-1608071",
+        "url": "https://steamdb.info/depot/1608071/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "engine",
+        "url": "https://docswell.com/s/EpicGamesJapan/5W1V9P-UE_UF23T_TOSE"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "layout",
+        "url": "https://dev.epicgames.com/documentation/unreal-engine/zen-loader-in-unreal-engine?application_version=5.9"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:unreal-4"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-1608071"
+        ]
+      },
+      "id": "sidecars",
+      "summary": "Numbered chunks have gaps. Treat optional and ordinary stems as separate resources. No package contents have been inspected."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "depots"
+      ]
+    },
+    "reason": "File inventory only. No package writer, deployment or game round trip has been verified.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "crisis-core-final-fantasy-vii-reunion-pc",
+  "profile_version": "0.1.0",
+  "resource_files": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depot-1608071"
+      ]
+    },
+    "paths": [
+      "CCFF7R.exe",
+      "CCFF7R/Binaries/Win64/CCFF7R-Win64-Shipping.exe"
+    ]
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/1608070/"
+    },
+    {
+      "id": "depots",
+      "url": "https://steamdb.info/app/1608070/depots/"
+    },
+    {
+      "id": "depot-1608071",
+      "revision": "manifest-5039134131882176402",
+      "url": "https://steamdb.info/depot/1608071/"
+    },
+    {
+      "id": "engine",
+      "url": "https://docswell.com/s/EpicGamesJapan/5W1V9P-UE_UF23T_TOSE"
+    },
+    {
+      "id": "layout",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/zen-loader-in-unreal-engine?application_version=5.9"
+    }
+  ],
+  "title": {
+    "display_name": "Crisis Core Final Fantasy VII Reunion",
+    "game_id": "crisis-core-final-fantasy-vii-reunion",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2022,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "lang",
+          "paths": [
+            "config/base_brazilian_portuguese.lang",
+            "config/base_english.lang",
+            "config/base_french.lang",
+            "config/base_german.lang",
+            "config/base_italian.lang",
+            "config/base_russian.lang",
+            "config/base_simplified_chinese.lang",
+            "config/base_spanish.lang"
+          ],
+          "role": "base"
+        },
+        {
+          "format": "lang",
+          "paths": [
+            "config/lang_main/brazilian_portuguese.lang",
+            "config/lang_main/english.lang",
+            "config/lang_main/french.lang",
+            "config/lang_main/german.lang",
+            "config/lang_main/italian.lang",
+            "config/lang_main/russian.lang",
+            "config/lang_main/simplified_chinese.lang",
+            "config/lang_main/spanish.lang"
+          ],
+          "role": "main"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-282141",
+          "syntax",
+          "folders"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depots",
+        "depot-282142",
+        "depot-282141"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Soma.exe",
+      "config/lang_main/english.lang"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "282140"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/282140/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depots",
+        "url": "https://steamdb.info/app/282140/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "syntax",
+        "url": "https://wiki.frictionalgames.com/page/HPL3/Language_Configuration"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "folders",
+        "url": "https://wiki.frictionalgames.com/page/HPL3/Launch_Configuration"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-282141",
+        "url": "https://steamdb.info/depot/282141/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-282142",
+        "url": "https://steamdb.info/depot/282142/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "depot-282141"
+        ]
+      },
+      "id": "language-scope",
+      "summary": "Keep the original directory as part of the table identity. A language filename does not establish a full voice track, subtitle timing or in-game availability."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "depot-282141"
+      ]
+    },
+    "reason": "No validated writer or tested round trip for these assets. Inspect an isolated copy.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "soma-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/282140/?l=english"
+    },
+    {
+      "id": "depots",
+      "url": "https://steamdb.info/app/282140/depots/"
+    },
+    {
+      "id": "syntax",
+      "url": "https://wiki.frictionalgames.com/page/HPL3/Language_Configuration"
+    },
+    {
+      "id": "folders",
+      "url": "https://wiki.frictionalgames.com/page/HPL3/Launch_Configuration"
+    },
+    {
+      "id": "depot-282141",
+      "revision": "manifest-7912361066408114221",
+      "url": "https://steamdb.info/depot/282141/"
+    },
+    {
+      "id": "depot-282142",
+      "revision": "manifest-3897554041147389420",
+      "url": "https://steamdb.info/depot/282142/"
+    }
+  ],
+  "title": {
+    "display_name": "SOMA",
+    "game_id": "soma",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2015,
+    "stores": [
+      "steam"
+    ]
+  }
+}

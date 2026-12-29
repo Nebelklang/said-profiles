@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "additional_sources": [
+        {
+          "url": "https://store.steampowered.com/app/235540/?l=german"
+        }
+      ],
       "evidence": "source_backed",
       "evidence_surface": "store_language_table",
       "id": "audio-vermintide",
@@ -10,11 +15,55 @@
           "full_audio": false,
           "interface": true,
           "subtitles": true
+        },
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "pl": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "pt-BR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ru": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
       "platform": "Steam",
+      "scope": {
+        "editions": [
+          "vermintide-steam"
+        ],
+        "works": [
+          "vermintide"
+        ]
+      },
       "source": {
-        "url": "https://store.steampowered.com/app/235540/?l=german"
+        "observed_date": "2026-12-27",
+        "url": "https://store.steampowered.com/app/235540/?l=english"
       },
       "status": "confirmed",
       "subject": {
@@ -111,7 +160,7 @@
       "continuity-vermintide-end-times",
       "line-vermintide"
     ],
-    "revision": 2,
+    "revision": 3,
     "scope_defaults": {
       "work": "vermintide"
     }
@@ -132,6 +181,19 @@
         },
         "status": "confirmed",
         "title_en": "Collector's Edition"
+      },
+      {
+        "evidence": "source_backed",
+        "id": "vermintide-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "url": "https://store.steampowered.com/app/235540/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Warhammer: End Times - Vermintide (Steam, Windows)"
       }
     ],
     "evidence": "source_backed",

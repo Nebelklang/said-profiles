@@ -257,6 +257,28 @@
       "text_en": "A knowledgeable guide who helps the travelers move between realms."
     },
     {
+      "address_cues": [
+        {
+          "evidence": "inference",
+          "listener": "character:atreus",
+          "locale": "de-DE",
+          "note_en": "Convey the father's distance through short instructions. A stern tone alone does not require Sie.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:kratos",
+          "stance": "familiar"
+        },
+        {
+          "evidence": "inference",
+          "listener": "character:kratos",
+          "locale": "de-DE",
+          "note_en": "A son asking to prove himself can sound hesitant without switching to formal address.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:atreus",
+          "stance": "familiar"
+        }
+      ],
       "evidence": "source_backed",
       "id": "gow-2018-profile-kratos-atreus",
       "kind": "world_fact",
@@ -281,6 +303,28 @@
       "text_en": "Kratos and his son have kept an emotional distance. The journey demands cooperation."
     },
     {
+      "address_cues": [
+        {
+          "evidence": "inference",
+          "listener": "character:sindri",
+          "locale": "de-DE",
+          "note_en": "Let Brok disagree with his brother within the family register.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:brok",
+          "stance": "familiar"
+        },
+        {
+          "evidence": "inference",
+          "listener": "character:brok",
+          "locale": "de-DE",
+          "note_en": "Sindri can keep a familiar form while contesting a point of craft.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:sindri",
+          "stance": "familiar"
+        }
+      ],
       "evidence": "source_backed",
       "id": "gow-2018-profile-brok-sindri",
       "kind": "world_fact",
@@ -303,6 +347,98 @@
         "type": "relationship"
       },
       "text_en": "The brothers share a craft despite a family dispute."
+    },
+    {
+      "address_cues": [
+        {
+          "evidence": "inference",
+          "listener": "character:faye",
+          "locale": "de-DE",
+          "note_en": "Keep his perspective as a learner distinct from narration about his mother.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:atreus",
+          "stance": "review"
+        },
+        {
+          "evidence": "inference",
+          "listener": "character:atreus",
+          "locale": "de-DE",
+          "note_en": "Only use this direction for a directly addressed line. A memory alone gives no wording.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:faye",
+          "stance": "review"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "gow-2018-profile-atreus-faye",
+      "kind": "world_fact",
+      "participants": [
+        "character:atreus",
+        "character:faye"
+      ],
+      "relationship": "hunting-instruction",
+      "scope": {
+        "works": [
+          "gow-2018"
+        ]
+      },
+      "source": {
+        "url": "https://blog.playstation.com/2022/08/15/story-details-you-need-to-know-before-playing-god-of-war-ragnarok/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "relationship:atreus-faye",
+        "type": "relationship"
+      },
+      "text_en": "Faye taught Atreus to hunt. Her last request shapes his journey."
+    },
+    {
+      "address_cues": [
+        {
+          "evidence": "inference",
+          "listener": "character:faye",
+          "locale": "de-DE",
+          "note_en": "Check whether he is speaking to Faye or recounting their friendship to her family.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:sindri",
+          "stance": "review"
+        },
+        {
+          "evidence": "inference",
+          "listener": "character:sindri",
+          "locale": "de-DE",
+          "note_en": "Do not transfer the form used with her family to a conversation between friends.",
+          "setting": "norse",
+          "situation": "private",
+          "speaker": "character:faye",
+          "stance": "review"
+        }
+      ],
+      "evidence": "source_backed",
+      "id": "gow-2018-profile-sindri-faye",
+      "kind": "world_fact",
+      "participants": [
+        "character:sindri",
+        "character:faye"
+      ],
+      "relationship": "friends",
+      "scope": {
+        "works": [
+          "gow-2018"
+        ]
+      },
+      "source": {
+        "url": "https://blog.playstation.com/2022/08/15/story-details-you-need-to-know-before-playing-god-of-war-ragnarok/"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "relationship:sindri-faye",
+        "type": "relationship"
+      },
+      "text_en": "Sindri was a friend of Faye. He also helps her family."
     }
   ],
   "layer": {
@@ -313,7 +449,7 @@
       "continuity-norse-saga",
       "line-mainline-games"
     ],
-    "revision": 2,
+    "revision": 4,
     "scope_defaults": {
       "franchise": "god-of-war",
       "works": [

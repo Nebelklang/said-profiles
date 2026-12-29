@@ -1,0 +1,198 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "lang",
+          "paths": [
+            "config/base_brazilian_portuguese.lang",
+            "config/base_english.lang",
+            "config/base_french.lang",
+            "config/base_german.lang",
+            "config/base_italian.lang",
+            "config/base_russian.lang",
+            "config/base_simplified_chinese.lang",
+            "config/base_spanish.lang"
+          ],
+          "role": "base"
+        },
+        {
+          "format": "lang",
+          "paths": [
+            "config/lang_main/brazilian_portuguese.lang",
+            "config/lang_main/english.lang",
+            "config/lang_main/french.lang",
+            "config/lang_main/german.lang",
+            "config/lang_main/italian.lang",
+            "config/lang_main/russian.lang",
+            "config/lang_main/simplified_chinese.lang",
+            "config/lang_main/spanish.lang"
+          ],
+          "role": "main"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-1944433",
+          "syntax",
+          "folders"
+        ]
+      },
+      "map_files": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "depot-1944434"
+          ]
+        },
+        "format": "lang",
+        "paths": [
+          "maps/global_voice.lang",
+          "maps/no_mans_land/no_mans_land.lang",
+          "maps/officer_hub/officer_hub.lang",
+          "maps/prison/prison.lang",
+          "maps/soldier_quarters/soldier_quarters.lang",
+          "maps/trenches/trenches.lang",
+          "maps/tunnels/tunnels.lang"
+        ],
+        "scope": "Map and global voice resources. Filenames do not identify a target language or a timed subtitle stream."
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depots",
+        "depot-1944435",
+        "depot-1944433"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "AmnesiaTheBunker.exe",
+      "config/lang_main/english.lang"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "1944430"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/1944430/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depots",
+        "url": "https://steamdb.info/app/1944430/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "syntax",
+        "url": "https://wiki.frictionalgames.com/page/HPL3/Language_Configuration"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "folders",
+        "url": "https://wiki.frictionalgames.com/page/HPL3/Launch_Configuration"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-1944433",
+        "url": "https://steamdb.info/depot/1944433/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-1944435",
+        "url": "https://steamdb.info/depot/1944435/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-1944434",
+        "url": "https://steamdb.info/depot/1944434/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "depot-1944433"
+        ]
+      },
+      "id": "language-scope",
+      "summary": "Keep the original directory as part of the table identity. A language filename does not establish a full voice track, subtitle timing or in-game availability."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "depot-1944433"
+      ]
+    },
+    "reason": "No validated writer or tested round trip for these assets. Inspect an isolated copy.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "amnesia-the-bunker-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/1944430/?l=english"
+    },
+    {
+      "id": "depots",
+      "url": "https://steamdb.info/app/1944430/depots/"
+    },
+    {
+      "id": "syntax",
+      "url": "https://wiki.frictionalgames.com/page/HPL3/Language_Configuration"
+    },
+    {
+      "id": "folders",
+      "url": "https://wiki.frictionalgames.com/page/HPL3/Launch_Configuration"
+    },
+    {
+      "id": "depot-1944433",
+      "revision": "manifest-4883998806228304333",
+      "url": "https://steamdb.info/depot/1944433/"
+    },
+    {
+      "id": "depot-1944435",
+      "revision": "manifest-1407619913197510760",
+      "url": "https://steamdb.info/depot/1944435/"
+    },
+    {
+      "id": "depot-1944434",
+      "revision": "manifest-2126049800945663400",
+      "url": "https://steamdb.info/depot/1944434/"
+    }
+  ],
+  "title": {
+    "display_name": "Amnesia: The Bunker",
+    "game_id": "amnesia-the-bunker",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2023,
+    "stores": [
+      "steam"
+    ]
+  }
+}

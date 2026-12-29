@@ -1,9 +1,41 @@
 {
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "bin",
+          "paths": [
+            "CDDATA/DAT/FONT.BIN",
+            "CDDATA/DAT/KAIFONT.BIN",
+            "CDDATA/DAT/ST00.BIN"
+          ]
+        },
+        {
+          "format": "xa",
+          "paths": [
+            "CDDATA/XA/XA1806E.XA",
+            "CDDATA/XA/XA1809E.XA"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "community_reported",
+        "source": "us-disc-layout"
+      },
+      "scope": "Community US disc project naming SLUS_006.03 only. Paths relative to disc root. No retail image match, decoding or write support verified."
+    }
+  },
   "build_identity": {
     "regional_build_verified": false
   },
   "evidence": {
-    "confidence": "unverified"
+    "confidence": "unverified",
+    "sources": [
+      {
+        "ref": "us-disc-layout",
+        "url": "https://raw.githubusercontent.com/ChrisNonyminus/mml1/master/mml1.us.xml"
+      }
+    ]
   },
   "inherits": [
     "platform:psx"
@@ -13,6 +45,12 @@
   "profile_status": "unverified",
   "profile_version": "0.1.0",
   "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "us-disc-layout",
+      "url": "https://raw.githubusercontent.com/ChrisNonyminus/mml1/master/mml1.us.xml"
+    }
+  ],
   "title": {
     "display_name": "Mega Man Legends",
     "edition": "English retail target",

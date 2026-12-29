@@ -1,38 +1,60 @@
 {
   "entries": [
     {
-      "edition": "edition-new-tales-from-the-borderlands-standard",
       "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
       "id": "languages-edition-new-tales-from-the-borderlands-standard",
       "kind": "voice_edition",
-      "language_support": {
+      "languages": {
         "de-DE": {
           "full_audio": false,
           "interface": true,
           "subtitles": true
         },
-        "en-US": {
+        "en": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         },
-        "fr-FR": {
+        "es-ES": {
           "full_audio": false,
           "interface": true,
           "subtitles": true
         },
-        "ja-JP": {
+        "fr-FR": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
           "full_audio": false,
-          "interface": false,
-          "subtitles": false
+          "interface": true,
+          "subtitles": true
+        },
+        "pt-BR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
-      "platform": "Windows",
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition-new-tales-from-the-borderlands-standard-steam"
+        ],
+        "works": [
+          "new-tales-from-the-borderlands"
+        ]
+      },
       "source": {
+        "observed_date": "2026-12-28",
         "url": "https://store.steampowered.com/app/1454970/?l=english"
       },
       "status": "confirmed",
-      "storefront": "Steam"
+      "subject": {
+        "id": "new-tales-from-the-borderlands",
+        "type": "work"
+      }
     },
     {
       "edition": "edition-new-tales-from-the-borderlands-standard",
@@ -499,7 +521,7 @@
       "continuity-game-canon",
       "line-tales-adventures"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "works": [
         "new-tales-from-the-borderlands"
@@ -550,6 +572,20 @@
         "status": "confirmed",
         "title_en": "Deluxe Edition",
         "year": 2022
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-new-tales-from-the-borderlands-standard-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/1454970/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "New Tales from the Borderlands (Steam 1454970, Windows)"
       }
     ],
     "episode_count": 5,

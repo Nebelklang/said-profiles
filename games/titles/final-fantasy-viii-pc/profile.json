@@ -1,0 +1,242 @@
+{
+  "assets": {
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff8pc-en"
+            ]
+          },
+          "format": "ff8-field-archive",
+          "locale": "en",
+          "paths": [
+            "Data/lang-en/field.fi",
+            "Data/lang-en/field.fl",
+            "Data/lang-en/field.fs"
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff8pc-fr"
+            ]
+          },
+          "format": "ff8-field-archive",
+          "locale": "fr",
+          "paths": [
+            "Data/lang-fr/field.fi",
+            "Data/lang-fr/field.fl",
+            "Data/lang-fr/field.fs"
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff8pc-it"
+            ]
+          },
+          "format": "ff8-field-archive",
+          "locale": "it",
+          "paths": [
+            "Data/lang-it/field.fi",
+            "Data/lang-it/field.fl",
+            "Data/lang-it/field.fs"
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff8pc-de"
+            ]
+          },
+          "format": "ff8-field-archive",
+          "locale": "de",
+          "paths": [
+            "Data/lang-de/field.fi",
+            "Data/lang-de/field.fl",
+            "Data/lang-de/field.fs"
+          ]
+        },
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff8pc-es"
+            ]
+          },
+          "format": "ff8-field-archive",
+          "locale": "es-ES",
+          "paths": [
+            "Data/lang-es/field.fi",
+            "Data/lang-es/field.fl",
+            "Data/lang-es/field.fs"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff8pc-field",
+          "ff8pc-depots"
+        ]
+      },
+      "scope": "Field archive sets from the language depots. Internal messages and rebuild compatibility are unverified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff8pc-depots",
+        "ff8pc-base"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "locale_depot_refs": {
+      "de": 39155,
+      "en": 39152,
+      "es-ES": 39156,
+      "fr": 39153,
+      "it": 39154
+    },
+    "negative_guards": [
+      "main.zzz",
+      "other.zzz"
+    ],
+    "required_relative_paths": [
+      "FF8_Launcher.exe",
+      "Data/res.dat"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "39150"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "39158"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8pc-depots",
+        "url": "https://steamdb.info/app/39150/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8pc-base",
+        "url": "https://steamdb.info/depot/39158/"
+      },
+      {
+        "confidence": "community_reported",
+        "ref": "ff8pc-field",
+        "url": "https://github.com/myst6re/deling"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8pc-en",
+        "url": "https://steamdb.info/depot/39152/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8pc-fr",
+        "url": "https://steamdb.info/depot/39153/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8pc-it",
+        "url": "https://steamdb.info/depot/39154/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8pc-de",
+        "url": "https://steamdb.info/depot/39155/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff8pc-es",
+        "url": "https://steamdb.info/depot/39156/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff8pc-depots",
+          "ff8pc-field"
+        ]
+      },
+      "id": "classic-layout",
+      "summary": "Keep the three field files from the same language depot together. The Remastered release has a separate profile."
+    }
+  ],
+  "profile_id": "final-fantasy-viii-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff8pc-depots",
+      "url": "https://steamdb.info/app/39150/depots/"
+    },
+    {
+      "id": "ff8pc-base",
+      "revision": "manifest-7187450030048586992",
+      "url": "https://steamdb.info/depot/39158/"
+    },
+    {
+      "id": "ff8pc-field",
+      "url": "https://github.com/myst6re/deling"
+    },
+    {
+      "id": "ff8pc-en",
+      "revision": "manifest-3490300290943849099",
+      "url": "https://steamdb.info/depot/39152/"
+    },
+    {
+      "id": "ff8pc-fr",
+      "revision": "manifest-2309151908893731923",
+      "url": "https://steamdb.info/depot/39153/"
+    },
+    {
+      "id": "ff8pc-it",
+      "revision": "manifest-3595933841243888670",
+      "url": "https://steamdb.info/depot/39154/"
+    },
+    {
+      "id": "ff8pc-de",
+      "revision": "manifest-3047803487170596249",
+      "url": "https://steamdb.info/depot/39155/"
+    },
+    {
+      "id": "ff8pc-es",
+      "revision": "manifest-798817585077346516",
+      "url": "https://steamdb.info/depot/39156/"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy VIII (2013)",
+    "game_id": "final-fantasy-viii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

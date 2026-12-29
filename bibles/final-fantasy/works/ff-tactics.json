@@ -1,4 +1,67 @@
 {
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-ff-tactics-steam-1004640",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-CN": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-TW": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition:ff-tactics:ivalice-chronicles-steam"
+        ],
+        "works": [
+          "ff-tactics"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/1004640/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ff-tactics",
+        "type": "work"
+      }
+    }
+  ],
   "layer": {
     "evidence": "source_backed",
     "id": "work:ff-tactics",
@@ -9,7 +72,7 @@
       "line:ivalice",
       "line:tactics-games"
     ],
-    "revision": 1,
+    "revision": 3,
     "scope_defaults": {
       "franchise": "final-fantasy",
       "works": [
@@ -24,6 +87,12 @@
   },
   "schema": "said.bible.layer.v1",
   "work": {
+    "additional_sources": [
+      {
+        "observed_date": "2026-12-28",
+        "url": "https://jp.finalfantasy.com/histories/"
+      }
+    ],
     "catalog_order": 18,
     "continuities": [
       "continuity:ff-tactics"
@@ -108,6 +177,20 @@
         "title_en": "The Ivalice Chronicles — classic version",
         "work_status": "released",
         "year": 2025
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition:ff-tactics:ivalice-chronicles-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/1004640/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "FINAL FANTASY TACTICS - The Ivalice Chronicles (Steam 1004640, Windows)"
       }
     ],
     "evidence": "source_backed",
@@ -151,6 +234,7 @@
     "status": "confirmed",
     "text_en": "The original tactical RPG set in Ivalice.",
     "title_en": "Final Fantasy Tactics",
+    "title_ja": "ファイナルファンタジータクティクス",
     "work_status": "released",
     "year": 1997
   }

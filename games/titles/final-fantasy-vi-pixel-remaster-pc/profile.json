@@ -23,6 +23,32 @@
       }
     },
     "text": {
+      "addressables": {
+        "catalog": "FINAL FANTASY VI_Data/StreamingAssets/aa/catalog.json",
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "pr6-depot"
+          ]
+        },
+        "settings": "FINAL FANTASY VI_Data/StreamingAssets/aa/settings.json"
+      },
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "pr6-depot"
+            ]
+          },
+          "format": "unity-assetbundle",
+          "paths": [
+            "FINAL FANTASY VI_Data/StreamingAssets/aa/StandaloneWindows64/common_message_assets_all_ac89d5b7f6637ca100a32c3b2c2e3aa4.bundle",
+            "FINAL FANTASY VI_Data/StreamingAssets/aa/StandaloneWindows64/message_assets_all_20ba899ebaa926be2e8143a51dcf0847.bundle"
+          ],
+          "scope": "Message bundle filenames in this depot snapshot. Internal entries and translation coverage require separate inspection."
+        }
+      ],
       "evidence": {
         "confidence": "community_reported",
         "sources": [
@@ -45,7 +71,8 @@
     },
     "fingerprint_schema": "said.game.build-identity.v1",
     "required_relative_paths": [
-      "FINAL FANTASY VI_Data/StreamingAssets/aa/StandaloneWindows64/"
+      "FINAL FANTASY VI.exe",
+      "FINAL FANTASY VI_Data/StreamingAssets/aa/catalog.json"
     ],
     "version_markers": [
       {
@@ -97,7 +124,7 @@
     }
   },
   "profile_id": "final-fantasy-vi-pixel-remaster-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "schema": "said.game.profile.v1",
   "shared_findings": [
     "ff-pixel-remaster-steam"
@@ -109,6 +136,7 @@
     },
     {
       "id": "pr6-depot",
+      "revision": "manifest-7246209900814962606",
       "url": "https://steamdb.info/depot/1173821/"
     },
     {

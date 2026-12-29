@@ -19,14 +19,28 @@
     "text": {
       "containers": [
         {
-          "note": "The Cindy author reports a PC text editor. Retail input paths and payload format are unconfirmed."
+          "archive_format": "EARC",
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "community_reported",
+            "source_refs": [
+              "message-report",
+              "message-path"
+            ]
+          },
+          "note": "Community-reported location of font and message resources. The internal text layout, language coverage and write support are unverified.",
+          "paths": [
+            "datas/common/fontandmessage.earc"
+          ]
         }
       ],
       "evidence": {
         "claim_status": "source_supported",
         "confidence": "community_reported",
         "source_refs": [
-          "ff15Text"
+          "ff15Text",
+          "message-report",
+          "message-path"
         ]
       }
     }
@@ -38,14 +52,13 @@
       "source_refs": [
         "steam-ff15",
         "ff15Dep",
-        "launch-ff15"
+        "launch-ff15",
+        "demo-launch",
+        "demo-files"
       ]
     },
     "fingerprint_schema": "said.game.build-identity.v1",
-    "required_relative_paths": [
-      "ffxv_s.exe",
-      "datas/"
-    ],
+    "note": "Use the Steam app identifier to distinguish Windows Edition from demo app 671210. Their shared paths are not a retail signature.",
     "version_markers": [
       {
         "source": "steam-app-id",
@@ -113,6 +126,18 @@
       },
       {
         "url": "https://steamdb.info/app/637650/config/"
+      },
+      {
+        "url": "https://steamdb.info/app/671210/config/"
+      },
+      {
+        "url": "https://steamdb.info/depot/671211/"
+      },
+      {
+        "url": "https://steamcommunity.com/app/637650/discussions/0/1733210552681328582/"
+      },
+      {
+        "url": "https://gamerstogether.cz/final-fantasy-xv-cestina/"
       }
     ]
   },
@@ -133,6 +158,18 @@
       "id": "pc-release-variants",
       "severity": "medium",
       "summary": "Windows Edition is the desktop product. Comrades and PC demo files have different scope."
+    },
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "community_reported",
+        "source_refs": [
+          "message-report",
+          "message-path"
+        ]
+      },
+      "id": "community-text-scope",
+      "summary": "A community translation report supports a file location only. It does not establish a publisher localization or a timed subtitle track."
     }
   ],
   "language_switching": {
@@ -202,7 +239,26 @@
     "strategy": "not_recommended"
   },
   "profile_id": "final-fantasy-xv-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
+  "resource_files": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "ff15Dep",
+        "launch-ff15",
+        "demo-launch",
+        "demo-files"
+      ]
+    },
+    "note": "Names present in both published configurations or depot samples. The root autoexternal archive is listed at 7.50 KiB for the retail sample and 1.00 KiB for the demo. These observations are version-specific.",
+    "paths": [
+      "ffxv_s.exe",
+      "BuildInfo.txt",
+      "datas/autoexternal.earc",
+      "datas/ai/commonai.earc"
+    ]
+  },
   "roundtrip_status": {
     "audio_voice": {
       "R0_byte_identical": {
@@ -257,6 +313,7 @@
     },
     {
       "id": "ff15Dep",
+      "revision": "manifest-4290656803638294445",
       "url": "https://steamdb.info/depot/637651/"
     },
     {
@@ -290,6 +347,23 @@
     {
       "id": "steam-ff15",
       "url": "https://store.steampowered.com/app/637650/?l=english"
+    },
+    {
+      "id": "demo-launch",
+      "url": "https://steamdb.info/app/671210/config/"
+    },
+    {
+      "id": "demo-files",
+      "revision": "manifest-5056110263865243249",
+      "url": "https://steamdb.info/depot/671211/"
+    },
+    {
+      "id": "message-report",
+      "url": "https://steamcommunity.com/app/637650/discussions/0/1733210552681328582/"
+    },
+    {
+      "id": "message-path",
+      "url": "https://gamerstogether.cz/final-fantasy-xv-cestina/"
     }
   ],
   "title": {

@@ -1,6 +1,32 @@
 {
   "assets": {
     "text": {
+      "addressables": {
+        "catalog": "FINAL FANTASY_Data/StreamingAssets/aa/catalog.json",
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "pr1-depot"
+          ]
+        },
+        "settings": "FINAL FANTASY_Data/StreamingAssets/aa/settings.json"
+      },
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "pr1-depot"
+            ]
+          },
+          "format": "unity-assetbundle",
+          "paths": [
+            "FINAL FANTASY_Data/StreamingAssets/aa/StandaloneWindows64/common_message_assets_all_f5aca5f0e2b4f522d4e6a698ca4c9249.bundle",
+            "FINAL FANTASY_Data/StreamingAssets/aa/StandaloneWindows64/message_assets_all_0fa953164799e15ca32394768bad704a.bundle"
+          ],
+          "scope": "Message bundle filenames in this depot snapshot. Internal entries and translation coverage require separate inspection."
+        }
+      ],
       "evidence": {
         "sources": [
           "pr1-message"
@@ -23,7 +49,8 @@
     },
     "fingerprint_schema": "said.game.build-identity.v1",
     "required_relative_paths": [
-      "FINAL FANTASY_Data/StreamingAssets/aa/StandaloneWindows64/"
+      "FINAL FANTASY.exe",
+      "FINAL FANTASY_Data/StreamingAssets/aa/catalog.json"
     ],
     "version_markers": [
       {
@@ -61,7 +88,7 @@
   ],
   "kind": "title",
   "profile_id": "final-fantasy-i-pixel-remaster-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "schema": "said.game.profile.v1",
   "shared_findings": [
     "ff-pixel-remaster-steam"
@@ -69,6 +96,7 @@
   "source_references": [
     {
       "id": "pr1-depot",
+      "revision": "manifest-7609542785729961888",
       "url": "https://steamdb.info/depot/1173771/"
     },
     {

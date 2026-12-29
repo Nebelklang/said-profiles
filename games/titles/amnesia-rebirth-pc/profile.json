@@ -1,0 +1,221 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "lang",
+          "paths": [
+            "config/base_brazilian_portuguese.lang",
+            "config/base_english.lang",
+            "config/base_french.lang",
+            "config/base_german.lang",
+            "config/base_italian.lang",
+            "config/base_russian.lang",
+            "config/base_simplified_chinese.lang",
+            "config/base_spanish.lang"
+          ],
+          "role": "base"
+        },
+        {
+          "format": "lang",
+          "paths": [
+            "config/lang_main/brazilian_portuguese.lang",
+            "config/lang_main/english.lang",
+            "config/lang_main/french.lang",
+            "config/lang_main/german.lang",
+            "config/lang_main/italian.lang",
+            "config/lang_main/russian.lang",
+            "config/lang_main/simplified_chinese.lang",
+            "config/lang_main/spanish.lang"
+          ],
+          "role": "main"
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "depot-999222",
+          "syntax",
+          "folders"
+        ]
+      },
+      "map_files": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "depot-999223"
+          ]
+        },
+        "format": "lang",
+        "paths": [
+          "maps/chapter_01/01_00_intro/01_00_intro.lang",
+          "maps/chapter_01/01_01_plane_wreckage/01_01_plane_wreckage.lang",
+          "maps/chapter_01/01_02_caves/01_02_caves.lang",
+          "maps/chapter_01/01_02_caves_b/01_02_caves_b.lang",
+          "maps/chapter_01/01_04_dark_world_ledge/01_04_dark_world_ledge.lang",
+          "maps/chapter_01/01_04_dark_world_ledge_dream/01_04_dark_world_ledge_dream.lang",
+          "maps/chapter_02/02_01_path_to_outpost/02_01_path_to_outpost.lang",
+          "maps/chapter_02/02_02_courtyard/02_02_courtyard.lang",
+          "maps/chapter_02/02_03_arsenal/02_03_arsenal.lang",
+          "maps/chapter_02/02_04_living_quarters/02_04_living_quarters.lang",
+          "maps/chapter_02/02_05_cistern/02_05_cistern.lang",
+          "maps/chapter_02/02_06_oasis/02_06_oasis.lang",
+          "maps/chapter_02/02_07_alchemists_lab/02_07_alchemists_lab.lang",
+          "maps/chapter_02/02_07_alchemists_lab_dream/02_07_alchemists_lab_dream.lang",
+          "maps/chapter_03/03_03_herberts_hq_a/03_03_herberts_hq_a.lang",
+          "maps/chapter_03/03_03_herberts_hq_b/03_03_herberts_hq_b.lang",
+          "maps/chapter_03/03_04_pillar_room/03_04_pillar_room.lang",
+          "maps/chapter_03/03_05_vitae_station/03_05_vitae_station.lang",
+          "maps/chapter_03/03_06_ghouls_nest/03_06_ghouls_nest.lang",
+          "maps/chapter_03/03_07_dw_factory_dream/03_07_dw_factory_dream.lang",
+          "maps/chapter_03/03_07_dwf_a_theatre/03_07_dwf_a_theatre.lang",
+          "maps/chapter_03/03_07_dwf_b_rnd/03_07_dwf_b_rnd.lang",
+          "maps/chapter_03/03_07_dwf_c_factory/03_07_dwf_c_factory.lang",
+          "maps/chapter_03/03_07_dwf_d_factory/03_07_dwf_d_factory.lang",
+          "maps/chapter_04/04_01_town/04_01_town.lang",
+          "maps/chapter_04/04_02_sandstorm/04_02_sandstorm.lang",
+          "maps/chapter_04/04_03_undercity/04_03_undercity.lang",
+          "maps/chapter_04/04_03_undercity_b/04_03_undercity_b.lang",
+          "maps/chapter_04/04_04_paris/04_04_paris.lang",
+          "maps/global_voice.lang"
+        ],
+        "scope": "Map and global voice resources. Filenames do not identify a target language or a timed subtitle stream."
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depots",
+        "depot-999224",
+        "depot-999222"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "AmnesiaRebirth.exe",
+      "config/lang_main/english.lang"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "999220"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "store",
+        "url": "https://store.steampowered.com/app/999220/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depots",
+        "url": "https://steamdb.info/app/999220/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "syntax",
+        "url": "https://wiki.frictionalgames.com/page/HPL3/Language_Configuration"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "folders",
+        "url": "https://wiki.frictionalgames.com/page/HPL3/Launch_Configuration"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-999222",
+        "url": "https://steamdb.info/depot/999222/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-999224",
+        "url": "https://steamdb.info/depot/999224/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-999223",
+        "url": "https://steamdb.info/depot/999223/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "store",
+          "depot-999222"
+        ]
+      },
+      "id": "language-scope",
+      "summary": "Keep the original directory as part of the table identity. A language filename does not establish a full voice track, subtitle timing or in-game availability."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "depot-999222"
+      ]
+    },
+    "reason": "No validated writer or tested round trip for these assets. Inspect an isolated copy.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "amnesia-rebirth-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/999220/?l=english"
+    },
+    {
+      "id": "depots",
+      "url": "https://steamdb.info/app/999220/depots/"
+    },
+    {
+      "id": "syntax",
+      "url": "https://wiki.frictionalgames.com/page/HPL3/Language_Configuration"
+    },
+    {
+      "id": "folders",
+      "url": "https://wiki.frictionalgames.com/page/HPL3/Launch_Configuration"
+    },
+    {
+      "id": "depot-999222",
+      "revision": "manifest-2499092913725044937",
+      "url": "https://steamdb.info/depot/999222/"
+    },
+    {
+      "id": "depot-999224",
+      "revision": "manifest-4592770642210317741",
+      "url": "https://steamdb.info/depot/999224/"
+    },
+    {
+      "id": "depot-999223",
+      "revision": "manifest-5654132178725832886",
+      "url": "https://steamdb.info/depot/999223/"
+    }
+  ],
+  "title": {
+    "display_name": "Amnesia: Rebirth",
+    "game_id": "amnesia-rebirth",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2020,
+    "stores": [
+      "steam"
+    ]
+  }
+}

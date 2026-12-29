@@ -1,0 +1,210 @@
+{
+  "assets": {
+    "resources": {
+      "containers": [
+        {
+          "format": "dat",
+          "index_paths": [
+            "SquareEnix/FINAL FANTASY XI/FTABLE.DAT"
+          ],
+          "paths": [
+            "SquareEnix/FINAL FANTASY XI/ROM/0/0.DAT",
+            "SquareEnix/FINAL FANTASY XI/ROM/0/1.DAT"
+          ],
+          "scope": "Examples of ROM files addressed via FTABLE.DAT. Payload types and languages unknown."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "layout",
+          "depot-230331",
+          "depot-230351"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depot-230331",
+        "depot-230351",
+        "layout"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "SquareEnix/FINAL FANTASY XI/FFXiMain.dll",
+      "SquareEnix/FINAL FANTASY XI/FTABLE.DAT"
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "na-app",
+              "depot-230331"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": "230330"
+            },
+            {
+              "source": "steam-depot-id",
+              "value": "230331"
+            }
+          ]
+        }
+      },
+      "id": "steam-na"
+    },
+    {
+      "differences": {
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "row-app",
+              "depot-230351"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-app-id",
+              "value": "230350"
+            },
+            {
+              "source": "steam-depot-id",
+              "value": "230351"
+            }
+          ]
+        }
+      },
+      "id": "steam-row"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "listing",
+        "url": "https://store.steampowered.com/app/230350/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "na-app",
+        "url": "https://steamdb.info/app/230330/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "row-app",
+        "url": "https://steamdb.info/app/230350/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-230331",
+        "url": "https://steamdb.info/depot/230331/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-230351",
+        "url": "https://steamdb.info/depot/230351/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "layout",
+        "url": "https://github.com/Windower/ResourceExtractor/blob/master/Program.cs#L3413-L3426"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "na-app",
+          "row-app",
+          "depot-230331",
+          "depot-230351"
+        ]
+      },
+      "id": "edition-scope",
+      "summary": "The two depot samples share these filenames. Use the store or depot identifier to distinguish editions."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "listing"
+      ]
+    },
+    "reason": "Online game. Limit inspection to offline copies. No client changes, repacking or game validation.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "final-fantasy-xi-seekers-edition-pc",
+  "profile_version": "0.1.0",
+  "resource_files": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "depot-230331",
+        "depot-230351"
+      ]
+    },
+    "paths": [
+      "SquareEnix/FINAL FANTASY XI/FFXiResource.dll"
+    ]
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "listing",
+      "url": "https://store.steampowered.com/app/230350/"
+    },
+    {
+      "id": "na-app",
+      "url": "https://steamdb.info/app/230330/depots/"
+    },
+    {
+      "id": "row-app",
+      "url": "https://steamdb.info/app/230350/depots/"
+    },
+    {
+      "id": "depot-230331",
+      "revision": "manifest-8107382152655255647",
+      "url": "https://steamdb.info/depot/230331/"
+    },
+    {
+      "id": "depot-230351",
+      "revision": "manifest-7055461269937804474",
+      "url": "https://steamdb.info/depot/230351/"
+    },
+    {
+      "id": "layout",
+      "url": "https://github.com/Windower/ResourceExtractor/blob/master/Program.cs#L3413-L3426"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy XI Ultimate Collection Seekers Edition",
+    "game_id": "final-fantasy-xi-seekers-edition",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2013,
+    "stores": [
+      "steam"
+    ]
+  }
+}

@@ -31,7 +31,10 @@ def pages(bundle, frozen, notes, dialogue=None, *, limit=4096, measure=None):
 
     start, rows = 0, []
     for i, e in enumerate(entries):
-        if e.get("revealed_in") or e["status"] != "confirmed":
+        current = (e["id"] in (dialogue or {}).get("current_profiles", [])
+                   and e.get("revealed_in") == {"work": production["work"]}
+                   and e.get("predicate") == "lore_note" and e["subject"].startswith("character:"))
+        if (e.get("revealed_in") and not current) or e["status"] != "confirmed":
             # Never include the value of an unresolved or spoiler-gated item.
             row = ["deferred", e["status"], e.get("revealed_in")]
         elif "check" in e:
@@ -101,7 +104,25 @@ def validate_scene(scene):
     return speaker, listeners, number, use
 
 
-def address(args, scene, relations):
+def _cue_note(scope, cues):
+    """Describe one inference for the selected direction. Never select a form here."""
+    if (len(cues) != 1 or scope.get("use") != "direct" or scope.get("number") != "singular"
+            or scope.get("situation") not in ("private", "official", "public")
+            or scope.get("setting") in (None, "", "unknown")):
+        return None
+    entry_id, cue = cues[0]
+    note = cue.get("note_en")
+    if (cue.get("evidence") != "inference" or not isinstance(note, str) or not note.strip()
+            or cue.get("stance") not in ("familiar", "formal", "review")
+            or any(not scope.get(k) or scope[k] != cue.get(k)
+                   for k in ("locale", "setting", "situation", "speaker"))
+            or not cue.get("listener") or scope.get("to") != [cue["listener"]]
+            or cue["listener"] == scope["speaker"]):
+        return None
+    return {"entry": entry_id, "evidence": "inference", "note": note}
+
+
+def address(args, scene, relations, *, cues=()):
     """Use a project decision only in the same direction and narrative state."""
     speaker, listeners, number, use = validate_scene(scene)
     scope = {k: getattr(args, k) for k in ("franchise", "work", "edition", "locale", "localization_line")}
@@ -171,12 +192,25 @@ def address(args, scene, relations):
             result["ties"] = sorted(relations)
         if urgent or blunt:
             return review("Check the speaker's usual voice and immediate situation before choosing a form")
+        note = _cue_note(scope, cues) if stance == "unknown" else None
         if scope["setting"] != "modern" or situation not in ("private", "official", "public"):
+            if note is not None:
+                result["cue"] = note
             return review("Check setting, titles and scene convention")
         if stance in ("familiar", "formal"):
             rule = familiar if stance == "familiar" else formal
         elif stance != "unknown":
             return review("Marked or ambiguous speaker stance")
+        elif cues and number == "singular":
+            if len(cues) != 1:
+                return review("Check competing pair-specific cues")
+            if note is None:
+                return review("Check cue scope and speaker direction")
+            result["cue"] = note
+            cue = cues[0][1]
+            if cue["stance"] not in ("familiar", "formal"):
+                return review("The relationship alone does not establish a form of address")
+            rule = familiar if cue["stance"] == "familiar" else formal
         elif situation == "private" and (relation in close or
                 (relation == "unknown" and number == "singular" and len(relations) == 1 and relations <= close)):
             rule = familiar

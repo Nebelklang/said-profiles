@@ -26,7 +26,47 @@
         "source_refs": []
       }
     },
+    "resources": {
+      "containers": [
+        {
+          "format": "wem",
+          "paths": [
+            "Firewatch_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/English(US)/184501537.wem",
+            "Firewatch_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/English(US)/184618177.wem",
+            "Firewatch_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/English(US)/184699922.wem"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "depot_id": "383871",
+        "manifest_date_utc": "2021-12-22",
+        "manifest_id": "4327494393378246115",
+        "source": "fw_depot"
+      },
+      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified."
+    },
     "subtitles": {
+      "containers": [
+        {
+          "encoding": "UTF-8",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fw_tool",
+              "fw-en-source"
+            ],
+            "tree_id": "0306035b5d52a388819bb3e9a54a4b31809d81ab"
+          },
+          "format": "json",
+          "locale": "en-US",
+          "paths": [
+            "en_us/Delilah Tower - Dialog - Day 79.en_us",
+            "en_us/Teen Camp Approach - Dialog and Triggers.en_us"
+          ],
+          "scope": "Developer repository paths relative to its root. External localization source only. No installed asset, timing data or official translation of another locale implied."
+        }
+      ],
       "evidence": {
         "assessment": "source_supported",
         "source_refs": [
@@ -38,6 +78,25 @@
       "note": "Campo Santo's community overlay includes conversation-section JSON for text and subtitles; the shipped subtitle container remains unconfirmed."
     },
     "text": {
+      "containers": [
+        {
+          "encoding": "UTF-8",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "fw_tool",
+              "fw-en-source"
+            ],
+            "tree_id": "0306035b5d52a388819bb3e9a54a4b31809d81ab"
+          },
+          "format": "json",
+          "locale": "en-US",
+          "paths": [
+            "en_us/localization.en_us"
+          ],
+          "scope": "Developer repository paths relative to its root. External localization source only. No installed asset, timing data or official translation of another locale implied."
+        }
+      ],
       "evidence": {
         "assessment": "source_supported",
         "source_refs": [
@@ -123,6 +182,9 @@
       },
       {
         "url": "https://store.steampowered.com/app/383870/?l=english"
+      },
+      {
+        "url": "https://github.com/camposantogames/firewatch_localization/tree/master/en_us"
       }
     ],
     "verification_scope": {
@@ -287,6 +349,10 @@
     {
       "id": "store_383870",
       "url": "https://store.steampowered.com/app/383870/?l=english"
+    },
+    {
+      "id": "fw-en-source",
+      "url": "https://github.com/camposantogames/firewatch_localization/tree/master/en_us"
     }
   ],
   "title": {

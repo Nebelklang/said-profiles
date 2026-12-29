@@ -19,17 +19,26 @@
     "text": {
       "containers": [
         {
+          "archive_format": "unity-serialized-file",
           "format": "mes",
           "member_patterns": [
             "EmbeddedAsset/Text/{Lang}/Field/{ID}.mes",
             "EmbeddedAsset/Text/{Lang}/Battle/{ID}.mes"
           ],
+          "paths": [
+            "x64/FF9_Data/resources.assets",
+            "x86/FF9_Data/resources.assets"
+          ],
+          "scope": "Architecture-specific resource archives. Treat member patterns as logical names.",
           "world_map_field_id": 68
         }
       ],
       "evidence": {
+        "confidence": "documented_unverified",
         "sources": [
-          "ff9-mod"
+          "ff9-mod",
+          "ff9-ww",
+          "ff9-jp"
         ]
       }
     },
@@ -235,7 +244,7 @@
     "tool": "Memoria"
   },
   "profile_id": "final-fantasy-ix-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "schema": "said.game.profile.v1",
   "source_references": [
     {
@@ -248,6 +257,7 @@
     },
     {
       "id": "ff9-jp",
+      "revision": "manifest-5788986308821811331",
       "url": "https://steamdb.info/depot/377841/"
     },
     {
@@ -272,6 +282,7 @@
     },
     {
       "id": "ff9-ww",
+      "revision": "manifest-5093083830915639317",
       "url": "https://steamdb.info/depot/377842/"
     }
   ],

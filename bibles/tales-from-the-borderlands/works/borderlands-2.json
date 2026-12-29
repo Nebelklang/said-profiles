@@ -1,17 +1,32 @@
 {
   "entries": [
     {
-      "edition": "edition-borderlands-2-original",
       "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
       "id": "languages-edition-borderlands-2-original",
       "kind": "voice_edition",
-      "language_support": {
+      "languages": {
         "de-DE": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         },
-        "en-US": {
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
@@ -20,14 +35,36 @@
           "full_audio": true,
           "interface": true,
           "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-TW": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
-      "platform": "Windows",
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition-borderlands-2-original-steam"
+        ],
+        "works": [
+          "borderlands-2"
+        ]
+      },
       "source": {
-        "url": "https://store.steampowered.com/app/49520/Borderlands_Game_of_the_Year/?l=german"
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/49520/?l=english"
       },
       "status": "confirmed",
-      "storefront": "Steam"
+      "subject": {
+        "id": "borderlands-2",
+        "type": "work"
+      }
     },
     {
       "actor": "actor:colleen-clinkenbeard",
@@ -156,17 +193,32 @@
       "text_en": "Handsome Jack is associated with Hyperion's rule over Pandora."
     },
     {
-      "edition": "edition-borderlands-2-vr-pc",
       "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
       "id": "languages-edition-borderlands-2-vr-pc",
       "kind": "voice_edition",
-      "language_support": {
+      "languages": {
         "de-DE": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         },
-        "en-US": {
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
@@ -177,12 +229,24 @@
           "subtitles": true
         }
       },
-      "platform": "Windows",
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition-borderlands-2-vr-pc"
+        ],
+        "works": [
+          "borderlands-2"
+        ]
+      },
       "source": {
-        "url": "https://store.steampowered.com/app/991260/Borderlands_2_VR/"
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/991260/?l=english"
       },
       "status": "confirmed",
-      "storefront": "Steam"
+      "subject": {
+        "id": "borderlands-2",
+        "type": "work"
+      }
     }
   ],
   "layer": {
@@ -194,7 +258,7 @@
       "continuity-game-canon",
       "line-mainline-games"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "works": [
         "borderlands-2"
@@ -289,12 +353,29 @@
       {
         "evidence": "source_backed",
         "id": "edition-borderlands-2-vr-pc",
+        "platforms": [
+          "Windows"
+        ],
         "source": {
           "url": "https://store.steampowered.com/app/991260/Borderlands_2_VR/"
         },
         "status": "confirmed",
         "title_en": "Borderlands 2 VR on Steam",
         "year": 2019
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-borderlands-2-original-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/49520/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Borderlands 2 (Steam 49520, Windows)"
       }
     ],
     "evidence": "source_backed",

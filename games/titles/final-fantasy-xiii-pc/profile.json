@@ -1,0 +1,242 @@
+{
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff13-depots",
+        "ff13-store",
+        "ff13-292121",
+        "ff13-292122"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "FFXiiiLauncher.exe",
+      "white_data/prog/win/bin/ffxiiiimg.exe"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "292120"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "differences": {
+        "assets": {
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "wmp",
+                "paths": [
+                  "white_data/movie/z000.win32.wmp"
+                ],
+                "scope": "Movie filenames only. Tracks, codecs and language bindings are unverified."
+              }
+            ],
+            "evidence": {
+              "confidence": "documented_unverified",
+              "sources": [
+                "ff13-292121"
+              ]
+            },
+            "small_entries": {
+              "note": "Do not count these short entries as confirmed playable video.",
+              "paths": [
+                "white_data/movie/z000_1.win32.wmp"
+              ],
+              "size_bytes": 16
+            }
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-292121"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-depot-id",
+              "value": "292121"
+            }
+          ]
+        },
+        "depot_label": "JCK",
+        "resource_files": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-292121"
+            ]
+          },
+          "paths": [
+            "white_data/sys/filelist_scrc.win32.bin",
+            "white_data/sys/filelistc.win32.bin",
+            "white_data/sys/white_imgc.win32.bin",
+            "white_data/sys/white_scrc.win32.bin",
+            "white_data/sys/white_scrc.win32.sdat"
+          ],
+          "scope": "Selected system and patch files. The suffixes are not language declarations."
+        }
+      },
+      "id": "steam-jck"
+    },
+    {
+      "differences": {
+        "assets": {
+          "video_with_audio": {
+            "containers": [
+              {
+                "format": "wmp",
+                "paths": [
+                  "white_data/movie/z000.win32.wmp",
+                  "white_data/movie/z000_us.win32.wmp"
+                ],
+                "scope": "Movie filenames only. Tracks, codecs and language bindings are unverified."
+              }
+            ],
+            "evidence": {
+              "confidence": "documented_unverified",
+              "sources": [
+                "ff13-292122"
+              ]
+            },
+            "small_entries": {
+              "note": "Do not count these short entries as confirmed playable video.",
+              "paths": [
+                "white_data/movie/z000_1.win32.wmp",
+                "white_data/movie/z000_1_us.win32.wmp"
+              ],
+              "size_bytes": 16
+            }
+          }
+        },
+        "build_identity": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-292122"
+            ]
+          },
+          "version_markers": [
+            {
+              "source": "steam-depot-id",
+              "value": "292122"
+            }
+          ]
+        },
+        "depot_label": "NE",
+        "resource_files": {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "ff13-292122"
+            ]
+          },
+          "paths": [
+            "white_data/sys/filelist_scrc.win32.bin",
+            "white_data/sys/filelist_scru.win32.bin",
+            "white_data/sys/filelistc.win32.bin",
+            "white_data/sys/filelistu.win32.bin",
+            "white_data/sys/white_imgc.win32.bin",
+            "white_data/sys/white_imgu.win32.bin",
+            "white_data/sys/white_scrc.win32.bin",
+            "white_data/sys/white_scrc.win32.sdat",
+            "white_data/sys/white_scru.win32.bin",
+            "white_data/sys/white_scru.win32.sdat"
+          ],
+          "scope": "Selected system and patch files. The suffixes are not language declarations."
+        }
+      },
+      "id": "steam-ne"
+    }
+  ],
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-depots",
+        "url": "https://steamdb.info/app/292120/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-store",
+        "url": "https://store.steampowered.com/app/292120/?l=english"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-292121",
+        "url": "https://steamdb.info/depot/292121/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff13-292122",
+        "url": "https://steamdb.info/depot/292122/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff13-depots"
+        ]
+      },
+      "id": "depot-scope",
+      "summary": "Keep the system, movie and patch files from the same depot together. A directory match alone does not identify a regional edition."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "ff13-depots"
+      ]
+    },
+    "reason": "No verified round trip for this layout. Inspect an isolated copy only.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "final-fantasy-xiii-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff13-depots",
+      "url": "https://steamdb.info/app/292120/depots/"
+    },
+    {
+      "id": "ff13-store",
+      "url": "https://store.steampowered.com/app/292120/?l=english"
+    },
+    {
+      "id": "ff13-292121",
+      "revision": "manifest-8072044898226043193",
+      "url": "https://steamdb.info/depot/292121/"
+    },
+    {
+      "id": "ff13-292122",
+      "revision": "manifest-293622978458769043",
+      "url": "https://steamdb.info/depot/292122/"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy XIII",
+    "game_id": "final-fantasy-xiii",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2014,
+    "stores": [
+      "steam"
+    ]
+  }
+}

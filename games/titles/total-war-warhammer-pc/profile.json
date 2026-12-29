@@ -1,0 +1,156 @@
+{
+  "assets": {
+    "audio_general": {
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-364362"
+            ]
+          },
+          "format": "Total War PackFile",
+          "paths": [
+            "data/audio_en.pack",
+            "data/audio_fr.pack",
+            "data/audio_ge.pack",
+            "data/audio_it.pack",
+            "data/audio_pl.pack",
+            "data/audio_ru.pack",
+            "data/audio_sp.pack"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pack-format"
+        ]
+      },
+      "scope": "Selected audio archive paths. Contents, language coverage and playback remain unverified."
+    },
+    "text": {
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "depot-364362"
+            ]
+          },
+          "format": "Total War PackFile",
+          "paths": [
+            "data/local_br.pack",
+            "data/local_cn.pack",
+            "data/local_cz.pack",
+            "data/local_en.pack",
+            "data/local_fr.pack",
+            "data/local_ge.pack",
+            "data/local_it.pack",
+            "data/local_kr.pack",
+            "data/local_pl.pack",
+            "data/local_ru.pack",
+            "data/local_sp.pack",
+            "data/local_tr.pack",
+            "data/local_zh.pack"
+          ]
+        }
+      ],
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "pack-format"
+        ]
+      },
+      "scope": "Depot paths only. Inner tables and subtitle coverage have not been verified."
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "depot-364361",
+        "depot-364362"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "required_relative_paths": [
+      "Warhammer.exe",
+      "data/data.pack"
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "mod_injection": {
+    "local_mods": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "mod-layout",
+          "pack-format"
+        ]
+      },
+      "format": "Total War PackFile",
+      "note": "Windows Steam layout from the community tool. Load order and game acceptance are untested.",
+      "path_scope": "install_root",
+      "paths": [
+        "data"
+      ]
+    }
+  },
+  "profile_id": "total-war-warhammer-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "mod-layout",
+      "url": "https://docs.rs/rpfm_lib/latest/src/rpfm_lib/games/supported_games.rs.html#2035-2038"
+    },
+    {
+      "id": "pack-format",
+      "url": "https://docs.rs/rpfm_lib/latest/rpfm_lib/files/pack/index.html"
+    },
+    {
+      "id": "store",
+      "url": "https://store.steampowered.com/app/364360/?l=english"
+    },
+    {
+      "id": "depot-364361",
+      "revision": "manifest-5812701280136689602",
+      "url": "https://steamdb.info/depot/364361/"
+    },
+    {
+      "id": "depot-364362",
+      "revision": "manifest-3432552975003696411",
+      "url": "https://steamdb.info/depot/364362/"
+    }
+  ],
+  "title": {
+    "display_name": "Total War: WARHAMMER",
+    "edition": "Steam Windows",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "store"
+      ]
+    },
+    "game_id": "total-war-warhammer",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2016,
+    "steam_app_id": 364360,
+    "stores": [
+      "steam"
+    ]
+  }
+}

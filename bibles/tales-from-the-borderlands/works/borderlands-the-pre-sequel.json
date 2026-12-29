@@ -1,17 +1,32 @@
 {
   "entries": [
     {
-      "edition": "edition-borderlands-the-pre-sequel-original",
       "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
       "id": "languages-edition-borderlands-the-pre-sequel-original",
       "kind": "voice_edition",
-      "language_support": {
+      "languages": {
         "de-DE": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         },
-        "en-US": {
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
@@ -20,14 +35,36 @@
           "full_audio": true,
           "interface": true,
           "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ru": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
-      "platform": "Windows",
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition-borderlands-the-pre-sequel-original-steam"
+        ],
+        "works": [
+          "borderlands-the-pre-sequel"
+        ]
+      },
       "source": {
-        "url": "https://store.steampowered.com/app/261640/Borderlands_The_PreSequel/?cc=pl&l=english"
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/261640/?l=english"
       },
       "status": "confirmed",
-      "storefront": "Steam"
+      "subject": {
+        "id": "borderlands-the-pre-sequel",
+        "type": "work"
+      }
     },
     {
       "evidence": "source_backed",
@@ -53,7 +90,7 @@
       "continuity-game-canon",
       "line-shooter-spin-offs"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "works": [
         "borderlands-the-pre-sequel"
@@ -123,6 +160,20 @@
         "status": "confirmed",
         "title_en": "Nintendo Switch Legendary Collection version",
         "year": 2020
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-borderlands-the-pre-sequel-original-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/261640/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Borderlands: The Pre-Sequel (Steam 261640, Windows)"
       }
     ],
     "evidence": "source_backed",

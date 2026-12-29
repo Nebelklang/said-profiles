@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import sys
+import unicodedata
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -57,12 +58,62 @@ def lookup(root, path):
     return item, sha256(raw).hexdigest()
 
 
-def origin(row, layer, path, digest):
-    url = row["source"].get("url")
+def citation_url(citation, identifier):
+    url = citation.get("url") if isinstance(citation, dict) else None
     if not isinstance(url, str) or not url.startswith("https://"):
-        raise ValueError(f"{row['id']} needs a cited HTTPS source")
+        raise ValueError(f"{identifier} needs a cited HTTPS source")
+    return url
+
+
+def origin(row, layer, path, digest):
+    url = citation_url(row["source"], row["id"])
     return {"ref": f"catalogue:{path}#{row['id']}", "revision": str(layer["revision"]),
             "sha256": digest, "url": url}
+
+
+def selected_attestations(row, args):
+    """Use one work's edition-specific citations before its general evidence."""
+    items = [item for item in row.get("attestations", [])
+             if isinstance(item, dict) and item.get("work") == args.work]
+    if not items:
+        return []
+    matches = ([item for item in items if item.get("edition") == args.edition]
+               or [item for item in items if not item.get("edition")])
+    if not matches:
+        raise ValueError(f"{row['id']} has no attestation for this edition")
+    return matches
+
+
+def term_citation(row, attestations):
+    if attestations:
+        return attestations[0].get("source", row["source"])
+    return row["source"]
+
+
+def _check_transfer(franchise, donor, work, defaults, criteria):
+    """The same membership must survive all four constraints."""
+    def members(data, field):
+        values = data.get(field)
+        if (not isinstance(values, list) or not values
+                or not all(isinstance(v, str) and v.strip() for v in values)):
+            raise ValueError("Invalid transfer scope: " + field)
+        return set(values)
+
+    for item in (donor, work):
+        if item.get("medium") != "game" or franchise not in members(item, "franchises"):
+            raise ValueError("Different franchise or medium")
+    for field in ("continuities", "lines"):
+        if field == "lines" and field not in defaults and field not in criteria:
+            continue
+        shared = members(donor, field) & members(work, field)
+        for limits in (defaults, criteria):
+            if field in limits:
+                if limits is defaults and isinstance(limits[field], str):
+                    shared &= {limits[field]}
+                else:
+                    shared &= members(limits, field)
+        if not shared:
+            raise ValueError("No shared term scope: " + field)
 
 
 def term_entry(row, source, layer, args, work, reused):
@@ -79,10 +130,10 @@ def term_entry(row, source, layer, args, work, reused):
         donor_id = identifier(criteria["works"][0])
         donor, _ = lookup(args.root, f"bibles/{args.franchise}/works/{donor_id}.json")
         donor = donor["work"]
-        if (donor_id == args.work or donor.get("id") != donor_id or donor.get("medium") != "game"
-                or not set(work["continuities"]) & set(donor.get("continuities", []))):
+        if donor_id == args.work or donor.get("id") != donor_id:
             raise ValueError(f"{row['id']} needs another game in this continuity")
         require_scope(layer.get("scope_defaults", {}), row["id"], args, donor, None)
+        _check_transfer(args.franchise, donor, work, layer.get("scope_defaults", {}), criteria)
         source["donor_work"] = donor_id
     else:
         require_scope(layer.get("scope_defaults", {}), row["id"], args, work, args.edition)
@@ -93,6 +144,10 @@ def term_entry(row, source, layer, args, work, reused):
         for field in ("continuities", "lines"):
             if criteria.get(field) and not set(criteria[field]) & set(work.get(field, [])):
                 raise ValueError(f"{row['id']} is outside this game's {field}")
+        matches = selected_attestations(row, args)
+        if matches:
+            citation = term_citation(row, matches)
+            source = {**source, "url": citation_url(citation, row["id"])}
     subject = row["subject"]["id"]
     if not isinstance(subject, str) or not subject:
         raise ValueError(f"{row['id']} needs a stable term or character ID")
@@ -106,6 +161,37 @@ def term_entry(row, source, layer, args, work, reused):
     return entry
 
 
+def term_reference(row, attestation):
+    return attestation.get("reference") or term_citation(row, [attestation]).get("ref")
+
+
+def term_sources(row, attestations):
+    """Show only citations applicable to this selection, without catalogue notes."""
+    result = []
+    for attestation in attestations or [{}]:
+        citation = term_citation(row, [attestation])
+        url = citation_url(citation, row["id"])
+        parts = urlsplit(url)
+        if not parts.hostname or parts.username is not None or "\\" in parts.netloc:
+            raise ValueError(f"{row['id']} needs a public source without credentials")
+        source = {"url": url}
+        fields = {"surface": attestation.get("surface") or row.get("surface") or citation.get("type"),
+                  "reference": term_reference(row, attestation),
+                  "version": citation.get("version"), "build": citation.get("build")}
+        normalization = citation.get("normalization")
+        if normalization in ("removed_initial_lf", "removed_terminal_lf", "removed_terminal_space",
+                             "removed_matching_english_suffix", "NFC",
+                             "collapse spacing, omit sentence-final punctuation",
+                             "remove discretionary soft hyphens"):
+            fields["normalization"] = normalization
+        for key, value in fields.items():
+            if isinstance(value, str) and value:
+                source[key] = value
+        if source not in result:
+            result.append(source)
+    return result
+
+
 def localized_entries(args, root_path, participants=(), *, discover=False):
     base = args.root / root_path / "localization" / args.locale / args.localization_line
     paths = [base.with_suffix(".json"), base / f"{args.work}.json"]
@@ -117,6 +203,8 @@ def localized_entries(args, root_path, participants=(), *, discover=False):
         if not path.is_file():
             continue
         relative = path.relative_to(args.root).as_posix()
+        if path.resolve() != args.root.resolve() / relative:
+            raise ValueError("Localization file redirected outside its catalogue path")
         document, digest = lookup(args.root, relative)
         for row in document.get("entries", []):
             subject = row.get("subject", {}).get("id")
@@ -192,49 +280,115 @@ def fact_entry(row, source, layer, args, work):
     return result
 
 
+def _edition_ref(references, selected):
+    hits = [e for e in references if (e.get("id") if isinstance(e, dict)
+            else e.removeprefix("edition:") if isinstance(e, str) else None) == selected]
+    if not hits:
+        raise ValueError("Edition is not in this work")
+    if len(hits) != 1:
+        raise ValueError("Ambiguous edition")
+    return hits[0]
+
+
+def _edition_record(entries, selected, work):
+    matches = []
+    for row in entries:
+        works = row.get("scope", {}).get("works", [])
+        if (row.get("kind") == "edition" and row.get("subject", {}).get("id")
+                in (selected, "edition:" + selected) and isinstance(works, list) and work in works):
+            matches.append(row)
+    if len(matches) != 1:
+        raise ValueError("Missing or ambiguous edition record")
+    record = matches[0]
+    if record.get("status") != "confirmed" or record.get("evidence") != "source_backed":
+        raise ValueError("Unconfirmed edition record")
+    return record
+
+
 def chosen_edition(args, root_path, work):
     if args.edition == "original-release":
         return None
-    references = work.get("editions", [])
-    for inline in references:
-        if isinstance(inline, dict) and inline.get("id") == args.edition:
-            return inline
-
-    subject = "edition:" + args.edition
-    if subject in references:
-        franchise, _ = lookup(args.root, root_path + "/franchise.json")
-        matches = [row for row in franchise.get("entries", [])
-                   if row.get("kind") == "edition" and row.get("subject", {}).get("id") == subject
-                   and args.work in row.get("scope", {}).get("works", [])]
-        if len(matches) == 1:
-            return matches[0]
-    raise ValueError("Edition is not in this work's catalogue")
+    ref = _edition_ref(work.get("editions", []), args.edition)
+    if isinstance(ref, dict):
+        return ref
+    franchise, _ = lookup(args.root, root_path + "/franchise.json")
+    return _edition_record(franchise.get("entries", []), args.edition, args.work)
 
 
 def edition_matches_store(edition, scope):
-    for source in [edition.get("source"), *edition.get("sources", []), *edition.get("additional_sources", [])]:
+    sources = [edition.get("source")]
+    for field in ("sources", "additional_sources", "sources_additional"):
+        extra = edition.get(field)
+        if isinstance(extra, list):
+            sources.extend(extra)
+    for source in sources:
         if not isinstance(source, dict) or not isinstance(source.get("url"), str):
             continue
-        url = urlsplit(source["url"])
+        try:
+            url = urlsplit(source["url"])
+        except ValueError:
+            continue
         if url.scheme != "https":
             continue
         path = url.path.strip("/").split("/")
-        if scope["store"] == "steam" and url.hostname == "store.steampowered.com":
+        if scope["store"] == "steam" and url.netloc.lower() == "store.steampowered.com":
             if path[:2] == ["app", scope["store_app_id"]]:
                 return True
-        if scope["store"] == "gog" and url.hostname == "www.gog.com":
+        if scope["store"] == "gog" and url.netloc.lower() == "www.gog.com":
             if len(path) >= 2 and path[-2:] == ["game", scope["store_product_slug"]]:
                 return True
-        if scope["store"] == "playstation" and url.hostname == "store.playstation.com":
+        if scope["store"] == "playstation" and url.netloc.lower() == "store.playstation.com":
             if len(path) == 3 and path[1:] == ["product", scope["store_product_id"]]:
                 return True
-        if scope["store"] == "apple-tv" and url.netloc == "tv.apple.com" and len(path) == 4:
+        if scope["store"] == "apple-tv" and url.netloc.lower() == "tv.apple.com" and len(path) == 4:
             if path[1] in {"movie", "show", "episode"} and f"{path[0]}:{path[3]}" == scope["store_product_id"]:
                 return True
     return False
 
 
+def store_voice_row(row, args, edition):
+    """Select one locale from a complete, edition-bound store language table."""
+    languages = row.get("languages")
+    flags = languages.get(args.locale) if isinstance(languages, dict) else None
+    scope = {"type": "distribution", "edition": args.edition}
+    store = row.get("platform")
+    if store == "Apple TV":
+        product = getattr(args, "apple_tv_offer", None)
+        scope.update(store="apple-tv", platform="apple-tv", store_product_id=product)
+        columns = {"audio": "audio", "subtitles": "subtitles"}
+        platform = "Apple TV"
+        valid_line = args.localization_line in (None, "film-l10n")
+    elif store == "Steam":
+        product = args.steam_app
+        scope.update(store="steam", platform="windows", store_app_id=product)
+        columns = {"interface": "interface", "full_audio": "audio", "subtitles": "subtitles"}
+        platform = "Windows"
+        valid_line = args.localization_line == "game-l10n"
+    else:
+        raise ValueError(f"{row['id']} has no supported store language table")
+    platforms = edition.get("platforms") if edition else None
+    if (not product or not valid_line or row.get("status") != "confirmed"
+            or row.get("evidence") != "source_backed"
+            or row.get("scope") != {"works": [args.work], "editions": [args.edition]}
+            or not edition or edition.get("status") != "confirmed"
+            or (edition.get("platform") != platform and
+                (not isinstance(platforms, list) or platform not in platforms))
+            or not edition_matches_store(edition, scope)
+            or not edition_matches_store({"source": row.get("source")}, scope)
+            or not isinstance(flags, dict) or flags.keys() != columns.keys()
+            or any(type(value) is not bool for value in flags.values())):
+        raise ValueError(f"{row['id']} needs a matching {store} edition and complete language row")
+    tracks = [track for key, track in columns.items() if flags[key]]
+    value = {"scope": scope, "state": "present" if "audio" in tracks else "absent", "tracks": tracks}
+    return {**row, "locale": args.locale, "availability": value, "tracks": tracks,
+            "subject": {"id": row["id"], "type": "voice_edition"}}
+
+
 def voice_entry(row, source, args, edition):
+    if args.localization_line and row.get("localization_line") not in (None, f"{args.locale}:{args.localization_line}"):
+        raise ValueError(f"{row['id']} belongs to another localization line")
+    if row.get("evidence_surface") == "store_language_table" and "availability" not in row:
+        row = store_voice_row(row, args, edition)
     value = row.get("availability")
     if (row.get("kind") != "voice_edition" or row.get("locale") != args.locale
             or row.get("scope", {}).get("works") != [args.work] or not isinstance(value, dict)):
@@ -272,6 +426,13 @@ def voice_entry(row, source, args, edition):
             value = {**value, "tracks": tracks}
         elif edition is not None and not scope.get("edition") and not edition_matches_store(edition, scope):
             raise ValueError(f"{row['id']} does not match the catalogue edition's distributor product")
+        if store == "steam" and "tracks" in row:
+            tracks = row["tracks"]
+            if (not isinstance(tracks, list) or any(t not in ("interface", "audio", "subtitles") for t in tracks)
+                    or len(set(tracks)) != len(tracks) or value.get("state") not in ("present", "absent", "unknown")
+                    or ("audio" in tracks) != (value["state"] == "present")):
+                raise ValueError(f"{row['id']} has inconsistent Steam audio and subtitle evidence")
+            value = {**value, "tracks": tracks}
     elif kind not in {"work", "conflict"}:
         raise ValueError(f"{row['id']} does not have a supported project scope")
     status = row["status"]
@@ -282,10 +443,57 @@ def voice_entry(row, source, args, edition):
             "scope": {"locales": [args.locale]}, "predicate": "voice_availability", "value": value}
 
 
-def discover(args, root_path, work, facts, work_path):
+def current_public_profile(row, work_id):
+    return (row.get("public_profile") is True
+            and row.get("revealed_in") == {"work": work_id}
+            and row.get("kind") == "world_fact"
+            and row.get("subject", {}).get("type") == "character"
+            and not row.get("spoiler_policy") and not row.get("preserve_ambiguity"))
+
+
+ACCESSIBILITY_TRACKS = (("audio_description", "audio"), ("sdh", "subtitles"),
+                        ("closed_caption", "subtitles"))
+
+
+def track_details(row, locale, tracks):
+    """Report only explicitly listed features for the selected language."""
+    details = {"tracks": tracks}
+    if row["platform"] == "Apple TV":
+        features = []
+        for feature, required in ACCESSIBILITY_TRACKS:
+            locales = row.get(feature + "_locales", [])
+            if not isinstance(locales, list) or not all(isinstance(tag, str) for tag in locales):
+                raise ValueError(f"{row['id']} needs a list of locales for {feature}")
+            if locale in locales:
+                if required not in tracks:
+                    raise ValueError(f"{row['id']} lists {feature} without {required}")
+                features.append(feature)
+        details["accessibility"] = features
+    return details
+
+
+def voice_scope(value, args):
+    # An unqualified product record and its selected edition can describe the same release.
+    scope = value["scope"]
+    if scope.get("type") == "distribution":
+        scope = {"edition": args.edition, **scope}
+    return compact(dict(sorted(scope.items())))
+
+
+def discover(args, root_path, work, facts, work_path, edition):
     """Return selectable IDs only, without exporting a whole catalogue."""
-    needle = args.find.casefold()
-    terms = localized_entries(args, root_path, discover=True)
+    def search_key(text):
+        return unicodedata.normalize("NFC", text.casefold())
+
+    needle = search_key(args.find)
+
+    def matches(*values):
+        return needle in search_key(" ".join(v for v in values if isinstance(v, str)))
+
+    seen_voices = set()
+    audio_only = {}
+    details = getattr(args, "voice_details", False)
+    terms = {} if details else localized_entries(args, root_path, discover=True)
     for row, layer, path, sha in terms.values():
         if row.get("revealed_in"):
             continue
@@ -294,18 +502,115 @@ def discover(args, root_path, work, facts, work_path):
         except ValueError:
             continue
         subject = row.get("character", item["subject"])
-        if needle in " ".join((subject, row["target"], row["id"])).casefold():
-            yield ["term", row["id"], subject, row["target"]]
+        label = row["subject"].get("label_en")
+        attestations = selected_attestations(row, args)
+        references = (term_reference(row, entry) for entry in attestations or [{}])
+        if matches(subject, row["target"], row["id"], label, *references):
+            result = ["term", row["id"], subject, row["target"]]
+            if getattr(args, "term_sources", False):
+                result.append(term_sources(row, attestations))
+            yield result
     for row, layer, path, sha in facts.values():
-        if row.get("revealed_in") or (path != work_path and not character_note(row)):
+        if row.get("revealed_in") and not current_public_profile(row, args.work):
+            continue
+        if path != work_path and not character_note(row):
+            continue
+        if row.get("kind") == "voice_edition":
+            if path != work_path or (work["medium"] != "game" and not getattr(args, "apple_tv_offer", None)):
+                continue
+            try:
+                voice = voice_entry(row, origin(row, layer, path, sha), args, edition)
+            except ValueError:
+                continue
+            state = voice["value"].get("state")
+            if state in ("present", "absent", "unknown") and voice["status"] == "confirmed":
+                result = ["voice", row["id"], args.locale, state]
+                value = voice["value"]
+                if not matches(*result):
+                    continue
+                key = voice_scope(value, args), state
+                if "tracks" not in value:
+                    audio_only.setdefault(key, result)
+                    continue
+                evidence = key, tuple(sorted(value["tracks"]))
+                if details:
+                    info = track_details(row, args.locale, value["tracks"])
+                    result.append(info)
+                    evidence += (tuple(info.get("accessibility", [])),)
+                if evidence not in seen_voices:
+                    seen_voices.add(evidence)
+                    yield result
             continue
         try:
             item = fact_entry(row, origin(row, layer, path, sha), layer, args, work)
         except ValueError:
             continue
         label = row["subject"].get("label_en", "")
-        if needle in " ".join((item["subject"], label, item["value"])).casefold():
+        if matches(item["subject"], label, item["value"]):
             yield ["fact", row["id"], item["subject"], label]
+    # A track list also answers the audio question for the same product and state.
+    # Only matching results participate so a specific legacy ID remains searchable.
+    for key, *_ in seen_voices:
+        audio_only.pop(key, None)
+    yield from audio_only.values()
+
+
+def discover_locales(args, root_path, work, work_path, edition):
+    """Search term layers only, preserving the locale of every selectable ID."""
+    directory = args.root / root_path / "localization"
+    if not directory.is_dir():
+        return
+    if directory.resolve() != args.root.resolve() / root_path / "localization":
+        raise ValueError("Localization directory outside the catalogue")
+    for folder in sorted(directory.iterdir(), key=lambda p: p.name):
+        if not LANGUAGE_TAG.fullmatch(folder.name) or not folder.is_dir():
+            continue
+        selected = argparse.Namespace(**vars(args))
+        selected.locale = folder.name
+        for match in discover(selected, root_path, work, {}, work_path, edition):
+            yield [folder.name, *match]
+
+
+def listed_tracks(edition, locale):
+    """Report only tracks explicitly listed on an individual public media page."""
+    patterns = {
+        "Netflix": r"https://www\.netflix\.com/[a-z]{2}/title/[0-9]+",
+        "Crunchyroll": r"https://www\.crunchyroll\.com/series/[A-Z0-9]+/[a-z0-9-]+",
+        "Apple TV": r"https://tv\.apple\.com/[a-z]{2}/(?:movie|show)/[a-z0-9-]+/umc\.cmc\.[a-z0-9]+",
+    }
+    source = edition.get("source")
+    url = source.get("url") if isinstance(source, dict) else None
+    platform = edition.get("platform")
+    if (edition.get("status") != "confirmed" or edition.get("evidence") != "source_backed"
+            or edition.get("evidence_surface") != "public_track_list"
+            or not isinstance(platform, str) or platform not in patterns
+            or not isinstance(url, str) or not re.fullmatch(patterns[platform], url)):
+        raise ValueError("Choose a confirmed public track listing for this edition")
+    tracks = {}
+    fields = [("audio_languages", "audio"), ("subtitle_languages", "subtitles")]
+    fields.extend((feature + "_locales", feature) for feature, _ in ACCESSIBILITY_TRACKS)
+    separate = "separate_audio_description_locales"
+    fields.append((separate, "audio_description"))
+    for field, track in fields:
+        values = edition.get(field, [])
+        if (not isinstance(values, list)
+                or not all(isinstance(v, str) and LANGUAGE_TAG.fullmatch(v) for v in values)
+                or len(values) != len(set(values))):
+            raise ValueError(f"Invalid track list for {field}")
+        for tag in values:
+            listed = tracks.setdefault(tag, [])
+            if field == separate and ("audio" in listed or track in listed):
+                raise ValueError("Conflicting standalone audio description")
+            listed.append(track)
+    if not tracks:
+        raise ValueError("Empty public track listing")
+    for tag, values in tracks.items():
+        if any(f in values and track not in values
+               and not (f == "audio_description" and tag in edition.get(separate, []))
+               for f, track in ACCESSIBILITY_TRACKS):
+            raise ValueError("Accessibility feature without the corresponding listed track")
+    return [["listing", edition["id"], tag, tracks[tag], url]
+            for tag in sorted(tracks) if locale is None or tag == locale]
 
 
 def export(args, *, scene=None, view=None):
@@ -324,6 +629,16 @@ def export(args, *, scene=None, view=None):
             or not isinstance(work.get("medium"), str)):
         raise ValueError("Selected work needs an exact franchise and medium binding")
     apple_offer = getattr(args, "apple_tv_offer", None)
+    if getattr(args, "listed_tracks", False):
+        if (work["medium"] not in {"film", "series", "episode"} or work.get("status") != "confirmed"
+                or scene is not None or args.localization_line or args.term or args.voice or args.fact
+                or args.reuse or args.steam_app or args.gog_product or args.playstation_product or apple_offer
+                or any(getattr(args, field, None) for field in ("voice_details", "term_sources", "find", "out"))):
+            raise ValueError("Use --listed-tracks separately with one confirmed screen edition")
+        matches = [e for e in work.get("editions", []) if isinstance(e, dict) and e.get("id") == args.edition]
+        if len(matches) != 1:
+            raise ValueError("Select exactly one catalogue listing")
+        return listed_tracks(matches[0], None if getattr(args, "all_locales", False) else args.locale)
     if work["medium"] != "game" and (args.reuse or (args.voice and not apple_offer)):
         raise ValueError("Game distributors and term donors require a game project")
     if apple_offer and work["medium"] not in {"film", "series", "episode"}:
@@ -334,6 +649,40 @@ def export(args, *, scene=None, view=None):
         elif args.term or args.reuse or scene is not None or getattr(args, "find", None) is not None:
             raise ValueError("Choose a localization line for this medium")
     edition = chosen_edition(args, root_path, work)
+    all_locales = getattr(args, "all_locales", False)
+    if getattr(args, "voice_details", False):
+        if (not getattr(args, "find", None) or not args.find.strip() or scene is not None
+                or args.term or args.voice or args.reuse or args.fact or getattr(args, "term_sources", False)
+                or args.gog_product or args.playstation_product or bool(args.steam_app) == bool(apple_offer)):
+            raise ValueError("Use --voice-details with --find and one Steam or Apple TV product")
+        tables = {}
+        locales = set()
+        for row in document.get("entries", []):
+            if (row.get("kind") != "voice_edition" or row.get("evidence_surface") != "store_language_table"
+                    or "availability" in row or not isinstance(row.get("languages"), dict)
+                    or row.get("scope") != {"works": [args.work], "editions": [args.edition]}):
+                continue
+            if row["id"] in tables:
+                raise ValueError(f"Duplicate catalogue ID {row['id']}")
+            tables[row["id"]] = row, work_layer, work_path, work_digest
+            locales.update(row["languages"])
+        results = []
+        for locale in sorted(locales) if all_locales else [args.locale]:
+            if not LANGUAGE_TAG.fullmatch(locale):
+                raise ValueError("Invalid catalogue language tag in store table")
+            args.locale = locale
+            results.extend(discover(args, root_path, work, tables, work_path, edition))
+        return results
+    if all_locales or getattr(args, "term_sources", False):
+        if not getattr(args, "find", None) or not args.find.strip():
+            raise ValueError("Term discovery requires a nonempty --find query")
+        if (scene is not None or args.term or args.voice or args.reuse or args.fact
+                or args.steam_app or args.gog_product or args.playstation_product
+                or getattr(args, "apple_tv_offer", None)):
+            raise ValueError("Search terms separately from export and store selections")
+        if all_locales:
+            return list(discover_locales(args, root_path, work, work_path, edition))
+        return list(discover(args, root_path, work, {}, work_path, edition))
     facts = {}
     if args.fact or scene is not None or getattr(args, "find", None) is not None:
         for doc, path, sha in fact_sources(args, root_path, work, document, work_path, work_digest):
@@ -342,9 +691,10 @@ def export(args, *, scene=None, view=None):
                     raise ValueError(f"Duplicate catalogue ID {row['id']}")
                 facts[row["id"]] = row, doc["layer"], path, sha
     if getattr(args, "find", None) is not None:
-        return list(discover(args, root_path, work, facts, work_path))
+        return list(discover(args, root_path, work, facts, work_path, edition))
     entries = []
     participants, described, relations = set(), set(), set()
+    public_profiles, cues = [], []
     if scene is not None:
         # Validate before expanding the requested selection. No scene text is
         # interpreted as instructions or used for fuzzy character matching.
@@ -360,7 +710,8 @@ def export(args, *, scene=None, view=None):
             if ((row["kind"] != "world_fact" and not character_note(row))
                     or row["status"] != "confirmed" or row.get("preserve_ambiguity")
                     or row.get("spoiler_policy")
-                    or row["evidence"] != "source_backed" or row.get("revealed_in")
+                    or row["evidence"] != "source_backed"
+                    or (row.get("revealed_in") and not current_public_profile(row, args.work))
                     or not isinstance(row.get("text_en"), str) or not row["text_en"].strip()):
                 continue
             people = set(row.get("participants", []))
@@ -373,14 +724,26 @@ def export(args, *, scene=None, view=None):
                     continue
                 if row["id"] not in args.fact:
                     args.fact.append(row["id"])
+                if current_public_profile(row, args.work):
+                    public_profiles.append(row["id"])
                 if len(people) == 1:
                     described.update(people)
                     if row["subject"].get("label_en"):
                         view.setdefault("people", {})[next(iter(people))] = row["subject"]["label_en"]
                 if len(people) == 2 and people == participants and row.get("relationship"):
                     relations.add(row["relationship"])
+                    for cue in row.get("address_cues", []):
+                        if (cue["evidence"] == "inference" and cue["locale"] == args.locale
+                                and cue["speaker"] == scene["speaker"]
+                                and [cue["listener"]] == scene.get("to")
+                                and cue["setting"] == scene.get("setting")
+                                and cue["situation"] == scene.get("situation")
+                                and scene.get("relationship", "unknown") in ("unknown", row["relationship"])):
+                            cues.append((row["id"], cue))
     terms = localized_entries(args, root_path, participants) if args.term or args.reuse or participants else {}
     for selected, reused in [(value, False) for value in args.term] + [(value, True) for value in args.reuse]:
+        if selected not in terms:
+            raise ValueError(f"No term {selected!r} in the selected language layers. Check --locale and --localization-line with --find.")
         row, layer, path, digest = terms[selected]
         entry = term_entry(row, origin(row, layer, path, digest), layer, args, work, reused)
         entries.append(entry)
@@ -396,15 +759,27 @@ def export(args, *, scene=None, view=None):
     if len({e["subject"] for e in entries}) != len(entries):
         raise ValueError("Choose only one spelling or variant per term")
     voices = {row["id"]: row for row in document.get("entries", [])}
+    voice_scopes = set()
     for selected in args.voice:
+        if selected not in voices:
+            raise ValueError(f"No voice record {selected!r} for this work. Check the store and edition with --find voice.")
         row = voices[selected]
-        entries.append(voice_entry(row, origin(row, work_layer, work_path, work_digest), args, edition))
+        entry = voice_entry(row, origin(row, work_layer, work_path, work_digest), args, edition)
+        key = voice_scope(entry["value"], args)
+        if key in voice_scopes:
+            raise ValueError("Choose only one voice record per distribution or work scope")
+        voice_scopes.add(key)
+        entries.append(entry)
     if args.fact:
         for selected in args.fact:
+            if selected not in facts:
+                raise ValueError(f"No fact {selected!r} in this work and continuity. Check the selection with --find.")
             row, layer, path, sha = facts[selected]
             entries.append(fact_entry(row, origin(row, layer, path, sha), layer, args, work))
     if scene is not None:
-        guidance = address(args, scene, relations)
+        guidance = address(args, scene, relations, cues=cues)
+        if public_profiles:
+            guidance["current_profiles"] = public_profiles
         if participants - described:
             guidance["missing_profiles"] = sorted(participants - described)
         if view.get("people"):
@@ -440,12 +815,19 @@ def main():
     parser.add_argument("--work", required=True, type=identifier)
     parser.add_argument("--edition", required=True, type=edition_id,
                         help="A catalogue edition ID, or original-release for a title-level project")
-    parser.add_argument("--locale", type=locale_tag, default="de-DE")
+    language = parser.add_mutually_exclusive_group()
+    language.add_argument("--locale", type=locale_tag, default="de-DE")
+    language.add_argument("--all-locales", action="store_true",
+                          help="Compare available locales with --find or --listed-tracks")
+    parser.add_argument("--voice-details", action="store_true",
+                        help="With --find voice, show tracks for an exact Steam or Apple TV listing")
+    parser.add_argument("--term-sources", action="store_true",
+                        help="With --find, list only terms and append their selected citations")
     parser.add_argument("--localization-line", type=identifier,
                         help="Select a catalogue language line, for example original")
     parser.add_argument("--term", action="append", default=[], help="Confirmed, in-scope catalogue term ID")
     parser.add_argument("--reuse", action="append", default=[], help="Explicitly reuse a term from the same continuity")
-    parser.add_argument("--voice", action="append", default=[], help="Include one scoped German voice evidence record")
+    parser.add_argument("--voice", action="append", default=[], help="Include one scoped voice evidence record for the selected locale")
     parser.add_argument("--fact", action="append", default=[], help="Include one confirmed fact in the selected continuity and work")
     distribution = parser.add_mutually_exclusive_group()
     distribution.add_argument("--steam-app", help="Bind Steam voice evidence to the exact Windows release")
@@ -456,16 +838,24 @@ def main():
                               help="Bind audio evidence to the exact Apple TV country and catalogue ID")
     destination = parser.add_mutually_exclusive_group(required=True)
     destination.add_argument("--out", type=Path)
-    destination.add_argument("--find", help="List matching work facts and localized terms as JSONL")
+    destination.add_argument("--listed-tracks", action="store_true",
+                             help="Show explicitly listed media tracks without inferring availability")
+    destination.add_argument("--find", help="List matching work facts, localized terms and scoped voice evidence as JSONL")
     parser.add_argument("--agent-out", type=Path, help="Additional compact UTF-8 JSONL for agents")
     parser.add_argument("--max-bytes", type=int, default=4096, help="Maximum bytes per agent line, including LF")
     parser.add_argument("--dialogue", type=Path, help="JSON with speaker, addressees and scene context")
     parser.add_argument("--unit", help="Copy direct dialogue cues to this exact SAID inventory ID")
     args = parser.parse_args()
+    if args.voice_details and args.find is None:
+        parser.error("--voice-details requires --find")
+    if args.term_sources and args.find is None:
+        parser.error("--term-sources requires --find")
+    if args.all_locales and args.find is None and not args.listed_tracks:
+        parser.error("--all-locales requires --find or --listed-tracks")
     try:
-        if args.find is not None:
+        if args.find is not None or args.listed_tracks:
             if args.dialogue or args.agent_out or args.term or args.voice or args.fact or args.reuse:
-                raise ValueError("Use --find separately from export selections")
+                raise ValueError("Use discovery separately from export selections")
             for record in export(args):
                 sys.stdout.buffer.write((compact(record) + "\n").encode("utf-8"))
             return

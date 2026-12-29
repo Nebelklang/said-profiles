@@ -1,4 +1,178 @@
 {
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-ff-iv-pixel-remaster-steam",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "en": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "es-ES": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "it-IT": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "ja-JP": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "pt-BR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "ru": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "th": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "zh-CN": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        },
+        "zh-TW": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": false
+        }
+      },
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition:ff-iv:pixel-remaster-steam"
+        ],
+        "works": [
+          "ff-iv"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/1173800/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ff-iv",
+        "type": "work"
+      }
+    },
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-ff-iv-steam-312750",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "pt-BR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ru": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "th": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-CN": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-TW": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition:ff-iv:3d-pc"
+        ],
+        "works": [
+          "ff-iv"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/312750/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ff-iv",
+        "type": "work"
+      }
+    }
+  ],
   "layer": {
     "evidence": "source_backed",
     "id": "work:ff-iv",
@@ -8,7 +182,7 @@
       "continuity:ff-iv",
       "line:mainline-games"
     ],
-    "revision": 1,
+    "revision": 4,
     "scope_defaults": {
       "franchise": "final-fantasy",
       "works": [
@@ -23,6 +197,15 @@
   },
   "schema": "said.bible.layer.v1",
   "work": {
+    "additional_sources": [
+      {
+        "observed_date": "2026-12-28",
+        "url": "https://na.finalfantasy.com/en/histories/"
+      }
+    ],
+    "aliases": [
+      "Final Fantasy II (North America)"
+    ],
     "catalog_order": 8,
     "continuities": [
       "continuity:ff-iv"
@@ -243,6 +426,20 @@
         "title_en": "3D Remake — Steam version",
         "work_status": "released",
         "year": 2014
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition:ff-iv:pixel-remaster-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/1173800/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Final Fantasy IV Pixel Remaster (Steam, Windows)"
       }
     ],
     "evidence": "source_backed",
@@ -285,6 +482,7 @@
     "status": "confirmed",
     "text_en": "Numbered installment 4; the cited portal records the Japanese release history.",
     "title_en": "Final Fantasy IV",
+    "title_ja": "ファイナルファンタジーIV",
     "work_status": "released",
     "year": 1991
   }

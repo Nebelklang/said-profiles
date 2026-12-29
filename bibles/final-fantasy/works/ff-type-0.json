@@ -1,4 +1,77 @@
 {
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-ff-type-0-steam-340170",
+      "kind": "voice_edition",
+      "languages": {
+        "de-DE": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-CN": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-TW": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition:ff-type-0:hd-pc"
+        ],
+        "works": [
+          "ff-type-0"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/340170/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ff-type-0",
+        "type": "work"
+      }
+    }
+  ],
   "layer": {
     "evidence": "source_backed",
     "id": "work:ff-type-0",
@@ -9,7 +82,7 @@
       "line:fabula-nova-crystallis",
       "line:type-0"
     ],
-    "revision": 1,
+    "revision": 3,
     "scope_defaults": {
       "franchise": "final-fantasy",
       "works": [
@@ -24,6 +97,12 @@
   },
   "schema": "said.bible.layer.v1",
   "work": {
+    "additional_sources": [
+      {
+        "observed_date": "2026-12-28",
+        "url": "https://jp.finalfantasy.com/histories/"
+      }
+    ],
     "catalog_order": 161,
     "continuities": [
       "continuity:ff-type-0"
@@ -57,6 +136,12 @@
         "year": 2015
       },
       {
+        "additional_sources": [
+          {
+            "observed_date": "2026-12-28",
+            "url": "https://store.steampowered.com/app/340170/?l=english"
+          }
+        ],
         "date_region": "Steam storefront",
         "evidence": "source_backed",
         "id": "edition:ff-type-0:hd-pc",
@@ -115,6 +200,7 @@
     "status": "confirmed",
     "text_en": "The Orience-based game originally released on PSP.",
     "title_en": "Final Fantasy Type-0",
+    "title_ja": "ファイナルファンタジー 零式",
     "work_status": "released",
     "year": 2011
   }

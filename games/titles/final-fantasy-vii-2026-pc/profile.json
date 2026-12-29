@@ -1,0 +1,109 @@
+{
+  "assets": {
+    "text": {
+      "containers": [
+        {
+          "format": "lgp",
+          "paths": [
+            "ff7/workingdir/data/field/fflevel.lgp",
+            "ff7/workingdir/data/field/flevel.lgp",
+            "ff7/workingdir/data/field/gflevel.lgp",
+            "ff7/workingdir/data/field/jfleve.lgp",
+            "ff7/workingdir/data/field/sflevel.lgp"
+          ],
+          "scope": "Field archive filenames only. A locale-to-file mapping has not been verified for this release."
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff7r26-base"
+        ]
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "sources": [
+        "ff7r26-depots",
+        "ff7r26-base"
+      ]
+    },
+    "fingerprint_schema": "said.game.build-identity.v1",
+    "negative_guards": [
+      "FF7_Launcher.exe"
+    ],
+    "required_relative_paths": [
+      "FFVII.exe",
+      "ff7/workingdir/data/field/flevel.lgp"
+    ],
+    "version_markers": [
+      {
+        "source": "steam-app-id",
+        "value": "3837340"
+      },
+      {
+        "source": "steam-depot-id",
+        "value": "3837341"
+      }
+    ]
+  },
+  "evidence": {
+    "confidence": "documented_unverified",
+    "sources": [
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7r26-depots",
+        "url": "https://steamdb.info/app/3837340/depots/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "ff7r26-base",
+        "url": "https://steamdb.info/depot/3837341/"
+      }
+    ]
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "ff7r26-depots",
+          "ff7r26-base"
+        ]
+      },
+      "id": "separate-steam-release",
+      "summary": "The 2013 Steam app uses a different root. Do not copy its modification instructions to this release."
+    }
+  ],
+  "profile_id": "final-fantasy-vii-2026-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "ff7r26-depots",
+      "url": "https://steamdb.info/app/3837340/depots/"
+    },
+    {
+      "id": "ff7r26-base",
+      "revision": "manifest-5022990313627134241",
+      "url": "https://steamdb.info/depot/3837341/"
+    }
+  ],
+  "title": {
+    "display_name": "Final Fantasy VII (2026)",
+    "game_id": "final-fantasy-vii-2026",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ]
+  }
+}

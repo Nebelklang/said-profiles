@@ -1,0 +1,189 @@
+{
+  "assets": {
+    "subtitles": {
+      "addressing": "Video-relative path with extension replaced by .txt. Lines starting with / are comments. Multiple lines can share one interval.",
+      "containers": [
+        {
+          "evidence": {
+            "claim_status": "source_supported",
+            "confidence": "documented_unverified",
+            "source_refs": [
+              "packaging"
+            ]
+          },
+          "format": "ZIP",
+          "member_paths": [
+            "sequenceaudio/**/*.txt"
+          ],
+          "path_scope": "build_output",
+          "paths": [
+            "base.wz"
+          ]
+        }
+      ],
+      "coverage": {
+        "complete_catalog_ids": [
+          "ca_ES",
+          "de",
+          "es",
+          "fr",
+          "hu",
+          "id",
+          "it",
+          "ja_JP",
+          "ko",
+          "nl",
+          "pt",
+          "pt_BR",
+          "ru",
+          "tr",
+          "uk_UA",
+          "zh_CN",
+          "zh_TW"
+        ],
+        "distinct_keys": 178,
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "scenes",
+            "catalogs",
+            "reader"
+          ]
+        },
+        "main_catalogs": 41,
+        "scope": "Nonempty non-fuzzy exact matches for all distinct subtitle keys, including entries identical to source. IDs follow catalog filenames.",
+        "script_files": 49,
+        "source_rows": 181
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "scenes",
+          "reader",
+          "timing",
+          "clock",
+          "time-unit"
+        ]
+      },
+      "format": "UTF-8 text with x, y, start, end and quoted gettext key",
+      "path_patterns": [
+        "data/base/sequenceaudio/**/*.txt"
+      ],
+      "scope": "Campaign sequence subtitle scripts in the 4.7.0 source tree. Runtime availability depends on the video, subtitle setting and build.",
+      "timing": {
+        "note": "Position offsets use a 640 by 480 reference.",
+        "precision": "decimal",
+        "unit": "seconds"
+      },
+      "translation_catalogs": {
+        "binding": "Exact singular msgid without context. Use the main catalog, excluding the separate guide domain.",
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "catalogs",
+            "translation-policy",
+            "translation-build",
+            "reader"
+          ]
+        },
+        "format": "GNU gettext PO",
+        "note": "The project accepts community contributions. A catalog may contain empty entries. Catalog presence alone does not establish playback or publisher authorship.",
+        "path_patterns": [
+          "po/*.po"
+        ]
+      }
+    }
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "mod_injection": {
+    "campaign": {
+      "archive_format": "ZIP",
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "campaign-mods"
+        ]
+      },
+      "member_paths": [
+        "mod-info.json"
+      ],
+      "name_patterns": [
+        "*.wz"
+      ],
+      "note": "Campaign packages require root metadata. Subtitle-only replacement has not been tested.",
+      "path_scope": "configuration_directory",
+      "paths": [
+        "mods/campaign"
+      ]
+    }
+  },
+  "profile_id": "warzone-2100-source",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "campaign-mods",
+      "url": "https://github.com/Warzone2100/warzone2100/blob/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/doc/CampaignMods.md"
+    },
+    {
+      "id": "catalogs",
+      "url": "https://github.com/Warzone2100/warzone2100/tree/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/po"
+    },
+    {
+      "id": "clock",
+      "url": "https://github.com/Warzone2100/warzone2100/blob/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/lib/sequence/sequence.cpp#L1015-L1018"
+    },
+    {
+      "id": "packaging",
+      "url": "https://github.com/Warzone2100/warzone2100/blob/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/data/CMakeLists.txt#L455-L477"
+    },
+    {
+      "id": "reader",
+      "url": "https://github.com/Warzone2100/warzone2100/blob/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/src/seqdisp.cpp#L800-L894"
+    },
+    {
+      "id": "release",
+      "url": "https://github.com/Warzone2100/warzone2100/releases/tag/4.7.0"
+    },
+    {
+      "id": "scenes",
+      "url": "https://github.com/Warzone2100/warzone2100/tree/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/data/base/sequenceaudio"
+    },
+    {
+      "id": "time-unit",
+      "url": "https://www.xiph.org/theora/doc/libtheora-1.2/theora_8h.html"
+    },
+    {
+      "id": "timing",
+      "url": "https://github.com/Warzone2100/warzone2100/blob/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/lib/sequence/sequence.cpp#L878-L885"
+    },
+    {
+      "id": "translation-build",
+      "url": "https://github.com/Warzone2100/warzone2100/blob/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/po/CMakeLists.txt#L177-L199"
+    },
+    {
+      "id": "translation-policy",
+      "url": "https://github.com/Warzone2100/warzone2100/blob/7d3d8e51a61ceee89e6bf672a41337e1a9cd7392/doc/Translations.md"
+    }
+  ],
+  "title": {
+    "display_name": "Warzone 2100",
+    "distribution": "source",
+    "edition": "4.7.0 source distribution",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "release"
+      ]
+    },
+    "game_id": "warzone-2100"
+  }
+}

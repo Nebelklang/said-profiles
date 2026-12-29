@@ -184,6 +184,52 @@
           "caption-format"
         ]
       },
+      "file_inventory": {
+        "additional_pairs": [
+          {
+            "stem": "portal2_dlc2/resource/subtitles_pirate"
+          }
+        ],
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "p2-captions"
+          ]
+        },
+        "note": "The korean and koreana filenames coexist. The pirate pair is specific to the second DLC. These suffixes do not establish additional languages or playback support.",
+        "scope": "Paired .dat and .txt caption resources in depot 621, excluding movie sidecars.",
+        "shared_filename_suffixes": [
+          "brazilian",
+          "bulgarian",
+          "czech",
+          "danish",
+          "dutch",
+          "english",
+          "finnish",
+          "french",
+          "german",
+          "greek",
+          "hungarian",
+          "italian",
+          "japanese",
+          "korean",
+          "koreana",
+          "latam",
+          "norwegian",
+          "polish",
+          "portuguese",
+          "romanian",
+          "russian",
+          "schinese",
+          "spanish",
+          "swedish",
+          "tchinese",
+          "thai",
+          "turkish",
+          "ukrainian"
+        ]
+      },
       "language_path_template": "<documented_content_root>/resource/subtitles_<steam_language>.{txt,dat}",
       "note": "Inventory both table families and preserve the DLC layer and movie-caption association for each match. Exact per-locale table selection and fallback need runtime evidence."
     },
@@ -536,7 +582,7 @@
     "strategy": "local_additional_dlc_or_explicit_overlay_candidate"
   },
   "profile_id": "portal-2",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "roundtrip_status": {
     "audio_voice": {
       "R0_byte_identical": {
@@ -721,6 +767,11 @@
     {
       "id": "p2-vpk",
       "url": "https://steamdb.info/depot/621/?vpk=881"
+    },
+    {
+      "id": "p2-captions",
+      "revision": "manifest-8786616599162249757",
+      "url": "https://steamdb.info/depot/621/"
     }
   ],
   "title": {

@@ -109,6 +109,194 @@
       },
       "same_container_as": "audio_voice"
     },
+    "resources": {
+      "depot_samples": [
+        {
+          "depot": 377161,
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_bink"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Sounds.ba2"
+          ]
+        },
+        {
+          "depot": 377163,
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_core"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Interface.ba2"
+          ]
+        },
+        {
+          "depot": 377164,
+          "depot_label": "English",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_en"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 377165,
+          "depot_label": "French",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_dfr"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_fr.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 377166,
+          "depot_label": "German",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_dde"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_de.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 377167,
+          "depot_label": "Italian",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_dit"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_it.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 377168,
+          "depot_label": "Spanish - Spain",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_des"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_es.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 393880,
+          "depot_label": "Polish",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-393880"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 393881,
+          "depot_label": "Russian",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-393881"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 393882,
+          "depot_label": "Portuguese - Brazil",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "depot-393882"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 393883,
+          "depot_label": "Traditional Chinese",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_zh"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices.ba2",
+            "Fallout4_Default.ini"
+          ]
+        },
+        {
+          "depot": 393884,
+          "depot_label": "Japanese",
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "fo4_dja"
+            ]
+          },
+          "paths": [
+            "Data/Fallout4 - Voices_jp.ba2",
+            "Data/Fallout4 - Voices_rep_ja.ba2",
+            "Fallout4_Default.ini"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "sources": [
+          "fo4_bink",
+          "fo4_core",
+          "fo4_en",
+          "fo4_dfr",
+          "fo4_dde",
+          "fo4_dit",
+          "fo4_des",
+          "depot-393880",
+          "depot-393881",
+          "depot-393882",
+          "fo4_zh",
+          "fo4_dja"
+        ]
+      },
+      "note": "Selected depot file names. Labels apply to depots only. Snapshots can differ in date and are not an installation manifest.",
+      "steam_app_id": 377160
+    },
     "subtitles": {
       "engine_finding_ref": "creation-localized-plugin-strings",
       "evidence": {
@@ -290,6 +478,21 @@
       },
       {
         "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-393880",
+        "url": "https://steamdb.info/depot/393880/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-393881",
+        "url": "https://steamdb.info/depot/393881/"
+      },
+      {
+        "confidence": "documented_unverified",
+        "ref": "depot-393882",
+        "url": "https://steamdb.info/depot/393882/"
       }
     ]
   },
@@ -307,12 +510,20 @@
           "fo4_store",
           "fo4_locale",
           "fo4_en",
-          "fo4_zh"
+          "fo4_zh",
+          "fo4_dfr",
+          "fo4_dde",
+          "fo4_dit",
+          "fo4_des",
+          "depot-393880",
+          "depot-393881",
+          "depot-393882",
+          "fo4_dja"
         ]
       },
       "id": "steam-full-audio-conflicts",
       "severity": "high",
-      "summary": "Steam audio flags exceed Bethesda's documented dub coverage. The Traditional Chinese depot even lists the same voice archive name and size as the English depot."
+      "summary": "The Steam listing checked on 2026-12-28 marks six full-audio languages. The English, Polish, Russian, Brazilian Portuguese and Traditional Chinese depot samples all list Fallout4 - Voices.ba2. Keep the depot and manifest with the path. Do not assign a dub using the basename."
     }
   ],
   "locales": {
@@ -372,7 +583,7 @@
     "strategy": "separate_localized_plugin_and_asset_package"
   },
   "profile_id": "fallout-4-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "roundtrip_status": {
     "audio_voice": {
       "R0_byte_identical": {
@@ -396,14 +607,17 @@
   "source_references": [
     {
       "id": "fo4_bink",
+      "revision": "manifest-5983086794954940044",
       "url": "https://steamdb.info/depot/377161/"
     },
     {
       "id": "fo4_core",
+      "revision": "manifest-5944191827186292545",
       "url": "https://steamdb.info/depot/377163/"
     },
     {
       "id": "fo4_dde",
+      "revision": "manifest-5627643066330450040",
       "url": "https://steamdb.info/depot/377166/"
     },
     {
@@ -412,22 +626,27 @@
     },
     {
       "id": "fo4_des",
+      "revision": "manifest-3728836035123485280",
       "url": "https://steamdb.info/depot/377168/"
     },
     {
       "id": "fo4_dfr",
+      "revision": "manifest-2033965788399743191",
       "url": "https://steamdb.info/depot/377165/"
     },
     {
       "id": "fo4_dit",
+      "revision": "manifest-7494413550139810042",
       "url": "https://steamdb.info/depot/377167/"
     },
     {
       "id": "fo4_dja",
+      "revision": "manifest-7858461782713595876",
       "url": "https://steamdb.info/depot/393884/"
     },
     {
       "id": "fo4_en",
+      "revision": "manifest-8492427313392140315",
       "url": "https://steamdb.info/depot/377164/"
     },
     {
@@ -448,6 +667,7 @@
     },
     {
       "id": "fo4_zh",
+      "revision": "manifest-8665224215527782698",
       "url": "https://steamdb.info/depot/393883/"
     },
     {
@@ -469,6 +689,21 @@
     {
       "id": "xtranslator",
       "url": "https://www.nexusmods.com/fallout4/mods/215?2_OPTIONAL=&tab=articles"
+    },
+    {
+      "id": "depot-393880",
+      "revision": "manifest-4656512446653497676",
+      "url": "https://steamdb.info/depot/393880/"
+    },
+    {
+      "id": "depot-393881",
+      "revision": "manifest-9220466047319762009",
+      "url": "https://steamdb.info/depot/393881/"
+    },
+    {
+      "id": "depot-393882",
+      "revision": "manifest-8191305962459798887",
+      "url": "https://steamdb.info/depot/393882/"
     }
   ],
   "title": {

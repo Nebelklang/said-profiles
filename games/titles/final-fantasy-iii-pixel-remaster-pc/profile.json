@@ -1,4 +1,34 @@
 {
+  "assets": {
+    "text": {
+      "addressables": {
+        "catalog": "FINAL FANTASY III_Data/StreamingAssets/aa/catalog.json",
+        "evidence": {
+          "confidence": "documented_unverified",
+          "sources": [
+            "pr3-depot"
+          ]
+        },
+        "settings": "FINAL FANTASY III_Data/StreamingAssets/aa/settings.json"
+      },
+      "containers": [
+        {
+          "evidence": {
+            "confidence": "documented_unverified",
+            "sources": [
+              "pr3-depot"
+            ]
+          },
+          "format": "unity-assetbundle",
+          "paths": [
+            "FINAL FANTASY III_Data/StreamingAssets/aa/StandaloneWindows64/common_message_assets_all_f5aca5f0e2b4f522d4e6a698ca4c9249.bundle",
+            "FINAL FANTASY III_Data/StreamingAssets/aa/StandaloneWindows64/message_assets_all_07fb59bf9938266640c0a811664e1596.bundle"
+          ],
+          "scope": "Message bundle filenames in this depot snapshot. Internal entries and translation coverage require separate inspection."
+        }
+      ]
+    }
+  },
   "build_identity": {
     "evidence": {
       "confidence": "documented_unverified",
@@ -9,7 +39,8 @@
     },
     "fingerprint_schema": "said.game.build-identity.v1",
     "required_relative_paths": [
-      "FINAL FANTASY III_Data/StreamingAssets/aa/StandaloneWindows64/"
+      "FINAL FANTASY III.exe",
+      "FINAL FANTASY III_Data/StreamingAssets/aa/catalog.json"
     ],
     "version_markers": [
       {
@@ -42,7 +73,7 @@
   ],
   "kind": "title",
   "profile_id": "final-fantasy-iii-pixel-remaster-pc",
-  "profile_version": "0.1.0",
+  "profile_version": "0.1.1",
   "schema": "said.game.profile.v1",
   "shared_findings": [
     "ff-pixel-remaster-steam"
@@ -50,6 +81,7 @@
   "source_references": [
     {
       "id": "pr3-depot",
+      "revision": "manifest-7859181212942529104",
       "url": "https://steamdb.info/depot/1173791/"
     },
     {

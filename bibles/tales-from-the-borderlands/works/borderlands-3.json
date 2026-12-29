@@ -1,17 +1,32 @@
 {
   "entries": [
     {
-      "edition": "edition-borderlands-3-steam",
       "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
       "id": "languages-edition-borderlands-3-steam",
       "kind": "voice_edition",
-      "language_support": {
+      "languages": {
         "de-DE": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         },
-        "en-US": {
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
@@ -20,14 +35,51 @@
           "full_audio": true,
           "interface": true,
           "subtitles": true
+        },
+        "ko-KR": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "pt-BR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ru": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-CN": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "zh-TW": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
-      "platform": "Windows",
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition-borderlands-3-steam"
+        ],
+        "works": [
+          "borderlands-3"
+        ]
+      },
       "source": {
+        "observed_date": "2026-12-28",
         "url": "https://store.steampowered.com/app/397540/?l=english"
       },
       "status": "confirmed",
-      "storefront": "Steam"
+      "subject": {
+        "id": "borderlands-3",
+        "type": "work"
+      }
     },
     {
       "actor": "actor:ray-chase",
@@ -275,7 +327,7 @@
       "continuity-game-canon",
       "line-mainline-games"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "works": [
         "borderlands-3"
@@ -325,6 +377,9 @@
       {
         "evidence": "source_backed",
         "id": "edition-borderlands-3-steam",
+        "platforms": [
+          "Windows"
+        ],
         "source": {
           "url": "https://store.steampowered.com/app/397540/?l=english"
         },

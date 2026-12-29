@@ -1,33 +1,60 @@
 {
   "entries": [
     {
-      "edition": "edition-tales-from-the-borderlands-rerelease",
       "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
       "id": "languages-edition-tales-from-the-borderlands-rerelease",
       "kind": "voice_edition",
-      "language_support": {
+      "languages": {
         "de-DE": {
           "full_audio": false,
           "interface": true,
           "subtitles": true
         },
-        "en-US": {
+        "en": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         },
-        "ja-JP": {
+        "es-ES": {
           "full_audio": false,
-          "interface": false,
-          "subtitles": false
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "pt-BR": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
         }
       },
-      "platform": "Windows",
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition-tales-from-the-borderlands-rerelease-steam"
+        ],
+        "works": [
+          "tales-from-the-borderlands"
+        ]
+      },
       "source": {
+        "observed_date": "2026-12-28",
         "url": "https://store.steampowered.com/app/330830/?l=english"
       },
       "status": "confirmed",
-      "storefront": "Steam"
+      "subject": {
+        "id": "tales-from-the-borderlands",
+        "type": "work"
+      }
     },
     {
       "edition": "edition-tales-from-the-borderlands-rerelease",
@@ -558,7 +585,7 @@
       "continuity-game-canon",
       "line-tales-adventures"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "works": [
         "tales-from-the-borderlands"
@@ -631,6 +658,20 @@
         "status": "confirmed",
         "title_en": "Complete season on Nintendo Switch",
         "year": 2021
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-tales-from-the-borderlands-rerelease-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/330830/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Tales from the Borderlands (Steam 330830, Windows)"
       }
     ],
     "episodes": [

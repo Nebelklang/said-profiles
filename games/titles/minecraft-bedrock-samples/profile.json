@@ -1,0 +1,144 @@
+{
+  "assets": {
+    "subtitles": {
+      "event_bindings": {
+        "binding": "Look up exact subtitle field values in the language catalogs. Keep each regional filename separate.",
+        "evidence": {
+          "claim_status": "source_supported",
+          "confidence": "documented_unverified",
+          "source_refs": [
+            "sounds",
+            "english",
+            "german"
+          ]
+        },
+        "format": "json",
+        "paths": [
+          "resource_pack/sounds/sound_definitions.json"
+        ]
+      },
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "catalogs",
+          "english",
+          "german",
+          "sounds",
+          "release"
+        ]
+      },
+      "format": "lang",
+      "index_paths": [
+        "resource_pack/texts/languages.json"
+      ],
+      "paths": [
+        "resource_pack/texts/en_US.lang",
+        "resource_pack/texts/en_GB.lang",
+        "resource_pack/texts/de_DE.lang",
+        "resource_pack/texts/es_ES.lang",
+        "resource_pack/texts/es_MX.lang",
+        "resource_pack/texts/fr_FR.lang",
+        "resource_pack/texts/fr_CA.lang",
+        "resource_pack/texts/it_IT.lang",
+        "resource_pack/texts/ja_JP.lang",
+        "resource_pack/texts/ko_KR.lang",
+        "resource_pack/texts/pt_BR.lang",
+        "resource_pack/texts/pt_PT.lang",
+        "resource_pack/texts/ru_RU.lang",
+        "resource_pack/texts/zh_CN.lang",
+        "resource_pack/texts/zh_TW.lang",
+        "resource_pack/texts/nl_NL.lang",
+        "resource_pack/texts/bg_BG.lang",
+        "resource_pack/texts/cs_CZ.lang",
+        "resource_pack/texts/da_DK.lang",
+        "resource_pack/texts/el_GR.lang",
+        "resource_pack/texts/fi_FI.lang",
+        "resource_pack/texts/hu_HU.lang",
+        "resource_pack/texts/id_ID.lang",
+        "resource_pack/texts/nb_NO.lang",
+        "resource_pack/texts/pl_PL.lang",
+        "resource_pack/texts/sk_SK.lang",
+        "resource_pack/texts/sv_SE.lang",
+        "resource_pack/texts/tr_TR.lang",
+        "resource_pack/texts/uk_UA.lang"
+      ],
+      "scope": "Official sample resource pack only. A matching key documents an entry, not actual playback, completeness or a timed subtitle stream."
+    }
+  },
+  "inherits": [
+    "engine:custom"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "syntax",
+          "english",
+          "sounds"
+        ]
+      },
+      "id": "file-scope",
+      "summary": "Language files mix interface strings and sound captions. Do not assign dialogue timing by filename. Authoring guidance uses a tab followed by # to terminate the value before comments."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "terms"
+      ]
+    },
+    "reason": "Metadata only. No package output or deployment has been tested. Check the sample license before reuse.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "minecraft-bedrock-samples",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "release",
+      "url": "https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.3"
+    },
+    {
+      "id": "terms",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/v1.26.70.3/LICENSE.md"
+    },
+    {
+      "id": "catalogs",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/v1.26.70.3/resource_pack/texts/languages.json"
+    },
+    {
+      "id": "english",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/v1.26.70.3/resource_pack/texts/en_US.lang"
+    },
+    {
+      "id": "german",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/v1.26.70.3/resource_pack/texts/de_DE.lang"
+    },
+    {
+      "id": "sounds",
+      "url": "https://github.com/Mojang/bedrock-samples/blob/v1.26.70.3/resource_pack/sounds/sound_definitions.json"
+    },
+    {
+      "id": "syntax",
+      "url": "https://learn.microsoft.com/en-us/minecraft/creator/documents/preparingrawtextforlocalization?view=minecraft-bedrock-stable"
+    }
+  ],
+  "title": {
+    "display_name": "Minecraft Bedrock Edition",
+    "distribution": "source",
+    "edition": "Bedrock Samples v1.26.70.3",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "release"
+      ]
+    },
+    "game_id": "minecraft-bedrock"
+  }
+}

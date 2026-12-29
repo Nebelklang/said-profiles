@@ -1,4 +1,42 @@
 {
+  "entries": [
+    {
+      "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
+      "id": "audio-ff-vii-ever-crisis-steam-2484110",
+      "kind": "voice_edition",
+      "languages": {
+        "en": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
+          "full_audio": false,
+          "interface": true,
+          "subtitles": true
+        }
+      },
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition:ff-vii-ever-crisis:steam"
+        ],
+        "works": [
+          "ff-vii-ever-crisis"
+        ]
+      },
+      "source": {
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/2484110/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "ff-vii-ever-crisis",
+        "type": "work"
+      }
+    }
+  ],
   "layer": {
     "evidence": "source_backed",
     "id": "work:ff-vii-ever-crisis",
@@ -9,7 +47,7 @@
       "line:ffvii-extended-products",
       "line:mobile-games"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "franchise": "final-fantasy",
       "works": [
@@ -24,6 +62,12 @@
   },
   "schema": "said.bible.layer.v1",
   "work": {
+    "additional_sources": [
+      {
+        "observed_date": "2026-12-28",
+        "url": "https://www.jp.square-enix.com/tgs23/lineup/ffvii_ec/"
+      }
+    ],
     "catalog_order": 272,
     "continuities": [
       "continuity:ff-vii-ever-crisis"
@@ -37,7 +81,22 @@
       "text_en": "The partition is an editorial fact-inheritance scope, not a publisher ruling on canon."
     },
     "date_region": "international",
-    "editions": [],
+    "editions": [
+      {
+        "evidence": "source_backed",
+        "id": "edition:ff-vii-ever-crisis:steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/2484110/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "FINAL FANTASY VII EVER CRISIS (Steam 2484110, Windows)"
+      }
+    ],
     "evidence": "source_backed",
     "franchises": [
       "final-fantasy"
@@ -79,6 +138,7 @@
     "status": "confirmed",
     "text_en": "A mobile work combining retold Final Fantasy VII material with new stories.",
     "title_en": "Final Fantasy VII Ever Crisis",
+    "title_ja": "ファイナルファンタジーVII エバークライシス",
     "work_status": "released",
     "year": 2023
   }

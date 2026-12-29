@@ -1,26 +1,60 @@
 {
   "entries": [
     {
-      "edition": "edition-borderlands-enhanced",
       "evidence": "source_backed",
+      "evidence_surface": "store_language_table",
       "id": "languages-edition-borderlands-enhanced",
       "kind": "voice_edition",
-      "language_support": {
+      "languages": {
         "de-DE": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         },
-        "en-US": {
+        "en": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "es-ES": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "fr-FR": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "it-IT": {
+          "full_audio": true,
+          "interface": true,
+          "subtitles": true
+        },
+        "ja-JP": {
           "full_audio": true,
           "interface": true,
           "subtitles": true
         }
       },
-      "source": {
-        "url": "https://store.steampowered.com/app/729040?l=english"
+      "platform": "Steam",
+      "scope": {
+        "editions": [
+          "edition-borderlands-enhanced-steam"
+        ],
+        "works": [
+          "borderlands"
+        ]
       },
-      "status": "confirmed"
+      "source": {
+        "observed_date": "2026-12-28",
+        "url": "https://store.steampowered.com/app/729040/?l=english"
+      },
+      "status": "confirmed",
+      "subject": {
+        "id": "borderlands",
+        "type": "work"
+      }
     },
     {
       "edition": "edition-borderlands-goty",
@@ -154,7 +188,7 @@
       "continuity-game-canon",
       "line-mainline-games"
     ],
-    "revision": 1,
+    "revision": 2,
     "scope_defaults": {
       "works": [
         "borderlands"
@@ -216,6 +250,20 @@
         "status": "confirmed",
         "title_en": "Nintendo Switch Game of the Year Edition",
         "year": 2020
+      },
+      {
+        "evidence": "source_backed",
+        "id": "edition-borderlands-enhanced-steam",
+        "kind": "platform",
+        "platforms": [
+          "Windows"
+        ],
+        "source": {
+          "observed_date": "2026-12-28",
+          "url": "https://store.steampowered.com/app/729040/?l=english"
+        },
+        "status": "confirmed",
+        "title_en": "Borderlands Game of the Year Enhanced (Steam 729040, Windows)"
       }
     ],
     "evidence": "source_backed",

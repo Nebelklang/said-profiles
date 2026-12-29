@@ -422,6 +422,157 @@ declared continuity or line parents. The parent layer and the fact must both
 apply to the target work. Use the `--edition` printed in the work profile or
 `original-release` for a work without an edition selection.
 
+### Check an audio listing before choosing a translation
+
+Use the exact store product, edition and language. This example looks up
+Latin American Spanish for the Windows Steam edition of Space Marine 2.
+
+```text
+python -I -B tools/export_bible_context.py --franchise warhammer --work space-marine-2 --edition space-marine-2-steam --steam-app 2183900 --locale es-419 --find voice
+```
+
+The last field describes full audio for that listing. `absent` means the
+store does not list full audio in that language. `unknown` keeps an unresolved
+case open, such as a separate regional download. No result means there is no
+matching exportable record. Repeat with `es-ES` to check Spanish for Spain.
+Do not apply one region's result to the other. Use the returned ID with
+`--voice` and the same options instead of `--find voice` when exporting.
+
+Search with either the source name or translated label. For example, the
+Stardew Valley Steam glossary also accepts a resource key such as
+`WateringCan_Name`. Identical translations can be different items. Keep the
+returned subject ID when choosing one. The installed-game entries record
+the observed build and resource key. The store link identifies the edition.
+For Bridge Constructor Portal, use the key from the installed language asset
+to distinguish its terminology from the other Portal games.
+
+```text
+python -I -B tools/export_bible_context.py --franchise stardew-valley --work stardew-valley --edition stardew-valley-steam --locale de-DE --find "Watering Can"
+python -I -B tools/export_bible_context.py --franchise half-life-portal --work bridge-constructor-portal --edition bridge-constructor-portal-steam --locale de-DE --find LC_LO_RepulsionGel
+```
+
+For Apple TV, match the country and catalogue ID to the edition. For example,
+the US listing below includes German subtitles. Its `absent` result refers
+only to German audio in this offer. The German offer lists both tracks.
+Choose `film-l10n` for these language tables and `screen-publicity` for
+a localized listing title.
+
+```text
+python -I -B tools/export_bible_context.py --franchise minecraft --work a-minecraft-movie --edition a-minecraft-movie-apple-tv-us --apple-tv-offer us:umc.cmc.1od4a1ayyjqn43uz8fel7ei5e --localization-line film-l10n --locale de-DE --find voice
+```
+
+Add `--voice-details` to a Steam or Apple TV `--find voice` query to see
+the selected listing's language table. Replace `--locale de-DE` with
+`--all-locales` to compare its languages. The fourth field still describes
+audio. A fifth field contains the listed tracks. For Apple TV it also lists
+reported accessibility features, where `audio_description` means described
+audio, `sdh` subtitles for deaf and hard-of-hearing viewers, and
+`closed_caption` closed captions. An empty list means no features were
+recorded. Audio-only records without a full language table are excluded.
+The example above with `--voice-details` returns the following row.
+
+```json
+["voice","audio-a-minecraft-movie-apple-tv-us","de-DE","absent",{"tracks":["subtitles"],"accessibility":["sdh"]}]
+```
+
+Use `--listed-tracks` for an edition with a public track list. The command
+reads the catalogue offline. For example, compare the languages listed on
+the German Netflix page for Dragon Quest Your Story.
+
+```text
+python -I -B tools/export_bible_context.py --franchise dragon-quest --work dq-your-story --edition dq-your-story-netflix-de --listed-tracks --all-locales
+```
+
+Replace `--all-locales` with `--locale tr` to see the Turkish entry.
+Each JSON line gives the record type `listing`, edition, locale, explicitly
+listed tracks and source URL. An omitted track or language remains unknown.
+Listings can vary by storefront, account and time. This query does not check
+playback or produce a voice availability claim for a translation job.
+
+The Minecraft Bedrock glossary uses Mojang's published resource samples.
+The Java glossary uses the language resources distributed for Java Edition
+26.4.1, including community translations. Its English reference locale is
+`en-GB`. Search with the selected edition's key. A shared spelling can have
+different resource keys and citations. File evidence does not establish
+which wording appears on screen under a particular resource pack.
+
+```text
+python -I -B tools/export_bible_context.py --franchise minecraft --work minecraft --edition minecraft-bedrock --locale fr-CA --find item.ender_pearl.name
+python -I -B tools/export_bible_context.py --franchise minecraft --work minecraft --edition minecraft-java --locale de-DE --find item.minecraft.totem_of_undying
+```
+
+Use `--all-locales` with a nonempty `--find` query to compare terms without
+guessing language tags. Each JSONL row contains the locale followed by the
+usual term result, for example
+`["de-DE","term","loc-de-de-mc-item-totem","term:mc-item-totem","Totem der Unsterblichkeit"]`.
+Select the returned locale and term ID together for export. The search stays
+within one work, edition and localization line. It excludes voice evidence,
+facts and donor terms. Missing rows do not prove a translation is absent.
+
+```text
+python -I -B tools/export_bible_context.py --franchise minecraft --work minecraft --edition minecraft-java --all-locales --find item.minecraft.totem_of_undying
+```
+
+Use `--term-sources` with `--find` to append a list of citations for each
+matching term. This mode omits voice and fact rows. Each citation contains
+its URL and, when available, the evidence surface, reference, version,
+build and recognized normalization steps (such as removing an exact English
+suffix from a localized title). A store URL can identify a game whose string was checked locally.
+For example, `installed_game_string` refers to an installed build and
+`game_manual` refers to a manual. A title in a published achievement only
+confirms that wording on that surface.
+
+You can pass a displayed reference back to `--find` with the same work and
+edition. The search compares the selected references as substrings. For
+example, to compare the first hero in the Chaos Rising manual across locales, run
+
+```sh
+python -I -B tools/export_bible_context.py --franchise warhammer --work chaos-rising --edition edition-chaos-rising-feral-mac-steam --all-locales --find i_7a_heroes:strong:1 --term-sources
+```
+
+```text
+python -I -B tools/export_bible_context.py --franchise warhammer --work space-marine --edition edition-space-marine-master-crafted --locale de-DE --term-sources --find "Ground Pound"
+```
+
+Preserve the tag supplied by each source. The Steam manual for Monster
+Hunter World: Iceborne distinguishes `de`, `zh-Hans` and `zh-Hant` without
+specifying a country. Its chapter headings and weapon names apply to the
+manual. Pokémon UNITE uses regional roster pages. Its species names can
+share a decision with an existing Pokédex entry, while its battle roles
+apply only to this game.
+
+```text
+python -I -B tools/export_bible_context.py --franchise monster-hunter --work iceborne --edition iceborne-steam --all-locales --find "Switch Axe"
+python -I -B tools/export_bible_context.py --franchise pokemon --work game-pokemon-unite --edition original-release --all-locales --find species:charizard
+```
+
+For Warcraft, the current class and race glossary uses `wow-modern`.
+Timeline headings use `game-catalog` on their respective works.
+A film title under `screen-publicity` identifies regional marketing only.
+It provides no evidence about the spoken dialogue or subtitle tracks.
+
+```text
+python -I -B tools/export_bible_context.py --franchise warcraft --work world-of-warcraft --edition wow-modern --locale de-DE --find Mage
+python -I -B tools/export_bible_context.py --franchise warcraft --work warcraft-film-2016 --edition original-release --locale de-DE --localization-line screen-publicity --find Warcraft
+```
+
+For published game data, search by field reference to keep regional
+variants apart. The League of Legends references identify a specific Riot
+Data Dragon version. Their scope excludes the Arcane series.
+
+```text
+python -I -B tools/export_bible_context.py --franchise arcane-league-of-legends --work league-of-legends --edition lol-windows --locale de-DE --find data.SummonerFlash.name
+```
+
+Achievement terms cite a public achievement key. Their wording can differ
+from a game menu or manual. Keep the work and edition selected and choose
+one spelling per term. Search by the public key for the selected edition,
+even if the translated title has no words in common with the English one.
+
+```console
+python -I -B tools/export_bible_context.py --franchise half-life-portal --work portal-2 --edition portal-2-steam --locale de-DE --find ACH.BLUE_GEL
+```
+
 ### Two terms from a real game
 
 Use this optional example to check the full path from catalogue search to

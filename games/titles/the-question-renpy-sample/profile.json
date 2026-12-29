@@ -1,0 +1,120 @@
+{
+  "assets": {
+    "text": {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "translation",
+          "catalogs"
+        ]
+      },
+      "format": "Ren'Py translation script (.rpy)",
+      "note": "Paths are relative to the sample root (the_question). Match dialogue by translation identifier and menu strings by original text within this release. These are script translations with no verified subtitle timeline.",
+      "paths": [
+        "game/tl/czech/script.rpy",
+        "game/tl/danish/script.rpy",
+        "game/tl/french/script.rpy",
+        "game/tl/italian/script.rpy",
+        "game/tl/japanese/script.rpy",
+        "game/tl/korean/script.rpy",
+        "game/tl/malay/script.rpy",
+        "game/tl/russian/script.rpy",
+        "game/tl/schinese/script.rpy",
+        "game/tl/spanish/script.rpy",
+        "game/tl/tchinese/script.rpy",
+        "game/tl/ukrainian/script.rpy"
+      ]
+    }
+  },
+  "inherits": [
+    "engine:renpy"
+  ],
+  "kind": "title",
+  "known_pitfalls": [
+    {
+      "evidence": {
+        "claim_status": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "catalogs",
+          "translation",
+          "czech",
+          "japanese"
+        ]
+      },
+      "id": "language-scope",
+      "summary": "Language folders are project labels. Keep Simplified and Traditional Chinese separate. A translation block can have an empty target or changed formatting tags. Check controls before applying text."
+    }
+  ],
+  "mod_injection": {
+    "evidence": {
+      "claim": "inference",
+      "source_refs": [
+        "script",
+        "catalogs"
+      ]
+    },
+    "reason": "Source sample only. Do not execute scripts during inspection. No packaged release or deployment tested.",
+    "strategy": "not_recommended"
+  },
+  "profile_id": "the-question-renpy-sample",
+  "profile_version": "0.1.0",
+  "resource_files": {
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "script"
+      ]
+    },
+    "paths": [
+      "game/script.rpy"
+    ]
+  },
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "release",
+      "url": "https://www.renpy.org/release/8.6.2"
+    },
+    {
+      "id": "translation",
+      "url": "https://www.renpy.org/doc/html/translation.html"
+    },
+    {
+      "id": "script",
+      "revision": "b31387f3cdc2f642d65e4ecedbea2f47587d90cc",
+      "url": "https://github.com/renpy/renpy/blob/b31387f3cdc2f642d65e4ecedbea2f47587d90cc/the_question/game/script.rpy"
+    },
+    {
+      "id": "catalogs",
+      "revision": "b31387f3cdc2f642d65e4ecedbea2f47587d90cc",
+      "url": "https://github.com/renpy/renpy/tree/b31387f3cdc2f642d65e4ecedbea2f47587d90cc/the_question/game/tl"
+    },
+    {
+      "id": "czech",
+      "revision": "b31387f3cdc2f642d65e4ecedbea2f47587d90cc",
+      "url": "https://github.com/renpy/renpy/blob/b31387f3cdc2f642d65e4ecedbea2f47587d90cc/the_question/game/tl/czech/script.rpy"
+    },
+    {
+      "id": "japanese",
+      "revision": "b31387f3cdc2f642d65e4ecedbea2f47587d90cc",
+      "url": "https://github.com/renpy/renpy/blob/b31387f3cdc2f642d65e4ecedbea2f47587d90cc/the_question/game/tl/japanese/script.rpy"
+    }
+  ],
+  "title": {
+    "display_name": "The Question",
+    "distribution": "source",
+    "edition": "Ren'Py 8.6.2.26112614 source sample",
+    "evidence": {
+      "claim_status": "source_supported",
+      "confidence": "documented_unverified",
+      "source_refs": [
+        "release",
+        "script"
+      ]
+    },
+    "game_id": "the-question"
+  }
+}
