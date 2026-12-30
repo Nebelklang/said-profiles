@@ -67,7 +67,8 @@
             "Data/Win32/configurations/defaultinstallpackage/en/loc/fr.toc",
             "Data/Win32/configurations/defaultinstallpackage/en/loc/it.toc",
             "Data/Win32/configurations/defaultinstallpackage/en/loc/ja.toc",
-            "Data/Win32/configurations/defaultinstallpackage/en/loc/pl.toc"
+            "Data/Win32/configurations/defaultinstallpackage/en/loc/pl.toc",
+            "Data/Win32/loc/en.toc"
           ]
         }
       ],
@@ -78,9 +79,79 @@
         "manifest_id": "1472267441728016020",
         "source": "nfs-en"
       },
+      "language_packages": {
+        "additional_depots": {
+          "cn": {
+            "cas_count": 2,
+            "depot_id": "1846388",
+            "manifest_id": "3121867301966640492",
+            "source": "nfs-cn"
+          },
+          "de": {
+            "cas_count": 2,
+            "depot_id": "1846383",
+            "manifest_id": "1783040453177069942",
+            "source": "nfs-de"
+          },
+          "es": {
+            "cas_count": 3,
+            "depot_id": "1846387",
+            "manifest_id": "7964705822508408783",
+            "source": "nfs-es"
+          },
+          "fr": {
+            "cas_count": 2,
+            "depot_id": "1846384",
+            "manifest_id": "1480830455007907564",
+            "source": "nfs-fr"
+          },
+          "it": {
+            "cas_count": 3,
+            "depot_id": "1846385",
+            "manifest_id": "3625538950441187024",
+            "source": "nfs-it"
+          },
+          "ja": {
+            "cas_count": 3,
+            "depot_id": "1958732",
+            "manifest_id": "83172270588436798",
+            "source": "nfs-ja"
+          },
+          "pl": {
+            "cas_count": 2,
+            "depot_id": "1958733",
+            "manifest_id": "8581036103216924404",
+            "source": "nfs-pl"
+          }
+        },
+        "base_code": "en",
+        "index_pattern": "Data/Win32/configurations/defaultinstallpackage/<package>/loc/<index>.toc",
+        "scope": "Each additional depot lists the base paths plus its own package folder and root locale index. All package folders list all eight index codes. CAS numbering starts at 01. Same paths do not imply identical bytes or subtitle content."
+      },
       "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified. The English package also lists indexes with other language codes. Those filenames do not demonstrate installed voice languages."
     },
     "subtitles": {
+      "display": {
+        "background_opacity_percent": [
+          0,
+          100
+        ],
+        "evidence": {
+          "claim_status": "source_backed",
+          "confidence": "documented_unverified",
+          "source": "nfs-access"
+        },
+        "modes": [
+          "off",
+          "on"
+        ],
+        "scope": "EA notes that some settings may be specific to US English.",
+        "text_size": [
+          "small",
+          "medium",
+          "large"
+        ]
+      },
       "evidence": {
         "claim_status": "source_backed",
         "confidence": "documented_unverified",
@@ -178,6 +249,10 @@
       {
         "ref": "nfs-cn",
         "url": "https://steamdb.info/depot/1846388/"
+      },
+      {
+        "ref": "nfs-access",
+        "url": "https://www.ea.com/games/need-for-speed/need-for-speed-unbound/accessibility"
       }
     ]
   },
@@ -326,6 +401,10 @@
     {
       "id": "steam-language",
       "url": "https://help.steampowered.com/en/faqs/view/4984-C127-121D-B3F2"
+    },
+    {
+      "id": "nfs-access",
+      "url": "https://www.ea.com/games/need-for-speed/need-for-speed-unbound/accessibility"
     }
   ],
   "title": {

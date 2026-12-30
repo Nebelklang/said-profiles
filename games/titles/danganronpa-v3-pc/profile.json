@@ -42,12 +42,53 @@
       "in_engine_dialogue": "assets.text"
     },
     "text": {
+      "archive_evidence": {
+        "by_text_locale": {
+          "en-US": {
+            "depot_id": "567643",
+            "manifest_id": "457799388131997244",
+            "source": "en-depot"
+          },
+          "fr-FR": {
+            "depot_id": "567644",
+            "manifest_id": "535232999877171488",
+            "source": "fr-depot"
+          },
+          "ja-JP": {
+            "depot_id": "567642",
+            "manifest_id": "3393536351451183646",
+            "source": "jp-depot"
+          },
+          "zh-Hans": {
+            "depot_id": "567645",
+            "manifest_id": "6189875144592621093",
+            "source": "hans-depot"
+          },
+          "zh-Hant": {
+            "depot_id": "567646",
+            "manifest_id": "693090757913722021",
+            "source": "hant-depot"
+          }
+        },
+        "manifest_date_utc": "2017-10-04",
+        "scope": "Steam Windows build 2186010. File listings only. Language depots are separate from base depot 567641."
+      },
       "archives_by_text_locale": {
         "en-US": "data/win/partition_data_win_us.cpk",
         "fr-FR": "data/win/partition_data_win_fr.cpk",
         "ja-JP": "data/win/partition_data_win_jp.cpk",
         "zh-Hans": "data/win/partition_data_win_cn.cpk",
         "zh-Hant": "data/win/partition_data_win_zh.cpk"
+      },
+      "dialogue_example": {
+        "archive_ref": "assets.text.archives_by_text_locale.en-US",
+        "confidence": "community_reported",
+        "format": "stx",
+        "inner_member_path": "c00_001_018.stx",
+        "locale": "en-US",
+        "member_path": "wrd_script/003/chap0_text_US.SPC",
+        "scope": "Chapter 0 dialogue example only. Internal paths are not verified against a particular manifest. Subtitle presentation, playback, export and game compatibility are untested.",
+        "source": "v3-dialogue-example"
       },
       "member_directory": "wrd_script/",
       "member_formats": [
@@ -146,6 +187,15 @@
           "harmony"
         ],
         "status": "source_supported"
+      },
+      {
+        "fields": [
+          "assets.text.dialogue_example"
+        ],
+        "refs": [
+          "v3-dialogue-example"
+        ],
+        "status": "source_supported"
       }
     ],
     "confidence": "documented_unverified",
@@ -185,6 +235,10 @@
       {
         "ref": "vg-wiki",
         "url": "https://wiki.vg-resource.com/Danganronpa_V3:_Killing_Harmony"
+      },
+      {
+        "ref": "v3-dialogue-example",
+        "url": "https://github.com/wdominik/danganronpa-v3-tools"
       }
     ]
   },

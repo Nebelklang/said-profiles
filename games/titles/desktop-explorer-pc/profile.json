@@ -1,0 +1,133 @@
+{
+  "assets": {
+    "text": {
+      "addressables_lead": {
+        "catalog_basename": "catalog.json",
+        "english_bundle_basename": "localization-string-tables-english(unitedstates)(en-us)_assets_all.bundle",
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "desktop-layout",
+            "desktop-bundles"
+          ]
+        },
+        "platform_directory_prefix": "Standalone",
+        "scope": "Community tool lookup only. No retail path, manifest, archive member or dialogue role verified."
+      },
+      "community_export": {
+        "columns": [
+          "Table",
+          "Key",
+          "Id",
+          "English (en-US)",
+          "Russian (ru)"
+        ],
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "desktop-mod",
+            "desktop-csv"
+          ]
+        },
+        "format": "csv",
+        "identity_columns": [
+          "Table",
+          "Id"
+        ],
+        "probe": {
+          "batch_edits": 629,
+          "byte_exact_batch_restore": true,
+          "entries": 629,
+          "missing_keys": 18,
+          "sha256": "0aa2036d14b42df33874e70e108ea22b107aabacd9312dde26ff7e0b124b881f",
+          "tables": 14,
+          "tested_on": "2026-12-30"
+        },
+        "scope": "Unofficial translation sample only. Tested in memory with synthetic edits. Not a shipped file or a test of installation, gameplay or subtitle display."
+      }
+    }
+  },
+  "build_identity": {
+    "evidence": {
+      "confidence": "documented_unverified",
+      "source": "desktop-store"
+    },
+    "scope": "Steam Windows listing only. App ID identifies the product, not an installed build.",
+    "version_markers": [
+      {
+        "source": "steam_app_id",
+        "value": "2527160"
+      }
+    ]
+  },
+  "engine_identity": {
+    "display_name": "Unity",
+    "evidence": {
+      "claim_status": "source_supported",
+      "source_refs": [
+        "desktop-engine"
+      ]
+    },
+    "inherits_ref": "engine:unity"
+  },
+  "inherits": [
+    "engine:unity"
+  ],
+  "kind": "title",
+  "locales": {
+    "evidence": {
+      "basis": "source_backed",
+      "confidence": "documented_unverified",
+      "sources": [
+        "desktop-store"
+      ]
+    },
+    "interface": [
+      "en",
+      "zh-Hans",
+      "es-419",
+      "zh-Hant"
+    ],
+    "scope": "Steam interface flags only. Empty full audio and subtitle columns leave both roles unverified."
+  },
+  "profile_id": "desktop-explorer-pc",
+  "profile_version": "0.1.0",
+  "schema": "said.game.profile.v1",
+  "source_references": [
+    {
+      "id": "desktop-store",
+      "url": "https://store.steampowered.com/app/2527160/Desktop_Explorer/"
+    },
+    {
+      "id": "desktop-engine",
+      "url": "https://steamdb.info/app/2527160/config/"
+    },
+    {
+      "id": "desktop-mod",
+      "url": "https://github.com/EloWeld/DesktopExplorer-RU/blob/43da332f6c71f566625323289589a157a56327a0/README.md"
+    },
+    {
+      "id": "desktop-layout",
+      "url": "https://github.com/EloWeld/DesktopExplorer-RU/blob/43da332f6c71f566625323289589a157a56327a0/lib/steam.py"
+    },
+    {
+      "id": "desktop-bundles",
+      "url": "https://github.com/EloWeld/DesktopExplorer-RU/blob/43da332f6c71f566625323289589a157a56327a0/lib/patcher.py"
+    },
+    {
+      "id": "desktop-csv",
+      "url": "https://github.com/EloWeld/DesktopExplorer-RU/blob/43da332f6c71f566625323289589a157a56327a0/translation/desktop_explorer_additional.csv"
+    }
+  ],
+  "title": {
+    "display_name": "Desktop Explorer",
+    "game_id": "desktop-explorer",
+    "platforms": [
+      "pc-windows"
+    ],
+    "release_year": 2026,
+    "stores": [
+      "steam"
+    ]
+  }
+}

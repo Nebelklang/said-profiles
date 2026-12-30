@@ -20,6 +20,52 @@
         "source": "jedi-academy-depot-6021"
       },
       "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified."
+    },
+    "subtitles": {
+      "evidence": {
+        "confidence": "documented_unverified",
+        "scope": "Reference implementation only. No retail file, display, editing or playback test.",
+        "source_refs": [
+          "openjk-jka-sound",
+          "openjk-jka-command",
+          "openjk-jka-caption",
+          "openjk-jka-dispatch",
+          "openjk-jka-client",
+          "openjk-jka-reader",
+          "openjk-jka-format",
+          "openjk-jka-sample"
+        ]
+      },
+      "lookup": {
+        "additional_packages": {
+          "YAVIN1B": [
+            "YAVIN1"
+          ]
+        },
+        "direct_key_prefix": "#",
+        "key_template": "{package_upper}_{reference}",
+        "reference_basis": "sound filename stem",
+        "resource_format": "StringEd",
+        "scope": "OpenJK single-player caption lookup. A leading # on the reference selects the remaining key directly. The map name supplies the initial package. The template describes virtual resources, not confirmed Steam archive members or loose files.",
+        "virtual_path_template": "strings/{language}/{package}.str"
+      },
+      "reference_display": {
+        "audio_clock": {
+          "invalid_handle_when_started_ms": 0,
+          "rate": "dma.speed",
+          "sample_count": "iSoundLengthInSamples",
+          "sound_not_started_fallback_ms": 512000,
+          "source": "openjk-jka-sample"
+        },
+        "caption_clock": {
+          "duration_step": "integer_ms_divided_by_max_1_strlen",
+          "lines_per_page": 2,
+          "page_weight": "sum_of_displayed_line_byte_lengths",
+          "source": "openjk-jka-caption",
+          "unit": "byte"
+        },
+        "scope": "OpenJK single-player implementation only. No duration measured in the Steam build."
+      }
     }
   },
   "build_identity": {
@@ -53,6 +99,38 @@
     {
       "id": "jedi-academy-steam",
       "url": "https://store.steampowered.com/app/6020/"
+    },
+    {
+      "id": "openjk-jka-sound",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/game/Q3_Interface.cpp"
+    },
+    {
+      "id": "openjk-jka-command",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/cgame/cg_servercmds.cpp"
+    },
+    {
+      "id": "openjk-jka-caption",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/cgame/cg_text.cpp"
+    },
+    {
+      "id": "openjk-jka-dispatch",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/cgame/cg_syscalls.cpp"
+    },
+    {
+      "id": "openjk-jka-client",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/client/cl_cgame.cpp"
+    },
+    {
+      "id": "openjk-jka-reader",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/qcommon/stringed_ingame.cpp"
+    },
+    {
+      "id": "openjk-jka-format",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/qcommon/stringed_ingame.h"
+    },
+    {
+      "id": "openjk-jka-sample",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/client/snd_dma.cpp#L1677-L1695"
     }
   ],
   "title": {

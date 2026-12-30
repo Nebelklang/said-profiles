@@ -38,6 +38,60 @@
         "source": "krz-depot"
       },
       "scope": "Selected depot paths. Files ending in .resS or .resource accompany serialized assets. Media type, localization roles and game compatibility unverified."
+    },
+    "text": {
+      "community_xml": {
+        "branch_attribute": "goto",
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "krz-xml-1",
+            "krz-xml-2",
+            "krz-xml-3"
+          ]
+        },
+        "samples": [
+          {
+            "conditional_options": 0,
+            "export_name": "sharedassets11/ElkhornValleyIntroDogConversation.xml",
+            "lines": 1,
+            "options": 16,
+            "role": "community_sample",
+            "same_file_targets": 7,
+            "scenes": 8,
+            "source": "krz-xml-1",
+            "speaker_lines": 0,
+            "speaker_options": 16
+          },
+          {
+            "conditional_options": 2,
+            "export_name": "sharedassets12/ElkhornValleyOutroDogConversation.xml",
+            "lines": 1,
+            "options": 31,
+            "role": "community_sample",
+            "same_file_targets": 14,
+            "scenes": 15,
+            "source": "krz-xml-2",
+            "speaker_lines": 0,
+            "speaker_options": 31
+          },
+          {
+            "conditional_options": 0,
+            "export_name": "resources/TestConversation.xml",
+            "lines": 12,
+            "options": 7,
+            "role": "test",
+            "same_file_targets": 7,
+            "scenes": 9,
+            "source": "krz-xml-3",
+            "speaker_lines": 12,
+            "speaker_options": 7
+          }
+        ],
+        "scene_key": "name",
+        "scene_path": "conversation/scene",
+        "scope": "Community exports only. Exact scene-name matches within each file, without interpreting unmatched targets. No retail member, edition, voice alignment or subtitle timing verified."
+      }
     }
   },
   "build_identity": {
@@ -140,6 +194,25 @@
         "krz-steam"
       ]
     },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ru",
+      "es-419",
+      "ja",
+      "ar",
+      "ko",
+      "pl",
+      "pt-BR",
+      "zh-Hans",
+      "sv",
+      "th",
+      "zh-Hant",
+      "tr"
+    ],
     "text": [
       "en",
       "fr",
@@ -191,6 +264,18 @@
     {
       "id": "krz-steam",
       "url": "https://store.steampowered.com/app/231200/?l=english"
+    },
+    {
+      "id": "krz-xml-1",
+      "url": "https://github.com/KostblLb/KRZ_translation/blob/7b6b7cf8085ee45f04dab26a6da64192f1260dfa/sharedassets11/ElkhornValleyIntroDogConversation.xml"
+    },
+    {
+      "id": "krz-xml-2",
+      "url": "https://github.com/KostblLb/KRZ_translation/blob/7b6b7cf8085ee45f04dab26a6da64192f1260dfa/sharedassets12/ElkhornValleyOutroDogConversation.xml"
+    },
+    {
+      "id": "krz-xml-3",
+      "url": "https://github.com/KostblLb/KRZ_translation/blob/7b6b7cf8085ee45f04dab26a6da64192f1260dfa/resources/TestConversation.xml"
     }
   ],
   "title": {

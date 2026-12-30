@@ -82,18 +82,29 @@
               {
                 "format": "pak",
                 "paths": [
+                  "Game/Localized/chineses.pak",
+                  "Game/Localized/chineset.pak",
+                  "Game/Localized/czech.pak",
                   "Game/Localized/english.pak",
                   "Game/Localized/french.pak",
-                  "Game/Localized/german.pak"
+                  "Game/Localized/german.pak",
+                  "Game/Localized/italian.pak",
+                  "Game/Localized/japanese.pak",
+                  "Game/Localized/polish.pak",
+                  "Game/Localized/russian.pak",
+                  "Game/Localized/spanish.pak",
+                  "Game/Localized/turkish.pak"
                 ]
               }
             ],
             "evidence": {
               "classification": "source_supported",
               "confidence": "documented_unverified",
+              "depot_id": "1715131",
+              "manifest_id": "4229129126705849415",
               "source": "c1-files"
             },
-            "scope": "Selected localization archives for this PC component only. Inner files and playback unverified."
+            "scope": "Steam PC localization package names only. Base and patch archives are distinct. Internal files, load order and subtitle routing are unverified."
           }
         },
         "build_identity": {
@@ -123,6 +134,7 @@
             "confidence": "documented_unverified",
             "source": "c1-files"
           },
+          "path_policy": "Use only exact paths present in this edition-specific assets.resources.containers. Templates describe naming only.",
           "path_template": "Game/Localized/{stem}.pak",
           "stems_ref": "localization_archive_stems"
         },
@@ -169,18 +181,29 @@
               {
                 "format": "pak",
                 "paths": [
+                  "GameCrysis2/localized/chineset.pak",
+                  "GameCrysis2/localized/czech.pak",
                   "GameCrysis2/localized/english.pak",
                   "GameCrysis2/localized/french.pak",
-                  "GameCrysis2/localized/german.pak"
+                  "GameCrysis2/localized/german.pak",
+                  "GameCrysis2/localized/italian.pak",
+                  "GameCrysis2/localized/japanese.pak",
+                  "GameCrysis2/localized/polish.pak",
+                  "GameCrysis2/localized/russian.pak",
+                  "GameCrysis2/localized/spanish.pak",
+                  "GameCrysis2/localized/turkish.pak",
+                  "Patch/localized/german1.pak"
                 ]
               }
             ],
             "evidence": {
               "classification": "source_supported",
               "confidence": "documented_unverified",
+              "depot_id": "2096601",
+              "manifest_id": "2149007021608283017",
               "source": "c2-files"
             },
-            "scope": "Selected localization archives for this PC component only. Inner files and playback unverified."
+            "scope": "Steam PC localization package names only. Base and patch archives are distinct. Internal files, load order and subtitle routing are unverified."
           }
         },
         "build_identity": {
@@ -213,8 +236,13 @@
           "patch_paths": [
             "Patch/localized/german1.pak"
           ],
+          "path_policy": "Use only exact paths present in this edition-specific assets.resources.containers. Templates describe naming only.",
           "path_template": "GameCrysis2/localized/{stem}.pak",
-          "stems_ref": "localization_archive_stems"
+          "scope": "No separate chineses package in this depot listing. Do not infer the Simplified Chinese location or substitute the Traditional Chinese archive.",
+          "stems_ref": "localization_archive_stems",
+          "unresolved_archive_locales": [
+            "zh-Hans"
+          ]
         },
         "mod_injection": null,
         "video_archives": [
@@ -232,18 +260,39 @@
               {
                 "format": "pak",
                 "paths": [
+                  "Localization/ChineseT.pak",
+                  "Localization/Czech.pak",
                   "Localization/English.pak",
                   "Localization/French.pak",
-                  "Localization/German.pak"
+                  "Localization/German.pak",
+                  "Localization/Italian.pak",
+                  "Localization/Japanese.pak",
+                  "Localization/Polish.pak",
+                  "Localization/Russian.pak",
+                  "Localization/Spanish.pak",
+                  "Localization/Turkish.pak",
+                  "Patch/localization/ChineseT1.pak",
+                  "Patch/localization/Czech1.pak",
+                  "Patch/localization/English1.pak",
+                  "Patch/localization/French1.pak",
+                  "Patch/localization/German1.pak",
+                  "Patch/localization/Italian1.pak",
+                  "Patch/localization/Japanese1.pak",
+                  "Patch/localization/Polish1.pak",
+                  "Patch/localization/Russian1.pak",
+                  "Patch/localization/Spanish1.pak",
+                  "Patch/localization/Turkish1.pak"
                 ]
               }
             ],
             "evidence": {
               "classification": "source_supported",
               "confidence": "documented_unverified",
+              "depot_id": "2096611",
+              "manifest_id": "9150515189597169922",
               "source": "c3-files"
             },
-            "scope": "Selected localization archives for this PC component only. Inner files and playback unverified."
+            "scope": "Steam PC localization package names only. Base and patch archives are distinct. Internal files, load order and subtitle routing are unverified."
           }
         },
         "build_identity": {
@@ -274,12 +323,17 @@
             "source": "c3-files"
           },
           "patch_path_template": "Patch/localization/{stem}1.pak",
+          "path_policy": "Use only exact paths present in this edition-specific assets.resources.containers. Templates describe naming only.",
           "path_template": "Localization/{stem}.pak",
+          "scope": "No separate chineses package in this depot listing. Do not infer the Simplified Chinese location or substitute the Traditional Chinese archive.",
           "stem_case": "uppercase_initial_after_locale_lookup",
           "stem_overrides": {
             "zh-Hant": "ChineseT"
           },
-          "stems_ref": "localization_archive_stems"
+          "stems_ref": "localization_archive_stems",
+          "unresolved_archive_locales": [
+            "zh-Hans"
+          ]
         },
         "mod_injection": {
           "evidence": {

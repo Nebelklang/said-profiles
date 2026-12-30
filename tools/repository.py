@@ -178,9 +178,12 @@ def reviewed_scopes(data, patterns, allowed):
     if not allowed or not patterns:
         return allowed
     current = digest(data)
-    with_franchises = "8c2d2b03e9776b7b99564cfe23c5a401fdb2fa09e919de00cf638b50c51c2021"
+    with_franchises = {
+        "8c2d2b03e9776b7b99564cfe23c5a401fdb2fa09e919de00cf638b50c51c2021",
+        "d6a513f97b7c0e3b64d9a9974051451d910a4efb83ca79c4f28ea481f1ffdcf4",
+    }
     if current not in {
-            with_franchises,
+            *with_franchises,
             "ddf6f3fd96bdf4784dd97388d15b1912ea2cc667519e37471dbaffe7d9946bcc",
             "28183747f06fd569d0eb030218ae874c1d162ca515237367c99d50f4bde2e920",
             "dd3dde1d8261bd383f71eee7b7696d0b10600cb2d06c5e4ce7a37515c4e00d4f",
@@ -197,7 +200,7 @@ def reviewed_scopes(data, patterns, allowed):
                 for work in [row.get("work", {})]
                 for key, title in [("title", work.get("title")), *work.get("editions", {}).items()]
                 if title and match.search(title.casefold())]
-        if current == with_franchises:
+        if current in with_franchises:
             hits.extend((f"bibles/{key}/franchise.json", "franchise", title)
                         for key, title in catalog["bible_franchises"].items()
                         if match.search(title.casefold()))

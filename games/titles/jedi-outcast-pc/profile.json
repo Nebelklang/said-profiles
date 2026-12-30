@@ -21,6 +21,203 @@
       },
       "scope": "Selected depot paths and file extensions. See text for separately inspected archive members. Game compatibility unverified."
     },
+    "subtitles": {
+      "archive_read_probe": {
+        "compression": [
+          "stored",
+          "deflate"
+        ],
+        "member_reads": 216,
+        "packages": 12,
+        "scope": "Separate test archives created with Python zipfile from rendered table copies. SAID matched each member path and payload. No SAID text package writer or game launch tested.",
+        "targets": [
+          "de",
+          "es",
+          "fr"
+        ]
+      },
+      "archive_search": {
+        "different_table_pairs": 18,
+        "openjk_same_directory_order": [
+          "GameData/base/assets2.pk3",
+          "GameData/base/assets1.pk3"
+        ],
+        "scope": "Source inference for these two PK3 files in one directory only. OpenJK sorts archive names and prepends each archive to the search list. Other search roots, overrides and behavior of the Steam executable remain unverified."
+      },
+      "containers": [
+        {
+          "format": "sp",
+          "member_paths": [
+            "strip/artus_detention.sp",
+            "strip/artus_mine.sp",
+            "strip/artus_topside.sp",
+            "strip/bespin_streets.sp",
+            "strip/bespin_undercity.sp",
+            "strip/cairn_assembly.sp",
+            "strip/cairn_bay.sp",
+            "strip/cairn_dock1.sp",
+            "strip/doom_comm.sp",
+            "strip/doom_detention.sp",
+            "strip/doom_shields.sp",
+            "strip/kejim_base.sp",
+            "strip/kejim_post.sp",
+            "strip/ns_hideout.sp",
+            "strip/ns_starpad.sp",
+            "strip/ns_streets.sp",
+            "strip/yavin_canyon.sp",
+            "strip/yavin_temple.sp"
+          ],
+          "paths": [
+            "GameData/base/assets1.pk3"
+          ]
+        },
+        {
+          "format": "sp",
+          "member_paths": [
+            "strip/artus_detention.sp",
+            "strip/artus_mine.sp",
+            "strip/artus_topside.sp",
+            "strip/bespin_streets.sp",
+            "strip/bespin_undercity.sp",
+            "strip/cairn_assembly.sp",
+            "strip/cairn_bay.sp",
+            "strip/cairn_dock1.sp",
+            "strip/doom_comm.sp",
+            "strip/doom_detention.sp",
+            "strip/doom_shields.sp",
+            "strip/kejim_base.sp",
+            "strip/kejim_post.sp",
+            "strip/ns_hideout.sp",
+            "strip/ns_starpad.sp",
+            "strip/ns_streets.sp",
+            "strip/yavin_canyon.sp",
+            "strip/yavin_temple.sp"
+          ],
+          "paths": [
+            "GameData/base/assets2.pk3"
+          ]
+        }
+      ],
+      "evidence": {
+        "confidence": "documented_unverified",
+        "manifest_id": "6878562535791838673",
+        "source_refs": [
+          "jedi-outcast-depot-6031",
+          "openjk-jk2-caption",
+          "openjk-jk2-register",
+          "openjk-jk2-voice",
+          "openjk-jk2-blocks",
+          "openjk-jk2-header",
+          "openjk-jk2-commands",
+          "openjk-jk2-tokens",
+          "openjk-jk2-sound",
+          "openjk-strip-language-pairs",
+          "openjk-pk3-search",
+          "openjk-strip-load"
+        ]
+      },
+      "scope": "Steam Windows depot 6031. Static caption candidates only. Across 18 map packages, 535 map and reference pairs match unique voice paths in the inspected archive set and have text in both table versions. OpenJK JK2 documents the lookup mechanism. Archive precedence, actual playback, subtitle display and in-game changes are unverified.",
+      "script_voice_subset": {
+        "audio_archive": "GameData/base/assets1.pk3",
+        "audio_probe": {
+          "channels": 1,
+          "format": "MPEG-1 Layer III",
+          "frames_per_file": 4,
+          "sample_rate_hz": 44100
+        },
+        "scope": "Subset of the static candidates. Unique script member per path, literal voice channel and exact case-insensitive MP3 path including extension, unique audio stem and matching reference with text in both level tables. Level inferred from script folder. Runtime execution, translation agreement and subtitle display unverified.",
+        "script_archive": "GameData/base/assets0.pk3",
+        "script_calls": 163,
+        "script_format": "IBI 1.57",
+        "text_slots": {
+          "fields": {
+            "1": {
+              "absent_in_both": 0,
+              "assets2_only": 0,
+              "engine_label": "SP_LANGUAGE_ENGLISH",
+              "identical_in_both": 149
+            },
+            "2": {
+              "absent_in_both": 3,
+              "assets2_only": 0,
+              "engine_label": "SP_LANGUAGE_FRENCH",
+              "identical_in_both": 146
+            },
+            "3": {
+              "absent_in_both": 3,
+              "assets2_only": 0,
+              "engine_label": "SP_LANGUAGE_GERMAN",
+              "identical_in_both": 146
+            },
+            "6": {
+              "absent_in_both": 0,
+              "assets2_only": 149,
+              "engine_label": "SP_LANGUAGE_TAIWANESE",
+              "identical_in_both": 0
+            },
+            "8": {
+              "absent_in_both": 4,
+              "assets2_only": 145,
+              "engine_label": "SP_LANGUAGE_SPANISH",
+              "identical_in_both": 0
+            }
+          },
+          "scope": "Nonempty TEXT_LANGUAGE fields per distinct level and reference in assets1.pk3 and assets2.pk3. Compared decoded values before runtime fallback. Engine labels follow OpenJK. No claim of language availability in menus, translation quality or coverage beyond these keys."
+        },
+        "unique_audio_files": 149,
+        "unique_keys_by_level": {
+          "artus_detention": 7,
+          "artus_mine": 5,
+          "artus_topside": 5,
+          "bespin_streets": 10,
+          "bespin_undercity": 3,
+          "cairn_assembly": 9,
+          "cairn_dock1": 6,
+          "doom_detention": 4,
+          "doom_shields": 2,
+          "kejim_base": 8,
+          "kejim_post": 29,
+          "ns_hideout": 11,
+          "ns_starpad": 36,
+          "ns_streets": 12,
+          "yavin_temple": 2
+        }
+      },
+      "table_edit_probe": {
+        "by_target": {
+          "de": {
+            "added_test_fields": 40,
+            "single_replacement_checks": 36,
+            "table_versions": 36
+          },
+          "es": {
+            "added_test_fields": 715,
+            "single_replacement_checks": 18,
+            "table_versions": 36
+          },
+          "fr": {
+            "added_test_fields": 30,
+            "single_replacement_checks": 36,
+            "table_versions": 36
+          }
+        },
+        "file_export": {
+          "checked_api": 107,
+          "cli": 1,
+          "copies_with_insertions": 50,
+          "scope": "Every output was reimported. Removing only inserted test fields restored the original bytes. Existing-field replacement was tested separately in memory.",
+          "source_tables_rechecked": 36,
+          "unchanged_copies": 58
+        },
+        "negative_cases": [
+          "changed_source",
+          "extra_control",
+          "unsupported_target"
+        ],
+        "original_bytes_restored": true,
+        "scope": "Project conversion, memory rendering and checked standalone file export of level tables in isolated copies. Synthetic markers only, no translation claims. Counts include both archive versions. PK3 packaging, load order and game behavior unverified."
+      }
+    },
     "text": {
       "containers": [
         {
@@ -136,6 +333,50 @@
     {
       "id": "jedi-outcast-steam",
       "url": "https://store.steampowered.com/app/6030/"
+    },
+    {
+      "id": "openjk-jk2-blocks",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/icarus/BlockStream.cpp"
+    },
+    {
+      "id": "openjk-jk2-caption",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/cgame/cg_text.cpp"
+    },
+    {
+      "id": "openjk-jk2-commands",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/icarus/interpreter.h"
+    },
+    {
+      "id": "openjk-jk2-header",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/icarus/blockstream.h"
+    },
+    {
+      "id": "openjk-jk2-register",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/cgame/cg_servercmds.cpp"
+    },
+    {
+      "id": "openjk-jk2-sound",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/icarus/TaskManager.cpp"
+    },
+    {
+      "id": "openjk-jk2-tokens",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/icarus/tokenizer.h"
+    },
+    {
+      "id": "openjk-jk2-voice",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/codeJK2/game/Q3_Interface.cpp"
+    },
+    {
+      "id": "openjk-pk3-search",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/qcommon/files.cpp#L2770-L2805"
+    },
+    {
+      "id": "openjk-strip-language-pairs",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/qcommon/strip.cpp#L246-L254"
+    },
+    {
+      "id": "openjk-strip-load",
+      "url": "https://github.com/JACoders/OpenJK/blob/e0d2d8ed1901bd274dfff43bfd8ec293e069714b/code/qcommon/strip.cpp#L1012"
     }
   ],
   "title": {

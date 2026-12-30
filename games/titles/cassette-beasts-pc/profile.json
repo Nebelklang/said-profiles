@@ -44,16 +44,41 @@
     },
     "text": {
       "addressing": "translation_key",
+      "community_lookup": {
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "c_merge",
+            "c_runtime",
+            "c_table"
+          ]
+        },
+        "locale_from": "TranslationServer.get_loaded_locales",
+        "patterns": [
+          "res://translation/strings_demo.{locale}.translation",
+          "res://translation/strings_release.{locale}.translation",
+          "res://translation/dialogue_demo.{locale}.translation",
+          "res://translation/dialogue_release.{locale}.translation",
+          "res://translation/1.1_demo.{locale}.translation",
+          "res://translation/1.1_release.{locale}.translation",
+          "res://translation/dlc_demo.{locale}.translation",
+          "res://translation/dlc_release.{locale}.translation",
+          "res://translation/online_release.{locale}.translation"
+        ],
+        "scope": "Resource requests in community code. Demo and release are filename tokens only. No confirmed PCK member, runtime locale, subtitle display or retail build match."
+      },
       "containers": [
         {
           "archive": "CassetteBeasts.pck",
           "evidence": {
+            "confidence": "community_reported",
             "source": [
               "c_table",
               "c_depot"
             ]
           },
-          "format": "godot_phash_translation"
+          "format": "godot_phash_translation",
+          "scope": "The depot confirms the archive name only. The reported table type is not verified against this manifest."
         }
       ]
     }
@@ -143,6 +168,14 @@
         "url": "https://store.steampowered.com/app/1321440/Cassette_Beasts/"
       },
       {
+        "ref": "c_merge",
+        "url": "https://github.com/Yukitty/CassetteBeasts-modutils/blob/cc115f3f86015e1b31f89cea8cd23945b3296caa/mods/cat_modutils/trans_patch/MergeTranslation.gd"
+      },
+      {
+        "ref": "c_runtime",
+        "url": "https://github.com/Yukitty/CassetteBeasts-modutils/blob/cc115f3f86015e1b31f89cea8cd23945b3296caa/mods/cat_modutils/trans_patch.gd"
+      },
+      {
         "ref": "c_table",
         "url": "https://github.com/Yukitty/CassetteBeasts-modutils/wiki/Translation-Patcher"
       }
@@ -222,6 +255,14 @@
     {
       "id": "c_store",
       "url": "https://store.steampowered.com/app/1321440/Cassette_Beasts/"
+    },
+    {
+      "id": "c_merge",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils/blob/cc115f3f86015e1b31f89cea8cd23945b3296caa/mods/cat_modutils/trans_patch/MergeTranslation.gd"
+    },
+    {
+      "id": "c_runtime",
+      "url": "https://github.com/Yukitty/CassetteBeasts-modutils/blob/cc115f3f86015e1b31f89cea8cd23945b3296caa/mods/cat_modutils/trans_patch.gd"
     },
     {
       "id": "c_table",

@@ -68,14 +68,58 @@
             "Data/Win32/loctext/ko.toc",
             "Data/Win32/loctext/pl.toc",
             "Data/Win32/loctext/ru.toc",
-            "Data/Win32/loctext/tw.toc"
+            "Data/Win32/loctext/tw.toc",
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/de/loc/de.toc",
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/en/loc/en.toc",
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/fr/loc/fr.toc",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/loc/de.toc",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/loc/en.toc",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/loc/fr.toc"
           ]
         },
         {
           "format": "cas",
           "paths": [
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/de/cas_01.cas",
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/de/cas_02.cas",
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/de/cas_03.cas",
             "Data/Win32/streaminginstall/morrisondefaultinstallpackage/en/cas_01.cas",
-            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_01.cas"
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/en/cas_02.cas",
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/fr/cas_01.cas",
+            "Data/Win32/streaminginstall/morrisondefaultinstallpackage/fr/cas_02.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_01.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_02.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_03.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_04.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_05.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_06.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_07.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_08.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_09.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_10.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_11.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/de/cas_12.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_01.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_02.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_03.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_04.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_05.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_06.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_07.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_08.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_09.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_10.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_11.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/en/cas_12.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_01.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_02.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_03.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_04.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_05.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_06.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_07.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_08.cas",
+            "Data/Win32/streaminginstall/morrisonfinalinstallpackage/fr/cas_09.cas"
           ]
         }
       ],
@@ -86,9 +130,24 @@
         "manifest_id": "8578981213106821280",
         "source": "dav-content"
       },
-      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified. Keep gameloctext and loctext separate. English streaming packages are examples only. No verified mapping between these files and individual lines."
+      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified. Keep gameloctext and loctext separate. Each of two streaming packages lists one matching loc index per language folder. File names do not establish which lines appear as subtitles."
     },
     "subtitles": {
+      "display": {
+        "ambient_dialogue_mode": "always",
+        "embedded_sound_captions": true,
+        "evidence": {
+          "claim_status": "source_backed",
+          "confidence": "documented_unverified",
+          "source": "dav-access"
+        },
+        "modes": [
+          "never",
+          "conversations_only",
+          "always"
+        ],
+        "speaker_name_toggle": true
+      },
       "evidence": {
         "claim_status": "source_backed",
         "confidence": "documented_unverified",
@@ -187,6 +246,10 @@
       {
         "ref": "dav-frosty",
         "url": "https://github.com/J-Lyt/FrostyToolsuite"
+      },
+      {
+        "ref": "dav-access",
+        "url": "https://www.ea.com/games/dragon-age/dragon-age-the-veilguard/accessibility"
       }
     ]
   },
@@ -287,6 +350,10 @@
     {
       "id": "dav-text-tool",
       "url": "https://www.nexusmods.com/dragonagetheveilguard/mods/2105?tab=posts"
+    },
+    {
+      "id": "dav-access",
+      "url": "https://www.ea.com/games/dragon-age/dragon-age-the-veilguard/accessibility"
     }
   ],
   "title": {

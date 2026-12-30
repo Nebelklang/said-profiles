@@ -17,6 +17,118 @@
         "source": "ox-depot"
       },
       "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified."
+    },
+    "text": {
+      "community_sheet": {
+        "default_code": 10,
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "ox-readme",
+            "ox-sheet",
+            "ox-dialog-csv",
+            "ox-local-csv",
+            "ox-local-layout",
+            "ox-dialog-lookup",
+            "ox-local-lookup",
+            "ox-translation"
+          ]
+        },
+        "input_patterns": [
+          "*.DialogPackage",
+          "*.LocalizationReference"
+        ],
+        "language_by_code": {
+          "10": "en",
+          "14": "fr",
+          "15": "de",
+          "21": "it",
+          "30": "ru",
+          "34": "es",
+          "40": "zh-Hans"
+        },
+        "locale_from_header": false,
+        "localization_entry_fields": [
+          "name",
+          "id",
+          "language_count"
+        ],
+        "localization_language_fields": [
+          "langCode",
+          "text"
+        ],
+        "row_identity": {
+          "dialog": {
+            "file_id_pattern": "{FileID}_SELFNAME",
+            "key": [
+              "FileID",
+              "LineID"
+            ]
+          },
+          "localization": {
+            "file_id_pattern": "LocalizationReference_{FileID}_SELFNAME",
+            "key": [
+              "FileID",
+              "ID"
+            ]
+          },
+          "scope": "Community CSV lookup within each sheet kind. Sequence is not a lookup key. Export removes all occurrences of the fixed affixes, so reconstruction can be ambiguous."
+        },
+        "scope": "Community tool options only. Both exporters write the selected language under the same header. Unknown selections remain unresolved. No retail language or subtitle role inferred.",
+        "selected_text_header": "[[English]]"
+      },
+      "script_reader": {
+        "binary_layout": {
+          "byte_order": "little",
+          "entry_count": "int32",
+          "field_types": {
+            "character": "string",
+            "clip": "string",
+            "langCode": "int32",
+            "language_count": "int32",
+            "lineID": "string",
+            "text": "string",
+            "vol": "float32"
+          }
+        },
+        "container_lead": {
+          "basename": "resources.assets",
+          "object_kind": "MonoBehaviour",
+          "scope": "Community export example only. Tool-specific selectors are not portable Unity class IDs. Retail build and subtitle use unverified.",
+          "source": "ox-readme",
+          "unityex_selectors": {
+            "Dialog": -2,
+            "Localization": -9
+          }
+        },
+        "entry_fields": [
+          "lineID",
+          "character",
+          "language_count"
+        ],
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "ox-dialog",
+            "ox-layout",
+            "ox-readme",
+            "ox-sheet"
+          ]
+        },
+        "export_pattern": "*.DialogPackage",
+        "language_fields": [
+          "langCode",
+          "text",
+          "clip",
+          "vol"
+        ],
+        "scope": "Community tool input after separate export. No retail member path, retail language mapping, subtitle timing or match to a specific build established.",
+        "strings": {
+          "alignment": 4,
+          "encoding": "UTF-8",
+          "length": "int32_bytes"
+        }
+      }
     }
   },
   "build_identity": {
@@ -85,6 +197,14 @@
         "url": "https://steamdb.info/depot/388881/"
       },
       {
+        "ref": "ox-dialog",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/DialogLine/UapDialogDao.cs"
+      },
+      {
+        "ref": "ox-layout",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/Utilities/UapBinaryUtils.cs"
+      },
+      {
         "ref": "ox-news",
         "url": "https://store.steampowered.com/news/posts/?appgroupname=Oxenfree&appids=388880&enddate=1616980241&feed=steam_community_announcements"
       },
@@ -95,6 +215,38 @@
       {
         "ref": "ox-press",
         "url": "https://nightschoolstudio.com/press-kit/oxenfree-press-kit/"
+      },
+      {
+        "ref": "ox-readme",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/README.md"
+      },
+      {
+        "ref": "ox-sheet",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/OxfSheetMaker/src/Program.cs"
+      },
+      {
+        "ref": "ox-dialog-csv",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/DialogLine/UapTransSheetDialogDao.cs"
+      },
+      {
+        "ref": "ox-local-csv",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/Localization/UapTransSheetLocalizationDao.cs"
+      },
+      {
+        "ref": "ox-local-layout",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/Localization/UapLocalizationDao.cs"
+      },
+      {
+        "ref": "ox-dialog-lookup",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/DialogLine/UapTransSheetDialogInfo.cs"
+      },
+      {
+        "ref": "ox-local-lookup",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/Localization/UapTransSheetLocalizationInfo.cs"
+      },
+      {
+        "ref": "ox-translation",
+        "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/Translation/UapTranslation.cs"
       },
       {
         "ref": "ox-steam",
@@ -114,6 +266,15 @@
         "ox-steam"
       ]
     },
+    "subtitles": [
+      "en",
+      "fr",
+      "it",
+      "de",
+      "es-ES",
+      "ru",
+      "zh-Hans"
+    ],
     "switching": {
       "evidence": {
         "basis": "source_backed",
@@ -150,6 +311,14 @@
       "url": "https://steamdb.info/depot/388881/"
     },
     {
+      "id": "ox-dialog",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/DialogLine/UapDialogDao.cs"
+    },
+    {
+      "id": "ox-layout",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/Utilities/UapBinaryUtils.cs"
+    },
+    {
       "id": "ox-news",
       "url": "https://store.steampowered.com/news/posts/?appgroupname=Oxenfree&appids=388880&enddate=1616980241&feed=steam_community_announcements"
     },
@@ -160,6 +329,38 @@
     {
       "id": "ox-press",
       "url": "https://nightschoolstudio.com/press-kit/oxenfree-press-kit/"
+    },
+    {
+      "id": "ox-readme",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/README.md"
+    },
+    {
+      "id": "ox-sheet",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/OxfSheetMaker/src/Program.cs"
+    },
+    {
+      "id": "ox-dialog-csv",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/DialogLine/UapTransSheetDialogDao.cs"
+    },
+    {
+      "id": "ox-local-csv",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/Localization/UapTransSheetLocalizationDao.cs"
+    },
+    {
+      "id": "ox-local-layout",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/Localization/UapLocalizationDao.cs"
+    },
+    {
+      "id": "ox-dialog-lookup",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/DialogLine/UapTransSheetDialogInfo.cs"
+    },
+    {
+      "id": "ox-local-lookup",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/TransSheet/Localization/UapTransSheetLocalizationInfo.cs"
+    },
+    {
+      "id": "ox-translation",
+      "url": "https://github.com/synctam/OxfJpModKit/blob/7bc5b213439bb7b9c8b4f5cbb8e79eb8b36fda5a/LibOxfJpModKit/Translation/UapTranslation.cs"
     },
     {
       "id": "ox-steam",

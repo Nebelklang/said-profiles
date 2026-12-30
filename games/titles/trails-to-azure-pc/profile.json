@@ -13,20 +13,55 @@
       "containers": [
         {
           "format": "dat",
+          "observed_bytes": {
+            "data/battle_us/dat/ms63700.dat": 448,
+            "data/battle_us/dat/ms63701.dat": 448
+          },
           "paths": [
             "data/battle_us/dat/ms63700.dat",
             "data/battle_us/dat/ms63701.dat"
           ]
         }
       ],
+      "depot_extension_counts": {
+        "bin": 769,
+        "dat": 1233
+      },
+      "earlier_sample": {
+        "evidence": {
+          "confidence": "documented_unverified",
+          "depot_id": "1668521",
+          "manifest_date_utc": "2024-12-03",
+          "manifest_id": "3008127741263674469",
+          "source": "trAzureDep"
+        },
+        "paths": [
+          "data/battle_us/dat/ms63700.dat",
+          "data/battle_us/dat/ms63701.dat"
+        ]
+      },
       "evidence": {
         "confidence": "documented_unverified",
         "depot_id": "1668521",
         "manifest_date_utc": "2024-12-03",
-        "manifest_id": "3008127741263674469",
+        "manifest_id": "8845330531972133364",
         "source": "trAzureDep"
       },
-      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified."
+      "scope": "Steam Windows listing sample. Counts apply to the entire depot. Battle DAT names and sizes are not dialogue evidence. The visible listing was partial."
+    },
+    "text": {
+      "script_reader": {
+        "dialogue_operations": [
+          "ChrTalk",
+          "NpcTalk",
+          "AnonymousTalk"
+        ],
+        "evidence": {
+          "confidence": "community_reported",
+          "source": "crossbell-dialogue-ops"
+        },
+        "scope": "Operation names in the community extractor for decoded scenario scripts. No retail binary path, language, voice binding or subtitle timing inferred."
+      }
     }
   },
   "build_identity": {
@@ -188,6 +223,10 @@
     {
       "id": "zeroArcs",
       "url": "https://github.com/Kyuuhachi/TrailsDoc"
+    },
+    {
+      "id": "crossbell-dialogue-ops",
+      "url": "https://github.com/the-database/trails-in-the-database/blob/3f0dca29cabd477c4ff47778484ba0a3a3e0b085/extract/5-azure-extractscripts-database.py"
     }
   ],
   "title": {

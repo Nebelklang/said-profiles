@@ -185,7 +185,7 @@
   "evidence": {
     "claim_status": "source_backed",
     "confidence": "documented_unverified",
-    "engine_source": "bf-dialogue",
+    "engine_source": "bf1-engine",
     "sources": [
       {
         "ref": "bf1-steam",
@@ -196,12 +196,16 @@
         "url": "https://steamdb.info/depot/1238841/"
       },
       {
-        "ref": "bf-dialogue",
-        "url": "https://gdcvault.com/play/1026007/-Battlefield-V-AI"
+        "ref": "bf1-engine",
+        "url": "https://gdcvault.com/play/1024709/4K-Checkerboard-in-Battlefield-1"
       },
       {
         "ref": "bf1-en",
         "url": "https://steamdb.info/depot/1238842/"
+      },
+      {
+        "ref": "bf1-region",
+        "url": "https://forums.ea.com/discussions/battlefield-franchise-discussion-en/language-issue/6697716"
       },
       {
         "ref": "bf1-menu",
@@ -252,6 +256,18 @@
         "source": "bf1-en"
       },
       "mechanism": "steam_per_game_language",
+      "regional_case": {
+        "available_choices": [
+          "pl",
+          "ru"
+        ],
+        "evidence": {
+          "claim_status": "source_backed",
+          "confidence": "documented_unverified",
+          "source": "bf1-region"
+        },
+        "scope": "One region-specific version reported by EA support. Store and build unverified. Language choices only, no separate audio or subtitle coverage established. Applicability to Steam Revolution is unverified."
+      },
       "voice_menu": "More > Options > Audio > Voice",
       "voice_menu_evidence": {
         "claim_status": "source_backed",
@@ -301,8 +317,8 @@
   "schema": "said.game.profile.v1",
   "source_references": [
     {
-      "id": "bf-dialogue",
-      "url": "https://gdcvault.com/play/1026007/-Battlefield-V-AI"
+      "id": "bf1-engine",
+      "url": "https://gdcvault.com/play/1024709/4K-Checkerboard-in-Battlefield-1"
     },
     {
       "id": "bf1-content",
@@ -315,6 +331,10 @@
     {
       "id": "bf1-menu",
       "url": "https://forums.ea.com/discussions/battlefield-franchise-discussion-en/re-i-cant-change-my-game-language-battlefield-1/6664754"
+    },
+    {
+      "id": "bf1-region",
+      "url": "https://forums.ea.com/discussions/battlefield-franchise-discussion-en/language-issue/6697716"
     },
     {
       "id": "bf1-steam",

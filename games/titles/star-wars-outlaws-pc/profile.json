@@ -33,12 +33,81 @@
         "manifest_id": "8023630815732376815",
         "source": "outlaws-fr"
       },
-      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified."
+      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified.",
+      "sdf_locale_ranges": {
+        "by_file_locale": {
+          "de-DE": {
+            "depot_id": "2842043",
+            "first": 2100,
+            "last": 2151,
+            "manifest_id": "4839953097128885780",
+            "source": "outlaws-files-de"
+          },
+          "en-US": {
+            "depot_id": "2842041",
+            "first": 2000,
+            "last": 2056,
+            "manifest_id": "5039899775321241999",
+            "source": "outlaws-main"
+          },
+          "es-ES": {
+            "depot_id": "2842044",
+            "first": 2300,
+            "last": 2357,
+            "manifest_id": "7424665147348076845",
+            "source": "outlaws-files-es"
+          },
+          "fr-FR": {
+            "depot_id": "2842042",
+            "first": 2200,
+            "last": 2250,
+            "manifest_id": "8023630815732376815",
+            "source": "outlaws-fr"
+          },
+          "ja-JP": {
+            "depot_id": "2842046",
+            "first": 2500,
+            "last": 2555,
+            "manifest_id": "7478173584789464744",
+            "source": "outlaws-ja"
+          },
+          "pt-BR": {
+            "depot_id": "2842045",
+            "first": 2400,
+            "last": 2454,
+            "manifest_id": "6353372299728446551",
+            "source": "outlaws-files-pt"
+          }
+        },
+        "confidence": "documented_unverified",
+        "manifest_date_utc": "2025-06-14",
+        "scope": "Inclusive contiguous file numbers observed for the locale suffixes in the listed Windows snapshots. English files are in the main depot. File names do not establish dialogue, audio or subtitle contents."
+      }
     },
     "subtitles": {
       "finding": "snowdrop-locpack"
     },
     "text": {
+      "community_converter": {
+        "binary_header": {
+          "fields": "int32_le_pair",
+          "menus": [
+            6,
+            17106
+          ],
+          "subtitles": [
+            8,
+            98265
+          ]
+        },
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "snowdrop-converter"
+          ]
+        },
+        "scope": "LocPackBin converter input pairs only. No retail build, SDF member, language, playback or game compatibility verified."
+      },
       "finding": "snowdrop-locpack"
     }
   },
@@ -109,6 +178,10 @@
         "url": "https://steamdb.info/depot/2842045/manifests/"
       },
       {
+        "ref": "snowdrop-converter",
+        "url": "https://github.com/J-Lyt/LocPackBin/blob/c0a322195039b5ea9a8a7c41063f2eeadd777c71/Converter.cs"
+      },
+      {
         "ref": "snowdrop-loc",
         "url": "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
       },
@@ -123,6 +196,18 @@
       {
         "ref": "outlaws-ja",
         "url": "https://steamdb.info/depot/2842046/"
+      },
+      {
+        "ref": "outlaws-files-de",
+        "url": "https://steamdb.info/depot/2842043/"
+      },
+      {
+        "ref": "outlaws-files-es",
+        "url": "https://steamdb.info/depot/2842044/"
+      },
+      {
+        "ref": "outlaws-files-pt",
+        "url": "https://steamdb.info/depot/2842045/"
       }
     ]
   },
@@ -227,8 +312,24 @@
       "url": "https://github.com/patrickmollohan/Universal-Snowdrop-Modloader"
     },
     {
+      "id": "snowdrop-converter",
+      "url": "https://github.com/J-Lyt/LocPackBin/blob/c0a322195039b5ea9a8a7c41063f2eeadd777c71/Converter.cs"
+    },
+    {
       "id": "snowdrop-loc",
       "url": "https://www.nexusmods.com/avatarfrontiersofpandora/mods/912"
+    },
+    {
+      "id": "outlaws-files-de",
+      "url": "https://steamdb.info/depot/2842043/"
+    },
+    {
+      "id": "outlaws-files-es",
+      "url": "https://steamdb.info/depot/2842044/"
+    },
+    {
+      "id": "outlaws-files-pt",
+      "url": "https://steamdb.info/depot/2842045/"
     }
   ],
   "title": {

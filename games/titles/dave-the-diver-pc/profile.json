@@ -24,6 +24,31 @@
       "evidence": {
         "source": "dave-store"
       }
+    },
+    "text": {
+      "script_reader": {
+        "entry_fields": [
+          "name"
+        ],
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "dave-export-notes",
+            "dave-export-reader"
+          ]
+        },
+        "examples": [
+          "DialogText.asset",
+          "NPCTalkText.asset"
+        ],
+        "export_pattern": "ExportedProject/Assets/MonoBehaviour/*Text.asset",
+        "language_fields": [
+          "english",
+          "russian"
+        ],
+        "scope": "Community reader for AssetRipper exports only. The reader selects two fields. Retail bundle membership, build identity and subtitle timing are unknown.",
+        "serialization": "Unity YAML MonoBehaviour"
+      }
     }
   },
   "build_identity": {
@@ -108,6 +133,22 @@
       "confidence": "documented_unverified",
       "source": "dave-store"
     },
+    "subtitles": [
+      "de",
+      "en",
+      "es-ES",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pl",
+      "pt-BR",
+      "ru",
+      "th",
+      "tr",
+      "zh-Hans",
+      "zh-Hant"
+    ],
     "switching": {
       "evidence": {
         "confidence": "documented_unverified",
@@ -173,6 +214,14 @@
     {
       "id": "dave-unity",
       "url": "https://unity.com/resources/dave-diver"
+    },
+    {
+      "id": "dave-export-notes",
+      "url": "https://github.com/AcTePuKc/davethediver-bulgarian-mod/blob/282429dbb84723886be8c86d12640d4e0b8e01e2/docs/notes.md"
+    },
+    {
+      "id": "dave-export-reader",
+      "url": "https://github.com/AcTePuKc/davethediver-bulgarian-mod/blob/282429dbb84723886be8c86d12640d4e0b8e01e2/scripts/extract-text-assets.ps1"
     }
   ],
   "title": {

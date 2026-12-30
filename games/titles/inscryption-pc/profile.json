@@ -60,6 +60,32 @@
           "format": "Unity TextAsset and CSV reader"
         }
       ],
+      "dialogue_event": {
+        "conditions": [
+          "storyCondition",
+          "storyConditionMustBeMet"
+        ],
+        "display_routes": {
+          "IsPart2": "DialogueHandler.Instance.PlayDialogueEvent",
+          "otherwise": "TextDisplayer.Instance.PlayDialogueEvent"
+        },
+        "event_id": "id",
+        "evidence": {
+          "confidence": "community_reported",
+          "sources": [
+            "in_event",
+            "in_line"
+          ]
+        },
+        "instruction": "specialInstruction",
+        "line_text": "text",
+        "primary": "mainLines",
+        "repeat_policy": "maxRepeatsBehaviour",
+        "repeat_sets": "repeatLines",
+        "scope": "Custom events generated and displayed by the community API. No retail file binding, official translation, timing or audio mapping established.",
+        "speaker_index": "speakerIndex",
+        "speaker_list": "speakers"
+      },
       "evidence": {
         "assessment": "source_supported",
         "source_refs": [
@@ -126,6 +152,12 @@
       },
       {
         "url": "https://store.steampowered.com/app/1092790/?l=english"
+      },
+      {
+        "url": "https://github.com/InscryptionModding/InscryptionAPI/blob/d007dbd76666614d6afd3e0003292cf5df573fb2/InscryptionAPI/Dialogue/DialogueManager.cs"
+      },
+      {
+        "url": "https://github.com/InscryptionModding/InscryptionAPI/blob/d007dbd76666614d6afd3e0003292cf5df573fb2/InscryptionAPI/Dialogue/CustomLine.cs"
       }
     ],
     "verification_scope": {
@@ -170,6 +202,13 @@
           "store_1092790"
         ]
       },
+      "subtitles": {
+        "assessment": "source_supported",
+        "confidence": "documented_unverified",
+        "source_refs": [
+          "store_1092790"
+        ]
+      },
       "text": {
         "assessment": "source_supported",
         "confidence": "documented_unverified",
@@ -184,6 +223,20 @@
       }
     },
     "store_full_audio": [],
+    "subtitles": [
+      "en",
+      "fr",
+      "de",
+      "es-ES",
+      "ja",
+      "ko",
+      "ru",
+      "zh-Hans",
+      "it",
+      "pt-BR",
+      "zh-Hant",
+      "tr"
+    ],
     "switching": "In-game language selection and confirmation via OptionsUI.",
     "text": [
       "en",
@@ -277,6 +330,14 @@
     {
       "id": "store_1092790",
       "url": "https://store.steampowered.com/app/1092790/?l=english"
+    },
+    {
+      "id": "in_event",
+      "url": "https://github.com/InscryptionModding/InscryptionAPI/blob/d007dbd76666614d6afd3e0003292cf5df573fb2/InscryptionAPI/Dialogue/DialogueManager.cs"
+    },
+    {
+      "id": "in_line",
+      "url": "https://github.com/InscryptionModding/InscryptionAPI/blob/d007dbd76666614d6afd3e0003292cf5df573fb2/InscryptionAPI/Dialogue/CustomLine.cs"
     }
   ],
   "title": {

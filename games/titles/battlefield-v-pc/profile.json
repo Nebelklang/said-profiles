@@ -10,6 +10,19 @@
       }
     },
     "resources": {
+      "catalog_ranges": {
+        "cas_count_by_catalog": {
+          "Data/Win32/installation/sp_aloneonmountainpkg/cas.cat": 2,
+          "Data/Win32/installation/sp_epilogeinstallpkg/cas.cat": 2,
+          "Data/Win32/installation/sp_factorysabotagepkg/cas.cat": 8,
+          "Data/Win32/installation/sp_fjordassaultpkg/cas.cat": 3,
+          "Data/Win32/installation/sp_prologueinstallpkg/cas.cat": 16,
+          "Data/Win32/installation/sp_strengthinstallpkg/cas.cat": 6,
+          "Data/Win32/installation/sp_tirailleursinstallpkg/cas.cat": 15
+        },
+        "first_number": 1,
+        "scope": "Numbered cas_NN.cas files in the catalog directory, same depot and manifest as resources. No mapping to individual audio, subtitle lines or patch precedence verified."
+      },
       "containers": [
         {
           "format": "cat",
@@ -43,7 +56,99 @@
         "manifest_id": "8329665566296836139",
         "source": "bfv-content"
       },
-      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified."
+      "scope": "Selected depot paths and file extensions only. Contents, localization roles and game compatibility unverified.",
+      "support_only_depots": {
+        "confidence": "documented_unverified",
+        "file_count_per_snapshot": 3,
+        "installer_path": "__Installer/LOC/Origin.OFR.50.0002863.dat",
+        "samples": {
+          "ar_SA": {
+            "depot_id": "1254587",
+            "manifest_date_utc": "2026-12-01",
+            "manifest_id": "2314985475325235166",
+            "source": "bfv-ar-sa"
+          },
+          "de_DE": {
+            "depot_id": "1238814",
+            "manifest_date_utc": "2026-12-01",
+            "manifest_id": "8868018240300905533",
+            "source": "bfv-de-de"
+          },
+          "en_US": {
+            "depot_id": "1238812",
+            "manifest_date_utc": "2026-12-01",
+            "manifest_id": "6590092435550112309",
+            "source": "bfv-en"
+          },
+          "es_ES": {
+            "depot_id": "1238815",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "1497103128603889123",
+            "source": "bfv-es-es"
+          },
+          "es_MX": {
+            "depot_id": "1254586",
+            "manifest_date_utc": "2026-12-01",
+            "manifest_id": "1300085224099654001",
+            "source": "bfv-es-mx"
+          },
+          "fr_FR": {
+            "depot_id": "1238813",
+            "manifest_date_utc": "2026-12-01",
+            "manifest_id": "9199655470849428930",
+            "source": "bfv-fr-fr"
+          },
+          "it_IT": {
+            "depot_id": "1238816",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "9077088086266899877",
+            "source": "bfv-it-it"
+          },
+          "ja_JP": {
+            "depot_id": "1238819",
+            "manifest_date_utc": "2026-12-01",
+            "manifest_id": "366191172196571489",
+            "source": "bfv-ja-jp"
+          },
+          "ko_KR": {
+            "depot_id": "1254588",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "8679391186132147187",
+            "source": "bfv-ko-kr"
+          },
+          "pl_PL": {
+            "depot_id": "1238818",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "6061542863892843574",
+            "source": "bfv-pl-pl"
+          },
+          "pt_BR": {
+            "depot_id": "1254585",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "1604421096638849752",
+            "source": "bfv-pt-br"
+          },
+          "ru_RU": {
+            "depot_id": "1238817",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "8039174010806844919",
+            "source": "bfv-ru-ru"
+          },
+          "zh_CN": {
+            "depot_id": "1254584",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "351324621064682329",
+            "source": "bfv-zh-cn"
+          },
+          "zh_TW": {
+            "depot_id": "1254583",
+            "manifest_date_utc": "2024-10-09",
+            "manifest_id": "4010359096937541454",
+            "source": "bfv-zh-tw"
+          }
+        },
+        "scope": "Each listed snapshot contains only EA Help, User Agreement and installer files. The locale labels describe support material only. No subtitle, voice or build matching inferred."
+      }
     },
     "subtitles": {
       "evidence": {
@@ -119,6 +224,58 @@
       {
         "ref": "bfv-subtitles",
         "url": "https://www.pcgamingwiki.com/wiki/Battlefield_V"
+      },
+      {
+        "ref": "bfv-fr-fr",
+        "url": "https://steamdb.info/depot/1238813/"
+      },
+      {
+        "ref": "bfv-de-de",
+        "url": "https://steamdb.info/depot/1238814/"
+      },
+      {
+        "ref": "bfv-es-es",
+        "url": "https://steamdb.info/depot/1238815/"
+      },
+      {
+        "ref": "bfv-it-it",
+        "url": "https://steamdb.info/depot/1238816/"
+      },
+      {
+        "ref": "bfv-ru-ru",
+        "url": "https://steamdb.info/depot/1238817/"
+      },
+      {
+        "ref": "bfv-pl-pl",
+        "url": "https://steamdb.info/depot/1238818/"
+      },
+      {
+        "ref": "bfv-ja-jp",
+        "url": "https://steamdb.info/depot/1238819/"
+      },
+      {
+        "ref": "bfv-zh-tw",
+        "url": "https://steamdb.info/depot/1254583/"
+      },
+      {
+        "ref": "bfv-zh-cn",
+        "url": "https://steamdb.info/depot/1254584/"
+      },
+      {
+        "ref": "bfv-pt-br",
+        "url": "https://steamdb.info/depot/1254585/"
+      },
+      {
+        "ref": "bfv-es-mx",
+        "url": "https://steamdb.info/depot/1254586/"
+      },
+      {
+        "ref": "bfv-ar-sa",
+        "url": "https://steamdb.info/depot/1254587/"
+      },
+      {
+        "ref": "bfv-ko-kr",
+        "url": "https://steamdb.info/depot/1254588/"
       }
     ]
   },
@@ -202,12 +359,56 @@
       "url": "https://gdcvault.com/play/1026007/-Battlefield-V-AI"
     },
     {
+      "id": "bfv-ar-sa",
+      "url": "https://steamdb.info/depot/1254587/"
+    },
+    {
       "id": "bfv-content",
       "url": "https://steamdb.info/depot/1238811/"
     },
     {
+      "id": "bfv-de-de",
+      "url": "https://steamdb.info/depot/1238814/"
+    },
+    {
       "id": "bfv-en",
       "url": "https://steamdb.info/depot/1238812/"
+    },
+    {
+      "id": "bfv-es-es",
+      "url": "https://steamdb.info/depot/1238815/"
+    },
+    {
+      "id": "bfv-es-mx",
+      "url": "https://steamdb.info/depot/1254586/"
+    },
+    {
+      "id": "bfv-fr-fr",
+      "url": "https://steamdb.info/depot/1238813/"
+    },
+    {
+      "id": "bfv-it-it",
+      "url": "https://steamdb.info/depot/1238816/"
+    },
+    {
+      "id": "bfv-ja-jp",
+      "url": "https://steamdb.info/depot/1238819/"
+    },
+    {
+      "id": "bfv-ko-kr",
+      "url": "https://steamdb.info/depot/1254588/"
+    },
+    {
+      "id": "bfv-pl-pl",
+      "url": "https://steamdb.info/depot/1238818/"
+    },
+    {
+      "id": "bfv-pt-br",
+      "url": "https://steamdb.info/depot/1254585/"
+    },
+    {
+      "id": "bfv-ru-ru",
+      "url": "https://steamdb.info/depot/1238817/"
     },
     {
       "id": "bfv-steam",
@@ -216,6 +417,14 @@
     {
       "id": "bfv-subtitles",
       "url": "https://www.pcgamingwiki.com/wiki/Battlefield_V"
+    },
+    {
+      "id": "bfv-zh-cn",
+      "url": "https://steamdb.info/depot/1254584/"
+    },
+    {
+      "id": "bfv-zh-tw",
+      "url": "https://steamdb.info/depot/1254583/"
     },
     {
       "id": "steam-language",
